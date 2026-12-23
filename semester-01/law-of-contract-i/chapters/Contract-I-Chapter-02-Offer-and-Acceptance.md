@@ -19,7 +19,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -33,7 +33,13 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 #### Exam guide · 2.2
 
-**Separate the two acts.** An attendant opens a staffed parking bay in circumstances that clearly indicate paid parking. The driver knowingly parks. The first act may communicate the offer; the second may accept it. A car merely passing the entrance has not taken the service. Use Sections 2(a), 8 and 9; do not treat silence as consent.
+**Separate the two acts.**
+
+| Act | What the conduct communicates |
+| --- | --- |
+| Attendant opens a staffed bay in circumstances clearly indicating paid parking. | The attendant may communicate an implied offer under Sections 2(a) and 9. |
+| Driver knowingly parks. | Using the service can communicate acceptance under Sections 8 and 9. |
+| Driver merely passes the entrance. | No parking service is taken. Do not treat silence as consent. |
 
 **Lesson · 23 December 2026**
 
@@ -111,15 +117,11 @@ An implied offer arises from the conduct and circumstances of the parties. It ha
 
 ## Difference Between Express and Implied Offer
 
-**Express Offer**
-- Made through spoken or written words.
-- Intention is directly communicated.
-- Example: A tells B, “I will sell my motorcycle for ₹1 lakh.”
-
-**Implied Offer**
-- Made through actions or conduct.
-- Intention is inferred from circumstances.
-- Example: Handing over car keys to a paid parking attendant.
+| Basis | Express offer | Implied offer |
+| --- | --- | --- |
+| Form | Made through spoken or written words. | Made through actions or conduct. |
+| Intention | Intention is directly communicated. | Intention is inferred from circumstances. |
+| Illustration | Example: A tells B, “I will sell my motorcycle for ₹1 lakh.” | Example: Handing over car keys to a paid parking attendant. |
 
 ---
 
@@ -172,7 +174,15 @@ Remember that **mere silence is not ordinarily an implied offer or acceptance.**
 
 #### Exam guide · 2.3
 
-**Follow the biscuits through the shop.** The display invites offers → the customer offers to buy at the counter → the shop accepts or refuses. A customer replacing the packet on the shelf before checkout ordinarily breaches nothing. In *Boots*, who could still refuse the sale was the important question.
+**Follow the biscuits through the shop.**
+
+| Stage | Who can still decide? |
+| --- | --- |
+| Shelf display | The shop invites offers. The customer may put the biscuits back before checkout without ordinarily breaching a contract. |
+| At the counter | The customer offers to buy. The shop can still accept or refuse. |
+| Acceptance | If the shop accepts and the requirements for a valid sale are satisfied, the parties are bound. |
+
+In *Boots*, who could still refuse the sale was the important question.
 
 **Lesson · 23 December 2026**
 
@@ -270,34 +280,12 @@ A contract is formed when an actual offer is made and validly accepted, subject 
 
 You can add this if asked to distinguish between them or if the question carries 10 marks.
 
-```text
-OFFER
-────────────────────────────
-1. Expresses willingness to be
-   bound upon acceptance.
-
-2. Defined under Section 2(a).
-
-3. Can be accepted directly.
-
-4. Example: A offers to sell
-   his bike to B for ₹50,000.
-
-
-INVITATION TO OFFER
-────────────────────────────
-1. Invites others to make
-   an offer.
-
-2. Not separately defined
-   under the Act.
-
-3. Cannot ordinarily be
-   accepted directly.
-
-4. Example: A bike displayed
-   in a showroom with a price tag.
-```
+| Basis | Offer | Invitation to offer |
+| --- | --- | --- |
+| Purpose | Expresses willingness to be bound upon acceptance. | Invites others to make an offer. |
+| Provision | Defined under Section 2(a). | Not separately defined under the Act. |
+| Acceptance | Can be accepted directly. | Cannot ordinarily be accepted directly. |
+| Example | A offers to sell his bike to B for ₹50,000. | A bike is displayed in a showroom with a price tag. |
 
 ## Quick Revision
 
@@ -626,25 +614,12 @@ Therefore, Y is not entitled to obtain specific performance, and X cannot be com
 
 ## Difference Between Cross Offer and Counter Offer
 
-```text
-CROSS OFFER
-─────────────────────────────
-1. Two independent offers.
-2. Identical terms.
-3. No knowledge of the
-   other person's offer.
-4. Neither offer amounts
-   to acceptance.
-
-COUNTER OFFER
-─────────────────────────────
-1. Reply to an existing offer.
-2. Different or modified terms.
-3. Knowledge of the original
-   offer exists.
-4. Original offer is generally
-   rejected.
-```
+| Basis | Cross offer | Counter offer |
+| --- | --- | --- |
+| Origin | Two independent offers. | A reply to an existing offer. |
+| Terms | Identical terms. | Different or modified terms. |
+| Knowledge | Neither person knows of the other’s offer. | The person replying knows of the original offer. |
+| Effect | Neither offer amounts to acceptance. | The original offer is generally rejected. |
 
 ## Important Exception — Mere Inquiry
 
@@ -652,10 +627,10 @@ Don't confuse a counter offer with a request for information.
 
 **Original offer:** I will sell my bike for ₹2 lakh.
 
-- **Counter offer:** I will pay only ₹1.5 lakh.
-- **Mere inquiry:** Would you consider accepting ₹1.5 lakh?
-
-A mere inquiry does not, by itself, terminate the original offer.
+| Basis | Counter offer | Mere inquiry |
+| --- | --- | --- |
+| Reply | I will pay only ₹1.5 lakh. | Would you consider accepting ₹1.5 lakh? |
+| Effect | Insists on a different price and generally rejects the original offer. | Asks for information and does not, by itself, terminate the original offer. |
 
 The wording and intention of the parties matter.
 
@@ -726,7 +701,14 @@ For the actual November 2023 question, concentrate on **Counter Offer, Section 7
 
 #### Exam guide · 2.6
 
-**Test terms before method.** “I accept if delivery is free” changes the bargain. “I accept” by email instead of the prescribed post raises a different issue: Section 7(2) allows the proposer to insist on the prescribed mode within a reasonable time. Failure to insist amounts to accepting that mode of acceptance. Also check knowledge, authority, timing and communication.
+**Test terms before method.**
+
+| Basis | Change of terms · Section 7(1) | Change of method · Section 7(2) |
+| --- | --- | --- |
+| Reply | “I accept if delivery is free” when delivery was chargeable. | “I accept” by email instead of the prescribed post. |
+| Effect | The reply changes the bargain. It is not absolute acceptance. | The proposer may insist on the prescribed mode within a reasonable time. Failure to insist amounts to accepting the different mode. |
+
+Also check knowledge, authority, timing and communication.
 
 **Lesson · 23 December 2026**
 
@@ -921,7 +903,14 @@ For a 5-mark answer, write the introduction, definition, six to eight briefly ex
 
 #### Exam guide · 2.7
 
-**Put the dates beside the parties.** Use authorised, properly posted acceptance. A’s offer is known to B on 3 January. B posts acceptance beyond B’s control on 5 January: complete against A. A learns of it on 7 January: complete against B. For an ordinary live telephone call use receipt, not the postal exception.
+**Put the dates beside the parties.**
+
+| Event | When communication is complete | Against whom? |
+| --- | --- | --- |
+| Offer | 3 January: B learns of A’s offer. | The offer reaches B’s knowledge. |
+| Authorised postal acceptance | 5 January: B properly posts the acceptance beyond B’s control. | Against A, the proposer. |
+| Same acceptance | 7 January: A learns of the acceptance. | Against B, the acceptor. |
+| Live telephone call | When the proposer hears the acceptance. | Apply receipt, not the postal exception. |
 
 ```text
     3 Jan    B learns of A’s offer
@@ -988,17 +977,10 @@ Merely posting a letter containing an offer does not complete its communication.
 
 The communication of acceptance is complete at different times against the proposer and the acceptor.
 
-**① Against the Proposer (Offeror)**
-
-Communication is complete when the acceptance is put into the course of transmission so that it is beyond the control of the acceptor.
-
-**Example:** When B properly posts the acceptance letter on 5 January, communication is complete against A.
-
-**② Against the Acceptor (Offeree)**
-
-Communication is complete when the acceptance comes to the knowledge of the proposer.
-
-**Example:** When A receives and reads the acceptance letter on 7 January, communication is complete against B.
+| Basis | Against the proposer (A) | Against the acceptor (B) |
+| --- | --- | --- |
+| Section 4 | Communication is complete when the acceptance is put into the course of transmission so that it is beyond the control of the acceptor. | Communication is complete when the acceptance comes to the knowledge of the proposer. |
+| Example | When B properly posts the acceptance letter on 5 January, communication is complete against A. | When A receives and reads the acceptance letter on 7 January, communication is complete against B. |
 
 ---
 
@@ -1091,7 +1073,14 @@ COMMUNICATION OF ACCEPTANCE
 
 #### Exam guide · 2.8
 
-**The deadline includes the precise moment.** Section 5’s postal illustration includes the boundary itself. A’s withdrawal of the offer must reach B no later than the moment B posts acceptance. B’s withdrawal of acceptance must reach A no later than the moment the acceptance reaches A. Posting a withdrawal alone is not notice to the recipient.
+**The deadline includes the precise moment.**
+
+| Withdrawal | Latest effective moment under Section 5 |
+| --- | --- |
+| A revokes the offer. | The revocation must reach B no later than the moment B posts the authorised acceptance. |
+| B revokes the acceptance. | The revocation must reach A no later than the moment the acceptance reaches A. |
+
+Posting a withdrawal alone is not notice to the recipient.
 
 **Lesson · 23 December 2026**
 
@@ -1119,9 +1108,9 @@ Revocation means the withdrawal or cancellation of an offer or acceptance before
 
 A posts an offer on 1 January to sell his motorcycle to B for ₹1,00,000. B reads it on 3 January. Post is authorised. B posts an acceptance on 5 January and A reads it on 7 January.
 
-**Can A withdraw the offer?** A’s withdrawal must reach B before or at the moment B posts the acceptance. A’s phone call on 6 January would be too late.
-
-**Can B withdraw the acceptance?** Yes, if B’s withdrawal reaches A before or at the moment the acceptance reaches A. A call from B received by A on 6 January would therefore be in time. Merely posting a withdrawal on that date is not enough.
+| Can A withdraw the offer? | Can B withdraw the acceptance? |
+| --- | --- |
+| A’s withdrawal must reach B before or at the moment B posts the acceptance. A’s phone call on 6 January would be too late. | Yes, if B’s withdrawal reaches A before or at the moment the acceptance reaches A. A call from B received by A on 6 January would therefore be in time. Merely posting a withdrawal on that date is not enough. |
 
 ```text
 1 January — Offer posted
@@ -1144,18 +1133,16 @@ A posts an offer on 1 January to sell his motorcycle to B for ₹1,00,000. B rea
 
 ### 4. Rules Regarding Revocation — Section 5
 
-**A. Revocation of Offer**
-
-An offer may be revoked before the communication of acceptance becomes complete against the proposer.
-
-**B. Revocation of Acceptance**
-
-An acceptance may be revoked before its communication becomes complete against the acceptor.
+| Revocation of offer | Revocation of acceptance |
+| --- | --- |
+| An offer may be revoked before the communication of acceptance becomes complete against the proposer. | An acceptance may be revoked before its communication becomes complete against the acceptor. |
+| Notice must reach the acceptor in time. | Notice must reach the proposer in time. |
 
 **C. Communication of Revocation — Section 4**
 
-- **Against the sender:** When the revocation is put into transmission beyond the sender's control.
-- **Against the recipient:** When the revocation comes to the recipient's knowledge.
+| Against the sender | Against the recipient |
+| --- | --- |
+| When the revocation is put into transmission beyond the sender's control. | When the revocation comes to the recipient's knowledge. |
 
 ---
 

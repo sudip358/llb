@@ -17,7 +17,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 The May reprint joins both topics under (e); no (f) is printed. See also [Discharge of Contract](Contract-I-Chapter-09-Discharge.md).
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -179,7 +179,15 @@ A contingent contract is a valid contract whose enforceability depends upon the 
 
 #### Exam guide · 7.2
 
-**Change only one word.** “I pay if the ship returns” and “I pay if it does not return” produce opposite results if it sinks. Under Section 35 put the deadline on a timeline. An overdue ship before the deadline is not necessarily a ship that can never return. Use the worked decision at the end of this chapter.
+**Change only one word.**
+
+| Basis | “I pay if the ship returns” | “I pay if the ship does not return” |
+| --- | --- | --- |
+| Without a fixed date | Section 32: wait for the return. | Section 33: wait until return is impossible. |
+| Ship sinks beyond recovery | The condition fails. The contingent contract becomes void. | The condition is satisfied. Payment can be enforced. |
+| Fixed date · Section 35 | Return must occur in time. | Wait for the deadline unless earlier non-return within it becomes certain. |
+
+An overdue ship before the deadline is not necessarily a ship that can never return. Use the worked decision at the end of this chapter.
 
 ```text
         Ship due within one year
@@ -376,19 +384,15 @@ A contingent contract may be legally enforceable, whereas a wagering agreement i
 
 ### 2. Definition
 
-**A. Contingent Contract — Section 31**
-
-A contract whose performance depends upon the happening or non-happening of a collateral uncertain event.
-
-**B. Wagering Agreement — Section 30**
-
-An agreement under which two parties agree to win or lose money depending upon an uncertain event, without having any genuine interest in that event apart from the stake.
+| Contingent contract · Section 31 | Wagering agreement · Section 30 |
+| --- | --- |
+| A contract whose performance depends upon the happening or non-happening of a collateral uncertain event. | An agreement under which two parties agree to win or lose money depending upon an uncertain event, without having any genuine interest in that event apart from the stake. |
 
 ### 3. Illustration
 
-**Contingent contract:** A insures his motorcycle against theft. If it is stolen, A loses an asset he owns. The insurer compensates a covered loss under the policy.
-
-**Wager:** A and B bet ₹10,000 on a cricket match. Neither stands to lose anything from the result except the stake.
+| Contingent contract | Wager |
+| --- | --- |
+| A insures his motorcycle against theft. If it is stolen, A loses an asset he owns. The insurer compensates a covered loss under the policy. | A and B bet ₹10,000 on a cricket match. Neither stands to lose anything from the result except the stake. |
 
 Both outcomes are uncertain. The difference is that A has an interest in keeping his motorcycle safe even without insurance. The bettors have no corresponding interest beyond the bet.
 
@@ -403,45 +407,16 @@ Both outcomes are uncertain. The difference is that A has an interest in keeping
 
 ### 4. Difference Between Contingent Contract and Wagering Agreement
 
-**① Meaning**
-
-- Contingent: Performance depends upon a collateral uncertain event.
-- Wagering: Payment depends upon winning or losing a bet.
-
-**② Section**
-
-- Contingent: Sections 31–36.
-- Wagering: Section 30.
-
-**③ Legal Validity**
-
-- Contingent: Valid when legal requirements are satisfied.
-- Wagering: Void.
-
-**④ Interest in the Event**
-
-- Contingent: There may be a genuine interest apart from the uncertain event.
-- Wagering: The parties have no interest apart from winning or losing the stake.
-
-**⑤ Nature of Event**
-
-- Contingent: The event is collateral to the contract.
-- Wagering: The uncertain event is the basis of the betting transaction.
-
-**⑥ Mutual Gain and Loss**
-
-- Contingent: Mutual chances of winning and losing are not essential.
-- Wagering: Mutual chances of gain and loss are essential.
-
-**⑦ Enforceability**
-
-- Contingent: Can be enforced when the required condition is satisfied.
-- Wagering: Winnings cannot be recovered through a suit under Section 30.
-
-**⑧ Example**
-
-- Contingent: Fire insurance.
-- Wagering: Betting on a cricket match.
+| Basis | Contingent contract | Wagering agreement |
+| --- | --- | --- |
+| Meaning | Performance depends upon a collateral uncertain event. | Payment depends upon winning or losing a bet. |
+| Section | Sections 31–36. | Section 30. |
+| Legal Validity | Valid when legal requirements are satisfied. | Void. |
+| Interest in the Event | There may be a genuine interest apart from the uncertain event. | The parties have no interest apart from winning or losing the stake. |
+| Nature of Event | The event is collateral to the contract. | The uncertain event is the basis of the betting transaction. |
+| Mutual Gain and Loss | Mutual chances of winning and losing are not essential. | Mutual chances of gain and loss are essential. |
+| Enforceability | Can be enforced when the required condition is satisfied. | Winnings cannot be recovered through a suit under Section 30. |
+| Example | Fire insurance. | Betting on a cricket match. |
 
 ### 5. Landmark Case Law
 
@@ -466,7 +441,7 @@ Although both agreements involve uncertainty, a contingent contract involves a c
 <details>
 <summary>Earlier preparation of the same topic · 21 December 2026</summary>
 
-<!-- original:7.2:2 -->
+<!-- study-copy:7.2:2 -->
 
 ## 2. Meaning of Contingent Contract
 
@@ -618,46 +593,16 @@ The court also explained the distinction between contractual contingencies and t
 
 This is an important comparison to prepare alongside both chapters.
 
-### 1. Meaning
-
-**Contingent Contract:** Performance depends upon the happening or non-happening of a collateral uncertain event.
-
-**Wagering Agreement:** Parties agree to win or lose money depending upon an uncertain event.
-
-### 2. Relevant Section
-
-- Contingent Contract — Sections 31–36.
-- Wagering Agreement — Section 30.
-
-### 3. Legal Status
-
-- Contingent Contract — Valid if legal requirements are satisfied.
-- Wagering Agreement — Void.
-
-### 4. Interest of Parties
-
-- Contingent Contract — Parties have a genuine interest apart from merely winning a stake.
-- Wagering Agreement — Parties have no interest except winning or losing the stake.
-
-### 5. Nature of Event
-
-- Contingent Contract — The event is collateral to the contract.
-- Wagering Agreement — The uncertain event is the very basis of the wager.
-
-### 6. Mutual Gain or Loss
-
-- Contingent Contract — Mutual chances of winning and losing are not essential.
-- Wagering Agreement — Mutual chances of winning and losing are essential.
-
-### 7. Enforceability
-
-- Contingent Contract — Enforceable upon fulfilment of the relevant condition.
-- Wagering Agreement — Not enforceable under Section 30.
-
-### 8. Example
-
-- Contingent Contract — Motorcycle insurance.
-- Wagering Agreement — Betting on a cricket match.
+| Basis | Contingent contract | Wagering agreement |
+| --- | --- | --- |
+| Meaning | Performance depends upon the happening or non-happening of a collateral uncertain event. | Parties agree to win or lose money depending upon an uncertain event. |
+| Relevant Section | Sections 31–36. | Section 30. |
+| Legal Status | Valid if legal requirements are satisfied. | Void. |
+| Interest of Parties | Parties have a genuine interest apart from merely winning a stake. | Parties have no interest except winning or losing the stake. |
+| Nature of Event | The event is collateral to the contract. | The uncertain event is the very basis of the wager. |
+| Mutual Gain or Loss | Mutual chances of winning and losing are not essential. | Mutual chances of winning and losing are essential. |
+| Enforceability | Enforceable upon fulfilment of the relevant condition. | Not enforceable under Section 30. |
+| Example | Motorcycle insurance. | Betting on a cricket match. |
 
 **Important sentence to remember:**
 
@@ -702,7 +647,7 @@ Write:
 - Case law.
 - Conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -750,7 +695,15 @@ Write:
 
 #### Exam guide · 7.3
 
-**Identify what is impossible.** A promise to pay if an impossible event occurs fails under Section 36. A promise to do an act impossible in itself falls under Section 56. If personal performance becomes impossible later without fault, identify when the contract becomes void and consider restoration under Section 65. May Q1(e) remains a single printed option.
+**Identify what is impossible.**
+
+| What is impossible? | Section | Effect |
+| --- | --- | --- |
+| The event on which payment depends. | 36 | The promise to pay if the impossible event occurs is void. |
+| The promised act itself, from the start. | 56, paragraph 1 | The agreement is void from the beginning. |
+| Personal performance becomes impossible later without fault. | 56, paragraph 2 | Identify when the contract becomes void and consider restoration under Section 65. |
+
+May Q1(e) remains a single printed option.
 
 **Lesson · 23 December 2026**
 
@@ -792,21 +745,11 @@ B did not bargain for a payment if a fire occurred. B bargained for the hall. It
 
 ### 4. Types of Impossibility
 
-**① Initial Impossibility**
-
-When the act is impossible from the beginning, the agreement is void ab initio.
-
-**Example:** A promises to discover hidden treasure by magic.
-
-**② Subsequent or Supervening Impossibility**
-
-When a valid contract subsequently becomes impossible or unlawful to perform because of an event beyond the parties' control, the contract becomes void.
-
-Examples:
-
-- Destruction of the subject matter.
-- Death in contracts involving personal skill.
-- Subsequent change in law prohibiting performance.
+| Basis | Initial impossibility | Subsequent or supervening impossibility |
+| --- | --- | --- |
+| Timing | At the outset. | After formation of a valid contract. |
+| Effect | When the act is impossible from the beginning, the agreement is void ab initio. | When a valid contract subsequently becomes impossible or unlawful to perform because of an event beyond the parties' control, the contract becomes void. |
+| Examples | A promises to discover hidden treasure by magic. | Destruction of the subject matter. Death in contracts involving personal skill. Subsequent change in law prohibiting performance. |
 
 ### 5. Landmark Case Law
 

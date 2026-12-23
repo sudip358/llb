@@ -17,7 +17,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -31,7 +31,16 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 #### Exam guide · 8.1
 
-**Who may perform?** Start with Section 37. The named artist must paint a personal portrait; a competent substitute can ordinarily perform an ordinary delivery under Section 40. Death does not erase every transferable obligation. Once the promisee accepts performance of the promise from a third person, Section 41 prevents another demand against the promisor. Then address joint promises.
+**Who may perform?** Start with Section 37.
+
+| Situation | Who may perform? |
+| --- | --- |
+| Personal skill · Section 40 | The named artist must paint the commissioned portrait. |
+| Ordinary delivery · Section 40 | A competent substitute can ordinarily deliver. |
+| Death · Section 37 | Death does not erase every transferable obligation. Representatives may have to perform a surviving promise. |
+| Accepted third-party performance · Section 41 | The promisee cannot demand the same performance again from the promisor. |
+
+Then address joint promises.
 
 **Lesson · 21 December 2026**
 
@@ -78,17 +87,10 @@ In the above example, both parties are promisors and promisees regarding their r
 
 There are two types of performance.
 
-### A. Actual Performance
-
-When the parties actually fulfil their contractual obligations according to the terms of the contract, it is known as actual performance.
-
-**Example:** A promises to deliver 100 bags of rice to B for ₹50,000. B receives all 100 bags and pays the full amount. Neither party has any part of that exchange left to perform.
-
-### B. Attempted Performance or Tender — Section 38
-
-When the promisor offers to perform his obligation, but the promisee refuses to accept it, it is called attempted performance or tender.
-
-**Example:** A brings all 100 bags of rice to the agreed place on 10 January, at the proper time, and offers B a reasonable opportunity to inspect them. B refuses without justification. A made a valid tender and is not responsible for the non-delivery caused by B’s refusal.
+| Basis | Actual performance | Attempted performance or tender · Section 38 |
+| --- | --- | --- |
+| Meaning | When the parties actually fulfil their contractual obligations according to the terms of the contract, it is known as actual performance. | When the promisor offers to perform his obligation, but the promisee refuses to accept it, it is called attempted performance or tender. |
+| Rice delivery | A promises to deliver 100 bags of rice to B for ₹50,000. B receives all 100 bags and pays the full amount. Neither party has any part of that exchange left to perform. | A brings all 100 bags of rice to the agreed place on 10 January, at the proper time, and offers B a reasonable opportunity to inspect them. B refuses without justification. A made a valid tender and is not responsible for the non-delivery caused by B’s refusal. |
 
 ### Essentials of a Valid Tender
 
@@ -259,7 +261,13 @@ Suggested answer structure, not an official marking scheme:
 
 #### Exam guide · 8.6
 
-**Section 55 has three consequences.** A missed essential deadline gives the promisee a choice over what remains, not automatic cancellation. If time is not essential, proven delay loss may be compensable. If the promisee could avoid for lateness but accepts late performance, notice of the intention to claim delay compensation must be given at acceptance.
+**Section 55 has three consequences.**
+
+| Situation | Legal consequence |
+| --- | --- |
+| Essential deadline missed | The promisee has a choice over the unperformed part. Cancellation is not automatic. |
+| Non-essential deadline missed | Delay alone does not permit avoidance. Proven delay loss may be compensable. |
+| Late performance accepted despite right to avoid | Give notice at acceptance of the intention to claim compensation for delay. |
 
 **Lesson · 22 December 2026**
 
@@ -305,30 +313,12 @@ The cake may be perfectly made, but it can no longer serve the agreed purpose. T
 
 Section 55 provides for three different circumstances.
 
-**A. When Time Is the Essence of Contract**
-
-When the parties intend that performance must be completed within a particular time, failure to perform within that time makes the contract voidable at the option of the promisee.
-
-The aggrieved party may rescind the contract and claim compensation for the loss suffered, where legally entitled.
-
-**Examples:**
-- Supply of flowers for a marriage ceremony.
-- Delivery of goods for a particular festival.
-- Supply of a wedding dress before the wedding.
-
-**Legal effect:** Contract becomes voidable.
-
-**B. When Time Is Not the Essence of Contract**
-
-When the parties do not intend time to be an essential condition, failure to perform within the specified time does not make the contract voidable merely because of the delay.
-
-However, the promisee is entitled to claim compensation for the loss suffered due to delayed performance.
-
-**Example:** A agrees to construct a house for B within six months. The contract permits reasonable extensions of time. A completes the construction after seven months.
-
-If time was not essential, B cannot cancel the contract merely because of the delay but may claim compensation for the loss suffered.
-
-**Legal effect:** Contract remains valid, but compensation may be claimed.
+| Basis | A. Time is essential | B. Time is not essential |
+| --- | --- | --- |
+| Intention | The parties intend the deadline to be fundamental to the agreed performance. | The parties do not intend the deadline to be fundamental. |
+| Delay | The promisee may avoid the unperformed part. Cancellation is not automatic. | When the parties do not intend time to be an essential condition, failure to perform within the specified time does not make the contract voidable merely because of the delay. |
+| Compensation | The aggrieved party may rescind the contract and claim compensation for the loss suffered, where legally entitled. | However, the promisee is entitled to claim compensation for the loss suffered due to delayed performance. |
+| Examples | Supply of flowers for a marriage ceremony. Delivery of goods for a particular festival. Supply of a wedding dress before the wedding. | A agrees to construct a house for B within six months. The contract permits reasonable extensions of time. A completes the construction after seven months. If time was not essential, B cannot cancel the contract merely because of the delay but may claim compensation for the loss suffered. |
 
 **C. Acceptance of Delayed Performance**
 
@@ -434,7 +424,7 @@ State of Maharashtra (1979).
 <details>
 <summary>Earlier preparation of the same topic · 22 December 2026</summary>
 
-<!-- original:8.6:2 -->
+<!-- study-copy:8.6:2 -->
 
 ## Q. Write a short note on Time as the Essence of Contract. (5 Marks)
 
@@ -462,32 +452,12 @@ Here, **time is the essence of the contract** because performance after the stip
 
 Section 55 provides for three different situations.
 
-### A. When Time Is the Essence of Contract
-
-When the parties intend that performance must take place within a specified time, failure to perform within that time makes the contract, or its unperformed part, **voidable at the option of the promisee**.
-
-The promisee may cancel the contract and claim compensation where legally entitled.
-
-**Examples:**
-- Delivery of a wedding cake before the wedding.
-- Supply of flowers for a particular ceremony.
-- Delivery of goods required for a specific festival.
-
-**Remember:** The contract becomes voidable, not automatically void.
-
-### B. When Time Is Not the Essence of Contract
-
-When the parties do not intend time to be an essential condition, failure to perform within the specified time does not make the contract voidable merely because of the delay.
-
-However, the promisee can claim compensation for any loss caused by the delay.
-
-**Example:**
-
-A agrees to construct a house for B within six months. The contract permits reasonable extensions and provides compensation for delays.
-
-A completes construction after seven months.
-
-If time was not essential, B cannot cancel the contract merely because of the delay but can claim compensation for the resulting loss.
+| Basis | A. Time is essential | B. Time is not essential |
+| --- | --- | --- |
+| Rule | When the parties intend that performance must take place within a specified time, failure to perform within that time makes the contract, or its unperformed part, **voidable at the option of the promisee**. | When the parties do not intend time to be an essential condition, failure to perform within the specified time does not make the contract voidable merely because of the delay. |
+| Remedy | The promisee may cancel the contract and claim compensation where legally entitled. | However, the promisee can claim compensation for any loss caused by the delay. |
+| Examples | Delivery of a wedding cake before the wedding. Supply of flowers for a particular ceremony. Delivery of goods required for a specific festival. | A agrees to construct a house for B within six months. The contract permits reasonable extensions and provides compensation for delays. A completes construction after seven months. |
+| Result | The contract becomes voidable, not automatically void. | If time was not essential, B cannot cancel the contract merely because of the delay but can claim compensation for the resulting loss. |
 
 ### C. Acceptance of Delayed Performance
 
@@ -571,7 +541,7 @@ State of Maharashtra (1979)
 - Hind Construction case.
 - Conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -634,12 +604,16 @@ Section 51 allows A to withhold delivery because B is not ready to pay as agreed
 
 #### 4. Kinds and rules
 
-Promises may be **independent** (separate duties), **dependent** (one must come first) or **concurrent** (simultaneous exchange).
+| Independent promises | Dependent promises | Concurrent promises |
+| --- | --- | --- |
+| Each duty is separate. | A specified duty must be performed first. | The parties exchange performances simultaneously. |
 
-- **Section 51:** Concurrent duties require readiness and willingness on both sides.
-- **Section 52:** Follow the agreed order or, if none, the order required by the transaction.
-- **Section 53:** A party prevented by the other may avoid the contract and claim compensation for resulting loss.
-- **Section 54:** A party defaulting on a necessary first step cannot demand dependent performance and must compensate for resulting loss.
+| Section | Rule |
+| --- | --- |
+| Section 51 | Concurrent duties require readiness and willingness on both sides. |
+| Section 52 | Follow the agreed order or, if none, the order required by the transaction. |
+| Section 53 | A party prevented by the other may avoid the contract and claim compensation for resulting loss. |
+| Section 54 | A party defaulting on a necessary first step cannot demand dependent performance and must compensate for resulting loss. |
 
 #### 5. Case law · Nathulal v. Phoolchand
 
@@ -668,7 +642,14 @@ First identify whose duty is due. Then distinguish prevention by the other party
 
 #### Exam guide · 8.7
 
-**Draw the order.** Cash on delivery: both sides must be ready and willing (51). Foundation before roof: follow the fixed or natural order (52). Owner blocks entry: test prevention and the other party’s choice under 53. Builder omits the required first step: under 54 the defaulter cannot demand the dependent promise and may owe compensation.
+**Draw the order.**
+
+| Example | Provision | What follows? |
+| --- | --- | --- |
+| Cash on delivery | 51 | Both sides must be ready and willing to exchange. |
+| Foundation before roof | 52 | Follow the order agreed or required by the nature of the work. |
+| Owner blocks entry | 53 | Test prevention. The prevented party can choose to avoid the contract and seek compensation. |
+| Builder omits the necessary first step | 54 | The defaulter cannot demand the dependent promise and may owe compensation. |
 
 **Lesson · 22 December 2026**
 
@@ -703,25 +684,10 @@ You promise Rahul your RR310 in exchange for ₹1,50,000. Rahul promises to pay 
 
 There are three types.
 
-### A. Mutual and Independent Promises
-
-When both parties are required to perform their respective promises independently of each other's performance.
-
-**Example:** A promises to deliver furniture on 10 January. B expressly agrees that payment is due on 15 January whether or not delivery has taken place. These duties are independent under the stated terms. B may still have a claim if A breaches the delivery promise.
-
-Both obligations are independent. Each party retains a remedy for the other's breach.
-
-### B. Mutual and Dependent Promises
-
-When the performance of one party depends upon the prior performance of the other party.
-
-**Example:** A agrees to build B’s house. The ₹20 lakh price is payable only on completion. A cannot demand that final payment merely because construction has started. B’s duty depends on completion.
-
-### C. Mutual and Concurrent Promises
-
-When both parties are required to perform their promises simultaneously.
-
-**Example:** B orders a phone on Amazon for cash on delivery. At the door, the courier is ready to hand over the parcel and B is ready to pay. The two acts are to take place together. Neither side must extend credit to the other.
+| Basis | A. Mutual and independent | B. Mutual and dependent | C. Mutual and concurrent |
+| --- | --- | --- | --- |
+| Duty | When both parties are required to perform their respective promises independently of each other's performance. | When the performance of one party depends upon the prior performance of the other party. | When both parties are required to perform their promises simultaneously. |
+| Example | A promises to deliver furniture on 10 January. B expressly agrees that payment is due on 15 January whether or not delivery has taken place. These duties are independent under the stated terms. B may still have a claim if A breaches the delivery promise. Both obligations are independent. Each party retains a remedy for the other's breach. | A agrees to build B’s house. The ₹20 lakh price is payable only on completion. A cannot demand that final payment merely because construction has started. B’s duty depends on completion. | B orders a phone on Amazon for cash on delivery. At the door, the courier is ready to hand over the parcel and B is ready to pay. The two acts are to take place together. Neither side must extend credit to the other. |
 
 ---
 
@@ -799,8 +765,10 @@ Section 54   — Default in performance
 
 ### Difference Between Sections 53 and 54
 
-- **Section 53:** I stop you from doing your work.
-- **Section 54:** I fail to do my work, because of which you cannot do yours.
+| Basis | Section 53 · Prevention | Section 54 · Prior default |
+| --- | --- | --- |
+| In simple words | I stop you from doing your work. | I fail to do my work, because of which you cannot do yours. |
+| Effect | The prevented party may avoid the contract and claim compensation for resulting loss. | The party in default cannot demand the dependent act and must compensate for resulting loss. |
 
 ## What to Write for 5 Marks
 
@@ -843,7 +811,14 @@ You don't need to write everything above. Write:
 
 #### Exam guide · 8.2
 
-**Refusal is not enough.** A offers all 100 bags of cement at the proper place and time, unconditionally, ready to deliver and allowing inspection. B refuses. Apply Section 38. Change 100 to 60 when the whole consignment is due: the same protection cannot be assumed. A rejected tender of money does not itself extinguish a debt.
+**Refusal is not enough.**
+
+| Basis | All 100 bags offered | Only 60 of 100 bags offered |
+| --- | --- | --- |
+| Delivery | A unconditionally offers all the cement at the agreed place and time, ready to deliver and allowing inspection. | A offers only 60 bags although the whole consignment is due. |
+| B refuses | Section 38 can protect A for the resulting non-performance. | A cannot assume the same protection for an incomplete offer. |
+
+A rejected tender of money does not itself extinguish a debt.
 
 **Lesson · 23 December 2026**
 
@@ -864,18 +839,18 @@ Performance may be actual or attempted.
 
 According to **Section 37**, the parties to a contract must either perform or offer to perform their respective promises, unless performance is excused by law.
 
-- **Actual Performance:** When a party actually fulfils his contractual obligation.
-- **Attempted Performance:** When a party offers to perform his obligation, but the other party refuses to accept it.
-
-Attempted performance is also known as **Tender**.
+| Basis | Actual performance | Attempted performance (tender) |
+| --- | --- | --- |
+| Meaning | When a party actually fulfils his contractual obligation. | When a party offers to perform his obligation, but the other party refuses to accept it. |
+| Result | The obligation is fulfilled. | A valid tender protects the promisor from responsibility for non-performance caused by refusal under Section 38. |
 
 ### 3. Illustration
 
 A promises to deliver 100 bags of cement to B on 10 January. At the agreed time and place, A offers all 100 bags without conditions and gives B a reasonable opportunity to inspect them.
 
-**Actual performance:** B accepts the bags. A has completed delivery.
-
-**Attempted performance:** B refuses them without justification. A made a valid tender. Under Section 38, A is not responsible for the resulting non-performance and does not lose contractual rights merely because B refused.
+| Actual performance | Attempted performance |
+| --- | --- |
+| B accepts the bags. A has completed delivery. | B refuses them without justification. A made a valid tender. Under Section 38, A is not responsible for the resulting non-performance and does not lose contractual rights merely because B refused. |
 
 ```text
    A offers all 100 bags on valid terms
@@ -1044,8 +1019,9 @@ Generally, the promisee has the right to demand performance. However, joint prom
 
 **Important distinction:**
 
-- **Who can perform?** Promisor and other legally authorised persons.
-- **Who can demand performance?** Promisee and other legally entitled persons.
+| Who can perform? | Who can demand performance? |
+| --- | --- |
+| Promisor and other legally authorised persons. | Promisee and other legally entitled persons. |
 
 <!-- end study-copy -->
 
@@ -1078,7 +1054,15 @@ Generally, the promisee has the right to demand performance. However, joint prom
 
 #### Exam guide · 8.5
 
-**Who must act first?** No time fixed and no request needed: reasonable time (46). Fixed day without request: proper place and business hours (47). If the fixed day requires a request, the promisee must apply at a proper place and within usual business hours (48). No place fixed: the promisor seeks a reasonable place from the promisee (49). Check any authorised method under 50.
+**Who must act first?**
+
+| Section | Agreed terms | Required action |
+| --- | --- | --- |
+| 46 | No time fixed and no request needed. | Promisor performs within a reasonable time. |
+| 47 | Fixed day, no request needed. | Promisor performs at the proper place during usual business hours. |
+| 48 | Fixed day, request required. | Promisee applies at a proper place within usual business hours. |
+| 49 | No place fixed and no request required. | Promisor asks the promisee to appoint a reasonable place and performs there. |
+| 50 | Promisee prescribes or sanctions a manner or time. | Follow the authorised method or time. |
 
 **Lesson · 23 December 2026**
 
@@ -1199,7 +1183,13 @@ Sections 46 to 50 ensure that contractual obligations are performed at a proper 
 
 #### Exam guide · 8.8
 
-**Separate the creditor from the co-promisors.** A, B and C jointly promise ₹30,000. Unless agreed otherwise, the creditor may demand the whole from A. If A pays, the ordinary equal share is ₹10,000 each. If C contributes nothing and is unable to pay, A and B ultimately bear ₹15,000 each, absent a contrary agreement.
+**Separate the creditor from the co-promisors.**
+
+| Claim | Position under Section 43 |
+| --- | --- |
+| Creditor against A | A, B and C jointly promise ₹30,000. Unless expressly agreed otherwise, the creditor may demand the whole from A. |
+| A against B and C | If A pays the whole, the ordinary equal share is ₹10,000 each. A can ordinarily recover ₹10,000 each from B and C. |
+| C cannot contribute | If C contributes nothing and is unable to pay, A and B ultimately bear ₹15,000 each, absent a contrary agreement. |
 
 **Lesson · 23 December 2026**
 
@@ -1224,9 +1214,9 @@ The Indian Contract Act, 1872, governs joint promises under Sections 42 to 45.
 
 A, B and C jointly borrow ₹30,000 from D. There is no contrary agreement, and the borrowers share the debt equally. D demands the full amount from A.
 
-**D’s right:** Section 43 allows D to recover the entire ₹30,000 from A. D cannot recover the same debt again from B or C.
-
-**A’s right:** After paying D, A may ordinarily obtain ₹10,000 each from B and C. A’s own share is ₹10,000. The equal shares below are the final burden between borrowers, not a limit on D’s claim.
+| D’s right | A’s right |
+| --- | --- |
+| Section 43 allows D to recover the entire ₹30,000 from A. D cannot recover the same debt again from B or C. | After paying D, A may ordinarily obtain ₹10,000 each from B and C. A’s own share is ₹10,000. The equal shares below are the final burden between borrowers, not a limit on D’s claim. |
 
 ```text
            D — Creditor

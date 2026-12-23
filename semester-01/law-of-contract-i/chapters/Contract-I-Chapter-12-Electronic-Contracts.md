@@ -18,7 +18,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -37,7 +37,12 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 #### Exam guide · 12.1
 
-**Match the question to the evidence.** For “types” explain how the user assents: a deliberate click, agreed email terms or conduct with adequate notice. A link hidden in a footer does not automatically establish assent. For “legal effect” separate electronic recognition under the IT Act from formation under the Contract Act. Use [12.3](#lesson-12-3) for legal effect and [12.4](#lesson-12-4) for the broader short note.
+**Match the question to the evidence.**
+
+| Question | What to show | Where to read more |
+| --- | --- | --- |
+| Types | Identify a deliberate click, agreed email terms or conduct with adequate notice. A link hidden in a footer does not automatically establish assent. | [12.4](#lesson-12-4) · broader short note |
+| Legal effect | Separate recognition of electronic form under the IT Act from contract formation under the Contract Act. | [12.3](#lesson-12-3) · legal effect |
 
 ```text
           Customer places order
@@ -84,9 +89,11 @@ According to **Section 10A**:
 
 A orders a phone for ₹25,000 on Amazon. Suppose the terms shown at checkout say that the seller accepts the order by sending a dispatch confirmation.
 
-- A clicks **“Place order”** and pays ₹25,000. This is A’s offer to buy the phone.
-- The first email says **“We have received your order.”** It confirms receipt, not acceptance.
-- The seller then emails **“Your phone has been dispatched.”** Under the stated terms, this is the seller’s acceptance.
+| Step | What happened | Meaning under the checkout terms |
+| --- | --- | --- |
+| Order | A clicks **“Place order”** and pays ₹25,000. | A’s offer to buy the phone. |
+| First email | “We have received your order.” | Receipt only, not acceptance. |
+| Dispatch email | “Your phone has been dispatched.” | The seller’s acceptance under the stated terms. |
 
 Assuming the other requirements of a valid contract are satisfied, the parties are now bound. Section 10A of the Information Technology Act recognises that the parties may form a contract electronically.
 
@@ -114,71 +121,18 @@ Other examples include:
 
 ## 4. Types of Electronic Contracts
 
-### A. Click-Wrap Contract
+| Basis | Click-wrap | Browse-wrap | Shrink-wrap |
+| --- | --- | --- | --- |
+| Presentation | A click-wrap contract is an electronic agreement in which the user expressly accepts the terms and conditions by clicking on an acceptance button or checkbox. | A browse-wrap contract is an electronic agreement in which the terms and conditions are made available through a hyperlink on a website. | A shrink-wrap contract is generally associated with packaged software or products where the licence terms are supplied with the product. |
+| Assent | The user is generally required to indicate acceptance before proceeding with the transaction. | The website claims that continued use of its services amounts to acceptance of those terms. The user is not necessarily required to click an acceptance button. | The purchaser may indicate acceptance by opening the package, installing the software or using the product after receiving adequate notice of the terms. |
+| Example | While creating a Gmail account, a user clicks on the **“I Agree”** button after being presented with the terms and conditions. | A website states: “By continuing to use this website, you agree to our terms and conditions.” | A person purchases packaged computer software containing licence conditions and installs it after accepting those conditions. |
+| Enforcement | Click-wrap contracts provide clear evidence of express acceptance when properly presented. | Its enforceability depends upon adequate notice of the terms and whether valid consent can be established. Merely placing a hidden link on a website does not automatically establish acceptance. | Check whether the purchaser had adequate notice and an opportunity to reject the terms. |
 
-A click-wrap contract is an electronic agreement in which the user expressly accepts the terms and conditions by clicking on an acceptance button or checkbox.
-
-The user is generally required to indicate acceptance before proceeding with the transaction.
-
-**Example:** While creating a Gmail account, a user clicks on the **“I Agree”** button after being presented with the terms and conditions.
-
-Click-wrap contracts provide clear evidence of express acceptance when properly presented.
-
-### B. Browse-Wrap Contract
-
-A browse-wrap contract is an electronic agreement in which the terms and conditions are made available through a hyperlink on a website.
-
-The website claims that continued use of its services amounts to acceptance of those terms.
-
-**Example:** A website states:
-
-> By continuing to use this website, you agree to our terms and conditions.
-
-The user is not necessarily required to click an acceptance button.
-
-Its enforceability depends upon adequate notice of the terms and whether valid consent can be established. Merely placing a hidden link on a website does not automatically establish acceptance.
-
-### C. Shrink-Wrap Contract
-
-A shrink-wrap contract is generally associated with packaged software or products where the licence terms are supplied with the product.
-
-The purchaser may indicate acceptance by opening the package, installing the software or using the product after receiving adequate notice of the terms.
-
-**Example:** A person purchases packaged computer software containing licence conditions and installs it after accepting those conditions.
-
-### D. E-mail Contract
-
-An email contract is formed when an offer and its acceptance are communicated through electronic mail.
-
-Physical meetings and paper-based signatures are not necessarily required, provided the applicable legal requirements are satisfied.
-
-**Example:**
-
-A sends an email offering to sell 100 laptops to B for ₹20 lakh.
-
-B replies through email accepting the offer without changing any conditions.
-
-A binding electronic contract may arise from this communication.
-
-### E. Electronic Data Interchange (EDI) Contract
-
-Electronic Data Interchange refers to the exchange of standardised commercial documents between computer systems.
-
-Such contracts are commonly used between manufacturers, wholesalers, suppliers and large business organisations.
-
-**Example:** A supermarket's computer system automatically sends a purchase order to a supplier when inventory falls below a specified level.
-
-The supplier's system electronically accepts the order in accordance with their trading arrangement.
-
-### F. Smart Contracts
-
-A smart contract is a computer-based arrangement in which specified actions are automatically executed when predetermined conditions are fulfilled.
-
-Such arrangements are frequently associated with blockchain technology.
-
-**Example:** An electronic payment is automatically released to a seller when the system receives the agreed confirmation of delivery.
-
-However, automatic execution alone does not establish legal validity. The applicable requirements of contract law must also be satisfied.
+| Form | How it works | Example | Legal or practical point |
+| --- | --- | --- | --- |
+| E-mail contract | An email contract is formed when an offer and its acceptance are communicated through electronic mail. | A sends an email offering to sell 100 laptops to B for ₹20 lakh. B replies through email accepting the offer without changing any conditions. A binding electronic contract may arise from this communication. | Physical meetings and paper-based signatures are not necessarily required, provided the applicable legal requirements are satisfied. |
+| Electronic Data Interchange (EDI) | Electronic Data Interchange refers to the exchange of standardised commercial documents between computer systems. | A supermarket's computer system automatically sends a purchase order to a supplier when inventory falls below a specified level. The supplier's system electronically accepts the order in accordance with their trading arrangement. | Such contracts are commonly used between manufacturers, wholesalers, suppliers and large business organisations. |
+| Smart contract | A smart contract is a computer-based arrangement in which specified actions are automatically executed when predetermined conditions are fulfilled. | An electronic payment is automatically released to a seller when the system receives the agreed confirmation of delivery. | Such arrangements are frequently associated with blockchain technology. However, automatic execution alone does not establish legal validity. The applicable requirements of contract law must also be satisfied. |
 
 ---
 
@@ -218,11 +172,11 @@ An electronic record may be attributed to the originator when it is sent:
 
 ### E. Acknowledgement of Receipt — Section 12
 
-Section 12 provides rules regarding acknowledgement of electronic records.
-
-Acknowledgement may be communicated electronically or through conduct sufficient to indicate receipt, depending upon the applicable arrangement.
-
-**Example:** An automated email confirming receipt of an online order.
+| Basis | Acknowledgement of receipt · IT Act Section 12 | Acceptance · Contract Act Sections 2(b) and 7 |
+| --- | --- | --- |
+| Meaning | Confirms receipt of an electronic record. | Conveys assent to the offer as made. |
+| How shown | Acknowledgement may be communicated electronically or through conduct sufficient to indicate receipt, depending upon the applicable arrangement. | Look for the act or message that the agreed terms identify as acceptance. |
+| Example | An automated email confirming receipt of an online order. | Dispatch confirmation when the checkout terms make it the acceptance step. |
 
 However, acknowledgement of receipt does not necessarily amount to contractual acceptance.
 
@@ -405,7 +359,15 @@ Write:
 
 #### Exam guide · 12.2
 
-**Build the remedy from the timeline.** Save the displayed terms, acceptance email, payment record, promised delivery date and refusal. If a binding sale was formed and the seller unjustifiably refuses to deliver or refund, explain the election on repudiation, recovery of the price where due, and any additional direct loss proved. Do not claim the same sum twice. *Trimex* supports formation, not an award of consumer damages. A contractual payment dispute is not, by itself, proof of online fraud.
+**Build the remedy from the timeline.**
+
+| Issue | Evidence or remedy |
+| --- | --- |
+| Formation | Save the displayed terms and acceptance email. *Trimex* supports formation, not an award of consumer damages. |
+| Breach | Record the promised delivery date and the unjustified refusal. Explain the buyer’s election on repudiation of a binding sale. |
+| Refund | Use the payment record to recover the price where due. |
+| Additional loss | Prove any extra direct loss. Do not claim the same sum twice. |
+| Online fraud | A contractual payment dispute is not, by itself, proof of fraud. |
 
 **Lesson · 22 December 2026**
 
@@ -436,7 +398,12 @@ A breach of an electronic contract occurs when either party fails or refuses to 
 
 A pays ₹50,000 for a laptop online. The seller confirms acceptance and promises delivery by 10 January. On that date the seller refuses, without lawful excuse, to deliver the laptop or return the money. This is an actual breach of the accepted order.
 
-A ends the contract and buys the same model elsewhere at the reasonable market price of ₹53,000. A can seek a **refund of ₹50,000** and claim **₹3,000 in damages** under Section 73 of the Indian Contract Act if the extra cost is proved. The refund returns the price already paid. The damages cover only the difference.
+A ends the contract and buys the same model elsewhere at the reasonable market price of ₹53,000.
+
+| Basis | Refund of ₹50,000 | Damages of ₹3,000 |
+| --- | --- | --- |
+| Purpose | Return the price A already paid. | Cover only the additional cost of the same model. |
+| Amount | A can seek the ₹50,000 prepaid price. | ₹53,000 − ₹50,000 = ₹3,000. Section 73 of the Indian Contract Act requires proof of that extra loss. |
 
 ```text
       Seller refuses laptop delivery
@@ -671,7 +638,13 @@ B’s reply accepts the quantity, price and delivery date without change. If Sec
 
 #### 4. Essentials and legal effect
 
-Sections 4 and 5 recognise electronic records and signatures subject to their conditions. Check attribution (11), acknowledgement (12), dispatch and receipt (13), and any special statutory formalities or exclusions. A receipt message is not necessarily contractual acceptance.
+| Legal question | Provision or test |
+| --- | --- |
+| Is an electronic record or signature recognised? | IT Act Sections 4 and 5, subject to their conditions and any required formalities or exclusions. |
+| Who sent the record? | Section 11: attribution. |
+| Was it received? | Section 12: acknowledgement. A receipt message is not necessarily acceptance. |
+| When and where was it sent or received? | Section 13: dispatch and receipt. |
+| Was a contract formed? | Check assent and the ordinary requirements of contract law. |
 
 #### 5. Case law
 
@@ -707,7 +680,9 @@ An electronic contract is an agreement formed through electronic communications 
 
 A clicks “I agree” and orders a book. The displayed terms say the seller accepts only when it dispatches the book. An instant email says “Order received.”
 
-A has agreed to the ordering terms, but the seller has not yet accepted the purchase offer. When the seller dispatches the book as stated, it accepts the offer. The first message confirms receipt; dispatch shows acceptance under these terms.
+| Instant receipt | Dispatch under the stated terms |
+| --- | --- |
+| A has agreed to the ordering terms, but the seller has only confirmed receipt, not accepted the purchase offer. | The seller accepts the purchase offer when it dispatches the book, as the terms specify. |
 
 ```text
    Acceptance stated to be at dispatch
@@ -722,7 +697,14 @@ A has agreed to the ordering terms, but the seller has not yet accepted the purc
 
 #### 4. Essentials and legal effect
 
-Examples include email agreements, click-wrap assent, shrink-wrap terms presented with software, and browse-wrap notices. Enforceability depends on reasonable notice, genuine assent and ordinary validity requirements, not on the label.
+| Form | Evidence to check |
+| --- | --- |
+| E-mail | Agreement on essential terms, not merely the exchange of drafts. |
+| Click-wrap | A deliberate click accepting properly presented terms. |
+| Shrink-wrap | Terms supplied with software and assent after adequate notice. |
+| Browse-wrap | Notice and conduct showing assent, not merely a hidden link. |
+
+Enforceability depends on reasonable notice, genuine assent and ordinary validity requirements, not on the label.
 
 #### 5. Case law
 

@@ -23,7 +23,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 For the paired NCBS Q8(a) use [Remedies for Breach of Contract](Contract-I-Chapter-10-Remedies.md) → 10.3 (remoteness).
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -38,7 +38,14 @@ For the paired NCBS Q8(a) use [Remedies for Breach of Contract](Contract-I-Chapt
 
 #### Exam guide · 6.2
 
-**Purpose and payment are different questions.** A fee for filing a lawful job application is not the same as a fee for bribing the officer. Use Section 23 to classify the purpose, then state why a court cannot enforce the bargain. A transaction arranged to evade a statute can fail even if not expressly named in it.
+**Purpose and payment are different questions.**
+
+| Basis | Lawful application | Bribery |
+| --- | --- | --- |
+| Payment | Fee for filing a lawful job application. | Fee for bribing the officer. |
+| Purpose under Section 23 | The filing service is lawful. | The object is unlawful. The court cannot enforce the bargain. |
+
+A transaction arranged to evade a statute can fail even if not expressly named in it.
 
 **Lesson · 23 December 2026**
 
@@ -158,7 +165,14 @@ The object of every valid agreement must be lawful. Section 23 prevents the enfo
 
 #### Exam guide · 6.3
 
-**Identify the restraint.** A offers B ₹1 lakh on condition that B, an adult, never marries. The restraint makes the agreement void under Section 26. Contrast a simple wedding gift, which does not restrict the choice to marry. The statutory reference to minors is not permission for child marriage.
+**Identify the restraint.**
+
+| Basis | Restraint of marriage | Wedding gift |
+| --- | --- | --- |
+| Promise | A offers B ₹1 lakh on condition that B, an adult, never marries. | A gives a simple wedding gift without restricting B’s choice to marry. |
+| Section 26 | The restraint makes the agreement void. | There is no restraint of marriage. |
+
+The statutory reference to minors is not permission for child marriage.
 
 **Lesson · 23 December 2026**
 
@@ -321,7 +335,15 @@ Section 26 protects the freedom of an adult to marry and declares agreements res
 
 #### Exam guide · 6.4
 
-**Fix the time and scope.** A restriction on competing work during an agreed term of employment may protect performance. A blanket ban on working after leaving is different. Under Section 27 check a genuine sale of goodwill, limits on the similar business, locality and duration of the buyer’s business. Do not treat reasonableness alone as a general exemption.
+**Fix the time and scope.**
+
+| Restriction | Section 27 analysis |
+| --- | --- |
+| During employment | A restriction on competing work during the agreed term may protect performance. |
+| After employment | A blanket ban on working after leaving is generally void to that extent. |
+| Sale of goodwill | Verify a genuine sale, a similar business, the specified local limits and whether the buyer or successor continues a like business there. |
+
+Do not treat reasonableness alone as a general exemption.
 
 **Lesson · 23 December 2026**
 
@@ -570,7 +592,16 @@ Mutual risk over the stake, without a genuine independent interest, is the centr
 
 #### Exam guide · 6.6
 
-**Separate the saving from non-wagers.** Section 30 saves specified contributions towards a horse-racing prize worth at least ₹500; it does not legalise betting. Genuine insurance and commercial trades intended for delivery lack a defining feature of a wager. Under the general rule distinguish the wager from collateral dealings; for a Maharashtra problem check [the local legislation](https://indiankanoon.org/doc/73242185/) before deciding a connected claim: it can also bar contracts knowingly made to assist a wager. For short notes see [6.5](#lesson-6-5).
+**Separate the saving from non-wagers.**
+
+| Situation | Legal treatment |
+| --- | --- |
+| Horse-racing prize | Section 30 saves specified contributions towards a horse-racing prize worth at least ₹500. It does not legalise betting. |
+| Genuine insurance | The insured has an interest in protecting the property apart from winning a stake. |
+| Commercial trade | The parties genuinely intend delivery rather than merely settling a bet. |
+| Collateral dealing | The general rule distinguishes the wager from a separate transaction. For Maharashtra, check [the local legislation](https://indiankanoon.org/doc/73242185/): contracts knowingly made to assist a wager may also be barred. |
+
+For short notes see [6.5](#lesson-6-5).
 
 **Lesson · 23 December 2026**
 
@@ -712,7 +743,7 @@ A wagering agreement is based upon mutual chances of gain and loss arising from 
 <details>
 <summary>Earlier preparation of the same topic · 21 December 2026</summary>
 
-<!-- original:6.6:2 -->
+<!-- study-copy:6.6:2 -->
 
 ## 1. Introduction
 
@@ -815,13 +846,11 @@ A mere label of skill is insufficient if the transaction is actually a wager.
 
 ### D. Genuine Commercial Transactions
 
-Commercial transactions involving the genuine purchase and sale of goods or shares are not wagering agreements merely because future prices are uncertain.
-
-**Example:** A agrees to purchase 100 bags of rice from B after three months at a fixed price, with both intending actual delivery.
-
-This is a genuine commercial transaction.
-
-However, if both parties merely intend to settle the difference in market prices without genuine delivery, the transaction may amount to a wager, subject to applicable securities and commodity laws.
+| Basis | Genuine trade | Possible wager |
+| --- | --- | --- |
+| Intention | Actual purchase and delivery of goods or shares, even if prices are uncertain. | Both parties intend only to settle the market-price difference, without genuine delivery. |
+| Example | A agrees to purchase 100 bags of rice from B after three months at a fixed price, with both intending actual delivery. | A and B intend only to settle the price difference on those bags. |
+| Effect | A genuine commercial transaction is not a wager merely because future prices are uncertain. | May amount to a wager, subject to applicable securities and commodity laws. |
 
 ### E. Contingent Contracts
 
@@ -930,7 +959,7 @@ Other case     : Carlill v. Carbolic
 
 For a **5-mark short note**, write the definition, one example, essentials in brief, legal effect and Gherulal Parakh case.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -963,7 +992,12 @@ For a **5-mark short note**, write the definition, one example, essentials in br
 
 #### Exam guide · 6.1
 
-**State why the agreement fails.** A vague promise to sell “some oil” may be void for uncertainty if its meaning cannot be made certain. A promise to steal a motorcycle fails for an unlawful object. Both are unenforceable; the first does not thereby become illegal. Name the particular statutory bar.
+**State why the agreement fails.**
+
+| Basis | Uncertainty | Unlawful object |
+| --- | --- | --- |
+| Example | A vague promise to sell “some oil” whose meaning cannot be made certain. | A promise to steal a motorcycle. |
+| Statutory bar | Section 29: the agreement is unenforceable, not thereby illegal. | Section 23: the unlawful object makes the agreement void. |
 
 **Lesson · 23 December 2026**
 
@@ -1119,7 +1153,7 @@ Void agreements are not enforceable by law. The Indian Contract Act declares cer
 <details>
 <summary>Earlier preparation of the same topic · 21 December 2026</summary>
 
-<!-- original:6.1:2 -->
+<!-- study-copy:6.1:2 -->
 
 ## 2. Meaning of Void Agreement
 
@@ -1312,61 +1346,23 @@ The agreement is void because performance is impossible.
 
 ⭐ **November 2023 — 10 Marks**
 
-### A. Valid Contract — Section 2(h)
-
-An agreement enforceable by law is a contract.
-
-- Legally enforceable.
-- Creates binding obligations.
-- Both parties can seek legal remedies for breach.
-
-**Example:** A agrees to sell his motorcycle to B for ₹1 lakh. Both are adults and voluntarily agree.
-
-### B. Void Agreement — Section 2(g)
-
-An agreement not enforceable by law.
-
-- Generally unenforceable from the beginning.
-- Neither party can compel contractual performance.
-- Does not create enforceable contractual obligations.
-
-**Example:** A wagering agreement.
-
-### C. Void Contract — Section 2(j)
-
-A contract that was originally enforceable but subsequently ceases to be enforceable.
-
-**Example:** A agrees to rent his marriage hall to B for a wedding. Before the wedding, the hall is destroyed in an accidental fire, making performance impossible without either party's fault.
-
-The contract becomes void.
-
-### D. Voidable Contract — Section 2(i)
-
-A contract enforceable at the option of one or more parties but not at the option of the other or others.
-
-- Remains enforceable until avoided by the entitled party.
-- The aggrieved party can choose to continue or cancel it.
-- Commonly arises through coercion, fraud, undue influence or misrepresentation.
-
-**Example:** A forces B to sell his motorcycle by threatening him.
-
-B can cancel the contract or choose to continue.
+| Category | Meaning | Enforcement and effect | Example |
+| --- | --- | --- | --- |
+| A. Valid contract · Section 2(h) | An agreement enforceable by law is a contract. | Legally enforceable. Creates binding obligations. Both parties can seek legal remedies for breach. | A agrees to sell his motorcycle to B for ₹1 lakh. Both are adults and voluntarily agree. |
+| B. Void agreement · Section 2(g) | An agreement not enforceable by law. | Generally unenforceable from the beginning. No enforceable contractual obligations arise; neither party can compel performance. | A wagering agreement. |
+| C. Contract becoming void · Section 2(j) | A contract that was originally enforceable but subsequently ceases to be enforceable. | The contract becomes void when it ceases to be enforceable. Future performance cannot be compelled. | A agrees to rent his marriage hall to B for a wedding. Before the wedding, the hall is destroyed in an accidental fire, making performance impossible without either party's fault. |
+| D. Voidable contract · Section 2(i) | A contract enforceable at the option of one or more parties but not at the option of the other or others. | Remains binding until avoided by the entitled party. Common grounds are coercion, fraud, undue influence and misrepresentation. | A forces B to sell his motorcycle by threatening him. B can cancel the contract or choose to continue. |
 
 ---
 
 ## 6. Difference Between Void and Illegal Agreement
 
-**Void Agreement**
-- Not enforceable by law.
-- Not necessarily prohibited by law.
-- Collateral transactions may remain valid.
-- Example: An uncertain agreement.
-
-**Illegal Agreement**
-- Prohibited by law or involving an unlawful purpose.
-- Not enforceable by law.
-- Connected transactions may also become unenforceable.
-- Example: Agreement to commit robbery.
+| Basis | Void agreement | Illegal agreement |
+| --- | --- | --- |
+| Enforcement | Not enforceable by law. | Not enforceable by law. |
+| Prohibition | Not necessarily prohibited by law. | Prohibited by law or involving an unlawful purpose. |
+| Connected dealings | Collateral transactions may remain valid. | Connected transactions may also become unenforceable. |
+| Example | Example: An uncertain agreement. | Example: Agreement to commit robbery. |
 
 **Important examination statement:**
 
@@ -1424,7 +1420,7 @@ Therefore, the collateral partnership agreement was not automatically illegal.
 - **29 — Uncertainty**
 - **30 — Betting**
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 

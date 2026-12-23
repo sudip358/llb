@@ -23,7 +23,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 The December 20 lessons supply the definition, exceptions and later addition on bailment and charity. The December 23 lessons supply privity and unlawful consideration. May Q2 uses all three parts of the question.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -41,7 +41,14 @@ The December 20 lessons supply the definition, exceptions and later addition on 
 
 #### Exam guide · 3.1
 
-**Find the request.** B repairs A’s chair at A’s request. If A promises payment later, the earlier requested act can count under Section 2(d). If B acted voluntarily instead, do not assume Section 2(d) applies: test a later promise to compensate under Section 25(2). For the May short note use [3.2](#lesson-3-2).
+**Find the request.**
+
+| Basis | Earlier act requested by A | Earlier act done voluntarily |
+| --- | --- | --- |
+| Chair repair | B repairs A’s chair at A’s request. | B acts voluntarily, without an earlier request. |
+| A later promises payment | The requested act can count under Section 2(d). | Do not assume Section 2(d) applies. Test the later promise under Section 25(2). |
+
+For the May short note use [3.2](#lesson-3-2).
 
 **Lesson · 20 December 2026**
 
@@ -96,9 +103,9 @@ Under Indian law, consideration can come from the promisee or even a third perso
 
 Consideration can be of three types:
 
-- **Past consideration:** Something already done at the promisor's request.
-- **Present consideration:** Something done immediately in exchange for the promise.
-- **Future consideration:** Something promised to be done later.
+| Past consideration | Present consideration | Future consideration |
+| --- | --- | --- |
+| Something already done at the promisor's request. | Something done immediately in exchange for the promise. | Something promised to be done later. |
 
 ### D. Abstinence
 
@@ -241,7 +248,9 @@ Check for natural love and affection between near relations in a written and reg
 
 #### 5. Case law
 
-**Abdul Aziz v. Masum Ali.** A bare subscription without the required consideration could not be enforced. Contrast liability incurred on the faith of a requested subscription in *Kedarnath*.
+| *Abdul Aziz v. Masum Ali* | *Kedarnath* |
+| --- | --- |
+| A bare subscription without the required consideration could not be enforced. | Liability incurred on the faith of the requested subscription could supply consideration. |
 
 #### 6. Conclusion
 
@@ -266,9 +275,19 @@ Ask whether value is absent, whether an exception applies, and whether the trans
 
 #### Exam guide · 3.3
 
-**Give one example for each statutory exception.** (1) A written, registered promise between near relations because of genuine natural love and affection. (2) A promise to compensate a person who voluntarily returned the promisor’s lost purse. (3) A signed written promise by the debtor or authorised agent to pay a time-barred debt in whole or part. Registration is not required under the third clause.
+**Give one example for each statutory exception.**
 
-**Keep separate:** a completed gift is protected by Explanation 1. Agency needs no consideration under Section 185. Gratuitous bailment means custody without reward, not a fourth Section 25 clause. For charity contrast liability incurred on the faith of the requested subscription (*Kedarnath*) with a bare pledge (*Abdul Aziz*).
+| Provision | Example or basis | What to check |
+| --- | --- | --- |
+| Section 25(1) | Near relations make a promise because of genuine natural love and affection. | Written and registered. |
+| Section 25(2) | The promisor promises to compensate someone who voluntarily returned the promisor’s lost purse. | A later promise to compensate for a qualifying voluntary service. |
+| Section 25(3) | A promise to pay all or part of a time-barred debt. | Written and signed by the debtor or authorised agent. Registration is not required by this clause. |
+
+**Keep separate:** A completed gift is protected by Explanation 1. Agency needs no consideration under Section 185. Gratuitous bailment means custody without reward, not a fourth Section 25 clause.
+
+| Charitable subscription | Bare pledge |
+| --- | --- |
+| *Kedarnath*: liability incurred on the faith of the requested subscription may supply consideration. | *Abdul Aziz*: a bare pledge without consideration or an applicable exception is not enforceable. |
 
 **Lesson · 20 December 2026**
 
@@ -374,13 +393,13 @@ Remember **L – V – D – G – A**
 
 ## 5. Important Differences for Examination
 
-```text
-Love and affection — Written + Registered
-Voluntary service  — Subsequent promise
-Time-barred debt   — Written + Signed
-Completed gift     — Already made
-Agency             — No consideration required
-```
+| Situation | Legal basis | Key requirement |
+| --- | --- | --- |
+| Love and affection | Section 25(1) | Near relations, genuine love and affection, writing and registration. |
+| Voluntary service | Section 25(2) | A subsequent promise to compensate for a qualifying act. |
+| Time-barred debt | Section 25(3) | Written and signed promise to pay, wholly or in part. |
+| Completed gift | Section 25, Explanation 1 | A gift already made is preserved. |
+| Agency | Section 185 | No consideration is required to create an agency. |
 
 ## 6. Conclusion
 
@@ -410,8 +429,9 @@ Consideration is an essential element of a valid contract. However, the Indian C
 
 Bailment means the delivery of goods by one person to another for a specific purpose, upon an agreement that the goods shall be returned or otherwise disposed of according to the owner's directions after the purpose is completed.
 
-- **Bailor:** Person delivering the goods.
-- **Bailee:** Person receiving the goods.
+| Bailor | Bailee |
+| --- | --- |
+| Person delivering the goods. | Person receiving the goods. |
 
 When bailment takes place without any remuneration, it is called **Gratuitous Bailment**.
 
@@ -427,20 +447,11 @@ A mere promise to donate money to charity is generally not enforceable. However,
 
 ### Important case laws
 
-**Kedarnath Bhattacharji v. Gorie Mahomed (1886)**
-
-- The defendant promised to contribute towards constructing a town hall.
-- Relying on the subscriptions, the organisers incurred contractual liability.
-- The defendant subsequently refused to pay.
-
-**Judgment:** The promise was enforceable because liability had been incurred on the faith of the promise.
-
-**Abdul Aziz v. Masum Ali (1914)**
-
-- The defendant promised to donate ₹500 towards repairing a mosque.
-- No liability was incurred on the faith of his promise.
-
-**Judgment:** The promise was not enforceable because there was no consideration.
+| Basis | Kedarnath Bhattacharji v. Gorie Mahomed (1886) | Abdul Aziz v. Masum Ali (1914) |
+| --- | --- | --- |
+| Promise | The defendant promised to contribute towards constructing a town hall. | The defendant promised to donate ₹500 towards repairing a mosque. |
+| Reliance | Relying on the subscriptions, the organisers incurred contractual liability. The defendant subsequently refused to pay. | No liability was incurred on the faith of his promise. |
+| Judgment | The promise was enforceable because liability had been incurred on the faith of the promise. | The promise was not enforceable because there was no consideration. |
 
 **Remember:** Mere promise of charity ❌ | Liability incurred on its faith ✅
 
@@ -555,7 +566,14 @@ Identify who contracted and the source of the claimant’s right, not just who s
 
 #### Exam guide · 3.5
 
-**Draw the parties before the exceptions.** A contracts with B to repair A’s chair. C pays at B’s request. Payment from C is compatible with Section 2(d), but it does not, by itself, let C sue on A’s contract. For the essay distinguish a trust or settlement right from enforcement by an assignee or principal and illustrate each. For the short note use [3.4](#lesson-3-4).
+**Draw the parties before the exceptions.**
+
+| Role | Position under the contract |
+| --- | --- |
+| A and B | A contracts with B to repair A’s chair. A is a contracting party. |
+| C | C pays at B’s request. Section 2(d) permits this, but payment alone does not let C sue on A’s contract. |
+
+For the essay distinguish a trust or settlement right from enforcement by an assignee or principal and illustrate each. For the short note use [3.4](#lesson-3-4).
 
 **Lesson · 23 December 2026**
 
@@ -722,10 +740,10 @@ However, personal rights and rights whose assignment is prohibited by law or agr
 
 According to **Section 2(d)** of the Indian Contract Act, consideration may move from the promisee **or any other person**, provided it is given at the desire of the promisor.
 
-Therefore:
-
-- **Stranger to contract:** Generally cannot sue.
-- **Stranger to consideration:** Can sue if he is a party to the contract.
+| Basis | Stranger to the contract | Stranger to the consideration |
+| --- | --- | --- |
+| Position | Not a contracting party. | A contracting party who did not personally supply the consideration. |
+| Can this person sue? | Generally no, unless a recognised exception or independent right applies. | Yes, as a party to the contract. Section 2(d) permits the return to come from another person. |
 
 ### Illustration
 
@@ -735,9 +753,11 @@ At A's request, B's father pays ₹40,000 on behalf of B.
 
 Here:
 
-- A and B are parties to the contract.
-- B's father provides the consideration.
-- B can enforce the contract even though his father made the payment.
+| Role | B, the buyer | B’s father |
+| --- | --- | --- |
+| Contract | B contracts with A. | He pays at A’s request but is not a party merely because he pays. |
+| Consideration | B did not personally provide it. | He provided ₹40,000 on B’s behalf. |
+| Enforcement | B can enforce the contract. | Payment alone does not give him B’s contractual rights. |
 
 This shows that under Indian law, consideration need not necessarily move from the promisee himself.
 
@@ -825,7 +845,15 @@ Spend more time explaining the exceptions because the question specifically asks
 
 #### Exam guide · 3.6
 
-**Run two separate checks.** Money paid for a lawful delivery is consideration. If the payment is for forging documents, the object is unlawful. Under Section 23 explain prohibition, defeat of law, fraud, injury, immorality and public policy. Under Section 24 identify any inseparable unlawful part. Do not answer a lawfulness question with a list of Section 25 exceptions. For the complete May Q2 structure see [3.7](#lesson-3-7).
+**Run two separate checks: consideration and object.**
+
+| Check | Example | What to explain |
+| --- | --- | --- |
+| Consideration · Section 2(d) | Money paid for lawful delivery. | What each side gives in return. |
+| Object · Section 23 | Paying for forged documents. | Unlawfulness through prohibition, defeat of law, fraud, injury, immorality or public policy. |
+| Inseparability · Section 24 | A single inseparable bargain with an unlawful part. | Identify the unlawful part and its consequence for the whole bargain. |
+
+Do not answer a lawfulness question with a list of Section 25 exceptions. For the complete May Q2 structure see [3.7](#lesson-3-7).
 
 **Lesson · 23 December 2026**
 
@@ -843,13 +871,10 @@ Under Section 23 of the Indian Contract Act, 1872, an agreement having an unlawf
 
 ### 2. Definition
 
-**A. Consideration — Section 2(d)**
-
-In simple terms, consideration means an act, abstinence or promise made by the promisee or any other person at the desire of the promisor in return for a promise.
-
-**B. Object**
-
-Object means the purpose for which an agreement is entered into.
+| Consideration · Section 2(d) | Object · Section 23 |
+| --- | --- |
+| In simple terms, consideration means an act, abstinence or promise made by the promisee or any other person at the desire of the promisor in return for a promise. | Object means the purpose for which an agreement is entered into. |
+| Ask: what is exchanged? | Ask: what is the purpose? |
 
 **C. Unlawful Consideration — Section 23**
 

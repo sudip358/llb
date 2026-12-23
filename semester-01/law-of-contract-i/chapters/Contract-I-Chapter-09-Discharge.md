@@ -24,7 +24,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contingent-Contracts.md). For the second half of Winter 2025 NEP Q5, see 9.4.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -38,7 +38,16 @@ May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contin
 
 #### Exam guide · 9.1
 
-**Use one trigger and one effect for each mode.** Performance completes the duty. Agreement changes or ends it. Frustration can make further performance void. Operation of law can end a personal duty. Breach may allow termination and a damages claim. Limitation normally bars the remedy by suit rather than erasing every underlying debt.
+**Use one trigger and one effect for each mode.**
+
+| Mode | Trigger | Effect |
+| --- | --- | --- |
+| Performance | Parties fulfil their promises. | The duties are completed. |
+| Agreement | The parties agree to change or end the bargain. | The new arrangement governs. |
+| Frustration | Supervening impossibility or illegality qualifies under Section 56. | The contract becomes void. |
+| Operation of law | For example, death where personal skill is required. | A personal duty can end. |
+| Breach | A party unjustifiably refuses or fails to perform. | May allow termination and a damages claim. |
+| Limitation | The period for suing expires. | Normally bars the remedy by suit without erasing every underlying debt. |
 
 **Lesson · 23 December 2026**
 
@@ -94,8 +103,9 @@ When both parties fulfil their contractual obligations, the contract is discharg
 
 Performance may be:
 
-- **Actual Performance:** The parties actually fulfil their promises.
-- **Attempted Performance or Tender:** The promisor makes a valid offer to perform, but the promisee refuses to accept it.
+| Actual performance | Attempted performance or tender |
+| --- | --- |
+| The parties actually fulfil their promises. | The promisor makes a valid offer to perform, but the promisee refuses to accept it. |
 
 Under Section 38, refusal of a valid tender protects the promisor against responsibility for non-performance. A refused tender of money does not itself extinguish the debt.
 
@@ -105,19 +115,15 @@ Under Section 38, refusal of a valid tender protects the promisor against respon
 
 The parties may discharge or modify contractual obligations by agreement.
 
-**① Novation:** Substitution of an existing contract by a new contract.
-
-**② Rescission:** Cancellation of the contract by agreement.
-
-**③ Alteration:** Modification of contractual terms by mutual consent.
-
-**④ Remission:** Acceptance of a lesser performance than originally agreed.
-
-**⑤ Waiver:** Voluntary abandonment of a contractual right.
-
-**⑥ Acceptance of alternative satisfaction:** Acceptance of something else in satisfaction of the original promise.
-
-Section 63 also permits the promisee to extend the time for performance, though an extension alone does not discharge the entire obligation.
+| Mode | Section | Effect |
+| --- | --- | --- |
+| Novation | 62 | Substitution of an existing contract by a new contract. |
+| Rescission | 62 | Cancellation of the contract by agreement. |
+| Alteration | 62 | Modification of contractual terms by mutual consent. |
+| Remission | 63 | Acceptance of a lesser performance than originally agreed. |
+| Waiver | 63 | Voluntary abandonment of a contractual right. |
+| Acceptance of alternative satisfaction | 63 | Acceptance of something else in satisfaction of the original promise. |
+| Extension of time | 63 | A later due date alone does not discharge the entire obligation. |
 
 **Example:** A owes B ₹10,000. B accepts ₹8,000 in full satisfaction of the debt. The debt is discharged.
 
@@ -165,8 +171,9 @@ A breach occurs when a party fails or refuses to perform contractual obligations
 
 It may be of two types:
 
-- **Actual Breach:** Breach occurring on the due date or during performance.
-- **Anticipatory Breach:** Refusal to perform before the due date.
+| Actual breach | Anticipatory breach |
+| --- | --- |
+| Breach occurring on the due date or during performance. | Refusal to perform before the due date. |
 
 Where a party refuses to perform the promise in its entirety, the other party may terminate the contract under Section 39 unless the other party has accepted its continuation.
 
@@ -241,7 +248,13 @@ A contract may be discharged through performance, agreement, impossibility, laps
 | Allows a further month | Extension: ₹10,000 is still due on the new date. |
 | Agrees to take a laptop instead and accepts it in full satisfaction | Accord and satisfaction: the accepted substitute settles the debt. |
 
-**A change of debtor.** If everyone agrees to replace A with C and releases A, that is novation. Merely asking C to pay is not substitution. In *Lata Construction* the stipulated full payment had not occurred; the earlier rights survived.
+**A change of debtor.**
+
+| Novation | Request to pay |
+| --- | --- |
+| All parties agree that C replaces A, and A is released. | Merely asking C to pay is not substitution. A is not thereby released. |
+
+In *Lata Construction* the stipulated full payment had not occurred; the earlier rights survived.
 
 **Lesson · 22 December 2026**
 
@@ -524,15 +537,11 @@ For a valid novation under Section 62, there must be complete substitution of th
 
 ## 6. Difference Between Section 62 and Section 63
 
-**Section 62**
-- Requires mutual agreement between the parties.
-- Deals with novation, rescission and alteration.
-- Changes or terminates the original contractual obligations.
-
-**Section 63**
-- Gives the promisee the power to dispense with or remit performance.
-- Deals with remission, waiver, extension of time and acceptance of alternative satisfaction.
-- Fresh consideration is not necessary for remission.
+| Basis | Section 62 | Section 63 |
+| --- | --- | --- |
+| Who acts? | Requires mutual agreement between the parties. | Gives the promisee the power to dispense with or remit performance. |
+| Modes | Deals with novation, rescission and alteration. | Deals with remission, waiver, extension of time and acceptance of alternative satisfaction. |
+| Effect | Changes or terminates the original contractual obligations. | The promisee may accept less, wait longer or accept a substitute. Fresh consideration is not necessary for remission. |
 
 ---
 
@@ -623,7 +632,15 @@ You don't need to write the entire detailed explanation above for five marks.
 
 #### Exam guide · 9.3
 
-**Put the breach on a calendar.** Delivery is due on 10 January. An unequivocal refusal on 5 January is anticipatory. An unjustified failure when performance is due on 10 January is actual. A warning that delivery “might be difficult” does not by itself establish total refusal. For the comparison distinguish timing, conduct and the innocent party’s options.
+**Put the breach on a calendar.** Delivery is due on 10 January.
+
+| What happens? | Classification |
+| --- | --- |
+| 5 January: the seller unequivocally refuses to deliver. | Anticipatory breach: performance is not yet due. |
+| 10 January: the seller fails to deliver without justification. | Actual breach: performance is due. |
+| The seller warns that delivery “might be difficult”. | This alone does not establish total refusal. |
+
+For the comparison distinguish timing, conduct and the innocent party’s options.
 
 **Lesson · 22 December 2026**
 
@@ -734,19 +751,10 @@ Since A has refused to perform the contract before the due date, it amounts to a
 
 ### Types of Anticipatory Breach
 
-**i. Express Anticipatory Breach**
-
-When a party expressly communicates through words or writing that they will not perform the contract.
-
-**Example:** A sends a message to B stating that he will not deliver the goods on the agreed date.
-
-**ii. Implied Anticipatory Breach**
-
-When a party, through their conduct, makes the performance of the contract impossible.
-
-**Example:** A agrees to sell his specific motorcycle to B on 30 January but sells and delivers the same motorcycle to C on 15 January.
-
-A's conduct indicates that he has disabled himself from performing the original contract.
+| Basis | Express anticipatory breach | Implied anticipatory breach |
+| --- | --- | --- |
+| How shown | When a party expressly communicates through words or writing that they will not perform the contract. | When a party, through their conduct, makes the performance of the contract impossible. |
+| Example | A sends a message to B stating that he will not deliver the goods on the agreed date. | A agrees to sell his specific motorcycle to B on 30 January but sells and delivers the same motorcycle to C on 15 January. A's conduct indicates that he has disabled himself from performing the original contract. |
 
 ---
 
@@ -756,65 +764,24 @@ A's conduct indicates that he has disabled himself from performing the original 
 
 In case of anticipatory breach, the aggrieved party has two options.
 
-### A. Accept the Breach Immediately
-
-The aggrieved party may:
-
-- Accept the repudiation.
-- Terminate the contract.
-- Immediately institute a suit for damages.
-
-The aggrieved party need not wait until the actual date of performance.
-
-### B. Keep the Contract Alive
-
-The aggrieved party may refuse to accept the repudiation and wait until the date fixed for performance.
-
-However, in such circumstances:
-
-- The contract remains binding on both parties.
-- The aggrieved party must remain ready to perform their own obligations.
-- If the contract becomes frustrated by a subsequent event before the due date, the right to claim damages for the earlier repudiation may be lost.
+| Basis | Accept the repudiation | Keep the contract alive |
+| --- | --- | --- |
+| Choice | Accept the breach immediately and terminate the contract. | The aggrieved party may refuse to accept the repudiation and wait until the date fixed for performance. |
+| Result | The aggrieved party may sue for damages immediately without waiting for the due date. | The contract remains binding on both parties. The aggrieved party must remain ready to perform their own obligations. |
+| Later events | The right to claim for the accepted breach has already arisen. | If the contract becomes frustrated by a subsequent event before the due date, the right to claim damages for the earlier repudiation may be lost. |
 
 ---
 
 ## 6. Difference Between Actual Breach and Anticipatory Breach
 
-### 1. Meaning
-
-**Actual Breach:** Failure to perform a contractual obligation when performance is due.
-
-**Anticipatory Breach:** Refusal or disabling conduct before the date of performance.
-
-### 2. Time of Breach
-
-**Actual Breach:** Occurs on the due date or during performance.
-
-**Anticipatory Breach:** Occurs before performance becomes due.
-
-### 3. Nature of Breach
-
-**Actual Breach:** There is an actual failure to perform an obligation.
-
-**Anticipatory Breach:** There is a clear advance refusal or conduct making future performance impossible.
-
-### 4. Right to Sue
-
-**Actual Breach:** The aggrieved party can sue when the breach occurs.
-
-**Anticipatory Breach:** The aggrieved party can accept the repudiation and sue immediately or keep the contract alive until the due date.
-
-### 5. Options Available
-
-**Actual Breach:** The aggrieved party can seek remedies for the existing failure.
-
-**Anticipatory Breach:** The aggrieved party has the additional choice of accepting the advance repudiation or awaiting performance.
-
-### 6. Example
-
-**Actual Breach:** A promises to deliver goods on 10 January but fails to deliver them on 10 January.
-
-**Anticipatory Breach:** A promises to deliver goods on 10 January but informs B on 5 January that he will not deliver them.
+| Basis | Actual breach | Anticipatory breach |
+| --- | --- | --- |
+| Meaning | Failure to perform a contractual obligation when performance is due. | Refusal or disabling conduct before the date of performance. |
+| Time of Breach | Occurs on the due date or during performance. | Occurs before performance becomes due. |
+| Nature of Breach | There is an actual failure to perform an obligation. | There is a clear advance refusal or conduct making future performance impossible. |
+| Right to Sue | The aggrieved party can sue when the breach occurs. | The aggrieved party can accept the repudiation and sue immediately or keep the contract alive until the due date. |
+| Options Available | The aggrieved party can seek remedies for the existing failure. | The aggrieved party has the additional choice of accepting the advance repudiation or awaiting performance. |
+| Example | A promises to deliver goods on 10 January but fails to deliver them on 10 January. | A promises to deliver goods on 10 January but informs B on 5 January that he will not deliver them. |
 
 ---
 
@@ -1017,7 +984,12 @@ Anticipatory breach      Actual breach
 
 #### 4. Essentials and legal effect
 
-Actual breach may also occur during performance. On total repudiation, B may end the contract unless B has accepted its continuance. If B keeps it alive, B must remain ready to perform. Section 73 permits compensation for qualifying loss, not remote loss.
+| Question | Actual breach | Anticipatory breach |
+| --- | --- | --- |
+| When? | At the due time or during performance. | A clear, total refusal before performance is due. |
+| B’s choice | Seek a remedy for the failure already committed. | B may end the contract unless B has accepted its continuance. To keep it alive, B must remain ready to perform. |
+
+Section 73 permits compensation for qualifying loss, not remote loss.
 
 #### 5. Case law
 
@@ -1047,7 +1019,14 @@ The timing of default determines the kind of breach. The injured party’s elect
 
 #### Exam guide · 9.4
 
-**Do not skip the election.** For a clear repudiation of the entire promise, B may end the contract and seek damages immediately or keep it alive and stay ready to perform. If B keeps it alive, a later frustrating event may intervene. Explain remedies separately. Do not demand specific performance of a bargain B has elected to terminate.
+**Do not skip the election.**
+
+| Basis | End the contract | Keep it alive |
+| --- | --- | --- |
+| B’s choice | Accept the clear repudiation of the entire promise and seek damages immediately. | Affirm the bargain and remain ready to perform. |
+| Limit | B cannot insist on specific performance of a bargain B has elected to terminate. | A later frustrating event may intervene. |
+
+Explain remedies separately.
 
 **Lesson · 22 December 2026**
 
@@ -1193,7 +1172,13 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 
 #### Exam guide · 9.5
 
-**Identify the duty that ends.** A portrait artist’s death prevents the promised personal performance, but an ordinary debt may remain enforceable against the estate. For merger test whether the complete interests coincide in the same person in the same right. Becoming a mortgagee is not automatically merger of a lease. Financial trouble alone is not a discharge order.
+**Identify the duty that ends.**
+
+| Event | What ends and what survives? |
+| --- | --- |
+| Death | A portrait artist’s death prevents personal performance. An ordinary debt may still be enforceable against the estate. |
+| Merger | Check whether complete interests coincide in the same person in the same right. Becoming a mortgagee does not automatically merge a lease. |
+| Insolvency | Financial trouble alone is not a discharge order. |
 
 **Lesson · 22 December 2026**
 
@@ -1368,36 +1353,12 @@ For merger to occur, the necessary legal conditions must be satisfied. Merely ac
 
 ## 6. Difference Between Discharge by Agreement and Discharge by Operation of Law
 
-### A. Meaning
-
-**Discharge by Agreement:** Contractual obligations are terminated or modified through mutual agreement.
-
-**Discharge by Operation of Law:** Contractual obligations are terminated because of the application of legal principles or statutory provisions.
-
-### B. Consent
-
-**Discharge by Agreement:** Mutual consent is required for novation, rescission and alteration under Section 62.
-
-**Discharge by Operation of Law:** Fresh mutual consent is not necessary.
-
-### C. Nature
-
-**Discharge by Agreement:** Voluntary in nature.
-
-**Discharge by Operation of Law:** Results from the legal consequences of particular circumstances.
-
-### D. Examples
-
-**Discharge by Agreement:**
-- Novation.
-- Rescission.
-- Alteration.
-
-**Discharge by Operation of Law:**
-- Death.
-- Insolvency.
-- Merger.
-- Unauthorised material alteration.
+| Basis | Discharge by agreement | Discharge by operation of law |
+| --- | --- | --- |
+| Meaning | Contractual obligations are terminated or modified through mutual agreement. | Contractual obligations are terminated because of the application of legal principles or statutory provisions. |
+| Consent | Mutual consent is required for novation, rescission and alteration under Section 62. | Fresh mutual consent is not necessary. |
+| Nature | Voluntary in nature. | Results from the legal consequences of particular circumstances. |
+| Examples | Novation, mutual rescission and alteration. | Death in a personal contract, insolvency discharge, merger and unauthorised material alteration where the legal conditions are met. |
 
 ---
 
@@ -1436,8 +1397,10 @@ Sambangi Applaswamy Naidu case
 
 Don't confuse the two types of alteration:
 
-- **Alteration with mutual consent:** Discharge by agreement under Section 62.
-- **Material alteration without consent:** Discharge by operation of law.
+| Basis | Alteration by consent | Unauthorised material alteration |
+| --- | --- | --- |
+| Consent | Both parties agree to the change. | The affected party did not consent to the material change. |
+| Effect | Discharge by agreement under Section 62. The altered bargain governs. | May discharge the affected party by operation of law if the applicable conditions are met. |
 
 ## What to Write for 10 Marks
 
@@ -1559,7 +1522,13 @@ Frustration operates by law from the time performance becomes impossible or unla
 
 #### Exam guide · 9.6
 
-**Use the corrected scope.** First read any clause allocating the risk. If it governs the event, apply its terms; otherwise test Section 56, paragraph two. Show an unforeseen, non-self-induced event which destroys the basis of performance or makes it unlawful. Contrast permanent destruction of the only hall with temporary delay. End with the Section 65 consequence.
+**Use the corrected scope.**
+
+| Question | Agreed risk clause | Frustration · Section 56, paragraph 2 |
+| --- | --- | --- |
+| Starting point | Read the clause first. If it governs the event, apply its terms. | If no term governs the risk, test whether an unforeseen, non-self-induced event destroys the basis of performance or makes it unlawful. |
+| Example | A clause may grant more time for a temporary delay. | Faultless permanent destruction of the only agreed hall may qualify. Temporary delay alone may not. |
+| Consequence | Apply the agreed relief. | The contract becomes void; consider restoration under Section 65. |
 
 **Exam correction from the follow-up · 22 December 2026**
 
@@ -1669,25 +1638,11 @@ Where the contract itself provides for the event and its consequences through an
 
 ## 5. Types of Impossibility Under Section 56
 
-### A. Initial Impossibility
-
-When an act is impossible from the very beginning, the agreement is void ab initio.
-
-**Example:** A agrees to pay B ₹1 lakh if B discovers hidden treasure through magic.
-
-Such an agreement is void from the beginning.
-
-Strictly speaking, this is initial impossibility, not subsequent frustration.
-
-### B. Subsequent or Supervening Impossibility
-
-When a contract is valid at the time of formation but its performance subsequently becomes impossible or unlawful, the contract becomes void when the impossibility arises.
-
-**Example:** A agrees to deliver a particular horse to B. Before delivery, the horse dies due to natural causes without any fault of A.
-
-The contract becomes void.
-
-This is the actual application of the Doctrine of Frustration.
+| Basis | Initial impossibility | Subsequent or supervening impossibility |
+| --- | --- | --- |
+| Timing | When an act is impossible from the very beginning, the agreement is void ab initio. | When a contract is valid at the time of formation but its performance subsequently becomes impossible or unlawful, the contract becomes void when the impossibility arises. |
+| Example | B promises to discover hidden treasure by magic for A, who promises B ₹1 lakh for the act. | A agrees to deliver a particular horse to B. Before delivery, the horse dies due to natural causes without any fault of A. |
+| Effect | Such an agreement is void from the beginning. Strictly speaking, this is initial impossibility, not subsequent frustration. | The contract becomes void. This is the actual application of the Doctrine of Frustration. |
 
 ### C. Compensation for Known Impossibility
 
@@ -1886,17 +1841,12 @@ Commercial hardship or increased expenditure does not, by itself, discharge a co
 
 ## 10. Difference Between Initial and Supervening Impossibility
 
-**Initial Impossibility**
-- Exists at the time of formation.
-- Agreement is void from the beginning.
-- Governed by the first paragraph of Section 56.
-- Example: Discovering treasure through magic.
-
-**Supervening Impossibility**
-- Arises after the formation of a valid contract.
-- Contract becomes void subsequently.
-- Governed by the second paragraph of Section 56.
-- Example: Destruction of a marriage hall before the wedding.
+| Basis | Initial impossibility | Supervening impossibility |
+| --- | --- | --- |
+| Timing | Exists at the time of formation. | Arises after the formation of a valid contract. |
+| Effect | Agreement is void from the beginning. | Contract becomes void subsequently. |
+| Provision | Governed by the first paragraph of Section 56. | Governed by the second paragraph of Section 56. |
+| Example | Example: Discovering treasure through magic. | Example: Destruction of a marriage hall before the wedding. |
 
 ## 11. Conclusion
 
@@ -1980,7 +1930,14 @@ You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell a
 
 #### Exam guide · 9.7
 
-**Keep the May option together.** Distinguish an event which conditions payment (31–36) from the act the promisor undertook to perform (56). A singer becoming incapable of performing on the only agreed evening is about the promised act. A policy paying on covered illness concerns a condition. Do not assign two sets of marks.
+**Keep the May option together.**
+
+| Basis | Contingent contract · Sections 31–36 | Impossibility · Section 56 |
+| --- | --- | --- |
+| Question | Did the separate event that conditions payment occur? | Can the promisor still perform the promised act? |
+| Illness | A policy pays if the insured suffers a covered illness. | A singer becomes incapable of performing on the only agreed evening. |
+
+Do not assign two sets of marks.
 
 **Lesson · 23 December 2026**
 
@@ -2021,21 +1978,11 @@ If the agreement instead expressly provided for cancellation and a refund if the
 
 ### 4. Types of Impossibility
 
-**① Initial Impossibility**
-
-When the act is impossible from the beginning, the agreement is void ab initio.
-
-**Example:** A promises to discover hidden treasure by magic.
-
-**② Subsequent or Supervening Impossibility**
-
-When a valid contract subsequently becomes impossible or unlawful to perform because of an event beyond the parties' control, the contract becomes void.
-
-Examples:
-
-- Destruction of the subject matter.
-- Death in contracts involving personal skill.
-- Subsequent change in law prohibiting performance.
+| Basis | Initial impossibility | Subsequent or supervening impossibility |
+| --- | --- | --- |
+| Timing | At the outset. | After formation of a valid contract. |
+| Effect | When the act is impossible from the beginning, the agreement is void ab initio. | When a valid contract subsequently becomes impossible or unlawful to perform because of an event beyond the parties' control, the contract becomes void. |
+| Examples | A promises to discover hidden treasure by magic. | Destruction of the subject matter. Death in contracts involving personal skill. Subsequent change in law prohibiting performance. |
 
 ### 5. Landmark Case Law
 
@@ -2082,7 +2029,13 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 
 #### Exam guide · 9.8
 
-**Several debts, not just one loan.** If neither party allocates the payment, Section 61 applies it oldest first, even to time-barred debts. Equal-standing debts of ₹10,000 and ₹20,000 share ₹15,000 in the ratio 1:2: ₹5,000 and ₹10,000. *ICDS* separates this from allocating principal and interest on a single debt.
+**Several debts, not just one loan.**
+
+| Debt structure | How to allocate the payment |
+| --- | --- |
+| Distinct debts of different dates | If neither party allocates, Section 61 applies payment oldest first, even to time-barred debts. |
+| Equal-standing debts | Debts of ₹10,000 and ₹20,000 share ₹15,000 in the ratio 1:2, giving ₹5,000 and ₹10,000. |
+| One debt | *ICDS* distinguishes allocating principal and interest on a single debt from the rules for distinct debts. |
 
 **Lesson · 22 December 2026**
 
@@ -2346,13 +2299,12 @@ In this case, a dispute arose regarding the adjustment of payment towards princi
 
 **Where these fit.** Sections 57 and 58 concern performance and legality. Section 66 concerns communicating rescission of a voidable contract. None is an additional method of discharge under Section 62.
 
-#### Section 57 · Two sets of reciprocal promises
+| Basis | Section 57 · Two sets of reciprocal promises | Section 58 · One promise with alternative branches |
+| --- | --- | --- |
+| Example | A and B agree to a lawful house sale at an agreed price and a separate extra payment if B uses the house for an unlawful gambling operation. | B promises to deliver to A **either** ordinary rice **or** smuggled goods. |
+| Result | The sale stands because the promises are distinct. The separate unlawful promise is void. | Only the lawful branch can be enforced. A may require the rice, not the smuggled goods. |
 
-A and B agree to a lawful sale of a house for an agreed price. They also agree to a separate extra payment if B uses the house for an unlawful gambling operation. The first set of promises remains enforceable; the second is void. The key is that the promises are distinct. Contrast Section 24 where the lawful and unlawful elements are inseparable.
-
-#### Section 58 · One promise with alternative branches
-
-B promises to deliver to A **either** ordinary rice **or** smuggled goods. Only the lawful branch can be enforced. A may require the rice, not the smuggled goods.
+**Contrast Section 24:** When the lawful and unlawful parts of a single consideration or object are inseparable, the whole agreement is void.
 
 ```text
     A lawful part and an unlawful part
@@ -2369,7 +2321,14 @@ B promises to deliver to A **either** ordinary rice **or** smuggled goods. Only 
 
 B agreed to buy because A coerced B. B may avoid the contract under Section 19. Quietly deciding to cancel does not communicate that decision. B tells A directly, “I am cancelling this agreement because of the threat.” Section 66 applies the rules for communicating or revoking a proposal to the rescission of a voidable contract. Apply Sections 3–5 to the method and timing, not just the date written on a notice.
 
-**Keep the roles separate:** Section 19 gives B the choice. Section 66 addresses notice. Section 64 concerns restoration of benefits on rescission. Section 62, in contrast, deals with the parties agreeing to replace, rescind or alter their contract.
+**Keep the roles separate:**
+
+| Section | Role in rescission |
+| --- | --- |
+| 19 | B has the choice to avoid the contract for coercion. |
+| 66 | Governs communication or revocation of the rescission. |
+| 64 | Addresses restoration of benefits on rescission. |
+| 62 | In contrast, the parties agree to replace, rescind or alter their contract. |
 
 **Memory:** 57 = two **sets**; 58 = two **options**; 66 = **notice**.
 

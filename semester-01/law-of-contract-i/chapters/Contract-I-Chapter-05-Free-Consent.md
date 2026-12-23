@@ -18,7 +18,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -34,7 +34,15 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 #### Exam guide · 5.1
 
-**Use two questions in order.** If A means the blue motorcycle and B means another one, and the ambiguity cannot be resolved, they did not agree to the same subject. If they both mean the same bike but a threat caused B to agree, there is consent, but it is not free. Contrast Sections 13 and 14 before listing the five causes.
+**Use two questions in order.**
+
+| Basis | Consent · Section 13 | Free consent · Section 14 |
+| --- | --- | --- |
+| Question | Did they agree on the same thing in the same sense? | What caused them to agree? |
+| Motorcycle | A means the blue motorcycle and B another one. The ambiguity cannot be resolved. | Both identify the same bike, but a threat causes B to agree. |
+| Result | No consent to the same subject. | Consent exists but is not free. |
+
+Explain the difference before listing the five causes.
 
 **Lesson · 21 December 2026**
 
@@ -134,8 +142,11 @@ Misrepresentation includes making an incorrect statement without intending to de
 **Example:** A buys a used motorcycle and, relying only on the previous owner’s word, tells B as a fact that it has never been in an accident. A honestly believes this, but has no adequate basis for the claim. B relies on it and buys the motorcycle. The statement proves false. This can amount to misrepresentation, subject to the rules in Section 19.
 
 **Important difference:**
-- Fraud — The person knows the statement is false and intends to deceive.
-- Misrepresentation — The person honestly believes the incorrect statement.
+
+| Basis | Fraud | Innocent misrepresentation |
+| --- | --- | --- |
+| Belief | The speaker knows the statement is false. | The speaker honestly believes the incorrect statement. |
+| Intention | The speaker intends to deceive. | There is no intention to deceive. |
 
 ### E. Mistake — Sections 20–22
 
@@ -147,11 +158,9 @@ Both parties are mistaken about a fact essential to the agreement.
 
 **Example:** A agrees to sell B a particular horse. Unknown to either, the horse died before the sale was agreed. The mistake concerns whether the horse exists, not how much it is worth. The agreement is void under Section 20.
 
-**ii. Mistake of Law — Section 21**
-
-A mistake regarding Indian law generally does not make a contract voidable.
-
-A mistake regarding foreign law is treated like a mistake of fact.
+| Indian law · Section 21 | Foreign law · Section 21 |
+| --- | --- |
+| A mistake regarding Indian law generally does not make a contract voidable. | A mistake regarding foreign law is treated like a mistake of fact. |
 
 **iii. Unilateral Mistake — Section 22**
 
@@ -244,7 +253,14 @@ Free consent ensures that parties enter into contractual obligations voluntarily
 
 #### Exam guide · 5.1b
 
-**Answer the affirmative wording.** Define consent under Section 13. Then explain when it is free by taking each cause in Section 14 in turn. End with the legal effect: coercion can give a right to avoid, whereas a shared mistake on an essential fact can make the agreement void. Do not say every defect produces the same remedy.
+**Answer the affirmative wording.** Define consent under Section 13. Then explain when it is free by taking each cause in Section 14 in turn.
+
+| Cause | Legal effect |
+| --- | --- |
+| Coercion · Sections 15 and 19 | The affected party may avoid the contract. |
+| Shared mistake about an essential fact · Section 20 | The agreement is void. |
+
+Do not say every defect produces the same remedy.
 
 **Lesson · 21 December 2026**
 
@@ -284,25 +300,20 @@ In the examination, expand each of these five points with the definitions and ex
 
 ### 4. Difference Between Consent and Free Consent
 
-**Consent:**
-- Defined under Section 13.
-- Refers to mutual understanding.
-- Both parties agree upon the same thing in the same sense.
-- Without consent, no agreement is formed.
-
-**Free Consent:**
-- Defined under Section 14.
-- Refers to the voluntary nature of the agreement.
-- Consent must not be caused by any of the five specified factors.
-- Absence of free consent may make the agreement void or voidable.
+| Basis | Consent | Free consent |
+| --- | --- | --- |
+| Section | Defined under Section 13. | Defined under Section 14. |
+| Focus | Refers to mutual understanding. | Refers to the voluntary nature of the agreement. |
+| Requirement | Both parties agree upon the same thing in the same sense. | Consent must not be caused by any of the five specified factors. |
+| If absent | Without consent, no agreement is formed. | Absence of free consent may make the agreement void or voidable. |
 
 ### 5. Example
 
 B threatens to harm A’s family unless A sells a house for ₹10 lakh. A signs out of fear.
 
-**Consent exists:** A and B mean the same house and the same price.
-
-**Free consent is absent:** The threat caused A to agree. A, as the affected party, may avoid the sale.
+| Consent exists | Free consent is absent |
+| --- | --- |
+| A and B mean the same house and the same price. | The threat caused A to agree. A, as the affected party, may avoid the sale. |
 
 ```text
       Same house and price → consent
@@ -349,7 +360,12 @@ Every valid contract requires free consent. Mere agreement between the parties i
 
 #### Exam guide · 5.1c
 
-**Lead with the case, not a catalogue.** Identify the two ships called *Peerless* in *Raffles*. The unresolved identity of the ship mattered because the parties attached different meanings to an essential term. Contrast *Ranganayakamma*: improper pressure, not uncertainty over the subject matter, was the problem.
+**Lead with the case, not a catalogue.**
+
+| Basis | *Raffles* | *Ranganayakamma* |
+| --- | --- | --- |
+| Decisive fact | There were two ships called *Peerless*. Their identity was unresolved. | Improper pressure caused assent; the subject matter was not in doubt. |
+| Issue | No consensus: the parties attached different meanings to an essential term. | The issue was freedom of consent. |
 
 **Lesson · 21 December 2026**
 
@@ -488,15 +504,11 @@ The court held that there was no binding contract because the parties had not ag
 
 ## 5. Difference Between Consent and Free Consent
 
-**Consent — Section 13**
-- Both parties understand and agree to the same thing.
-- Concerned with mutual understanding.
-- Absence of consent means no agreement is formed.
-
-**Free Consent — Section 14**
-- Both parties agree voluntarily, without the factors specified under Section 14.
-- Concerned with freedom of decision.
-- Absence of free consent may make an agreement void or voidable, depending on the cause.
+| Basis | Consent · Section 13 | Free consent · Section 14 |
+| --- | --- | --- |
+| Test | Both parties understand and agree to the same thing. | Both parties agree voluntarily, without the factors specified under Section 14. |
+| Focus | Concerned with mutual understanding. | Concerned with freedom of decision. |
+| If absent | Absence of consent means no agreement is formed. | Absence of free consent may make an agreement void or voidable, depending on the cause. |
 
 **Example:**
 
@@ -584,7 +596,11 @@ Section 22  — Unilateral Mistake
 
 #### Exam guide · 5.2
 
-**Show the link to the agreement.** A unlawfully keeps B’s gold until B signs a sale agreement. Section 15 covers pressure through property, not only physical violence. If that pressure induced agreement, B may avoid it under Section 19. Distinguish returning a benefit after rescission (64) from repayment of money paid under coercion (72).
+**Show the link to the agreement.** A unlawfully keeps B’s gold until B signs a sale agreement. Section 15 covers pressure through property, not only physical violence. If that pressure induced agreement, B may avoid it under Section 19.
+
+| Section 64 | Section 72 |
+| --- | --- |
+| After rescinding a voidable contract, the rescinding party restores benefits received from the other party so far as possible. | A recipient must repay money paid under coercion or return a thing delivered under coercion. |
 
 **Lesson · 21 December 2026**
 
@@ -610,8 +626,9 @@ It is defined under **Section 15 of the Indian Contract Act, 1872**.
 
 ### 3. Examples
 
-- **Threat to a person:** A threatens to kill B unless B sells his house for ₹5 lakh. B signs because of the threat.
-- **Unlawful detention of property:** A wrongfully keeps B’s gold jewellery and refuses to return it unless B signs an agreement. B signs to recover the jewellery.
+| Threat to a person | Unlawful detention of property |
+| --- | --- |
+| A threatens to kill B unless B sells his house for ₹5 lakh. B signs because of the threat. | A wrongfully keeps B’s gold jewellery and refuses to return it unless B signs an agreement. B signs to recover the jewellery. |
 
 In both cases B understands the terms but does not choose freely. The coercion under Section 15 makes the contract voidable at B’s option under Section 19.
 
@@ -653,7 +670,7 @@ Under **Section 72**, money paid or goods delivered under coercion must be retur
 <details>
 <summary>Earlier lesson: provisions, cases and legal effects · 21 December 2026</summary>
 
-<!-- original:5.2:2 -->
+<!-- study-copy:5.2:2 -->
 
 **Bare Act, s.15**
 
@@ -693,8 +710,12 @@ Explanation: it does not matter whether that law is in force in the place where 
 
 **Coercion vs undue influence**
 
-- Coercion can come from any person, even a stranger. It needs force or threat.
-- Undue influence needs a relationship where one dominates the other, and persuasion rather than threat.
+| Basis | Coercion | Undue influence |
+| --- | --- | --- |
+| Provision | Section 15 | Section 16 |
+| Source | May come from any person, even a stranger. | One party is in a position to dominate the other’s will. |
+| Pressure | A prohibited act or threat, or unlawful detention of property or a threat to detain it, induces agreement. | The dominant party uses that position to gain an unfair advantage. Mere persuasion is not enough. |
+| Effect | Voidable at the affected party’s option under Section 19. | Section 19A allows the court to set the contract aside absolutely or on just terms where a benefit was received. |
 
 **10-mark answer headings**
 
@@ -706,7 +727,7 @@ Explanation: it does not matter whether that law is in force in the place where 
 6. Difference from undue influence.
 7. Conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -909,9 +930,9 @@ Remember **FAPOL**.
 
 ### Most Important Distinction
 
-- **Fraud:** Intentional deception.
-- **Innocent misrepresentation:** False statement honestly believed to be true.
-- **Breach of contract:** Failure to perform a contractual obligation, which does not necessarily establish fraud.
+| Fraud | Innocent misrepresentation | Breach of contract |
+| --- | --- | --- |
+| Intentional deception. | False statement honestly believed to be true. | Failure to perform a contractual obligation, which does not necessarily establish fraud. |
 
 **Remember: Fraud makes a contract VOIDABLE, not automatically VOID.**
 
@@ -1055,7 +1076,13 @@ Misrepresentation affects free consent even though there is no intention to dece
 
 #### Exam guide · 5.6
 
-**Use the same motorcycle twice.** Deliberately reducing its displayed mileage to induce a sale points to fraud. Giving an unwarranted but honestly believed mileage figure may be misrepresentation. Compare knowledge, intention, reliance and remedies, rather than simply labelling one statement false.
+**Use the same motorcycle twice.**
+
+| Fraud | Misrepresentation |
+| --- | --- |
+| The seller deliberately reduces the displayed mileage to induce a sale. | The seller gives an unwarranted mileage figure honestly believed to be true. |
+
+Compare knowledge, intention, reliance and remedies, rather than simply labelling one statement false.
 
 **Lesson · 23 December 2026**
 
@@ -1072,21 +1099,17 @@ Fraud and misrepresentation are two important factors affecting free consent. Bo
 
 ### 2. Definition
 
-**Fraud — Section 17**
-
-Fraud includes intentional deception or other fraudulent acts committed to deceive another person or induce him to enter into a contract.
-
-**Misrepresentation — Section 18**
-
-Misrepresentation includes misleading statements or conduct without an intention to deceive.
+| Fraud · Section 17 | Misrepresentation · Section 18 |
+| --- | --- |
+| Fraud includes intentional deception or other fraudulent acts committed to deceive another person or induce him to enter into a contract. | Misrepresentation includes misleading statements or conduct without an intention to deceive. |
 
 ### 3. Illustration
 
 A sells B a motorcycle that has travelled 50,000 km. B buys it because A says it has travelled only 10,000 km.
 
-**Fraud:** A has read the service record and knows the statement is false.
-
-**Misrepresentation:** A honestly believes the previous owner’s account and states it as a fact without sufficient grounds.
+| Fraud | Misrepresentation |
+| --- | --- |
+| A has read the service record and knows the statement is false. | A honestly believes the previous owner’s account and states it as a fact without sufficient grounds. |
 
 The mileage and B’s reliance are identical. What changes is whether A believed the statement to be true.
 
@@ -1103,39 +1126,15 @@ The mileage and B’s reliance are identical. What changes is whether A believed
 
 ### 4. Distinction Between Fraud and Misrepresentation
 
-**① Meaning**
-
-- Fraud: Intentional deception.
-- Misrepresentation: Innocent or non-fraudulent misleading conduct.
-
-**② Section**
-
-- Fraud: Section 17.
-- Misrepresentation: Section 18.
-
-**③ Intention**
-
-- Fraud: Intention to deceive or improperly induce.
-- Misrepresentation: No intention to deceive.
-
-**④ Knowledge**
-
-- Fraud: The person may knowingly make a false statement or make one without believing it to be true.
-- Misrepresentation: In an innocent false assertion, the person believes the statement to be true.
-
-**⑤ Ordinary Diligence**
-
-- Fraud: The ordinary diligence exception generally does not protect a person committing active fraud.
-- Misrepresentation: The contract cannot be avoided if the truth could have been discovered with ordinary diligence.
-
-**⑥ Damages**
-
-- Fraud: Damages may be claimed for loss caused by fraudulent deceit.
-- Misrepresentation: Innocent misrepresentation alone does not ordinarily give rise to damages for deceit.
-
-**⑦ Legal Effect**
-
-Both may make a contract voidable at the option of the aggrieved party under Section 19, subject to its conditions.
+| Basis | Fraud | Misrepresentation |
+| --- | --- | --- |
+| Meaning | Intentional deception. | Innocent or non-fraudulent misleading conduct. |
+| Section | Section 17. | Section 18. |
+| Intention | Intention to deceive or improperly induce. | No intention to deceive. |
+| Knowledge | The person may knowingly make a false statement or make one without believing it to be true. | In an innocent false assertion, the person believes the statement to be true. |
+| Ordinary Diligence | The ordinary diligence exception generally does not protect a person committing active fraud. | The contract cannot be avoided if the truth could have been discovered with ordinary diligence. |
+| Damages | Damages may be claimed for loss caused by fraudulent deceit. | Innocent misrepresentation alone does not ordinarily give rise to damages for deceit. |
+| Legal effect | If fraud induced consent, Section 19 generally allows the aggrieved party to avoid the contract. | Section 19 also permits avoidance for inducing misrepresentation, subject to the ordinary diligence exception. |
 
 ### 5. Case Law
 
@@ -1189,7 +1188,14 @@ Misrepresentation = Believes the false statement is true.
 
 #### Exam guide · 5.7
 
-**Ask who was wrong and about what.** Both sides mistakenly assume the specific horse still exists: test Section 20. An opinion about value is different. Mistake of Indian law generally gives no avoidance under Section 21; foreign law is treated as fact. One party’s factual error alone does not suffice under Section 22.
+**Ask who was wrong and about what.**
+
+| Mistake | What to check | Result |
+| --- | --- | --- |
+| Essential fact · Section 20 | Both sides assume a particular horse still exists, but it has died. | The agreement is void. A mistaken opinion about value is different. |
+| Indian law · Section 21 | A party misunderstands a rule in force in India. | No avoidance merely for that error. |
+| Foreign law · Section 21 | A party misunderstands foreign law. | Apply the tests for mistake of fact. |
+| One party’s factual error · Section 22 | Only one side is mistaken. | That error alone does not make the contract voidable. |
 
 **Lesson · 23 December 2026**
 
@@ -1242,42 +1248,20 @@ The mistake concerns the existence of the horse, not its market value. Both part
 
 ### A. Mistake of Fact
 
-**① Bilateral Mistake — Section 20**
-
-When both parties are mistaken regarding a matter of fact essential to the agreement, the agreement is void.
-
-Examples include mistakes regarding:
-
-- Existence of the subject matter.
-- Identity of the subject matter.
-- Quantity of the subject matter.
-- Essential characteristics of the subject matter.
-
-A mere incorrect opinion regarding value is insufficient.
-
-**② Unilateral Mistake — Section 22**
-
-When only one party is mistaken regarding a matter of fact, the contract is generally not voidable merely on that ground.
-
-**Example:** A purchases a painting believing that its market value is much higher than the actual value. B has not misled him.
-
-A cannot ordinarily avoid the agreement merely because his estimation was incorrect.
+| Basis | Bilateral mistake | Unilateral mistake |
+| --- | --- | --- |
+| Section | 20 | 22 |
+| Who is wrong? | Both parties are mistaken about an essential fact. | Only one party is mistaken about a fact. |
+| Effect | When both parties are mistaken regarding a matter of fact essential to the agreement, the agreement is void. | When only one party is mistaken regarding a matter of fact, the contract is generally not voidable merely on that ground. |
+| Examples | Existence, identity, quantity or essential characteristics of the subject matter. | A purchases a painting believing that its market value is much higher than the actual value. B has not misled him. |
+| Value | A mere incorrect opinion regarding value is insufficient. | A cannot ordinarily avoid the agreement merely because his estimation was incorrect. |
 
 ### B. Mistake of Law — Section 21
 
-**① Mistake of Indian Law**
-
-A contract is not voidable merely because a person was mistaken regarding Indian law.
-
-Legal maxim:
-
-> Ignorantia juris non excusat.
-
-**Meaning:** Ignorance of law is no excuse.
-
-**② Mistake of Foreign Law**
-
-A mistake regarding foreign law is treated in the same manner as a mistake of fact.
+| Basis | Mistake of Indian law | Mistake of foreign law |
+| --- | --- | --- |
+| Rule | A contract is not voidable merely because a person was mistaken regarding Indian law. | A mistake regarding foreign law is treated in the same manner as a mistake of fact. |
+| Memory cue | *Ignorantia juris non excusat.* Ignorance of law is no excuse. | Apply the relevant factual mistake test; the contract is not automatically void. |
 
 ### 5. Landmark Case Law
 

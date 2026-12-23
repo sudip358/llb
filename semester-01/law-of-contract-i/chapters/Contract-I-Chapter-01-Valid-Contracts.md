@@ -18,7 +18,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -157,7 +157,15 @@ An agreement becomes a valid contract when it satisfies the essential legal requ
       special formalities required
 ```
 
-**If an essential is missing, what follows?** A conditional reply is not acceptance under Section 7. A minor’s own undertaking is void from the outset. Consent induced by coercion gives the affected party a choice under Section 19. An unlawful object (23), irreducibly uncertain terms (29), or an act impossible in itself (56) makes the agreement void. No consideration? Check the exceptions before concluding (25).
+**If an essential is missing, what follows?**
+
+| Missing requirement | Rule | Consequence |
+| --- | --- | --- |
+| Unqualified assent | Section 7 | A conditional reply does not accept the offer. |
+| Capacity | Section 11 | A minor’s own undertaking is void from the outset. |
+| Free consent | Sections 15 and 19 | Coercion gives the affected party a choice to avoid the contract. |
+| Lawful purpose, certainty or possibility | Sections 23, 29 and 56 | An unlawful object, incurably uncertain terms or an inherently impossible act makes the agreement void. |
+| Consideration | Section 25 | Check the exceptions before concluding that the agreement is void. |
 
 **Recall in two lines:** O–I–C–C–F: offer and acceptance, intention, consideration, capacity, free consent. O–C–P–V–F: object, certainty, possibility, no express voidness, formalities. For May Q3 start with [the proposition in 1.3](#lesson-1-3).
 
@@ -179,15 +187,10 @@ However, every agreement does not become a contract unless it satisfies certain 
 
 ### 2. Definition
 
-**A. Agreement — Section 2(e)**
-
-According to the Indian Contract Act, 1872:
-
-> Every promise and every set of promises, forming the consideration for each other, is an agreement.
-
-**B. Contract — Section 2(h)**
-
-> An agreement enforceable by law is a contract.
+| Basis | Agreement | Contract |
+| --- | --- | --- |
+| Definition | Every promise and every set of promises, forming the consideration for each other, is an agreement. | An agreement enforceable by law is a contract. |
+| Indian Contract Act, 1872 | Section 2(e) | Section 2(h) |
 
 **Simple formula:**
 
@@ -371,13 +374,10 @@ The Privy Council held that the minor was incompetent to contract and the mortga
 
 Every contract begins with an agreement. However, an agreement becomes a contract only when it is enforceable by law.
 
-**Example of an agreement:**
-
-A promises to take his friend B to dinner. It is a social arrangement without legal enforceability.
-
-**Example of a contract:**
-
-A agrees to sell his car to B for ₹5 lakh, and B accepts the offer. If all legal requirements are satisfied, the agreement is enforceable by law.
+| Basis | Social arrangement | Enforceable contract |
+| --- | --- | --- |
+| Example | A promises to take his friend B to dinner. It is a social arrangement without legal enforceability. | A agrees to sell his car to B for ₹5 lakh, and B accepts the offer. If all legal requirements are satisfied, the agreement is enforceable by law. |
+| Legal effect | No contractual remedy for missing dinner. | A breach of the sale may give a legal remedy. |
 
 Therefore, all contracts are agreements, but all agreements are not contracts.
 
@@ -454,7 +454,9 @@ A person may agree to do something without taking on an obligation that a court 
 
 #### 2. Definition
 
-Under Section 2(e), promises forming consideration for each other constitute an agreement. Section 2(h) makes enforceability by law the test of a contract. Section 10 supplies the central conditions.
+| Agreement · Section 2(e) | Contract · Sections 2(h) and 10 |
+| --- | --- |
+| A promise or set of promises forming the consideration for each other. | An agreement enforceable by law. Section 10 supplies the central conditions. |
 
 #### 3. Illustration
 
@@ -528,9 +530,20 @@ See [1.2](#lesson-1-2) for the original detailed explanation of all ten essentia
 | A faultless fire destroys the hall after a valid booking and performance becomes impossible. | Becomes void · 2(j), 56 | Future performance ends. Restore the advance under Section 65. |
 | The owner’s threat to kill the customer induced the booking. | Voidable · 2(i), 15, 19 | The customer may affirm or rescind. On rescission apply Section 64. |
 
-**Exam distinction:** Section 64 concerns the rescinding party returning benefits so far as possible. Section 65 concerns a recipient restoring or compensating for an advantage when voidness is discovered or a contract becomes void. Section 75 separately concerns compensation following rightful rescission.
+**Exam distinction:**
 
-**Related provisions:** 2(a) proposal · 2(b) acceptance and promise · 2(d) consideration · 2(e) agreement · 2(g) void agreement · 2(h) contract · 2(i) voidable contract · 2(j) contract becoming void. For voidability distinguish Section 19 (coercion, fraud, misrepresentation) from Section 19A (undue influence).
+| Provision | When it applies | Who must do what? |
+| --- | --- | --- |
+| Section 64 | A voidable contract is rescinded. | The rescinding party must restore benefits received from the other party, so far as possible. |
+| Section 65 | An agreement is discovered to be void or a contract becomes void. | The recipient must restore the advantage or compensate the person who supplied it. |
+| Section 75 | A party rightfully rescinds a contract. | That party may claim compensation for damage sustained through non-fulfilment. |
+
+**Related provisions:** 2(a) proposal · 2(b) acceptance and promise · 2(d) consideration · 2(e) agreement · 2(g) void agreement · 2(h) contract · 2(i) voidable contract · 2(j) contract becoming void.
+
+| Section 19 | Section 19A |
+| --- | --- |
+| Coercion, fraud or misrepresentation inducing consent. | Undue influence inducing consent. |
+| The affected party can avoid the contract, subject to Section 19. | The court may set it aside absolutely or on just terms where a benefit was received. |
 
 **Lesson · 23 December 2026**
 
@@ -737,32 +750,15 @@ The threat, not the low price alone, makes the sale voidable. B may affirm the a
 
 **Draw this comparison in your answer sheet using a ruler.**
 
-```text
-Basis       Valid      Void       Voidable
---------------------------------------------
-Section     2(h)       2(j)       2(i)
-
-Validity    Valid      Ceases     Valid until
-                       to be      cancelled
-                       valid
-
-Enforce-    By both    By         At option
-ability     parties    neither    of affected
-                                  party
-
-Legal       Binding    No future  Binding until
-Effect                 duty       rescinded
-
-Consent     Free       May have   Defective in
-                       been free  consent cases
-
-Choice      Both are   No right   Affected
-            bound      to enforce party decides
-
-Example     Lawful     Marriage   Agreement
-            sale       hall       obtained by
-                       destroyed  threats
-```
+| Basis | Valid contract | Contract becoming void | Voidable contract |
+| --- | --- | --- | --- |
+| Section | 2(h) | 2(j) | 2(i) |
+| Validity | Valid and binding. | Originally valid; later ceases to be enforceable. | Binding unless avoided. |
+| Enforceability | Both parties may enforce their rights. | Neither can compel future performance of the discharged obligation. | The protected party has the choice. |
+| Legal effect | The parties must perform as promised. | Future duties end. Restoration may be required. | The contract remains binding until rescinded. |
+| Consent | Free consent. | Consent may have been free at formation. | In consent cases, agreement was not freely obtained. |
+| Choice | Neither party can simply disregard the bargain. | Neither can revive it merely by insisting on performance. | The affected party may affirm or rescind. |
+| Example | Lawful sale. | The only agreed marriage hall is accidentally destroyed after booking, making performance impossible. | Threats induce a person to agree to sell. |
 
 ---
 

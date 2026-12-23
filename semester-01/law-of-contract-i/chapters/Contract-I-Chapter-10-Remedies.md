@@ -30,7 +30,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; [Void Agreements and Wagering](Contract-I-Chapter-06-Void-Agreements.md) → 6.6. For the first half of Winter 2025 NEP Q5, see [Discharge of Contract](Contract-I-Chapter-09-Discharge.md) → 9.3.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -46,7 +46,15 @@ Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; 
 
 #### Exam guide · 10.1
 
-**Ask what the claimant wants.** End future duties after a qualifying repudiation; recover proved loss; seek performance if legally available; or restrain a threatened breach. For substituted performance, check the agreement and Section 20 of the Specific Relief Act: give written notice of at least 30 days calling for performance, then refusal or failure, then actual substitute performance. Once obtained under Section 20, specific performance is barred, though compensation may remain available.
+**Ask what the claimant wants.**
+
+| What does the claimant want? | Remedy | Limit |
+| --- | --- | --- |
+| End future duties | Terminate following qualifying repudiation. | Check whether the right to terminate arose and was exercised. |
+| Recover loss | Claim damages. | Prove the legally recoverable loss. |
+| Obtain the promised act | Seek specific performance where legally available. | Not available once substituted performance has been obtained under Section 20 of the Specific Relief Act. |
+| Obtain replacement work | Check the agreement and Section 20 of the Specific Relief Act. Give a written notice calling for performance and allowing at least 30 days. | After refusal or failure, actually obtain substitute performance before recovering its costs. Compensation may remain available. |
+| Restrain a threatened breach | Seek an injunction. | Check the statutory conditions and bars. |
 
 **Lesson · 22 December 2026**
 
@@ -189,7 +197,15 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 
 #### Exam guide · 10.2
 
-**Damage is the loss; damages are the money awarded.** Start with that distinction for Winter 2024. Then classify loss: ordinary loss flows naturally; special loss turns on knowledge of the circumstances at formation. Prove the amount and reasonable mitigation. A contract naming ₹50,000 for breach does not guarantee ₹50,000: Section 74 permits reasonable compensation up to the stipulated ceiling.
+**Winter 2024 NEP · Q4 · 10 marks:** Start with damage and damages, then classify the loss.
+
+| Point | Meaning or test |
+| --- | --- |
+| Damage | The loss suffered. |
+| Damages | The money awarded to compensate a legally recoverable loss. |
+| Ordinary loss | Flows naturally from the breach. |
+| Special loss | Turns on the parties’ knowledge of the special circumstances at formation. |
+| Amount | Prove the loss and account for reasonable mitigation. A clause naming ₹50,000 does not guarantee that award. Section 74 permits reasonable compensation up to the ceiling. |
 
 **Lesson · 22 December 2026**
 
@@ -211,23 +227,19 @@ The primary purpose is compensation rather than punishment.
 
 ## 2. Definition
 
-**Damage** means the actual loss, harm or injury suffered by a person.
-
-**Damages** means the monetary compensation awarded by a court for the loss or injury suffered.
+| Damage | Damages |
+| --- | --- |
+| The actual loss, harm or injury suffered by a person. | The monetary compensation awarded by a court for the loss or injury suffered. |
 
 Under **Section 73 of the Indian Contract Act, 1872**, the injured party is entitled to compensation for loss that naturally arises from the breach or that the parties knew was likely to result when they entered into the contract.
 
 ## 3. Difference Between Damage and Damages
 
-**Damage**
-- Refers to the actual loss or injury.
-- It is the consequence of a wrongful act.
-- It is the reason for claiming compensation.
-
-**Damages**
-- Refers to monetary compensation.
-- It is a legal remedy.
-- It is awarded to compensate for the loss.
+| Basis | Damage | Damages |
+| --- | --- | --- |
+| Meaning | Refers to the actual loss or injury. | Refers to monetary compensation. |
+| Nature | It is the consequence of a wrongful act. | It is a legal remedy. |
+| Purpose | It is the reason for claiming compensation. | It is awarded to compensate for the loss. |
 
 **Example:** A supplier’s breach forces B to spend an extra ₹10,000. The loss B suffers is **damage**. The sum the court awards to compensate that loss is **damages**. An award still requires proof.
 
@@ -243,42 +255,21 @@ Under **Section 73 of the Indian Contract Act, 1872**, the injured party is enti
 
 ## 4. Types of Damages
 
-### A. Ordinary or General Damages
-
-These are damages that arise naturally and directly from the breach of contract in the ordinary course of events.
-
-**Example:** A fails to supply goods priced at ₹50,000. B reasonably buys identical goods for ₹60,000. B would have paid ₹50,000 anyway. The extra ₹10,000 is the ordinary loss B may claim under Section 73.
-
-### B. Special Damages
-
-Special damages arise due to special circumstances known to both parties at the time of making the contract.
-
-**Example:** Before contracting, A tells a machinery supplier that late delivery will cost A a specific order. The supplier agrees to deliver on time but fails. If A proves the lost profit was a likely consequence known to both parties, A may recover it as special damages.
-
-### C. Nominal Damages
-
-Nominal damages are a small amount awarded when a legal right has been violated but no substantial financial loss has been established.
-
-**Example:** A fails to deliver goods. B immediately obtains identical goods for the same price and suffers no substantial loss. A breach occurred, but B cannot claim an invented price difference. The court may recognise the breach through nominal damages.
-
-### D. Exemplary or Vindictive Damages
-
-These damages are intended to punish wrongful conduct rather than merely compensate for loss.
-
-They are not ordinarily awarded for breach of contract. Traditional textbook discussions recognise exceptional situations, such as wrongful dishonour of a customer's cheque by a banker.
+| Type | Basis | Illustration or limit |
+| --- | --- | --- |
+| A. Ordinary or General Damages | These are damages that arise naturally and directly from the breach of contract in the ordinary course of events. | A fails to supply goods priced at ₹50,000. B reasonably buys identical goods for ₹60,000. B would have paid ₹50,000 anyway. The extra ₹10,000 is the ordinary loss B may claim under Section 73. |
+| B. Special Damages | Special damages arise due to special circumstances known to both parties at the time of making the contract. | Before contracting, A tells a machinery supplier that late delivery will cost A a specific order. The supplier agrees to deliver on time but fails. If A proves the lost profit was a likely consequence known to both parties, A may recover it as special damages. |
+| C. Nominal Damages | Nominal damages are a small amount awarded when a legal right has been violated but no substantial financial loss has been established. | A fails to deliver goods. B immediately obtains identical goods for the same price and suffers no substantial loss. A breach occurred, but B cannot claim an invented price difference. The court may recognise the breach through nominal damages. |
+| D. Exemplary or Vindictive Damages | These damages are intended to punish wrongful conduct rather than merely compensate for loss. | They are not ordinarily awarded for breach of contract. Traditional textbook discussions recognise exceptional situations, such as wrongful dishonour of a customer's cheque by a banker. |
 
 ### E. Liquidated Damages and Penalty
 
 When the parties specify an amount payable in the event of breach, **Section 74** applies.
 
-- **Liquidated damages:** An amount agreed in advance as an estimate of potential loss.
-- **Penalty:** An amount intended primarily to discourage breach through a threat of excessive payment.
-
-Under Indian law, the court awards reasonable compensation not exceeding the stipulated amount. The entire amount is not automatically recoverable.
-
-### F. Unliquidated Damages
-
-When the amount of compensation is not fixed in advance by the parties, the court determines the compensation according to the loss established and applicable legal principles.
+| Basis | Liquidated damages | Penalty | Unliquidated damages |
+| --- | --- | --- | --- |
+| Amount | An amount agreed in advance as an estimate of potential loss. | An amount intended primarily to discourage breach through a threat of excessive payment. | No agreed amount fixed in advance. |
+| Assessment | Section 74: reasonable compensation up to the named sum. | Section 74: the entire amount is not automatically recoverable. | When the amount of compensation is not fixed in advance by the parties, the court determines the compensation according to the loss established and applicable legal principles. |
 
 ## 5. Remoteness of Damages
 
@@ -352,7 +343,14 @@ Damages are intended to compensate the aggrieved party for the loss caused by br
 
 #### Exam guide · 10.3
 
-**Separate two claims.** An extra ₹10,000 reasonably spent replacing goods may be ordinary loss. A lost profit on an exceptional deal unknown to the seller is ordinarily too remote. Even when a type of loss qualifies, prove its amount. Compare the knowledge test in *Hadley* with the need to prove the relevant market price in *Murlidhar*.
+**Separate two claims.**
+
+| Basis | Ordinary replacement loss | Exceptional resale profit |
+| --- | --- | --- |
+| Claim | ₹10,000 extra reasonably spent replacing goods. | Profit lost on an unusual deal unknown to the seller. |
+| Result | May be recoverable on proof. | Ordinarily too remote on those facts. |
+
+Even when a type of loss qualifies, prove its amount. Compare the knowledge test in *Hadley* with the need to prove the relevant market price in *Murlidhar*.
 
 **Lesson · 23 December 2026**
 
@@ -378,8 +376,9 @@ According to **Section 73 of the Indian Contract Act, 1872:**
 
 A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably buys equivalent goods for ₹60,000. B also claims ₹5 lakh in profits from an exceptional resale arrangement that A knew nothing about when they contracted.
 
-- **₹10,000 extra cost:** A replacement purchase is an ordinary consequence of non-delivery. B may recover the reasonable difference on proof.
-- **₹5 lakh special profit:** This does not ordinarily follow from such a breach. Without knowledge of the special circumstances at formation, it is too remote under Section 73.
+| ₹10,000 extra cost | ₹5 lakh special profit |
+| --- | --- |
+| A replacement purchase is an ordinary consequence of non-delivery. B may recover the reasonable difference on proof. | This does not ordinarily follow from such a breach. Without knowledge of the special circumstances at formation, it is too remote under Section 73. |
 
 ```text
   A fails to deliver goods · Section 73
@@ -393,17 +392,11 @@ A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably b
 
 ### 4. Rules Regarding Remoteness of Damages
 
-**① Natural and Direct Loss**
-
-Compensation may be awarded for losses that arise naturally in the ordinary course of events from the breach.
-
-**② Special or Contemplated Loss**
-
-Compensation may be awarded for unusual losses when both parties knew, at the time of making the contract, that such losses were likely to result from the breach.
-
-**③ Remote and Indirect Loss**
-
-Compensation cannot be claimed for losses that are too remote or outside the parties' reasonable contemplation.
+| Loss | Rule on recovery |
+| --- | --- |
+| Natural and Direct Loss | Compensation may be awarded for losses that arise naturally in the ordinary course of events from the breach. |
+| Special or Contemplated Loss | Compensation may be awarded for unusual losses when both parties knew, at the time of making the contract, that such losses were likely to result from the breach. |
+| Remote and Indirect Loss | Compensation cannot be claimed for losses that are too remote or outside the parties' reasonable contemplation. |
 
 **④ Duty to Mitigate Loss**
 
@@ -526,7 +519,14 @@ The principle of remoteness ensures reasonable compensation without imposing unl
 
 #### Exam guide · 10.4
 
-**Use the amended rule.** Section 10 of the Specific Relief Act directs enforcement subject to Sections 11(2), 14 and 16. Check a definite enforceable agreement, statutory exclusions and the claimant’s readiness and willingness. Compare a complying buyer of a particular plot with an attempt to compel a singer’s personal skill. Do not use inadequacy of damages as the universal post-amendment test.
+**Use the amended rule.** Section 10 of the Specific Relief Act directs enforcement subject to Sections 11(2), 14 and 16.
+
+| Example | Application of the amended rule |
+| --- | --- |
+| Complying buyer of a particular plot | Check a definite, enforceable agreement, statutory exclusions, readiness and willingness. |
+| Compelling a singer’s personal skill | Personal performance of this kind cannot be compelled under Section 14. |
+
+Do not use inadequacy of damages as the universal post-amendment test.
 
 **Lesson · 22 December 2026**
 
@@ -681,7 +681,14 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 
 #### Exam guide · 10.5
 
-**Two independent classifications.** Temporary or perpetual describes duration; prohibitory or mandatory describes what the order does. For grant and refusal use Sections 38–41. A court may restrain breach of an enforceable negative undertaking under Section 42 when its conditions are met without ordering personal performance. Check the applicant’s own performance.
+**Two independent classifications.**
+
+| Question | First category | Second category |
+| --- | --- | --- |
+| How long does it last? | Temporary: interim protection. | Perpetual: final restraint by decree. |
+| What does it do? | Prohibitory: restrains conduct. | Mandatory: requires a positive act. |
+
+For grant and refusal use Sections 38–41. A court may restrain breach of an enforceable negative undertaking under Section 42 when its conditions are met without ordering personal performance. Check the applicant’s own performance.
 
 | Question | First situation | Contrast |
 |---|---|---|
@@ -730,35 +737,17 @@ Injunction possible        No forced
 
 ## 4. Types of Injunction
 
-### A. Temporary Injunction — Section 37(1)
+| Duration | Temporary injunction | Perpetual or permanent injunction |
+| --- | --- | --- |
+| Provision | Section 37(1). It is regulated by the Code of Civil Procedure, 1908. | Sections 37(2) and 38. |
+| When granted | A temporary injunction is granted for a limited period or until further orders of the court. | A perpetual injunction is granted through a final decree after hearing the case on its merits. |
+| Purpose | Its purpose is to protect the rights of the parties until the dispute is finally decided. | It permanently restrains the defendant from violating the plaintiff's established rights. |
+| Example | A court temporarily restrains a property owner from selling disputed property until the case is decided. | A court permanently restrains a person from unlawfully interfering with another person's property rights. |
 
-A temporary injunction is granted for a limited period or until further orders of the court.
-
-Its purpose is to protect the rights of the parties until the dispute is finally decided.
-
-It is regulated by the Code of Civil Procedure, 1908.
-
-**Example:** A court temporarily restrains a property owner from selling disputed property until the case is decided.
-
-### B. Perpetual or Permanent Injunction — Sections 37(2) and 38
-
-A perpetual injunction is granted through a final decree after hearing the case on its merits.
-
-It permanently restrains the defendant from violating the plaintiff's established rights.
-
-**Example:** A court permanently restrains a person from unlawfully interfering with another person's property rights.
-
-### C. Mandatory Injunction — Section 39
-
-A mandatory injunction directs a person to perform a particular act necessary to prevent the breach of an obligation.
-
-**Example:** A court directs a person to remove an unlawful structure blocking another person's legally established right of way.
-
-### D. Prohibitory Injunction
-
-A prohibitory injunction restrains a person from doing a particular wrongful act.
-
-**Example:** A court restrains a person from making an unauthorised disclosure of confidential business information.
+| Direction | Mandatory injunction · Section 39 | Prohibitory injunction |
+| --- | --- | --- |
+| Effect | A mandatory injunction directs a person to perform a particular act necessary to prevent the breach of an obligation. | A prohibitory injunction restrains a person from doing a particular wrongful act. |
+| Example | A court directs a person to remove an unlawful structure blocking another person's legally established right of way. | A court restrains a person from making an unauthorised disclosure of confidential business information. |
 
 ### E. Injunction to Enforce Negative Agreements — Section 42
 
@@ -867,7 +856,12 @@ Theatre A may seek an injunction stopping the rival concert. It is asking the co
 
 #### 4. Essentials and legal effect
 
-**Duration:** A temporary injunction lasts until a specified time or further order. A perpetual injunction is granted by decree on the merits (Section 37). **Effect:** A prohibitory order restrains conduct; a mandatory order requires an enforceable positive act (Sections 38–39). Check the bars in Section 41. Under Section 42 the claimant must not have failed to perform its own binding obligations.
+| Classification | First category | Second category |
+| --- | --- | --- |
+| Duration · Section 37 | A temporary injunction lasts until a specified time or further order. | A perpetual injunction is granted by decree on the merits. |
+| Effect · Sections 38–39 | A prohibitory order restrains conduct. | A mandatory order requires an enforceable positive act. |
+
+Check the bars in Section 41. Under Section 42 the claimant must not have failed to perform its own binding obligations.
 
 #### 5. Case law
 
@@ -897,7 +891,14 @@ The remedy is discretionary. State precisely what the court is asked to prohibit
 
 #### Exam guide · 10.6
 
-**Who received what, and why return it?** A booking advance received before a faultless destruction of the only hall may be restored under Section 65. Contrast the rescinding party’s duty under Section 64 and a duplicate transfer under Section 72. A refund reverses a benefit; damages compensate a qualifying loss.
+**Who received what, and why return it?**
+
+| Basis | What happened? | Why return or pay? |
+| --- | --- | --- |
+| Section 64 | The entitled party rescinds a voidable contract. | The rescinding party restores benefits so far as possible. |
+| Section 65 | The only booked hall is destroyed without fault and the contract becomes void. | The booking advance may have to be restored. |
+| Section 72 | The payer makes a duplicate transfer by mistake. | Return the mistaken payment. |
+| Damages | A breach causes a qualifying loss. | Compensate the loss rather than simply reverse a benefit. |
 
 **Lesson · 23 December 2026**
 
@@ -937,16 +938,10 @@ The contract becomes void under Section 56. A need not pay the remaining ₹70,0
 
 ### 4. Legal Provisions Regarding Restitution
 
-**A. Section 64 — Rescission of Voidable Contract**
-
-When a person rescinds a voidable contract, he must restore, as far as possible, any benefit received from the other party under that contract.
-
-**B. Section 65 — Void Agreement or Contract Becoming Void**
-
-When an agreement is discovered to be void or a contract subsequently becomes void, the person who received an advantage must:
-
-- Restore the advantage received; or
-- Compensate the person from whom it was received.
+| Basis | Section 64 | Section 65 |
+| --- | --- | --- |
+| Trigger | Rescission of a voidable contract. | An agreement is discovered to be void or a contract subsequently becomes void. |
+| Duty | When a person rescinds a voidable contract, he must restore, as far as possible, any benefit received from the other party under that contract. | The person receiving an advantage must restore it or compensate the person from whom it was received. |
 
 ### 5. Landmark Case Law
 

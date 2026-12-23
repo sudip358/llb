@@ -22,7 +22,7 @@ For Winter 2025 NEP Q9(b), use [Remedies for Breach of Contract](Contract-I-Chap
 
 The December 20 minor’s agreement lesson is paired with its December 21 worked problem. The broader competency answer is from December 23.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -36,7 +36,13 @@ The December 20 minor’s agreement lesson is paired with its December 21 worked
 
 #### Exam guide · 4.1
 
-**Test all three conditions at the moment of agreement.** Age, soundness of mind and disqualification are distinct. A patient may understand a sale during a lucid interval but not during severe delirium. Section 12 requires understanding the terms **and** rational judgment about their effect. A diagnosis alone is insufficient.
+**Test all three conditions at the moment of agreement.**
+
+| Requirement | What matters when the parties agree? |
+| --- | --- |
+| Age | Has the person attained majority? |
+| Soundness of mind | Section 12 requires understanding the terms **and** rational judgment about their effect. A patient may satisfy both during a lucid interval but not during severe delirium. Diagnosis alone is insufficient. |
+| Legal disqualification | Does a law applicable to the person restrict this transaction? |
 
 **Lesson · 23 December 2026**
 
@@ -114,15 +120,10 @@ A person is said to be of sound mind for contracting if, at the time of entering
 
 The following situations may arise:
 
-**① Person usually of unsound mind**
-
-A person who is usually of unsound mind but occasionally becomes capable of understanding and judging a contract may contract during such a period, known as a lucid interval.
-
-**② Person usually of sound mind**
-
-A person who is generally of sound mind cannot enter into a valid contract while temporarily incapable of understanding or judging it.
-
-**Example:** A person suffering from severe delirium due to fever or extreme intoxication cannot contract while such incapacity continues.
+| Basis | Usually of unsound mind | Usually of sound mind |
+| --- | --- | --- |
+| At the time of contracting | A person who is usually of unsound mind but occasionally becomes capable of understanding and judging a contract may contract during such a period, known as a lucid interval. | A person who is generally of sound mind cannot enter into a valid contract while temporarily incapable of understanding or judging it. |
+| Illustration | During a lucid interval, the person can understand the contract and rationally judge its effect. | A person suffering from severe delirium due to fever or extreme intoxication cannot contract while such incapacity continues. |
 
 ### C. Persons Disqualified by Law
 
@@ -291,9 +292,16 @@ The minor is not personally bound by the void promise. A claim for suitable nece
 
 #### Exam guide · 4.2
 
-**Separate three claims.** A lender cannot enforce a minor’s own borrowing promise merely because age was misstated. A court may order limited restoration under Section 33 of the Specific Relief Act where its conditions are met. Necessary medical treatment instead raises Section 68: reimbursement from property, not a personal debt. For the ten-mark version with cases, see [4.3](#lesson-4-3).
+**Separate the claims.**
 
-**Beneficiary contrast:** in *Raghava Chariar* a competent adult had executed the mortgage in the minor’s favour after the advance. Enforcing that benefit was different from enforcing a personal promise made by a minor.
+| Claim | What changes the result? | Legal effect |
+| --- | --- | --- |
+| Personal debt | A minor borrowed after misstating age. | The age statement does not enable the lender to enforce the minor’s promise. |
+| Restoration | Conditions for relief under Section 33 of the Specific Relief Act are met. | The court may order limited restoration, not enforcement of the void promise. |
+| Necessaries | Necessary medical treatment falls under Section 68 of the Contract Act. | Reimbursement from the minor’s property, not a personal debt. |
+| Benefit to a minor | In *Raghava Chariar*, a competent adult executed a mortgage in the minor’s favour after the advance. | The minor may enforce the benefit. This is different from imposing a personal liability on the minor. |
+
+For the ten-mark version with cases, see [4.3](#lesson-4-3).
 
 **Lesson · 20 December 2026**
 
@@ -588,15 +596,18 @@ Minor’s undertaking    Check beneficiary
 
 #### 4. Essentials and legal effect
 
-**Enforcement.** A false assertion of age does not create contractual capacity by estoppel. Reaching majority does not turn the old void promise into a valid one by simple ratification. Test any new agreement independently.
-
-**Benefits and necessaries.** A minor may take a benefit without assuming a personal obligation. Section 68 gives a supplier of suitable necessaries a claim against property, not a personal action for the contract price.
-
-**Restoration.** Do not automatically apply Section 65 to a minor’s void undertaking. Section 33(2)(b) of the Specific Relief Act permits a court, in the applicable suit, to order restoration to the extent that the minor or the minor’s estate benefited.
+| Issue | Legal effect |
+| --- | --- |
+| Enforcement | A false assertion of age does not create contractual capacity by estoppel. Reaching majority does not turn the old void promise into a valid one by simple ratification. Test any new agreement independently. |
+| Benefits and necessaries | A minor may take a benefit without assuming a personal obligation. Section 68 gives a supplier of suitable necessaries a claim against property, not a personal action for the contract price. |
+| Restoration | Do not automatically apply Section 65 to a minor’s void undertaking. Section 33(2)(b) of the Specific Relief Act permits a court, in the applicable suit, to order restoration to the extent that the minor or the minor’s estate benefited. |
 
 #### 5. Case law
 
-**Mohori Bibee v. Dharmodas Ghose.** The minor’s own mortgage was void for incapacity. **Raghava Chariar.** A transfer by a competent mortgagor in favour of a minor who had furnished the loan was distinguished from the minor undertaking a personal liability.
+| Basis | Mohori Bibee v. Dharmodas Ghose | Raghava Chariar |
+| --- | --- | --- |
+| Who executed the mortgage? | The minor, undertaking personal liability. | A competent mortgagor in favour of the minor who furnished the loan. |
+| Effect | The minor’s own mortgage was void for incapacity. | The minor could enforce a transfer made for the minor’s benefit. |
 
 ##### Ajudhia Prasad v. Chandan Lal · Allahabad High Court, AIR 1937 All 610
 
@@ -608,7 +619,13 @@ Minor’s undertaking    Check beneficiary
 
 **Illustration for the exam.** A 17-year-old falsely says he is 19 to buy a laptop on credit. The statement does not turn the credit promise into a binding contract. Whether a court can require restoration of an identifiable benefit is a different question under Section 33(2)(b) of the Specific Relief Act.
 
-**How to use the three cases:** *Mohori Bibee* establishes incapacity; *Ajudhia Prasad* answers the objection about age; *Raghava Chariar* explains why a minor receiving a benefit stands differently from a minor incurring a debt.
+**How to use the three cases:**
+
+| Case | Issue to address |
+| --- | --- |
+| *Mohori Bibee* | Lack of contractual capacity. |
+| *Ajudhia Prasad* | Why a false statement of age does not create contractual capacity. |
+| *Raghava Chariar* | Why receiving a benefit differs from incurring a personal debt. |
 
 [Read the Full Bench judgment](https://indiankanoon.org/doc/994996/)
 

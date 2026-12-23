@@ -15,7 +15,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
+**Text note:** The dates identify the earlier lessons. Illustrations have been revised and comparisons are tabulated within the lessons; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -50,9 +50,10 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 ## 1. Introduction
 
-Generally, a contract arises out of an agreement between two or more parties. However, in certain circumstances, the law imposes obligations upon a person even in the absence of an agreement between the parties.
-
-Such obligations are known as quasi-contractual obligations.
+| Basis | Contract | Quasi-contract |
+| --- | --- | --- |
+| Source of duty | An enforceable agreement between two or more parties. | A legal obligation even in the absence of an agreement. |
+| Role of consent | The parties agree to the obligation. | The law imposes the obligation in specified circumstances without requiring mutual consent. |
 
 The main objective of a quasi contract is to prevent one person from obtaining an unfair benefit at the expense of another person.
 
@@ -369,7 +370,13 @@ A owes ₹10,000 to B but mistakenly transfers it to C. C must return the money 
 
 #### 4. Essentials and legal effect
 
-Section 68 concerns necessaries for an incapable person; 69 an interested payment of another’s legal dues; 70 a lawful non-gratuitous benefit enjoyed; 71 a finder’s responsibilities; and 72 mistaken or coerced transfers. Each has its own conditions.
+| Section | Situation | Legal consequence |
+| --- | --- | --- |
+| 68 | Suitable necessaries supplied to an incapable person or someone they must legally support. | Reimbursement from the incapable person’s property. |
+| 69 | A person with an interest in paying discharges another’s legal dues. | Reimbursement by the person legally bound to pay. |
+| 70 | A lawful, non-gratuitous benefit is enjoyed. | Compensate or restore the benefit. |
+| 71 | A finder takes custody of another person’s goods. | The finder has the responsibilities of a bailee. |
+| 72 | Money is paid or a thing delivered by mistake or under coercion. | Repay the money or return the thing. |
 
 #### 5. Case law
 
