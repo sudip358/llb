@@ -78,6 +78,17 @@ A agrees to deliver 100 bags of cement to B on 10 January for ₹50,000. On 5 Ja
 
 The remedy is compensation for the extra **₹2,000**, not reimbursement of ₹52,000. B would have spent ₹50,000 even if A had performed. The replacement invoice helps prove the difference under Section 73.
 
+```text
+    Cost of 100 replacement bags
+
+   Reasonable new price       ₹52,000
+ − Original unpaid price      ₹50,000
+   ──────────────────────────────────
+   Extra cost                  ₹2,000
+
+   Claim the difference, not ₹52,000.
+```
+
 ## 4. Remedies Available for Breach of Contract
 
 ### A. Rescission of Contract — Page 77
@@ -220,6 +231,16 @@ Under **Section 73 of the Indian Contract Act, 1872**, the injured party is enti
 
 **Example:** A supplier’s breach forces B to spend an extra ₹10,000. The loss B suffers is **damage**. The sum the court awards to compensate that loss is **damages**. An award still requires proof.
 
+```text
+        Supplier breaks contract
+                    ↓
+     ₹10,000 extra cost = DAMAGE
+                    ↓
+    Prove cause and amount in court
+                    ↓
+   Compensation awarded = DAMAGES
+```
+
 ## 4. Types of Damages
 
 ### A. Ordinary or General Damages
@@ -360,6 +381,16 @@ A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably b
 - **₹10,000 extra cost:** A replacement purchase is an ordinary consequence of non-delivery. B may recover the reasonable difference on proof.
 - **₹5 lakh special profit:** This does not ordinarily follow from such a breach. Without knowledge of the special circumstances at formation, it is too remote under Section 73.
 
+```text
+  A fails to deliver goods · Section 73
+                    |
+         /                     \
+ Replacement goods       Unknown resale
+   ₹10,000 extra         ₹5 lakh profit
+   Ordinary loss          Special loss
+   Prove the cost       Too remote here
+```
+
 ### 4. Rules Regarding Remoteness of Damages
 
 **① Natural and Direct Loss**
@@ -429,6 +460,17 @@ Remote and indirect losses are not recoverable.
 A fails to deliver goods sold for ₹50,000. B reasonably spends ₹60,000 obtaining identical goods. The extra ₹10,000 is an ordinary loss that B can claim on proof.
 
 B also loses an exceptional resale profit. A did not know of that deal when the contract was made. Section 73 ordinarily excludes this second loss as too remote.
+
+```text
+   Replacement cost         ₹60,000
+ − Price already agreed     ₹50,000
+   ────────────────────────────────
+   Ordinary loss            ₹10,000
+
+   Unknown special deal
+             ↓
+   Exceptional profit too remote · 73
+```
 
 **4. Rules**
 
@@ -519,6 +561,18 @@ According to **Section 10 of the Specific Relief Act, 1963**, as amended in 2018
 A enters into a valid agreement to sell a specified plot in Nagpur to B for ₹20 lakh. B pays an advance, arranges the balance and attends registration as agreed. A refuses to sign because another buyer has offered more.
 
 B wants the agreed plot, not merely the advance back. B can seek an order directing A to execute the sale deed. B must prove continuing readiness and willingness to perform the essential obligations, and the court must check the statutory bars to specific performance.
+
+```text
+      B agrees to buy a Nagpur plot
+                    ↓
+ B pays advance and is ready to complete
+                    ↓
+ A refuses after receiving a better offer
+                    ↓
+    B seeks execution of the sale deed
+                    ↓
+  Court checks readiness and legal bars
+```
 
 ## 4. Conditions for Granting Specific Performance
 
@@ -663,6 +717,16 @@ It is primarily governed by **Sections 36–42 of the Specific Relief Act, 1963*
 A singer promises Theatre A to perform there exclusively for six months. In the third month the singer accepts a booking at rival Theatre B. Theatre A has fulfilled its own binding obligations.
 
 Theatre A may ask the court to restrain the rival performance during the agreed period. Under Section 42 of the Specific Relief Act, the court may enforce the promise **not to sing elsewhere** without ordering the singer to perform at Theatre A.
+
+```text
+ Singer booked by Theatre A for 6 months
+                    |
+         /                     \
+ Stop rival concert      Compel singing
+  Negative promise      Personal service
+Injunction possible        No forced
+   SRA Section 42         performance
+```
 
 ## 4. Types of Injunction
 
@@ -858,6 +922,18 @@ The principle is primarily recognised under **Sections 64 and 65 of the Indian C
 A books B’s particular marriage hall for ₹1 lakh and pays ₹30,000 in advance. Before the wedding, an accidental fire destroys the hall without either party’s fault. No contractual term covers that risk.
 
 The contract becomes void under Section 56. A need not pay the remaining ₹70,000. Under Section 65, B must return the ₹30,000 already received. Returning that benefit is restitution, not damages for causing the fire.
+
+```text
+       Hall booking: ₹1,00,000
+   Accidental fire → contract void · 56
+                    |
+         /                     \
+   Already paid           Still unpaid
+      ₹30,000                ₹70,000
+         |                     |
+  B must return it       A need not pay
+    Section 65             Section 56
+```
 
 ### 4. Legal Provisions Regarding Restitution
 

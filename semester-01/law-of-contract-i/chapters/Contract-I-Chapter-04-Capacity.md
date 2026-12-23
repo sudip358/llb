@@ -62,6 +62,16 @@ A, aged 16, buys a motorcycle from B on credit for ₹1,00,000 for weekend rides
 
 The relevant date is the date of the agreement. A was then a minor and lacked capacity under Section 11. B cannot enforce A’s promise to pay merely because A took delivery.
 
+```text
+     A buys the motorcycle on credit
+                    ↓
+    A was 16 when the promise was made
+                    ↓
+   No contractual capacity · Section 11
+                    ↓
+   B cannot enforce the ₹1 lakh promise
+```
+
 ### 4. Essentials of Competency to Contract
 
 ```text
@@ -335,6 +345,14 @@ According to **Section 3 of the Majority Act, 1875**, a person domiciled in Indi
 An agreement entered into by a minor personally is not enforceable against the minor.
 
 **Example:** A was 17 when A borrowed ₹50,000 from B. The court looks at A’s age when the promise was made. B cannot enforce that loan agreement against A as a personal debt.
+
+```text
+       A borrows ₹50,000 at age 17
+                    ↓
+  Test capacity on the date of agreement
+                    ↓
+  No personal liability on that promise
+```
 
 ### ② No ratification
 

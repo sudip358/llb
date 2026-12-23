@@ -6,9 +6,9 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 ## Semester I · Law of Contract I
 
-**[Illustrations by chapter](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md)** · [Printable book · 38 pages](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.pdf) · [Other examples](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md#extras)
+**[Illustrations by chapter](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md)** · [Printable book · 50 pages](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.pdf) · [Other examples](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md#extras)
 
-The revised illustrations appear directly in the answers. The printable book collects the same text for revision.
+The examples and diagrams are inside the answers. The printable book collects them by chapter.
 
 **[One-page revision sheets · all 12 chapters](semester-01/law-of-contract-i/revision/Contract-I-Rapid-Revision.pdf)** · Download the PDF to print. Each page includes a decision diagram, legal effects, cases and selected questions.
 

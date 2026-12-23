@@ -90,6 +90,18 @@ A orders a phone for ₹25,000 on Amazon. Suppose the terms shown at checkout sa
 
 Assuming the other requirements of a valid contract are satisfied, the parties are now bound. Section 10A of the Information Technology Act recognises that the parties may form a contract electronically.
 
+```text
+        Phone ordered for ₹25,000
+                    ↓
+         A clicks and pays: offer
+                    ↓
+      “Order received”: receipt only
+                    ↓
+    Dispatch confirmation: acceptance
+                    ↓
+ Binding sale if other conditions are met
+```
+
 Other examples include:
 
 - Booking railway tickets through IRCTC.
@@ -425,6 +437,16 @@ A breach of an electronic contract occurs when either party fails or refuses to 
 A pays ₹50,000 for a laptop online. The seller confirms acceptance and promises delivery by 10 January. On that date the seller refuses, without lawful excuse, to deliver the laptop or return the money. This is an actual breach of the accepted order.
 
 A ends the contract and buys the same model elsewhere at the reasonable market price of ₹53,000. A can seek a **refund of ₹50,000** and claim **₹3,000 in damages** under Section 73 of the Indian Contract Act if the extra cost is proved. The refund returns the price already paid. The damages cover only the difference.
+
+```text
+      Seller refuses laptop delivery
+                    |
+         /                     \
+       Refund             Damages · 73
+ Price already paid    ₹53,000 − ₹50,000
+      ₹50,000                ₹3,000
+ Return of payment     If loss is proved
+```
 
 ---
 

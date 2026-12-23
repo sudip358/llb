@@ -89,6 +89,16 @@ A valid contract requires the following elements:
 
 A offers B a particular motorcycle for ₹1 lakh. B replies, “I accept,” without changing the price. A promises delivery in return for B’s promise to pay. If Section 10 is satisfied, the agreement is enforceable even before they exchange the keys and money.
 
+```text
+    A offers a motorcycle for ₹1 lakh
+                    ↓
+         B accepts the same terms
+                    ↓
+  Reciprocal promises form an agreement
+                    ↓
+     Section 10 satisfied → contract
+```
+
 ### 5. Conclusion
 
 An agreement becomes a valid contract when it satisfies the essential legal requirements and becomes enforceable by law.
@@ -194,6 +204,18 @@ Agreement + Legal Enforceability
 A offers to sell his motorcycle to B for ₹1,00,000. B accepts that price without adding a condition. Both are competent adults acting freely, and the motorcycle belongs to A.
 
 A’s promise to deliver the motorcycle and B’s promise to pay are consideration for each other. The sale is lawful and not expressly void. It therefore satisfies Section 10: each party can require the other to perform as agreed.
+
+```text
+   A offers the motorcycle for ₹1 lakh
+                    ↓
+   B accepts without changing the price
+                    ↓
+       Bike for payment: agreement
+                    ↓
+    Section 10 requirements satisfied
+                    ↓
+           Enforceable contract
+```
 
 ---
 
@@ -576,6 +598,15 @@ A valid contract is an agreement which satisfies all the essential requirements 
 
 A offers his motorcycle to B for ₹1,00,000. B accepts without conditions. Both are competent adults, act freely and agree to a lawful sale. The agreement binds both parties: A must deliver and B must pay as agreed.
 
+```text
+ A promises the motorcycle → B
+ A ← B promises ₹1,00,000
+             |
+     Both free and competent
+             ↓
+     Valid sale: both bound
+```
+
 ### Legal Effects
 
 1. It creates legally binding obligations.
@@ -610,6 +641,16 @@ A void contract is a contract which was originally valid but subsequently become
 ### Illustration
 
 A agrees to let B use a particular marriage hall on 25 December. Before the wedding, an accidental fire destroys it without either party’s fault. No contractual term covers that risk. The agreement was enforceable when made but becomes void when the hall is destroyed.
+
+```text
+       When booked: the hall exists
+                    ↓
+    Fire destroys the only agreed hall
+                    ↓
+   Performance impossible · Section 56
+                    ↓
+       Valid at first → later void
+```
 
 ### Legal Effects
 
@@ -668,6 +709,17 @@ The relevant legal effects are governed by Sections 19 and 19A, subject to their
 A threatens to kill B unless B sells a house worth ₹50 lakh for ₹10 lakh. B signs because of the threat.
 
 The threat, not the low price alone, makes the sale voidable. B may affirm the agreement or rescind it. A cannot use A’s own threat to cancel the sale.
+
+```text
+     B sells the house under a threat
+                    |
+        Does B choose to rescind?
+         /                     \
+        YES                    NO
+         |                     |
+    Sale avoided         If B affirms,
+  Restore benefits     the sale continues
+```
 
 ### Legal Effects
 

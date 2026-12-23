@@ -76,6 +76,18 @@ A intends to transfer ₹10,000 to a friend by UPI but selects the wrong payee. 
 
 That is true, but it does not settle the matter. Section 72 requires the recipient to return money paid by mistake. This is a quasi-contractual obligation: the law imposes the duty even though the parties never agreed to it.
 
+```text
+          A sends ₹10,000 by UPI
+                    ↓
+      Wrong payee receives the money
+                    ↓
+   No agreement between A and the payee
+                    ↓
+    Law imposes the duty · Section 72
+                    ↓
+      Payee must return ₹10,000 to A
+```
+
 ## 4. Principle of Unjust Enrichment
 
 The doctrine of quasi contract is based on the principle of unjust enrichment.

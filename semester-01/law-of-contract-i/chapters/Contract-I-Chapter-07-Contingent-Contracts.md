@@ -93,6 +93,17 @@ Under a valid fire policy, insurer A promises to pay B ₹1,00,000 if a covered 
 
 The premium purchases cover; it is not the event that triggers payment. If a covered fire destroys the house during the year, B can claim under the policy. If the year ends without that event, B cannot demand the ₹1,00,000. The fire is the uncertain collateral event under Section 31.
 
+```text
+      One-year policy: ₹1 lakh cover
+                    |
+ Covered fire destroys house during term?
+         /                     \
+        YES                    NO
+         |                     |
+    B may claim         No covered loss
+  under the policy       No payment due
+```
+
 ### 4. Essential Elements of a Contingent Contract
 
 **① There must be a valid contract**
@@ -209,6 +220,18 @@ Under **Section 31**, a contingent contract is a contract to do or not to do som
 A agrees to buy B’s car for ₹5 lakh only if a named bank grants A a specified loan. While the application is pending, B cannot insist on payment.
 
 If the bank grants the loan, the condition is satisfied. If obtaining that particular loan becomes impossible, the contract becomes void under Section 32. A delay in processing the application is not, by itself, impossibility.
+
+```text
+        ₹5 lakh car purchase
+       Depends on a named loan
+                    |
+      +-------------+-------------+
+      |             |             |
+   Pending       Granted      Impossible
+      |             |             |
+     Wait        Condition      Contract
+                 satisfied      void · 32
+```
 
 ### 4. Rules Regarding Enforceability
 
@@ -368,6 +391,15 @@ An agreement under which two parties agree to win or lose money depending upon a
 **Wager:** A and B bet ₹10,000 on a cricket match. Neither stands to lose anything from the result except the stake.
 
 Both outcomes are uncertain. The difference is that A has an interest in keeping his motorcycle safe even without insurance. The bettors have no corresponding interest beyond the bet.
+
+```text
+  What can be lost apart from the stake?
+                    |
+         /                     \
+  Motorcycle theft        Cricket bet
+  An asset is lost       Only the stake
+  Insurance cover          Wager · 30
+```
 
 ### 4. Difference Between Contingent Contract and Wagering Agreement
 
@@ -745,6 +777,18 @@ Impossibility of performance means a situation in which the performance of a con
 A promises B the use of a particular marriage hall for a wedding. The agreement is unconditional. An accidental fire later destroys the only agreed hall, without fault by either party. No contract term allocates that risk.
 
 B did not bargain for a payment if a fire occurred. B bargained for the hall. Its destruction makes that performance impossible, so the contract becomes void under Section 56.
+
+```text
+    Promise: use of a particular hall
+                    ↓
+    Accidental fire destroys that hall
+                    ↓
+         No term covers the event
+                    ↓
+      Performance becomes impossible
+                    ↓
+      Section 56: future duties end
+```
 
 ### 4. Types of Impossibility
 

@@ -55,6 +55,16 @@ According to Section 37 of the Indian Contract Act, 1872:
 
 You agree to sell your RR310 to Rahul for ₹1,50,000. You hand over the motorcycle and Rahul pays the full price. Each has done what was promised. This is actual performance, not merely an offer to perform.
 
+```text
+         RR310 delivered to Rahul
+                    ↓
+          ₹1,50,000 paid in full
+                    ↓
+          Both duties fulfilled
+                    ↓
+            Actual performance
+```
+
 ### Important Terminology
 
 - **Promisor:** A person who makes a promise.
@@ -276,6 +286,18 @@ According to Section 55, when time is essential and the promisor fails to perfor
 B orders a wedding cake from A for the reception on 10 January. A knows it must arrive before 6 p.m. A brings it on 11 January, after the wedding is over.
 
 The cake may be perfectly made, but it can no longer serve the agreed purpose. Time was essential. Under Section 55, B may reject the late delivery and avoid the unperformed part. If B accepts it, B must give notice at acceptance to preserve a claim for delay compensation in these circumstances.
+
+```text
+     10 Jan before 6 p.m. · Cake due
+                    ↓
+      Wedding ends without the cake
+                    ↓
+      11 Jan · Cake arrives too late
+                    ↓
+     Time was essential · Section 55
+                    ↓
+      B may reject the late delivery
+```
 
 ---
 
@@ -666,6 +688,15 @@ According to **Section 2(f)** of the Indian Contract Act, 1872:
 
 You promise Rahul your RR310 in exchange for ₹1,50,000. Rahul promises to pay that sum in exchange for the bike. Each promise is made in return for the other. These are reciprocal promises under Section 2(f).
 
+```text
+   You                        Rahul
+    |                           |
+    +── promise the RR310 ─────→+
+    +←── promises ₹1,50,000 ────+
+
+       Reciprocal promises · 2(f)
+```
+
 ---
 
 ## 2. Types of Reciprocal Promises
@@ -846,6 +877,17 @@ A promises to deliver 100 bags of cement to B on 10 January. At the agreed time 
 
 **Attempted performance:** B refuses them without justification. A made a valid tender. Under Section 38, A is not responsible for the resulting non-performance and does not lose contractual rights merely because B refused.
 
+```text
+   A offers all 100 bags on valid terms
+                    |
+         Does B accept delivery?
+         /                     \
+        YES                    NO
+         |                     |
+ Actual performance    Valid tender · 38
+ Delivery complete     B refused delivery
+```
+
 ### 4. Essentials of a Valid Tender — Section 38
 
 A valid tender must satisfy the following conditions:
@@ -947,6 +989,16 @@ Demand of performance means the exercise of a legal right to require the promiso
 A agrees to sell a motorcycle to B for ₹1,00,000. B pays. When A delays delivery, B’s neighbour C demands that A hand over the motorcycle to C.
 
 B is the promisee and can require delivery. C is neither a party nor B’s authorised representative. Knowing that B has paid does not give C an independent right to demand performance.
+
+```text
+ A  ←── ₹1,00,000 ──  B (buyer)
+ A  ─── motorcycle ─→ B
+                      |
+             B can demand delivery
+
+ C = neighbour, no authority
+ C cannot demand delivery to himself
+```
 
 ### 4. Persons Entitled to Demand Performance
 
@@ -1052,6 +1104,17 @@ Sections 46 to 50 govern the relevant rules.
 A must deliver 50 bags of rice to B’s warehouse on 10 January without waiting for a request. The warehouse opens from 9 a.m. to 5 p.m. A arrives at 11 p.m. on 10 January and finds it closed.
 
 A chose the right date and place but the wrong time. Under Section 47, delivery should have been offered during usual business hours. B is not at fault for failing to receive the rice that night.
+
+```text
+     Warehouse hours · 10 January
+
+  9 a.m.           5 p.m.       11 p.m.
+    |================|             |
+   Opens           Closes       A arrives
+                                   |
+                     Outside usual hours
+                     Invalid tender · 47
+```
 
 ### 4. Legal Provisions
 
@@ -1276,6 +1339,15 @@ A party is excused from performance to the extent that the Contract Act or anoth
 A hires B to paint two rooms. A unlocks the first room but keeps the second locked despite B’s request for entry.
 
 B can paint the first room independently and must do so. Under Section 67, B is excused only from the non-performance caused by A’s refusal of access to the second room.
+
+```text
+       A hires B to paint two rooms
+                    |
+         /                     \
+     Open room            Locked room
+    B has access        A denies access
+    B must paint       Excused here · 67
+```
 
 #### 4. Grounds and their effects
 

@@ -64,6 +64,15 @@ A promises to deliver his motorcycle to B in exchange for ₹1,00,000. A hands o
 
 Neither party had to cancel the agreement. The contract is discharged by performance because each has done exactly what was promised.
 
+```text
+  A  ───── motorcycle ─────→  B
+  A  ←──── ₹1,00,000 ──────  B
+                 |
+       Both promises fulfilled
+                 ↓
+       Discharge by performance
+```
+
 ### 4. Various Modes of Discharge of Contract
 
 Draw this flowchart in your examination:
@@ -262,6 +271,17 @@ A agrees to sell a car to B for ₹5 lakh. Before either pays or delivers, B ask
 
 B’s request alone would not release either party. Once both agree to cancel, Section 62 applies: A need not deliver the car and B need not pay. This is mutual rescission.
 
+```text
+  B asks to cancel the ₹5 lakh car sale
+                    |
+         Does A agree to cancel?
+         /                     \
+        YES                    NO
+         |                     |
+   Both released         Request alone
+  Rescission · 62       does not cancel
+```
+
 ### 4. Modes of Discharge by Agreement
 
 **A. Novation — Section 62**
@@ -350,6 +370,16 @@ According to Section 62:
 A agrees to sell a motorcycle to B for ₹1,50,000. Before delivery, A and B agree to call off the sale and release each other from their promises.
 
 The price has not merely been reduced or postponed. The entire bargain has ended by mutual rescission under Section 62. Neither party commits a breach by not going ahead.
+
+```text
+      Motorcycle sale for ₹1,50,000
+                    ↓
+  Before delivery, both agree to cancel
+                    ↓
+    No duty to deliver or pay remains
+                    ↓
+    Mutual rescission, not breach · 62
+```
 
 ---
 
@@ -622,6 +652,18 @@ According to **Section 39 of the Indian Contract Act, 1872:**
 A agrees to sell his motorcycle to B for ₹1,50,000, with delivery and payment on 10 January. On that day B arrives ready to pay. A refuses to hand over the motorcycle without a lawful excuse.
 
 This is **actual breach** because A first refuses when delivery is due. B may claim compensation under Section 73 for loss caused by the refusal, such as a reasonable extra cost of obtaining a comparable motorcycle.
+
+```text
+     10 January · Delivery falls due
+                    ↓
+        B is ready with ₹1,50,000
+                    ↓
+   A refuses to deliver without excuse
+                    ↓
+      Actual breach on the due date
+                    ↓
+  Prove the resulting loss · Section 73
+```
 
 ---
 
@@ -1037,6 +1079,21 @@ A agrees to supply B with 100 bags of cement on 10 January at ₹500 per bag. On
 
 B need not wait until 10 January to act. The additional cost is **100 × ₹20 = ₹2,000**. B may claim that proven difference under Section 73, not the entire price of the replacement cement.
 
+```text
+ 5 Jan   A refuses the 10 Jan delivery
+             ↓
+         B accepts the refusal
+             ↓
+         B buys 100 replacement bags
+
+      New rate       ₹520 per bag
+    − Agreed rate    ₹500 per bag
+      ───────────────────────────
+      Difference      ₹20 per bag
+
+     100 × ₹20 = ₹2,000 extra cost
+```
+
 ## 4. Remedies Available for Breach of Contract
 
 ### A. Rescission of Contract — Page 77
@@ -1161,6 +1218,16 @@ Unlike discharge by agreement, discharge by operation of law takes place because
 B engages a particular artist to paint B’s portrait for ₹50,000 because B wants that artist’s distinctive style. The artist dies before completing it.
 
 B cannot require the artist’s children to finish the portrait or appoint another painter. The promise required that artist’s personal skill and ends on death. An ordinary obligation to repay money, by contrast, may survive against the estate.
+
+```text
+    B chose this artist for a portrait
+                    ↓
+    The artist dies before completion
+                    ↓
+   Personal skill cannot pass to heirs
+                    ↓
+          The duty to paint ends
+```
 
 ---
 
@@ -1558,6 +1625,18 @@ B books A’s particular marriage hall for 20 December for ₹1 lakh. On 15 Dece
 
 The hall existed when they contracted. Performance became impossible **on 15 December**, not when the wedding date arrived. The contract became void then under Section 56. Neither party must perform the remaining promises, and any advance received must be restored under Section 65.
 
+```text
+ Before 15 Dec   Valid hall booking
+       |
+    15 Dec       Fire destroys the hall
+       |         Contract ends now · 56
+       |
+    20 Dec       Wedding date
+                 No further performance
+
+ Any advance → restore under Section 65
+```
+
 ---
 
 ## 4. Essentials of the Doctrine of Frustration
@@ -1929,6 +2008,17 @@ A agrees to let B use a particular hall for a wedding. The contract says nothing
 
 If the agreement instead expressly provided for cancellation and a refund if the hall burnt down, the parties would already have agreed what should happen. The court would first apply that clause under Section 32.
 
+```text
+     The only agreed hall burns down
+                    |
+  Does a contract term cover this fire?
+         /                     \
+        YES                    NO
+         |                     |
+  Apply that term      Test impossibility
+     Section 32            Section 56
+```
+
 ### 4. Types of Impossibility
 
 **① Initial Impossibility**
@@ -2027,6 +2117,19 @@ A pays B ₹10,000. Which debt is reduced?
 - **Neither chooses:** The payment clears January’s ₹10,000 debt first (Section 61).
 
 These are three possible results of the same payment, not three payments.
+
+```text
+       One payment of ₹10,000
+
+ If A directs February:
+      ₹20,000 − ₹10,000 = ₹10,000 left
+
+ If A is silent and B selects March:
+      ₹30,000 − ₹10,000 = ₹20,000 left
+
+ If neither allocates: January first
+      ₹10,000 − ₹10,000 = ₹0 left
+```
 
 ---
 

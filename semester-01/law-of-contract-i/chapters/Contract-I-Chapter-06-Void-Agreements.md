@@ -66,6 +66,16 @@ A agrees to pay B ₹50,000 to bribe an official and obtain a government job for
 
 The agreed means of obtaining the job is bribery. The object is unlawful under Section 23, so the court will not enforce the agreement even though both parties consented.
 
+```text
+         A wants a government job
+                    ↓
+ A offers B ₹50,000 to bribe an official
+                    ↓
+      The agreed means are unlawful
+                    ↓
+   Section 23: no court can enforce it
+```
+
 ### 4. Circumstances Under Which an Object Is Unlawful
 
 Under Section 23, an object is unlawful in the following six circumstances:
@@ -174,6 +184,16 @@ A promises B, an adult, ₹5 lakh in return for B’s promise never to marry. B 
 
 B cannot enforce the promise. Section 26 makes the agreement void because it restrains B’s freedom to marry. Remaining unmarried does not cure that defect.
 
+```text
+  ₹5 lakh for B’s promise never to marry
+                    ↓
+              B is an adult
+                    ↓
+   Marriage is restrained · Section 26
+                    ↓
+       B cannot enforce the payment
+```
+
 ### 4. Characteristics
 
 - It restricts the freedom of marriage.
@@ -228,6 +248,17 @@ According to **Section 26:**
 ### 3. Illustration
 
 A tells B, an adult, “I will pay you ₹5 lakh if you promise never to marry.” B agrees. The payment is the price of giving up the freedom to marry, not a wedding gift. The agreement is void under Section 26.
+
+```text
+       A promises an adult ₹5 lakh
+                    |
+      Must B promise never to marry?
+         /                     \
+        YES                    NO
+         |                     |
+   Restraint · 26      No such restraint
+   Agreement void      Check other rules
+```
 
 ### 4. Characteristics
 
@@ -316,6 +347,16 @@ A and B run competing shops in Nagpur. A offers B ₹2 lakh to close permanently
 
 The restriction prevents B from carrying on a lawful trade. Under Section 27 the restraint is void, and A cannot enforce it simply because B accepted the payment terms.
 
+```text
+     ₹2 lakh to close the rival shop
+                    ↓
+      Permanent ban on similar trade
+                    ↓
+           No sale of goodwill
+                    ↓
+      Section 27: restraint is void
+```
+
 ### 4. Exceptions and Permissible Restrictions
 
 **① Sale of Goodwill**
@@ -385,6 +426,17 @@ According to **Section 27:**
 Two Nagpur shopkeepers compete for the same customers. A offers B ₹2 lakh to stop trading and never run a similar business again. B accepts, but later opens another shop.
 
 A cannot rely on that restraint to stop B. This is a payment to remove competition, not a sale of goodwill subject to reasonable local limits. Section 27 applies.
+
+```text
+     The rival shop reopens in Nagpur
+                    |
+   Was goodwill sold with the business?
+         /                     \
+        YES                    NO
+         |                     |
+ Test the scope of      No goodwill sale
+   the exception         Ban fails here
+```
 
 ### 4. Exceptions to the General Rule
 
@@ -547,6 +599,16 @@ In simple words, a wagering agreement is a betting agreement in which the partie
 A and B agree that B will pay A ₹10,000 if India wins a cricket match, and A will pay B ₹10,000 if Australia wins. Neither has any other interest in the match. India wins, but B refuses to pay.
 
 A has won the bet, not an enforceable debt. Under Section 30, A cannot sue for the winnings. The saving for contributions towards certain horse-race prizes does not apply to this bet.
+
+```text
+    Only the stake matters to A and B
+                    ↓
+   India wins: B refuses to pay ₹10,000
+                    ↓
+    The result settles who won the bet
+                    ↓
+   Section 30 bars a suit for winnings
+```
 
 ### 4. Essential Elements of Wagering Agreement
 
@@ -928,6 +990,16 @@ A void agreement does not create legally enforceable contractual obligations bet
 A promises B ₹50,000 to steal C’s motorcycle. B agrees and later demands the money.
 
 The parties agreed on the act and the payment, but theft is forbidden by law. Section 23 makes the agreement void. B cannot recover the promised ₹50,000 through a suit on the agreement.
+
+```text
+         A promises ₹50,000 to B
+                    ↓
+    B promises to steal C’s motorcycle
+                    ↓
+        Theft is forbidden by law
+                    ↓
+   Section 23: B cannot sue for payment
+```
 
 ### 4. Characteristics of Void Agreements
 

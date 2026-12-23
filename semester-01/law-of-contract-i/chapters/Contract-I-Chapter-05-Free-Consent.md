@@ -63,6 +63,14 @@ This is called **Consensus ad idem**, meaning meeting of minds.
 
 **Example:** A offers to sell his RR310 to B for ₹1 lakh. B accepts, referring to the very same motorcycle and price. They agree on the same thing in the same sense, so consent exists under Section 13.
 
+```text
+        A means RR310 for ₹1 lakh
+                    ↓
+   B means the same RR310 at that price
+                    ↓
+  Same thing, same sense → consent · 13
+```
+
 ### 3. Meaning of Free Consent — Section 14
 
 Consent is said to be free when it is not caused by:
@@ -296,6 +304,16 @@ B threatens to harm A’s family unless A sells a house for ₹10 lakh. A signs 
 
 **Free consent is absent:** The threat caused A to agree. A, as the affected party, may avoid the sale.
 
+```text
+      Same house and price → consent
+                    ↓
+       B’s threat caused A to sign
+                    ↓
+           Consent was not free
+                    ↓
+    A may avoid the sale · Section 19
+```
+
 ### 6. Conclusion
 
 Every valid contract requires free consent. Mere agreement between the parties is insufficient if their consent has been improperly obtained.
@@ -433,6 +451,17 @@ This principle is known as **Consensus ad idem**, which means **meeting of minds
 You own a Royal Enfield Classic 350 and a TVS Apache RR310. You tell a friend, “I will sell you my bike for ₹1 lakh.” Your friend agrees.
 
 You mean the Royal Enfield; your friend means the RR310. Neither the words nor the circumstances identify which bike is meant. Even though the price matches, there is no agreement on the subject matter and therefore no consent.
+
+```text
+             “My bike”
+                 |
+       /                   \
+   Seller means         Buyer means
+   Royal Enfield          RR310
+       \                   /
+        No common subject
+        No consent · 13
+```
 
 ## 3. Essentials of Consent
 
@@ -586,6 +615,19 @@ It is defined under **Section 15 of the Indian Contract Act, 1872**.
 
 In both cases B understands the terms but does not choose freely. The coercion under Section 15 makes the contract voidable at B’s option under Section 19.
 
+```text
+             Why did B sign?
+                    |
+         /                     \
+   Threat to life        Gold withheld
+ House for ₹5 lakh     B wants gold back
+  B signs in fear      B signs to get it
+         \                     /
+              Coercion · 15
+                    ↓
+        B may avoid the deal · 19
+```
+
 ### 4. Landmark Case
 
 **Ranganayakamma v. Alwar Setti (1889)**
@@ -724,6 +766,17 @@ In simple words, fraud means intentionally deceiving another person to obtain hi
 A’s motorcycle has travelled 50,000 km. Before showing it to B, A deliberately changes the odometer to 10,000 km. Believing the lower reading, B agrees to pay ₹1,50,000.
 
 The altered reading is evidence of deliberate concealment under Section 17. Because it induced the purchase, B may avoid the sale under Section 19. If B already knew the true mileage and bought it anyway, the deception would not have caused B’s consent.
+
+```text
+     A changes 50,000 km to 10,000 km
+                    |
+  Did the false reading induce B to buy?
+         /                     \
+        YES                    NO
+         |                     |
+    B may avoid           No avoidance
+   the sale · 19       on that lie alone
+```
 
 ### 4. Essential Ingredients of Fraud
 
@@ -920,6 +973,18 @@ A sells a motorcycle to B for ₹1,50,000. Without checking its history, A confi
 
 A made an unsupported assertion believed to be true. This is misrepresentation under Section 18. B may ordinarily avoid the sale under Section 19, subject to the ordinary-diligence exception.
 
+```text
+  A says “no accident” without checking
+                    ↓
+      A believes it. B relies on it.
+                    ↓
+    A serious accident comes to light
+                    ↓
+      Misrepresentation · Section 18
+                    ↓
+    Test relief and exception under 19
+```
+
 ### 4. Types of Misrepresentation
 
 **① Positive Assertion**
@@ -1024,6 +1089,17 @@ A sells B a motorcycle that has travelled 50,000 km. B buys it because A says it
 **Misrepresentation:** A honestly believes the previous owner’s account and states it as a fact without sufficient grounds.
 
 The mileage and B’s reliance are identical. What changes is whether A believed the statement to be true.
+
+```text
+   Actual: 50,000 km. A says 10,000 km.
+                    |
+   Did A know the statement was false?
+         /                     \
+        YES                    NO
+         |                     |
+   Deliberate lie      Honest, no grounds
+     Fraud · 17        Misrepresentation
+```
 
 ### 4. Distinction Between Fraud and Misrepresentation
 
@@ -1139,6 +1215,18 @@ The Indian Contract Act, 1872, deals with mistake under Sections 20, 21 and 22.
 A agrees to sell a particular horse to B for ₹50,000. Both believe the horse is alive. It had died the previous night, before either party agreed to the sale.
 
 The mistake concerns the existence of the horse, not its market value. Both parties were mistaken about an essential fact, so the agreement is void under Section 20. There was never a valid contract to discharge later.
+
+```text
+       Horse dies during the night
+                    ↓
+    Next day both believe it is alive
+                    ↓
+       Both agree to a ₹50,000 sale
+                    ↓
+      Shared mistake about existence
+                    ↓
+     Void from the start · Section 20
+```
 
 ### 4. Types of Mistake
 
@@ -1270,6 +1358,17 @@ The legal protection is based on her actual circumstances and vulnerability, not
 A, a pardanashin woman, owns agricultural land. Her relative B says that a document merely authorises him to manage it. A puts her thumb impression on it. The document actually transfers the land to B.
 
 The thumb impression shows that A marked the document, not that she understood the transfer. Where the protective rule applies, B must show that A understood the nature and effect of the deed and executed it freely. Without that proof, B cannot rely on the mark alone.
+
+```text
+  Management paper or transfer of land?
+                    |
+  Can B prove informed, free execution?
+         /                     \
+        YES                    NO
+         |                     |
+ Evidence supports      Thumbprint alone
+      the deed          is insufficient
+```
 
 ### 4. Legal Protection Available to Pardanashin Women
 

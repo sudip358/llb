@@ -61,6 +61,16 @@ A drives into a paid car park, reads the displayed charges and hands the keys to
 
 By handing over the keys, A offers to use the service at the displayed rate. The attendant accepts by parking the car. Under Section 9, their conduct shows agreement even though neither says “I agree.”
 
+```text
+        A sees the parking charges
+                    ↓
+     A hands over keys: implied offer
+                    ↓
+     Attendant parks car: acceptance
+                    ↓
+     Agreement by conduct · Section 9
+```
+
 ### 4. Characteristics of Implied Offer
 
 **① Made through conduct**
@@ -505,6 +515,15 @@ A posts a letter offering to sell a house to B for ₹20 lakh. Before receiving 
 
 The terms match, but neither letter responds to the other. They are cross-offers. Without acceptance, there is no contract.
 
+```text
+ A   ── offers to sell for ₹20 lakh ─→  B
+ A   ←─ offers to buy for ₹20 lakh ──  B
+
+ Both letters sent independently
+ Neither is an acceptance
+ Cross-offers → no contract yet
+```
+
 ### 4. Meaning of Counter Offer
 
 When the person to whom an offer is made accepts it with certain changes, modifications or new conditions, it amounts to a counter offer.
@@ -514,6 +533,16 @@ A counter offer generally results in the rejection of the original offer and the
 **Illustration:**
 
 A offers B a laptop for ₹50,000. B says, “I will pay ₹40,000 only.” B has changed the price and made a counter-offer. A is now free to accept or reject ₹40,000. B has not bought the laptop.
+
+```text
+       A asks ₹50,000 for a laptop
+                    ↓
+       B insists on ₹40,000 instead
+                    ↓
+        New price → counter-offer
+                    ↓
+   A must accept for a sale at ₹40,000
+```
 
 ### 5. Characteristics of Counter Offer
 
@@ -802,6 +831,17 @@ Acceptance may be communicated through spoken words, writing or conduct, includi
 ### 4. Illustration
 
 A offers his motorcycle to B for ₹1,00,000. B replies, “I accept your offer at ₹1,00,000.” This is unqualified acceptance. If B had said, “Only if you replace both tyres,” B would have introduced a new condition instead.
+
+```text
+    A offers a motorcycle for ₹1 lakh
+                    |
+       Does B insist on new tyres?
+         /                     \
+        YES                    NO
+         |                     |
+   New condition       Same terms agreed
+   Counter-offer        Valid acceptance
+```
 
 ### 5. Landmark Case Law
 

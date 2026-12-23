@@ -62,6 +62,16 @@ You promise to deliver your motorcycle to me, and I promise to pay you ₹2,00,0
 
 Each promise is the consideration for the other. We need not exchange the money and keys immediately.
 
+```text
+   Seller                    Buyer
+     |                          |
+     +── promises motorcycle ──→+
+     +←── promises ₹2,00,000 ───+
+
+   Each promise is consideration
+     for the other promise.
+```
+
 ## 2. Bare Act Definition — Section 2(d)
 
 > “When, at the desire of the promisor, the promisee or any other person has done or abstained from doing, or does or abstains from doing, or promises to do or to abstain from doing, something, such act or abstinence or promise is called a consideration for the promise.”
@@ -321,6 +331,16 @@ However, a fresh promise to pay such a debt is enforceable if:
 - The promise may cover the whole debt or part of it.
 
 **Example:** A borrowed ₹1 lakh from B. After the limitation period expired, A signed a written promise to repay ₹60,000. Under Section 25(3), B can sue on that fresh promise for ₹60,000. The writing does not revive the entire ₹1 lakh.
+
+```text
+          Original loan: ₹1 lakh
+                    ↓
+     Time to sue on old debt expires
+                    ↓
+   New written, signed promise: ₹60,000
+                    ↓
+      Section 25(3) → claim ₹60,000
+```
 
 **Remember:** Writing and signature are required. Registration is not necessary.
 
@@ -842,6 +862,16 @@ Section 23 provides:
 A offers B ₹10,000 to prepare a false university marksheet. B agrees. If B makes the document and A refuses to pay, can B enforce the promise?
 
 No. A offered money in exchange for falsifying a record. The promised act and the purpose of the bargain are unlawful under Section 23. Agreement on the price cannot make the bargain enforceable.
+
+```text
+      ₹10,000 for a false marksheet
+                    ↓
+      The parties agree on the price
+                    ↓
+       The work itself is unlawful
+                    ↓
+    Section 23: no enforceable bargain
+```
 
 ### 4. Circumstances Making Consideration or Object Unlawful
 

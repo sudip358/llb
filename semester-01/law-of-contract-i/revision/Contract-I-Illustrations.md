@@ -32,6 +32,18 @@ A offers to sell his motorcycle to B for ₹1,00,000. B accepts that price witho
 
 A’s promise to deliver the motorcycle and B’s promise to pay are consideration for each other. The sale is lawful and not expressly void. It therefore satisfies Section 10: each party can require the other to perform as agreed.
 
+```text
+   A offers the motorcycle for ₹1 lakh
+                    ↓
+   B accepts without changing the price
+                    ↓
+       Bike for payment: agreement
+                    ↓
+    Section 10 requirements satisfied
+                    ↓
+           Enforceable contract
+```
+
 ---
 
 <a name="illustration-1-3"></a>
@@ -119,6 +131,16 @@ A then says, “I offer to sell you this desk for ₹2,000. Let me know today.�
 A drives into a paid car park, reads the displayed charges and hands the keys to the attendant. Without speaking, the attendant takes the keys and parks the car.
 
 By handing over the keys, A offers to use the service at the displayed rate. The attendant accepts by parking the car. Under Section 9, their conduct shows agreement even though neither says “I agree.”
+
+```text
+        A sees the parking charges
+                    ↓
+     A hands over keys: implied offer
+                    ↓
+     Attendant parks car: acceptance
+                    ↓
+     Agreement by conduct · Section 9
+```
 
 ---
 
@@ -314,6 +336,16 @@ A offers B ₹10,000 to prepare a false university marksheet. B agrees. If B mak
 
 No. A offered money in exchange for falsifying a record. The promised act and the purpose of the bargain are unlawful under Section 23. Agreement on the price cannot make the bargain enforceable.
 
+```text
+      ₹10,000 for a false marksheet
+                    ↓
+      The parties agree on the price
+                    ↓
+       The work itself is unlawful
+                    ↓
+    Section 23: no enforceable bargain
+```
+
 ---
 
 <a name="illustration-3-7"></a>
@@ -360,6 +392,16 @@ Payment cannot cure    exchange of value
 A, aged 16, buys a motorcycle from B on credit for ₹1,00,000 for weekend rides. A takes delivery but does not pay. B sues for the agreed price.
 
 The relevant date is the date of the agreement. A was then a minor and lacked capacity under Section 11. B cannot enforce A’s promise to pay merely because A took delivery.
+
+```text
+     A buys the motorcycle on credit
+                    ↓
+    A was 16 when the promise was made
+                    ↓
+   No contractual capacity · Section 11
+                    ↓
+   B cannot enforce the ₹1 lakh promise
+```
 
 ---
 
@@ -438,6 +480,19 @@ Minor’s undertaking    Check beneficiary
 
 In both cases B understands the terms but does not choose freely. The coercion under Section 15 makes the contract voidable at B’s option under Section 19.
 
+```text
+             Why did B sign?
+                    |
+         /                     \
+   Threat to life        Gold withheld
+ House for ₹5 lakh     B wants gold back
+  B signs in fear      B signs to get it
+         \                     /
+              Coercion · 15
+                    ↓
+        B may avoid the deal · 19
+```
+
 ---
 
 <a name="illustration-5-3"></a>
@@ -483,6 +538,18 @@ A sells a motorcycle to B for ₹1,50,000. Without checking its history, A confi
 
 A made an unsupported assertion believed to be true. This is misrepresentation under Section 18. B may ordinarily avoid the sale under Section 19, subject to the ordinary-diligence exception.
 
+```text
+  A says “no accident” without checking
+                    ↓
+      A believes it. B relies on it.
+                    ↓
+    A serious accident comes to light
+                    ↓
+      Misrepresentation · Section 18
+                    ↓
+    Test relief and exception under 19
+```
+
 ---
 
 <a name="illustration-5-5"></a>
@@ -498,6 +565,17 @@ A made an unsupported assertion believed to be true. This is misrepresentation u
 A’s motorcycle has travelled 50,000 km. Before showing it to B, A deliberately changes the odometer to 10,000 km. Believing the lower reading, B agrees to pay ₹1,50,000.
 
 The altered reading is evidence of deliberate concealment under Section 17. Because it induced the purchase, B may avoid the sale under Section 19. If B already knew the true mileage and bought it anyway, the deception would not have caused B’s consent.
+
+```text
+     A changes 50,000 km to 10,000 km
+                    |
+  Did the false reading induce B to buy?
+         /                     \
+        YES                    NO
+         |                     |
+    B may avoid           No avoidance
+   the sale · 19       on that lie alone
+```
 
 ---
 
@@ -519,6 +597,17 @@ A sells B a motorcycle that has travelled 50,000 km. B buys it because A says it
 
 The mileage and B’s reliance are identical. What changes is whether A believed the statement to be true.
 
+```text
+   Actual: 50,000 km. A says 10,000 km.
+                    |
+   Did A know the statement was false?
+         /                     \
+        YES                    NO
+         |                     |
+   Deliberate lie      Honest, no grounds
+     Fraud · 17        Misrepresentation
+```
+
 ---
 
 <a name="illustration-5-7"></a>
@@ -535,6 +624,18 @@ A agrees to sell a particular horse to B for ₹50,000. Both believe the horse i
 
 The mistake concerns the existence of the horse, not its market value. Both parties were mistaken about an essential fact, so the agreement is void under Section 20. There was never a valid contract to discharge later.
 
+```text
+       Horse dies during the night
+                    ↓
+    Next day both believe it is alive
+                    ↓
+       Both agree to a ₹50,000 sale
+                    ↓
+      Shared mistake about existence
+                    ↓
+     Void from the start · Section 20
+```
+
 ---
 
 <a name="illustration-5-8"></a>
@@ -550,6 +651,17 @@ The mistake concerns the existence of the horse, not its market value. Both part
 A, a pardanashin woman, owns agricultural land. Her relative B says that a document merely authorises him to manage it. A puts her thumb impression on it. The document actually transfers the land to B.
 
 The thumb impression shows that A marked the document, not that she understood the transfer. Where the protective rule applies, B must show that A understood the nature and effect of the deed and executed it freely. Without that proof, B cannot rely on the mark alone.
+
+```text
+  Management paper or transfer of land?
+                    |
+  Can B prove informed, free execution?
+         /                     \
+        YES                    NO
+         |                     |
+ Evidence supports      Thumbprint alone
+      the deed          is insufficient
+```
 
 ---
 
@@ -571,6 +683,16 @@ A promises B ₹50,000 to steal C’s motorcycle. B agrees and later demands the
 
 The parties agreed on the act and the payment, but theft is forbidden by law. Section 23 makes the agreement void. B cannot recover the promised ₹50,000 through a suit on the agreement.
 
+```text
+         A promises ₹50,000 to B
+                    ↓
+    B promises to steal C’s motorcycle
+                    ↓
+        Theft is forbidden by law
+                    ↓
+   Section 23: B cannot sue for payment
+```
+
 ---
 
 <a name="illustration-6-2"></a>
@@ -588,6 +710,16 @@ A agrees to pay B ₹50,000 to bribe an official and obtain a government job for
 
 The agreed means of obtaining the job is bribery. The object is unlawful under Section 23, so the court will not enforce the agreement even though both parties consented.
 
+```text
+         A wants a government job
+                    ↓
+ A offers B ₹50,000 to bribe an official
+                    ↓
+      The agreed means are unlawful
+                    ↓
+   Section 23: no court can enforce it
+```
+
 ---
 
 <a name="illustration-6-3"></a>
@@ -604,6 +736,16 @@ A promises B, an adult, ₹5 lakh in return for B’s promise never to marry. B 
 
 B cannot enforce the promise. Section 26 makes the agreement void because it restrains B’s freedom to marry. Remaining unmarried does not cure that defect.
 
+```text
+  ₹5 lakh for B’s promise never to marry
+                    ↓
+              B is an adult
+                    ↓
+   Marriage is restrained · Section 26
+                    ↓
+       B cannot enforce the payment
+```
+
 ---
 
 <a name="illustration-6-3-2"></a>
@@ -617,6 +759,17 @@ B cannot enforce the promise. Section 26 makes the agreement void because it res
 ##### 3. Illustration  /  Second version
 
 A tells B, an adult, “I will pay you ₹5 lakh if you promise never to marry.” B agrees. The payment is the price of giving up the freedom to marry, not a wedding gift. The agreement is void under Section 26.
+
+```text
+       A promises an adult ₹5 lakh
+                    |
+      Must B promise never to marry?
+         /                     \
+        YES                    NO
+         |                     |
+   Restraint · 26      No such restraint
+   Agreement void      Check other rules
+```
 
 ---
 
@@ -634,6 +787,16 @@ A and B run competing shops in Nagpur. A offers B ₹2 lakh to close permanently
 
 The restriction prevents B from carrying on a lawful trade. Under Section 27 the restraint is void, and A cannot enforce it simply because B accepted the payment terms.
 
+```text
+     ₹2 lakh to close the rival shop
+                    ↓
+      Permanent ban on similar trade
+                    ↓
+           No sale of goodwill
+                    ↓
+      Section 27: restraint is void
+```
+
 ---
 
 <a name="illustration-6-4-2"></a>
@@ -649,6 +812,17 @@ The restriction prevents B from carrying on a lawful trade. Under Section 27 the
 Two Nagpur shopkeepers compete for the same customers. A offers B ₹2 lakh to stop trading and never run a similar business again. B accepts, but later opens another shop.
 
 A cannot rely on that restraint to stop B. This is a payment to remove competition, not a sale of goodwill subject to reasonable local limits. Section 27 applies.
+
+```text
+     The rival shop reopens in Nagpur
+                    |
+   Was goodwill sold with the business?
+         /                     \
+        YES                    NO
+         |                     |
+ Test the scope of      No goodwill sale
+   the exception         Ban fails here
+```
 
 ---
 
@@ -698,6 +872,16 @@ A and B agree that B will pay A ₹10,000 if India wins a cricket match, and A w
 
 A has won the bet, not an enforceable debt. Under Section 30, A cannot sue for the winnings. The saving for contributions towards certain horse-race prizes does not apply to this bet.
 
+```text
+    Only the stake matters to A and B
+                    ↓
+   India wins: B refuses to pay ₹10,000
+                    ↓
+    The result settles who won the bet
+                    ↓
+   Section 30 bars a suit for winnings
+```
+
 ---
 
 <a name="a-7"></a>
@@ -719,6 +903,17 @@ Under a valid fire policy, insurer A promises to pay B ₹1,00,000 if a covered 
 
 The premium purchases cover; it is not the event that triggers payment. If a covered fire destroys the house during the year, B can claim under the policy. If the year ends without that event, B cannot demand the ₹1,00,000. The fire is the uncertain collateral event under Section 31.
 
+```text
+      One-year policy: ₹1 lakh cover
+                    |
+ Covered fire destroys house during term?
+         /                     \
+        YES                    NO
+         |                     |
+    B may claim         No covered loss
+  under the policy       No payment due
+```
+
 ---
 
 <a name="illustration-7-2"></a>
@@ -734,6 +929,18 @@ The premium purchases cover; it is not the event that triggers payment. If a cov
 A agrees to buy B’s car for ₹5 lakh only if a named bank grants A a specified loan. While the application is pending, B cannot insist on payment.
 
 If the bank grants the loan, the condition is satisfied. If obtaining that particular loan becomes impossible, the contract becomes void under Section 32. A delay in processing the application is not, by itself, impossibility.
+
+```text
+        ₹5 lakh car purchase
+       Depends on a named loan
+                    |
+      +-------------+-------------+
+      |             |             |
+   Pending       Granted      Impossible
+      |             |             |
+     Wait        Condition      Contract
+                 satisfied      void · 32
+```
 
 ---
 
@@ -753,6 +960,15 @@ If the bank grants the loan, the condition is satisfied. If obtaining that parti
 
 Both outcomes are uncertain. The difference is that A has an interest in keeping his motorcycle safe even without insurance. The bettors have no corresponding interest beyond the bet.
 
+```text
+  What can be lost apart from the stake?
+                    |
+         /                     \
+  Motorcycle theft        Cricket bet
+  An asset is lost       Only the stake
+  Insurance cover          Wager · 30
+```
+
 ---
 
 <a name="illustration-7-3"></a>
@@ -768,6 +984,18 @@ Both outcomes are uncertain. The difference is that A has an interest in keeping
 A promises B the use of a particular marriage hall for a wedding. The agreement is unconditional. An accidental fire later destroys the only agreed hall, without fault by either party. No contract term allocates that risk.
 
 B did not bargain for a payment if a fire occurred. B bargained for the hall. Its destruction makes that performance impossible, so the contract becomes void under Section 56.
+
+```text
+    Promise: use of a particular hall
+                    ↓
+    Accidental fire destroys that hall
+                    ↓
+         No term covers the event
+                    ↓
+      Performance becomes impossible
+                    ↓
+      Section 56: future duties end
+```
 
 ---
 
@@ -791,6 +1019,17 @@ A promises to deliver 100 bags of cement to B on 10 January. At the agreed time 
 
 **Attempted performance:** B refuses them without justification. A made a valid tender. Under Section 38, A is not responsible for the resulting non-performance and does not lose contractual rights merely because B refused.
 
+```text
+   A offers all 100 bags on valid terms
+                    |
+         Does B accept delivery?
+         /                     \
+        YES                    NO
+         |                     |
+ Actual performance    Valid tender · 38
+ Delivery complete     B refused delivery
+```
+
 ---
 
 <a name="illustration-8-3"></a>
@@ -806,6 +1045,16 @@ A promises to deliver 100 bags of cement to B on 10 January. At the agreed time 
 A agrees to sell a motorcycle to B for ₹1,00,000. B pays. When A delays delivery, B’s neighbour C demands that A hand over the motorcycle to C.
 
 B is the promisee and can require delivery. C is neither a party nor B’s authorised representative. Knowing that B has paid does not give C an independent right to demand performance.
+
+```text
+ A  ←── ₹1,00,000 ──  B (buyer)
+ A  ─── motorcycle ─→ B
+                      |
+             B can demand delivery
+
+ C = neighbour, no authority
+ C cannot demand delivery to himself
+```
 
 ---
 
@@ -823,6 +1072,15 @@ A hires B to paint two rooms. A unlocks the first room but keeps the second lock
 
 B can paint the first room independently and must do so. Under Section 67, B is excused only from the non-performance caused by A’s refusal of access to the second room.
 
+```text
+       A hires B to paint two rooms
+                    |
+         /                     \
+     Open room            Locked room
+    B has access        A denies access
+    B must paint       Excused here · 67
+```
+
 ---
 
 <a name="illustration-8-5"></a>
@@ -839,6 +1097,17 @@ A must deliver 50 bags of rice to B’s warehouse on 10 January without waiting 
 
 A chose the right date and place but the wrong time. Under Section 47, delivery should have been offered during usual business hours. B is not at fault for failing to receive the rice that night.
 
+```text
+     Warehouse hours · 10 January
+
+  9 a.m.           5 p.m.       11 p.m.
+    |================|             |
+   Opens           Closes       A arrives
+                                   |
+                     Outside usual hours
+                     Invalid tender · 47
+```
+
 ---
 
 <a name="illustration-8-6"></a>
@@ -854,6 +1123,18 @@ A chose the right date and place but the wrong time. Under Section 47, delivery 
 B orders a wedding cake from A for the reception on 10 January. A knows it must arrive before 6 p.m. A brings it on 11 January, after the wedding is over.
 
 The cake may be perfectly made, but it can no longer serve the agreed purpose. Time was essential. Under Section 55, B may reject the late delivery and avoid the unperformed part. If B accepts it, B must give notice at acceptance to preserve a claim for delay compensation in these circumstances.
+
+```text
+     10 Jan before 6 p.m. · Cake due
+                    ↓
+      Wedding ends without the cake
+                    ↓
+      11 Jan · Cake arrives too late
+                    ↓
+     Time was essential · Section 55
+                    ↓
+      B may reject the late delivery
+```
 
 ---
 
@@ -930,6 +1211,15 @@ A promises to deliver his motorcycle to B in exchange for ₹1,00,000. A hands o
 
 Neither party had to cancel the agreement. The contract is discharged by performance because each has done exactly what was promised.
 
+```text
+  A  ───── motorcycle ─────→  B
+  A  ←──── ₹1,00,000 ──────  B
+                 |
+       Both promises fulfilled
+                 ↓
+       Discharge by performance
+```
+
 ---
 
 <a name="illustration-9-2"></a>
@@ -946,6 +1236,17 @@ A agrees to sell a car to B for ₹5 lakh. Before either pays or delivers, B ask
 
 B’s request alone would not release either party. Once both agree to cancel, Section 62 applies: A need not deliver the car and B need not pay. This is mutual rescission.
 
+```text
+  B asks to cancel the ₹5 lakh car sale
+                    |
+         Does A agree to cancel?
+         /                     \
+        YES                    NO
+         |                     |
+   Both released         Request alone
+  Rescission · 62       does not cancel
+```
+
 ---
 
 <a name="illustration-9-2-2"></a>
@@ -961,6 +1262,16 @@ B’s request alone would not release either party. Once both agree to cancel, S
 A agrees to sell a motorcycle to B for ₹1,50,000. Before delivery, A and B agree to call off the sale and release each other from their promises.
 
 The price has not merely been reduced or postponed. The entire bargain has ended by mutual rescission under Section 62. Neither party commits a breach by not going ahead.
+
+```text
+      Motorcycle sale for ₹1,50,000
+                    ↓
+  Before delivery, both agree to cancel
+                    ↓
+    No duty to deliver or pay remains
+                    ↓
+    Mutual rescission, not breach · 62
+```
 
 ---
 
@@ -980,6 +1291,18 @@ The price has not merely been reduced or postponed. The entire bargain has ended
 A agrees to sell his motorcycle to B for ₹1,50,000, with delivery and payment on 10 January. On that day B arrives ready to pay. A refuses to hand over the motorcycle without a lawful excuse.
 
 This is **actual breach** because A first refuses when delivery is due. B may claim compensation under Section 73 for loss caused by the refusal, such as a reasonable extra cost of obtaining a comparable motorcycle.
+
+```text
+     10 January · Delivery falls due
+                    ↓
+        B is ready with ₹1,50,000
+                    ↓
+   A refuses to deliver without excuse
+                    ↓
+      Actual breach on the due date
+                    ↓
+  Prove the resulting loss · Section 73
+```
 
 ---
 
@@ -1024,6 +1347,21 @@ A agrees to supply B with 100 bags of cement on 10 January at ₹500 per bag. On
 
 B need not wait until 10 January to act. The additional cost is **100 × ₹20 = ₹2,000**. B may claim that proven difference under Section 73, not the entire price of the replacement cement.
 
+```text
+ 5 Jan   A refuses the 10 Jan delivery
+             ↓
+         B accepts the refusal
+             ↓
+         B buys 100 replacement bags
+
+      New rate       ₹520 per bag
+    − Agreed rate    ₹500 per bag
+      ───────────────────────────
+      Difference      ₹20 per bag
+
+     100 × ₹20 = ₹2,000 extra cost
+```
+
 ---
 
 <a name="illustration-9-5"></a>
@@ -1040,6 +1378,16 @@ B engages a particular artist to paint B’s portrait for ₹50,000 because B wa
 
 B cannot require the artist’s children to finish the portrait or appoint another painter. The promise required that artist’s personal skill and ends on death. An ordinary obligation to repay money, by contrast, may survive against the estate.
 
+```text
+    B chose this artist for a portrait
+                    ↓
+    The artist dies before completion
+                    ↓
+   Personal skill cannot pass to heirs
+                    ↓
+          The duty to paint ends
+```
+
 ---
 
 <a name="illustration-9-6"></a>
@@ -1055,6 +1403,18 @@ B cannot require the artist’s children to finish the portrait or appoint anoth
 B books A’s particular marriage hall for 20 December for ₹1 lakh. On 15 December, an accidental fire destroys it without fault by either party. No term covers this event or requires a substitute venue.
 
 The hall existed when they contracted. Performance became impossible **on 15 December**, not when the wedding date arrived. The contract became void then under Section 56. Neither party must perform the remaining promises, and any advance received must be restored under Section 65.
+
+```text
+ Before 15 Dec   Valid hall booking
+       |
+    15 Dec       Fire destroys the hall
+       |         Contract ends now · 56
+       |
+    20 Dec       Wedding date
+                 No further performance
+
+ Any advance → restore under Section 65
+```
 
 ---
 
@@ -1099,6 +1459,17 @@ A agrees to let B use a particular hall for a wedding. The contract says nothing
 
 If the agreement instead expressly provided for cancellation and a refund if the hall burnt down, the parties would already have agreed what should happen. The court would first apply that clause under Section 32.
 
+```text
+     The only agreed hall burns down
+                    |
+  Does a contract term cover this fire?
+         /                     \
+        YES                    NO
+         |                     |
+  Apply that term      Test impossibility
+     Section 32            Section 56
+```
+
 ---
 
 <a name="illustration-9-8"></a>
@@ -1127,6 +1498,19 @@ A pays B ₹10,000. Which debt is reduced?
 
 These are three possible results of the same payment, not three payments.
 
+```text
+       One payment of ₹10,000
+
+ If A directs February:
+      ₹20,000 − ₹10,000 = ₹10,000 left
+
+ If A is silent and B selects March:
+      ₹30,000 − ₹10,000 = ₹20,000 left
+
+ If neither allocates: January first
+      ₹10,000 − ₹10,000 = ₹0 left
+```
+
 ---
 
 <a name="a-10"></a>
@@ -1147,6 +1531,17 @@ A agrees to deliver 100 bags of cement to B on 10 January for ₹50,000. On 5 Ja
 
 The remedy is compensation for the extra **₹2,000**, not reimbursement of ₹52,000. B would have spent ₹50,000 even if A had performed. The replacement invoice helps prove the difference under Section 73.
 
+```text
+    Cost of 100 replacement bags
+
+   Reasonable new price       ₹52,000
+ − Original unpaid price      ₹50,000
+   ──────────────────────────────────
+   Extra cost                  ₹2,000
+
+   Claim the difference, not ₹52,000.
+```
+
 ---
 
 <a name="illustration-10-3"></a>
@@ -1165,6 +1560,16 @@ A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably b
 - **₹10,000 extra cost:** A replacement purchase is an ordinary consequence of non-delivery. B may recover the reasonable difference on proof.
 - **₹5 lakh special profit:** This does not ordinarily follow from such a breach. Without knowledge of the special circumstances at formation, it is too remote under Section 73.
 
+```text
+  A fails to deliver goods · Section 73
+                    |
+         /                     \
+ Replacement goods       Unknown resale
+   ₹10,000 extra         ₹5 lakh profit
+   Ordinary loss          Special loss
+   Prove the cost       Too remote here
+```
+
 ---
 
 <a name="illustration-10-3-2"></a>
@@ -1181,6 +1586,17 @@ A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably b
 A fails to deliver goods sold for ₹50,000. B reasonably spends ₹60,000 obtaining identical goods. The extra ₹10,000 is an ordinary loss that B can claim on proof.
 
 B also loses an exceptional resale profit. A did not know of that deal when the contract was made. Section 73 ordinarily excludes this second loss as too remote.
+
+```text
+   Replacement cost         ₹60,000
+ − Price already agreed     ₹50,000
+   ────────────────────────────────
+   Ordinary loss            ₹10,000
+
+   Unknown special deal
+             ↓
+   Exceptional profit too remote · 73
+```
 
 ---
 
@@ -1202,6 +1618,18 @@ A enters into a valid agreement to sell a specified plot in Nagpur to B for ₹2
 
 B wants the agreed plot, not merely the advance back. B can seek an order directing A to execute the sale deed. B must prove continuing readiness and willingness to perform the essential obligations, and the court must check the statutory bars to specific performance.
 
+```text
+      B agrees to buy a Nagpur plot
+                    ↓
+ B pays advance and is ready to complete
+                    ↓
+ A refuses after receiving a better offer
+                    ↓
+    B seeks execution of the sale deed
+                    ↓
+  Court checks readiness and legal bars
+```
+
 ---
 
 <a name="illustration-10-5"></a>
@@ -1220,6 +1648,16 @@ B wants the agreed plot, not merely the advance back. B can seek an order direct
 A singer promises Theatre A to perform there exclusively for six months. In the third month the singer accepts a booking at rival Theatre B. Theatre A has fulfilled its own binding obligations.
 
 Theatre A may ask the court to restrain the rival performance during the agreed period. Under Section 42 of the Specific Relief Act, the court may enforce the promise **not to sing elsewhere** without ordering the singer to perform at Theatre A.
+
+```text
+ Singer booked by Theatre A for 6 months
+                    |
+         /                     \
+ Stop rival concert      Compel singing
+  Negative promise      Personal service
+Injunction possible        No forced
+   SRA Section 42         performance
+```
 
 ---
 
@@ -1264,6 +1702,18 @@ A books B’s particular marriage hall for ₹1 lakh and pays ₹30,000 in advan
 
 The contract becomes void under Section 56. A need not pay the remaining ₹70,000. Under Section 65, B must return the ₹30,000 already received. Returning that benefit is restitution, not damages for causing the fire.
 
+```text
+       Hall booking: ₹1,00,000
+   Accidental fire → contract void · 56
+                    |
+         /                     \
+   Already paid           Still unpaid
+      ₹30,000                ₹70,000
+         |                     |
+  B must return it       A need not pay
+    Section 65             Section 56
+```
+
 ---
 
 <a name="a-11"></a>
@@ -1284,6 +1734,18 @@ The contract becomes void under Section 56. A need not pay the remaining ₹70,0
 A intends to transfer ₹10,000 to a friend by UPI but selects the wrong payee. The money is credited to a stranger who has never dealt with A. The stranger says, “I never promised to pay you anything.”
 
 That is true, but it does not settle the matter. Section 72 requires the recipient to return money paid by mistake. This is a quasi-contractual obligation: the law imposes the duty even though the parties never agreed to it.
+
+```text
+          A sends ₹10,000 by UPI
+                    ↓
+      Wrong payee receives the money
+                    ↓
+   No agreement between A and the payee
+                    ↓
+    Law imposes the duty · Section 72
+                    ↓
+      Payee must return ₹10,000 to A
+```
 
 ---
 
@@ -1337,6 +1799,18 @@ A orders a phone for ₹25,000 on Amazon. Suppose the terms shown at checkout sa
 
 Assuming the other requirements of a valid contract are satisfied, the parties are now bound. Section 10A of the Information Technology Act recognises that the parties may form a contract electronically.
 
+```text
+        Phone ordered for ₹25,000
+                    ↓
+         A clicks and pays: offer
+                    ↓
+      “Order received”: receipt only
+                    ↓
+    Dispatch confirmation: acceptance
+                    ↓
+ Binding sale if other conditions are met
+```
+
 Other examples include:
 
 - Booking railway tickets through IRCTC.
@@ -1360,6 +1834,16 @@ Other examples include:
 A pays ₹50,000 for a laptop online. The seller confirms acceptance and promises delivery by 10 January. On that date the seller refuses, without lawful excuse, to deliver the laptop or return the money. This is an actual breach of the accepted order.
 
 A ends the contract and buys the same model elsewhere at the reasonable market price of ₹53,000. A can seek a **refund of ₹50,000** and claim **₹3,000 in damages** under Section 73 of the Indian Contract Act if the extra cost is proved. The refund returns the price already paid. The damages cover only the difference.
+
+```text
+      Seller refuses laptop delivery
+                    |
+         /                     \
+       Refund             Damages · 73
+ Price already paid    ₹53,000 − ₹50,000
+      ₹50,000                ₹3,000
+ Return of payment     If loss is proved
+```
 
 ---
 
@@ -1437,6 +1921,16 @@ A has agreed to the ordering terms, but the seller has not yet accepted the purc
 
 A offers B a particular motorcycle for ₹1 lakh. B replies, “I accept,” without changing the price. A promises delivery in return for B’s promise to pay. If Section 10 is satisfied, the agreement is enforceable even before they exchange the keys and money.
 
+```text
+    A offers a motorcycle for ₹1 lakh
+                    ↓
+         B accepts the same terms
+                    ↓
+  Reciprocal promises form an agreement
+                    ↓
+     Section 10 satisfied → contract
+```
+
 ---
 
 <a name="illustration-1-4"></a>
@@ -1453,9 +1947,28 @@ A offers B a particular motorcycle for ₹1 lakh. B replies, “I accept,” wit
 
 A offers his motorcycle to B for ₹1,00,000. B accepts without conditions. Both are competent adults, act freely and agree to a lawful sale. The agreement binds both parties: A must deliver and B must pay as agreed.
 
+```text
+ A promises the motorcycle → B
+ A ← B promises ₹1,00,000
+             |
+     Both free and competent
+             ↓
+     Valid sale: both bound
+```
+
 **Contract that becomes void**
 
 A agrees to let B use a particular marriage hall on 25 December. Before the wedding, an accidental fire destroys it without either party’s fault. No contractual term covers that risk. The agreement was enforceable when made but becomes void when the hall is destroyed.
+
+```text
+       When booked: the hall exists
+                    ↓
+    Fire destroys the only agreed hall
+                    ↓
+   Performance impossible · Section 56
+                    ↓
+       Valid at first → later void
+```
 
 **Void agreement**
 
@@ -1466,6 +1979,17 @@ A agrees to let B use a particular marriage hall on 25 December. Before the wedd
 A threatens to kill B unless B sells a house worth ₹50 lakh for ₹10 lakh. B signs because of the threat.
 
 The threat, not the low price alone, makes the sale voidable. B may affirm the agreement or rescind it. A cannot use A’s own threat to cancel the sale.
+
+```text
+     B sells the house under a threat
+                    |
+        Does B choose to rescind?
+         /                     \
+        YES                    NO
+         |                     |
+    Sale avoided         If B affirms,
+  Restore benefits     the sale continues
+```
 
 ---
 
@@ -1491,6 +2015,22 @@ At D-Mart, B picks up a packet of biscuits marked ₹50, then changes her mind. 
 
 No. The shelf display invites an offer. B can put the packet back. If B presents it at checkout, B offers to buy it. The shop accepts when the cashier agrees to complete the sale. The price label alone did not bind either side.
 
+```text
+    Goods displayed on shelf
+              ↓
+      Invitation to Offer
+              ↓
+ Customer presents goods to cashier
+              ↓
+            Offer
+              ↓
+     Cashier accepts the offer
+              ↓
+          Acceptance
+              ↓
+           Contract
+```
+
 **Heading 4 · examples**
 
 - A shop display or a seller’s catalogue generally invites buyers to make offers.
@@ -1515,9 +2055,28 @@ A posts a letter offering to sell a house to B for ₹20 lakh. Before receiving 
 
 The terms match, but neither letter responds to the other. They are cross-offers. Without acceptance, there is no contract.
 
+```text
+ A   ── offers to sell for ₹20 lakh ─→  B
+ A   ←─ offers to buy for ₹20 lakh ──  B
+
+ Both letters sent independently
+ Neither is an acceptance
+ Cross-offers → no contract yet
+```
+
 **Counter-offer**
 
 A offers B a laptop for ₹50,000. B says, “I will pay ₹40,000 only.” B has changed the price and made a counter-offer. A is now free to accept or reject ₹40,000. B has not bought the laptop.
+
+```text
+       A asks ₹50,000 for a laptop
+                    ↓
+       B insists on ₹40,000 instead
+                    ↓
+        New price → counter-offer
+                    ↓
+   A must accept for a sale at ₹40,000
+```
 
 ---
 
@@ -1532,6 +2091,17 @@ A offers B a laptop for ₹50,000. B says, “I will pay ₹40,000 only.” B ha
 ##### Heading 4 · Illustration
 
 A offers his motorcycle to B for ₹1,00,000. B replies, “I accept your offer at ₹1,00,000.” This is unqualified acceptance. If B had said, “Only if you replace both tyres,” B would have introduced a new condition instead.
+
+```text
+    A offers a motorcycle for ₹1 lakh
+                    |
+       Does B insist on new tyres?
+         /                     \
+        YES                    NO
+         |                     |
+   New condition       Same terms agreed
+   Counter-offer        Valid acceptance
+```
 
 ---
 
@@ -1559,6 +2129,16 @@ You promise to deliver your motorcycle to me, and I promise to pay you ₹2,00,0
 - What do I receive for promising ₹2,00,000? Your promise to deliver.
 
 Each promise is the consideration for the other. We need not exchange the money and keys immediately.
+
+```text
+   Seller                    Buyer
+     |                          |
+     +── promises motorcycle ──→+
+     +←── promises ₹2,00,000 ───+
+
+   Each promise is consideration
+     for the other promise.
+```
 
 **At the promisor’s request**
 
@@ -1606,6 +2186,16 @@ Each promise is the consideration for the other. We need not exchange the money 
 **Time-barred debt**
 
 **Example:** A borrowed ₹1 lakh from B. After the limitation period expired, A signed a written promise to repay ₹60,000. Under Section 25(3), B can sue on that fresh promise for ₹60,000. The writing does not revive the entire ₹1 lakh.
+
+```text
+          Original loan: ₹1 lakh
+                    ↓
+     Time to sue on old debt expires
+                    ↓
+   New written, signed promise: ₹60,000
+                    ↓
+      Section 25(3) → claim ₹60,000
+```
 
 ---
 
@@ -1661,6 +2251,14 @@ Each promise is the consideration for the other. We need not exchange the money 
 
 **Example:** A was 17 when A borrowed ₹50,000 from B. The court looks at A’s age when the promise was made. B cannot enforce that loan agreement against A as a personal debt.
 
+```text
+       A borrows ₹50,000 at age 17
+                    ↓
+  Test capacity on the date of agreement
+                    ↓
+  No personal liability on that promise
+```
+
 **Ratification**
 
 **Example:** At 17, A borrows ₹50,000. On turning 18, A merely says, “I confirm the old loan.” Confirmation cannot turn an agreement void from its beginning into a binding contract.
@@ -1692,6 +2290,14 @@ Each promise is the consideration for the other. We need not exchange the money 
 **Consent**
 
 **Example:** A offers to sell his RR310 to B for ₹1 lakh. B accepts, referring to the very same motorcycle and price. They agree on the same thing in the same sense, so consent exists under Section 13.
+
+```text
+        A means RR310 for ₹1 lakh
+                    ↓
+   B means the same RR310 at that price
+                    ↓
+  Same thing, same sense → consent · 13
+```
 
 **Coercion**
 
@@ -1741,6 +2347,16 @@ B threatens to harm A’s family unless A sells a house for ₹10 lakh. A signs 
 
 **Free consent is absent:** The threat caused A to agree. A, as the affected party, may avoid the sale.
 
+```text
+      Same house and price → consent
+                    ↓
+       B’s threat caused A to sign
+                    ↓
+           Consent was not free
+                    ↓
+    A may avoid the sale · Section 19
+```
+
 ---
 
 <a name="illustration-5-1c"></a>
@@ -1758,6 +2374,17 @@ B threatens to harm A’s family unless A sells a house for ₹10 lakh. A signs 
 You own a Royal Enfield Classic 350 and a TVS Apache RR310. You tell a friend, “I will sell you my bike for ₹1 lakh.” Your friend agrees.
 
 You mean the Royal Enfield; your friend means the RR310. Neither the words nor the circumstances identify which bike is meant. Even though the price matches, there is no agreement on the subject matter and therefore no consent.
+
+```text
+             “My bike”
+                 |
+       /                   \
+   Seller means         Buyer means
+   Royal Enfield          RR310
+       \                   /
+        No common subject
+        No consent · 13
+```
 
 **Same motorcycle, no free choice**
 
@@ -1784,6 +2411,16 @@ You agree on the same motorcycle, so consent exists. The threat caused your cons
 **Completed exchange**
 
 You agree to sell your RR310 to Rahul for ₹1,50,000. You hand over the motorcycle and Rahul pays the full price. Each has done what was promised. This is actual performance, not merely an offer to perform.
+
+```text
+         RR310 delivered to Rahul
+                    ↓
+          ₹1,50,000 paid in full
+                    ↓
+          Both duties fulfilled
+                    ↓
+            Actual performance
+```
 
 **Actual performance**
 
@@ -1841,6 +2478,15 @@ A, B and C jointly borrow ₹3 lakh from D. Unless they expressly agreed otherwi
 **Reciprocal exchange**
 
 You promise Rahul your RR310 in exchange for ₹1,50,000. Rahul promises to pay that sum in exchange for the bike. Each promise is made in return for the other. These are reciprocal promises under Section 2(f).
+
+```text
+   You                        Rahul
+    |                           |
+    +── promise the RR310 ─────→+
+    +←── promises ₹1,50,000 ────+
+
+       Reciprocal promises · 2(f)
+```
 
 **Independent promises**
 
@@ -1903,6 +2549,16 @@ You promise Rahul your RR310 in exchange for ₹1,50,000. Rahul promises to pay 
 **Damage and damages**
 
 **Example:** A supplier’s breach forces B to spend an extra ₹10,000. The loss B suffers is **damage**. The sum the court awards to compensate that loss is **damages**. An award still requires proof.
+
+```text
+        Supplier breaks contract
+                    ↓
+     ₹10,000 extra cost = DAMAGE
+                    ↓
+    Prove cause and amount in court
+                    ↓
+   Compensation awarded = DAMAGES
+```
 
 **Ordinary loss**
 
