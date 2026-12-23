@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
+[Sections 57, 58 and 66](#related-57-58-66) · [Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
@@ -15,7 +15,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 | Winter 2024 NEP · 11538 | Q5 | 10 marks | What is breach of contract? State its kinds. Distinguish between actual breach and Anticipatory breach. | [9.3](#lesson-9-3) |
 | Winter 2025 NCBS · 6366 · supplementary | Q5 | 10 marks | What does discharge of a contract mean? What are the various modes in which a contract may be discharged? | [9.1](#lesson-9-1) |
 | May 2024 · scheme unconfirmed | Q6 | 10 marks | What is breach of contract? Distinguishing between Actual breach and Anticipatory breach. | [9.3](#lesson-9-3) |
-| November 2023 · scheme unconfirmed | Q1(f) | 5 marks inferred | Breach of Contract. | [9.3](#lesson-9-3) |
+| November 2023 · scheme unconfirmed | Q1(f) | 5 marks inferred | Breach of Contract. | [9.3a](#lesson-9-3a), [9.3](#lesson-9-3) |
 | November 2023 · scheme unconfirmed | Q5 | 10 marks | Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act. | [9.6](#lesson-9-6) |
 | November 2023 · scheme unconfirmed | Q7 | 10 marks | Elaborate discharge of contract by operation of law giving suitable cases. | [9.5](#lesson-9-5) |
 | May 2024 · scheme unconfirmed | Q1(e) | 5 marks inferred for one ambiguous entry | Impossibility of performance Contingent contract. | [9.7](#lesson-9-7) |
@@ -595,7 +595,7 @@ You don't need to write the entire detailed explanation above for five marks.
 - **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
-> **Reading guide:** The original lesson contains the comparison, remedies and separate writing guidance for each paper. For the Winter 2025 NEP remedies answer continue to 9.4.
+> **Reading guide:** For November 2023 Q1(f) use [the separate short note](#lesson-9-3a). The original lesson contains the comparison, remedies and separate writing guidance for each paper. For the Winter 2025 NEP remedies answer continue to 9.4.
 
 #### Exam guide · 9.3
 
@@ -943,6 +943,59 @@ Write the definition, Section 39, both types with examples, one case law and a b
      5 January           10 January due
     Anticipatory         Actual breach
 ```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-9-3a"></a>
+
+### 9.3a · Breach of contract · short note
+
+**Sony Notes: pp. 69–70**
+
+- **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+A contract creates duties. Failure to carry out a binding promise without lawful excuse may amount to breach.
+
+#### 2. Definition
+
+Breach means unjustified failure or refusal to perform a contractual duty. Section 37 states the duty to perform or offer performance. Section 39 applies when a party refuses to perform the entire promise or makes its own performance impossible.
+
+#### 3. Illustration
+
+A promises to deliver a motorcycle to B on 10 January. On 5 January A clearly refuses to deliver it. This is anticipatory breach. If A first defaults when delivery falls due on 10 January, it is actual breach.
+
+```text
+        Delivery due on 10 January
+                    |
+ Did A clearly refuse before it was due?
+         /                     \
+        YES                    NO
+         |                     |
+   5 Jan: refusal       10 Jan: default
+Anticipatory breach      Actual breach
+```
+
+#### 4. Essentials and legal effect
+
+Actual breach may also occur during performance. On total repudiation, B may end the contract unless B has accepted its continuance. If B keeps it alive, B must remain ready to perform. Section 73 permits compensation for qualifying loss, not remote loss.
+
+#### 5. Case law
+
+**Hochster v. De La Tour (1853) · English case**
+
+- **Facts:** An employer repudiated a courier’s engagement before the starting date.
+- **Held:** The courier could sue without waiting for that date.
+- **Principle:** The innocent party may accept a clear advance repudiation and act immediately.
+
+#### 6. Conclusion
+
+The timing of default determines the kind of breach. The injured party’s election and proven loss determine the appropriate remedy.
 
 [Back to questions](#previous-year-questions)
 
@@ -2126,6 +2179,45 @@ In this case, a dispute arose regarding the adjustment of payment towards princi
 
 ---
 
+<a name="related-57-58-66"></a>
+
+### Related provisions · Sections 57, 58 and 66
+
+**Sony Notes: pp. 67–76 (Chapter 9 reference range; individual pages unconfirmed).** No standalone question in the five indexed papers. **5 marks suggested for revision only.**
+
+**Where these fit.** Sections 57 and 58 concern performance and legality. Section 66 concerns communicating rescission of a voidable contract. None is an additional method of discharge under Section 62.
+
+#### Section 57 · Two sets of reciprocal promises
+
+A and B agree to a lawful sale of a house for an agreed price. They also agree to a separate extra payment if B uses the house for an unlawful gambling operation. The first set of promises remains enforceable; the second is void. The key is that the promises are distinct. Contrast Section 24 where the lawful and unlawful elements are inseparable.
+
+#### Section 58 · One promise with alternative branches
+
+B promises to deliver to A **either** ordinary rice **or** smuggled goods. Only the lawful branch can be enforced. A may require the rice, not the smuggled goods.
+
+```text
+    A lawful part and an unlawful part
+                    |
+    One promise with two alternatives?
+         /                     \
+        YES                    NO
+         |                     |
+ 58: lawful option     If distinct sets,
+ alone enforceable      test Section 57
+```
+
+#### Section 66 · How to communicate or revoke rescission
+
+B agreed to buy because A coerced B. B may avoid the contract under Section 19. Quietly deciding to cancel does not communicate that decision. B tells A directly, “I am cancelling this agreement because of the threat.” Section 66 applies the rules for communicating or revoking a proposal to the rescission of a voidable contract. Apply Sections 3–5 to the method and timing, not just the date written on a notice.
+
+**Keep the roles separate:** Section 19 gives B the choice. Section 66 addresses notice. Section 64 concerns restoration of benefits on rescission. Section 62, in contrast, deals with the parties agreeing to replace, rescind or alter their contract.
+
+**Memory:** 57 = two **sets**; 58 = two **options**; 66 = **notice**.
+
+[Back to questions](#previous-year-questions)
+
+---
+
 ### Chapter 9 · Last-minute revision
 
 | Exam cue | Legal rule | Common mistake |
@@ -2160,9 +2252,9 @@ Read the final words of Q5. Winter 2025 NCBS: explain all modes. Winter 2024 NEP
 
 ### Related provisions and their effects
 
-- **37, 39 & 56:** Separate completion, clear refusal to perform the whole promise, and supervening impossibility. A valid excuse is not the same as a breach.
+- **37, 39 & 56:** Default when due is actual breach. A clear advance refusal is anticipatory. On total repudiation, consider ending or affirming. Contrast a valid excuse under Section 56.
 - **62–63:** The parties may replace, cancel or change the bargain. A promisee can separately remit, waive, extend time or accept a substitute in satisfaction.
-- **59–61:** For distinct debts, follow the debtor’s indication, then the creditor’s permitted choice, then chronological order. Equal-standing debts share proportionately.
+- **57–58 & 66:** 57: distinguish two sets of promises. 58: enforce only the lawful alternative. 66: apply proposal rules to communication or revocation of rescission of a voidable contract.
 - **65, 73 & 75:** When a contract becomes void, consider restoration. For breach, prove compensable loss. A person rightfully rescinding can claim qualifying damage.
 
 ### Change one fact
@@ -2185,6 +2277,6 @@ Under Section 63, A owes B ₹10,000 and pays ₹8,000. If B accepts that sum in
 - **Lata Construction:** A later settlement did not displace earlier rights because full payment was the agreed condition and it was not made.
 - **Hochster v. De La Tour:** The innocent party could act on clear advance repudiation without waiting for the starting date.
 
-**Memory aid:** NRA: novation replaces, rescission cancels, alteration changes. DCL: debtor, creditor, law.
+**Memory aid:** NRA: replace, cancel, change. Sections 59–61: debtor directs → creditor may choose → law applies. For the short note on breach, see 9.3a.
 
 [Back to questions](#previous-year-questions)

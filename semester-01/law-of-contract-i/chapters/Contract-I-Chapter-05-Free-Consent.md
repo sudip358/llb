@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
+[Undue influence · proof and examples](#lesson-5-3) · [Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
@@ -1393,6 +1393,8 @@ A Pardanashin woman is not automatically incompetent to contract. However, the l
 
 These are later Markdown study notes, not a recovered previous-year answer.
 
+<a name="lesson-5-3"></a>
+
 ### 5.3 · What is undue influence and what is its effect?
 
 **Sony Notes: p. 31 · No standalone PYQ found · 5 marks suggested for revision**  
@@ -1423,13 +1425,46 @@ A seriously ill patient depends on a medical adviser. The adviser exploits that 
      influence           not sufficient
 ```
 
-#### 4. Dominance, proof and relief
+#### 4. How the court tests undue influence
 
-Authority, a fiduciary relationship or impaired capacity caused by age, illness or distress may establish dominance. If the stronger party can dominate and the transaction appears unconscionable, Section 16(3) shifts the burden to that party to disprove undue influence. Under Section 19A the court may set the contract aside absolutely or, if a benefit was received, on just terms.
+1. **Power to dominate — Section 16(2).** Look for authority, a fiduciary relationship, or impaired mental capacity because of age, illness or distress. Being older, wealthy or related is not enough by itself.
+2. **Use of that power — Section 16(1).** Identify how the stronger party used the position to obtain an unfair advantage. The question is not just whether the parties were unequal.
+3. **Burden of proof — Section 16(3).** The person alleging undue influence must lay the factual foundation. Once a position of dominance is established **and** the transaction appears unconscionable on its face or on the evidence, the party in that position must prove the bargain was not induced by undue influence. A poor price alone is not the full test.
+4. **Relief — Section 19A.** The contract is voidable at the affected party’s option. The court may set it aside outright or, if that party received a benefit, on terms the court considers just.
 
-#### 5. Conclusion
+**Burden of proof, assuming the adviser can dominate the patient’s will:**
 
-Prove the use of dominance, not merely the existence of a close relationship.
+```text
+     Adviser can dominate the patient
+                    |
+   Does the deal appear unconscionable?
+         /                     \
+        YES                    NO
+         |                     |
+ Adviser must rebut    No automatic shift
+  undue influence         under 16(3)
+```
+
+#### 5. Illustrations — change one fact
+
+- **Medical adviser.** An ill patient freely pays an explained, ordinary fee. Dependence alone does not establish abuse. Now suppose the adviser exploits the patient’s distress to obtain a grossly excessive payment. Those facts can support both dominance and an apparently unconscionable bargain.
+- **Former guardian.** A young adult still relies entirely on a former guardian for financial decisions. The guardian exploits that trust to obtain the adult’s land for a nominal sum. Examine continuing influence and the bargain together. If the seller instead chose freely after independent advice at a fair price, those facts point the other way.
+
+#### 6. Case law — Subhas Chandra Das Mushib v. Ganga Prosad Das Mushib (AIR 1967 SC 878)
+
+**Facts.** A settlement by a grandfather benefiting his grandson was challenged on grounds including undue influence.
+
+**Held.** The Supreme Court restored the trial court’s dismissal. The allegation was insufficiently pleaded and not substantiated by the evidence.
+
+**Legal principle.** Kinship alone raises no automatic presumption. Show the facts establishing power to dominate before relying on the character of the transaction to shift the burden.
+
+[Read the Supreme Court judgment](https://indiankanoon.org/doc/64921/)
+
+#### 7. Conclusion
+
+Identify the power, its use and the unfair advantage. Apply the burden rule before deciding whether the affected party may avoid the contract.
+
+**Memory aid:** Power → use → proof → relief. The contract is **voidable**, not automatically void.
 
 ---
 
@@ -1459,18 +1494,18 @@ Prove the use of dominance, not merely the existence of a close relationship.
 
 ### Did they agree, and was the choice free?
 
-Start with consent. Identify exactly what caused the decision. For fraud, add the court’s approach: particulars, evidence, reliance, legal effect and relief.
+Consent first, then free consent. For fraud: particulars → evidence → reliance → legal effect → relief.
 
 ### Related provisions and their effects
 
-- **13–14:** Same thing in the same sense first. If there is consent, ask whether the person would have agreed without the alleged pressure, deception or mistake.
-- **15–16, 19A:** Separate unlawful pressure from misuse of dominance. A court may set aside a bargain induced by undue influence on just terms if a benefit was received.
+- **13–16:** Check shared meaning first. Distinguish coercion by unlawful threats or detention of property from abuse of dominance.
+- **16(3) & 19A:** Power to dominate plus apparent unconscionability shifts proof to the stronger party. Relief: set aside, on just terms if a benefit was received.
 - **17–19:** Intentional deception differs from an innocent misstatement. For silence, test a duty to speak or silence equivalent to speech. Prove that the conduct induced assent.
 - **20–22:** A common mistake about an essential fact can make the agreement void. Mistake about Indian law or one party’s factual error alone does not normally allow avoidance.
 
 ### Change one fact
 
-A rolls back a motorcycle’s odometer to deceive B. If B buys because of the false reading, the sale is ordinarily voidable at B’s option. If B knew the true reading and relied on it instead, that deception did not induce the purchase.
+A reduces the mileage shown on a motorcycle to deceive B. If B relied on the false reading, B may avoid the sale. If B knew the true mileage and bought anyway, the lie did not induce assent.
 
 ```text
       Deliberately altered odometer
@@ -1485,7 +1520,7 @@ A rolls back a motorcycle’s odometer to deceive B. If B buys because of the fa
 
 ### Cases to remember
 
-- **Raffles v. Wichelhaus:** Two ships shared the name Peerless. The unresolved difference about which ship prevented agreement.
+- **Subhas Chandra:** Kinship alone did not prove undue influence. Establish power to dominate. Contrast Raffles: no shared assent.
 - **Bishundeo Narain:** Give the particulars of the fraud or improper pressure. General allegations are not enough.
 
 **Memory aid:** Same terms? Free choice? What caused assent? Void, voidable, or no effect on this ground?

@@ -518,6 +518,20 @@ Minor’s undertaking    Check beneficiary
 
 **Mohori Bibee v. Dharmodas Ghose.** The minor’s own mortgage was void for incapacity. **Raghava Chariar.** A transfer by a competent mortgagor in favour of a minor who had furnished the loan was distinguished from the minor undertaking a personal liability.
 
+##### Ajudhia Prasad v. Chandan Lal · Allahabad High Court, AIR 1937 All 610
+
+**Facts.** Two borrowers executed a mortgage while they were minors under the law then applicable. The lenders sought to enforce it, relying on the concealment of facts about the borrowers’ minority.
+
+**Held.** The Full Bench refused to enforce the mortgage and dismissed the suit. The lenders could not use estoppel to bypass the borrowers’ incapacity.
+
+**Legal principle.** Estoppel ordinarily prevents a person from denying a representation relied on by another. It cannot confer a capacity that Section 11 withholds. A separate claim for legally permitted restoration is not enforcement of the mortgage.
+
+**Illustration for the exam.** A 17-year-old falsely says he is 19 to buy a laptop on credit. The statement does not turn the credit promise into a binding contract. Whether a court can require restoration of an identifiable benefit is a different question under Section 33(2)(b) of the Specific Relief Act.
+
+**How to use the three cases:** *Mohori Bibee* establishes incapacity; *Ajudhia Prasad* answers the objection about age; *Raghava Chariar* explains why a minor receiving a benefit stands differently from a minor incurring a debt.
+
+[Read the Full Bench judgment](https://indiankanoon.org/doc/994996/)
+
 #### 6. Conclusion
 
 Distinguish an unenforceable promise by a minor, a benefit received by a minor and a limited statutory claim against property.
@@ -533,6 +547,7 @@ The complete earlier lesson and laptop problem are in [4.2](#lesson-4-2).
 - **11:** age, mind and legal power. **12:** understanding plus judgment now.
 - **Mohori Bibee:** minor as borrower. **Raghava Chariar:** minor as beneficiary.
 - **68:** property, not personal liability. **Specific Relief Act 33:** limited restoration.
+- **Ajudhia Prasad:** a representation about age cannot create capacity.
 - **Indar Singh:** apparent normality is insufficient.
 
 ### Sources for checking the law
@@ -582,8 +597,8 @@ A 17-year-old buys an unnecessary luxury gaming laptop on credit. The seller can
 
 ### Cases to remember
 
-- **Mohori Bibee:** A minor’s own mortgage was void. A false statement of age does not itself create capacity.
-- **Indar Singh:** Seeming normal was not enough. The question was whether the seller could understand and judge the transaction.
+- **Mohori Bibee:** The minor’s own mortgage was void from the outset. Distinguish a minor receiving a benefit from giving a binding promise.
+- **Ajudhia Prasad:** Concealing minority did not let the lender enforce the mortgage by estoppel. For mental capacity, use Indar Singh: test actual judgment at the time.
 
 **Memory aid:** Age, mind, legal power. Then separate enforcing the price from restoring a benefit.
 

@@ -22,7 +22,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 | May 2024 · scheme unconfirmed | Q8 | 10 marks | What is meant by damages? Elaborate various kinds of damages. | [10.2](#lesson-10-2) |
 | May 2024 · scheme unconfirmed | Q9(a) | 10 marks shared with Q9(b) | Injunction - when granted and when refuse. | [10.5](#lesson-10-5) |
 | May 2024 · scheme unconfirmed | Q9(b) | 10 marks shared with Q9(a) | Specific performance when granted and when not granted. | [10.4](#lesson-10-4) |
-| November 2023 · scheme unconfirmed | Q1(c) | 5 marks inferred | Injunction | [10.5](#lesson-10-5) |
+| November 2023 · scheme unconfirmed | Q1(c) | 5 marks inferred | Injunction | [10.5a](#lesson-10-5a), [10.5](#lesson-10-5) |
 | November 2023 · scheme unconfirmed | Q6 | 10 marks | When is specific performance granted in Contract? Explain giving examples. | [10.4](#lesson-10-4) |
 | Winter 2025 NEP · 11556 | Q5 | 10 marks | What is Anticipatory Breach of Contract? Explain remedies for breach of Contract. | [10.1](#lesson-10-1) |
 
@@ -639,7 +639,7 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 - **May 2024 · scheme unconfirmed · Q9(a) · 10 marks shared with Q9(b)** — Write notes on: Injunction - when granted and when refuse.
 - **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
 
-> **Reading guide:** The longer lesson also covers the November short-note topic. May Q9 includes 10.4 and 10.5 under one total.
+> **Reading guide:** Use [10.5a](#lesson-10-5a) for the November short note. May Q9 includes 10.4 and 10.5 under one total.
 
 #### Exam guide · 10.5
 
@@ -784,6 +784,59 @@ An injunction is an effective preventive remedy that protects legal rights and p
 
 ---
 
+<a name="lesson-10-5a"></a>
+
+### 10.5a · Injunction · short note
+
+**Sony Notes: p. 85**
+
+- **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+Compensation after a breach may not protect a right in time. A court can intervene to prevent a breach or require a corrective act.
+
+#### 2. Definition
+
+An injunction is a court order restraining a person from an act or directing a person to do a specified act. Sections 36–42 of the Specific Relief Act, 1963 govern this relief.
+
+#### 3. Illustration
+
+A singer agrees to perform exclusively at one theatre for six months but plans to sing at a rival theatre during that period. The first theatre asks the court to restrain the competing performance, not to compel the singer to sing.
+
+```text
+       Exclusive theatre engagement
+                    |
+ Is there a valid promise not to compete?
+         /                     \
+        YES                    NO
+         |                     |
+  Test Section 42       No restraint on
+   and compliance       that basis alone
+```
+
+#### 4. Essentials and legal effect
+
+**Duration:** A temporary injunction lasts until a specified time or further order. A perpetual injunction is granted by decree on the merits (Section 37). **Effect:** A prohibitory order restrains conduct; a mandatory order requires an enforceable positive act (Sections 38–39). Check the bars in Section 41. Under Section 42 the claimant must not have failed to perform its own binding obligations.
+
+#### 5. Case law
+
+**Lumley v. Wagner (1852) · English case**
+
+- **Facts:** A singer with an exclusive engagement agreed to perform at a rival theatre.
+- **Held:** The court upheld an order restraining the rival engagement without compelling her to sing.
+- **Principle:** A negative promise may be protected separately from the promise of personal service.
+
+#### 6. Conclusion
+
+The remedy is discretionary. State precisely what the court is asked to prohibit or require.
+
+[Back to questions](#previous-year-questions)
+
+---
+
 <a name="lesson-10-6"></a>
 
 ### 10.6 · Restitution
@@ -917,6 +970,8 @@ Section 42 — Negative agreement
 - **P. Ravindranath v. Sasikala (2024)** — Specific performance.
 - **Lumley v. Wagner (1852)** — Injunction.
 
+[Lumley v. Wagner · English judgment](https://www.bailii.org/ew/cases/EWHC/Ch/1852/J96.html)
+
 [Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Specific Relief Act · older text](https://indiankanoon.org/doc/1671917/) read with the [2018 amendments](https://indiankanoon.org/doc/63322196/) · [Murlidhar Chiranjilal · proof of loss](https://indiankanoon.org/doc/1813747/)
 
 ---
@@ -936,7 +991,7 @@ Name the right affected, then explain the remedy requested. For a refusal questi
 - **Contract Act 64–65:** Restitution asks who received a benefit and why it must be returned. Distinguish rescinding a voidable contract from a contract becoming void.
 - **Contract Act 73–75:** Natural or contemplated loss may be recoverable. Avoidable and remote losses are excluded. A stipulated sum limits reasonable compensation, not an automatic award.
 - **Relief Act 10–20:** Use amended Section 10 with Sections 11(2), 14 and 16. Prove readiness and willingness. For Section 20 substitution, check written notice of at least 30 days and actual replacement performance.
-- **Relief Act 36–42:** Classify injunctions by duration and by what they command. Explain one ground for grant, one bar, and the limited rule on negative promises.
+- **Relief Act 36–42:** Duration: temporary or perpetual. Effect: prohibit or compel. Check Section 41 bars and Section 42 negative promises. See 10.5a.
 
 ### Change one fact
 
@@ -956,7 +1011,7 @@ B reasonably buys substitutes for ₹60,000 instead of ₹50,000 after A fails t
 ### Cases to remember
 
 - **Hadley v. Baxendale:** Exceptional mill profits did not follow merely from delay when the decisive special facts were not communicated.
-- **Lumley v. Wagner:** A court restrained competing performance without forcing the singer to sing for the claimant.
+- **Lumley v. Wagner:** A court restrained a rival engagement without compelling the singer to perform.
 
 **Memory aid:** Return a benefit, compensate loss, enforce a promise or restrain conduct. Do not claim twice for the same loss.
 
