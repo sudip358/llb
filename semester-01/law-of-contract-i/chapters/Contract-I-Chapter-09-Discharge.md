@@ -82,52 +82,77 @@ Identify the event that ended performance, then state its legal effect. Discharg
 ### 9.2 · Write a short note on Discharge by Agreement.
 
 **Sony Notes: p. 67 · Winter 2025 NEP, Q1(c) · 5 marks inferred**\
-**Law:** Sections 62–63
+**Principal provision:** Section 62 · **Related provision:** Section 63, Indian Contract Act, 1872
 
 #### 1. Introduction
 
-A contract need not end in a dispute. The parties who made it may agree that it should no longer be performed in its original form.
+A contract is created by the consent of the parties. The same parties may later agree that the original promise should be cancelled, replaced or changed. Neither party has to commit a breach for this to happen.
 
 #### 2. Definition — Section 62
 
-Discharge by agreement occurs when the parties substitute a new contract, cancel the existing one or alter its terms, so that the original contract need not be performed as it stood.
+Discharge by agreement means that the parties mutually agree to end or change their existing obligations so that the original contract need not be performed as it stood.
+
+**Section 62 states:**
+
+> If the parties to a contract agree to substitute a new contract for it, or to rescind or alter it, the original contract need not be performed.
 
 #### 3. Illustration
 
-A owes B ₹10,000. A, B and C agree that B will accept C as the debtor in place of A and release A. The original debt of A is discharged by **novation**. A cannot bring about this result merely by asking C to pay.
+A agrees to sell his car to B for ₹5 lakh. Before delivery, A and B both agree to cancel the sale. A no longer has to deliver the car, and B no longer has to pay the price. This is **mutual rescission**.
 
-**Flowchart · Section 62 · Replacing A with C**
+**Flowchart · Cancelling the car sale**
 
 ```text
-             Change of debtor
+             Sale of the car
                     |
-       Did all agree to replace A?
+       Did both agree to cancel?
          /                     \
         YES                    NO
          |                     |
-    C replaces A          No novation
-   A is released         A still owes B
+  Mutual rescission       No cancellation
+  No sale required         by agreement
 ```
 
-#### 4. Methods
+#### 4. Modes of Discharge by Agreement — Section 62
 
-- **Novation:** A fresh contract replaces the old one.
-- **Rescission:** The parties agree to cancel the contract.
-- **Alteration:** The parties agree to change its terms. The altered terms govern performance.
+**A. Novation — Replace the contract.** A new contract takes the place of the old one with the consent of everyone affected.
 
-**Section 63 gives the promisee a separate power.** The promisee may waive or reduce performance, extend time or accept another satisfaction. If B accepts ₹8,000 in full settlement of ₹10,000, that is remission. Giving A another month to pay merely extends time.
+*Example:* A owes B ₹1 lakh. A, B and C agree that C will owe B the money in place of A, and B releases A. C is now the debtor. Merely asking C to pay would not release A.
 
-#### 5. Case — Lata Construction v. Dr. Rameshchandra Ramniklal Shah (1999)
+**B. Rescission — Cancel the contract.** Both parties agree to put an end to their bargain. Neither can then insist on the cancelled performance.
 
-**Facts:** A later agreement said the buyers’ original rights would end only upon full payment of the settlement amount. The builder did not pay it in full.\
-**Held:** The Supreme Court held that the original rights survived.\
-**Principle:** A later document does not necessarily replace the original contract. Check whether the agreed condition for release was satisfied.
+*Example:* In the car sale above, both parties call off the deal. No new contract replaces it.
 
-#### 6. Conclusion
+**C. Alteration — Change the terms.** The same parties agree to modify one or more terms. They must now perform the revised bargain.
 
-Section 62 deals with a change made by agreement. Section 63 allows the promisee to relax or accept satisfaction of the obligation.
+*Example:* A and B change the quantity of goods from 100 units to 150 units. The contract continues on the new terms.
 
-> **Quick recall — NRA:** Novation replaces · Rescission cancels · Alteration changes.
+#### 5. Related Provisions Under Section 63
+
+The **promisee** is the person entitled to receive performance. Section 63 allows that person to give up all or part of the performance, allow more time, or accept something else in satisfaction. Consider four **alternative** ways B could deal with a ₹10,000 debt owed by A:
+
+| Method | What B agrees to | Legal effect |
+|---|---|---|
+| **Remission** | B accepts ₹8,000 **in full settlement** of ₹10,000. | A need not pay the remaining ₹2,000. |
+| **Waiver** | B voluntarily releases A from paying the whole debt. | B gives up the right to demand payment. |
+| **Extension of time** | B allows A one more month to pay. | The date changes. A still owes ₹10,000. |
+| **Accord and satisfaction** | B agrees to take a laptop instead of money and accepts it in full settlement. | The agreed substitute satisfies the original debt. |
+
+**Why “in full settlement” matters:** If A simply pays ₹8,000 and B takes it as a part-payment, the balance is still due. A cannot decide alone that ₹8,000 clears the debt.
+
+#### 6. Case law — Lata Construction v. Dr. Rameshchandra Ramniklal Shah (AIR 2000 SC 380)
+
+**Facts:** A builder and the buyers entered into a later settlement. It said the buyers’ rights under the original agreement would end only after the builder paid the full settlement amount. The builder did not pay it in full.
+
+**Held:** The Supreme Court held that the buyers could still rely on their original rights.
+
+**Legal principle:** Novation requires complete substitution. Signing a second document does not, by itself, cancel the first. Here, the condition for giving up the original rights had not been fulfilled.
+
+#### 7. Conclusion
+
+Under Section 62, the parties agree to replace, cancel or alter the original bargain. Under Section 63, the promisee may relax the performance required. An extension of time postpones performance; it does not wipe out the debt.
+
+> **For 5 marks:** Lead with Section 62 and the car example. Explain **NRA** (Novation, Rescission, Alteration). Give Section 63 a separate heading and name the four alternatives briefly. Finish with the point from *Lata Construction*. The table helps you learn the differences; you need not copy every example.
 
 ---
 

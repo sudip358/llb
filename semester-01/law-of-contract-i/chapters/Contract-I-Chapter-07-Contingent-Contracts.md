@@ -22,41 +22,64 @@
 ### 7.1 · Write a short note on contingent contracts.
 
 **Sony Notes: p. 50 · Winter 2024 CBCS (NEP) 11538 · Q1(a) · 5 marks inferred**\
-**Law:** Sections 31–32
+**Principal provision:** Section 31 · **Related provisions:** Sections 32–36, Indian Contract Act, 1872
 
 #### 1. Introduction
 
-A promise can be binding even though the duty to pay depends on an uncertain event.
+Suppose you insure your motorcycle against theft. You pay the premium today, but the insurer does not have to pay you today. The insurer’s duty to compensate you depends on whether a covered theft occurs during the policy period. This is the idea behind a contingent contract.
 
-#### 2. Definition
+#### 2. Definition — Section 31
 
-Under Section 31, a contingent contract is a contract to do or not do something if an event collateral to the contract happens or does not happen.
+> A “contingent contract” is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen.
+
+**What does “collateral” mean?** It means a separate event on which the duty depends. Paying the premium is something the owner promises to do. Theft is different. Neither party promises to make the theft happen.
 
 #### 3. Illustration
 
-A insures a motorcycle against theft for one year. The insurer promises to compensate A for a covered theft during that year, subject to the policy terms. The premium is part of the exchange. Theft is the collateral event.
+A insures a motorcycle against theft for one year. If the motorcycle is stolen in the third month and the policy conditions are satisfied, A may claim compensation. If the year ends without a theft, A cannot demand the insured amount merely because the premium was paid. The premium bought protection for that year.
 
-**Flowchart · Apply the rule**
+**Flowchart · The same policy, two outcomes**
 
 ```text
-          Motorcycle theft insurance
-                      |
-    Was it stolen during the policy year?
-          /                       \
-         YES                      NO
-          |                       |
- Covered theft: claim     No theft claim for
-     under policy             that year
+          Motorcycle insurance
+                    |
+      Covered theft during the year?
+         /                     \
+        YES                    NO
+         |                     |
+    Claim under           No theft claim
+     the policy            for that year
 ```
 
-#### 4. Essentials and effect
+#### 4. Essentials of a contingent contract
 
-There must be a valid underlying contract, an uncertain event distinct from the promised performance and a contractual obligation depending on that event. If the condition is that an event must happen, enforcement waits for its occurrence. If it becomes impossible the contract becomes void under Section 32.
+1. **A valid contract:** The parties must satisfy the ordinary requirements of Section 10, including capacity, free consent and a lawful object.
+2. **An uncertain event:** When the contract is made, it is uncertain whether the theft will occur. A fixed payment date alone is not such a contingency.
+3. **A collateral event:** Theft is separate from the promises to pay the premium and compensate a covered loss. By contrast, payment against delivery is an exchange of reciprocal promises.
+4. **Performance depends on the event:** The agreement must specify what is to happen if the event occurs or fails to occur. In the example, the insurer’s duty to compensate depends on a covered theft.
+5. **A possible condition:** If the event was impossible from the very beginning, the agreement depending on it is void under Section 36.
 
-#### 5. Conclusion
+#### 5. Related provisions — When can the promise be enforced?
 
-Identify the promised act and the separate event: here the act is compensation and the event is theft.
+**Section 32:** If payment depends on something happening, the promisee must wait until it happens. If it becomes impossible, the contingent contract becomes void.
 
+**Section 33:** If payment depends on an event **not** happening and no deadline is fixed, waiting for a while is not enough. A ship being late does not prove that it will never return. Its sinking beyond recovery does.
+
+**Sections 34–36:** Section 34 deals with future human conduct, Section 35 with a fixed time limit, and Section 36 with an event impossible from the outset. The worked examples in 7.2 show how the answer changes with the wording of the condition.
+
+#### 6. Case law — Energy Watchdog v. Central Electricity Regulatory Commission (2017)
+
+**Facts:** Power producers sought relief when imported coal became more expensive. Their contracts contained clauses specifying which events would excuse performance.
+
+**Held:** The Supreme Court found that the fuel price rise did not qualify for the force majeure relief claimed on that ground.
+
+**Legal principle:** First read the event described in the agreement. Where the contract itself provides for that contingency, its terms govern under Section 32. Higher cost alone does not excuse the promise.
+
+#### 7. Conclusion
+
+A contingent contract can be valid even before the condition is fulfilled. What must wait is enforcement of the conditional promise. In the motorcycle example, the policy exists from the start, but payment for theft depends on a covered loss.
+
+> **For 5 marks:** State Section 31, give the motorcycle illustration and explain the essentials. Add the relevant rule on enforcement and a short case principle. Use 7.2 for the detailed answer on all the rules.
 
 ---
 
@@ -99,9 +122,13 @@ A promises to pay B if a particular ship returns. While the ship is at sea the p
 
 #### 5. Future conduct of a person — Section 34
 
-If the event depends on how a person will act at an unspecified time, an act making that conduct impossible within any definite time, or possible only on further contingencies, can settle the issue. The statutory illustration treats B’s marriage to C as impossible when C marries D, even though a later change could theoretically occur.
+A promises to pay B if B marries C. No deadline is fixed. C then marries D. Must A keep waiting because C might someday become free to marry B?
+
+Under the statutory illustration, **no**. C’s conduct makes the proposed marriage impossible unless further uncertain events occur. Section 34 treats the condition as impossible without requiring the parties to wait indefinitely.
 
 #### 6. A fixed period — Section 35
+
+Imagine a one-year deadline. What if the ship sinks beyond recovery in the third month? The answer depends entirely on whether the contract says **returns** or **does not return**. In the second case, the promisee does not need to wait until the end of the year.
 
 | Condition | Ship returns in time | Time expires without return | Ship sinks before expiry |
 |---|---|---|---|
@@ -165,7 +192,11 @@ A collateral event is separate from the promised act. If payment requires an eve
 
 An inherently impossible undertaking is void from inception. A valid contract becomes void when later performance becomes impossible or unlawful through a qualifying event outside the promisor’s control. Check any agreed risk clause first. Under Section 65 an advance received for the cancelled personal performance ordinarily has to be restored.
 
-#### 6. Conclusion
+#### 6. Case law — Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)
+
+**Facts:** The government temporarily took over land that a developer had agreed to develop. **Held:** The Supreme Court found that the delay had not defeated the whole purpose of the transaction. **Legal principle:** Difficulty or delay by itself does not make performance impossible. Contrast the singer above, whose personal performance was essential on that particular night.
+
+#### 7. Conclusion
 
 An impossible condition and impossible performance have different statutory bases. The printed option does not establish two separate questions.
 
@@ -211,7 +242,15 @@ A motorcycle owner takes theft insurance. Two strangers separately stake ₹500 
 | Mutual chance of winning | Not essential | Essential |
 | Enforcement | According to the condition and Sections 32–36 | No suit for winnings under Section 30 |
 
-#### 5. Conclusion
+#### 5. Related provision — Section 30 and the right to sue
+
+If a covered theft occurs and the policy conditions are met, the owner may enforce the insurer’s promise. A person who wins the separate bet cannot sue for the winnings under Section 30. The owner already stood to lose a motorcycle. The bettors had no financial interest until they created the bet.
+
+#### 6. Case law — Gherulal Parakh v. Mahadeodas Maiya (1959)
+
+**Facts:** Two partners shared wagering transactions in wheat. After one partner paid the losses, the other refused to contribute. **Held:** The Supreme Court distinguished the void wagers from the separate partnership before it. **Legal principle:** Under the general Contract Act rule, a void wager is not necessarily forbidden by law. Check applicable special legislation before applying that principle to a collateral transaction.
+
+#### 7. Conclusion
 
 The owner seeks protection against loss. The bettors seek to gain from the event itself.
 
@@ -230,3 +269,5 @@ The owner seeks protection against loss. The bettors seek to gain from the event
 - [Energy Watchdog v. CERC](https://indiankanoon.org/doc/29719380/)
 - [Section 56](https://indiankanoon.org/doc/648614/)
 - [Section 65](https://indiankanoon.org/doc/340124/)
+- [Satyabrata Ghose v. Mugneeram Bangur & Co.](https://indiankanoon.org/doc/1214064/)
+- [Gherulal Parakh v. Mahadeodas Maiya](https://indiankanoon.org/doc/930662/)
