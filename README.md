@@ -4,6 +4,17 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 [Three-year LL.B. syllabus (2019, 83-page PDF)](syllabus/RTMNU-LLB-3-Year-Syllabus-2019.pdf) · Law of Contract I: pp. 9–10. Use this edition as a reference; its units have not been verified against the current CBCS (NEP) scheme.
 
+## Semester I · Subject files
+
+**[Open all subject files](semester-01/README.md)** · One guide and one past-paper PDF for each written subject, plus a separate seminar guide.
+
+- [Law of Contract I](semester-01/subjects/01-Law-of-Contract-I.md) · [PDF](semester-01/subjects/01-Law-of-Contract-I.pdf)
+- [Law of Torts](semester-01/subjects/02-Law-of-Torts.md) · [PDF](semester-01/subjects/02-Law-of-Torts.pdf)
+- [Constitutional Law I](semester-01/subjects/03-Constitutional-Law-I.md) · [PDF](semester-01/subjects/03-Constitutional-Law-I.pdf)
+- [Family Law I (Hindu Law)](semester-01/subjects/04-Hindu-Law.md) · [PDF](semester-01/subjects/04-Hindu-Law.pdf)
+- [Legal Language & Legal Writing](semester-01/subjects/05-Legal-Language-and-Legal-Writing.md) · [PDF](semester-01/subjects/05-Legal-Language-and-Legal-Writing.pdf)
+- [Seminar Course](semester-01/subjects/06-Seminar-Course.md)
+
 ## Semester I · Law of Contract I
 
 **[Illustrations by chapter](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md)** · [Printable book · 50 pages](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.pdf) · [Other examples](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md#extras)

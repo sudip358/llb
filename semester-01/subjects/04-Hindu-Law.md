@@ -1,0 +1,34 @@
+# Family Law I (Hindu Law)
+
+RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
+
+**[Open the subject PDF](04-Hindu-Law.pdf)** · Use the PDF bookmarks to switch papers.
+
+## Papers in this file
+
+- [Winter 2025 · CBCS NEP · 11557](04-Hindu-Law.pdf#page=1) · p. 1 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2025-NEP.pdf#page=4)
+- [Winter 2024 · CBCS NEP · 11539](04-Hindu-Law.pdf#page=2) · p. 2 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2024-NEP.pdf#page=4)
+
+Use the printed subject and item code to identify these papers. The Winter 2025 scan says “Paper-3 Elective”; the Winter 2024 scan says “Paper-4 (Elective)”.
+
+## Printed NEP instructions
+
+**3 hours · 80 marks.** Q1 is compulsory: answer four short notes for 20 marks in total (5 per note inferred). Answer any six from Q2–Q9, 10 marks each. A shared question total does not establish a separate mark for each subpart.
+
+## Selected questions from the two NEP papers
+
+These are question summaries. Use the scans for the full wording and all choices.
+
+- **Maintenance.** Winter 2025 Q9 and Winter 2024 Q5, 10 marks each. Both ask for the legal provisions under which a Hindu wife can claim maintenance.
+
+- **Family courts.** Winter 2025 Q8 and Winter 2024 Q8, 10 marks each. Both ask for the salient features of the Family Courts Act, 1984.
+
+- **Marriage.** Winter 2025 Q3 asks for essentials of a Hindu marriage; Q4 asks for void and voidable marriages. Winter 2024 Q4 compares divorce with judicial separation. Each is a separate 10-mark question.
+
+- **Succession.** Winter 2025 Q5 asks about amendments. Winter 2024 Q6 asks about a Hindu male dying intestate. Both are 10 marks; do not treat these as equivalent questions.
+
+## Reference
+
+- [Winter 2026 written programme](https://github.com/sudip358/llb/blob/main/semester-01/Timetable-Winter-2026.webp) · 30 December 2026, 2–5 p.m. IST, as printed on the notice dated 26 October 2026. Check for later university changes.
+- [2019 detailed syllabus, pp. 7–8](https://github.com/sudip358/llb/blob/main/syllabus/RTMNU-LLB-3-Year-Syllabus-2019.pdf#page=7) · older reference, not confirmation of current units.
+- [Direction No. 4 of 2024](https://www.dakmnagpur.in/nagpuruniversity.ac.in/writereaddata/fckimagefile/Direction%204%20of%202024.pdf) · Semester I course scheme (mirror). The codes above follow that scheme, not the older syllabus.
