@@ -10,11 +10,11 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
-| Winter 2025 NEP · 11556 | Q9(a) | 10 marks shared with Q9(b) | Contract by minor and its effect | [4.2](#lesson-4-2) |
+| Winter 2025 NEP · 11556 | Q9(a) | 10 marks shared with Q9(b) | Contract by minor and its effect | [4.2a](#lesson-4-2a), [4.2](#lesson-4-2) |
 | Winter 2024 NEP · 11538 | Q3 | 10 marks | Discuss the legal effects of minor's agreement with decided case laws. | [4.3](#lesson-4-3), [4.2](#lesson-4-2) |
-| Winter 2025 NCBS · 6366 · supplementary | Q1(e) | 5 marks inferred | Contract by a minor & its effect | [4.2](#lesson-4-2) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(e) | 5 marks inferred | Contract by a minor & its effect | [4.2a](#lesson-4-2a), [4.2](#lesson-4-2) |
 | May 2024 · scheme unconfirmed | Q4 | 10 marks | Discuss provisions with regard to competence to contract in detail. | [4.1](#lesson-4-1) |
-| November 2023 · scheme unconfirmed | Q1(b) | 5 marks inferred | Minor's agreement | [4.2](#lesson-4-2) |
+| November 2023 · scheme unconfirmed | Q1(b) | 5 marks inferred | Minor's agreement | [4.2a](#lesson-4-2a), [4.2](#lesson-4-2) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
@@ -203,6 +203,66 @@ Competency is essential for the validity of a contract. A person must have attai
 ```
 
 [Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-4-2a"></a>
+
+### 4.2a · Minor’s agreement and its effects · short note
+
+**Sony Notes: p. 24**
+
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(e) · 5 marks inferred** — Write a short note on: Contract by a minor & its effect
+- **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
+- **Winter 2025 NEP · 11556 · Q9(a) · 10 marks shared with Q9(b)** — Write explanatory notes on: Contract by minor and its effect
+
+> Winter 2025 NEP Q9(b) also requires [remoteness of damages](Contract-I-Chapter-10-Remedies.md#lesson-10-3). Both parts share 10 marks; the split is unspecified.
+
+**Additional exam answer · separate from the dated original**
+
+#### 1. Introduction
+
+The law protects a minor from personal contractual obligations but allows a minor to receive benefits.
+
+#### 2. Definition
+
+Section 11 of the Indian Contract Act, 1872 requires a person to have attained majority to be competent to contract. A person below that age is a minor. A minor’s own borrowing agreement is void from the beginning, not merely voidable.
+
+#### 3. Illustration
+
+A 17-year-old buys a luxury gaming laptop on credit. The seller cannot enforce the minor’s promise to pay. If the supplier had instead provided essential medical treatment, Section 68 could allow reimbursement from the minor’s property.
+
+```text
+       Supply to a minor on credit
+                    |
+  Suitable necessaries under Section 68?
+         /                     \
+        YES                    NO
+         |                     |
+   Reimbursement       Luxury laptop: no
+   from property        Section 68 claim
+```
+
+#### 4. Legal effects
+
+- A false statement about age does not create contractual capacity by estoppel.
+- Mere ratification on attaining majority does not validate the original void promise.
+- A minor may receive and enforce a benefit without taking on a personal liability.
+- Returning a benefit under Section 33(2)(b) of the Specific Relief Act, where applicable, is different from enforcing the agreed price.
+
+#### 5. Case law · Mohori Bibee v. Dharmodas Ghose (1903)
+
+- **Facts:** A minor mortgaged property to secure a loan.
+- **Held:** The mortgage was void.
+- **Principle:** The minor lacked capacity when the transaction was made.
+
+#### 6. Conclusion
+
+The minor is not personally bound by the void promise. A claim for suitable necessaries lies against property, not the minor personally.
+
+[Ajudhia Prasad discussing Mohori Bibee](https://indiankanoon.org/doc/994996/) · [Specific Relief Act, Section 33](https://indiankanoon.org/doc/172614/)
+
+[4.2](#lesson-4-2) · Original lesson  |  [Back to questions](#previous-year-questions)
 
 ---
 
@@ -572,6 +632,8 @@ The complete earlier lesson and laptop problem are in [4.2](#lesson-4-2).
 ### Can this person make this contract?
 
 For competency, cover all three tests. For a minor, focus on the effect of the minor’s own promise, the position of a beneficiary and claims against property.
+
+**Exam answer [4.2a](#lesson-4-2a):** Necessaries: property claim, not personal liability.
 
 ### Related provisions and their effects
 

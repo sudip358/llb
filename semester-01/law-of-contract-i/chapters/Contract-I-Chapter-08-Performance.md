@@ -10,8 +10,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
-| Winter 2025 NEP · 11556 | Q1(f) | 5 marks inferred | Reciprocal Promises. | [8.7](#lesson-8-7) |
-| Winter 2025 NCBS · 6366 · supplementary | Q1(f) | 5 marks inferred | Reciprocal promises. | [8.7](#lesson-8-7) |
+| Winter 2025 NEP · 11556 | Q1(f) | 5 marks inferred | Reciprocal Promises. | [8.7a](#lesson-8-7a), [8.7](#lesson-8-7) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(f) | 5 marks inferred | Reciprocal promises. | [8.7a](#lesson-8-7a), [8.7](#lesson-8-7) |
 | May 2024 · scheme unconfirmed | Q1(d) | 5 marks inferred | Time is an essence to contract | [8.6](#lesson-8-6) |
 | May 2024 · scheme unconfirmed | Q7 | 10 marks | What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act? | [8.1](#lesson-8-1) |
 
@@ -602,6 +602,67 @@ State of Maharashtra (1979)
 ```
 
 [Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-8-7a"></a>
+
+### 8.7a · Reciprocal promises · short note
+
+**Sony Notes: pp. 60, 62**
+
+- **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
+
+> The two Q1(f) prompts come from different schemes in the same sitting, not two different years.
+
+**Additional exam answer · separate from the dated original**
+
+#### 1. Introduction
+
+In a bargain, each party may make a promise in exchange for the other’s promise.
+
+#### 2. Definition
+
+Under Section 2(f) of the Indian Contract Act, 1872, reciprocal promises form the consideration, or part of the consideration, for each other.
+
+#### 3. Illustration
+
+A agrees to deliver a motorcycle to B against immediate payment. A need not hand it over if B is not ready and willing to pay. Equally, B need not pay if A is not ready and willing to deliver.
+
+```text
+    A is ready to deliver against cash
+                    |
+    Is B ready and willing to pay now?
+         /                     \
+        YES                    NO
+         |                     |
+ Exchange together      A need not hand
+  under Section 51     over the bike yet
+```
+
+#### 4. Kinds and rules
+
+Promises may be **independent** (separate duties), **dependent** (one must come first) or **concurrent** (simultaneous exchange).
+
+- **Section 51:** Concurrent duties require readiness and willingness on both sides.
+- **Section 52:** Follow the agreed order or, if none, the order required by the transaction.
+- **Section 53:** A party prevented by the other may avoid the contract and claim compensation for resulting loss.
+- **Section 54:** A party defaulting on a necessary first step cannot demand dependent performance and must compensate for resulting loss.
+
+#### 5. Case law · Nathulal v. Phoolchand
+
+- **Facts:** The seller had to clear the land record before the balance was due.
+- **Held:** The seller could not demand payment while those duties remained undone.
+- **Principle:** The agreed sequence determines when performance can be demanded.
+
+#### 6. Conclusion
+
+First identify whose duty is due. Then distinguish prevention by the other party from default on one’s own earlier duty.
+
+[Contract Act, Sections 51–54](https://indiankanoon.org/doc/171398/) · [Nathulal judgment](https://indiankanoon.org/doc/1009465/)
+
+[8.7](#lesson-8-7) · Original lesson  |  [Back to questions](#previous-year-questions)
 
 ---
 
@@ -1355,6 +1416,8 @@ Identify the legal ground and its extent. A duty may end, be reduced or simply f
 ### Who must do what, and in what order?
 
 Identify the performer and the person entitled to demand performance. State when, where and in what sequence performance falls due. Explain the effect of delay separately.
+
+**Exam answer [8.7a](#lesson-8-7a):** Together, order, prevention, default (51–54).
 
 ### Related provisions and their effects
 

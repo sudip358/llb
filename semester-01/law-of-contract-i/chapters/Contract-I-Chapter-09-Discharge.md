@@ -16,7 +16,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 | Winter 2025 NCBS · 6366 · supplementary | Q5 | 10 marks | What does discharge of a contract mean? What are the various modes in which a contract may be discharged? | [9.1](#lesson-9-1) |
 | May 2024 · scheme unconfirmed | Q6 | 10 marks | What is breach of contract? Distinguishing between Actual breach and Anticipatory breach. | [9.3](#lesson-9-3) |
 | November 2023 · scheme unconfirmed | Q1(f) | 5 marks inferred | Breach of Contract. | [9.3a](#lesson-9-3a), [9.3](#lesson-9-3) |
-| November 2023 · scheme unconfirmed | Q5 | 10 marks | Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act. | [9.6](#lesson-9-6) |
+| November 2023 · scheme unconfirmed | Q5 | 10 marks | Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act. | [9.6a](#lesson-9-6a), [9.6](#lesson-9-6) |
 | November 2023 · scheme unconfirmed | Q7 | 10 marks | Elaborate discharge of contract by operation of law giving suitable cases. | [9.5](#lesson-9-5) |
 | May 2024 · scheme unconfirmed | Q1(e) | 5 marks inferred for one ambiguous entry | Impossibility of performance Contingent contract. | [9.7](#lesson-9-7) |
 
@@ -1420,6 +1420,80 @@ The difference between discharge by agreement and operation of law is supplement
 
 ---
 
+<a name="lesson-9-6a"></a>
+
+### 9.6a · Doctrine of frustration and its application · focused essay
+
+**Sony Notes: pp. 71–72**
+
+- **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
+
+> Use this focused version for Q5. The older lesson remains below for reference.
+
+**Additional exam answer · separate from the dated original**
+
+#### 1. Introduction
+
+A valid contract may become impossible to perform because of a later event for which neither party is responsible. The doctrine of frustration explains when the law releases the parties from future performance even though they did not agree to cancel the contract.
+
+#### 2. Definition · Section 56, paragraph two
+
+Under the Indian Contract Act, 1872, a contract becomes void when, after formation, the promised act becomes impossible or becomes unlawful because of an event the promisor could not prevent. Impossibility is not confined to physical destruction: an event can also defeat the foundation of the bargain. A more expensive bargain alone is not a different bargain.
+
+#### 3. Illustration
+
+A hires B’s particular hall for a wedding on a fixed evening and pays an advance. Only this hall will do. The contract has no clause allocating fire risk. Before the wedding, an accidental fire destroys the hall without either party’s fault. The agreed use is now impossible. Contrast minor damage repaired before the ceremony: the agreed use remains possible.
+
+```text
+    Accidental fire before the wedding
+                    |
+  Can the hall still host it as agreed?
+         /                     \
+        YES                    NO
+         |                     |
+ Use still possible      Only hall lost
+No frustration here    Section 56 applies
+```
+
+#### 4. When the doctrine applies
+
+1. **Start with the contract.** Identify the precise performance promised. If an agreed clause covers the event, apply its terms and any notice requirements. A contingent provision may fall under Section 32. It might suspend performance rather than end the contract.
+2. **Identify the later event.** It must occur after the contract was made and must not result from the party’s own default or choice.
+3. **Explain the effect.** The event must make the promised performance impossible, unlawful or so different that it defeats the shared foundation of the bargain.
+
+#### 5. Circumstances and limits
+
+- **Destruction:** The only agreed venue is destroyed. The parties cannot supply the particular performance promised.
+- **Personal incapacity:** A named singer becomes medically incapable of performing on the only agreed evening. A substitute would not fulfil that personal promise.
+- **Change in law:** A later binding prohibition makes the agreed export unlawful.
+- **Delay:** A delay that destroys an essential, date-specific purpose may qualify. Temporary interruption without such an effect ordinarily does not.
+
+Higher input costs, shortage of funds or the promisor’s voluntary disposal of the necessary equipment do not, by themselves, establish frustration.
+
+#### 6. Case law
+
+**Taylor v. Caldwell (1863) · English illustration**
+
+- **Facts:** A music hall booked for concerts burnt down without fault before the events.
+- **Held:** Both parties were excused from future performance.
+- **Principle:** Performance depended on the continued existence of that particular hall.
+
+**Satyabrata Ghose v. Mugneeram Bangur & Co. · Supreme Court of India**
+
+- **Facts:** The government temporarily requisitioned land in a development scheme. No definite deadline had been fixed for completing the development work.
+- **Held:** The contract was not frustrated on those facts.
+- **Principle:** The interruption must defeat the basis of the transaction. A temporary obstacle is not enough merely because performance has become inconvenient.
+
+#### 7. Legal effects and conclusion
+
+Frustration operates by law from the time performance becomes impossible or unlawful. It is not an option to cancel at will. Section 65 requires a person who received an advantage under the contract to restore it or compensate for its value. B must therefore return the wedding advance on these facts. This is restoration, not damages for a wrongful breach. The decisive question is whether the original performance is still possible in substance.
+
+[Section 56](https://indiankanoon.org/doc/648614/) · [Taylor judgment](https://www.bailii.org/ew/cases/EWHC/QB/1863/J1.html) · [Satyabrata judgment](https://indiankanoon.org/doc/1214064/) · [Section 65](https://indiankanoon.org/doc/340124/)
+
+[9.6](#lesson-9-6) · Original lesson  |  [Back to questions](#previous-year-questions)
+
+---
+
 <a name="lesson-9-6"></a>
 
 ### 9.6 · Doctrine of frustration
@@ -2249,6 +2323,8 @@ B agreed to buy because A coerced B. B may avoid the contract under Section 19. 
 ### What brought the obligation to an end?
 
 Read the final words of Q5. Winter 2025 NCBS: explain all modes. Winter 2024 NEP: compare the two kinds of breach. Winter 2025 NEP: explain anticipatory breach and remedies.
+
+**Exam answer [9.6a](#lesson-9-6a):** Risk clause first. Then test Section 56 and apply 65.
 
 ### Related provisions and their effects
 

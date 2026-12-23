@@ -15,7 +15,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 | Winter 2025 NCBS · 6366 · supplementary | Q1(a) | 5 marks inferred | Invitation to offer | [2.3](#lesson-2-3) |
 | May 2024 · scheme unconfirmed | Q1(c) | 5 marks inferred | Invitation to offer | [2.3](#lesson-2-3) |
 | November 2023 · scheme unconfirmed | Q1(a) | 5 marks inferred | Implied offer | [2.2](#lesson-2-2) |
-| November 2023 · scheme unconfirmed | Q2 | 10 marks | X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y. | [2.5](#lesson-2-5) |
+| November 2023 · scheme unconfirmed | Q2 | 10 marks | X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y. | [2.5a](#lesson-2-5a), [2.5](#lesson-2-5) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
@@ -339,6 +339,69 @@ For 5 marks, write the introduction, definition, characteristics, one illustrati
 ```
 
 [Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-2-5a"></a>
+
+### 2.5a · The ₹15 lakh car · problem and decision
+
+**Sony Notes: p. 12**
+
+- **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
+
+**Additional exam answer · separate from the dated original**
+
+#### 1. Introduction
+
+The dispute turns on whether Y accepted X’s offer or proposed a different bargain. The court must decide that question before considering specific performance.
+
+#### 2. Definition and governing law
+
+Under Section 2(a) of the Indian Contract Act, 1872, a proposal expresses willingness to do or abstain from doing something to obtain another person’s assent. Under Section 2(b), an accepted proposal becomes a promise. Section 7(1) requires acceptance to be absolute and unqualified. A reply that insists on a different price is a **counter-offer**, not assent to the first proposal.
+
+#### 3. Illustration · facts in the question
+
+X offers the car for ₹15 lakh. Y says he will pay **only ₹10 lakh**. X refuses. Y then offers to pay ₹15 lakh, but X declines. Y asks the court to compel delivery of the car.
+
+```text
+  Y insists on ₹10 lakh, not ₹15 lakh
+                    |
+ Did X agree when Y returned to ₹15 lakh?
+         /                     \
+        YES                    NO
+         |                     |
+    Fresh assent         No assent here
+   Test validity       Y cannot compel X
+```
+
+#### 4. Issues
+
+1. Did Y’s first reply leave X’s original offer open?
+2. Could Y create a contract simply by returning to the original price?
+3. Can the court order specific performance against X?
+
+#### 5. Authority · Hyde v. Wrench (1840), English illustration
+
+- **Facts:** The defendant offered a farm for £1,000. The claimant proposed £950, which was rejected, then tried to accept £1,000.
+- **Held:** There was no concluded contract. The claim for specific performance failed.
+- **Principle:** A counter-offer ordinarily rejects the original offer. The original recipient cannot revive it unilaterally.
+
+#### 6. Application
+
+**First reply.** Price was an essential term. Y did not merely ask whether X might reduce the price. The word “only” made the lower price a condition. Y therefore rejected X’s proposal and offered a new bargain, with Y now the proposer.
+
+**X’s refusal.** X did not agree to sell for ₹10 lakh. Refusing the lower price did not itself renew the old offer.
+
+**Y’s second reply.** There was no longer an open ₹15 lakh offer for Y to accept. Y’s later willingness amounted to a fresh proposal at that figure. X declined. The parties mentioned the same figure at different stages, but neither accepted a live offer from the other.
+
+#### 7. Decision and conclusion
+
+**X succeeds.** No agreement of sale arose, so there is no enforceable contract under Section 2(h). Specific performance enforces an existing contractual obligation; it cannot create one. Y cannot compel X to sell the car.
+
+[Section 7](https://indiankanoon.org/doc/171398/) · [Hyde case summary](https://www.lawteacher.net/cases/hyde-v-wrench.php)
+
+[2.5](#lesson-2-5) · Original lesson  |  [Back to questions](#previous-year-questions)
 
 ---
 
@@ -1261,6 +1324,8 @@ Look for a present commitment, not merely a statement about future plans.
 ### Was the reply an acceptance?
 
 For a problem, write the offer, the exact reply, the legal test and the result in date order. End by deciding whether the court has a contract to enforce.
+
+**Exam answer [2.5a](#lesson-2-5a):** X declines the fresh offer. No contract to enforce.
 
 ### Related provisions and their effects
 
