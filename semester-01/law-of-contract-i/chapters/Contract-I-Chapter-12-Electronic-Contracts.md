@@ -4,14 +4,16 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 12](../revision/Contract-I-Rapid-Revision.pdf#page=12)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
 | Winter 2025 NEP · 11556 | Q6 | 10 marks | What is an E-contract? Explain types and legal effect of Contract. | [12.1](#lesson-12-1) |
-| Winter 2024 NEP · 11538 | Q1(f) | 5 marks inferred | Legal effect of E-contract. | [12.1](#lesson-12-1) |
+| Winter 2024 NEP · 11538 | Q1(f) | 5 marks inferred | Legal effect of E-contract. | [12.3](#lesson-12-3), [12.1](#lesson-12-1) |
 | Winter 2025 NCBS · 6366 · supplementary | Q6 | 10 marks | What is an E-Contract? State the legal effect of E-contracts. | [12.1](#lesson-12-1) |
-| May 2024 · scheme unconfirmed | Q1(b) | 5 marks inferred | Electronics Contracts | [12.1](#lesson-12-1) |
+| May 2024 · scheme unconfirmed | Q1(b) | 5 marks inferred | Electronics Contracts | [12.4](#lesson-12-4), [12.1](#lesson-12-1) |
 | November 2023 · scheme unconfirmed | Q8 | 10 marks | Describe what is meant by E-contracts? Explain the remedies available for breach of E-contract. | [12.2](#lesson-12-2) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
@@ -32,6 +34,22 @@ Select an answer number to open the original preparation. Entries that use the s
 - **May 2024 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Electronics Contracts
 
 > **Reading guide:** See the separate short-note guidance at the end of the lesson. The NCBS prompt asks for meaning and legal effect.
+
+#### Exam guide · 12.1
+
+**Match the question to the evidence.** For “types” explain how the user assents: a deliberate click, agreed email terms or conduct with adequate notice. A link hidden in a footer does not automatically establish assent. For “legal effect” separate electronic recognition under the IT Act from formation under the Contract Act. Use [12.3](#lesson-12-3) for legal effect and [12.4](#lesson-12-4) for the broader short note.
+
+```text
+          Customer places order
+                    |
+          Receipt acknowledged
+                    |
+       Check agreed acceptance step
+                    |
+          Acceptance or refusal
+                    |
+       If accepted: duty and remedy
+```
 
 **Original answer · 22 December 2026**
 
@@ -352,14 +370,14 @@ Write:
 *Online order*
 
 ```text
-               Online order
+   Seller acceptance required by terms
                     |
-          Did the seller accept?
+      Did the email actually accept?
          /                     \
         YES                    NO
          |                     |
-    Check other          Order alone is
-   contract terms        not acceptance
+   Test validity        Acknowledgement
+  and obligations     alone is not assent
 ```
 
 [Back to questions](#previous-year-questions)
@@ -373,6 +391,10 @@ Write:
 **Sony Notes: p. 95**
 
 - **November 2023 · scheme unconfirmed · Q8 · 10 marks** — Describe what is meant by E-contracts? Explain the remedies available for breach of E-contract.
+
+#### Exam guide · 12.2
+
+**Build the remedy from the timeline.** Save the displayed terms, acceptance email, payment record, promised delivery date and refusal. If a binding sale was formed and the seller unjustifiably refuses to deliver or refund, explain the election on repudiation, recovery of the price where due, and any additional direct loss proved. Do not claim the same sum twice. *Trimex* supports formation, not an award of consumer damages. A contractual payment dispute is not, by itself, proof of online fraud.
 
 **Original answer · 22 December 2026**
 
@@ -581,18 +603,159 @@ Simply write:
 *Seller accepted the order*
 
 ```text
-        Seller accepted the order
+        Paid laptop order accepted
                     |
-     Unjustified refusal to deliver?
+ Seller refuses delivery without excuse?
          /                     \
         YES                    NO
          |                     |
-  Breach: consider      No breach shown
-      a remedy          by refusal alone
+  Consider refund       No breach shown
+  and proven loss         by that test
 ```
 
 [Back to questions](#previous-year-questions)
 
 ---
 
-[IT Act, Section 10A](https://indiankanoon.org/doc/123351751/) · [Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Trimex v. Vedanta](https://indiankanoon.org/doc/658803/)
+<a name="lesson-12-3"></a>
+
+### 12.3 · Legal effect of electronic contracts
+
+**Sony Notes: pp. 91–94**
+
+- **Winter 2024 NEP · 11538 · Q1(f) · 5 marks inferred** — Write a short note on: Legal effect of E-contract.
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+Electronic communication changes how parties exchange and prove their promises. It does not remove the ordinary requirements of a contract.
+
+#### 2. Definition
+
+Under Section 10A of the Information Technology Act, 2000, a contract cannot be treated as unenforceable solely because electronic means were used for the proposal, acceptance or revocation.
+
+#### 3. Illustration
+
+A emails definite supply terms. B replies accepting them without conditions. If both intend to be bound immediately and all requirements are met, a later formal document may be unnecessary.
+
+```text
+          B replies to A’s email
+                    |
+     Does B accept the actual terms?
+         /                     \
+        YES                    NO
+         |                     |
+  Check intention        Receipt alone
+   and Section 10       is not agreement
+```
+
+#### 4. Essentials and legal effect
+
+Sections 4 and 5 recognise electronic records and signatures subject to their conditions. Check attribution (11), acknowledgement (12), dispatch and receipt (13), and any special statutory formalities or exclusions. A receipt message is not necessarily contractual acceptance.
+
+#### 5. Case law
+
+**Trimex v. Vedanta.** The parties’ correspondence showed agreement on essential terms. The Court appointed an arbitrator; it did not decide the merits of a damages claim.
+
+#### 6. Conclusion
+
+The digital medium alone does not defeat the agreement. Proof of assent and the applicable legal requirements still matter.
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-12-4"></a>
+
+### 12.4 · Electronic contracts: short note
+
+**Sony Notes: pp. 91–94**
+
+- **May 2024 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Electronics Contracts
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+A sale can be arranged online without a paper exchange.
+
+#### 2. Definition
+
+An electronic contract is an agreement formed through electronic communications that meets the ordinary requirements of enforceability. This is a working definition; IT Act Section 10A deals with recognition.
+
+#### 3. Illustration
+
+A shopper clicks “I agree” to displayed terms and places an order. The terms state that the seller accepts at dispatch. The seller’s automated receipt alone does not complete that sale.
+
+```text
+   Acceptance stated to be at dispatch
+                    |
+   Has the seller dispatched the order?
+         /                     \
+        YES                    NO
+         |                     |
+  Acceptance step        Receipt alone
+  may be complete       is insufficient
+```
+
+#### 4. Essentials and legal effect
+
+Examples include email agreements, click-wrap assent, shrink-wrap terms presented with software, and browse-wrap notices. Enforceability depends on reasonable notice, genuine assent and ordinary validity requirements, not on the label.
+
+#### 5. Case law
+
+**Trimex v. Vedanta.** Emails settling essential terms supported a concluded bargain on the facts. Merely exchanging drafts is different.
+
+#### 6. Conclusion
+
+Identify the offer, the act of acceptance, the intention to be bound and the evidence of those steps.
+
+[Back to questions](#previous-year-questions)
+
+---
+
+[IT Act, Section 10A](https://indiankanoon.org/doc/123351751/) · [Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Trimex v. Vedanta](https://indiankanoon.org/doc/658803/) · [IT Act, Section 12 · acknowledgement](https://indiankanoon.org/doc/1968067/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 12 · Rapid revision
+
+**Sony Notes: pp. 91–95 · [Printable sheet · page 12](../revision/Contract-I-Rapid-Revision.pdf#page=12)**
+
+### When did the online order become binding?
+
+Identify the offer, terms and acceptance. Explain legal recognition separately from formation. If asked about breach, state the obligation, evidence, loss and remedy.
+
+### Related provisions and their effects
+
+- **IT Act 4–5:** Electronic records and signatures can satisfy writing or signature requirements when the statutory conditions are met. Check applicability and special formalities.
+- **IT Act 10A:** Electronic means alone do not make a contract unenforceable. The usual Contract Act requirements still apply. Section 10A is not a definition of acceptance.
+- **IT Act 11–13:** Attribute the message, distinguish acknowledgement from assent, and establish dispatch and receipt. Keep the checkout terms, timestamps and emails.
+- **Contract Act 39, 73:** A clear total refusal may permit termination. Seek the appropriate refund or proven loss without duplicating recovery. Check any separate consumer remedy.
+
+### Change one fact
+
+The terms say the seller accepts by a separate email. “Order received” acknowledges receipt only. “We accept your order at ₹25,000” can be acceptance. If the seller then refuses delivery, identify the breach and preserve the proof of payment.
+
+```text
+    Terms require seller confirmation
+                    |
+  Did the seller accept on those terms?
+         /                     \
+        YES                    NO
+         |                     |
+  Check validity,        Receipt alone
+  then performance       is not assent
+```
+
+### Cases to remember
+
+- **Trimex v. Vedanta:** The parties settled essential terms by email. The contemplated later document did not prevent formation on those facts.
+- **What the Court did:** It appointed an arbitrator. It did not award damages for a consumer’s failed online purchase.
+
+**Memory aid:** Who sent it? Did they assent? When did it arrive? What failed, and what remedy fits?
+
+[Back to questions](#previous-year-questions)

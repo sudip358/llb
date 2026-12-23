@@ -4,7 +4,9 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 10](../revision/Contract-I-Rapid-Revision.pdf#page=10)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -41,6 +43,10 @@ Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; 
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
 > **Reading guide:** This is the same Winter 2025 question as 9.4, not a separate marks allocation.
+
+#### Exam guide · 10.1
+
+**Ask what the claimant wants.** End future duties after a qualifying repudiation; recover proved loss; seek performance if legally available; or restrain a threatened breach. For substituted performance, check the agreement and Section 20 of the Specific Relief Act: give written notice of at least 30 days calling for performance, then refusal or failure, then actual substitute performance. Once obtained under Section 20, specific performance is barred, though compensation may remain available.
 
 **Original answer · 22 December 2026**
 
@@ -151,14 +157,14 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 *Cement due on 10 January*
 
 ```text
-         Cement due on 10 January
+    Cement delivery due on 10 January
                     |
-        Did A refuse on 5 January?
+    Clear total refusal on 5 January?
          /                     \
         YES                    NO
          |                     |
-    Anticipatory        No early refusal
-       breach             on that date
+  Buyer may end it       Do not assume
+   and claim loss         early breach
 ```
 
 [Back to questions](#previous-year-questions)
@@ -173,6 +179,10 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 
 - **Winter 2024 NEP · 11538 · Q4 · 10 marks** — Define the term damage and distinguish it from damages. Discuss the various kinds of damages.
 - **May 2024 · scheme unconfirmed · Q8 · 10 marks** — What is meant by damages? Elaborate various kinds of damages.
+
+#### Exam guide · 10.2
+
+**Damage is the loss; damages are the money awarded.** Start with that distinction for Winter 2024. Then classify loss: ordinary loss flows naturally; special loss turns on knowledge of the circumstances at formation. Prove the amount and reasonable mitigation. A contract naming ₹50,000 for breach does not guarantee ₹50,000: Section 74 permits reasonable compensation up to the stipulated ceiling.
 
 **Original answer · 22 December 2026**
 
@@ -302,14 +312,14 @@ Damages are intended to compensate the aggrieved party for the loss caused by br
 *Loss after breach*
 
 ```text
-            Loss after breach
+         Buyer pays ₹10,000 extra
                     |
-         Is the loss too remote?
+ Is this reasonable, proven direct loss?
          /                     \
         YES                    NO
          |                     |
-  No compensation        Prove the loss
-   for that loss         and its amount
+ Potential damages       Prove the loss
+  under Section 73       and its cause
 ```
 
 [Back to questions](#previous-year-questions)
@@ -326,6 +336,10 @@ Damages are intended to compensate the aggrieved party for the loss caused by br
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(a) · 10 marks shared with Q8(b)** — Write explanatory notes on: Remoteness of damages
 
 > **Reading guide:** Winter 2025 NEP Q9(a) also requires the minor’s agreement (4.2). NCBS Q8(b) also requires wagering agreements (6.6). The second passage below is the short version prepared with NCBS Q8.
+
+#### Exam guide · 10.3
+
+**Separate two claims.** An extra ₹10,000 reasonably spent replacing goods may be ordinary loss. A lost profit on an exceptional deal unknown to the seller is ordinarily too remote. Even when a type of loss qualifies, prove its amount. Compare the knowledge test in *Hadley* with the need to prove the relevant market price in *Murlidhar*.
 
 **Original answer · 23 December 2026**
 
@@ -454,14 +468,14 @@ The principle of remoteness ensures reasonable compensation without imposing unl
 *Unusual resale profit*
 
 ```text
-          Unusual resale profit
+        Unusual lost resale profit
                     |
-       Was this risk known to both?
+     Was it known to both as likely?
          /                     \
         YES                    NO
          |                     |
-    May recover            Generally
-     if proved             too remote
+    Prove cause         If not ordinary,
+     and amount            too remote
 ```
 
 [Back to questions](#previous-year-questions)
@@ -479,6 +493,10 @@ The principle of remoteness ensures reasonable compensation without imposing unl
 - **Winter 2025 NCBS · 6366 · supplementary · Q3 · 10 marks** — What is meant by specific performance of a contract? When is it granted by the Court?
 - **May 2024 · scheme unconfirmed · Q9(b) · 10 marks shared with Q9(a)** — Write notes on: Specific performance when granted and when not granted.
 - **November 2023 · scheme unconfirmed · Q6 · 10 marks** — When is specific performance granted in Contract? Explain giving examples.
+
+#### Exam guide · 10.4
+
+**Use the amended rule.** Section 10 of the Specific Relief Act directs enforcement subject to Sections 11(2), 14 and 16. Check a definite enforceable agreement, statutory exclusions and the claimant’s readiness and willingness. Compare a complying buyer of a particular plot with an attempt to compel a singer’s personal skill. Do not use inadequacy of damages as the universal post-amendment test.
 
 **Original answer · 22 December 2026**
 
@@ -596,14 +614,14 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 *Sale of land*
 
 ```text
-               Sale of land
+    A refuses to sell the agreed plot
                     |
-         Buyer ready and willing?
+ Has B proved readiness and willingness?
          /                     \
         YES                    NO
          |                     |
-  Check the other       Relief generally
-    requirements             barred
+  Check other bars       Relief barred
+   and conditions         under 16(c)
 ```
 
 [Back to questions](#previous-year-questions)
@@ -622,6 +640,15 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 - **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
 
 > **Reading guide:** The longer lesson also covers the November short-note topic. May Q9 includes 10.4 and 10.5 under one total.
+
+#### Exam guide · 10.5
+
+**Two independent classifications.** Temporary or perpetual describes duration; prohibitory or mandatory describes what the order does. For grant and refusal use Sections 38–41. A court may restrain breach of an enforceable negative undertaking under Section 42 when its conditions are met without ordering personal performance. Check the applicant’s own performance.
+
+| Question | First situation | Contrast |
+|---|---|---|
+| How long? | Temporary: until a stated time or further order. | Perpetual: granted by decree after determination on the merits. |
+| What must the person do? | Prohibitory: stop a threatened violation. | Mandatory: take a positive step, such as removing an obstruction, if justified. |
 
 **Original answer · 22 December 2026**
 
@@ -743,14 +770,14 @@ An injunction is an effective preventive remedy that protects legal rights and p
 *Theatre agreement*
 
 ```text
-            Theatre agreement
+        Exclusive theatre contract
                     |
-        Valid exclusivity clause?
+    Is there a valid negative promise?
          /                     \
         YES                    NO
          |                     |
-     Injunction           No restraint
-  may be possible        on that basis
+  Check Section 42        No restraint
+   and compliance        on that basis
 ```
 
 [Back to questions](#previous-year-questions)
@@ -766,6 +793,10 @@ An injunction is an effective preventive remedy that protects legal rights and p
 - **Winter 2025 NEP · 11556 · Q1(d) · 5 marks inferred** — Write a short note on: Restitution
 
 > **Reading guide:** The chapter starts on p. 77. A separate Sony page for restitution was not confirmed.
+
+#### Exam guide · 10.6
+
+**Who received what, and why return it?** A booking advance received before a faultless destruction of the only hall may be restored under Section 65. Contrast the rescinding party’s duty under Section 64 and a duplicate transfer under Section 72. A refund reverses a benefit; damages compensate a qualifying loss.
 
 **Original answer · 23 December 2026**
 
@@ -838,14 +869,14 @@ Restitution prevents unjust enrichment and ensures restoration of benefits recei
 *Wedding hall destroyed*
 
 ```text
-          Wedding hall destroyed
+   Booked hall destroyed without fault
                     |
-           Was an advance paid?
+    Did the owner receive an advance?
          /                     \
         YES                    NO
          |                     |
-     Restore it            No advance
-  under Section 65         to refund
+  Restore it when          No advance
+ contract void (65)        to restore
 ```
 
 [Back to questions](#previous-year-questions)
@@ -886,4 +917,47 @@ Section 42 — Negative agreement
 - **P. Ravindranath v. Sasikala (2024)** — Specific performance.
 - **Lumley v. Wagner (1852)** — Injunction.
 
-[Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Specific Relief Act](https://indiankanoon.org/doc/1671917/) · [2018 amendments](https://indiankanoon.org/doc/63322196/)
+[Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Specific Relief Act · older text](https://indiankanoon.org/doc/1671917/) read with the [2018 amendments](https://indiankanoon.org/doc/63322196/) · [Murlidhar Chiranjilal · proof of loss](https://indiankanoon.org/doc/1813747/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 10 · Rapid revision
+
+**Sony Notes: pp. 77–85 · [Printable sheet · page 10](../revision/Contract-I-Rapid-Revision.pdf#page=10)**
+
+### Which remedy matches the loss or promise?
+
+Name the right affected, then explain the remedy requested. For a refusal question give the statutory bars. For a damages question show which losses qualify and how the amount is proved.
+
+### Related provisions and their effects
+
+- **Contract Act 64–65:** Restitution asks who received a benefit and why it must be returned. Distinguish rescinding a voidable contract from a contract becoming void.
+- **Contract Act 73–75:** Natural or contemplated loss may be recoverable. Avoidable and remote losses are excluded. A stipulated sum limits reasonable compensation, not an automatic award.
+- **Relief Act 10–20:** Use amended Section 10 with Sections 11(2), 14 and 16. Prove readiness and willingness. For Section 20 substitution, check written notice of at least 30 days and actual replacement performance.
+- **Relief Act 36–42:** Classify injunctions by duration and by what they command. Explain one ground for grant, one bar, and the limited rule on negative promises.
+
+### Change one fact
+
+B reasonably buys substitutes for ₹60,000 instead of ₹50,000 after A fails to deliver. The ₹10,000 difference may be proved as ordinary loss. An exceptional resale profit, neither an ordinary consequence nor known to both at formation, is too remote.
+
+```text
+        Exceptional resale profit
+                    |
+  Was the loss known to both as likely?
+         /                     \
+        YES                    NO
+         |                     |
+  Prove causation       If not ordinary,
+     and amount            too remote
+```
+
+### Cases to remember
+
+- **Hadley v. Baxendale:** Exceptional mill profits did not follow merely from delay when the decisive special facts were not communicated.
+- **Lumley v. Wagner:** A court restrained competing performance without forcing the singer to sing for the claimant.
+
+**Memory aid:** Return a benefit, compensate loss, enforce a promise or restrain conduct. Do not claim twice for the same loss.
+
+[Back to questions](#previous-year-questions)

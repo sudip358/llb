@@ -4,14 +4,16 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 1](../revision/Contract-I-Rapid-Revision.pdf#page=1)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
 | Winter 2025 NEP · 11556 | Q1(a) | 5 marks inferred | Formation of Contract | [1.1](#lesson-1-1) |
 | Winter 2025 NEP · 11556 | Q2 | 10 marks | What is a Contract? What are the essential requirements of a valid contract? | [1.2](#lesson-1-2) |
 | Winter 2025 NCBS · 6366 · supplementary | Q2 | 10 marks | What is a contract? What are the essential requirements of a valid contract? | [1.2](#lesson-1-2) |
-| May 2024 · scheme unconfirmed | Q3 | 10 marks | "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract. | [1.2](#lesson-1-2) |
+| May 2024 · scheme unconfirmed | Q3 | 10 marks | "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract. | [1.3](#lesson-1-3), [1.2](#lesson-1-2) |
 | November 2023 · scheme unconfirmed | Q9 | 10 marks | Explain the difference between Valid, Void and Voidable Contract and the legal effects of each one of them. | [1.4](#lesson-1-4) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
@@ -27,6 +29,28 @@ Select an answer number to open the original preparation. Entries that use the s
 **Sony Notes: pp. 1–2**
 
 - **Winter 2025 NEP · 11556 · Q1(a) · 5 marks inferred** — Write a short note on: Formation of Contract
+
+#### Exam guide · 1.1
+
+**Show the process, not just the checklist.** A offers a particular motorcycle for ₹1 lakh. B says, “I accept at ₹1 lakh.” A promises delivery and B promises payment. These promises are the consideration for one another. If the agreement meets the legal requirements, each can enforce it. If B says “only ₹90,000”, B has not accepted A’s offer.
+
+```text
+   A offers bike for ₹1 lakh · 2(a)
+                    |
+      B accepts as offered · 7
+                    |
+     Accepted offer = promise · 2(b)
+                    |
+      Delivery for payment · 2(e)
+                    |
+      Enforceable by law? · 2(h), 10
+         /                     \
+        YES                    NO
+         |                     |
+      Contract             No contract
+```
+
+**Writing order:** definition → motorcycle → formation steps → Section 10 → conclusion. Acceptance makes a promise; it does not, by itself, establish enforceability.
 
 **Original answer · 23 December 2026**
 
@@ -73,16 +97,17 @@ An agreement becomes a valid contract when it satisfies the essential legal requ
 
 **Revision diagram · separate from the original answer**
 
-*Write a short note on formation of contract.*
+*Motorcycle offered for ₹1 lakh: what did B accept?*
 
 ```text
-          Bicycle offered for ₹4,000
-                      |
-    Did B agree to that price as offered?
-          /                       \
-         YES                      NO
-          |                       |
-    Promise formed        No acceptance yet
+      Motorcycle offered at ₹1 lakh
+                    |
+   Did B accept without changing terms?
+         /                     \
+        YES                    NO
+         |                     |
+   Promise formed        No acceptance
+   Check validity        of this offer
 ```
 
 [Back to questions](#previous-year-questions)
@@ -99,7 +124,32 @@ An agreement becomes a valid contract when it satisfies the essential legal requ
 - **Winter 2025 NCBS · 6366 · supplementary · Q2 · 10 marks** — What is a contract? What are the essential requirements of a valid contract?
 - **May 2024 · scheme unconfirmed · Q3 · 10 marks** — "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract.
 
-> **Reading guide:** The same answer covers all three questions. For May 2024 keep the separate comparison of contracts and agreements in heading 6.
+> **Reading guide:** For the two Winter 2025 Q2 prompts, lead with the essentials. For May 2024 Q3, start with [1.3](#lesson-1-3) and use heading 6 below for the original comparison.
+
+#### Exam guide · 1.2
+
+**Group the ten headings by the question they answer.** This is a memory device, not the statutory wording of Section 10.
+
+```text
+        Is there a legal bargain?
+                    |
+   1. Formation: offer and acceptance
+      plus intention to be bound
+                    |
+   2. Parties: capacity + free consent
+                    |
+   3. Exchange: lawful consideration
+      and lawful object
+                    |
+   4. Terms: certain + possible
+                    |
+   5. No express bar; observe any
+      special formalities required
+```
+
+**If an essential is missing, what follows?** A conditional reply is not acceptance under Section 7. A minor’s own undertaking is void from the outset. Consent induced by coercion gives the affected party a choice under Section 19. An unlawful object (23), irreducibly uncertain terms (29), or an act impossible in itself (56) makes the agreement void. No consideration? Check the exceptions before concluding (25).
+
+**Recall in two lines:** O–I–C–C–F: offer and acceptance, intention, consideration, capacity, free consent. O–C–P–V–F: object, certainty, possibility, no express voidness, formalities. For May Q3 start with [the proposition in 1.3](#lesson-1-3).
 
 **Original answer · 23 December 2026**
 
@@ -349,33 +399,89 @@ Thus, legal enforceability is the fundamental distinction between an agreement a
 
 <!-- end original -->
 
-**Revision diagrams · separate from the original answer**
+**Revision diagram · separate from the original answer**
 
-*Define a contract and explain the essentials of a valid contract.*
-
-```text
-           A and B agree on a sale
-                      |
-    Are all legal requirements satisfied?
-          /                       \
-         YES                      NO
-          |                       |
- Enforceable contract    Identify the defect
-                            and its effect
-```
-
-*“All contracts are agreements, but not all agreements are contracts.” Explain formation.*
+*What turns agreement into contract?*
 
 ```text
-                Dinner for ten
-                      |
-     Did B accept a paid catering order?
-          /                       \
-         YES                      NO
-          |                       |
-  Commercial bargain     A social plan alone
-                          is not enforceable
+    A and B agree to sell a motorcycle
+                    |
+     Does the agreement meet the law?
+         /                     \
+        YES                    NO
+         |                     |
+    Enforceable       Identify the defect
+      contract           and its effect
 ```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-1-3"></a>
+
+### 1.3 · All contracts are agreements, but not all agreements are contracts
+
+**Sony Notes: pp. 1–4**
+
+- **May 2024 · scheme unconfirmed · Q3 · 10 marks** — "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract.
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+A person may agree to do something without taking on an obligation that a court will enforce. The distinction lies in legal enforceability.
+
+#### 2. Definition
+
+Under Section 2(e), promises forming consideration for each other constitute an agreement. Section 2(h) makes enforceability by law the test of a contract. Section 10 supplies the central conditions.
+
+#### 3. Illustration
+
+A and B agree to bring different dishes to a dinner with friends. Ordinarily they do not mean to sue if someone forgets. Now B accepts A’s offer to cater the same dinner for an agreed fee. Assuming all legal requirements are met, A can enforce the bargain. The occasion stayed the same; the nature of the undertaking changed.
+
+```text
+    +-------------------------------+
+    |          AGREEMENTS           |
+    |  +-------------------------+  |
+    |  |        CONTRACTS        |  |
+    |  | enforceable agreements  |  |
+    |  +-------------------------+  |
+    | Other agreements: no legal    |
+    | enforcement as contracts      |
+    +-------------------------------+
+```
+
+```text
+          Ordinary dinner plans
+                    |
+    Did both intend legal obligations?
+         /                     \
+        YES                    NO
+         |                     |
+  Check the other      Social arrangement
+    requirements          No contract
+```
+
+#### 4. What the examiner asks you to explain
+
+**Formation.** A definite proposal under Section 2(a) must be accepted under Section 2(b). A reply introducing a different price is not absolute acceptance under Section 7. The accepted proposal becomes a promise. In the catering bargain, payment and service are promised in return for one another.
+
+**Capacity and consent.** The parties must be competent under Section 11. They must agree in the same sense (13), freely (14). The parties’ intention helps distinguish the family dinner from the paid order.
+
+**Value and purpose.** Consideration under Section 2(d) and the object must be lawful under Section 23. Check Section 25 if consideration is absent.
+
+**Other requirements.** The terms must be certain or capable of being made certain (29), the act possible (56), and the agreement not expressly void. Comply with any writing, witnessing or registration requirements that apply. These supporting rules are not all words of Section 10.
+
+#### 5. Case law
+
+**Balfour v. Balfour (1919), English illustration.** A husband promised a domestic allowance. The court found no intention to create legal obligations in those circumstances. The lesson is to examine intention, not to exclude every family agreement.
+
+#### 6. Conclusion
+
+Every contract must first be an agreement, but only a legally enforceable agreement is a contract. The paid catering order passes the test on the stated facts; the ordinary dinner plan does not.
+
+See [1.2](#lesson-1-2) for the original detailed explanation of all ten essentials.
 
 [Back to questions](#previous-year-questions)
 
@@ -388,6 +494,21 @@ Thus, legal enforceability is the fundamental distinction between an agreement a
 **Sony Notes: p. 5**
 
 - **November 2023 · scheme unconfirmed · Q9 · 10 marks** — Explain the difference between Valid, Void and Voidable Contract and the legal effects of each one of them.
+
+#### Exam guide · 1.4
+
+**One hall, four outcomes.** Each row is a different version of the same booking of a particular hall for ₹1 lakh. Assume no alternative venue or agreed risk clause.
+
+| Change just this fact | Result | What happens next? |
+|---|---|---|
+| Competent parties freely agree on lawful, definite terms. | Valid · 2(h), 10 | Each owes performance. Unexcused breach can lead to damages. |
+| Unknown to both, the hall was already destroyed. Its existence was essential. | Void from inception · 2(g), 20 | Neither can demand performance. Apply Section 65 to an advance on discovery. |
+| A faultless fire destroys the hall after a valid booking and performance becomes impossible. | Becomes void · 2(j), 56 | Future performance ends. Restore the advance under Section 65. |
+| The owner’s threat to kill the customer induced the booking. | Voidable · 2(i), 15, 19 | The customer may affirm or rescind. On rescission apply Section 64. |
+
+**Exam distinction:** Section 64 concerns the rescinding party returning benefits so far as possible. Section 65 concerns a recipient restoring or compensating for an advantage when voidness is discovered or a contract becomes void. Section 75 separately concerns compensation following rightful rescission.
+
+**Related provisions:** 2(a) proposal · 2(b) acceptance and promise · 2(d) consideration · 2(e) agreement · 2(g) void agreement · 2(h) contract · 2(i) voidable contract · 2(j) contract becoming void. For voidability distinguish Section 19 (coercion, fraud, misrepresentation) from Section 19A (undue influence).
 
 **Original answer · 23 December 2026**
 
@@ -661,16 +782,17 @@ This is a suggested layout, not a compulsory page count.
 
 **Revision diagram · separate from the original answer**
 
-*Distinguish valid, void and voidable contracts. What are their legal effects?*
+*The booking induced by a threat*
 
 ```text
-     Fraud induced B to buy the painting
-                      |
-           Does B elect to rescind?
-          /                       \
-         YES                      NO
-          |                       |
-   Unwind the sale       Sale can be affirmed
+   A threat induced B to book the hall
+                    |
+        Does B choose to rescind?
+         /                     \
+        YES                    NO
+         |                     |
+Release future duty       B may affirm
+  Check Section 64        the contract
 ```
 
 [Back to questions](#previous-year-questions)
@@ -682,10 +804,53 @@ This is a suggested layout, not a compulsory page count.
 - **2(b) → 2(e) → 2(h):** promise, agreement, enforceability.
 - **10:** capacity, free consent, lawful exchange and purpose, no express bar.
 - **2(g) / 2(i) / 2(j):** void at the start, choice to avoid, later void.
-- **Trimex:** settled terms. **Tarsem Singh:** essential mistake and refund.
+- **Balfour:** intention in domestic arrangements. **Mohori Bibee:** a minor’s mortgage.
 
 ### Sources for checking the law
 
 - [Indian Contract Act, 1872](https://indiankanoon.org/doc/171398/)
-- [Trimex International v. Vedanta](https://indiankanoon.org/doc/658803/)
-- [Tarsem Singh v. Sukhminder Singh](https://indiankanoon.org/doc/247033/)
+- [Balfour v. Balfour · judgment](https://www.uni-trier.de/fileadmin/fb5/FFA/KURSUNTERLAGEN/Anglo-Amerikanisches_Recht/Contract_Law/Siry_WS_2015_16/contract_p1_balfour_v_balfour.pdf)
+- [Ajudhia Prasad · discussion of Mohori Bibee](https://indiankanoon.org/doc/994996/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 1 · Rapid revision
+
+**Sony Notes: pp. 1–5 · [Printable sheet · page 1](../revision/Contract-I-Rapid-Revision.pdf#page=1)**
+
+### How does an agreement become a contract?
+
+Formation: trace the steps. Essentials: explain each condition. For the May proposition, contrast two agreements first. For classification, say who can enforce and when.
+
+### Related provisions and their effects
+
+- **2(a), 2(b) & 7:** A makes a definite proposal. B communicates absolute, unqualified acceptance. The accepted proposal becomes a promise.
+- **2(e), 2(h) & 10:** Promises exchanged as consideration form an agreement. Check capacity, free consent, lawful consideration and object, and whether the law expressly makes it void.
+- **2(g), 2(i), 2(j):** Void agreement: no enforceability. Voidable: the protected party has a choice. A contract that becomes void was enforceable earlier.
+- **19, 20, 56, 64–65:** Coercion can give a choice to avoid. A shared mistake of essential fact can make an agreement void. Later impossibility can end it. Check who must return any advance.
+
+### Change one fact
+
+The owner and customer agree to a booking, both believing the hall exists. If it had already burnt down, their shared mistake concerns an essential fact. If it burns down later without fault, the previously valid booking may become impossible. Assume no substitute or risk clause.
+
+```text
+    Only hall lost in accidental fire
+                    |
+       Was it gone before booking?
+         /                     \
+        YES                    NO
+         |                     |
+   Shared mistake     Later impossibility
+  Void from start         Becomes void
+```
+
+### Cases to remember
+
+- **Balfour v. Balfour:** The domestic allowance arrangement lacked legal intent on those facts. Family members can still contract.
+- **Mohori Bibee:** A minor’s own mortgage could not bind him as a contract. It was void from the outset.
+
+**Memory aid:** Start, choice, later: 2(g), 2(i), 2(j). Ask when the defect arose before naming its legal effect.
+
+[Back to questions](#previous-year-questions)

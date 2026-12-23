@@ -6,9 +6,11 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 ## Semester I · Law of Contract I
 
+**[One-page revision sheets · all 12 chapters](semester-01/law-of-contract-i/revision/Contract-I-Rapid-Revision.pdf)** · Download the PDF to print. Each page includes a decision diagram, legal effects, cases and selected questions.
+
 **Start with a question:** [Chapter-wise question index](semester-01/law-of-contract-i/revision/Question-Index.md) · [Printable index](semester-01/law-of-contract-i/revision/Question-Index.pdf) · [Answer-sheet examples](semester-01/law-of-contract-i/revision/Answer-Sheet-Examples.pdf)
 
-**12 chapters · 72 question entries from five papers.** The chapter files preserve the original study answers, with their headings, examples, provisions, cases and memory aids. Select a question in a chapter’s opening table. Where several papers tested the same point, the table links them to the same lesson. A short note covered inside a longer lesson is not a newly written five-mark answer.
+**12 chapters · 72 question entries from five papers.** The chapter files preserve the original study answers, with their headings, examples, provisions, cases and memory aids. Select a question in a chapter’s opening table. Where several papers tested the same point, the table links them to the same lesson. When a new exam answer accompanies a shared lesson, its link appears first. The separate exam guides and new answers are not part of the dated originals.
 
 **Where the answers came from:** December 21–23, 2026, before the chapter files were made. The earlier December 20 lessons on consideration and minors are included and dated. Separate follow-up corrections and additions are labelled, including Section 63 in Chapter 9.2. Revision diagrams, exam labels and navigation sit outside the original wording. Only study content is included, not conversation logs.
 

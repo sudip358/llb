@@ -4,12 +4,14 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 4](../revision/Contract-I-Rapid-Revision.pdf#page=4)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
 | Winter 2025 NEP · 11556 | Q9(a) | 10 marks shared with Q9(b) | Contract by minor and its effect | [4.2](#lesson-4-2) |
-| Winter 2024 NEP · 11538 | Q3 | 10 marks | Discuss the legal effects of minor's agreement with decided case laws. | [4.2](#lesson-4-2) |
+| Winter 2024 NEP · 11538 | Q3 | 10 marks | Discuss the legal effects of minor's agreement with decided case laws. | [4.3](#lesson-4-3), [4.2](#lesson-4-2) |
 | Winter 2025 NCBS · 6366 · supplementary | Q1(e) | 5 marks inferred | Contract by a minor & its effect | [4.2](#lesson-4-2) |
 | May 2024 · scheme unconfirmed | Q4 | 10 marks | Discuss provisions with regard to competence to contract in detail. | [4.1](#lesson-4-1) |
 | November 2023 · scheme unconfirmed | Q1(b) | 5 marks inferred | Minor's agreement | [4.2](#lesson-4-2) |
@@ -31,6 +33,10 @@ The December 20 minor’s agreement lesson is paired with its December 21 worked
 **Sony Notes: pp. 24, 27–28**
 
 - **May 2024 · scheme unconfirmed · Q4 · 10 marks** — Discuss provisions with regard to competence to contract in detail.
+
+#### Exam guide · 4.1
+
+**Test all three conditions at the moment of agreement.** Age, soundness of mind and disqualification are distinct. A patient may understand a sale during a lucid interval but not during severe delirium. Section 12 requires understanding the terms **and** rational judgment about their effect. A diagnosis alone is insufficient.
 
 **Original answer · 23 December 2026**
 
@@ -160,38 +166,40 @@ Competency is essential for the validity of a contract. A person must have attai
 *Discuss the provisions relating to competency to contract.*
 
 ```text
-   An adult with no legal disqualification
-                      |
-   Can the seller understand and judge now?
-          /                       \
-         YES                      NO
-          |                       |
- Capacity established    No capacity at that
-                                 time
+    A buys a bike on credit personally
+                    |
+         Has A attained majority?
+         /                     \
+        YES                    NO
+         |                     |
+  Check sound mind      Own promise void
+   and other bars          Section 11
 ```
 
 *When is a person of sound mind for contracting?*
 
 ```text
-         A patient signs a sale deed
-                      |
-    Can A understand and judge its effect?
-          /                       \
-         YES                      NO
-          |                       |
- Section 12 satisfied      No capacity then
+        A signs during an illness
+                    |
+  Can A understand and judge the terms?
+         /                     \
+        YES                    NO
+         |                     |
+ Capacity possible      Mental capacity
+    at that time           test fails
 ```
 
 *Who is disqualified by law from contracting?*
 
 ```text
-        A company proposes a donation
-                      |
-        Is it within its legal powers?
-          /                       \
-         YES                      NO
-          |                       |
-  Check due approval      Beyond its powers
+        A limited statutory power
+                    |
+     Is this transaction authorised?
+         /                     \
+        YES                    NO
+         |                     |
+  Check remaining        Cannot rely on
+    requirements           that power
 ```
 
 [Back to questions](#previous-year-questions)
@@ -210,6 +218,12 @@ Competency is essential for the validity of a contract. A person must have attai
 - **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
 
 > **Reading guide:** The full lesson is from December 20. The December 21 follow-up answers the laptop problem: a 17-year-old bought a gaming laptop on credit after claiming to be 19. For the other part of Winter 2025 Q9 see 10.3.
+
+#### Exam guide · 4.2
+
+**Separate three claims.** A lender cannot enforce a minor’s own borrowing promise merely because age was misstated. A court may order limited restoration under Section 33 of the Specific Relief Act where its conditions are met. Necessary medical treatment instead raises Section 68: reimbursement from property, not a personal debt. For the ten-mark version with cases, see [4.3](#lesson-4-3).
+
+**Beneficiary contrast:** in *Raghava Chariar* a competent adult had executed the mortgage in the minor’s favour after the advance. Enforcing that benefit was different from enforcing a personal promise made by a minor.
 
 **Original answer · 20 December 2026**
 
@@ -440,33 +454,75 @@ These four principles will help you solve most problem-based questions on minor'
 
 <!-- end original -->
 
-**Revision diagrams · separate from the original answer**
+**Revision diagram · separate from the original answer**
 
 *Short note: a minor’s agreement and its effect.*
 
 ```text
-       A minor receives goods on credit
-                      |
-   Are they genuine necessaries under §68?
-          /                       \
-         YES                      NO
-          |                       |
-  Reimbursement from     No personal claim on
-       property              the promise
+        Goods supplied to a minor
+                    |
+  Are they necessaries under Section 68?
+         /                     \
+        YES                    NO
+         |                     |
+   Property claim        No Section 68
+  may be available       reimbursement
 ```
 
-*Discuss the legal effects of a minor’s agreement with decided cases.*
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-4-3"></a>
+
+### 4.3 · Legal effects of a minor’s agreement with decided cases
+
+**Sony Notes: p. 24**
+
+- **Winter 2024 NEP · 11538 · Q3 · 10 marks** — Discuss the legal effects of minor's agreement with decided case laws.
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+The law protects a minor from being personally bound by an undertaking for which the minor lacks contractual capacity.
+
+#### 2. Definition
+
+Section 11 requires majority under the applicable law, soundness of mind and no legal disqualification. A minor’s own contractual undertaking as borrower is void from inception, not merely voidable.
+
+#### 3. Illustration
+
+A 17-year-old mortgages property to secure a personal loan. The lender cannot enforce this mortgage as the minor’s binding contract. Contrast a mortgage validly executed in the minor’s favour by a competent adult.
 
 ```text
-         A mortgage involves a minor
-                      |
-     Is the minor the borrower making it?
-          /                       \
-         YES                      NO
-          |                       |
-  Own mortgage void       Check the minor’s
-                        rights as beneficiary
+        Mortgage involving a minor
+                    |
+ Is the minor borrowing on the mortgage?
+         /                     \
+        YES                    NO
+         |                     |
+Minor’s undertaking    Check beneficiary
+  void from outset     rights separately
 ```
+
+#### 4. Essentials and legal effect
+
+**Enforcement.** A false assertion of age does not create contractual capacity by estoppel. Reaching majority does not turn the old void promise into a valid one by simple ratification. Test any new agreement independently.
+
+**Benefits and necessaries.** A minor may take a benefit without assuming a personal obligation. Section 68 gives a supplier of suitable necessaries a claim against property, not a personal action for the contract price.
+
+**Restoration.** Do not automatically apply Section 65 to a minor’s void undertaking. Section 33(2)(b) of the Specific Relief Act permits a court, in the applicable suit, to order restoration to the extent that the minor or the minor’s estate benefited.
+
+#### 5. Case law
+
+**Mohori Bibee v. Dharmodas Ghose.** The minor’s own mortgage was void for incapacity. **Raghava Chariar.** A transfer by a competent mortgagor in favour of a minor who had furnished the loan was distinguished from the minor undertaking a personal liability.
+
+#### 6. Conclusion
+
+Distinguish an unenforceable promise by a minor, a benefit received by a minor and a limited statutory claim against property.
+
+The complete earlier lesson and laptop problem are in [4.2](#lesson-4-2).
 
 [Back to questions](#previous-year-questions)
 
@@ -489,3 +545,46 @@ These four principles will help you solve most problem-based questions on minor'
 - [Indar Singh](https://indiankanoon.org/doc/1704622/)
 - [A. Lakshmanaswami Mudaliar](https://indiankanoon.org/doc/1682214/)
 - [Murlidhar Chiranjilal](https://indiankanoon.org/doc/1813747/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 4 · Rapid revision
+
+**Sony Notes: pp. 24–28 · [Printable sheet · page 4](../revision/Contract-I-Rapid-Revision.pdf#page=4)**
+
+### Can this person make this contract?
+
+For competency, cover all three tests. For a minor, focus on the effect of the minor’s own promise, the position of a beneficiary and claims against property.
+
+### Related provisions and their effects
+
+- **11:** Check majority under the law governing the party, soundness of mind and any relevant legal disqualification.
+- **12:** At the time of contracting, could the person understand the transaction and form a rational judgment about its effect on their interests?
+- **68:** Necessaries suited to the person’s condition in life may justify reimbursement from that person’s property. There is no personal contractual liability.
+- **Relief Act 33:** A court may order limited restoration in applicable proceedings, including to the extent an incompetent party or their estate has benefited. This does not enforce the promise.
+
+### Change one fact
+
+A 17-year-old buys an unnecessary luxury gaming laptop on credit. The seller cannot simply enforce the agreed price. Change the facts to essential emergency treatment: Section 68 may allow reimbursement from the minor’s property.
+
+```text
+        Goods supplied to a minor
+                    |
+     Were they suitable necessaries?
+         /                     \
+        YES                    NO
+         |                     |
+   Property claim        No Section 68
+  may be available    claim on that basis
+```
+
+### Cases to remember
+
+- **Mohori Bibee:** A minor’s own mortgage was void. A false statement of age does not itself create capacity.
+- **Indar Singh:** Seeming normal was not enough. The question was whether the seller could understand and judge the transaction.
+
+**Memory aid:** Age, mind, legal power. Then separate enforcing the price from restoring a benefit.
+
+[Back to questions](#previous-year-questions)

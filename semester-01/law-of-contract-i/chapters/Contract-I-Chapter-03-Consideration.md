@@ -4,17 +4,19 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 3](../revision/Contract-I-Rapid-Revision.pdf#page=3)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
 | Winter 2025 NEP · 11556 | Q3 | 10 marks | "A contract without a consideration is void." Explain and state the exceptions to the rule. | [3.3](#lesson-3-3) |
 | Winter 2024 NEP · 11538 | Q2 | 10 marks | Explain the doctrine of privity of contract. State its exceptions. | [3.5](#lesson-3-5) |
 | Winter 2024 NEP · 11538 | Q6 | 10 marks | "A contract without consideration is void, but in exceptional circumstances it is valid". Discuss the statement with apt illustrations and relevant case laws. | [3.3](#lesson-3-3) |
-| Winter 2025 NCBS · 6366 · supplementary | Q1(b) | 5 marks inferred | Privity of Contract | [3.5](#lesson-3-5) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(b) | 5 marks inferred | Privity of Contract | [3.4](#lesson-3-4), [3.5](#lesson-3-5) |
 | Winter 2025 NCBS · 6366 · supplementary | Q4 | 10 marks | Explain in detail the circumstances making consideration unlawful with relevant case laws. | [3.6](#lesson-3-6) |
-| May 2024 · scheme unconfirmed | Q1(a) | 5 marks inferred | Nudum Pactum | [3.1](#lesson-3-1) |
-| May 2024 · scheme unconfirmed | Q2 | 10 marks | What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws. | [3.1](#lesson-3-1), [3.3](#lesson-3-3), [3.6](#lesson-3-6) |
+| May 2024 · scheme unconfirmed | Q1(a) | 5 marks inferred | Nudum Pactum | [3.2](#lesson-3-2), [3.1](#lesson-3-1) |
+| May 2024 · scheme unconfirmed | Q2 | 10 marks | What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws. | [3.7](#lesson-3-7), [3.1](#lesson-3-1), [3.3](#lesson-3-3), [3.6](#lesson-3-6) |
 | November 2023 · scheme unconfirmed | Q3 | 10 marks | Define and explain the term "Consideration". State when consideration is not required in contract. | [3.1](#lesson-3-1), [3.3](#lesson-3-3) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
@@ -35,7 +37,11 @@ The December 20 lessons supply the definition, exceptions and later addition on 
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 - **May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Nudum Pactum
 
-> **Reading guide:** Nudum pactum was explained within the general rule. The second passage gives the exact definition and example. No standalone pre-file five-mark script was found. For the two essays continue with 3.3; May Q2 also needs 3.6.
+> **Reading guide:** Nudum pactum was explained within the general rule. The second passage gives the exact definition and example. For a new standalone short note, see [3.2](#lesson-3-2). For the two essays continue with 3.3; May Q2 also needs 3.6.
+
+#### Exam guide · 3.1
+
+**Find the request.** B repairs A’s chair at A’s request. If A promises payment later, the earlier requested act can count under Section 2(d). If B acted voluntarily instead, do not assume Section 2(d) applies: test a later promise to compensate under Section 25(2). For the May short note use [3.2](#lesson-3-2).
 
 **Original answer · 20 December 2026**
 
@@ -169,32 +175,69 @@ However, there are certain circumstances where an agreement is valid even withou
 
 <!-- end original -->
 
-**Revision diagrams · separate from the original answer**
+**Revision diagram · separate from the original answer**
 
 *Define consideration and explain its essentials.*
 
 ```text
-             B repaired A’s chair
-                      |
-          Did A request the repair?
-          /                       \
-         YES                      NO
-          |                       |
- Act can count under     Check Section 25(2)
-     Section 2(d)
+           B repairs A’s chair
+                    |
+       Was it done at A’s request?
+         /                     \
+        YES                    NO
+         |                     |
+  May count under        Test any later
+    Section 2(d)      promise under 25(2)
 ```
 
-*Write a short note on nudum pactum.*
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-3-2"></a>
+
+### 3.2 · Nudum pactum: a promise without consideration
+
+**Sony Notes: pp. 19–20**
+
+- **May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Nudum Pactum
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+A promise may be sincere without creating an enforceable obligation.
+
+#### 2. Definition
+
+Nudum pactum means a bare promise. Section 25 generally makes an agreement without consideration void, subject to exceptions.
+
+#### 3. Illustration
+
+A promises B ₹10,000 as a future gift. B gives or promises nothing in return. Without an applicable exception, B cannot enforce the promise.
 
 ```text
-   A promises a future gift without return
-                      |
-      Does a Section 25 exception apply?
-          /                       \
-         YES                      NO
-          |                       |
-   Promise may bind      Bare promise is void
+      Bare promise of a future gift
+                    |
+  Is there a valid statutory exception?
+         /                     \
+        YES                    NO
+         |                     |
+ Apply the specific    Promise generally
+     exception           void under 25
 ```
+
+#### 4. Essentials and legal effect
+
+Check for natural love and affection between near relations in a written and registered agreement; a qualifying promise to compensate a past act under Section 25(2); or a written signed promise to pay a time-barred debt. A gift already made is different from an unperformed promise to give.
+
+#### 5. Case law
+
+**Abdul Aziz v. Masum Ali.** A bare subscription without the required consideration could not be enforced. Contrast liability incurred on the faith of a requested subscription in *Kedarnath*.
+
+#### 6. Conclusion
+
+Ask whether value is absent, whether an exception applies, and whether the transfer has already taken place.
 
 [Back to questions](#previous-year-questions)
 
@@ -212,6 +255,12 @@ However, there are certain circumstances where an agreement is valid even withou
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 
 > **Reading guide:** The second passage is the later addition on bailment and charity. Keep it with the exceptions lesson. The first three exceptions belong to Section 25; the other situations were discussed separately.
+
+#### Exam guide · 3.3
+
+**Give one example for each statutory exception.** (1) A written, registered promise between near relations because of genuine natural love and affection. (2) A promise to compensate a person who voluntarily returned the promisor’s lost purse. (3) A signed written promise by the debtor or authorised agent to pay a time-barred debt in whole or part. Registration is not required under the third clause.
+
+**Keep separate:** a completed gift is protected by Explanation 1. Agency needs no consideration under Section 185. Gratuitous bailment means custody without reward, not a fourth Section 25 clause. For charity contrast liability incurred on the faith of the requested subscription (*Kedarnath*) with a bare pledge (*Abdul Aziz*).
 
 **Original answer · 20 December 2026**
 
@@ -430,15 +479,64 @@ Prepare all seven with one example each for your **10-mark answer**.
 *“No consideration, no contract.” Explain the rule and exceptions with illustrations and cases.*
 
 ```text
-       A promises payment after B helps
-                      |
-       Was the act done at A’s request?
-          /                       \
-         YES                      NO
-          |                       |
-  Past consideration     Check Section 25(2)
-  under Section 2(d)    for voluntary service
+     Time-barred debt: promise to pay
+                    |
+  Is the new promise signed and written?
+         /                     \
+        YES                    NO
+         |                     |
+   Test remaining      Oral promise fails
+   terms of 25(3)         under 25(3)
 ```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-3-4"></a>
+
+### 3.4 · Privity of contract: short note
+
+**Sony Notes: p. 21**
+
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(b) · 5 marks inferred** — Write a short note on: Privity of Contract
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+A person may benefit from a bargain without being entitled to enforce it.
+
+#### 2. Definition
+
+Privity ordinarily limits contractual enforcement to the parties. Section 2(d) permits consideration from the promisee or another person, but that rule does not make everyone who pays a party.
+
+#### 3. Illustration
+
+A buys a desk from B. C pays at B’s request, without joining the contract. C cannot enforce delivery merely because C paid.
+
+```text
+           C paid for A’s desk
+                    |
+     Did C also contract as a buyer?
+         /                     \
+        YES                    NO
+         |                     |
+  Check C’s rights    Payment alone gives
+  under the terms       no right to sue
+```
+
+#### 4. Essentials and legal effect
+
+Identify any independent right under a trust or enforceable settlement. A lawful assignment transfers a right; an authorised agent can bind a principal. A benefit alone is insufficient.
+
+#### 5. Case law
+
+**M.C. Chacko.** A reference to repayment in a family deed did not by itself entitle the bank to enforce it. No enforceable charge was established in its favour.
+
+#### 6. Conclusion
+
+Identify who contracted and the source of the claimant’s right, not just who supplied value.
 
 [Back to questions](#previous-year-questions)
 
@@ -454,6 +552,10 @@ Prepare all seven with one example each for your **10-mark answer**.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(b) · 5 marks inferred** — Write a short note on: Privity of Contract
 
 > **Reading guide:** The original answer was a long answer. NCBS asks for a note on the same doctrine, not a separate ten-mark essay.
+
+#### Exam guide · 3.5
+
+**Draw the parties before the exceptions.** A contracts with B to repair A’s chair. C pays at B’s request. Payment from C is compatible with Section 2(d), but it does not, by itself, let C sue on A’s contract. For the essay distinguish a trust or settlement right from enforcement by an assignee or principal and illustrate each. For the short note use [3.4](#lesson-3-4).
 
 **Original answer · 23 December 2026**
 
@@ -695,32 +797,19 @@ Spend more time explaining the exceptions because the question specifically asks
 
 <!-- end original -->
 
-**Revision diagrams · separate from the original answer**
-
-*Write a short note on privity of contract.*
-
-```text
-        C paid the price of A’s laptop
-                      |
-       Did C also contract as a buyer?
-          /                       \
-         YES                      NO
-          |                       |
-   C may enforce as      Paying alone is not
-        buyer                   enough
-```
+**Revision diagram · separate from the original answer**
 
 *Explain privity of contract and its exceptions.*
 
 ```text
-       C is named but did not contract
-                      |
-     Is there an enforceable trust for C?
-          /                       \
-         YES                      NO
-          |                       |
- Enforce trust right     A name alone is not
-                              sufficient
+    C benefits from A and B’s contract
+                    |
+    Does C have a genuine trust right?
+         /                     \
+        YES                    NO
+         |                     |
+  May enforce the        Benefit alone
+    trust right         is insufficient
 ```
 
 [Back to questions](#previous-year-questions)
@@ -737,6 +826,10 @@ Spend more time explaining the exceptions because the question specifically asks
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 
 > **Reading guide:** For May Q2 use 3.1, 3.3 and 3.6 together. They were taught in separate lessons, not as a single combined script.
+
+#### Exam guide · 3.6
+
+**Run two separate checks.** Money paid for a lawful delivery is consideration. If the payment is for forging documents, the object is unlawful. Under Section 23 explain prohibition, defeat of law, fraud, injury, immorality and public policy. Under Section 24 identify any inseparable unlawful part. Do not answer a lawfulness question with a list of Section 25 exceptions. For the complete May Q2 structure see [3.7](#lesson-3-7).
 
 **Original answer · 23 December 2026**
 
@@ -904,33 +997,73 @@ For the **May 2024 question**, additionally explain the three Section 25 excepti
 
 <!-- end original -->
 
-**Revision diagrams · separate from the original answer**
+**Revision diagram · separate from the original answer**
 
 *When is consideration unlawful? Explain with relevant cases.*
 
 ```text
-        A offers payment for a service
-                      |
-   Does the exchange or object offend §23?
-          /                       \
-         YES                      NO
-          |                       |
-    Agreement void           Check other
-                              essentials
+      ₹10,000 to prepare a marksheet
+                    |
+       Is B being paid to forge it?
+         /                     \
+        YES                    NO
+         |                     |
+  Object unlawful       Check the actual
+   Void under 23       purpose and terms
 ```
 
-*Combined question: define consideration, explain exceptions and discuss unlawfulness with cases.*
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-3-7"></a>
+
+### 3.7 · Consideration, exceptions and unlawfulness in one answer
+
+**Sony Notes: pp. 17–21; p. 43 for void agreements**
+
+- **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+This question asks three different things: what was exchanged, whether payment or another return is required, and whether the bargain is lawful.
+
+#### 2. Definition
+
+Under Section 2(d), an act, abstinence or promise at the promisor’s desire can supply consideration. It can come from the promisee or another person.
+
+#### 3. Illustration
+
+A asks B to repair a door for ₹1,000. Each gives something for the other’s promise. Change the task to forging a certificate: payment remains present but cannot legalise the purpose.
 
 ```text
-            A payment is promised
-                      |
-           Is its purpose unlawful?
-          /                       \
-         YES                      NO
-          |                       |
-    Void under §23       Check consideration
-                           or an exception
+        A offers ₹1,000 for a job
+                    |
+      Does the work involve forgery?
+         /                     \
+        YES                    NO
+         |                     |
+  Illegal purpose       Check the lawful
+Payment cannot cure    exchange of value
 ```
+
+#### 4. What the examiner asks you to explain
+
+**Absence of value.** State the Section 25 rule and its three numbered exceptions. Use the registered promise between near relations based on natural affection, a promise to compensate a qualifying voluntary service, and a signed written promise for a time-barred debt.
+
+**Unlawfulness.** Give separate grounds under Section 23: forbidden by law (bribe); defeating law (evading a statutory restriction through a nominee); fraud (deceiving creditors); injury (damaging a neighbour’s property); immorality; and public policy (buying a public office). Explain the void effect. If legal and illegal work forms one inseparable bargain, apply Section 24.
+
+#### 5. Case law
+
+**Central Inland Water Transport.** An arbitrary termination term imposed in circumstances of gross inequality offended public policy. **Gherulal Parakh.** A void wager is not automatically forbidden under the general Contract Act rule. Check special legislation separately.
+
+#### 6. Conclusion
+
+The return must be present or excused, and the purpose must independently be lawful. A Section 25 exception cannot save a prohibited object.
+
+See [3.1](#lesson-3-1), [3.3](#lesson-3-3) and [3.6](#lesson-3-6) for the original lessons.
 
 [Back to questions](#previous-year-questions)
 
@@ -954,3 +1087,46 @@ For the **May 2024 question**, additionally explain the three Section 25 excepti
 - [Khwaja Muhammad Khan](https://indiankanoon.org/doc/1020411/)
 - [Central Inland Water Transport](https://indiankanoon.org/doc/477313/)
 - [Gherulal Parakh](https://indiankanoon.org/doc/930662/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 3 · Rapid revision
+
+**Sony Notes: pp. 17–21 · [Printable sheet · page 3](../revision/Contract-I-Rapid-Revision.pdf#page=3)**
+
+### Who gave value, and who may sue?
+
+Define consideration first. For an exceptions question use Section 25; for an unlawful bargain use Sections 23–24. If the claimant is an outsider, address privity separately.
+
+### Related provisions and their effects
+
+- **2(d):** The act, abstinence or promise must be at the promisor’s desire. Value may come from the promisee or someone else. It may be past, present or future.
+- **25:** Check writing, registration, near relationship and actual love and affection; qualifying earlier acts; or a written, signed promise to pay a time-barred debt.
+- **23–24:** Identify the exchange and its purpose. A forbidden purpose is not cured by payment. An inseparable bargain partly unlawful under Section 24 is void.
+- **Privity:** The source of payment does not decide who is a party. An outsider needs a recognised basis to enforce, such as a genuine trust or a right under a settlement.
+
+### Change one fact
+
+A hires B to repair a chair. At B’s request C pays the price on A’s behalf without becoming a party. A can enforce B’s promise to repair. C needs an independent legal basis to sue. The person supplying value and the person entitled to sue need not be the same.
+
+```text
+          C pays for A’s repair
+                    |
+      Is C a party to this bargain?
+         /                     \
+        YES                    NO
+         |                     |
+   Check C’s own         Payment alone
+ contractual right      does not suffice
+```
+
+### Cases to remember
+
+- **M.C. Chacko:** Mentioning the bank in a family deed did not give it an enforceable claim on those facts.
+- **Central Inland:** The arbitrary termination clause in a grossly unequal bargain offended public policy. Mere unfairness is not the whole test.
+
+**Memory aid:** Request, return, right: who requested the act, what was given, who can enforce?
+
+[Back to questions](#previous-year-questions)

@@ -4,7 +4,9 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 7](../revision/Contract-I-Rapid-Revision.pdf#page=7)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -29,6 +31,10 @@ The May reprint joins both topics under (e); no (f) is printed. See also [Discha
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
 > **Reading guide:** May Q1(e) prints two topics on one line. Its alternative reading is covered in 7.3. Do not count two notes.
+
+#### Exam guide · 7.1
+
+**Name both promises and the event.** The owner pays a premium; the insurer promises compensation for a qualifying loss. Theft is the separate uncertain event. The owner has a genuine interest in the motorcycle. A year without theft does not mean no contract existed; it means no theft payment became due.
 
 **Original answer · 23 December 2026**
 
@@ -141,14 +147,14 @@ A contingent contract is a valid contract whose enforceability depends upon the 
 *Write a short note on contingent contracts.*
 
 ```text
-          Motorcycle insurance
+     Motorcycle insured for one year
                     |
-      Covered theft during the year?
+     Covered theft during that year?
          /                     \
         YES                    NO
          |                     |
-    Claim under           No theft claim
-     the policy            for that year
+    Claim under          No theft claim
+    policy terms         for that year
 ```
 
 [Back to questions](#previous-year-questions)
@@ -164,6 +170,23 @@ A contingent contract is a valid contract whose enforceability depends upon the 
 **Textbook revision** · No standalone question in the five papers · 10 marks suggested for the rules; 5 marks suggested for the comparison
 
 > **Reading guide:** Textbook extension of the short note. The first passage contains both the rules and the comparison; the earlier lesson is retained separately.
+
+#### Exam guide · 7.2
+
+**Change only one word.** “I pay if the ship returns” and “I pay if it does not return” produce opposite results if it sinks. Under Section 35 put the deadline on a timeline. An overdue ship before the deadline is not necessarily a ship that can never return. Use the worked decision at the end of this chapter.
+
+```text
+        Ship due within one year
+                    |
+       Sinks forever in month 3
+                    |
+        Payment for non-return?
+         /                     \
+        YES                    NO
+         |                     |
+    Pay in month 3       Return required
+     (Section 35)        Promise now void
+```
 
 **Original answer · 23 December 2026**
 
@@ -666,31 +689,30 @@ Write:
 
 **Revision diagrams · separate from the original answer**
 
-*Explain the rules for enforcing contingent contracts.*
+*No fixed time: distinguish Section 33 from Section 35.*
 
 ```text
-        A ship sinks and cannot return
-                      |
-         Was payment for non-return?
-          /                       \
-         YES                      NO
-          |                       |
- Pay under Section 33         Return now
-                            impossible: no
-                               payment
+     Ship lost forever, no date fixed
+                    |
+   Was payment promised for non-return?
+         /                     \
+        YES                    NO
+         |                     |
+    Enforce now         Return required
+     Section 33          Void under 32
 ```
 
 *Distinguish a contingent contract from a wagering agreement.*
 
 ```text
-           Payment depends on theft
-                      |
-    Is there an interest beyond the stake?
-          /                       \
-         YES                      NO
-          |                       |
-   Insurance may be       Mutual bet is void
-        valid
+    Payment tied to an uncertain event
+                    |
+  Is there an interest beyond the stake?
+         /                     \
+        YES                    NO
+         |                     |
+  Check a genuine         Check mutual
+    contingency          gain and loss
 ```
 
 [Back to questions](#previous-year-questions)
@@ -706,6 +728,10 @@ Write:
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
 > **Reading guide:** This is the second reading of the same printed option, also indexed in Chapter 9.
+
+#### Exam guide · 7.3
+
+**Identify what is impossible.** A promise to pay if an impossible event occurs fails under Section 36. A promise to do an act impossible in itself falls under Section 56. If personal performance becomes impossible later without fault, identify when the contract becomes void and consider restoration under Section 65. May Q1(e) remains a single printed option.
 
 **Original answer · 23 December 2026**
 
@@ -774,14 +800,14 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 *May 2024 Q1(e): contingent contract and impossibility of performance.*
 
 ```text
-    A singer falls ill before a fixed show
-                      |
-   Is personal performance now impossible?
-          /                       \
-         YES                      NO
-          |                       |
-Section 56 may excuse    Difficulty alone is
-       the show               not enough
+   Only wedding hall lost after booking
+                    |
+      Is performance now impossible?
+         /                     \
+        YES                    NO
+         |                     |
+   Absent fault,        Difficulty alone
+  test Section 56       is insufficient
 ```
 
 [Back to questions](#previous-year-questions)
@@ -803,3 +829,46 @@ Section 56 may excuse    Difficulty alone is
 - [Section 65](https://indiankanoon.org/doc/340124/)
 - [Satyabrata Ghose v. Mugneeram Bangur & Co.](https://indiankanoon.org/doc/1214064/)
 - [Gherulal Parakh v. Mahadeodas Maiya](https://indiankanoon.org/doc/930662/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 7 · Rapid revision
+
+**Sony Notes: pp. 50–52 · [Printable sheet · page 7](../revision/Contract-I-Rapid-Revision.pdf#page=7)**
+
+### What event makes the promise enforceable?
+
+Name the promised act and the separate uncertain event. Underline “happens” or “does not happen”. Then check the deadline before stating the result.
+
+### Related provisions and their effects
+
+- **31–32:** A contingent promise depends on a collateral event. If it requires the event to happen, wait for it. If that event becomes impossible, the contract becomes void.
+- **33–34:** Without a time limit, non-happening must become certain. For future human conduct, ask whether further contingencies would be needed before the act could occur.
+- **35:** For a fixed period, check expiry and whether the event became impossible sooner. The words “if” and “if not” reverse the consequence.
+- **36 versus 56:** Section 36 concerns an impossible condition. Section 56 concerns impossibility or later illegality of the promised act itself, not a mere rise in cost.
+
+### Change one fact
+
+A promises payment if a named ship returns within a year. The ship sinks irretrievably in month three. That promise becomes void. Reverse the words to “if it does not return within a year”: payment can be enforced as soon as return is impossible.
+
+```text
+     Ship lost forever in month three
+                    |
+       Was payment for NON-return?
+         /                     \
+        YES                    NO
+         |                     |
+  Can enforce now       Return required
+  No need to wait       Promise now void
+```
+
+### Cases to remember
+
+- **Energy Watchdog:** Read the agreed contingency first. A higher fuel price did not by itself give the relief claimed.
+- **Satyabrata Ghose:** Temporary requisition did not destroy the basis of the development bargain on those facts.
+
+**Memory aid:** Event, direction, deadline, result. A late ship is not necessarily a lost ship.
+
+[Back to questions](#previous-year-questions)

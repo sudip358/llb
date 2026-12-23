@@ -4,7 +4,9 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 8](../revision/Contract-I-Rapid-Revision.pdf#page=8)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -26,6 +28,10 @@ Select an answer number to open the original preparation. Entries that use the s
 **Sony Notes: pp. 53, 55**
 
 - **May 2024 · scheme unconfirmed · Q7 · 10 marks** — What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act?
+
+#### Exam guide · 8.1
+
+**Who may perform?** Start with Section 37. The named artist must paint a personal portrait; a competent substitute can ordinarily perform an ordinary delivery under Section 40. Death does not erase every transferable obligation. Once the promisee accepts performance of the promise from a third person, Section 41 prevents another demand against the promisor. Then address joint promises.
 
 **Original answer · 21 December 2026**
 
@@ -246,14 +252,14 @@ Suggested answer structure, not an official marking scheme:
 *What is performance of a contract? Who can perform it?*
 
 ```text
-           Portrait commission
+   A commissions B to paint a portrait
                     |
-         Was B chosen personally?
+       Was B’s own skill essential?
          /                     \
         YES                    NO
          |                     |
-    B must paint       A competent artist
-    the portrait        may do the work
+   B must perform      A competent artist
+     personally         may do the work
 ```
 
 [Back to questions](#previous-year-questions)
@@ -269,6 +275,10 @@ Suggested answer structure, not an official marking scheme:
 - **May 2024 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Time is an essence to contract
 
 > **Reading guide:** Use the first answer, which was the corrected version with separate Introduction and Definition. The earlier version is kept for comparison.
+
+#### Exam guide · 8.6
+
+**Section 55 has three consequences.** A missed essential deadline gives the promisee a choice over what remains, not automatic cancellation. If time is not essential, proven delay loss may be compensable. If the promisee could avoid for lateness but accepts late performance, notice of the intention to claim delay compensation must be given at acceptance.
 
 **Original answer · 22 December 2026**
 
@@ -581,14 +591,14 @@ State of Maharashtra (1979)
 *When is time of the essence of a contract? What is the effect of delay?*
 
 ```text
-             Missed deadline
+    Wedding cake arrives the next day
                     |
-           Was time essential?
+ Was delivery for the ceremony essential?
          /                     \
         YES                    NO
          |                     |
-    Promisee may       Delay alone cannot
-cancel what remains     end the contract
+    B may avoid        Delay alone cannot
+    what remains        end the contract
 ```
 
 [Back to questions](#previous-year-questions)
@@ -603,6 +613,10 @@ cancel what remains     end the contract
 
 - **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
+
+#### Exam guide · 8.7
+
+**Draw the order.** Cash on delivery: both sides must be ready and willing (51). Foundation before roof: follow the fixed or natural order (52). Owner blocks entry: test prevention and the other party’s choice under 53. Builder omits the required first step: under 54 the defaulter cannot demand the dependent promise and may owe compensation.
 
 **Original answer · 22 December 2026**
 
@@ -772,14 +786,14 @@ You don't need to write everything above. Write:
 *Write a short note on reciprocal promises. Explain their kinds and rules.*
 
 ```text
-           Reciprocal promises
+         Motorcycle against cash
                     |
-          Are both due together?
+   Are both performances simultaneous?
          /                     \
         YES                    NO
          |                     |
-    Both must be       Follow the agreed
- ready and willing     or necessary order
+ Both must be ready     Check the agreed
+    and willing         or natural order
 ```
 
 [Back to questions](#previous-year-questions)
@@ -793,6 +807,10 @@ You don't need to write everything above. Write:
 **Sony Notes: p. 53**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 8.2
+
+**Refusal is not enough.** A offers all 100 bags of cement at the proper place and time, unconditionally, ready to deliver and allowing inspection. B refuses. Apply Section 38. Change 100 to 60 when the whole consignment is due: the same protection cannot be assumed. A rejected tender of money does not itself extinguish a debt.
 
 **Original answer · 23 December 2026**
 
@@ -883,14 +901,14 @@ Valid offer refused   = Protection under Section 38
 *Distinguish actual performance from attempted performance. What makes a tender valid?*
 
 ```text
-       Valid offer of all 100 bags
+     Valid tender of 100 cement bags
                     |
-          Did B accept delivery?
+       Did the buyer take delivery?
          /                     \
         YES                    NO
          |                     |
-       Actual             Valid tender
-    performance             refused
+ Actual performance      Refused tender
+  of delivery duty         Section 38
 ```
 
 [Back to questions](#previous-year-questions)
@@ -904,6 +922,10 @@ Valid offer refused   = Protection under Section 38
 **Sony Notes: p. 55**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 8.3
+
+**Ask who holds the right.** The promisee normally demands performance. For joint promisees trace the joint right and representatives under Section 45, subject to contrary intention. A third person permitted to deliver the goods under Section 40 does not thereby acquire the right to demand the price.
 
 **Original answer · 23 December 2026**
 
@@ -990,14 +1012,14 @@ Generally, the promisee has the right to demand performance. However, joint prom
 *Who can demand performance of a contract?*
 
 ```text
-             Motorcycle sale
+    A promises to sell B a motorcycle
                     |
-         Did B and C buy jointly?
+         Is B the sole promisee?
          /                     \
         YES                    NO
          |                     |
-   They normally         B bought alone
-   claim together       and claims alone
+  B may ordinarily      If jointly held,
+  demand delivery       apply Section 45
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1011,6 +1033,10 @@ Generally, the promisee has the right to demand performance. However, joint prom
 **Sony Notes: p. 56**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 8.5
+
+**Who must act first?** No time fixed and no request needed: reasonable time (46). Fixed day without request: proper place and business hours (47). If the fixed day requires a request, the promisee must apply at a proper place and within usual business hours (48). No place fixed: the promisor seeks a reasonable place from the promisee (49). Check any authorised method under 50.
 
 **Original answer · 23 December 2026**
 
@@ -1100,14 +1126,14 @@ Sections 46 to 50 ensure that contractual obligations are performed at a proper 
 *Explain the rules regarding the time and place of performance.*
 
 ```text
-             Monday delivery
+   Rice due at warehouse on 10 January
                     |
-         Must B request delivery?
+      Must B request delivery first?
          /                     \
         YES                    NO
          |                     |
-     B must ask        A delivers without
- during work hours       waiting for B
+ B applies properly      A must perform
+  under Section 48      under Section 47
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1121,6 +1147,10 @@ Sections 46 to 50 ensure that contractual obligations are performed at a proper 
 **Sony Notes: p. 65**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 8.8
+
+**Separate the creditor from the co-promisors.** A, B and C jointly promise ₹30,000. Unless agreed otherwise, the creditor may demand the whole from A. If A pays, the ordinary equal share is ₹10,000 each. If C contributes nothing and is unable to pay, A and B ultimately bear ₹15,000 each, absent a contrary agreement.
 
 **Original answer · 23 December 2026**
 
@@ -1224,14 +1254,14 @@ The provisions relating to joint promises protect the rights of the promisee whi
 *Explain joint promises and the rules governing them.*
 
 ```text
-        A pays D the full ₹30,000
+      A paid the ₹30,000 joint debt
                     |
-        Does C pay the full share?
+     Can C pay the full equal share?
          /                     \
         YES                    NO
          |                     |
-  A, B and C bear         A and B bear
-    ₹10,000 each          ₹15,000 each
+     A, B and C        If C pays nothing,
+    ₹10,000 each        A and B: ₹15,000
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1264,14 +1294,14 @@ A hires B to paint two rooms but gives B access to only one. Under Section 67, B
 **Flowchart · Section 67**
 
 ```text
-         Painting the locked room
+      B cannot paint A’s locked room
                     |
-         Did A block B’s access?
+     Did A prevent necessary access?
          /                     \
         YES                    NO
          |                     |
-    B is excused           No excuse
-   for that room         on this ground
+ Excused to extent       Section 67 not
+   of obstruction      shown by this fact
 ```
 
 - **Refusal of the whole promise — Section 39:** The innocent party may end the contract unless it has elected to continue it.
@@ -1313,3 +1343,46 @@ Identify the legal ground and its extent. A duty may end, be reduced or simply f
 - [Indian Contract Act, 1872](https://indiankanoon.org/doc/171398/) — Section 2 and Sections 37–67, including the statutory illustrations.
 - [M.C. Chacko v. State Bank of Travancore](https://indiankanoon.org/doc/942900/) · [Satyabrata Ghose v. Mugneeram Bangur & Co.](https://indiankanoon.org/doc/1214064/) · [Soniram Jeetmull v. Tata & Co.](https://indiankanoon.org/doc/939458/)
 - [Hind Construction Contractors v. State of Maharashtra](https://indiankanoon.org/doc/1533730/) · [Nathulal v. Phoolchand](https://indiankanoon.org/doc/1009465/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 8 · Rapid revision
+
+**Sony Notes: pp. 53–66 · [Printable sheet · page 8](../revision/Contract-I-Rapid-Revision.pdf#page=8)**
+
+### Who must do what, and in what order?
+
+Identify the performer and the person entitled to demand performance. State when, where and in what sequence performance falls due. Explain the effect of delay separately.
+
+### Related provisions and their effects
+
+- **37–41:** Perform or validly offer to perform. Personal skill must come from the chosen person. Acceptance of performance from a third person can prevent a second demand.
+- **42–45:** Separate a joint promisee’s right to performance from a joint promisor’s liability and the later adjustment of contributions between promisors.
+- **46–54:** Check any request required, time, place and agreed mode. For reciprocal duties identify simultaneous exchange, a required first step, prevention or default.
+- **55 & 67:** Essential delay can make the unperformed part voidable. Otherwise consider loss caused by delay. A blocked promisor is excused only to the extent caused by the obstruction.
+
+### Change one fact
+
+A caterer must serve dinner during a wedding reception. Delivery the next day defeats its purpose. Compare a routine supply contract where a minor delay was not essential. The date was missed in both; the right to end performance differs.
+
+```text
+     Delivery missed the agreed date
+                    |
+        Was punctuality essential?
+         /                     \
+        YES                    NO
+         |                     |
+   May avoid what       Delay alone does
+remains unperformed     not end the deal
+```
+
+### Cases to remember
+
+- **Hind Construction:** A named date did not settle the issue: the extension and penalty terms helped show what the parties intended.
+- **Nathulal:** A party cannot insist on a later reciprocal step without fulfilling the obligation that must come first.
+
+**Memory aid:** Who, when, first, effect. If accepting late performance after a right to avoid arose, reserve delay compensation at acceptance.
+
+[Back to questions](#previous-year-questions)

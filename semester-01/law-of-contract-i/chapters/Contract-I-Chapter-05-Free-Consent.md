@@ -4,7 +4,9 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -29,6 +31,10 @@ Select an answer number to open the original preparation. Entries that use the s
 - **Winter 2024 NEP · 11538 · Q9 (by sequence) · 10 marks** — Explain the terms consent and free consent. State the various circumstances under which the consent is said not to be free.
 
 > **Reading guide:** The question number is by sequence. The second passage is the earlier explanation of the provisions.
+
+#### Exam guide · 5.1
+
+**Use two questions in order.** If A means the blue motorcycle and B means another one, and the ambiguity cannot be resolved, they did not agree to the same subject. If they both mean the same bike but a threat caused B to agree, there is consent, but it is not free. Contrast Sections 13 and 14 before listing the five causes.
 
 **Original answer · 21 December 2026**
 
@@ -220,14 +226,14 @@ Free consent ensures that parties enter into contractual obligations voluntarily
 *Define consent and free consent. When is consent not free? Explain with cases.*
 
 ```text
-       A sale mentions “the blue bike”
-                      |
-  Did both agree on the same bike and terms?
-          /                       \
-         YES                      NO
-          |                       |
-Now test free consent     No agreement under
-                              Section 13
+   Two bikes are both described as blue
+                    |
+     Did both agree on the same bike?
+         /                     \
+        YES                    NO
+         |                     |
+   Check whether         If unresolved,
+  consent was free      no shared assent
 ```
 
 [Back to questions](#previous-year-questions)
@@ -243,6 +249,10 @@ Now test free consent     No agreement under
 - **May 2024 · scheme unconfirmed · Q5 · 10 marks** — What is Consent? Under what circumstances the contract is said to be free?
 
 > **Reading guide:** “Question 2” in this earlier lesson refers to the Winter 2024 answer immediately above (5.1), not May Q2.
+
+#### Exam guide · 5.1b
+
+**Answer the affirmative wording.** Define consent under Section 13. Then explain when it is free by taking each cause in Section 14 in turn. End with the legal effect: coercion can give a right to avoid, whereas a shared mistake on an essential fact can make the agreement void. Do not say every defect produces the same remedy.
 
 **Original answer · 21 December 2026**
 
@@ -316,14 +326,14 @@ Every valid contract requires free consent. Mere agreement between the parties i
 *House sale under threat*
 
 ```text
-         House sale under threat
+      B threatens A to obtain a sale
                     |
-      Did the threat cause consent?
+    Did that threat cause A to agree?
          /                     \
         YES                    NO
          |                     |
-  Consent obtained        No coercion
-    by coercion          on that basis
+    A may avoid           No avoidance
+    the contract         on this ground
 ```
 
 [Back to questions](#previous-year-questions)
@@ -337,6 +347,10 @@ Every valid contract requires free consent. Mere agreement between the parties i
 **Sony Notes: p. 30**
 
 - **November 2023 · scheme unconfirmed · Q4 · 10 marks** — Explain consent as an element of a valid contract and give suitable case laws in support of your answer.
+
+#### Exam guide · 5.1c
+
+**Lead with the case, not a catalogue.** Identify the two ships called *Peerless* in *Raffles*. The unresolved identity of the ship mattered because the parties attached different meanings to an essential term. Contrast *Ranganayakamma*: improper pressure, not uncertainty over the subject matter, was the problem.
 
 **Original answer · 21 December 2026**
 
@@ -552,14 +566,14 @@ Section 22  — Unilateral Mistake
 *Two ships named Peerless*
 
 ```text
-         Two ships named Peerless
+        Two ships called Peerless
                     |
-           Same ship intended?
+      Did both intend the same ship?
          /                     \
         YES                    NO
          |                     |
-    Agreement on       Unresolved meaning
-      the ship            No consensus
+ No identity issue       If unresolved,
+   on those facts         no consensus
 ```
 
 [Back to questions](#previous-year-questions)
@@ -575,6 +589,10 @@ Section 22  — Unilateral Mistake
 - **Winter 2025 NEP · 11556 · Q1(e) · 5 marks inferred** — Write a short note on: Coercion
 
 > **Reading guide:** The short note is followed by the earlier explanation of related provisions and authorities.
+
+#### Exam guide · 5.2
+
+**Show the link to the agreement.** A unlawfully keeps B’s gold until B signs a sale agreement. Section 15 covers pressure through property, not only physical violence. If that pressure induced agreement, B may avoid it under Section 19. Distinguish returning a benefit after rescission (64) from repayment of money paid under coercion (72).
 
 **Original answer · 21 December 2026**
 
@@ -692,14 +710,14 @@ Explanation: it does not matter whether that law is in force in the place where 
 *Write a short note on coercion.*
 
 ```text
-      A unlawfully withholds B’s papers
-                      |
-      Did that pressure cause B to sign?
-          /                       \
-         YES                      NO
-          |                       |
-    B may avoid it       No avoidance on this
-                                ground
+       A unlawfully holds B’s gold
+                    |
+          Did this make B sign?
+         /                     \
+        YES                    NO
+         |                     |
+    Voidable at           No avoidance
+     B’s option          on this ground
 ```
 
 [Back to questions](#previous-year-questions)
@@ -713,6 +731,10 @@ Explanation: it does not matter whether that law is in force in the place where 
 **Sony Notes: pp. 30–42; p. 34 for silence and comparison**
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q9 · 10 marks** — Discuss the essential ingredients of fraud under the Indian Contract Act, 1872 and explain how the Court should proceed in case where there is allegation of fraud, with relevant case laws.
+
+#### Exam guide · 5.5
+
+**The question has two halves.** First classify the conduct under Section 17. Then explain the court’s steps: require particulars under Order VI Rule 4 CPC → test the evidence of intention and reliance → decide whether consent was caused → apply Section 19. A seller altering an odometer is active deception. The ordinary-diligence exception is not a general defence to active fraud.
 
 **Original answer · 23 December 2026**
 
@@ -890,14 +912,14 @@ Remember **FAPOL**.
 *Explain the ingredients of fraud. How should a court deal with an allegation of fraud?*
 
 ```text
-       The seller altered the odometer
-                      |
-   Did B buy because of the false reading?
-          /                       \
-         YES                      NO
-          |                       |
- B may avoid the sale   No avoidance for that
-                              deception
+     A deliberately falsifies mileage
+                    |
+   Did B buy because of the deception?
+         /                     \
+        YES                    NO
+         |                     |
+    B may avoid           No avoidance
+  under Section 19     on this deception
 ```
 
 [Back to questions](#previous-year-questions)
@@ -911,6 +933,10 @@ Remember **FAPOL**.
 **Sony Notes: pp. 32–33**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 5.4
+
+**Compare belief and effect.** The seller gives an unsupported mileage figure honestly believed to be true. Check the precise Section 18 ground, inducement and the ordinary-diligence exception in Section 19. An error which did not influence the buyer does not justify avoidance on this basis.
 
 **Original answer · 23 December 2026**
 
@@ -987,14 +1013,14 @@ Misrepresentation affects free consent even though there is no intention to dece
 *Define misrepresentation and explain its consequences.*
 
 ```text
-     An innocent but unfounded statement
-                      |
-            Did it cause B to buy?
-          /                       \
-         YES                      NO
-          |                       |
-    Check ordinary      No avoidance for that
- diligence and relief         statement
+     A innocently overstates mileage
+                    |
+       Did B rely on the statement?
+         /                     \
+        YES                    NO
+         |                     |
+  Check Section 18        No avoidance
+ and 19 exceptions     on that statement
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1008,6 +1034,10 @@ Misrepresentation affects free consent even though there is no intention to dece
 **Sony Notes: p. 34**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 5.6
+
+**Use the same motorcycle twice.** Deliberately reducing its displayed mileage to induce a sale points to fraud. Giving an unwarranted but honestly believed mileage figure may be misrepresentation. Compare knowledge, intention, reliance and remedies, rather than simply labelling one statement false.
 
 **Original answer · 23 December 2026**
 
@@ -1104,14 +1134,14 @@ Misrepresentation = Believes the false statement is true.
 *Distinguish fraud from misrepresentation.*
 
 ```text
-       The seller states false mileage
-                      |
-   Did A knowingly lie to induce the sale?
-          /                       \
-         YES                      NO
-          |                       |
-        Fraud           If honestly asserted,
-                           test Section 18
+      A gives a false mileage figure
+                    |
+   Did A knowingly lie to induce sale?
+         /                     \
+        YES                    NO
+         |                     |
+     Test fraud          Test innocent
+    and reliance       misrepresentation
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1125,6 +1155,10 @@ Misrepresentation = Believes the false statement is true.
 **Sony Notes: p. 35**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 5.7
+
+**Ask who was wrong and about what.** Both sides mistakenly assume the specific horse still exists: test Section 20. An opinion about value is different. Mistake of Indian law generally gives no avoidance under Section 21; foreign law is treated as fact. One party’s factual error alone does not suffice under Section 22.
 
 **Original answer · 23 December 2026**
 
@@ -1233,14 +1267,14 @@ The legal effect of a mistake depends upon its nature. A bilateral mistake regar
 *Distinguish mistake of fact from mistake of law.*
 
 ```text
-      The horse died before the bargain
-                      |
-   Were both mistaken about its existence?
-          /                       \
-         YES                      NO
-          |                       |
-    Void under §20       Check knowledge and
-                            other grounds
+   The specific horse had already died
+                    |
+ Were both mistaken about its existence?
+         /                     \
+        YES                    NO
+         |                     |
+   Shared mistake       One error alone
+   Void under 20        will not suffice
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1254,6 +1288,10 @@ The legal effect of a mistake depends upon its nature. A bilateral mistake regar
 **Sony Notes: p. 42**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 5.8
+
+**Look past the signature.** Did the executant understand the nature and consequences of the instrument? In a protected transaction the person relying on the deed must establish informed execution. Compare what was explained with what was signed. A thumb impression alone cannot answer that question.
 
 **Original answer · 23 December 2026**
 
@@ -1337,14 +1375,14 @@ A Pardanashin woman is not automatically incompetent to contract. However, the l
 *How does the law protect a pardanashin woman executing a document?*
 
 ```text
-      A protected executant marks a deed
-                      |
-     Has informed execution been proved?
-          /                       \
-         YES                      NO
-          |                       |
-Deed may be relied on       Mark alone is
-                             insufficient
+    A protected executant signs a deed
+                    |
+    Is informed execution established?
+         /                     \
+        YES                    NO
+         |                     |
+ Consider remaining     Signature alone
+   validity tests       does not suffice
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1375,14 +1413,14 @@ A seriously ill patient depends on a medical adviser. The adviser exploits that 
 **Flowchart · Apply the rule**
 
 ```text
-   An adviser can dominate a patient’s will
-                      |
-     Was that power used for unfair gain?
-          /                       \
-         YES                      NO
-          |                       |
-   Undue influence        Dominance alone is
-                              not enough
+         A can dominate B’s will
+                    |
+      Did A use it to gain unfairly?
+         /                     \
+        YES                    NO
+         |                     |
+     Test undue          Power alone is
+     influence           not sufficient
 ```
 
 #### 4. Dominance, proof and relief
@@ -1410,3 +1448,46 @@ Prove the use of dominance, not merely the existence of a close relationship.
 - [Tarsem Singh](https://indiankanoon.org/doc/247033/)
 - [Bishundeo Narain](https://indiankanoon.org/doc/684433/)
 - [Mithoolal Nayak](https://indiankanoon.org/doc/1135652/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 5 · Rapid revision
+
+**Sony Notes: pp. 30–42 · [Printable sheet · page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)**
+
+### Did they agree, and was the choice free?
+
+Start with consent. Identify exactly what caused the decision. For fraud, add the court’s approach: particulars, evidence, reliance, legal effect and relief.
+
+### Related provisions and their effects
+
+- **13–14:** Same thing in the same sense first. If there is consent, ask whether the person would have agreed without the alleged pressure, deception or mistake.
+- **15–16, 19A:** Separate unlawful pressure from misuse of dominance. A court may set aside a bargain induced by undue influence on just terms if a benefit was received.
+- **17–19:** Intentional deception differs from an innocent misstatement. For silence, test a duty to speak or silence equivalent to speech. Prove that the conduct induced assent.
+- **20–22:** A common mistake about an essential fact can make the agreement void. Mistake about Indian law or one party’s factual error alone does not normally allow avoidance.
+
+### Change one fact
+
+A rolls back a motorcycle’s odometer to deceive B. If B buys because of the false reading, the sale is ordinarily voidable at B’s option. If B knew the true reading and relied on it instead, that deception did not induce the purchase.
+
+```text
+      Deliberately altered odometer
+                    |
+  Did the false reading cause the sale?
+         /                     \
+        YES                    NO
+         |                     |
+  Buyer may avoid         No avoidance
+  under Section 19       on this ground
+```
+
+### Cases to remember
+
+- **Raffles v. Wichelhaus:** Two ships shared the name Peerless. The unresolved difference about which ship prevented agreement.
+- **Bishundeo Narain:** Give the particulars of the fraud or improper pressure. General allegations are not enough.
+
+**Memory aid:** Same terms? Free choice? What caused assent? Void, voidable, or no effect on this ground?
+
+[Back to questions](#previous-year-questions)

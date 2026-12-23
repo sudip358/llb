@@ -4,18 +4,20 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 6](../revision/Contract-I-Rapid-Revision.pdf#page=6)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
-| Winter 2025 NEP · 11556 | Q1(b) | 5 marks inferred | Wagering Agreements | [6.6](#lesson-6-6) |
+| Winter 2025 NEP · 11556 | Q1(b) | 5 marks inferred | Wagering Agreements | [6.5](#lesson-6-5), [6.6](#lesson-6-6) |
 | Winter 2024 NEP · 11538 | Q1(d) | 5 marks inferred | Legality of Object | [6.2](#lesson-6-2) |
 | Winter 2024 NEP · 11538 | Q1(e) | 5 marks inferred | Agreement in restraint of marriage | [6.3](#lesson-6-3) |
 | Winter 2024 NEP · 11538 | Q7 | 10 marks | Write detailed note on Wagering Agreement. Explain exceptions of Wagering Agreement. | [6.6](#lesson-6-6) |
 | Winter 2025 NCBS · 6366 · supplementary | Q1(d) | 5 marks inferred | Legality of object | [6.2](#lesson-6-2) |
-| Winter 2025 NCBS · 6366 · supplementary | Q8(b) | 10 marks shared with Q8(a) | Wagering Agreements. | [6.6](#lesson-6-6) |
+| Winter 2025 NCBS · 6366 · supplementary | Q8(b) | 10 marks shared with Q8(a) | Wagering Agreements. | [6.5](#lesson-6-5), [6.6](#lesson-6-6) |
 | November 2023 · scheme unconfirmed | Q1(d) | 5 marks inferred | Agreement in restraint of trade | [6.4](#lesson-6-4) |
-| November 2023 · scheme unconfirmed | Q1(e) | 5 marks inferred | Wagering Contract | [6.6](#lesson-6-6) |
+| November 2023 · scheme unconfirmed | Q1(e) | 5 marks inferred | Wagering Contract | [6.5](#lesson-6-5), [6.6](#lesson-6-6) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
@@ -33,6 +35,10 @@ For the paired NCBS Q8(a) use [Remedies for Breach of Contract](Contract-I-Chapt
 
 - **Winter 2024 NEP · 11538 · Q1(d) · 5 marks inferred** — Write a short note on: Legality of Object
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(d) · 5 marks inferred** — Write a short note on: Legality of object
+
+#### Exam guide · 6.2
+
+**Purpose and payment are different questions.** A fee for filing a lawful job application is not the same as a fee for bribing the officer. Use Section 23 to classify the purpose, then state why a court cannot enforce the bargain. A transaction arranged to evade a statute can fail even if not expressly named in it.
 
 **Original answer · 23 December 2026**
 
@@ -122,14 +128,14 @@ The object of every valid agreement must be lawful. Section 23 prevents the enfo
 *Write a short note on legality of object.*
 
 ```text
-      Both parties agree on the purpose
-                      |
-      Does it evade a legal prohibition?
-          /                       \
-         YES                      NO
-          |                       |
-   Unlawful object       Check remaining §23
-                               grounds
+   A pays B to secure a government job
+                    |
+      Was B engaged to pay a bribe?
+         /                     \
+        YES                    NO
+         |                     |
+  Object unlawful      Check the purpose
+   Void under 23       and consideration
 ```
 
 [Back to questions](#previous-year-questions)
@@ -143,6 +149,10 @@ The object of every valid agreement must be lawful. Section 23 prevents the enfo
 **Sony Notes: p. 43 (chapter start)**
 
 - **Winter 2024 NEP · 11538 · Q1(e) · 5 marks inferred** — Write a short note on: Agreement in restraint of marriage
+
+#### Exam guide · 6.3
+
+**Identify the restraint.** A offers B ₹1 lakh on condition that B, an adult, never marries. The restraint makes the agreement void under Section 26. Contrast a simple wedding gift, which does not restrict the choice to marry. The statutory reference to minors is not permission for child marriage.
 
 **Original answer · 23 December 2026**
 
@@ -266,14 +276,14 @@ Section 26 protects the freedom of an adult to marry and declares agreements res
 *Write a short note on an agreement in restraint of marriage.*
 
 ```text
-          An adult is promised money
-                      |
-      Is it in return for not marrying?
-          /                       \
-         YES                      NO
-          |                       |
-    Void restraint          Check the true
-                               purpose
+       A promises money to an adult
+                    |
+   Must the adult agree never to marry?
+         /                     \
+        YES                    NO
+         |                     |
+ Marriage restraint    No such restraint
+   Void under 26           shown here
 ```
 
 [Back to questions](#previous-year-questions)
@@ -287,6 +297,10 @@ Section 26 protects the freedom of an adult to marry and declares agreements res
 **Sony Notes: p. 43 (chapter start)**
 
 - **November 2023 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Agreement in restraint of trade
+
+#### Exam guide · 6.4
+
+**Fix the time and scope.** A restriction on competing work during an agreed term of employment may protect performance. A blanket ban on working after leaving is different. Under Section 27 check a genuine sale of goodwill, limits on the similar business, locality and duration of the buyer’s business. Do not treat reasonableness alone as a general exemption.
 
 **Original answer · 23 December 2026**
 
@@ -438,15 +452,66 @@ Section 27 protects freedom of trade and profession while recognising specified 
 *Write a short note on an agreement in restraint of trade.*
 
 ```text
-     A agrees not to compete after a sale
-                      |
-     Was business goodwill actually sold?
-          /                       \
-         YES                      NO
-          |                       |
- Test area, business    No goodwill exception
-     and duration
+       Seller agrees not to compete
+                    |
+    Did the seller also sell goodwill?
+         /                     \
+        YES                    NO
+         |                     |
+ Test local limits     Goodwill exception
+  and other terms         unavailable
 ```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-6-5"></a>
+
+### 6.5 · Wagering agreements: short note
+
+**Sony Notes: pp. 43–49 (chapter range)**
+
+- **Winter 2025 NEP · 11556 · Q1(b) · 5 marks inferred** — Write a short note on: Wagering Agreements
+- **November 2023 · scheme unconfirmed · Q1(e) · 5 marks inferred** — Write a short note on: Wagering Contract
+- **Winter 2025 NCBS · 6366 · supplementary · Q8(b) · 10 marks shared with Q8(a)** — Write explanatory notes on: Wagering Agreements.
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+Uncertainty alone does not make a promise a wager.
+
+#### 2. Definition
+
+In a wager each party stands to win or lose according to an uncertain outcome and has no genuine interest in it apart from the stake. Section 30 makes the agreement void.
+
+#### 3. Illustration
+
+A and B each risk ₹1,000 on opposite teams in a cricket match. Whoever predicts the winner receives ₹1,000 from the other. Neither has an interest in the match apart from the stake.
+
+```text
+    Two people stake money on a result
+                    |
+    Is the stake their only interest?
+         /                     \
+        YES                    NO
+         |                     |
+ Check mutual risk      Consider a real
+  of win and loss      external interest
+```
+
+#### 4. Essentials and legal effect
+
+No suit lies under Section 30 for winnings or a stake entrusted to abide the result. Genuine insurance protects an existing interest. The express saving concerns contributions towards a qualifying horse-race prize worth at least ₹500, not bets on that race.
+
+#### 5. Case law
+
+**Gherulal Parakh.** The Supreme Court distinguished voidness from prohibition under the general rule. In a local problem separately check Maharashtra’s legislation governing connected agreements.
+
+#### 6. Conclusion
+
+Mutual risk over the stake, without a genuine independent interest, is the central test. For NCBS Q8 the companion note is remoteness in Chapter 10.
 
 [Back to questions](#previous-year-questions)
 
@@ -464,6 +529,10 @@ Section 27 protects freedom of trade and profession while recognising specified 
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(b) · 10 marks shared with Q8(a)** — Write explanatory notes on: Wagering Agreements.
 
 > **Reading guide:** Use the detailed lesson for Q7 and its original five-mark guidance for the short notes. For the paired NCBS Q8(a), use 10.3. The two headings below distinguish the later and earlier preparations.
+
+#### Exam guide · 6.6
+
+**Separate the saving from non-wagers.** Section 30 saves specified contributions towards a horse-racing prize worth at least ₹500; it does not legalise betting. Genuine insurance and commercial trades intended for delivery lack a defining feature of a wager. Under the general rule distinguish the wager from collateral dealings; for a Maharashtra problem check [the local legislation](https://indiankanoon.org/doc/73242185/) before deciding a connected claim: it can also bar contracts knowingly made to assist a wager. For short notes see [6.5](#lesson-6-5).
 
 **Original answer · 23 December 2026**
 
@@ -822,32 +891,19 @@ For a **5-mark short note**, write the definition, one example, essentials in br
 
 </details>
 
-**Revision diagrams · separate from the original answer**
-
-*Write a short note on wagering agreements.*
-
-```text
-        A and B risk money on a match
-                      |
-      Is the stake their only interest?
-          /                       \
-         YES                      NO
-          |                       |
-Wager if each can win      Examine the real
-       or lose               transaction
-```
+**Revision diagram · separate from the original answer**
 
 *Explain wagering agreements and their exceptions.*
 
 ```text
-     Payment depends on motorcycle theft
-                      |
-       Does the owner risk a real loss?
-          /                       \
-         YES                      NO
-          |                       |
- Insurance can cover     Mutual stakes alone
-      that loss              mean a wager
+   Two strangers bet on a cricket match
+                    |
+    Is the stake their only interest?
+         /                     \
+        YES                    NO
+         |                     |
+ Check mutual risk     Examine the other
+  of gain or loss      interest involved
 ```
 
 [Back to questions](#previous-year-questions)
@@ -861,6 +917,10 @@ Wager if each can win      Examine the real
 **Sony Notes: p. 43**
 
 **Textbook revision** · No standalone question in the five papers · 10 marks suggested
+
+#### Exam guide · 6.1
+
+**State why the agreement fails.** A vague promise to sell “some oil” may be void for uncertainty if its meaning cannot be made certain. A promise to steal a motorcycle fails for an unlawful object. Both are unenforceable; the first does not thereby become illegal. Name the particular statutory bar.
 
 **Original answer · 23 December 2026**
 
@@ -1324,14 +1384,14 @@ Therefore, the collateral partnership agreement was not automatically illegal.
 *What is a void agreement? Explain its main kinds.*
 
 ```text
-        A promises to sell “some oil”
-                      |
-    Can the missing terms be made certain?
-          /                       \
-         YES                      NO
-          |                       |
-     Not void for           Void under §29
-  uncertainty alone
+    ₹50,000 for taking C’s motorcycle
+                    |
+   Is the agreement to steal the bike?
+         /                     \
+        YES                    NO
+         |                     |
+  Unlawful object       Test the actual
+   Void under 23      authority and terms
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1352,3 +1412,48 @@ Therefore, the collateral partnership agreement was not automatically illegal.
 - [Niranjan Shankar Golikari](https://indiankanoon.org/doc/452434/)
 - [Indian Partnership Act, 1932](https://indiankanoon.org/doc/107341/)
 - [Murlidhar Chiranjilal](https://indiankanoon.org/doc/1813747/)
+
+- [Maharashtra: Act for Avoiding Wagers (Amendment) Act, 1865 · connected transactions](https://indiankanoon.org/doc/73242185/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 6 · Rapid revision
+
+**Sony Notes: pp. 43–49 · [Printable sheet · page 6](../revision/Contract-I-Rapid-Revision.pdf#page=6)**
+
+### Why can this promise not be enforced?
+
+Name the exact statutory bar. Explain whether it affects the whole arrangement or only a restraint. A wager essay also needs the exclusions and legal consequences.
+
+### Related provisions and their effects
+
+- **23–24:** Test both the object and consideration. Explain the unlawful part and whether it is inseparable from the rest.
+- **26–27:** Restraints on adult marriage are void. A trade restraint is void to that extent unless saved. Check goodwill and applicable partnership provisions separately.
+- **28–29:** Check a restriction on legal proceedings against the statutory exceptions. Uncertain meaning is fatal only where it cannot be made certain.
+- **30:** A wager is void under the general rule. The ₹500 threshold concerns a horse-race prize fund, not the stake. Check applicable local law on connected dealings.
+
+### Change one fact
+
+An owner insures a motorcycle because theft would cause a real loss. Two strangers stake ₹1,000 each on whether it will be stolen and have no other interest. Their mutual chance of winning or losing distinguishes the bet from insurance.
+
+```text
+         Payment turns on a theft
+                    |
+      Any interest beyond the stake?
+         /                     \
+        YES                    NO
+         |                     |
+ Consider insurance     If mutual risk,
+ or a real bargain       test for wager
+```
+
+### Cases to remember
+
+- **Gherulal Parakh:** Void does not by itself mean forbidden. The Court distinguished the wager from the collateral partnership.
+- **Golikari:** A limited negative covenant during employment is different from a general ban on working after leaving.
+
+**Memory aid:** Identify the prohibited promise before giving a result. Void and illegal are not interchangeable.
+
+[Back to questions](#previous-year-questions)

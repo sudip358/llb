@@ -4,7 +4,9 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -33,6 +35,10 @@ May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contin
 **Sony Notes: pp. 67–72**
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q5 · 10 marks** — What does discharge of a contract mean? What are the various modes in which a contract may be discharged?
+
+#### Exam guide · 9.1
+
+**Use one trigger and one effect for each mode.** Performance completes the duty. Agreement changes or ends it. Frustration can make further performance void. Operation of law can end a personal duty. Breach may allow termination and a damages claim. Limitation normally bars the remedy by suit rather than erasing every underlying debt.
 
 **Original answer · 23 December 2026**
 
@@ -191,14 +197,14 @@ A contract may be discharged through performance, agreement, impossibility, laps
 *What is discharge of a contract? Explain the different modes of discharge.*
 
 ```text
-             Motorcycle sale
+    Motorcycle delivered, price agreed
                     |
-         All promises fulfilled?
+    Has the full price also been paid?
          /                     \
         YES                    NO
          |                     |
-   Discharged by         Check what is
-    performance            still owed
+  Both sale duties      Price still due
+     performed           unless excused
 ```
 
 [Back to questions](#previous-year-questions)
@@ -214,6 +220,21 @@ A contract may be discharged through performance, agreement, impossibility, laps
 - **Winter 2025 NEP · 11556 · Q1(c) · 5 marks inferred** — Write a short note on: Discharge by Agreement
 
 > **Reading guide:** Use the corrected short note first. Its heading 5 preserves **Related Provisions Under Section 63**. The earlier expanded lesson is retained below it.
+
+#### Exam guide · 9.2
+
+**Start with Section 62.** The parties can replace the contract (novation), cancel it (rescission) or change its terms (alteration).
+
+**Related provisions: one debt, four alternatives under Section 63.** A owes B ₹10,000. Treat these as different endings, not successive events.
+
+| What B does | Why the result changes |
+|---|---|
+| Accepts ₹8,000 in full settlement | Remission: the remaining ₹2,000 is released. Part-payment alone would leave it due. |
+| Expressly releases A from the entire payment | Waiver: B gives up performance altogether. |
+| Allows a further month | Extension: ₹10,000 is still due on the new date. |
+| Agrees to take a laptop instead and accepts it in full satisfaction | Accord and satisfaction: the accepted substitute settles the debt. |
+
+**A change of debtor.** If everyone agrees to replace A with C and releases A, that is novation. Merely asking C to pay is not substitution. In *Lata Construction* the stipulated full payment had not occurred; the earlier rights survived.
 
 **Original answer · 22 December 2026**
 
@@ -549,14 +570,14 @@ You don't need to write the entire detailed explanation above for five marks.
 *Write a short note on Discharge by Agreement.*
 
 ```text
-             Sale of the car
+       A and B agree on a car sale
                     |
-       Did both agree to cancel?
+       Did both agree to cancel it?
          /                     \
         YES                    NO
          |                     |
-  Mutual rescission       No cancellation
-  No sale required         by agreement
+ Mutual rescission      No cancellation
+  under Section 62    by mutual agreement
 ```
 
 [Back to questions](#previous-year-questions)
@@ -575,6 +596,10 @@ You don't need to write the entire detailed explanation above for five marks.
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
 > **Reading guide:** The original lesson contains the comparison, remedies and separate writing guidance for each paper. For the Winter 2025 NEP remedies answer continue to 9.4.
+
+#### Exam guide · 9.3
+
+**Put the breach on a calendar.** Delivery is due on 10 January. An unequivocal refusal on 5 January is anticipatory. An unjustified failure when performance is due on 10 January is actual. A warning that delivery “might be difficult” does not by itself establish total refusal. For the comparison distinguish timing, conduct and the innocent party’s options.
 
 **Original answer · 22 December 2026**
 
@@ -909,14 +934,14 @@ Write the definition, Section 39, both types with examples, one case law and a b
 *What is breach of contract? State its kinds and distinguish actual from anticipatory breach.*
 
 ```text
-        Delivery due on 10 January
+    Unequivocal refusal on 5 or 10 Jan
                     |
-      Did A refuse before the 10th?
+ Did A refuse before the 10 Jan due date?
          /                     \
         YES                    NO
          |                     |
-     5 January             10 January
-Anticipatory breach      Actual breach
+     5 January           10 January due
+    Anticipatory         Actual breach
 ```
 
 [Back to questions](#previous-year-questions)
@@ -932,6 +957,10 @@ Anticipatory breach      Actual breach
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
 > **Reading guide:** This is the remedies lesson paired with the explanation of anticipatory breach in 9.3. There is a single 10-mark total.
+
+#### Exam guide · 9.4
+
+**Do not skip the election.** For a clear repudiation of the entire promise, B may end the contract and seek damages immediately or keep it alive and stay ready to perform. If B keeps it alive, a later frustrating event may intervene. Explain remedies separately. Do not demand specific performance of a bargain B has elected to terminate.
 
 **Original answer · 22 December 2026**
 
@@ -1042,14 +1071,14 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 *What is anticipatory breach? Explain the remedies for breach of contract.*
 
 ```text
-        Seller refuses in advance
+    Seller repudiates before delivery
                     |
-         Does B end the contract?
+      Does B accept the repudiation?
          /                     \
         YES                    NO
          |                     |
- May claim damages       Keep it alive
-  without waiting      Stay ready to pay
+  End the contract       If B affirms,
+ Claim proved loss     stay ready to pay
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1063,6 +1092,10 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 **Sony Notes: p. 71**
 
 - **November 2023 · scheme unconfirmed · Q7 · 10 marks** — Elaborate discharge of contract by operation of law giving suitable cases.
+
+#### Exam guide · 9.5
+
+**Identify the duty that ends.** A portrait artist’s death prevents the promised personal performance, but an ordinary debt may remain enforceable against the estate. For merger test whether the complete interests coincide in the same person in the same right. Becoming a mortgagee is not automatically merger of a lease. Financial trouble alone is not a discharge order.
 
 **Original answer · 22 December 2026**
 
@@ -1320,14 +1353,14 @@ The difference between discharge by agreement and operation of law is supplement
 *Explain discharge by operation of law with suitable cases.*
 
 ```text
-          Death of the promisor
+  A portrait artist who owes money dies
                     |
-      Was personal skill essential?
+     Is the duty to paint personally?
          /                     \
         YES                    NO
          |                     |
-   Personal duty         Ordinary debts
-   ends on death        bind the estate
+ Personal duty ends    Ordinary debt may
+      on death          bind the estate
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1343,6 +1376,10 @@ The difference between discharge by agreement and operation of law is supplement
 - **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
 
 > **Reading guide:** This lesson was followed by a correction: omit the headings on types of impossibility and the initial-versus-supervening comparison for a frustration-only question. Both passages are retained below.
+
+#### Exam guide · 9.6
+
+**Use the corrected scope.** First read any clause allocating the risk. If it governs the event, apply its terms; otherwise test Section 56, paragraph two. Show an unforeseen, non-self-induced event which destroys the basis of performance or makes it unlawful. Contrast permanent destruction of the only hall with temporary delay. End with the Section 65 consequence.
 
 **Exam correction from the follow-up · 22 December 2026**
 
@@ -1729,14 +1766,14 @@ You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell a
 *Discuss the doctrine of frustration and its application under the Indian Contract Act.*
 
 ```text
-        Fire destroys wedding hall
+   A fire destroys the only booked hall
                     |
-      Does a clause cover the fire?
+ Does a contractual term govern the fire?
          /                     \
         YES                    NO
          |                     |
-  Apply the clause      Test frustration
-     Section 32            Section 56
+ Apply agreed terms     Test frustration
+  Test Section 32       under Section 56
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1752,6 +1789,10 @@ You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell a
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
 > **Reading guide:** Cross-reference to the same May Q1(e) in Chapter 7, not a new question. See 7.1 for the contingent contract answer.
+
+#### Exam guide · 9.7
+
+**Keep the May option together.** Distinguish an event which conditions payment (31–36) from the act the promisor undertook to perform (56). A singer becoming incapable of performing on the only agreed evening is about the promised act. A policy paying on covered illness concerns a condition. Do not assign two sets of marks.
 
 **Original answer · 23 December 2026**
 
@@ -1820,14 +1861,14 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 *Write a short note on impossibility of performance.*
 
 ```text
-       Act impossible without fault
+     An act impossible without fault
                     |
-        Impossible from the start?
+   Impossible when agreement was made?
          /                     \
         YES                    NO
          |                     |
-     Void from            Becomes void
-   the beginning        when impossible
+     Void from         Becomes void when
+   the beginning        impossible later
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1841,6 +1882,10 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 **Sony Notes: p. 74**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 9.8
+
+**Several debts, not just one loan.** If neither party allocates the payment, Section 61 applies it oldest first, even to time-barred debts. Equal-standing debts of ₹10,000 and ₹20,000 share ₹15,000 in the ratio 1:2: ₹5,000 and ₹10,000. *ICDS* separates this from allocating principal and interest on a single debt.
 
 **Original answer · 22 December 2026**
 
@@ -2064,17 +2109,17 @@ In this case, a dispute arose regarding the adjustment of payment towards princi
 
 **Revision diagram · separate from the original answer**
 
-*Explain appropriation of payments.*
+*First two steps only. If neither allocates, use Section 61.*
 
 ```text
-             Payment accepted
+      Several debts and one payment
                     |
      Did the debtor indicate a debt?
          /                     \
         YES                    NO
          |                     |
- Apply as directed    Creditor may choose
-     Section 59            Section 60
+ If accepted, apply    Creditor may pick
+  as directed (59)     eligible debt (60)
 ```
 
 [Back to questions](#previous-year-questions)
@@ -2100,3 +2145,46 @@ In this case, a dispute arose regarding the adjustment of payment towards princi
 - **Breach:** [Hochster v. De La Tour](https://law.justia.com/cases/foreign/united-kingdom/2-ellis-bi-678-1853.html) · [Jawaharlal Wadhwa](https://indiankanoon.org/doc/398258/).
 - **Operation of law:** [Sambangi Applaswamy Naidu](https://indiankanoon.org/doc/601351/) · [Seth Loonkaran Sethiya](https://indiankanoon.org/doc/1012649/).
 - **Frustration and payments:** [Satyabrata Ghose](https://indiankanoon.org/doc/1214064/) · [Energy Watchdog](https://indiankanoon.org/doc/29719380/) · [ICDS v. Smithaben H. Patel](https://indiankanoon.org/doc/444318/).
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 9 · Rapid revision
+
+**Sony Notes: pp. 67–76 · [Printable sheet · page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)**
+
+### What brought the obligation to an end?
+
+Read the final words of Q5. Winter 2025 NCBS: explain all modes. Winter 2024 NEP: compare the two kinds of breach. Winter 2025 NEP: explain anticipatory breach and remedies.
+
+### Related provisions and their effects
+
+- **37, 39 & 56:** Separate completion, clear refusal to perform the whole promise, and supervening impossibility. A valid excuse is not the same as a breach.
+- **62–63:** The parties may replace, cancel or change the bargain. A promisee can separately remit, waive, extend time or accept a substitute in satisfaction.
+- **59–61:** For distinct debts, follow the debtor’s indication, then the creditor’s permitted choice, then chronological order. Equal-standing debts share proportionately.
+- **65, 73 & 75:** When a contract becomes void, consider restoration. For breach, prove compensable loss. A person rightfully rescinding can claim qualifying damage.
+
+### Change one fact
+
+Under Section 63, A owes B ₹10,000 and pays ₹8,000. If B accepts that sum in full satisfaction, nothing more is due. If B takes only part-payment, ₹2,000 remains. If B grants a month before any payment, the full ₹10,000 remains payable.
+
+```text
+       B receives ₹8,000 of ₹10,000
+                    |
+   Did B accept it as full settlement?
+         /                     \
+        YES                    NO
+         |                     |
+  Balance remitted     Part-payment only
+  Nothing more due      ₹2,000 still due
+```
+
+### Cases to remember
+
+- **Lata Construction:** A later settlement did not displace earlier rights because full payment was the agreed condition and it was not made.
+- **Hochster v. De La Tour:** The innocent party could act on clear advance repudiation without waiting for the starting date.
+
+**Memory aid:** NRA: novation replaces, rescission cancels, alteration changes. DCL: debtor, creditor, law.
+
+[Back to questions](#previous-year-questions)

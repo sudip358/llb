@@ -4,7 +4,9 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 2](../revision/Contract-I-Rapid-Revision.pdf#page=2)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -28,6 +30,10 @@ Select an answer number to open the original preparation. Entries that use the s
 **Sony Notes: p. 9 (offer heading)**
 
 - **November 2023 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Implied offer
+
+#### Exam guide · 2.2
+
+**Separate the two acts.** An attendant opens a staffed parking bay in circumstances that clearly indicate paid parking. The driver knowingly parks. The first act may communicate the offer; the second may accept it. A car merely passing the entrance has not taken the service. Use Sections 2(a), 8 and 9; do not treat silence as consent.
 
 **Original answer · 23 December 2026**
 
@@ -132,14 +138,14 @@ Remember that **mere silence is not ordinarily an implied offer or acceptance.**
 *Write a short note on implied offer.*
 
 ```text
-          Parking at a paid facility
-                      |
-    Did B knowingly take the paid service?
-          /                       \
-         YES                      NO
-          |                       |
-  Assent by conduct       Use alone may not
-                             prove assent
+           Staffed paid parking
+                    |
+    Did B knowingly take the service?
+         /                     \
+        YES                    NO
+         |                     |
+  Conduct may show      Mere silence is
+     acceptance            not enough
 ```
 
 [Back to questions](#previous-year-questions)
@@ -155,6 +161,10 @@ Remember that **mere silence is not ordinarily an implied offer or acceptance.**
 - **Winter 2024 NEP · 11538 · Q1(b) · 5 marks inferred** — Write a short note on: Invitation to offer
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(a) · 5 marks inferred** — Write a short note on: Invitation to offer
 - **May 2024 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Invitation to offer
+
+#### Exam guide · 2.3
+
+**Follow the biscuits through the shop.** The display invites offers → the customer offers to buy at the counter → the shop accepts or refuses. A customer replacing the packet on the shelf before checkout ordinarily breaches nothing. In *Boots*, who could still refuse the sale was the important question.
 
 **Original answer · 23 December 2026**
 
@@ -318,13 +328,14 @@ For 5 marks, write the introduction, definition, characteristics, one illustrati
 *What is an invitation to offer?*
 
 ```text
-    Customer presents a shirt at checkout
-                      |
-       Has the shop accepted the offer?
-          /                       \
-         YES                      NO
-          |                       |
-    Sale concluded           No sale yet
+       B offers to buy at checkout
+                    |
+      Did the shop accept B’s offer?
+         /                     \
+        YES                    NO
+         |                     |
+    Sale agreed          Display alone
+   on those terms       did not bind it
 ```
 
 [Back to questions](#previous-year-questions)
@@ -340,6 +351,10 @@ For 5 marks, write the introduction, definition, characteristics, one illustrati
 - **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
 
 > **Reading guide:** Read the problem as printed below. The original lesson also contrasts cross-offers; that comparison was background, not an extra demand in Q2.
+
+#### Exam guide · 2.5
+
+**Decide the printed facts in order.** X offers at ₹15 lakh → Y insists on ₹10 lakh, a counter-offer → X refuses → Y’s return to ₹15 lakh is a fresh proposal → X declines. Section 7 requires unqualified assent. As in *Hyde v. Wrench*, there is no concluded contract to enforce specifically. A question like “Would you consider less?” could leave the original offer open but would not itself accept it.
 
 **Original answer · 23 December 2026**
 
@@ -602,27 +617,27 @@ For the actual November 2023 question, concentrate on **Counter Offer, Section 7
 *Distinguish cross-offers, counter-offers and enquiries.*
 
 ```text
-        B replies about a lower price
-                      |
-       Does B insist on the new price?
-          /                       \
-         YES                      NO
-          |                       |
-    Counter-offer         A mere enquiry can
-                         leave the offer open
+         Y mentions a lower price
+                    |
+   Did Y insist on changing the price?
+         /                     \
+        YES                    NO
+         |                     |
+   Counter-offer         An enquiry may
+     Not assent         leave offer open
 ```
 
 *The ₹15 lakh car problem: can Y obtain specific performance?*
 
 ```text
-    Y returns to ₹15 lakh after rejection
-                      |
-       Did X accept Y’s fresh proposal?
-          /                       \
-         YES                      NO
-          |                       |
-Contract if otherwise    No contract on these
-        valid                   facts
+      Y renews the ₹15 lakh proposal
+                    |
+    Did X accept this fresh proposal?
+         /                     \
+        YES                    NO
+         |                     |
+  Check remaining       No contract here
+    requirements       No specific relief
 ```
 
 [Back to questions](#previous-year-questions)
@@ -636,6 +651,10 @@ Contract if otherwise    No contract on these
 **Sony Notes: p. 12**
 
 - **Winter 2024 NEP · 11538 · Q1(c) · 5 marks inferred** — Write a short note on: Essentials of Valid Acceptance
+
+#### Exam guide · 2.6
+
+**Test terms before method.** “I accept if delivery is free” changes the bargain. “I accept” by email instead of the prescribed post raises a different issue: Section 7(2) allows the proposer to insist on the prescribed mode within a reasonable time. Failure to insist amounts to accepting that mode of acceptance. Also check knowledge, authority, timing and communication.
 
 **Original answer · 23 December 2026**
 
@@ -799,14 +818,14 @@ For a 5-mark answer, write the introduction, definition, six to eight briefly ex
 *State the essentials of valid acceptance.*
 
 ```text
-        B replies to a definite offer
-                      |
-         Does B add a new condition?
-          /                       \
-         YES                      NO
-          |                       |
-    Counter-offer        Check communication
-                              and timing
+    B replies to the motorcycle offer
+                    |
+       Does B insist on a new term?
+         /                     \
+        YES                    NO
+         |                     |
+   Terms changed          Test assent,
+   Not acceptance       mode and timing
 ```
 
 [Back to questions](#previous-year-questions)
@@ -820,6 +839,20 @@ For a 5-mark answer, write the introduction, definition, six to eight briefly ex
 **Sony Notes: p. 14**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 2.7
+
+**Put the dates beside the parties.** Use authorised, properly posted acceptance. A’s offer is known to B on 3 January. B posts acceptance beyond B’s control on 5 January: complete against A. A learns of it on 7 January: complete against B. For an ordinary live telephone call use receipt, not the postal exception.
+
+```text
+    3 Jan    B learns of A’s offer
+                 |
+    5 Jan    B posts acceptance
+             Complete against A
+                 |
+    7 Jan    A learns of acceptance
+             Complete against B
+```
 
 **Original answer · 23 December 2026**
 
@@ -959,14 +992,14 @@ COMMUNICATION OF ACCEPTANCE
 *When is communication of an offer and acceptance complete?*
 
 ```text
-       B posts an authorised acceptance
-                      |
-           Has A learned of it yet?
-          /                       \
-         YES                      NO
-          |                       |
-Complete against both    Complete against A,
-                          not yet against B
+    B properly posts authorised assent
+                    |
+     Has A learned of the acceptance?
+         /                     \
+        YES                    NO
+         |                     |
+  Complete against      Complete against
+    both parties          A, not B yet
 ```
 
 [Back to questions](#previous-year-questions)
@@ -980,6 +1013,10 @@ Complete against both    Complete against A,
 **Sony Notes: p. 16**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+#### Exam guide · 2.8
+
+**The deadline includes the precise moment.** Section 5’s postal illustration includes the boundary itself. A’s withdrawal of the offer must reach B no later than the moment B posts acceptance. B’s withdrawal of acceptance must reach A no later than the moment the acceptance reaches A. Posting a withdrawal alone is not notice to the recipient.
 
 **Original answer · 23 December 2026**
 
@@ -1135,16 +1172,17 @@ In both situations, the withdrawal must reach the other party in time.
 
 **Revision diagram · separate from the original answer**
 
-*How and when may a proposal or acceptance be revoked?*
+*Withdrawal of an acceptance sent by authorised post*
 
 ```text
-       B withdraws a posted acceptance
-                      |
-    Does notice reach A by delivery time?
-          /                       \
-         YES                      NO
-          |                       |
- Acceptance withdrawn    Withdrawal too late
+    B posts acceptance, then withdraws
+                    |
+ Does A hear by the time assent arrives?
+         /                     \
+        YES                    NO
+         |                     |
+    B withdraws          Withdrawal is
+      in time               too late
 ```
 
 [Back to questions](#previous-year-questions)
@@ -1175,13 +1213,14 @@ A tells B, “I will sell you this desk for ₹2,000 if you accept today.” B c
 **Flowchart · Apply the rule**
 
 ```text
-        A speaks about selling a desk
-                      |
-    Would a simple yes settle the bargain?
-          /                       \
-         YES                      NO
-          |                       |
-    Definite offer       Further terms needed
+        A quotes a price for a car
+                    |
+   Would a simple yes settle the terms?
+         /                     \
+        YES                    NO
+         |                     |
+  May be an offer       Negotiations may
+  Read the context       still be open
 ```
 
 #### 4. Legal rules
@@ -1210,3 +1249,46 @@ Look for a present commitment, not merely a statement about future plans.
 - [Bhagwandas](https://indiankanoon.org/doc/1386912/)
 - [J.K. Enterprises](https://indiankanoon.org/doc/1739865/)
 - [Specific Relief (Amendment) Act, 2018](https://indiankanoon.org/doc/63322196/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 2 · Rapid revision
+
+**Sony Notes: pp. 9–16 · [Printable sheet · page 2](../revision/Contract-I-Rapid-Revision.pdf#page=2)**
+
+### Was the reply an acceptance?
+
+For a problem, write the offer, the exact reply, the legal test and the result in date order. End by deciding whether the court has a contract to enforce.
+
+### Related provisions and their effects
+
+- **2(a)–(b), 7:** A proposal invites assent. Acceptance must match the terms. If only the mode differs, the proposer must object within a reasonable time or the mode is accepted.
+- **8–9:** Conduct can show assent. Identify the proposal, the conduct and knowledge of the terms. Silence by itself ordinarily proves neither offer nor acceptance.
+- **3–5:** With authorised post, separate dispatch beyond the acceptor’s control from knowledge of acceptance by the proposer. In a live call, assent must be heard.
+- **6:** Check notice, expiry of time, failure of a condition precedent, or the proposer’s death or insanity known before acceptance.
+
+### Change one fact
+
+X offers the car for ₹15 lakh. “Would you consider ₹10 lakh?” may be an enquiry. “I will pay only ₹10 lakh” substitutes a term. X refuses. Y cannot force the original price back on X. Neither reply is an acceptance.
+
+```text
+         Car offered for ₹15 lakh
+                    |
+        Does Y insist on ₹10 lakh?
+         /                     \
+        YES                    NO
+         |                     |
+   Counter-offer        If only asking,
+   Old offer ends       offer may remain
+```
+
+### Cases to remember
+
+- **Boots:** The display invited customers to offer to buy. The shop accepted at the checkout.
+- **Hyde v. Wrench:** A counter-offer displaced the original offer. A later change of mind could not revive it.
+
+**Memory aid:** Ask or insist? Then ask whether anyone actually said yes to the same terms.
+
+[Back to questions](#previous-year-questions)

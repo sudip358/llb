@@ -4,12 +4,14 @@
 
 ## Previous-year questions
 
-Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+[Rapid revision](#rapid-revision) · [Print page 11](../revision/Contract-I-Rapid-Revision.pdf#page=11)
+
+Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
 | Winter 2025 NEP · 11556 | Q4 | 10 marks | What are Quasi Contracts? Elucidate. | [11.1](#lesson-11-1) |
-| Winter 2025 NCBS · 6366 · supplementary | Q1(c) | 5 marks inferred | Quasi Contract | [11.1](#lesson-11-1) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(c) | 5 marks inferred | Quasi Contract | [11.2](#lesson-11-2), [11.1](#lesson-11-1) |
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
@@ -27,6 +29,18 @@ Select an answer number to open the original preparation. Entries that use the s
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(c) · 5 marks inferred** — Write a short note on: Quasi Contract
 
 > **Reading guide:** The NCBS short-note topic is part of this longer answer. Restitution has its own answer in 10.6.
+
+#### Exam guide · 11.1
+
+**Five situations, five answers.** Use the statutory heading “relations resembling those created by contract”. There need not be an actual agreement. Identify who received a benefit, why the law acts and precisely what the remedy is. For the short note use [11.2](#lesson-11-2); for the essay give all five illustrations and *B.K. Mondal*.
+
+| Provision | One example | Legal effect |
+|---|---|---|
+| 68 | A minor needs emergency treatment suited to their circumstances. | Reimburse from property, not personal liability. |
+| 69 | To protect the tenancy, a tenant pays overdue revenue legally owed by the owner. | The interested payer may recover from the person legally liable. |
+| 70 | A trader delivers goods by mistake; the recipient knowingly uses them, knowing they were not a gift. | Compensate or restore if all conditions are met. |
+| 71 | A takes custody of a lost wallet. | Take reasonable care as a bailee; finding is not ownership. |
+| 72 | A pays the same invoice twice by mistake. | Return the excess payment. |
 
 **Original answer · 22 December 2026**
 
@@ -301,18 +315,110 @@ Section 72 — Mistake or coercion.
 *UPI transfer*
 
 ```text
-               UPI transfer
+        UPI transfer to a stranger
                     |
-        Was the payment a mistake?
+     Was this money sent by mistake?
          /                     \
         YES                    NO
          |                     |
-  Return the money        Mistake rule
-  under Section 72       does not apply
+    Repay under         No mistake claim
+     Section 72           on this fact
 ```
 
 [Back to questions](#previous-year-questions)
 
 ---
 
+<a name="lesson-11-2"></a>
+
+### 11.2 · Quasi-contract: short note
+
+**Sony Notes: p. 88**
+
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(c) · 5 marks inferred** — Write a short note on: Quasi Contract
+
+**Additional exam answer · separate from the original chat**
+
+#### 1. Introduction
+
+Some obligations arise by law even though the parties never bargained with each other.
+
+#### 2. Definition
+
+Sections 68–72 describe relations resembling those created by contract. A statutory duty to restore or compensate is not proof that a contract was made.
+
+#### 3. Illustration
+
+A means to transfer ₹10,000 to B but accidentally sends the money to C. Section 72 requires C to repay it. C never promised to do so.
+
+```text
+         C receives money from A
+                    |
+      Was it transferred by mistake?
+         /                     \
+        YES                    NO
+         |                     |
+     Return it           Check another
+  under Section 72     basis for a claim
+```
+
+#### 4. Essentials and legal effect
+
+Section 68 concerns necessaries for an incapable person; 69 an interested payment of another’s legal dues; 70 a lawful non-gratuitous benefit enjoyed; 71 a finder’s responsibilities; and 72 mistaken or coerced transfers. Each has its own conditions.
+
+#### 5. Case law
+
+**State of West Bengal v. B.K. Mondal & Sons.** Government enjoyed construction work despite a defective contract. Section 70 allowed compensation for the benefit without enforcing the contract.
+
+#### 6. Conclusion
+
+State the source of the duty and the remedy. A mistaken transfer calls for repayment; accepted non-gratuitous work may call for compensation.
+
+[Back to questions](#previous-year-questions)
+
+---
+
 [Indian Contract Act, Sections 68–72](https://indiankanoon.org/doc/171398/) · [State of West Bengal v. B.K. Mondal](https://indiankanoon.org/doc/197048/)
+
+---
+
+<a name="rapid-revision"></a>
+
+## Chapter 11 · Rapid revision
+
+**Sony Notes: p. 88 · [Printable sheet · page 11](../revision/Contract-I-Rapid-Revision.pdf#page=11)**
+
+### Why must someone pay without a promise?
+
+Explain the legal duty first. For each provision name the person who received the benefit, the condition triggering liability and what must be returned or paid.
+
+### Related provisions and their effects
+
+- **68–69:** Necessaries: reimbursement from the incapable person’s property. Interested payment: a person protects an interest by paying what another was legally bound to pay.
+- **70:** A lawful act or delivery, no intention to act for free, and actual enjoyment of the benefit are all required. Compensation or restoration follows.
+- **71:** Taking custody of another’s lost goods brings the responsibilities of a bailee. Finding an item is not a transfer of ownership.
+- **72:** Money paid or goods delivered by mistake or under coercion must be repaid or returned. No prior agreement is needed.
+
+### Change one fact
+
+A builder lawfully does work not intended to be free. The recipient accepts and uses it. Section 70 may require compensation. Change the fact: the work was an express gift. Enjoyment alone does not make the recipient pay.
+
+```text
+      Lawful work accepted and used
+                    |
+    Was the work intended to be free?
+         /                     \
+        YES                    NO
+         |                     |
+  Gift: no payment       Compensate or
+  under Section 70      restore benefit
+```
+
+### Cases to remember
+
+- **B.K. Mondal & Sons:** The government enjoyed construction work despite the failure of contractual formalities. The duty arose under Section 70, not by enforcing the defective agreement.
+- **Apply the case:** If the recipient did not enjoy the benefit, or the work was genuinely a gift, an essential Section 70 condition is missing.
+
+**Memory aid:** Needs, dues, work, finding, mistake: Sections 68 through 72 in order. Do not call every refund damages.
+
+[Back to questions](#previous-year-questions)
