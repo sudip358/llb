@@ -1,0 +1,13 @@
+# Never stage personal records, credentials, draft folders or archived conversations.
+.env*
+*.key
+*.pem
+private/
+prep/
+originals/
+llb.md
+llb-3yr.md
+*admission-card*
+*hall-ticket*
+*identity-card*
+.DS_Store
