@@ -8,19 +8,26 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 **Start with a question:** [Chapter-wise question index](semester-01/law-of-contract-i/revision/Question-Index.md) · [Printable index](semester-01/law-of-contract-i/revision/Question-Index.pdf) · [Answer-sheet examples](semester-01/law-of-contract-i/revision/Answer-Sheet-Examples.pdf)
 
-**9 chapters · 58 answers · 58 flowcharts.** The question index covers all 12 chapters. The model-answer files currently cover Chapters 1–9.
+**12 chapters · 72 question entries from five papers.** The chapter files preserve the original study answers, with their headings, examples, provisions, cases and memory aids. Select a question in a chapter’s opening table. Where several papers tested the same point, the table links them to the same lesson. A short note covered inside a longer lesson is not a newly written five-mark answer.
 
-| Chapter | Open the notes | Answers |
+**Where the answers came from:** December 21–23, 2026, before the chapter files were made. The earlier December 20 lessons on consideration and minors are included and dated. Separate follow-up corrections and additions are labelled, including Section 63 in Chapter 9.2. Revision diagrams, exam labels and navigation sit outside the original wording. Only study content is included, not conversation logs.
+
+**Reading the papers:** The later May 2024 reprint has one ambiguous Q1(e), not two questions. The two Winter 2025 schemes are distinct papers in one sitting. A paired question shares its total. Repeated references across chapters are counted once. The 2019 syllabus is a topic reference, not a source of model answers.
+
+| Chapter | Open the notes | PYQ entries |
 |---|---|---:|
-| 1 | [The Essentials of a Valid Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-01-Valid-Contracts.md) | 4 |
-| 2 | [Offer and Acceptance](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-02-Offer-and-Acceptance.md) | 8 |
-| 3 | [Consideration and Privity of Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-03-Consideration.md) | 7 |
+| 1 | [The Essentials of a Valid Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-01-Valid-Contracts.md) | 5 |
+| 2 | [Offer and Acceptance](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-02-Offer-and-Acceptance.md) | 6 |
+| 3 | [Consideration and Privity of Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-03-Consideration.md) | 8 |
 | 4 | [Capacity of Parties](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-04-Capacity.md) | 5 |
-| 5 | [Free Consent](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-05-Free-Consent.md) | 8 |
-| 6 | [Void Agreements and Wagering](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-06-Void-Agreements.md) | 6 |
-| 7 | [Contingent Contracts](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-07-Contingent-Contracts.md) | 4 |
-| 8 | [Performance of Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-08-Performance.md) | 8 |
+| 5 | [Free Consent](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-05-Free-Consent.md) | 5 |
+| 6 | [Void Agreements and Wagering](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-06-Void-Agreements.md) | 8 |
+| 7 | [Contingent Contracts](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-07-Contingent-Contracts.md) | 2 |
+| 8 | [Performance of Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-08-Performance.md) | 4 |
 | 9 | [Discharge of Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-09-Discharge.md) | 8 |
+| 10 | [Remedies for Breach of Contract](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-10-Remedies.md) | 14 |
+| 11 | [Quasi-Contracts](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-11-Quasi-Contracts.md) | 2 |
+| 12 | [Electronic Contracts](semester-01/law-of-contract-i/chapters/Contract-I-Chapter-12-Electronic-Contracts.md) | 5 |
 
 ## Semester I · Previous-year papers
 

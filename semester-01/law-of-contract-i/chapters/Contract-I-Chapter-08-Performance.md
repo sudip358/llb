@@ -1,53 +1,249 @@
-# Law of Contract I · Questions and model answers
+# Chapter 8 — Performance of Contract
 
-**RTMNU · Three-year LL.B. · Semester I · Winter 2026 revision**
+**RTMNU · LL.B. Semester I · Law of Contract I · Sony Notes: pp. 53–66**
 
-## Chapter 8 — Performance of Contract
+## Previous-year questions
 
-**Sony Notes: pp. 53–66** · Indian Contract Act, 1872
+Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
 
-### Previous-year questions
+| Paper | Question | Marks | Question or short-note topic | Answer |
+|---|---|---|---|---|
+| Winter 2025 NEP · 11556 | Q1(f) | 5 marks inferred | Reciprocal Promises. | [8.7](#lesson-8-7) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(f) | 5 marks inferred | Reciprocal promises. | [8.7](#lesson-8-7) |
+| May 2024 · scheme unconfirmed | Q1(d) | 5 marks inferred | Time is an essence to contract | [8.6](#lesson-8-6) |
+| May 2024 · scheme unconfirmed | Q7 | 10 marks | What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act? | [8.1](#lesson-8-1) |
 
-| Paper | Question | What was asked | Marks | Answer |
-|---|---|---|---:|---|
-| Winter 2025 CBCS (NEP), 11556 | Q1(f) | Write a short note on reciprocal promises. | 5* | 8.7 |
-| Winter 2025 NCBS, 6366 · supplementary | Q1(f) | Write a short note on reciprocal promises. | 5* | 8.7 |
-| May 2024 · scheme unconfirmed | Q1(d) | Time as the essence of a contract. | 5* | 8.6 |
-| May 2024 · scheme unconfirmed | Q7 | What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act? | 10 total | 8.1 |
+**How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-\* **5 marks inferred:** Q1 carries 20 marks for any four notes. The two Winter 2025 papers are different schemes from the same sitting. No direct Chapter 8 question was identified in the indexed Winter 2024 NEP or November 2023 papers. Question wording is summarised where appropriate.
-
-**Revision order:** Start with **8.1** for the long answer. Then revise **8.6** and **8.7** for the short notes. The other answers cover the remaining Sony headings; their marks are suggested, not printed. Legal rules are paraphrased unless quoted.
-
-**Using the diagrams:** Each chart follows the illustration. In the exam, draw the branch that answers the question and add the section and legal result in words. The charts are revision aids, not extra paragraphs to memorise.
+**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
 
 ---
 
-### 8.1 · What is performance of a contract? Who can perform it?
+<a name="lesson-8-1"></a>
 
-**Sony Notes: p. 53 (meaning) and p. 55 (who performs) · May 2024, Q7 · 10 marks for both parts together · Scheme unconfirmed**\
-**Law:** Sections 37, 38 and 40–44
+### 8.1 · Performance and who can perform
 
-#### 1. Introduction
+**Sony Notes: pp. 53, 55**
 
-When a person makes a binding promise, the other party is entitled to its performance. Whether someone else may do the work depends on **what was promised and why that particular person was chosen**.
+- **May 2024 · scheme unconfirmed · Q7 · 10 marks** — What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act?
 
-#### 2. Definition — Section 37
+**Original answer · 21 December 2026**
 
-Performance means fulfilling a promise according to the terms of the contract. Section 37 requires each party to perform or offer to perform its promises unless the Contract Act or another applicable law excuses performance.
+<!-- original:8.1:1 -->
 
-#### 3. Illustration
+## Q. What is meant by performance of contract? Who can perform the contract under the Indian Contract Act?
 
-A engages B, a particular artist, to paint a portrait. B cannot insist that A accept a painting by B’s assistant. But if B owes A ₹5,000, B may arrange for the assistant to pay A. In the first contract A chose the artist; in the second A wants the money.
+### 1. Introduction
 
-#### 4. Forms of performance
+A contract creates legal obligations between the parties. When the parties fulfil their respective promises according to the terms and conditions of the contract, it is called performance of contract.
 
-- **Actual performance:** The promisor fulfils the obligation. A seller delivers the goods as agreed.
-- **Attempted performance or tender:** The promisor makes a proper offer to perform, but the promisee refuses it. A valid tender protects the promisor against responsibility for the resulting non-performance under Section 38.
+Performance is the normal method of discharging a contract.
 
-#### 5. Who may perform the promise?
+### 2. Definition — Section 37
 
-**Flowchart · Section 40**
+According to Section 37 of the Indian Contract Act, 1872:
+
+> The parties to a contract must either perform, or offer to perform, their respective promises, unless such performance is dispensed with or excused under the provisions of this Act, or of any other law.
+
+### Simple Example
+
+You agree to sell your RR310 motorcycle to Rahul for ₹1,50,000.
+
+- You deliver the motorcycle to Rahul.
+- Rahul pays you ₹1,50,000.
+
+Both parties have fulfilled their obligations.
+
+This is called **performance of contract**.
+
+### Important Terminology
+
+- **Promisor:** A person who makes a promise.
+- **Promisee:** A person to whom the promise is made.
+
+In the above example, both parties are promisors and promisees regarding their respective obligations.
+
+---
+
+## 3. Types of Performance
+
+There are two types of performance.
+
+### A. Actual Performance
+
+When the parties actually fulfil their contractual obligations according to the terms of the contract, it is known as actual performance.
+
+**Example:** A agrees to deliver 100 bags of rice to B for ₹50,000. A delivers the rice and B pays the agreed amount.
+
+Both parties have completed their obligations.
+
+### B. Attempted Performance or Tender — Section 38
+
+When the promisor offers to perform his obligation, but the promisee refuses to accept it, it is called attempted performance or tender.
+
+**Example:** A agrees to deliver 100 bags of rice to B on 10 January. A brings the rice to the agreed place and time, but B refuses to accept it.
+
+If the offer is valid, A is not responsible for the resulting non-performance and does not lose his rights under the contract.
+
+### Essentials of a Valid Tender
+
+1. It must be unconditional.
+2. It must be made at the proper time and place.
+3. It must cover the entire contractual obligation due.
+4. The promisor must be ready and capable of performing the promise.
+5. The promisee must receive a reasonable opportunity to inspect the goods, where applicable.
+
+---
+
+## 4. Who Can Perform the Contract?
+
+⭐ **This is the most important part of the May 2024 question.**
+
+### A. Promisor Himself — Section 40
+
+When a contract involves personal skill, talent, qualification or expertise, the promisor must personally perform the contract.
+
+He cannot transfer his obligation to another person without the other party's agreement.
+
+**Example:**
+
+A famous singer agrees to perform at a wedding for ₹5 lakh.
+
+The singer cannot send another singer in his place without the consent of the organiser.
+
+Similarly:
+
+- An artist commissioned to paint a portrait.
+- A musician engaged for a concert.
+- A particular surgeon engaged for an operation.
+
+These contracts involve personal skill.
+
+### B. Agent or Competent Person — Section 40
+
+When the contract does not involve personal skill or qualifications, the promisor or his representative may appoint another competent person to perform the obligation.
+
+**Example:**
+
+A agrees to deliver 100 bags of cement to B.
+
+A can send his employee or delivery agent to deliver the cement.
+
+Personal performance by A is not necessary.
+
+### C. Legal Representatives — Section 37
+
+When the promisor dies before performing the contract, his legal representatives are generally bound to perform it unless a contrary intention appears or the contract involves personal skill.
+
+Their liability is generally limited to the property inherited from the deceased.
+
+**Example:**
+
+A borrows ₹1 lakh from B and dies before repayment.
+
+A's legal representatives may be required to repay the debt from the estate inherited from A.
+
+However, they are not ordinarily personally liable beyond the inherited estate.
+
+**Exception:** If A was a famous painter who agreed to paint B's portrait and subsequently died, his legal representatives cannot be compelled to paint it.
+
+### D. Third Person — Section 41
+
+When the promisee accepts performance of a promise from a third person, he cannot afterwards enforce the same promise against the original promisor.
+
+**Example:**
+
+A owes B ₹50,000.
+
+C, who is A's friend, pays ₹50,000 to B on behalf of A.
+
+B accepts the payment in satisfaction of A's debt.
+
+B cannot subsequently demand the same ₹50,000 from A.
+
+### E. Joint Promisors — Sections 42 and 43
+
+When two or more persons jointly make a promise, they are known as joint promisors.
+
+Unless there is an agreement to the contrary, the promisee may compel any one or more of them to perform the entire promise.
+
+The person who performs the obligation can ordinarily claim contribution from the other joint promisors.
+
+**Example:**
+
+A, B and C jointly borrow ₹3 lakh from D.
+
+D can recover the entire ₹3 lakh from A alone.
+
+After paying the amount, A can ordinarily recover the respective contributions from B and C.
+
+---
+
+## 5. Landmark Case Law
+
+### Kapur Chand Godha v. Mir Nawab Himayatalikhan Azamjah (AIR 1963 SC 250)
+
+**Facts:**
+
+- The creditors had an outstanding monetary claim against the debtor.
+- A third party made a payment towards settlement of the claim.
+- The creditors accepted the payment in full satisfaction.
+- Subsequently, they attempted to recover the remaining amount from the original debtor.
+
+**Judgment:**
+
+The Supreme Court held that when a promisee accepts performance from a third person in full satisfaction of the obligation, he cannot subsequently enforce the same promise against the original promisor.
+
+**Legal principle:** Acceptance of third-party performance discharges the original promisor to the extent of the accepted satisfaction.
+
+**Relevant sections:** Sections 41 and 63.
+
+---
+
+## 6. Conclusion
+
+Performance of contract means the fulfilment of contractual obligations by the parties. Depending upon the nature of the contract, performance may be made by the promisor himself, an agent, legal representatives, a third person or joint promisors.
+
+Contracts involving personal skill must ordinarily be performed by the promisor himself.
+
+---
+
+## Quick Revision
+
+```text
+Section 37 — Obligation to perform
+Section 38 — Attempted performance / Tender
+Section 40 — Promisor or competent agent
+Section 41 — Third-person performance
+Section 42 — Devolution of joint liabilities
+Section 43 — Liability of joint promisors
+```
+
+### Memory Trick — PAL TJ
+
+Who can perform a contract?
+
+- **P** — Promisor himself
+- **A** — Agent
+- **L** — Legal representatives
+- **T** — Third person
+- **J** — Joint promisors
+
+## How to Write for 10 Marks
+
+Suggested answer structure, not an official marking scheme:
+
+- Introduction and Section 37 — **2 marks**
+- Types of performance — **2 marks**
+- Five persons who can perform — **4 marks**
+- Case law — **1 mark**
+- Conclusion — **1 mark**
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*What is performance of a contract? Who can perform it?*
 
 ```text
            Portrait commission
@@ -60,44 +256,631 @@ A engages B, a particular artist, to paint a portrait. B cannot insist that A ac
     the portrait        may do the work
 ```
 
-1. **Promisor personally — Section 40.** Where the parties intend personal performance, the promisor must perform. A singer engaged for a concert cannot send another singer without consent.
-2. **Competent person or agent — Section 40.** If personal performance is unnecessary, the promisor or the promisor’s representative may employ a competent person. For example, a shop may use a carrier to deliver goods. The shop remains responsible for fulfilling its promise.
-3. **Legal representatives — Section 37.** Unless a contrary intention appears, promises bind a deceased promisor’s representatives. Ordinary liabilities are met out of the estate. The heirs of the chosen artist, however, need not paint the portrait.
-4. **Third person — Section 41.** If the promisee accepts performance from a third person in satisfaction of the promise, the same performance cannot be demanded again from the promisor. A stranger’s mere offer is not enough.
-5. **Joint promisors — Sections 42–44.** Unless expressly agreed otherwise, the promisee may require one or more joint promisors to perform the entire promise. A promisor who bears more than the proper share may seek contribution. Releasing one does not automatically release the others.
-
-#### 6. Statutory illustrations — Sections 37 and 40
-
-If a seller dies before the agreed delivery date, the seller’s representatives must ordinarily deliver the goods and may receive the price. If an artist dies before completing a personally commissioned portrait, the customer cannot compel the artist’s heirs to finish it. The first duty survives because another person can supply what was promised.
-
-#### 7. Conclusion
-
-When the parties require a particular person’s skill, that person must perform. Otherwise, the law permits performance through others, subject to the contract. Authorising someone to perform does not, by itself, transfer the promisor’s liability.
-
-> **Exam cue:** “Who can perform?” asks **who owes or fulfils the duty**. “Who can demand performance?” asks **who holds the right**. See 8.3.
+[Back to questions](#previous-year-questions)
 
 ---
 
+<a name="lesson-8-6"></a>
+
+### 8.6 · Time as the essence of the contract
+
+**Sony Notes: p. 58**
+
+- **May 2024 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Time is an essence to contract
+
+> **Reading guide:** Use the first answer, which was the corrected version with separate Introduction and Definition. The earlier version is kept for comparison.
+
+**Original answer · 22 December 2026**
+
+<!-- original:8.6:1 -->
+
+## Q. Write a short note on Time as the Essence of Contract. (5 Marks)
+
+### 1. Introduction
+
+Time plays an important role in the performance of a contract. When parties enter into a contract, they may specify a particular time within which their contractual obligations must be performed.
+
+In certain contracts, the very purpose of the agreement depends upon timely performance. Failure to perform the contract within the stipulated time may defeat the object of the contract.
+
+Section 55 of the Indian Contract Act, 1872, deals with the consequences of failure to perform a contract within the specified time.
+
+### 2. Definition
+
+**Time is said to be the essence of a contract when the parties intend that performance within the stipulated time is an essential condition of the contract.**
+
+According to Section 55, when time is essential and the promisor fails to perform his promise within the specified time, the contract or its unperformed part becomes voidable at the option of the promisee.
+
+### 3. Illustration
+
+A agrees to supply a wedding cake to B on 10 January before 6 PM for B's wedding.
+
+However, A delivers the cake on 11 January, after the wedding ceremony is over.
+
+In this case, the purpose of the contract is defeated because of delayed performance.
+
+Therefore, time is the essence of the contract, and B is entitled to avoid the contract.
+
+---
+
+### 4. Legal Provisions Under Section 55
+
+Section 55 provides for three different circumstances.
+
+**A. When Time Is the Essence of Contract**
+
+When the parties intend that performance must be completed within a particular time, failure to perform within that time makes the contract voidable at the option of the promisee.
+
+The aggrieved party may rescind the contract and claim compensation for the loss suffered, where legally entitled.
+
+**Examples:**
+- Supply of flowers for a marriage ceremony.
+- Delivery of goods for a particular festival.
+- Supply of a wedding dress before the wedding.
+
+**Legal effect:** Contract becomes voidable.
+
+**B. When Time Is Not the Essence of Contract**
+
+When the parties do not intend time to be an essential condition, failure to perform within the specified time does not make the contract voidable merely because of the delay.
+
+However, the promisee is entitled to claim compensation for the loss suffered due to delayed performance.
+
+**Example:** A agrees to construct a house for B within six months. The contract permits reasonable extensions of time. A completes the construction after seven months.
+
+If time was not essential, B cannot cancel the contract merely because of the delay but may claim compensation for the loss suffered.
+
+**Legal effect:** Contract remains valid, but compensation may be claimed.
+
+**C. Acceptance of Delayed Performance**
+
+When time is essential and the promisee accepts performance after the stipulated time, he cannot claim compensation for the delay unless he gives notice of his intention to claim compensation at the time of accepting the delayed performance.
+
+**Example:** A agrees to deliver machinery to B on 1 March. The machinery is delivered on 10 March.
+
+B accepts the machinery without giving notice of his intention to claim compensation.
+
+B cannot subsequently claim compensation for the delay under this provision.
+
+**Legal effect:** Notice at the time of acceptance is necessary to preserve the claim for delay.
+
+---
+
+### 5. Conditions for Determining Whether Time Is Essential
+
+The following factors are considered while determining whether time is the essence of a contract:
+
+1. **Intention of the parties:** Whether the parties intended strict compliance with the stipulated time.
+2. **Nature of the contract:** Whether delayed performance would defeat the purpose of the contract.
+3. **Express terms:** Whether the agreement expressly states that time is essential.
+4. **Surrounding circumstances:** Whether the circumstances require performance within a particular period.
+5. **Provision for extension:** Whether the contract allows an extension of time.
+
+Mere fixation of a date for performance does not necessarily make time the essence of a contract.
+
+---
+
+### 6. Landmark Case Law
+
+**Hind Construction Contractors v. State of Maharashtra (1979)**
+
+**Facts:**
+
+- The contractor entered into a construction agreement with the Government of Maharashtra.
+- The work was required to be completed within twelve months.
+- The agreement contained provisions for extension of time and penalties for delay.
+- The contractor failed to complete the work within the stipulated period.
+- The government terminated the contract.
+
+**Judgment:**
+
+The Supreme Court held that time was not originally the essence of the contract because the terms of the agreement, including the provisions for extension and penalties, indicated otherwise.
+
+The government was not justified in terminating the contract in those circumstances without fixing a further reasonable period for completion.
+
+**Legal Principle:**
+
+Whether time is the essence of a contract depends upon the intention of the parties and the terms of the contract as a whole.
+
+---
+
+### 7. Conclusion
+
+Time is an important element in the performance of a contract. Where time is essential, failure to perform within the stipulated period makes the contract voidable at the option of the promisee. Where time is not essential, the aggrieved party may claim compensation for the loss caused by delay.
+
+Thus, Section 55 protects the interests of the contracting parties and determines the legal consequences of delayed performance.
+
+---
+
+## Quick Revision
+
+```text
+Section 55 — Time as Essence of Contract
+
+1. Time essential
+   → Contract voidable.
+
+2. Time not essential
+   → Compensation for loss caused by delay.
+
+3. Delayed performance accepted
+   → Notice required to claim compensation
+     where time was essential.
+
+Case Law:
+Hind Construction Contractors v.
+State of Maharashtra (1979).
+```
+
+## Memory Trick — VCN
+
+- **V — Voidable:** Time is essential.
+- **C — Compensation:** Time is not essential.
+- **N — Notice:** Delayed performance accepted.
+
+## What to Write in the Examination
+
+**For 5 Marks:**
+- Introduction.
+- Definition under Section 55.
+- One illustration.
+- Three legal provisions in brief.
+- Case law in two sentences.
+- Conclusion.
+
+**For 10 Marks:**
+- Write the complete answer above, including the determining factors, detailed illustrations and landmark judgment.
+
+<!-- end original -->
+
+<details>
+<summary>Earlier preparation of the same topic · 22 December 2026</summary>
+
+<!-- original:8.6:2 -->
+
+## Q. Write a short note on Time as the Essence of Contract. (5 Marks)
+
+### 1. Meaning
+
+Time is said to be the essence of a contract when the parties intend that performance must be completed within a specified period and that failure to perform within that period gives the other party the right to cancel the contract or its unperformed part.
+
+This principle is governed by **Section 55 of the Indian Contract Act, 1872**.
+
+### Simple Example
+
+Suppose your wedding is on 20 December.
+
+You enter into a contract with a decorator to decorate the wedding hall before 6 PM on 20 December.
+
+However, the decorator arrives on 21 December.
+
+The decoration is now useless because the wedding is already over.
+
+Here, **time is the essence of the contract** because performance after the stipulated time defeats the purpose of the agreement.
+
+---
+
+## 2. Legal Provisions Under Section 55
+
+Section 55 provides for three different situations.
+
+### A. When Time Is the Essence of Contract
+
+When the parties intend that performance must take place within a specified time, failure to perform within that time makes the contract, or its unperformed part, **voidable at the option of the promisee**.
+
+The promisee may cancel the contract and claim compensation where legally entitled.
+
+**Examples:**
+- Delivery of a wedding cake before the wedding.
+- Supply of flowers for a particular ceremony.
+- Delivery of goods required for a specific festival.
+
+**Remember:** The contract becomes voidable, not automatically void.
+
+### B. When Time Is Not the Essence of Contract
+
+When the parties do not intend time to be an essential condition, failure to perform within the specified time does not make the contract voidable merely because of the delay.
+
+However, the promisee can claim compensation for any loss caused by the delay.
+
+**Example:**
+
+A agrees to construct a house for B within six months. The contract permits reasonable extensions and provides compensation for delays.
+
+A completes construction after seven months.
+
+If time was not essential, B cannot cancel the contract merely because of the delay but can claim compensation for the resulting loss.
+
+### C. Acceptance of Delayed Performance
+
+When time is essential but the promisee accepts delayed performance, the promisee cannot ordinarily claim compensation for the delay unless notice of the intention to claim compensation is given **at the time of accepting the delayed performance**.
+
+**Example:**
+
+A agrees to deliver furniture to B on 1 January.
+
+A delivers it on 10 January. B accepts it without giving notice of his intention to claim compensation.
+
+Where Section 55's third paragraph applies, B cannot subsequently claim compensation for the delay.
+
+---
+
+## 3. How to Determine Whether Time Is Essential
+
+The court considers the following factors:
+
+1. **Intention of the parties** — Whether timely performance was intended to be compulsory.
+2. **Terms of the contract** — Whether the agreement expressly makes time essential.
+3. **Nature of the transaction** — Whether delayed performance defeats the purpose of the contract.
+4. **Surrounding circumstances** — Whether the circumstances indicate urgency.
+5. **Extension clauses** — Whether the contract permits extensions or provides remedies for delay.
+
+Merely mentioning a date in a contract does not automatically make time essential.
+
+---
+
+## 4. Landmark Case Law
+
+### Hind Construction Contractors v. State of Maharashtra (1979)
+
+**Facts:**
+
+- A construction contractor entered into an agreement with the Government of Maharashtra.
+- The work was required to be completed within twelve months.
+- The contract also contained provisions for extension of time and penalties for delay.
+- The contractor failed to complete the work within the stipulated period.
+- The government terminated the contract.
+
+**Judgment:**
+
+The Supreme Court held that, considering the contract as a whole, time was not originally the essence of the contract. The government could not validly terminate it in the circumstances without fixing a further reasonable period for completion.
+
+**Legal principle:** The intention of the parties must be determined by examining the entire contract, not merely the specified completion date.
+
+---
+
+## 5. Conclusion
+
+Time is an essential element of a contract when the parties intend timely performance to be a fundamental condition. Under Section 55, the consequences of delay depend upon the intention of the parties and the nature of the contract.
+
+---
+
+## Quick Revision
+
+```text
+Section 55 — Time as Essence of Contract
+
+Time essential:
+→ Contract becomes voidable.
+
+Time not essential:
+→ Compensation for loss caused by delay.
+
+Late performance accepted:
+→ Give notice at acceptance to preserve
+   compensation claim under Section 55.
+
+Case:
+Hind Construction Contractors v.
+State of Maharashtra (1979)
+```
+
+## What to Write for 5 Marks
+
+- Meaning and Section 55.
+- Three situations under Section 55.
+- One example.
+- Hind Construction case.
+- Conclusion.
+
+<!-- end original -->
+
+</details>
+
+**Revision diagram · separate from the original answer**
+
+*When is time of the essence of a contract? What is the effect of delay?*
+
+```text
+             Missed deadline
+                    |
+           Was time essential?
+         /                     \
+        YES                    NO
+         |                     |
+    Promisee may       Delay alone cannot
+cancel what remains     end the contract
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-8-7"></a>
+
+### 8.7 · Reciprocal promises
+
+**Sony Notes: pp. 60, 62**
+
+- **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
+
+**Original answer · 22 December 2026**
+
+<!-- original:8.7:1 -->
+
+## 1. Meaning and Definition
+
+Reciprocal promises are promises made by two parties to each other, where each promise forms the consideration for the other.
+
+According to **Section 2(f)** of the Indian Contract Act, 1872:
+
+> Promises which form the consideration or part of the consideration for each other, are called reciprocal promises.
+
+**Simple meaning:** I promise to do something for you in return for your promise to do something for me.
+
+### Example
+
+You agree to sell your RR310 motorcycle to Rahul for ₹1,50,000.
+
+- You promise to deliver the motorcycle.
+- Rahul promises to pay ₹1,50,000.
+
+Your promise is consideration for Rahul's promise, and Rahul's promise is consideration for yours.
+
+These are called **reciprocal promises**.
+
+---
+
+## 2. Types of Reciprocal Promises
+
+There are three types.
+
+### A. Mutual and Independent Promises
+
+When both parties are required to perform their respective promises independently of each other's performance.
+
+**Example:** A agrees to deliver furniture to B on 10 January. B agrees to pay A on 15 January, irrespective of whether delivery has occurred, as expressly agreed.
+
+Both obligations are independent. Each party retains a remedy for the other's breach.
+
+### B. Mutual and Dependent Promises
+
+When the performance of one party depends upon the prior performance of the other party.
+
+**Example:** A agrees to construct a house for B. B agrees to pay ₹20 lakh after completion of construction.
+
+A must first construct the house before demanding payment.
+
+### C. Mutual and Concurrent Promises
+
+When both parties are required to perform their promises simultaneously.
+
+**Example:** You order a mobile phone from Amazon using cash on delivery.
+
+- The delivery person delivers the mobile.
+- You make the payment simultaneously.
+
+Neither party is required to perform unless the other is ready and willing to perform.
+
+---
+
+## 3. Rules Regarding Performance of Reciprocal Promises
+
+### Section 51 — Readiness and Willingness
+
+When reciprocal promises are to be performed simultaneously, neither party is bound to perform unless the other party is ready and willing to perform.
+
+**Example:** A agrees to sell a laptop to B for ₹50,000 against immediate payment.
+
+A need not deliver the laptop unless B is ready to pay.
+
+Similarly, B need not pay unless A is ready to deliver.
+
+### Section 52 — Order of Performance
+
+When the contract expressly specifies the order of performance, the parties must follow that order.
+
+If no order is specified, the nature of the transaction determines the order.
+
+**Example:** A agrees to construct a house for B for a fixed price payable on completion.
+
+A must first complete construction before claiming payment.
+
+### Section 53 — Prevention of Performance
+
+When one party prevents the other party from performing their promise, the contract becomes voidable at the option of the party who was prevented.
+
+The affected party is also entitled to compensation for the resulting loss.
+
+**Example:** A hires B to paint his house for ₹20,000.
+
+B arrives with workers and materials, but A refuses to allow them inside.
+
+B can cancel the contract and claim compensation for the loss suffered.
+
+### Section 54 — Default in Performance
+
+When one party is required to perform first but fails to do so, that party cannot demand performance from the other party and must compensate the other party for any resulting loss.
+
+**Example:** A agrees to manufacture furniture for B. B promises to supply the necessary wood.
+
+B fails to supply the wood.
+
+B cannot demand completion of the furniture and must compensate A for any resulting loss.
+
+---
+
+## 4. Landmark Case Law
+
+### Nathulal v. Phoolchand (AIR 1970 SC 546)
+
+**Facts:**
+- Nathulal agreed to sell agricultural land to Phoolchand.
+- The purchaser paid part of the purchase price.
+- The seller was required to fulfil certain legal obligations, including obtaining the necessary permission.
+- The seller failed to fulfil these obligations but demanded the remaining payment.
+
+**Judgment:**
+
+The Supreme Court held that the purchaser was not required to pay the remaining amount before the seller fulfilled his prior obligations.
+
+**Legal principle:** Where reciprocal promises are dependent upon each other, the party required to perform first must fulfil that obligation before demanding performance from the other party.
+
+**Relevant section:** Section 52.
+
+## 5. Conclusion
+
+Reciprocal promises create mutual obligations between contracting parties. Sections 51 to 54 regulate their performance and protect parties against the failure or interference of the other party.
+
+---
+
+## Quick Revision
+
+```text
+Section 2(f) — Definition
+Section 51   — Readiness and willingness
+Section 52   — Order of performance
+Section 53   — Prevention of performance
+Section 54   — Default in performance
+```
+
+### Remember the Three Types — IDC
+
+- **I — Independent:** Both perform independently.
+- **D — Dependent:** One performs first.
+- **C — Concurrent:** Both perform simultaneously.
+
+### Difference Between Sections 53 and 54
+
+- **Section 53:** I stop you from doing your work.
+- **Section 54:** I fail to do my work, because of which you cannot do yours.
+
+## What to Write for 5 Marks
+
+You don't need to write everything above. Write:
+
+1. Definition under Section 2(f).
+2. One simple example.
+3. Three types of reciprocal promises.
+4. Sections 51–54 in one sentence each.
+5. Nathulal v. Phoolchand case in brief.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Write a short note on reciprocal promises. Explain their kinds and rules.*
+
+```text
+           Reciprocal promises
+                    |
+          Are both due together?
+         /                     \
+        YES                    NO
+         |                     |
+    Both must be       Follow the agreed
+ ready and willing     or necessary order
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-8-2"></a>
+
 ### 8.2 · Distinguish actual performance from attempted performance. What makes a tender valid?
 
-**Sony Notes: p. 53 · No standalone PYQ in the five indexed papers · 5 marks suggested**\
-**Law:** Sections 37–38
+**Sony Notes: p. 53**
 
-#### 1. Introduction
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-A person who is willing and able to perform should not be treated as a defaulter merely because the other party refuses a proper offer of performance.
+**Original answer · 23 December 2026**
 
-#### 2. Definition — Sections 37–38
+<!-- original:8.2:1 -->
 
-**Actual performance** is fulfilment of the promise. **Attempted performance**, also called **tender**, is a proper offer to fulfil it that the promisee refuses to accept.
+## 5. Actual Performance and Attempted Performance
 
-#### 3. Illustration
+📖 **Sony Page 53**  
+⚖️ **Sections 37 and 38**
 
-A agrees to deliver 100 bags of cement at B’s warehouse on Monday. A arrives on time with all 100 bags of the agreed quality and allows inspection. If B takes delivery, A has performed. If B refuses, A has made a valid tender. Offering only 80 bags would not be a tender of the whole promise.
+### 1. Introduction
 
-#### 4. Essentials and effect of a valid tender
+Performance is the most common mode of discharge of a contract. Every party to a valid contract is expected to fulfil the obligations undertaken by him.
 
-**Flowchart · Sections 37–38**
+Performance may be actual or attempted.
+
+### 2. Definition
+
+According to **Section 37**, the parties to a contract must either perform or offer to perform their respective promises, unless performance is excused by law.
+
+- **Actual Performance:** When a party actually fulfils his contractual obligation.
+- **Attempted Performance:** When a party offers to perform his obligation, but the other party refuses to accept it.
+
+Attempted performance is also known as **Tender**.
+
+### 3. Illustration
+
+A agrees to deliver 100 bags of cement to B on 10 January.
+
+**Situation 1 — Actual Performance**
+
+A delivers all 100 bags on the agreed date, and B accepts them.
+
+This is actual performance.
+
+**Situation 2 — Attempted Performance**
+
+A brings all 100 bags to the agreed place and offers delivery on the agreed date, but B refuses to accept them without justification.
+
+This is attempted performance or tender.
+
+### 4. Essentials of a Valid Tender — Section 38
+
+A valid tender must satisfy the following conditions:
+
+- It must be unconditional.
+- It must be made at the proper time.
+- It must be made at the proper place.
+- It must cover the whole contractual obligation.
+- The promisor must be ready and willing to perform.
+- The promisee must have a reasonable opportunity to inspect the goods.
+- It must be made to the proper person.
+
+### 5. Legal Effects of Valid Tender
+
+When a valid tender is refused:
+
+- The promisor is not responsible for non-performance resulting from the refusal.
+- The promisor does not lose his rights under the contract.
+- An offer to one of several joint promisees has the same legal consequences as an offer to all.
+
+However, a refused tender of money does not automatically extinguish the debt.
+
+### 6. Statutory Illustration — Section 38
+
+A agrees to deliver 100 bales of cotton of a particular quality at B's warehouse.
+
+A must bring the cotton to the warehouse on the appointed day and provide B with a reasonable opportunity to verify its quantity and quality.
+
+Only then will the offer amount to a valid tender.
+
+### 7. Conclusion
+
+Actual performance fulfils contractual obligations, whereas a valid attempted performance protects the promisor when the promisee refuses to accept performance.
+
+**Quick Revision:**
+
+```text
+Performance completed = Actual Performance
+Performance offered   = Attempted Performance
+Valid offer refused   = Protection under Section 38
+```
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Distinguish actual performance from attempted performance. What makes a tender valid?*
 
 ```text
        Valid offer of all 100 bags
@@ -110,40 +893,101 @@ A agrees to deliver 100 bags of cement at B’s warehouse on Monday. A arrives o
     performance             refused
 ```
 
-A valid tender must be unconditional, at the proper time and place and for the entire obligation. The promisee must have a reasonable opportunity to check that the promisor is ready and able to perform immediately and, for goods, to inspect what is offered.
-
-#### 5. Legal consequences — Section 38
-
-The promisor retains contractual rights and is not liable for the non-performance caused by refusal. A tender to one joint promisee has the same legal consequences as a tender to all. A refused offer to pay money does not itself extinguish the debt.
-
-#### 6. Conclusion
-
-Actual performance fulfils the promise. A valid but refused tender protects the promisor from the consequences of the refusal, even though performance was not completed.
-
-> **Quick recall:** Whole promise · no conditions · right time and place · readiness · inspection.
+[Back to questions](#previous-year-questions)
 
 ---
 
+<a name="lesson-8-3"></a>
+
 ### 8.3 · Who can demand performance of a contract?
 
-**Sony Notes: p. 55 · No standalone PYQ in the five indexed papers · 5 marks suggested**\
-**Law:** Sections 2(c), 2(d) and 45; doctrine of privity
+**Sony Notes: p. 55**
 
-#### 1. Introduction
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-A contract gives a right to require performance. The person who supplied the money and the person who holds this right may be different.
+**Original answer · 23 December 2026**
 
-#### 2. Definition — Section 2(c)
+<!-- original:8.3:1 -->
 
-The person accepting the proposal is the **promisee**. To demand performance means to require the promisor to fulfil the particular duty owed to the person entitled to enforce it.
+## 6. Who Can Demand Performance of a Contract?
 
-#### 3. Illustration
+📖 **Sony Page 55**  
+⚖️ **Sections 37 and 45**
 
-A agrees to sell a motorcycle to B. B’s uncle pays the price at A’s request. B may demand delivery. The uncle cannot demand the motorcycle merely because he paid for it. Section 2(d) permits consideration to come from someone other than the promisee.
+### 1. Introduction
 
-#### 4. Persons who may demand performance
+A contract creates legal rights and obligations between the parties. The person entitled to receive performance has a right to demand fulfilment of the contractual promise.
 
-**Flowchart · Section 45 · Compare a sole buyer with joint buyers**
+This principle is closely connected with the doctrine of privity of contract.
+
+### 2. Definition
+
+The person to whom a promise is made is called the **promisee**.
+
+Demand of performance means the exercise of a legal right to require the promisor to fulfil his contractual obligation.
+
+### 3. Illustration
+
+A agrees to sell his motorcycle to B for ₹1,00,000.
+
+B pays the agreed amount.
+
+B is entitled to demand delivery of the motorcycle from A.
+
+C, who is a stranger to the contract, cannot ordinarily demand delivery.
+
+### 4. Persons Entitled to Demand Performance
+
+**① Promisee**
+
+The promisee is the primary person entitled to demand performance.
+
+**Example:** A promises to deliver goods to B. B can demand delivery.
+
+**② Joint Promisees — Section 45**
+
+When a promise is made to two or more persons jointly, they must ordinarily demand performance together unless a contrary intention appears.
+
+**③ Legal Representatives**
+
+After the death of a promisee, his legal representatives may demand performance where the contractual right survives and does not depend upon a personal relationship.
+
+**④ Assignee**
+
+A person to whom contractual rights have been validly transferred may demand performance, subject to applicable legal restrictions.
+
+**⑤ Beneficiary Under Recognised Exceptions**
+
+A beneficiary may enforce contractual rights in recognised exceptional circumstances, such as a trust or certain family arrangements.
+
+**⑥ Authorised Agent**
+
+An authorised agent may demand performance on behalf of the promisee.
+
+### 5. Landmark Case Law
+
+**M.C. Chacko v. State Bank of Travancore (AIR 1970 SC 500)**
+
+**Facts:** A family property deed contained provisions concerning the payment of certain debts. A bank that was not a party to the deed attempted to enforce those provisions.
+
+**Judgment:** The Supreme Court held that the bank could not enforce the provision merely because it stood to benefit from it.
+
+**Legal Principle:** A stranger to a contract cannot ordinarily enforce it unless a recognised exception applies.
+
+### 6. Conclusion
+
+Generally, the promisee has the right to demand performance. However, joint promisees, legal representatives, valid assignees and certain beneficiaries may also exercise this right.
+
+**Important distinction:**
+
+- **Who can perform?** Promisor and other legally authorised persons.
+- **Who can demand performance?** Promisee and other legally entitled persons.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Who can demand performance of a contract?*
 
 ```text
              Motorcycle sale
@@ -156,29 +1000,251 @@ A agrees to sell a motorcycle to B. B’s uncle pays the price at A’s request.
    claim together       and claims alone
 ```
 
-- **Promisee:** Ordinarily enforces the promise directly.
-- **Joint promisees:** Under Section 45, they generally claim together unless the contract indicates otherwise.
-- **Legal representatives:** May claim a right that survives death. A deceased joint promisee’s representative normally joins the survivors.
-- **Assignee or recognised beneficiary:** A lawful assignee may enforce a transferred right. A beneficiary may have an independent right under a trust or similar recognised arrangement.
-- **Agent:** An authorised agent can demand performance on behalf of the right-holder, not necessarily in the agent’s own right.
-
-#### 5. Case — M.C. Chacko v. State Bank of Travancore (1969)
-
-**Facts:** A family deed referred to payment of a bank debt. The bank tried to enforce the provision against a family member.\
-**Held:** The Supreme Court found no right in the bank’s favour to enforce that deed.\
-**Principle:** Mentioning a benefit for an outsider does not, by itself, give that person a right to sue on the agreement.
-
-#### 6. Conclusion
-
-A person demanding performance must show a right under the contract, a recognised legal basis for enforcement or authority to act for the person entitled.
-
-> **Quick recall:** Section 2(d) asks who can provide consideration. Section 45 asks who can claim a joint right.
+[Back to questions](#previous-year-questions)
 
 ---
 
+<a name="lesson-8-5"></a>
+
+### 8.5 · Explain the rules regarding the time and place of performance.
+
+**Sony Notes: p. 56**
+
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+**Original answer · 23 December 2026**
+
+<!-- original:8.5:1 -->
+
+## 7. Time and Place of Performance of Contract
+
+📖 **Sony Page 56**  
+⚖️ **Sections 46–50**
+
+### 1. Introduction
+
+A contractual obligation must be performed at the appropriate time and place. The Indian Contract Act, 1872, provides rules determining when, where and how a contractual promise must be performed.
+
+### 2. Definition
+
+Time and place of performance refer to the period and location at which the promisor is required to fulfil his contractual obligations.
+
+Sections 46 to 50 govern the relevant rules.
+
+### 3. Illustration
+
+A agrees to deliver 50 bags of rice to B's warehouse on 10 January.
+
+A brings the goods to the warehouse at midnight after the warehouse has closed.
+
+B refuses to accept delivery.
+
+A has not properly performed his obligation because delivery was not made during the usual business hours.
+
+### 4. Legal Provisions
+
+**① Section 46 — No Time Specified**
+
+When no time is fixed and the promisor must perform without a demand from the promisee, performance must take place within a reasonable time.
+
+What constitutes reasonable time depends upon the facts and circumstances.
+
+**② Section 47 — Time Specified Without Application**
+
+When a particular day is fixed and no demand is required from the promisee, performance must take place during usual business hours at the proper place on that day.
+
+**③ Section 48 — Application by Promisee Required**
+
+When a particular day is fixed but the promisee must request performance, he must make the request at a proper place and during usual business hours.
+
+**④ Section 49 — No Place Specified**
+
+When no place is fixed and no application by the promisee is required, the promisor must request the promisee to appoint a reasonable place and perform there.
+
+**⑤ Section 50 — Manner or Time Prescribed by Promisee**
+
+Performance may be made in any manner or at any time prescribed or approved by the promisee.
+
+**Example:** A owes B ₹10,000. B instructs A to transfer the money to his bank account. A successfully transfers the amount as instructed. This constitutes valid performance.
+
+### 5. Landmark Case Law
+
+**Soniram Jeetmull v. Tata and Company Ltd. (1927)**
+
+**Facts:** A dispute arose regarding the place where payment was required to be made and whether the court at Rangoon had jurisdiction.
+
+**Judgment:** The Privy Council found that the contract indicated an intention that payment should be made at Rangoon.
+
+**Legal Principle:** The place of performance may be determined from the terms and intention of the contracting parties.
+
+### 6. Conclusion
+
+Sections 46 to 50 ensure that contractual obligations are performed at a proper time, place and in an appropriate manner.
+
+### Quick Revision
+
+```text
+46 — No time fixed
+47 — Time fixed, no demand
+48 — Demand required
+49 — No place fixed
+50 — Manner or time approved
+```
+
+**Do not confuse these sections with Section 55**, which deals with failure to perform at a fixed time and the consequences of time being essential.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Explain the rules regarding the time and place of performance.*
+
+```text
+             Monday delivery
+                    |
+         Must B request delivery?
+         /                     \
+        YES                    NO
+         |                     |
+     B must ask        A delivers without
+ during work hours       waiting for B
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-8-8"></a>
+
+### 8.8 · Explain joint promises and the rules governing them.
+
+**Sony Notes: p. 65**
+
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+**Original answer · 23 December 2026**
+
+<!-- original:8.8:1 -->
+
+## 8. Joint Promises
+
+📖 **Sony Page 65**  
+⚖️ **Sections 42–45**
+
+### 1. Introduction
+
+A contract may involve more than one promisor or promisee. When two or more persons jointly undertake an obligation or jointly acquire a contractual right, the provisions relating to joint promises become applicable.
+
+### 2. Definition
+
+A joint promise is a promise made by two or more persons jointly, or a promise made in favour of two or more persons jointly.
+
+The Indian Contract Act, 1872, governs joint promises under Sections 42 to 45.
+
+### 3. Illustration
+
+A, B and C jointly borrow ₹30,000 from D.
+
+They agree to repay the amount together.
+
+When the amount becomes due, D may demand the entire ₹30,000 from A alone, unless the contract provides otherwise.
+
+If A pays the entire amount, he may ordinarily recover ₹10,000 each from B and C.
+
+```text
+           D — Creditor
+              ₹30,000
+                 |
+       ┌─────────┼─────────┐
+       A         B         C
+   ₹10,000   ₹10,000   ₹10,000
+```
+
+### 4. Rules Regarding Joint Promises
+
+**① Section 42 — Devolution of Joint Liabilities**
+
+When two or more persons make a joint promise:
+
+- All joint promisors must perform during their lifetime.
+- After the death of one promisor, his legal representative must perform jointly with the surviving promisors.
+- After the death of all promisors, their legal representatives must perform jointly, subject to the nature of the obligation and contrary contractual intention.
+
+**② Section 43 — Liability of Joint Promisors**
+
+In the absence of an express agreement to the contrary, the promisee may compel any one or more joint promisors to perform the whole promise.
+
+The person performing the entire obligation may demand contribution from the other joint promisors.
+
+**Sharing of Loss**
+
+If one joint promisor fails to contribute, the remaining promisors must ordinarily share the resulting loss equally.
+
+**Example:** A, B and C jointly owe ₹30,000. C cannot contribute anything. A and B will ordinarily bear ₹15,000 each.
+
+**③ Section 44 — Release of One Joint Promisor**
+
+The release of one joint promisor by the promisee does not discharge the other joint promisors.
+
+The released promisor also remains responsible for contribution towards the other joint promisors.
+
+**Example:** D releases A from direct liability. B and C remain liable to D, and A may still be required to contribute to B and C.
+
+**④ Section 45 — Devolution of Joint Rights**
+
+When a promise is made to two or more persons jointly, the right to demand performance normally belongs to all of them jointly.
+
+After the death of one promisee, the right belongs jointly to his legal representative and the surviving promisees.
+
+### 5. Statutory Illustration — Section 43
+
+A, B and C jointly promise to pay D ₹3,000.
+
+D may compel A, B or C individually to pay the entire ₹3,000.
+
+This illustrates the right of the promisee to recover the whole amount from any one joint promisor, subject to the contractual terms.
+
+### 6. Conclusion
+
+The provisions relating to joint promises protect the rights of the promisee while ensuring fair contribution among joint promisors.
+
+### Quick Revision
+
+```text
+42 — Joint liability
+43 — Any one can be compelled to pay
+44 — Release of one promisor
+45 — Joint rights
+```
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Explain joint promises and the rules governing them.*
+
+```text
+        A pays D the full ₹30,000
+                    |
+        Does C pay the full share?
+         /                     \
+        YES                    NO
+         |                     |
+  A, B and C bear         A and B bear
+    ₹10,000 each          ₹15,000 each
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+## Additional textbook material
+
+These are later Markdown study notes, not a recovered previous-year answer.
+
 ### 8.4 · When is a party excused from performing a contract?
 
-**Sony Notes: p. 56 · No standalone PYQ in the five indexed papers · 5 marks suggested**\
+**Sony Notes: p. 56 · No standalone PYQ in the five indexed papers · 5 marks suggested**  
 **Law:** Sections 37, 39, 41, 56, 62–64 and 67
 
 #### 1. Introduction
@@ -217,8 +1283,8 @@ A hires B to paint two rooms but gives B access to only one. Under Section 67, B
 
 #### 5. Case — Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)
 
-**Facts:** Government requisition temporarily prevented use of land under development.\
-**Held:** The Supreme Court found that the interruption had not destroyed the basis of the contract.\
+**Facts:** Government requisition temporarily prevented use of land under development.  
+**Held:** The Supreme Court found that the interruption had not destroyed the basis of the contract.  
 **Principle:** A temporary obstacle does not necessarily make performance impossible.
 
 #### 6. Conclusion
@@ -226,215 +1292,6 @@ A hires B to paint two rooms but gives B access to only one. Under Section 67, B
 Identify the legal ground and its extent. A duty may end, be reduced or simply fall due later. A separate claim for compensation or restoration of benefits may survive.
 
 > **Quick recall:** More time is not a waiver. Partial prevention is not a complete discharge.
-
----
-
-### 8.5 · Explain the rules regarding the time and place of performance.
-
-**Sony Notes: p. 56 · No standalone PYQ in the five indexed papers · 5 marks suggested**\
-**Law:** Sections 46–50
-
-#### 1. Introduction
-
-The first step is to check the contract for a date, a place and any requirement that the promisee request performance. Sections 46–50 answer different questions about those terms.
-
-#### 2. Definition — Sections 46–50
-
-The time and place of performance are when and where the promisor must fulfil the obligation. An **application** in these sections means a request by the promisee for performance.
-
-#### 3. Illustration
-
-A promises to deliver rice to B’s warehouse on Monday without waiting for B to call. A arrives after the warehouse closes. Unless B approved the late delivery, A has not performed properly merely because it is still Monday.
-
-#### 4. Rules regarding time, place and manner
-
-**Flowchart · Sections 47–48**
-
-```text
-             Monday delivery
-                    |
-         Must B request delivery?
-         /                     \
-        YES                    NO
-         |                     |
-     B must ask        A delivers without
- during work hours       waiting for B
-```
-
-| Section | Rule in one sentence |
-|---|---|
-| **46** | Where no time is fixed and no request is needed, what counts as a reasonable time depends on the facts. |
-| **47** | On a fixed day, if no request is needed, perform during usual business hours at the proper place. |
-| **48** | If a request is required on a fixed day, the promisee must make it at a proper place within usual business hours. |
-| **49** | If no place is fixed and no request is required, the promisor must ask the promisee to name a reasonable place and perform there. |
-| **50** | The promisor may use a time or manner approved by the promisee, such as payment into a specified bank account. |
-
-#### 5. Case — Soniram Jeetmull v. Tata & Co. Ltd. (1927)
-
-**Facts:** The parties disputed where money was payable and whether a court in Rangoon could hear the claim.\
-**Held:** The Privy Council found that the parties intended payment to be made in Rangoon.\
-**Principle:** The terms and context of the agreement can establish the place of performance.
-
-#### 6. Conclusion
-
-A person must perform at the proper time and place, using an authorised method. Whether a missed deadline permits cancellation is a separate question under Section 55.
-
-> **Quick recall:** 46 reasonable time · 47 perform · 48 request · 49 fix place · 50 approved method.
-
----
-
-### 8.6 · When is time of the essence of a contract? What is the effect of delay?
-
-**Sony Notes: p. 58 · May 2024, Q1(d) · 5 marks inferred · Scheme unconfirmed**\
-**Law:** Section 55
-
-#### 1. Introduction
-
-A date in a contract tells us when performance is due. It does not by itself tell us whether the other party may cancel for delay.
-
-#### 2. Definition — Section 55
-
-Time is **of the essence** when the parties intend punctual performance to be fundamental to their bargain. The court considers the contract as a whole, including its purpose and any terms about extending time or compensating delay.
-
-#### 3. Illustration
-
-A caterer agrees to serve dinner at B’s wedding reception on Saturday. The caterer offers the meal on Sunday, after the guests have left. Because the purpose depended on that particular evening, B may refuse the late meal and avoid the unperformed contract.
-
-#### 4. Three consequences of delay
-
-**Flowchart · Section 55**
-
-```text
-             Missed deadline
-                    |
-           Was time essential?
-         /                     \
-        YES                    NO
-         |                     |
-    Promisee may       Delay alone cannot
-cancel what remains     end the contract
-```
-
-1. **Time essential:** The contract, or its unperformed part, becomes **voidable at the promisee’s option**. It does not become void automatically.
-2. **Time not essential:** The promisee cannot avoid the contract for delay alone, but can claim compensation for loss caused by the delay.
-3. **Late performance accepted:** If the delay gave a right to avoid, the promisee must give notice of the intention to claim compensation **when accepting** late performance. Otherwise, compensation for that delay cannot be claimed.
-
-#### 5. Case — Hind Construction Contractors v. State of Maharashtra (1979)
-
-**Facts:** A construction contract fixed a completion period but also contained extension and penalty clauses.\
-**Held:** The Supreme Court found that the original deadline was not intended to be essential on those terms.\
-**Principle:** A deadline must be read with the other terms. Unlike the wedding meal, the construction work could still serve its purpose after the original date.
-
-#### 6. Conclusion
-
-The parties’ intention decides whether delay allows avoidance or only compensation. Where a right to avoid exists, accepting late performance without the required notice can also affect compensation.
-
-> **Quick recall — VCN:** Voidable · Compensation · Notice. Notice is required in the third situation, not for every late delivery.
-
----
-
-### 8.7 · Write a short note on reciprocal promises. Explain their kinds and rules.
-
-**Sony Notes: p. 60 (meaning and kinds) and p. 62 (rules)**\
-**Winter 2025 NEP, Q1(f) · 5 marks inferred**\
-**Winter 2025 NCBS, Q1(f) · 5 marks inferred · Supplementary paper**\
-**Law:** Sections 2(f) and 51–54
-
-#### 1. Introduction
-
-In a sale, the seller promises delivery in exchange for the buyer’s promise to pay. The order of these duties determines when either party can insist on performance.
-
-#### 2. Definition — Section 2(f)
-
-Promises that form the consideration, or part of the consideration, for each other are **reciprocal promises**.
-
-#### 3. Illustration
-
-A agrees to deliver a motorcycle to B against immediate payment. A need not deliver unless B is ready and willing to pay. B need not pay unless A is ready and willing to deliver. Their duties are concurrent.
-
-#### 4. Kinds of reciprocal promises
-
-- **Concurrent:** The duties are to be performed together, as in cash on delivery.
-- **Dependent:** One duty must be performed first. If the buyer must provide agreed security before delivery, the seller may wait for it.
-- **Independent:** Each duty falls due on its own terms; neither is a condition of the other. A failure may give a claim for breach without excusing the other duty.
-
-#### 5. Rules regarding performance — Sections 51–54
-
-**Flowchart · Sections 51–52**
-
-```text
-           Reciprocal promises
-                    |
-          Are both due together?
-         /                     \
-        YES                    NO
-         |                     |
-    Both must be       Follow the agreed
- ready and willing     or necessary order
-```
-
-**Section 51** deals with simultaneous duties. **Section 52** fixes the order by agreement or by the nature of the transaction. Under **Section 53**, a customer who locks out a willing contractor prevents performance. Under **Section 54**, a buyer who fails to provide required security cannot insist on the delivery that depends on it.
-
-#### 6. Case — Nathulal v. Phoolchand (AIR 1970 SC 546)
-
-**Facts:** A land seller had to correct revenue records and secure the required permission. The buyer had arranged the balance price.\
-**Held:** The Supreme Court held that the seller could not demand payment before completing the prior steps.\
-**Principle:** A party must fulfil its own necessary first obligation before demanding the dependent promise.
-
-#### 7. Conclusion
-
-For simultaneous promises, check readiness on both sides. For dependent promises, identify who had to act first and why that step was not completed.
-
-> **Quick recall:** 51 readiness · 52 order · 53 prevention · 54 prior default. Payment against delivery is the exchange itself, not a separate collateral event.
-
----
-
-### 8.8 · Explain joint promises and the rules governing them.
-
-**Sony Notes: p. 65 · No standalone PYQ in the five indexed papers · 5 marks suggested**\
-**Law:** Sections 42–45
-
-#### 1. Introduction
-
-When several persons borrow money together, two questions arise: how much can the creditor recover from each debtor, and how should the debtors share the burden among themselves?
-
-#### 2. Definition — Sections 42–45
-
-A promise may be made by two or more persons jointly, or in favour of two or more persons jointly. Those owing the duty are **joint promisors**. Those holding the right are **joint promisees**.
-
-#### 3. Illustration
-
-A, B and C jointly promise to pay D ₹30,000. There is no special agreement about liability. D may recover the full ₹30,000 from A. After A pays D, A may ordinarily recover ₹10,000 each from B and C.
-
-#### 4. Legal rules
-
-1. **Section 42 — Who remains liable?** Unless the agreement indicates otherwise, all promisors are bound. If one dies, that person’s representative joins the survivors. After the last death, the representatives of all are bound jointly.
-2. **Section 43 — Who pays?** Unless expressly agreed otherwise, the creditor may require any one or more joint promisors to perform the whole promise. The promisors ordinarily contribute equally. If one defaults on contribution, the others share that loss equally.
-3. **Section 44 — What if one is released?** If D releases A from direct liability to D, B and C are not discharged. A is still responsible for contribution to B and C.
-4. **Section 45 — Who may claim?** Joint promisees normally claim together. A deceased promisee’s representative joins the survivors. After the last death, the representatives of all claim jointly, unless the agreement indicates otherwise.
-
-#### 5. Applying Section 43 — Recovery and contribution
-
-**Flowchart · Section 43 · C pays in full or nothing**
-
-```text
-        A pays D the full ₹30,000
-                    |
-        Does C pay the full share?
-         /                     \
-        YES                    NO
-         |                     |
-  A, B and C bear         A and B bear
-    ₹10,000 each          ₹15,000 each
-```
-
-In the second branch, C’s unpaid ₹10,000 is shared equally by A and B. B therefore contributes the original ₹10,000 plus ₹5,000. This follows the principle in illustration (c) to Section 43.
-
-#### 6. Conclusion
-
-The creditor may recover the whole amount once. Contribution then distributes the burden among the promisors. The right to recover from a debtor under Section 43 is distinct from the joint right to demand performance under Section 45.
-
-> **Quick recall:** 42 liability · 43 contribution · 44 release · 45 joint rights.
 
 ---
 

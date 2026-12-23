@@ -1,49 +1,194 @@
-# Law of Contract I · Questions and model answers
+# Chapter 9 — Discharge of Contract
 
-**RTMNU · Three-year LL.B. · Semester I · Winter 2026 revision**
+**RTMNU · LL.B. Semester I · Law of Contract I · Sony Notes: pp. 67–76**
 
-## Chapter 9 — Discharge of Contract
+## Previous-year questions
 
-**Sony Notes: pp. 67–76** · Indian Contract Act, 1872, unless another Act is named
+Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
 
-### Previous-year questions
+| Paper | Question | Marks | Question or short-note topic | Answer |
+|---|---|---|---|---|
+| Winter 2025 NEP · 11556 | Q1(c) | 5 marks inferred | Discharge by Agreement | [9.2](#lesson-9-2) |
+| Winter 2025 NEP · 11556 | Q5 | 10 marks | What is Anticipatory Breach of Contract? Explain remedies for breach of Contract. | [9.3](#lesson-9-3), [9.4](#lesson-9-4) |
+| Winter 2024 NEP · 11538 | Q5 | 10 marks | What is breach of contract? State its kinds. Distinguish between actual breach and Anticipatory breach. | [9.3](#lesson-9-3) |
+| Winter 2025 NCBS · 6366 · supplementary | Q5 | 10 marks | What does discharge of a contract mean? What are the various modes in which a contract may be discharged? | [9.1](#lesson-9-1) |
+| May 2024 · scheme unconfirmed | Q6 | 10 marks | What is breach of contract? Distinguishing between Actual breach and Anticipatory breach. | [9.3](#lesson-9-3) |
+| November 2023 · scheme unconfirmed | Q1(f) | 5 marks inferred | Breach of Contract. | [9.3](#lesson-9-3) |
+| November 2023 · scheme unconfirmed | Q5 | 10 marks | Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act. | [9.6](#lesson-9-6) |
+| November 2023 · scheme unconfirmed | Q7 | 10 marks | Elaborate discharge of contract by operation of law giving suitable cases. | [9.5](#lesson-9-5) |
+| May 2024 · scheme unconfirmed | Q1(e) | 5 marks inferred for one ambiguous entry | Impossibility of performance Contingent contract. | [9.7](#lesson-9-7) |
 
-| Paper | Question | What was asked | Marks | Answer |
-|---|---|---|---:|---|
-| Winter 2025 CBCS (NEP), 11556 | Q1(c) | Discharge by Agreement. | 5* | 9.2 |
-| Winter 2025 CBCS (NEP), 11556 | Q5 | What is anticipatory breach? Explain the remedies for breach of contract. | 10 total | 9.4 |
-| Winter 2024 NEP, 11538 | Q5 | Define breach, state its kinds and distinguish actual from anticipatory breach. | 10 | 9.3 |
-| Winter 2025 NCBS, 6366 · supplementary | Q5 | What does discharge mean? Explain the various modes of discharge. | 10 | 9.1 |
-| May 2024 · scheme unconfirmed | Q1(e) | Impossibility of performance / contingent contract. | 5*? | 9.7 |
-| May 2024 · scheme unconfirmed | Q6 | Define breach and distinguish actual from anticipatory breach. | 10 | 9.3 |
-| November 2023 · scheme unconfirmed | Q1(f) | Breach of contract. | 5* | 9.3, short version |
-| November 2023 · scheme unconfirmed | Q5 | Discuss the doctrine of frustration and its application under the Contract Act. | 10 | 9.6 |
-| November 2023 · scheme unconfirmed | Q7 | Explain discharge by operation of law with suitable cases. | 10 | 9.5 |
+**How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-\* **5 marks inferred:** 20 marks for four short notes. The May reprint prints both topics together in Q1(e), with no separate (f). It does not establish two marks allocations. The NCBS and NEP versions of Winter 2025 are different schemes, not different years. Questions above are summarised.
+May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contingent-Contracts.md). For the second half of Winter 2025 NEP Q5, see 9.4.
 
-> **Three papers, three different Q5s.** Winter 2024 NEP asks for a **comparison**. Winter 2025 NEP asks for **remedies**. Winter 2025 NCBS asks for **all modes of discharge**. Match the last words of the question before you start writing.
+**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
 
 ---
 
-### 9.1 · What is discharge of a contract? Explain the different modes of discharge.
+<a name="lesson-9-1"></a>
 
-**Sony Notes: p. 67 (methods), pp. 69–72 (breach, operation of law and impossibility) · Winter 2025 NCBS 6366, Q5 · 10 marks · Supplementary**\
-**Law:** Sections 37–40, 56, 62–63 and 73
+### 9.1 · Modes of discharge
 
-#### 1. Introduction
+**Sony Notes: pp. 67–72**
 
-A contract creates duties. Those duties may end because the parties have done what they promised, because they have changed their bargain, or because an event recognised by law has released them from further performance.
+- **Winter 2025 NCBS · 6366 · supplementary · Q5 · 10 marks** — What does discharge of a contract mean? What are the various modes in which a contract may be discharged?
 
-#### 2. Definition — Section 37
+**Original answer · 23 December 2026**
 
-Discharge means the ending of contractual obligations so that performance is no longer required to the extent of the discharge. Section 37 states the starting rule: parties must perform or offer to perform their promises unless performance is dispensed with or excused by law.
+<!-- original:9.1:1 -->
 
-#### 3. Illustration
+## Q. What does discharge of a contract mean? What are the various modes in which a contract may be discharged? (10 Marks)
 
-A agrees to sell a motorcycle to B for ₹1,00,000. A delivers the motorcycle and the agreed documents. B pays the entire price. If nothing else remains due, the contract is discharged by performance.
+### 1. Introduction
 
-**Flowchart · Section 37 · Discharge by performance**
+A contract creates legal rights and obligations between the parties. When these obligations are fulfilled or brought to an end, the parties are discharged from their obligation to perform the contract.
+
+The Indian Contract Act, 1872, recognises various modes of discharge.
+
+### 2. Definition
+
+Discharge of contract means the termination of contractual obligations by which the parties are released from further performance of their respective promises.
+
+Under **Section 37**, parties must perform or offer to perform their promises unless such performance is dispensed with or excused by law.
+
+### 3. Illustration
+
+A agrees to sell his motorcycle to B for ₹1,00,000.
+
+A delivers the motorcycle, and B pays the agreed amount.
+
+Both parties have performed their respective promises. Therefore, the contract is discharged by performance.
+
+### 4. Various Modes of Discharge of Contract
+
+Draw this flowchart in your examination:
+
+```text
+       DISCHARGE OF CONTRACT
+                |
+    ├── 1. Performance
+    ├── 2. Mutual Agreement
+    ├── 3. Impossibility
+    ├── 4. Lapse of Time
+    ├── 5. Operation of Law
+    └── 6. Breach of Contract
+```
+
+### A. Discharge by Performance — Sections 37 and 38
+
+When both parties fulfil their contractual obligations, the contract is discharged by performance.
+
+Performance may be:
+
+- **Actual Performance:** The parties actually fulfil their promises.
+- **Attempted Performance or Tender:** The promisor makes a valid offer to perform, but the promisee refuses to accept it.
+
+Under Section 38, refusal of a valid tender protects the promisor against responsibility for non-performance. A refused tender of money does not itself extinguish the debt.
+
+**Example:** A delivers the agreed goods, and B pays their price.
+
+### B. Discharge by Mutual Agreement — Sections 62 and 63
+
+The parties may discharge or modify contractual obligations by agreement.
+
+**① Novation:** Substitution of an existing contract by a new contract.
+
+**② Rescission:** Cancellation of the contract by agreement.
+
+**③ Alteration:** Modification of contractual terms by mutual consent.
+
+**④ Remission:** Acceptance of a lesser performance than originally agreed.
+
+**⑤ Waiver:** Voluntary abandonment of a contractual right.
+
+**⑥ Acceptance of alternative satisfaction:** Acceptance of something else in satisfaction of the original promise.
+
+Section 63 also permits the promisee to extend the time for performance, though an extension alone does not discharge the entire obligation.
+
+**Example:** A owes B ₹10,000. B accepts ₹8,000 in full satisfaction of the debt. The debt is discharged.
+
+### C. Discharge by Impossibility — Section 56
+
+A valid contract becomes void when its performance subsequently becomes impossible or unlawful due to circumstances beyond the parties' control.
+
+It is also known as the **Doctrine of Frustration**.
+
+Circumstances include:
+
+- Destruction of the subject matter.
+- Death or incapacity where personal performance is essential.
+- Subsequent change in law.
+- Outbreak of war preventing lawful performance.
+
+**Example:** A marriage hall booked for a wedding is destroyed by an accidental fire before the wedding.
+
+### D. Discharge by Lapse of Time
+
+The Limitation Act, 1963, prescribes periods within which legal proceedings must be initiated.
+
+If a person fails to enforce contractual rights within the prescribed limitation period, the judicial remedy generally becomes barred.
+
+**Example:** A creditor fails to file a recovery suit within the applicable limitation period.
+
+The remedy may become time-barred, although the underlying debt is not ordinarily extinguished.
+
+### E. Discharge by Operation of Law
+
+A contract may be discharged by the operation of legal rules without requiring a fresh agreement between the parties.
+
+It may arise through:
+
+- Death in contracts involving personal skill.
+- An applicable order of discharge in insolvency.
+- Merger of contractual rights into superior legal rights.
+- Unauthorised material alteration of a contractual document, where the applicable legal rules discharge the affected party.
+
+**Example:** A famous painter agrees to paint B's portrait. The painter dies before completing the work. His legal representatives cannot be compelled to paint it.
+
+### F. Discharge by Breach of Contract — Section 39
+
+A breach occurs when a party fails or refuses to perform contractual obligations without lawful justification.
+
+It may be of two types:
+
+- **Actual Breach:** Breach occurring on the due date or during performance.
+- **Anticipatory Breach:** Refusal to perform before the due date.
+
+Where a party refuses to perform the promise in its entirety, the other party may terminate the contract under Section 39 unless the other party has accepted its continuation.
+
+The aggrieved party may claim compensation under Section 73.
+
+### 5. Landmark Case Law
+
+**Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)**
+
+**Facts:** A company agreed to develop and sell land. During wartime, the government temporarily requisitioned the land.
+
+**Judgment:** The Supreme Court held that the temporary requisition did not destroy the foundation of the contract. Therefore, the contract was not discharged by frustration.
+
+**Legal Principle:** Mere difficulty, inconvenience or temporary delay does not necessarily amount to impossibility under Section 56.
+
+### 6. Conclusion
+
+A contract may be discharged through performance, agreement, impossibility, lapse of time, operation of law or breach. The legal consequences depend upon the mode of discharge. Rights to compensation may survive termination.
+
+## Quick Revision
+
+**Memory Trick — PMILOB**
+
+- **P** — Performance
+- **M** — Mutual agreement
+- **I** — Impossibility
+- **L** — Lapse of time
+- **O** — Operation of law
+- **B** — Breach
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*What is discharge of a contract? Explain the different modes of discharge.*
 
 ```text
              Motorcycle sale
@@ -56,51 +201,352 @@ A agrees to sell a motorcycle to B for ₹1,00,000. A delivers the motorcycle an
     performance            still owed
 ```
 
-#### 4. Modes of discharge
-
-1. **Performance — Sections 37–38.** Actual performance fulfils the promise. If a proper offer of performance is refused, the promisor is protected against responsibility for the resulting non-performance. A refused tender of money does not itself pay the debt.
-2. **Agreement — Sections 62–63.** Parties may substitute a new contract, cancel the original or change its terms. A promisee may also accept less in full satisfaction. For instance, a creditor may accept ₹8,000 as full settlement of ₹10,000.
-3. **Supervening impossibility or illegality — Section 56.** If a valid promise later becomes impossible or unlawful through an event beyond the promisor’s control, the contract becomes void when the event takes effect. Destruction of the only hall hired for a wedding is an example.
-4. **Operation of law.** Death ends a duty requiring the deceased person’s own skill. A legally effective insolvency discharge can release covered debts. A lease may end by merger when the entire landlord’s and tenant’s interests unite in the same person in the same right.
-5. **Breach — Section 39.** A party who refuses or disables itself from performing its entire promise gives the innocent party a choice to end the contract, unless that party has accepted its continuation. The right to damages may survive.
-6. **Lapse of time.** Textbooks often list limitation as a mode of discharge. Strictly, expiry of the limitation period ordinarily bars the judicial remedy for a debt rather than extinguishing the debt itself.
-
-#### 5. Case — Punjab National Bank v. Surendra Prasad Sinha (1992)
-
-**Facts:** A bank adjusted money held as security against a debt after the period for filing a recovery suit had expired.\
-**Held:** The Supreme Court distinguished a time-barred suit from extinction of the underlying debt.\
-**Principle:** Loss of a particular remedy does not necessarily mean that the obligation itself has disappeared.
-
-#### 6. Conclusion
-
-Identify the event that ended performance, then state its legal effect. Discharge of future duties may leave a claim for compensation or the return of benefits.
-
-> **Quick recall:** Performed · agreed away · impossible · ended by law · broken · time-barred remedy.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 9.2 · Write a short note on Discharge by Agreement.
+<a name="lesson-9-2"></a>
 
-**Sony Notes: p. 67 · Winter 2025 NEP, Q1(c) · 5 marks inferred**\
-**Principal provision:** Section 62 · **Related provision:** Section 63, Indian Contract Act, 1872
+### 9.2 · Discharge by Agreement
 
-#### 1. Introduction
+**Sony Notes: p. 67**
 
-A contract is created by the consent of the parties. The same parties may later agree that the original promise should be cancelled, replaced or changed. Neither party has to commit a breach for this to happen.
+- **Winter 2025 NEP · 11556 · Q1(c) · 5 marks inferred** — Write a short note on: Discharge by Agreement
 
-#### 2. Definition — Section 62
+> **Reading guide:** Use the corrected short note first. Its heading 5 preserves **Related Provisions Under Section 63**. The earlier expanded lesson is retained below it.
 
-Discharge by agreement means that the parties mutually agree to end or change their existing obligations so that the original contract need not be performed as it stood.
+**Original answer · 22 December 2026**
 
-**Section 62 states:**
+<!-- original:9.2:1 -->
+
+## Q. Write a short note on Discharge by Agreement.
+**Winter 2025 — Q1(c) — 5 Marks**
+**Sony Publication: Page 67**
+
+### 1. Introduction
+
+A contract is created by the mutual consent of the parties. Similarly, the parties may, by mutual consent, terminate, replace or modify their existing contractual obligations.
+
+The principle behind discharge by agreement is that **what is created by mutual consent can also be terminated by mutual consent.**
+
+### 2. Definition
+
+Discharge by agreement means the termination or modification of an existing contract by the mutual consent of the contracting parties.
+
+According to **Section 62 of the Indian Contract Act, 1872:**
 
 > If the parties to a contract agree to substitute a new contract for it, or to rescind or alter it, the original contract need not be performed.
 
-#### 3. Illustration
+### 3. Illustration
 
-A agrees to sell his car to B for ₹5 lakh. Before delivery, A and B both agree to cancel the sale. A no longer has to deliver the car, and B no longer has to pay the price. This is **mutual rescission**.
+A agrees to sell his car to B for ₹5 lakh. Before delivery, both parties mutually agree to cancel the transaction.
 
-**Flowchart · Cancelling the car sale**
+Neither party is now required to perform the original agreement. This is known as discharge by agreement.
+
+### 4. Modes of Discharge by Agreement
+
+**A. Novation — Section 62**
+
+Novation means replacing an existing contract with a new contract.
+
+*Example:* A owes B ₹1 lakh. A, B and C mutually agree that C will become the debtor instead of A.
+
+**B. Rescission — Section 62**
+
+Rescission means cancellation of an existing contract by mutual agreement.
+
+*Example:* A and B mutually agree to cancel their agreement for the sale of a house.
+
+**C. Alteration — Section 62**
+
+Alteration means changing one or more terms of an existing contract with mutual consent.
+
+*Example:* A and B agree to change the quantity of goods from 100 units to 150 units.
+
+### 5. Related Provisions Under Section 63
+
+Section 63 additionally empowers the promisee to release or modify the performance required from the promisor.
+
+- **Remission:** Accepting lesser performance in full settlement.
+- **Waiver:** Voluntarily giving up a contractual right.
+- **Extension of time:** Allowing additional time for performance.
+- **Accord and satisfaction:** Accepting an alternative settlement in discharge of the original obligation.
+
+### 6. Case Law
+
+**Lata Construction v. Dr. Rameshchandra Ramniklal Shah (AIR 2000 SC 380)**
+
+The Supreme Court held that for a valid novation, there must be a complete substitution of the original contract by a new contract with the consent of the parties.
+
+### 7. Conclusion
+
+Discharge by agreement enables contracting parties to terminate or modify their existing obligations through mutual consent. It provides flexibility and allows parties to adjust their contractual relationship according to changing circumstances.
+
+---
+
+**Remember for the examination:**
+
+```text
+Discharge by Agreement — Section 62
+
+N — Novation     — Replacement
+R — Rescission   — Cancellation
+A — Alteration   — Modification
+```
+
+**Section 62 is the principal provision for this question.** Section 63 is supplementary.
+
+<!-- end original -->
+
+<details>
+<summary>Earlier preparation of the same topic · 22 December 2026</summary>
+
+<!-- original:9.2:2 -->
+
+## Q. Write a short note on Discharge by Agreement.
+**Winter 2025 — 5 Marks | Sony Page 67**
+
+### 1. Introduction
+
+A contract creates legal rights and obligations between the parties. Such obligations continue until they are performed or otherwise terminated according to law.
+
+The parties who create a contract by mutual agreement can also terminate or modify it by mutual agreement.
+
+The Indian Contract Act, 1872, provides various methods through which contractual obligations may come to an end.
+
+### 2. Definition
+
+**Discharge of contract means the termination of contractual obligations between the parties, whereby they are released from further performance of those obligations.**
+
+Discharge by agreement takes place when the parties mutually agree to cancel, substitute or modify their existing contractual obligations.
+
+It is primarily governed by **Sections 62 and 63** of the Indian Contract Act, 1872.
+
+According to Section 62:
+
+> If the parties to a contract agree to substitute a new contract for it, or to rescind or alter it, the original contract need not be performed.
+
+### 3. Illustration
+
+A agrees to sell his motorcycle to B for ₹1,50,000.
+
+Before the delivery of the motorcycle, both A and B mutually decide to cancel the agreement.
+
+Neither party is now required to perform the original contract.
+
+This is known as **discharge by mutual agreement**.
+
+---
+
+## 4. Modes of Discharge by Agreement
+
+There are six commonly studied methods of discharge or modification by consent under Sections 62 and 63.
+
+### A. Novation — Section 62
+
+Novation means the substitution of a new contract in place of an existing contract.
+
+The original contract comes to an end and is replaced by a new contract.
+
+Novation may involve:
+
+- A change in the parties.
+- Substitution of an entirely new contract between the same parties.
+
+**Example:**
+
+A owes B ₹1 lakh.
+
+A, B and C mutually agree that C will become liable to pay ₹1 lakh to B instead of A.
+
+The original obligation of A is discharged, and a new obligation arises between B and C.
+
+**Remember:** Novation = Replacement of contract.
+
+### B. Rescission — Section 62
+
+Rescission means cancellation of an existing contract by mutual agreement between the parties.
+
+After rescission, the parties are no longer required to perform the original contractual obligations.
+
+**Example:**
+
+A agrees to sell his car to B for ₹5 lakh.
+
+Before delivery, both parties mutually agree to cancel the contract.
+
+The contract is discharged by rescission.
+
+**Remember:** Rescission = Cancellation of contract.
+
+### C. Alteration — Section 62
+
+Alteration means a change in one or more terms and conditions of an existing contract with the consent of both parties.
+
+The original terms are replaced by the modified terms.
+
+**Example:**
+
+A agrees to supply 100 bags of cement to B at ₹400 per bag.
+
+Later, both parties agree to change the quantity from 100 bags to 150 bags.
+
+The contract is altered by mutual consent.
+
+**Remember:** Alteration = Modification of contractual terms.
+
+### D. Remission — Section 63
+
+Remission means acceptance of a lesser amount or lesser performance than what was originally promised.
+
+Under Indian law, the promisee may remit the performance wholly or partially without requiring fresh consideration.
+
+**Example:**
+
+A owes B ₹1 lakh.
+
+B agrees to accept ₹70,000 in full settlement of the debt.
+
+A pays ₹70,000, and B accepts it as full settlement.
+
+A is discharged from the remaining liability of ₹30,000.
+
+**Remember:** Remission = Accepting less than originally promised.
+
+### E. Waiver — Section 63
+
+Waiver means voluntarily giving up a legal right arising under a contract.
+
+The promisee may dispense with the performance of the promise.
+
+**Example:**
+
+A promises to paint B's house.
+
+Later, B informs A that he no longer requires the painting work and releases A from his obligation.
+
+A is discharged from performing the promise.
+
+**Remember:** Waiver = Giving up a contractual right.
+
+### F. Accord and Satisfaction — Section 63
+
+Accord means an agreement to accept a different performance in satisfaction of an existing obligation.
+
+Satisfaction means the actual fulfilment of that substituted performance.
+
+**Example:**
+
+A owes B ₹1 lakh.
+
+B agrees to accept A's motorcycle instead of the money in full settlement.
+
+A delivers the motorcycle, and B accepts it.
+
+- **Accord:** Agreement to accept the motorcycle.
+- **Satisfaction:** Actual delivery and acceptance of the motorcycle.
+
+The original debt is discharged.
+
+**Remember:** Accord and Satisfaction = Alternative settlement.
+
+**Additional provision:** Section 63 also allows the promisee to extend the time for performance. An extension changes the deadline without necessarily extinguishing the original obligation.
+
+---
+
+## 5. Landmark Case Law
+
+### Lata Construction v. Dr. Rameshchandra Ramniklal Shah (AIR 2000 SC 380)
+
+**Facts:**
+
+- The parties entered into an agreement concerning the construction and delivery of a flat.
+- Subsequently, they entered into another agreement regarding monetary settlement.
+- The subsequent agreement provided that the rights under the original agreement would end only upon payment of the agreed amount.
+- The payment was not completed.
+
+**Judgment:**
+
+The Supreme Court held that there was no complete substitution of the original contract because the rights under the original agreement had not been extinguished.
+
+Therefore, the original contractual rights continued to exist.
+
+**Legal Principle:**
+
+For a valid novation under Section 62, there must be complete substitution of the original contract by a new contract with the consent of the parties.
+
+---
+
+## 6. Difference Between Section 62 and Section 63
+
+**Section 62**
+- Requires mutual agreement between the parties.
+- Deals with novation, rescission and alteration.
+- Changes or terminates the original contractual obligations.
+
+**Section 63**
+- Gives the promisee the power to dispense with or remit performance.
+- Deals with remission, waiver, extension of time and acceptance of alternative satisfaction.
+- Fresh consideration is not necessary for remission.
+
+---
+
+## 7. Conclusion
+
+Discharge by agreement is a method of terminating or modifying contractual obligations through the consent of the parties or the exercise of rights granted to the promisee.
+
+Sections 62 and 63 of the Indian Contract Act, 1872, provide flexibility to the contracting parties by allowing them to substitute, cancel, modify or release existing contractual obligations.
+
+---
+
+## Quick Revision
+
+```text
+SECTION 62 — NRA
+
+N — Novation     — Replace
+R — Rescission   — Cancel
+A — Alteration   — Modify
+
+SECTION 63 — RWA
+
+R — Remission    — Accept less
+W — Waiver       — Give up rights
+A — Accord and Satisfaction
+                 — Alternative settlement
+
+Case: Lata Construction v.
+Dr. Rameshchandra Shah (2000)
+```
+
+## Easy Example to Remember All Six
+
+Suppose you owe me ₹1 lakh.
+
+- **Novation:** Your brother replaces you as debtor with everyone's consent.
+- **Rescission:** We mutually cancel the contract.
+- **Alteration:** We mutually change the repayment terms.
+- **Remission:** I accept ₹70,000 as full settlement.
+- **Waiver:** I forgive your entire debt.
+- **Accord and Satisfaction:** I accept your motorcycle instead of money.
+
+## What to Write for 5 Marks
+
+1. Introduction — Two sentences.
+2. Definition and Section 62.
+3. Six methods with brief explanations.
+4. One suitable case law.
+5. Conclusion.
+
+You don't need to write the entire detailed explanation above for five marks.
+
+<!-- end original -->
+
+</details>
+
+**Revision diagram · separate from the original answer**
+
+*Write a short note on Discharge by Agreement.*
 
 ```text
              Sale of the car
@@ -113,74 +559,354 @@ A agrees to sell his car to B for ₹5 lakh. Before delivery, A and B both agree
   No sale required         by agreement
 ```
 
-#### 4. Modes of Discharge by Agreement — Section 62
-
-**A. Novation — Replace the contract.** A new contract takes the place of the old one with the consent of everyone affected.
-
-*Example:* A owes B ₹1 lakh. A, B and C agree that C will owe B the money in place of A, and B releases A. C is now the debtor. Merely asking C to pay would not release A.
-
-**B. Rescission — Cancel the contract.** Both parties agree to put an end to their bargain. Neither can then insist on the cancelled performance.
-
-*Example:* In the car sale above, both parties call off the deal. No new contract replaces it.
-
-**C. Alteration — Change the terms.** The same parties agree to modify one or more terms. They must now perform the revised bargain.
-
-*Example:* A and B change the quantity of goods from 100 units to 150 units. The contract continues on the new terms.
-
-#### 5. Related Provisions Under Section 63
-
-The **promisee** is the person entitled to receive performance. Section 63 allows that person to give up all or part of the performance, allow more time, or accept something else in satisfaction. Consider four **alternative** ways B could deal with a ₹10,000 debt owed by A:
-
-| Method | What B agrees to | Legal effect |
-|---|---|---|
-| **Remission** | B accepts ₹8,000 **in full settlement** of ₹10,000. | A need not pay the remaining ₹2,000. |
-| **Waiver** | B voluntarily releases A from paying the whole debt. | B gives up the right to demand payment. |
-| **Extension of time** | B allows A one more month to pay. | The date changes. A still owes ₹10,000. |
-| **Accord and satisfaction** | B agrees to take a laptop instead of money and accepts it in full settlement. | The agreed substitute satisfies the original debt. |
-
-**Why “in full settlement” matters:** If A simply pays ₹8,000 and B takes it as a part-payment, the balance is still due. A cannot decide alone that ₹8,000 clears the debt.
-
-#### 6. Case law — Lata Construction v. Dr. Rameshchandra Ramniklal Shah (AIR 2000 SC 380)
-
-**Facts:** A builder and the buyers entered into a later settlement. It said the buyers’ rights under the original agreement would end only after the builder paid the full settlement amount. The builder did not pay it in full.
-
-**Held:** The Supreme Court held that the buyers could still rely on their original rights.
-
-**Legal principle:** Novation requires complete substitution. Signing a second document does not, by itself, cancel the first. Here, the condition for giving up the original rights had not been fulfilled.
-
-#### 7. Conclusion
-
-Under Section 62, the parties agree to replace, cancel or alter the original bargain. Under Section 63, the promisee may relax the performance required. An extension of time postpones performance; it does not wipe out the debt.
-
-> **For 5 marks:** Lead with Section 62 and the car example. Explain **NRA** (Novation, Rescission, Alteration). Give Section 63 a separate heading and name the four alternatives briefly. Finish with the point from *Lata Construction*. The table helps you learn the differences; you need not copy every example.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 9.3 · What is breach of contract? State its kinds and distinguish actual from anticipatory breach.
+<a name="lesson-9-3"></a>
 
-**Sony Notes: pp. 69–70 · Winter 2024 NEP, Q5 · 10 marks**\
-**Sony Notes: pp. 69–70 · May 2024, Q6 · 10 marks · Scheme unconfirmed**\
-**Sony Notes: p. 69 · November 2023, Q1(f) · 5 marks inferred · Scheme unconfirmed**\
-**Law:** Sections 37, 39 and 73
+### 9.3 · Breach of contract: actual and anticipatory
 
-#### 1. Introduction
+**Sony Notes: pp. 69–70**
 
-Each party must perform as agreed unless the law excuses performance. A failure or refusal without lawful justification may amount to a breach.
+- **Winter 2024 NEP · 11538 · Q5 · 10 marks** — What is breach of contract? State its kinds. Distinguish between actual breach and Anticipatory breach.
+- **May 2024 · scheme unconfirmed · Q6 · 10 marks** — What is breach of contract? Distinguishing between Actual breach and Anticipatory breach.
+- **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
+- **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
-#### 2. Definition — Sections 37 and 39
+> **Reading guide:** The original lesson contains the comparison, remedies and separate writing guidance for each paper. For the Winter 2025 NEP remedies answer continue to 9.4.
 
-Breach of contract is an unjustified failure or refusal to fulfil a contractual duty. Section 39 deals specifically with refusal or self-created inability to perform a promise in its entirety. Breach may be **actual** or **anticipatory**.
+**Original answer · 22 December 2026**
 
-#### 3. Illustration
+<!-- original:9.3:1 -->
 
-A promises to deliver 100 bags of cement to B on 10 January.
+## Q. What is breach of contract? State its kinds. Distinguish between actual breach and anticipatory breach. (10 Marks)
 
-- **Actual breach:** On 10 January, A refuses to deliver the cement.
-- **Anticipatory breach:** On 5 January, A clearly tells B that he will not deliver on 10 January.
+### 1. Introduction
 
-The obligation is the same. The difference is **when** the refusal occurs.
+A contract creates legally binding obligations between the parties. Every party to a valid contract is bound to perform their respective promises according to the terms and conditions of the contract.
 
-**Flowchart · Section 39 · Compare the two refusal dates**
+When either party fails or refuses to perform their contractual obligations without lawful justification, it amounts to a breach of contract.
+
+A breach of contract gives the aggrieved party the right to seek appropriate legal remedies.
+
+### 2. Definition
+
+**Breach of contract means the failure or refusal of a party to perform their contractual obligations according to the terms of a valid contract without lawful justification.**
+
+According to **Section 39 of the Indian Contract Act, 1872:**
+
+> When a party to a contract has refused to perform, or disabled himself from performing, his promise in its entirety, the promisee may put an end to the contract, unless he has signified, by words or conduct, his acquiescence in its continuance.
+
+### 3. Illustration
+
+A agrees to sell his motorcycle to B for ₹1,50,000 on 10 January.
+
+B is ready and willing to pay the agreed amount. However, A refuses to deliver the motorcycle without any lawful reason.
+
+This amounts to a breach of contract.
+
+B is entitled to seek appropriate legal remedies against A.
+
+---
+
+## 4. Kinds of Breach of Contract
+
+There are two principal kinds of breach of contract:
+
+1. Actual Breach of Contract.
+2. Anticipatory Breach of Contract.
+
+## A. Actual Breach of Contract
+
+### Meaning
+
+Actual breach of contract occurs when a party fails or refuses to perform their contractual obligation at the time when performance becomes due or during the course of performance.
+
+Actual breach may occur in two ways.
+
+### i. Breach at the Time of Performance
+
+When a party fails to perform their promise on the date fixed for performance, it amounts to an actual breach.
+
+**Example:**
+
+A agrees to deliver 100 bags of cement to B on 1 January.
+
+On 1 January, A refuses to deliver the cement.
+
+This is an actual breach of contract.
+
+### ii. Breach During the Course of Performance
+
+When a party begins performing their contractual obligations but subsequently refuses to complete them, it amounts to an actual breach during performance.
+
+**Example:**
+
+A contractor agrees to construct a house for B for ₹20 lakh.
+
+After completing half the construction, the contractor unjustifiably abandons the work.
+
+This amounts to an actual breach of contract.
+
+### Legal Effect
+
+- The aggrieved party may claim compensation for the loss suffered.
+- The aggrieved party may terminate the contract where the nature of the breach permits termination.
+- Other appropriate legal remedies may also be available.
+
+---
+
+## B. Anticipatory Breach of Contract
+
+### Meaning
+
+Anticipatory breach of contract occurs when a party, before the date fixed for performance, clearly declares an intention not to perform the contract or makes its performance impossible by their own conduct.
+
+It is also known as **anticipatory repudiation**.
+
+It is recognised under Section 39 of the Indian Contract Act, 1872.
+
+### Illustration
+
+A agrees to sell his motorcycle to B on 30 January.
+
+However, on 15 January, A informs B that he will not sell the motorcycle.
+
+Since A has refused to perform the contract before the due date, it amounts to anticipatory breach.
+
+### Types of Anticipatory Breach
+
+**i. Express Anticipatory Breach**
+
+When a party expressly communicates through words or writing that they will not perform the contract.
+
+**Example:** A sends a message to B stating that he will not deliver the goods on the agreed date.
+
+**ii. Implied Anticipatory Breach**
+
+When a party, through their conduct, makes the performance of the contract impossible.
+
+**Example:** A agrees to sell his specific motorcycle to B on 30 January but sells and delivers the same motorcycle to C on 15 January.
+
+A's conduct indicates that he has disabled himself from performing the original contract.
+
+---
+
+## 5. Consequences of Anticipatory Breach
+
+**Sony Publication: Page 70**
+
+In case of anticipatory breach, the aggrieved party has two options.
+
+### A. Accept the Breach Immediately
+
+The aggrieved party may:
+
+- Accept the repudiation.
+- Terminate the contract.
+- Immediately institute a suit for damages.
+
+The aggrieved party need not wait until the actual date of performance.
+
+### B. Keep the Contract Alive
+
+The aggrieved party may refuse to accept the repudiation and wait until the date fixed for performance.
+
+However, in such circumstances:
+
+- The contract remains binding on both parties.
+- The aggrieved party must remain ready to perform their own obligations.
+- If the contract becomes frustrated by a subsequent event before the due date, the right to claim damages for the earlier repudiation may be lost.
+
+---
+
+## 6. Difference Between Actual Breach and Anticipatory Breach
+
+### 1. Meaning
+
+**Actual Breach:** Failure to perform a contractual obligation when performance is due.
+
+**Anticipatory Breach:** Refusal or disabling conduct before the date of performance.
+
+### 2. Time of Breach
+
+**Actual Breach:** Occurs on the due date or during performance.
+
+**Anticipatory Breach:** Occurs before performance becomes due.
+
+### 3. Nature of Breach
+
+**Actual Breach:** There is an actual failure to perform an obligation.
+
+**Anticipatory Breach:** There is a clear advance refusal or conduct making future performance impossible.
+
+### 4. Right to Sue
+
+**Actual Breach:** The aggrieved party can sue when the breach occurs.
+
+**Anticipatory Breach:** The aggrieved party can accept the repudiation and sue immediately or keep the contract alive until the due date.
+
+### 5. Options Available
+
+**Actual Breach:** The aggrieved party can seek remedies for the existing failure.
+
+**Anticipatory Breach:** The aggrieved party has the additional choice of accepting the advance repudiation or awaiting performance.
+
+### 6. Example
+
+**Actual Breach:** A promises to deliver goods on 10 January but fails to deliver them on 10 January.
+
+**Anticipatory Breach:** A promises to deliver goods on 10 January but informs B on 5 January that he will not deliver them.
+
+---
+
+## 7. Landmark Case Laws
+
+### A. Hochster v. De La Tour (1853)
+
+⭐ **Most important case for anticipatory breach.**
+
+**Facts:**
+
+- The defendant employed the plaintiff as a travelling courier.
+- The employment was supposed to commence on 1 June.
+- On 11 May, the defendant informed the plaintiff that his services were no longer required.
+- The plaintiff filed a suit for damages before 1 June.
+- The defendant argued that the plaintiff could not sue before the date of performance.
+
+**Judgment:**
+
+The court held that the plaintiff was entitled to sue immediately without waiting until 1 June.
+
+**Legal Principle:**
+
+In case of anticipatory breach, the aggrieved party may accept the repudiation and immediately claim damages before the date of performance.
+
+### B. Frost v. Knight (1872)
+
+**Facts:**
+
+- The defendant promised to marry the plaintiff after the death of his father.
+- During his father's lifetime, the defendant refused to fulfil his promise.
+- The plaintiff filed a suit without waiting for the father's death.
+
+**Judgment:**
+
+The court held that the plaintiff was entitled to bring an action immediately.
+
+**Legal Principle:**
+
+Anticipatory breach may also arise where performance depends upon a future event.
+
+---
+
+## 8. Remedies for Breach of Contract
+
+This portion is particularly important for **Winter 2025 — Q5 (10 Marks).**
+
+The following remedies are available, depending upon the circumstances:
+
+### A. Rescission of Contract
+
+The aggrieved party may terminate the contract when legally entitled and be released from further performance.
+
+### B. Suit for Damages — Sections 73–75
+
+The aggrieved party may claim monetary compensation for the loss suffered due to breach of contract.
+
+### C. Specific Performance
+
+The court may direct the defaulting party to perform the contractual obligation, subject to the provisions of the Specific Relief Act, 1963.
+
+### D. Injunction
+
+The court may restrain a party from committing an act contrary to an enforceable contractual obligation.
+
+### E. Quantum Meruit
+
+Quantum meruit means **as much as is earned**.
+
+In appropriate circumstances, a person who has already performed part of the work may claim reasonable remuneration for the work performed.
+
+---
+
+## 9. Conclusion
+
+Breach of contract occurs when a party fails or refuses to fulfil contractual obligations without lawful justification. It may be actual or anticipatory, depending upon the time and nature of the breach.
+
+The Indian Contract Act, 1872, protects the interests of the aggrieved party by providing remedies such as termination and compensation for the loss suffered.
+
+---
+
+## Quick Revision
+
+```text
+Section 37 — Obligation to perform
+Section 39 — Refusal to perform
+Section 73 — Compensation for breach
+Section 74 — Stipulated sum or penalty
+Section 75 — Compensation on rightful rescission
+
+Actual Breach:
+On due date or during performance.
+
+Anticipatory Breach:
+Before due date.
+
+Types of Anticipatory Breach:
+1. Express
+2. Implied
+
+Options:
+1. Accept breach and sue immediately.
+2. Keep contract alive and wait.
+
+Case Laws:
+Hochster v. De La Tour (1853)
+Frost v. Knight (1872)
+```
+
+## Easy Way to Remember
+
+Suppose you have agreed to deliver a motorcycle on **30 December**.
+
+- **20 December:** You inform the buyer that you will not deliver it. → Express anticipatory breach.
+- **25 December:** You sell the same motorcycle to someone else. → Implied anticipatory breach.
+- **30 December:** You refuse to deliver it when delivery becomes due. → Actual breach.
+
+## What to Write in the Examination
+
+**For Winter 2024 and May 2024 — 10 Marks:**
+
+1. Introduction.
+2. Definition and Section 39.
+3. Types of breach.
+4. Actual breach with examples.
+5. Anticipatory breach with examples.
+6. Six differences.
+7. Hochster v. De La Tour.
+8. Conclusion.
+
+**For Winter 2025 — 10 Marks:**
+
+1. Introduction and definition of anticipatory breach.
+2. Section 39.
+3. Express and implied anticipatory breach.
+4. Consequences of anticipatory breach.
+5. Hochster v. De La Tour.
+6. Five remedies for breach of contract.
+7. Conclusion.
+
+**For November 2023 — 5 Marks:**
+
+Write the definition, Section 39, both types with examples, one case law and a brief conclusion.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*What is breach of contract? State its kinds and distinguish actual from anticipatory breach.*
 
 ```text
         Delivery due on 10 January
@@ -193,52 +919,127 @@ The obligation is the same. The difference is **when** the refusal occurs.
 Anticipatory breach      Actual breach
 ```
 
-#### 4. Distinction
-
-| Basis | Actual breach | Anticipatory breach |
-|---|---|---|
-| Timing | On the due date or during performance. | Before performance is due. |
-| Conduct | Failure, refusal or defective performance of a duty already due. | A clear advance refusal, or conduct making performance impossible for the promisor. |
-| Evidence | Compare what was due with what was actually done. | Identify the words or conduct showing a definite intention or inability to perform. |
-| Right to act | The injured party may seek an appropriate remedy when the breach occurs. | The injured party may accept the repudiation and act immediately or keep the contract alive. |
-| Effect on future duties | A minor defect does not necessarily permit termination. | Acceptance of total repudiation ends future performance; affirming the contract keeps both sides bound. |
-
-#### 5. Legal consequences
-
-Under Section 73 the injured party may claim compensation for loss naturally arising from the breach or known by both parties, when contracting, to be a likely result. Remote losses are excluded. A breach does not automatically cancel every obligation.
-
-#### 6. Case — Hochster v. De La Tour (1853), English authority
-
-**Facts:** A courier was engaged for a journey starting in June. In May, the employer informed him that his services would not be required.\
-**Held:** The courier could sue before the agreed starting date.\
-**Principle:** Once a clear advance repudiation is accepted, the innocent party need not wait for the due date to claim damages.
-
-#### 7. Conclusion
-
-Actual breach concerns an obligation already due. Anticipatory breach gives the innocent party a choice before the due date. A mere fear of delay is not a definite refusal.
-
-> **For the November short note:** Write the definition, the two dates in the illustration, the two kinds and the right to compensation. The full comparison is for the 10-mark versions.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 9.4 · What is anticipatory breach? Explain the remedies for breach of contract.
+<a name="lesson-9-4"></a>
 
-**Sony Notes: pp. 69–70 (breach and consequences), pp. 77–85 (remedies) · Winter 2025 NEP, Q5 · 10 marks shared by both parts; no separate split printed**\
-**Law:** Indian Contract Act, Sections 39, 70 and 73–75; Specific Relief Act, 1963, as amended
+### 9.4 · Anticipatory breach and remedies
 
-#### 1. Introduction
+**Sony Notes: pp. 69–70, 77–85**
 
-A party may announce in advance that it will not keep its promise. The other party must first decide whether to accept that refusal. The remedy depends on that choice and the loss or right involved.
+- **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
-#### 2. Definition — Section 39
+> **Reading guide:** This is the remedies lesson paired with the explanation of anticipatory breach in 9.3. There is a single 10-mark total.
 
-Anticipatory breach occurs before performance is due when a party clearly refuses to perform its entire promise or voluntarily puts performance beyond its power. The refusal may be express or inferred from conduct.
+**Original answer · 22 December 2026**
 
-#### 3. Illustration
+<!-- original:9.4:1 -->
 
-A agrees to supply B with a machine on 10 January for ₹22,000. On 5 January A unequivocally refuses delivery. B accepts the refusal and reasonably buys an equivalent machine for ₹25,000. On proof of the facts, B may ordinarily claim the additional ₹3,000.
+# Question 1 — Remedies for Breach of Contract
+**Winter 2025 — Q5 | 10 Marks (including anticipatory breach)**
+**Sony Publication: Page 77**
 
-**Flowchart · Section 39 · The buyer’s choice**
+## 1. Introduction
+
+When one party fails or refuses to perform their contractual obligations without lawful justification, the other party may suffer financial loss or injury.
+
+The law provides various remedies to protect the rights of the aggrieved party and compensate them for the loss suffered due to breach of contract.
+
+These remedies are primarily governed by the Indian Contract Act, 1872, and the Specific Relief Act, 1963.
+
+## 2. Definition
+
+**A remedy for breach of contract is a legal means available to an aggrieved party to enforce contractual rights or obtain relief against the failure of another party to perform contractual obligations.**
+
+Anticipatory breach occurs when a party clearly refuses to perform or disables themselves from performing the contract before the due date.
+
+Under Section 39, the aggrieved party may accept such repudiation and terminate the contract immediately or keep the contract alive.
+
+## 3. Illustration
+
+A agrees to supply 100 bags of cement to B on 10 January.
+
+On 5 January, A informs B that he will not supply the cement.
+
+B purchases the cement from another supplier at a higher price.
+
+B may claim compensation from A for the additional reasonable expenditure caused by the breach.
+
+## 4. Remedies Available for Breach of Contract
+
+### A. Rescission of Contract — Page 77
+
+Rescission means cancellation of the contract.
+
+When one party commits a breach entitling the other party to terminate the contract, the aggrieved party may rescind it and be released from further performance.
+
+Under **Section 75**, a person who rightfully rescinds a contract is entitled to compensation for the damage sustained through its non-fulfilment.
+
+**Example:** A singer refuses to perform at a contracted event. The organiser may terminate the contract and claim compensation where entitled.
+
+### B. Suit for Damages — Page 78
+
+Damages are monetary compensation awarded to the aggrieved party for the loss suffered due to breach of contract.
+
+They are governed by **Sections 73–75**.
+
+**Example:** A agrees to sell goods to B for ₹50,000 but refuses to deliver them. B purchases equivalent goods from the market for ₹60,000.
+
+B may ordinarily recover the difference of ₹10,000 as damages.
+
+### C. Quantum Meruit — Page 81
+
+Quantum meruit is a Latin expression meaning **as much as is earned** or **as much as deserved**.
+
+It allows a person, in appropriate circumstances, to claim reasonable remuneration for work already performed or benefits provided.
+
+**Section 70** provides a relevant statutory basis where lawful, non-gratuitous work is performed and its benefit is enjoyed by another person.
+
+**Example:** A agrees to construct a house for B. After completing part of the work, B wrongfully prevents A from continuing.
+
+A may claim reasonable compensation for the work already performed, subject to the applicable legal conditions.
+
+### D. Specific Performance — Page 82
+
+Specific performance is a remedy under which the court directs the defaulting party to perform the contractual obligation.
+
+It is governed by the **Specific Relief Act, 1963**.
+
+**Example:** A agrees to sell a particular plot of land to B but subsequently refuses. B may approach the court to enforce the agreement, subject to statutory requirements.
+
+### E. Injunction — Page 85
+
+An injunction is an order of the court restraining a person from doing a particular act or directing them to perform a specified act.
+
+**Example:** A singer agrees to perform exclusively for a particular theatre but subsequently agrees to perform for a competing theatre.
+
+The court may restrain the singer from performing for the competing theatre if the legal requirements are satisfied.
+
+### F. Substituted Performance — Section 20, Specific Relief Act
+
+Under the 2018 amendment, an aggrieved party may, subject to the statutory conditions, arrange for performance through a third party or their own agency and recover the expenses actually incurred.
+
+Generally, written notice of at least 30 days must first be given to the defaulting party to perform.
+
+## 5. Landmark Case Law
+
+**Hochster v. De La Tour (1853)**
+
+The defendant employed the plaintiff as a travelling courier but repudiated the agreement before employment was due to commence.
+
+The court held that the plaintiff could immediately sue for damages without waiting until the date of performance.
+
+## 6. Conclusion
+
+The remedies for breach of contract protect the contractual rights of the aggrieved party. Depending upon the circumstances, the injured party may obtain compensation, terminate the contract or seek enforcement of contractual obligations.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*What is anticipatory breach? Explain the remedies for breach of contract.*
 
 ```text
         Seller refuses in advance
@@ -251,52 +1052,272 @@ A agrees to supply B with a machine on 10 January for ₹22,000. On 5 January A 
   without waiting      Stay ready to pay
 ```
 
-#### 4. Options of the innocent party
-
-- **Accept the repudiation:** Treat future performance as ended and claim damages immediately. The injured party should take reasonable steps to reduce the loss.
-- **Keep the contract alive:** Remain ready to perform one’s own obligations and require performance when due. The contract remains subject to later events, including a possible frustrating event.
-
-#### 5. Remedies for breach
-
-1. **Rescission and compensation — Sections 39 and 75.** Where termination is justified, the innocent party may end the contract and claim compensation for loss caused by non-fulfilment.
-2. **Damages — Sections 73–74.** Ordinary and contemplated losses may be recovered, not remote losses. Where the contract names a sum for breach, the court awards reasonable compensation not exceeding that sum. The full figure is not automatic.
-3. **Specific performance — Specific Relief Act, Sections 10, 14 and 16.** The court may enforce the promised act subject to statutory conditions and exclusions, including readiness and willingness. A party who has treated the contract as ended cannot also insist that the same contract be specifically performed.
-4. **Substituted performance — Specific Relief Act, Section 20.** Under the statutory procedure, first give written notice of at least 30 days calling for performance. On refusal or failure, the injured party may arrange actual performance through another person or its own agency and recover qualifying expenses. Once obtained, specific performance is barred, but compensation may still be claimed.
-5. **Injunction — Specific Relief Act, Sections 36–42.** A court may restrain a threatened breach of an enforceable negative promise or, in appropriate cases, require a necessary act. This does not ordinarily compel personal service.
-6. **Quantum meruit — reasonable payment for work.** Where the law permits recovery for a benefit already provided, the claimant may seek its reasonable value. Section 70 applies where a lawful, non-gratuitous act or delivery benefits another person who enjoys it. Part performance alone is not enough.
-
-#### 6. Case — Jawaharlal Wadhwa v. Haripada Chakroberty (1988)
-
-**Facts:** Following repudiation of a property agreement, the purchaser stopped paying instalments while seeking to rely on the continuing agreement.\
-**Held:** The Supreme Court upheld the award against the purchaser and explained the alternatives after repudiation.\
-**Principle:** A party may accept repudiation and seek damages, or affirm the contract and remain ready and willing to perform. It cannot treat the bargain as both terminated and continuing.
-
-#### 7. Conclusion
-
-The first question is whether the innocent party ended the contract or kept it alive. The second is which remedy fits that choice. The same loss cannot be recovered twice.
-
-> **Exam cue:** Section 39 explains the choice. Sections 73–75 explain compensation. Name the Specific Relief Act separately when discussing court orders.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 9.5 · Explain discharge by operation of law with suitable cases.
+<a name="lesson-9-5"></a>
 
-**Sony Notes: p. 71 · November 2023, Q7 · 10 marks · Scheme unconfirmed**\
-**Law:** Indian Contract Act, Sections 37 and 40; Transfer of Property Act, 1882, Section 111(d); applicable insolvency and instrument rules
+### 9.5 · Discharge by operation of law
 
-#### 1. Introduction
+**Sony Notes: p. 71**
 
-Sometimes the law changes or ends an obligation without the parties making a fresh agreement to discharge it. The consequences depend on the event and on the nature of the right or duty concerned.
+- **November 2023 · scheme unconfirmed · Q7 · 10 marks** — Elaborate discharge of contract by operation of law giving suitable cases.
 
-#### 2. Definition
+**Original answer · 22 December 2026**
 
-Discharge by operation of law means that a legal rule releases a party from an obligation, or ends an existing contractual relationship, when a specified event occurs. It is a general description, not a definition in a single section of the Contract Act.
+<!-- original:9.5:1 -->
 
-#### 3. Illustration
+## Q. Elaborate Discharge of Contract by Operation of Law Giving Suitable Cases. (10 Marks)
 
-A famous singer agrees to perform at B’s concert but dies before the event. B cannot compel A’s family to sing. If A had instead owed B an ordinary debt, B could ordinarily claim against A’s estate. Death has different effects because the duties are different.
+## 1. Introduction
 
-**Flowchart · Sections 37 and 40 · Singer or debtor?**
+Discharge by operation of law is an important method of terminating contractual obligations. In certain circumstances, the law itself brings contractual obligations to an end without requiring a fresh agreement between the parties.
+
+Such discharge takes place because of the occurrence of certain events recognised by law, such as death, insolvency, merger and unauthorised material alteration.
+
+## 2. Definition
+
+**Discharge by operation of law means the termination of contractual obligations by the application of legal principles or statutory provisions, without the necessity of mutual consent between the contracting parties.**
+
+Unlike discharge by agreement, discharge by operation of law takes place because of the legal consequences attached to a particular event.
+
+## 3. Illustration
+
+A famous artist enters into a contract with B to paint his portrait for ₹50,000.
+
+Before completing the painting, the artist dies.
+
+Since the contract involves the personal skill and talent of the artist, his legal representatives cannot be compelled to complete the painting.
+
+Therefore, the contractual obligation is discharged by operation of law.
+
+---
+
+## 4. Modes of Discharge by Operation of Law
+
+### A. Discharge by Death
+
+**Relevant Sections: 37 and 40 of the Indian Contract Act, 1872.**
+
+When a contract involves personal skill, ability, qualification or talent, the death of the person required to perform it discharges the obligation.
+
+Such contracts cannot ordinarily be performed by legal representatives.
+
+**Example:**
+
+A famous singer agrees to perform at a wedding for ₹2 lakh.
+
+Before the wedding, the singer dies.
+
+The singer's legal representatives cannot be compelled to perform in his place.
+
+The contract is discharged.
+
+**Exception:**
+
+When a contract does not involve personal skill, the death of the promisor does not necessarily discharge the contractual obligation.
+
+For example, if A borrows ₹1 lakh from B and subsequently dies, B may recover the amount from A's estate through his legal representatives, subject to the applicable law.
+
+**Remember:** Death discharges personal obligations, not every contractual obligation.
+
+### B. Discharge by Insolvency
+
+Insolvency is a financial condition in which a person is unable to pay their debts.
+
+When a person undergoes insolvency proceedings and obtains a legally effective order of discharge, they may be released from debts covered by that order, subject to statutory exceptions.
+
+The assets of the insolvent person may be administered and distributed among creditors according to the applicable insolvency law.
+
+**Example:**
+
+A businessman owes ₹20 lakh to several creditors but is unable to repay his debts.
+
+He undergoes insolvency proceedings and obtains an order of discharge covering those debts.
+
+The creditors cannot subsequently enforce the discharged debts against him personally.
+
+**Important:** Mere financial difficulty or inability to pay does not automatically discharge a contract. Legal proceedings and the applicable discharge provisions are necessary.
+
+### C. Discharge by Merger
+
+Merger takes place when an inferior right and a superior right relating to the same subject matter become vested in the same person in the same legal capacity.
+
+The inferior right merges into the superior right and ceases to exist separately.
+
+**Example:**
+
+A takes a house on rent from B for ₹10,000 per month.
+
+Subsequently, A purchases the entire house from B and becomes its absolute owner.
+
+A cannot remain both the landlord and tenant of the same property in the same capacity.
+
+Therefore, the tenancy rights merge into ownership rights, and the lease comes to an end.
+
+**Relevant provision:** Section 111(d) of the Transfer of Property Act, 1882.
+
+**Remember:** Smaller right merges into a greater right.
+
+### D. Discharge by Unauthorised Material Alteration
+
+A material alteration means an important change in a written contractual document that affects the rights and liabilities of the parties.
+
+When one party makes an unauthorised material alteration without the consent of the other party, the altered instrument may become unenforceable against the party who did not consent.
+
+Material alterations may include changes in:
+
+- Amount payable.
+- Rate of interest.
+- Date of payment.
+- Identity of the parties.
+- Important contractual obligations.
+
+**Example:**
+
+A borrows ₹50,000 from B and signs a written agreement.
+
+B subsequently changes the amount from ₹50,000 to ₹1,50,000 without obtaining A's consent.
+
+This amounts to an unauthorised material alteration.
+
+B cannot enforce the altered agreement against A.
+
+**Exception:** A minor correction that does not affect legal rights and liabilities does not ordinarily amount to a material alteration.
+
+---
+
+## 5. Landmark Case Laws
+
+### A. Seth Loonkaran Sethiya v. Ivan E. John (AIR 1977 SC 336)
+
+⭐ **Most important case for material alteration.**
+
+**Facts:**
+
+- The parties entered into a written agreement.
+- Material changes were subsequently made to the agreement.
+- These alterations affected the rights and liabilities of the parties.
+- The alterations were made without the consent of the affected defendants.
+
+**Judgment:**
+
+The Supreme Court held that the unauthorised material alterations rendered the agreement relied upon in the suit void against the non-consenting parties.
+
+**Legal Principle:**
+
+A material alteration made without the consent of the affected party may invalidate the instrument and discharge that party from liability under it.
+
+### B. Sambangi Applaswamy Naidu v. Behara Venkataramanayya Patro (1984)
+
+**Facts:**
+
+- A tenant was cultivating agricultural land under a lease.
+- The landlord subsequently mortgaged the same property to the tenant.
+- A dispute arose regarding whether the tenancy rights had merged with the mortgage rights.
+
+**Judgment:**
+
+The Supreme Court held that the lease and mortgage rights did not automatically merge merely because they related to the same property.
+
+The tenancy rights were kept in abeyance and revived upon redemption of the mortgage.
+
+**Legal Principle:**
+
+For merger to occur, the necessary legal conditions must be satisfied. Merely acquiring another interest in the same property does not automatically extinguish the original right.
+
+---
+
+## 6. Difference Between Discharge by Agreement and Discharge by Operation of Law
+
+### A. Meaning
+
+**Discharge by Agreement:** Contractual obligations are terminated or modified through mutual agreement.
+
+**Discharge by Operation of Law:** Contractual obligations are terminated because of the application of legal principles or statutory provisions.
+
+### B. Consent
+
+**Discharge by Agreement:** Mutual consent is required for novation, rescission and alteration under Section 62.
+
+**Discharge by Operation of Law:** Fresh mutual consent is not necessary.
+
+### C. Nature
+
+**Discharge by Agreement:** Voluntary in nature.
+
+**Discharge by Operation of Law:** Results from the legal consequences of particular circumstances.
+
+### D. Examples
+
+**Discharge by Agreement:**
+- Novation.
+- Rescission.
+- Alteration.
+
+**Discharge by Operation of Law:**
+- Death.
+- Insolvency.
+- Merger.
+- Unauthorised material alteration.
+
+---
+
+## 7. Conclusion
+
+Discharge by operation of law is an important mode of terminating contractual obligations. It takes place when certain legally recognised events occur, irrespective of whether the parties enter into a fresh agreement.
+
+Death in contracts involving personal skill, insolvency discharge, merger and unauthorised material alteration are important circumstances under which contractual obligations may come to an end by operation of law.
+
+---
+
+## Quick Revision
+
+### Memory Trick — DIMA
+
+- **D — Death**
+- **I — Insolvency**
+- **M — Merger**
+- **A — Alteration (Unauthorised Material Alteration)**
+
+### Important Sections and Case Laws
+
+```text
+Section 37 — Liability of representatives
+Section 40 — Personal performance
+Section 111(d) TPA — Merger
+
+Loonkaran Sethiya v. Ivan E. John
+— Material alteration (1977)
+
+Sambangi Applaswamy Naidu case
+— Merger (1984)
+```
+
+### Important Distinction for Examination
+
+Don't confuse the two types of alteration:
+
+- **Alteration with mutual consent:** Discharge by agreement under Section 62.
+- **Material alteration without consent:** Discharge by operation of law.
+
+## What to Write for 10 Marks
+
+1. Introduction.
+2. Definition.
+3. Illustration.
+4. Four modes of discharge with examples.
+5. Two landmark case laws.
+6. Conclusion.
+
+The difference between discharge by agreement and operation of law is supplementary. Include it if time permits.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Explain discharge by operation of law with suitable cases.*
 
 ```text
           Death of the promisor
@@ -309,56 +1330,403 @@ A famous singer agrees to perform at B’s concert but dies before the event. B 
    ends on death        bind the estate
 ```
 
-#### 4. Circumstances in which the law may discharge an obligation
-
-**A. Death where personal performance is essential.** Sections 37 and 40 distinguish personal skill from duties capable of performance through representatives. An artist’s promise to paint personally ends on death. A duty to deliver ordinary goods may survive against the estate.
-
-**B. Insolvency.** An effective discharge under the applicable insolvency law may release a debtor from debts covered by it. Financial difficulty or the mere filing of an insolvency application does not, by itself, cancel every debt.
-
-**C. Merger of interests.** Under Section 111(d) of the Transfer of Property Act, a lease ends when the landlord’s and tenant’s interests in the whole property vest at the same time in the same person in the same right. For example, the sole tenant buys the landlord’s entire ownership outright in the tenant’s own name. There is then no separate landlord–tenant relationship to continue.
-
-**D. Unauthorised material alteration.** A party who makes an unauthorised change to an instrument that materially changes rights or liabilities may lose the right to enforce that instrument against a non-consenting party. Changing the scope of a payment clause is different from correcting a harmless spelling mistake. This rule does not automatically extinguish every independent underlying claim.
-
-#### 5. Decided cases
-
-**Sambangi Applaswamy Naidu v. Behara Venkataramanayya Patro (1984)**
-
-- **Facts:** Tenants later became mortgagees of the same property. The owners sought physical possession when the mortgage was redeemed.
-- **Held:** The Supreme Court found no automatic merger of the lease and mortgage. On the terms of the deeds, the tenancy rights revived on redemption.
-- **Principle:** Holding two interests is not enough. The legal conditions for merger must be satisfied.
-
-**Seth Loonkaran Sethiya v. Ivan E. John (AIR 1977 SC 336)**
-
-- **Facts:** The agreement relied upon in the suit had been altered without the affected defendants’ consent. The changes included wording that expanded a commission clause.
-- **Held:** The Supreme Court found the changes material because they substantially varied legal rights and liabilities. The altered deed could not support the claim.
-- **Principle:** An unauthorised material alteration differs from a change agreed by both sides under Section 62.
-
-#### 6. Conclusion
-
-Identify exactly what ends: a personal duty, a covered debt, a lease or the enforceability of a particular instrument. The law does not necessarily release every obligation between the parties.
-
-> **Quick recall:** Death · Insolvency · Merger · Material alteration. For each, add the condition that makes the rule apply.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 9.6 · Discuss the doctrine of frustration and its application under the Indian Contract Act.
+<a name="lesson-9-6"></a>
 
-**Sony Notes: pp. 71–72 · November 2023, Q5 · 10 marks · Scheme unconfirmed**\
-**Law:** Section 56, second paragraph; Sections 32 and 65
+### 9.6 · Doctrine of frustration
 
-#### 1. Introduction
+**Sony Notes: pp. 71–72**
 
-A contract may be valid and possible when made, yet a later event may destroy the very basis on which the parties agreed. The doctrine of frustration explains when the law releases them from future performance.
+- **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
 
-#### 2. Definition — Section 56, second paragraph
+> **Reading guide:** This lesson was followed by a correction: omit the headings on types of impossibility and the initial-versus-supervening comparison for a frustration-only question. Both passages are retained below.
 
-Frustration occurs when a subsequent event beyond the parties’ control makes the promised act impossible or unlawful, or so fundamentally changes the circumstances that the agreed performance is no longer possible in substance. The contract becomes void when the impossibility or illegality arises.
+**Exam correction from the follow-up · 22 December 2026**
 
-#### 3. Illustration
+<!-- original:9.6:1 -->
 
-B pays A an advance to hire a particular hall for a wedding. Before the wedding, the hall is destroyed by an accidental fire for which neither party is responsible. If the bargain concerns that specific hall and no applicable term provides otherwise, it can no longer be performed. A must restore the advance under Section 65.
+Section 56 contains three paragraphs:
 
-**Flowchart · Sections 32 and 56 · Which rule applies?**
+- **Paragraph 1 — Initial impossibility:** Not directly relevant to frustration because the agreement was impossible from the beginning.
+- **Paragraph 2 — Supervening impossibility:** Directly relevant. This is the foundation of the Doctrine of Frustration.
+- **Paragraph 3 — Compensation for known impossibility:** Not directly relevant to this question. It is a compensation provision, not a separate type of impossibility.
+
+Only the second paragraph requires detailed explanation here.
+
+## Corrected Answer Structure — 10 Marks
+
+1. Introduction.
+2. Definition of Doctrine of Frustration — Section 56.
+3. Illustration.
+4. Essentials of Doctrine of Frustration.
+5. Circumstances under which the doctrine applies.
+6. Exceptions — When the doctrine does not apply.
+7. Legal effects and restitution under Section 65.
+8. Landmark case laws.
+   - Taylor v. Caldwell.
+   - Satyabrata Ghose v. Mugneeram Bangur.
+9. Conclusion.
+
+**Remove these two headings from the previous answer:**
+- Types of Impossibility Under Section 56.
+- Difference Between Initial and Supervening Impossibility.
+
+They can be prepared separately if the question specifically asks about impossibility of performance.
+
+<!-- end original -->
+
+**Full original lesson; apply the correction above · 22 December 2026**
+
+<!-- original:9.6:2 -->
+
+## Q. Discuss the Doctrine of Frustration and its applicability with reference to the provisions of the Indian Contract Act. (10 Marks)
+
+## 1. Introduction
+
+The Doctrine of Frustration is an important principle of contract law that provides relief to contracting parties when the performance of a contract becomes impossible or unlawful due to subsequent events beyond their control.
+
+Generally, every party to a contract is bound to perform their contractual obligations. However, the law does not compel a person to perform an impossible act.
+
+The Doctrine of Frustration is recognised under Section 56 of the Indian Contract Act, 1872.
+
+It is based on the legal maxim **Lex Non Cogit Ad Impossibilia**, which means **the law does not compel a person to do the impossible.**
+
+## 2. Definition
+
+The Doctrine of Frustration means the discharge of a valid contract when, after its formation, an event beyond the control of the parties makes its performance impossible, unlawful or fundamentally different from what was originally contemplated.
+
+According to the second paragraph of **Section 56 of the Indian Contract Act, 1872:**
+
+> A contract to do an act which, after the contract is made, becomes impossible, or, by reason of some event which the promisor could not prevent, unlawful, becomes void when the act becomes impossible or unlawful.
+
+## 3. Illustration
+
+A agrees to provide his marriage hall to B for a wedding on 20 December for ₹1 lakh.
+
+On 15 December, the marriage hall is completely destroyed by an accidental fire without the fault of either party.
+
+Since the particular marriage hall no longer exists, performance of the contract becomes impossible.
+
+The contract becomes void under Section 56, and both parties are discharged from their future contractual obligations.
+
+---
+
+## 4. Essentials of the Doctrine of Frustration
+
+### A. Existence of a Valid Contract
+
+There must be a valid and enforceable contract between the parties at the time of its formation.
+
+### B. Occurrence of a Subsequent Event
+
+The event causing impossibility must occur after the formation of the contract.
+
+### C. Event Beyond the Control of the Parties
+
+The event must not arise due to the fault, deliberate act or negligence of the party claiming frustration.
+
+### D. Impossibility or Illegality of Performance
+
+The subsequent event must make performance impossible, unlawful or fundamentally different from the original contractual obligation.
+
+### E. Destruction of the Foundation of the Contract
+
+The event must substantially destroy the basic purpose or foundation upon which the contract was entered into.
+
+### F. Risk Not Already Provided for in the Contract
+
+Where the contract itself provides for the event and its consequences through an applicable force majeure clause, the matter is generally governed by Section 32 rather than Section 56.
+
+---
+
+## 5. Types of Impossibility Under Section 56
+
+### A. Initial Impossibility
+
+When an act is impossible from the very beginning, the agreement is void ab initio.
+
+**Example:** A agrees to pay B ₹1 lakh if B discovers hidden treasure through magic.
+
+Such an agreement is void from the beginning.
+
+Strictly speaking, this is initial impossibility, not subsequent frustration.
+
+### B. Subsequent or Supervening Impossibility
+
+When a contract is valid at the time of formation but its performance subsequently becomes impossible or unlawful, the contract becomes void when the impossibility arises.
+
+**Example:** A agrees to deliver a particular horse to B. Before delivery, the horse dies due to natural causes without any fault of A.
+
+The contract becomes void.
+
+This is the actual application of the Doctrine of Frustration.
+
+### C. Compensation for Known Impossibility
+
+When a person promises to perform an act that they knew, or with reasonable diligence ought to have known, was impossible or unlawful, while the other party was unaware of it, the promisor must compensate the other party for the resulting loss.
+
+**Example:** A knowingly promises to sell a particular vehicle that has already been destroyed, while B is unaware of its destruction and incurs expenses relying on A's promise.
+
+B may claim compensation under the third paragraph of Section 56.
+
+---
+
+## 6. Circumstances Under Which the Doctrine of Frustration Applies
+
+### A. Destruction of Subject Matter
+
+When the subject matter essential to the contract is destroyed without the fault of either party, the contract may become void.
+
+**Example:** A particular concert hall is destroyed by fire before the scheduled concert.
+
+**Case law:** Taylor v. Caldwell (1863).
+
+### B. Death or Personal Incapacity
+
+When a contract requires personal skill or qualification, the death or incapacity of the person concerned may make performance impossible.
+
+**Example:** A famous singer agrees to perform at a concert but dies before the scheduled performance.
+
+The contract becomes void.
+
+### C. Change in Law
+
+When a subsequent change in law makes contractual performance unlawful, the contract becomes void.
+
+**Example:** A agrees to export a particular product to another country. Before delivery, the government legally prohibits the export of that product.
+
+The contract becomes void if lawful performance is no longer possible.
+
+### D. Outbreak of War
+
+When war makes the performance of a contract unlawful or impossible, the contract may be discharged.
+
+**Example:** An Indian trader agrees to supply goods to a foreign country. Subsequently, war breaks out, and trading with that country is prohibited.
+
+The contract becomes void.
+
+### E. Non-Occurrence of an Essential Event
+
+When the performance of a contract is based upon the occurrence of a particular event and that event does not take place, the contract may be frustrated if its common foundation is destroyed.
+
+**Example:** A hires a room specifically to watch a royal procession. The procession is cancelled.
+
+The basic purpose of hiring the room is defeated.
+
+**Case law:** Krell v. Henry (1903).
+
+### F. Government Intervention
+
+Government action such as compulsory acquisition, prohibition or restrictions may frustrate a contract if it fundamentally prevents its performance.
+
+**Example:** A agrees to construct a building on a particular plot. Before construction begins, the government permanently acquires the entire plot for a public project.
+
+---
+
+## 7. Exceptions — When the Doctrine of Frustration Does Not Apply
+
+### A. Commercial Hardship
+
+A contract does not become void merely because its performance becomes more expensive or less profitable.
+
+**Example:** A agrees to supply cement at ₹400 per bag. Subsequently, the market price increases to ₹600 per bag.
+
+A cannot ordinarily refuse performance merely because he will suffer a financial loss.
+
+### B. Financial Difficulty
+
+A person's inability to arrange money does not ordinarily amount to frustration.
+
+**Example:** A agrees to purchase a car but later faces financial difficulties.
+
+He cannot automatically escape his contractual liability.
+
+### C. Self-Induced Impossibility
+
+When impossibility arises because of the deliberate act or fault of the promisor, the doctrine does not apply.
+
+**Example:** A agrees to sell his motorcycle to B but deliberately sells it to C.
+
+A cannot claim frustration. This amounts to breach of contract.
+
+### D. Availability of Alternative Performance
+
+If the contract can still be performed through a permissible alternative method, mere difficulty or additional cost does not ordinarily discharge the contract.
+
+### E. Temporary Impossibility
+
+A temporary interruption does not necessarily frustrate a contract unless the delay destroys its fundamental purpose.
+
+**Example:** Construction work is temporarily suspended due to government restrictions, but it can reasonably resume later without defeating the contract's purpose.
+
+---
+
+## 8. Effects of the Doctrine of Frustration
+
+1. **Contract becomes void:** The contract becomes void when the supervening impossibility or illegality arises.
+
+2. **Automatic discharge:** The parties are discharged from future performance by operation of law.
+
+3. **No mutual consent required:** The parties need not enter into a separate cancellation agreement.
+
+4. **No damages for the frustrating event:** Neither party is ordinarily liable for non-performance caused solely by genuine frustration.
+
+5. **Restitution under Section 65:** Benefits received under a contract that subsequently becomes void must be restored or compensated for.
+
+**Example:** A pays ₹50,000 in advance to book a particular marriage hall. The hall is subsequently destroyed in an accidental fire before the event.
+
+The advance must ordinarily be returned under Section 65.
+
+---
+
+## 9. Landmark Case Laws
+
+### A. Taylor v. Caldwell (1863)
+
+⭐ **Important English case**
+
+**Facts:**
+
+- The plaintiff hired a music hall from the defendant for conducting concerts.
+- Before the scheduled concerts, the music hall was destroyed by accidental fire.
+- Neither party was responsible for the destruction.
+- The plaintiff claimed damages for non-performance.
+
+**Judgment:**
+
+The court held that the continued existence of the music hall was essential to the performance of the contract.
+
+Since the hall was destroyed without the fault of either party, both parties were discharged from their obligations.
+
+**Legal Principle:**
+
+Destruction of the essential subject matter may discharge a contract.
+
+### B. Krell v. Henry (1903)
+
+**Facts:**
+
+- Henry hired a room from Krell to watch the coronation procession of King Edward VII.
+- The coronation procession was postponed due to the King's illness.
+- Henry refused to pay the remaining rent.
+
+**Judgment:**
+
+The court held that the common foundation of the contract was defeated because the procession did not take place as contemplated.
+
+**Legal Principle:**
+
+A contract may be frustrated even when physical performance remains possible if its fundamental common purpose is destroyed.
+
+### C. Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)
+
+⭐ **Most important Indian case for your examination**
+
+**Facts:**
+
+- A developer entered into an agreement for the sale of land after its development.
+- During the Second World War, the government requisitioned the land.
+- The developer claimed that the contract had become impossible to perform.
+
+**Judgment:**
+
+The Supreme Court held that the word *impossible* under Section 56 is not restricted to physical or literal impossibility.
+
+However, in this particular case, the government requisition was temporary, and no definite time limit had been fixed for development. Therefore, the contract was not frustrated.
+
+**Legal Principle:**
+
+Frustration applies when a subsequent event fundamentally destroys the foundation of the contract. Mere temporary difficulty is insufficient.
+
+### D. Energy Watchdog v. CERC (2017)
+
+**Facts:**
+
+- Power-generating companies entered into long-term power purchase agreements.
+- Changes in Indonesian regulations increased the price of imported coal.
+- The companies sought relief on the ground that performance had become commercially difficult.
+
+**Judgment:**
+
+The Supreme Court held that an increase in the cost of performance alone does not amount to frustration where performance remains possible.
+
+**Legal Principle:**
+
+Commercial hardship or increased expenditure does not, by itself, discharge a contract.
+
+---
+
+## 10. Difference Between Initial and Supervening Impossibility
+
+**Initial Impossibility**
+- Exists at the time of formation.
+- Agreement is void from the beginning.
+- Governed by the first paragraph of Section 56.
+- Example: Discovering treasure through magic.
+
+**Supervening Impossibility**
+- Arises after the formation of a valid contract.
+- Contract becomes void subsequently.
+- Governed by the second paragraph of Section 56.
+- Example: Destruction of a marriage hall before the wedding.
+
+## 11. Conclusion
+
+The Doctrine of Frustration is an important exception to the general rule that contractual obligations must be performed. It provides relief when subsequent events beyond the control of the parties make performance impossible, unlawful or fundamentally different from what was originally contemplated.
+
+However, mere inconvenience, financial difficulty or commercial hardship does not amount to frustration.
+
+---
+
+## Quick Revision
+
+```text
+Section 32 — Contractual contingencies
+Section 56 — Doctrine of Frustration
+Section 65 — Restitution
+
+Section 56 contains three parts:
+
+1. Initial impossibility
+   → Void from beginning.
+
+2. Supervening impossibility
+   → Contract subsequently becomes void.
+
+3. Known impossibility
+   → Compensation where applicable.
+```
+
+### Important Case Laws to Memorise
+
+- **Taylor v. Caldwell (1863)** — Destruction of subject matter.
+- **Krell v. Henry (1903)** — Failure of fundamental purpose.
+- **Satyabrata Ghose (1954)** — Meaning of impossibility under Indian law.
+- **Energy Watchdog (2017)** — Commercial hardship is insufficient.
+
+## What to Write for 10 Marks
+
+1. Introduction and legal maxim.
+2. Definition under Section 56.
+3. Illustration.
+4. Essentials of frustration.
+5. Three paragraphs of Section 56.
+6. Circumstances of applicability.
+7. Exceptions.
+8. Taylor v. Caldwell and Satyabrata Ghose.
+9. Legal effects and Section 65.
+10. Conclusion.
+
+You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell and Satyabrata Ghose.**
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Discuss the doctrine of frustration and its application under the Indian Contract Act.*
 
 ```text
         Fire destroys wedding hall
@@ -371,68 +1739,85 @@ B pays A an advance to hire a particular hall for a wedding. Before the wedding,
      Section 32            Section 56
 ```
 
-#### 4. Conditions for application
-
-1. A valid contract existed and performance was possible when it was made.
-2. A material event occurred afterwards, before performance was complete.
-3. The party relying on frustration did not cause the event by its own fault or choice.
-4. The event made the act impossible or unlawful, or destroyed the foundation of the bargain. Greater expense alone does not meet this test.
-5. The court must check whether the contract already provides for the event. If it does, apply that clause and its conditions first.
-
-#### 5. Application and limits
-
-- **Destruction of subject matter:** The only specified venue or article is destroyed without fault.
-- **Personal incapacity:** A particular performer becomes unable to perform on the only agreed date and no substitute would fulfil the bargain.
-- **Supervening illegality:** A later legal prohibition makes the agreed act unlawful.
-- **Delay:** Delay can frustrate a contract if it defeats the whole purpose. A temporary interruption that leaves the purpose intact is ordinarily insufficient.
-- **Commercial hardship:** A rise in prices, loss of profit or shortage of funds does not by itself discharge the contract.
-
-#### 6. Legal effects
-
-The contract becomes void by law when the frustrating event takes effect. Neither party need perform the future obligations affected. Under Section 65 a person who received an advantage must restore it or compensate the person who provided it. Frustration without fault does not itself give a claim for breach damages. A claim arising from an earlier breach is a separate question.
-
-#### 7. Decided cases
-
-**Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)**
-
-- **Facts:** Land forming part of a development scheme was temporarily requisitioned by the government during wartime.
-- **Held:** The Supreme Court found that the interruption did not destroy the basis of the bargain. The contract was not frustrated.
-- **Principle:** Impossibility is not confined to physical impossibility, but the change must go to the root of the contract.
-
-**Energy Watchdog v. Central Electricity Regulatory Commission (2017)**
-
-- **Facts:** Power producers faced increased costs of imported coal and sought relief under their power purchase agreements.
-- **Held:** The rise in fuel prices did not establish force majeure or frustration on that ground. The Court considered a separate contractual change-in-law issue independently.
-- **Principle:** If the contract provides for the event, examine the clause under Section 32. An event outside the bargain is tested under Section 56. Cost increases alone are insufficient.
-
-#### 8. Conclusion
-
-The question is whether the parties can still carry out the bargain they made, not whether the bargain remains profitable. If its foundation is destroyed without fault and no applicable contractual term governs the event, Section 56 may discharge the parties.
-
-> **Quick recall:** Valid at first → later event → check the contract → test impossibility → restore benefits. For a frustration question, focus on paragraph 2, not all three paragraphs of Section 56.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 9.7 · Write a short note on impossibility of performance.
+<a name="lesson-9-7"></a>
 
-**Sony Notes: pp. 71–72 (subsequent impossibility); p. 50 (contingent contracts) · May 2024, Q1(e) · 5 marks inferred for one ambiguous entry · Scheme unconfirmed**\
-**Law:** Sections 31–36, 56 and 65
+### 9.7 · Impossibility and contingent contracts
 
-The reprint places “Impossibility of performance” and “Contingent contract” together. They are not verified as separate options. The short note below covers impossibility; the distinction at the end covers the second phrase.
+**Sony Notes: pp. 71–72; p. 50 for contingency**
 
-#### 1. Introduction
+- **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
-The legal result of impossibility depends on when the act became impossible. There is a difference between a promise that could never be performed and a valid contract defeated by a later event.
+> **Reading guide:** Cross-reference to the same May Q1(e) in Chapter 7, not a new question. See 7.1 for the contingent contract answer.
 
-#### 2. Definition — Section 56
+**Original answer · 23 December 2026**
 
-Impossibility of performance means that the act promised is impossible in itself or becomes impossible or unlawful after the contract is made.
+<!-- original:9.7:1 -->
 
-#### 3. Illustration
+## Q. Write a short note on Impossibility of Performance. (5-Mark Preparation)
 
-A agrees to perform at B’s theatre on a fixed night. A later becomes seriously ill and cannot perform that night. Where A’s own performance was essential and the illness was beyond A’s control, A is excused from performing. An advance received for that performance must be returned.
+### 1. Introduction
 
-**Flowchart · Section 56 · Compare initial and later impossibility**
+The law does not compel a person to perform an act that is impossible. The Indian Contract Act recognises this principle under Section 56.
+
+It is based upon the legal maxim:
+
+> Lex non cogit ad impossibilia.
+
+**Meaning:** The law does not compel a person to do the impossible.
+
+### 2. Definition
+
+Impossibility of performance means a situation in which the performance of a contractual obligation is impossible from the beginning or becomes impossible or unlawful subsequently.
+
+### 3. Illustration
+
+A agrees to provide his marriage hall to B for a wedding.
+
+Before the wedding, the hall is completely destroyed by an accidental fire without the fault of either party.
+
+The performance of the contract becomes impossible, and the contract becomes void under Section 56.
+
+### 4. Types of Impossibility
+
+**① Initial Impossibility**
+
+When the act is impossible from the beginning, the agreement is void ab initio.
+
+**Example:** A promises to discover hidden treasure by magic.
+
+**② Subsequent or Supervening Impossibility**
+
+When a valid contract subsequently becomes impossible or unlawful to perform because of an event beyond the parties' control, the contract becomes void.
+
+Examples:
+
+- Destruction of the subject matter.
+- Death in contracts involving personal skill.
+- Subsequent change in law prohibiting performance.
+
+### 5. Landmark Case Law
+
+**Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)**
+
+**Facts:** The government temporarily requisitioned land involved in a development agreement.
+
+**Judgment:** The Supreme Court held that temporary requisition had not destroyed the foundation of the contract.
+
+**Legal Principle:** Mere difficulty or delay does not necessarily amount to impossibility of performance.
+
+### 6. Conclusion
+
+Section 56 protects contracting parties where performance is genuinely impossible or subsequently becomes unlawful. However, mere inconvenience or increased expenditure does not ordinarily excuse performance.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Write a short note on impossibility of performance.*
 
 ```text
        Act impossible without fault
@@ -445,44 +1830,241 @@ A agrees to perform at B’s theatre on a fixed night. A later becomes seriously
    the beginning        when impossible
 ```
 
-#### 4. Rules
-
-- **Initial impossibility:** An agreement to do an act impossible in itself is void from the beginning. The Act gives the example of discovering treasure by magic.
-- **Subsequent impossibility or illegality:** A valid contract becomes void when the promised act later becomes impossible or unlawful in the circumstances described in Section 56.
-- **Compensation for known impossibility:** If the promisor knew, or with reasonable diligence might have known, of the impossibility or illegality, while the promisee did not, the promisor must compensate the promisee for resulting loss from non-performance. This is a rule about compensation, not a third type of impossibility.
-
-#### 5. Case — Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)
-
-**Facts:** The government temporarily requisitioned land under development.\
-**Held:** The contract was not frustrated.\
-**Principle:** An obstacle does not discharge a contract unless it defeats the agreed performance in substance.
-
-#### 6. Conclusion
-
-An initially impossible act prevents a valid obligation from arising. A later impossibility can end an obligation that was valid at first.
-
-> **If the question also asks about contingency:** Under Section 31, the promised act depends on a separate collateral event. An insurer’s payment depends on a covered fire. The insurer can pay; the fire determines whether payment is due. Under Section 36 an agreement dependent on an impossible event is void. Under Section 56 the obstacle concerns performance of the promised act itself.
+[Back to questions](#previous-year-questions)
 
 ---
 
+<a name="lesson-9-8"></a>
+
 ### 9.8 · Explain appropriation of payments.
 
-**Sony Notes: p. 74 · No standalone year or question in the five indexed papers · 5 marks suggested for revision**\
-**Law:** Sections 59–61
+**Sony Notes: p. 74**
 
-#### 1. Introduction
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-A debtor may owe the same creditor several separate debts. When a payment is insufficient to clear them all, the parties need to know which debt has been reduced or discharged.
+**Original answer · 22 December 2026**
 
-#### 2. Definition — Sections 59–61
+<!-- original:9.8:1 -->
 
-Appropriation of payments means applying a payment to one or more of several distinct debts owed by the same debtor to the same creditor.
+## Q. Explain the rules regarding Appropriation of Payments. (5 Marks)
 
-#### 3. Illustration
+### 1. Introduction
 
-A owes B ₹10,000 on a January loan and ₹20,000 on a February loan. A pays ₹10,000 and tells B to apply it to the February loan. If B accepts the payment, B must apply it as directed. The January debt remains ₹10,000, and the February balance is ₹10,000.
+Sometimes a debtor owes several distinct debts to the same creditor. When the debtor makes a payment that is insufficient to discharge all the debts, a question arises as to which particular debt the payment should be applied.
 
-**Flowchart · Sections 59–61 · Separate debts, same creditor**
+The Indian Contract Act, 1872, provides certain rules for determining the application of such payments under Sections 59, 60 and 61.
+
+### 2. Definition
+
+**Appropriation of payments means the process of adjusting a payment made by a debtor against a particular debt when several distinct debts are due to the same creditor.**
+
+### 3. Illustration
+
+Suppose A borrows money from B on three different occasions.
+
+```text
+January  — ₹10,000
+February — ₹20,000
+March    — ₹30,000
+```
+
+A subsequently pays ₹10,000 to B.
+
+The question arises whether the payment should be adjusted against the January, February or March debt.
+
+The process of determining which debt should be discharged is known as appropriation of payments.
+
+---
+
+## 4. Rules Regarding Appropriation of Payments
+
+### A. Appropriation by Debtor — Section 59
+
+When a debtor owes several distinct debts to the same creditor and makes a payment indicating the particular debt against which it should be adjusted, the creditor, if accepting the payment, must follow the debtor's instructions.
+
+The indication may be:
+
+- **Express:** Clearly communicated by the debtor.
+- **Implied:** Understood from the circumstances.
+
+**Example:**
+
+A owes B three different debts. A pays ₹10,000 and specifically instructs B to adjust it against the January debt.
+
+B must apply the payment accordingly if he accepts it.
+
+**Remember:** The first right of appropriation belongs to the debtor.
+
+### B. Appropriation by Creditor — Section 60
+
+When the debtor makes a payment without specifying the debt against which it should be adjusted, and the circumstances provide no indication, the creditor may apply the payment at their discretion.
+
+The creditor may adjust the payment against any lawful debt actually due and payable, including a time-barred debt.
+
+**Example:**
+
+A owes B three different debts.
+
+A pays ₹10,000 without giving any instructions.
+
+B may adjust the payment against any of the three lawful debts that are due and payable.
+
+**Remember:** If the debtor remains silent, the creditor gets the choice.
+
+### C. Appropriation by Law — Section 61
+
+When neither the debtor nor the creditor makes any appropriation, the law determines how the payment should be adjusted.
+
+The following rules apply:
+
+- Payment is adjusted against the oldest debt first.
+- Time-barred debts are also included.
+- If debts are of equal standing, payment is distributed proportionately.
+
+**Example 1 — Oldest debt first**
+
+A owes B:
+
+- January — ₹10,000
+- February — ₹20,000
+- March — ₹30,000
+
+A pays ₹10,000, and neither party specifies the debt.
+
+The payment will be adjusted against the January debt because it is the oldest.
+
+**Example 2 — Proportionate payment**
+
+A owes B two debts of equal standing:
+
+- First debt — ₹10,000
+- Second debt — ₹20,000
+
+A pays ₹15,000 without appropriation by either party.
+
+The payment will be distributed proportionately:
+
+- First debt — ₹5,000
+- Second debt — ₹10,000
+
+---
+
+## 5. Landmark Case Law
+
+### Industrial Credit and Development Syndicate Ltd. v. Smt. Smithaben H. Patel (1999)
+
+**Facts:**
+
+A dispute arose regarding whether a payment made towards a single debt should be adjusted against the principal amount or interest.
+
+**Judgment:**
+
+The Supreme Court held that Sections 59–61 apply when a debtor owes several distinct debts to the same creditor.
+
+They do not apply merely because principal and interest are payable under a single debt.
+
+**Legal Principle:** Appropriation of payments requires several distinct debts, not merely different components of the same debt.
+
+---
+
+## 6. Conclusion
+
+Appropriation of payments ensures the proper adjustment of payments when several debts are outstanding between the same parties.
+
+Sections 59, 60 and 61 give priority to the debtor's intention, followed by the creditor's discretion and finally the rules prescribed by law.
+
+---
+
+## Quick Revision
+
+```text
+Section 59 — Debtor decides.
+Section 60 — Creditor decides.
+Section 61 — Law decides.
+```
+
+### Memory Trick — DCL
+
+- **D — Debtor**
+- **C — Creditor**
+- **L — Law**
+
+If neither party decides, the oldest debt is discharged first.
+
+<!-- end original -->
+
+**Follow-up: the case explained in simpler terms · 22 December 2026**
+
+<!-- original:9.8:2 -->
+
+## Case: ICDS Ltd. v. Smithaben H. Patel (1999)
+
+Let's understand this case using a simple example.
+
+### 1. Facts
+
+Suppose you borrow money from a bank.
+
+- Principal amount (original loan) — ₹50,000
+- Outstanding interest — ₹5,000
+
+You make a payment of ₹15,000 and tell the bank:
+
+> "Deduct this ₹15,000 from my principal amount, not from my interest."
+
+However, the bank wants to deduct the interest first and then adjust the remaining amount against the principal.
+
+The dispute reaches the court.
+
+### 2. Main Issue
+
+Can the borrower decide whether the payment should be adjusted against the principal amount or interest under Section 59?
+
+### 3. Supreme Court Judgment
+
+The Supreme Court said **No.**
+
+Sections 59–61 apply when a person owes **multiple separate debts**, not when a person owes principal and interest on a single debt.
+
+In this case, the court held that the payment must follow the court decree. In the absence of specific directions or a different agreement, interest and costs are adjusted first, followed by the principal.
+
+Using our example, assuming no additional costs:
+
+- ₹15,000 — Payment received.
+- ₹5,000 — Interest cleared first.
+- ₹10,000 — Adjusted against principal.
+- ₹40,000 — Remaining principal.
+
+### 4. Why Does Section 59 Not Apply?
+
+**Situation A — Multiple loans**
+- Personal loan.
+- Car loan.
+- Home loan.
+
+These are three separate debts. Section 59 can apply.
+
+**Situation B — Single loan**
+- Principal amount.
+- Interest on that loan.
+
+These are two components of the same debt. Section 59 does not apply.
+
+---
+
+## What to Write in the Examination
+
+**ICDS Ltd. v. Smithaben H. Patel (1999)**
+
+In this case, a dispute arose regarding the adjustment of payment towards principal and interest. The Supreme Court held that Sections 59 to 61 of the Indian Contract Act apply only when a debtor owes several distinct debts to the same creditor. They do not apply to principal and interest arising from a single debt.
+
+**Just remember one line: Principal and interest are not two separate debts.**
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Explain appropriation of payments.*
 
 ```text
              Payment accepted
@@ -495,27 +2077,7 @@ A owes B ₹10,000 on a January loan and ₹20,000 on a February loan. A pays �
      Section 59            Section 60
 ```
 
-**If neither chooses:** Section 61 applies the payment to the oldest debt first, or proportionately to debts of equal standing.
-
-#### 4. Order of appropriation
-
-1. **Debtor directs — Section 59.** The debtor’s express instruction, or a direction implied by the circumstances, governs if the creditor accepts the payment.
-2. **Creditor chooses — Section 60.** If nothing indicates the debtor’s choice, the creditor may apply the money to any lawful debt actually due and payable, even one whose recovery by suit is time-barred.
-3. **Law decides — Section 61.** If neither side appropriates, debts are paid in chronological order, oldest first, including time-barred debts. Debts of equal standing are paid proportionately.
-
-**Equal-standing example:** If the debts of ₹10,000 and ₹20,000 rank equally and neither party allocates a payment of ₹15,000, the law applies ₹5,000 to the first and ₹10,000 to the second. The split follows the size of the debts, not an equal division of the payment.
-
-#### 5. Case — Industrial Credit and Development Syndicate Ltd. v. Smithaben H. Patel (1999)
-
-**Facts:** A dispute arose over how payments under a decree should be credited between principal and interest.\
-**Held:** The Supreme Court held that Sections 59–61 did not govern the division of principal and interest on a single debt.\
-**Principle:** First check whether several distinct debts exist. For one debt, examine the decree, agreement and applicable payment rules instead.
-
-#### 6. Conclusion
-
-An accepted direction from the debtor comes first. If none exists, the creditor may choose. Only if neither chooses does the law supply the order.
-
-> **Quick recall — DCL:** Debtor → Creditor → Law.
+[Back to questions](#previous-year-questions)
 
 ---
 

@@ -1,31 +1,1163 @@
-# Law of Contract I · Questions and model answers
+# Chapter 2 — Offer and Acceptance
 
-**RTMNU · Three-year LL.B. · Semester I · Winter 2026 revision**
+**RTMNU · LL.B. Semester I · Law of Contract I · Sony Notes: pp. 9–16**
 
-## Chapter 2 — Offer and Acceptance
+## Previous-year questions
 
-**Sony Notes: pp. 9–16** · Indian Contract Act, 1872, unless otherwise stated. Rules and questions are summarised; the page references are from the photographed contents.
+Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
 
-### Previous-year questions
+| Paper | Question | Marks | Question or short-note topic | Answer |
+|---|---|---|---|---|
+| Winter 2024 NEP · 11538 | Q1(b) | 5 marks inferred | Invitation to offer | [2.3](#lesson-2-3) |
+| Winter 2024 NEP · 11538 | Q1(c) | 5 marks inferred | Essentials of Valid Acceptance | [2.6](#lesson-2-6) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(a) | 5 marks inferred | Invitation to offer | [2.3](#lesson-2-3) |
+| May 2024 · scheme unconfirmed | Q1(c) | 5 marks inferred | Invitation to offer | [2.3](#lesson-2-3) |
+| November 2023 · scheme unconfirmed | Q1(a) | 5 marks inferred | Implied offer | [2.2](#lesson-2-2) |
+| November 2023 · scheme unconfirmed | Q2 | 10 marks | X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y. | [2.5](#lesson-2-5) |
 
-| Paper | Question | What was asked | Marks | Answer |
-|---|---|---|---:|---|
-| Winter 2024 CBCS (NEP) 11538 | Q1(b) | Invitation to offer. | 5\* | 2.3 |
-| Winter 2024 CBCS (NEP) 11538 | Q1(c) | Essentials of valid acceptance. | 5\* | 2.6 |
-| Winter 2025 NCBS 6366 · supplementary | Q1(a) | Invitation to offer. | 5\* | 2.3 |
-| May 2024 · scheme unconfirmed | Q1(c) | Invitation to offer. | 5\* | 2.3 |
-| November 2023 · scheme unconfirmed | Q1(a) | Implied offer. | 5\* | 2.2 |
-| November 2023 · scheme unconfirmed | Q2 | Car offered at ₹15 lakh; buyer offers ₹10 lakh, then accepts the original price. Is there a contract? Can the buyer obtain specific performance? | 10 | 2.5 |
+**How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-\* **5 marks inferred:** Q1 offers 20 marks for any four notes. The two Winter 2025 schemes are one sitting, not two years. Suggested marks are not printed marks.
-
-**Revise first:** **2.3** on shop displays, **2.5** on the car problem and **2.6** on valid acceptance.
+**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
 
 ---
 
+<a name="lesson-2-2"></a>
+
+### 2.2 · Implied offer
+
+**Sony Notes: p. 9 (offer heading)**
+
+- **November 2023 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Implied offer
+
+**Original answer · 23 December 2026**
+
+<!-- original:2.2:1 -->
+
+## Examination Answer — 5 Marks
+
+### 1. Introduction
+
+An offer is the first step towards the formation of a contract. An offer may be made either by words or by the conduct of a person.
+
+When an offer is made through conduct or surrounding circumstances without using spoken or written words, it is known as an implied offer.
+
+### 2. Definition
+
+According to **Section 9 of the Indian Contract Act, 1872:**
+
+> In so far as such proposal or acceptance is made otherwise than in words, the promise is said to be implied.
+
+An implied offer is an offer which is inferred from the acts, conduct or circumstances of a person rather than from spoken or written words.
+
+### 3. Illustration
+
+A person enters a paid parking area where the parking charges are already known. He hands over his car keys to the parking attendant without saying anything.
+
+The attendant accepts the keys and parks the car.
+
+Here, handing over the keys amounts to an implied offer to obtain parking services, and parking the car amounts to acceptance by conduct.
+
+### 4. Characteristics of Implied Offer
+
+**① Made through conduct**
+
+An implied offer is made through the actions or behaviour of a person.
+
+**② No express words required**
+
+It is not necessary to communicate the offer through spoken or written words.
+
+**③ Clear intention**
+
+The conduct of the person must indicate an intention to enter into a contractual relationship.
+
+**④ Acceptance by conduct**
+
+An implied offer may also be accepted through the conduct of the other party.
+
+**⑤ Legally enforceable**
+
+Once validly accepted, an implied offer can create a legally binding contract, provided all other essential requirements of a valid contract are satisfied.
+
+### 5. Landmark Case Law
+
+**Haji Mohammed Ishaq v. Mohamed Iqbal (1978)**
+
+**Facts:** The plaintiff supplied goods to the defendants, who accepted the goods and made partial payment.
+
+**Judgment:** The Supreme Court held that an implied contract existed between the parties through their conduct. The defendants were liable to pay the remaining amount.
+
+**Legal Principle:** A contractual relationship may arise through the conduct of parties even without an express agreement.
+
+### 6. Conclusion
+
+An implied offer arises from the conduct and circumstances of the parties. It has the same legal effect as an express offer when validly accepted and when all other requirements of a contract are fulfilled.
+
+---
+
+## Difference Between Express and Implied Offer
+
+**Express Offer**
+- Made through spoken or written words.
+- Intention is directly communicated.
+- Example: A tells B, “I will sell my motorcycle for ₹1 lakh.”
+
+**Implied Offer**
+- Made through actions or conduct.
+- Intention is inferred from circumstances.
+- Example: Handing over car keys to a paid parking attendant.
+
+---
+
+## Quick Revision
+
+- **Section 2(a)** — Proposal or Offer.
+- **Section 9** — Express and implied promises.
+- **Case Law:** Haji Mohammed Ishaq v. Mohamed Iqbal (1978).
+- **Example:** Paid parking service.
+
+**Memory Trick:**
+
+```text
+Express Offer = Words
+Implied Offer = Actions
+```
+
+Remember that **mere silence is not ordinarily an implied offer or acceptance.** There must be conduct or circumstances communicating the intention.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Write a short note on implied offer.*
+
+```text
+          Parking at a paid facility
+                      |
+    Did B knowingly take the paid service?
+          /                       \
+         YES                      NO
+          |                       |
+  Assent by conduct       Use alone may not
+                             prove assent
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-2-3"></a>
+
+### 2.3 · Invitation to offer
+
+**Sony Notes: p. 10**
+
+- **Winter 2024 NEP · 11538 · Q1(b) · 5 marks inferred** — Write a short note on: Invitation to offer
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(a) · 5 marks inferred** — Write a short note on: Invitation to offer
+- **May 2024 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Invitation to offer
+
+**Original answer · 23 December 2026**
+
+<!-- original:2.3:1 -->
+
+## First Understand in Simple Words
+
+Suppose you visit D-Mart and see a packet of biscuits displayed on a shelf with a price tag of ₹50.
+
+You pick it up and put it in your shopping basket.
+
+**Has a contract been formed?**
+
+No. You can still change your mind and put the biscuits back.
+
+- D-Mart displaying the biscuits — **Invitation to Offer.**
+- You presenting the biscuits at the billing counter — **Offer.**
+- The cashier accepting your offer — **Acceptance.**
+
+Now a contract is formed, assuming the other legal requirements are satisfied.
+
+```text
+    Goods displayed on shelf
+              ↓
+      Invitation to Offer
+              ↓
+ Customer presents goods to cashier
+              ↓
+            Offer
+              ↓
+     Cashier accepts the offer
+              ↓
+          Acceptance
+              ↓
+           Contract
+```
+
+The important thing to remember is that **the shopkeeper invites the offer, and the customer makes the offer.**
+
+---
+
+## Examination Answer — 5 Marks
+
+### Q. Write a short note on Invitation to Offer.
+
+### 1. Introduction
+
+An offer is an essential element in the formation of a valid contract. However, every statement expressing willingness to sell or purchase goods does not amount to an offer.
+
+Sometimes, a person merely invites others to make an offer. Such an invitation is known as an Invitation to Offer.
+
+### 2. Definition
+
+An **Invitation to Offer** is an expression of willingness by a person to invite other persons to make offers for entering into a contract.
+
+It is also known as an **Invitation to Treat**.
+
+Section 2(a) of the Indian Contract Act, 1872 defines a proposal. However, an invitation to offer is not separately defined under the Act.
+
+### 3. Characteristics of Invitation to Offer
+
+1. It is a preliminary step towards the formation of a contract.
+2. It invites other persons to make an offer.
+3. It does not itself amount to a legal offer.
+4. It cannot ordinarily be accepted directly to form a contract.
+5. The person inviting the offer generally has the right to accept or reject the offer received.
+
+### 4. Examples of Invitation to Offer
+
+The following are generally considered invitations to offer:
+
+- Display of goods in a shop with price tags.
+- Distribution of price lists and catalogues.
+- Advertisements for the sale of goods.
+- Invitation to submit tenders.
+- Advertisement of an auction.
+
+**Exception:** An advertisement containing a definite promise, such as a reward for finding a lost dog, may constitute a general offer rather than an invitation to offer.
+
+### 5. Landmark Case Law
+
+**Pharmaceutical Society of Great Britain v. Boots Cash Chemists (1953)**
+
+**Facts:**
+
+Boots operated a self-service medical store where customers could select medicines from shelves and take them to the billing counter.
+
+A registered pharmacist supervised the billing counter.
+
+The question arose whether the contract was formed when the customer picked up the medicines or when the cashier accepted the purchase.
+
+**Judgment:**
+
+The English Court of Appeal held that the display of medicines on shelves was merely an invitation to offer.
+
+The customer made an offer by presenting the medicines at the billing counter, and the contract was formed when the offer was accepted.
+
+**Legal Principle:**
+
+The display of goods in a shop is generally an invitation to offer and not an offer itself.
+
+### 6. Conclusion
+
+An invitation to offer is a preliminary step towards the formation of a contract. It does not itself create a binding contract.
+
+A contract is formed when an actual offer is made and validly accepted, subject to the other legal requirements.
+
+---
+
+## Difference Between Offer and Invitation to Offer
+
+You can add this if asked to distinguish between them or if the question carries 10 marks.
+
+```text
+OFFER
+────────────────────────────
+1. Expresses willingness to be
+   bound upon acceptance.
+
+2. Defined under Section 2(a).
+
+3. Can be accepted directly.
+
+4. Example: A offers to sell
+   his bike to B for ₹50,000.
+
+
+INVITATION TO OFFER
+────────────────────────────
+1. Invites others to make
+   an offer.
+
+2. Not separately defined
+   under the Act.
+
+3. Cannot ordinarily be
+   accepted directly.
+
+4. Example: A bike displayed
+   in a showroom with a price tag.
+```
+
+## Quick Revision
+
+- **Other name:** Invitation to Treat.
+- **Relevant section:** Section 2(a).
+- **Case law:** Boots Cash Chemists (1953).
+- **Example:** D-Mart or medical store.
+- **Legal effect:** No binding contract merely by displaying goods.
+
+### Memory Trick
+
+**Shopkeeper invites → Customer offers → Shopkeeper accepts.**
+
+For 5 marks, write the introduction, definition, characteristics, one illustration, Boots case and conclusion. No need to write the entire comparison unless asked.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*What is an invitation to offer?*
+
+```text
+    Customer presents a shirt at checkout
+                      |
+       Has the shop accepted the offer?
+          /                       \
+         YES                      NO
+          |                       |
+    Sale concluded           No sale yet
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-2-5"></a>
+
+### 2.5 · The car sale: counter-offer and specific performance
+
+**Sony Notes: p. 12**
+
+- **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
+
+> **Reading guide:** Read the problem as printed below. The original lesson also contrasts cross-offers; that comparison was background, not an extra demand in Q2.
+
+**Original answer · 23 December 2026**
+
+<!-- original:2.5:1 -->
+
+## First Understand in Simple Words
+
+### A. Counter Offer
+
+Suppose you want to sell your RR310 motorcycle to me.
+
+**You:** I want to sell my bike for ₹2 lakh.
+
+**Me:** I will purchase it for ₹1.5 lakh only.
+
+**You:** No, I am not interested.
+
+**Me:** Okay, I agree to pay ₹2 lakh.
+
+**You:** Sorry, I don't want to sell it anymore.
+
+**Can I legally force you to sell your motorcycle?**
+
+No.
+
+Because when I offered ₹1.5 lakh instead of ₹2 lakh, I rejected your original offer and made a new offer.
+
+This is called a **Counter Offer**.
+
+```text
+Original Offer — ₹2,00,000
+            ↓
+Counter Offer — ₹1,50,000
+            ↓
+Original Offer Rejected
+            ↓
+Counter Offer Refused
+            ↓
+        No Contract
+```
+
+### B. Cross Offer
+
+Suppose you send me a letter offering to sell your motorcycle for ₹2 lakh.
+
+On the same day, without knowing about your letter, I send you another letter offering to purchase your motorcycle for ₹2 lakh.
+
+Both offers contain identical terms.
+
+**Is there a valid contract?**
+
+No. Because neither person has accepted the other's offer.
+
+This is called a **Cross Offer**.
+
+```text
+You ─── Offer to sell ₹2 lakh ───→ Me
+
+You ←── Offer to buy ₹2 lakh ───── Me
+
+        Two independent offers
+                 ↓
+           No acceptance
+                 ↓
+            No contract
+```
+
+---
+
+## Examination Answer — 10 Marks
+
+### Q. Explain Cross Offer and Counter Offer. Decide the given problem with relevant legal provisions and case law.
+
+### 1. Introduction
+
+Offer and acceptance are the essential elements of a valid contract. For the formation of a contract, there must be a lawful offer by one party and an absolute and unconditional acceptance by the other party.
+
+Cross offers and counter offers are situations in which a valid acceptance does not take place.
+
+### 2. Definition
+
+**Acceptance — Section 2(b)**
+
+According to the Indian Contract Act, 1872:
+
+> When the person to whom the proposal is made signifies his assent thereto, the proposal is said to be accepted.
+
+**Section 7(1)** provides that acceptance must be **absolute and unqualified**.
+
+It means that the acceptance must correspond with the terms of the original offer without introducing any new condition.
+
+### 3. Meaning of Cross Offer
+
+When two parties make identical offers to each other without having knowledge of the other's offer, such offers are known as cross offers.
+
+Cross offers do not constitute a valid contract because there is no acceptance of either offer.
+
+**Illustration:**
+
+A writes a letter to B offering to sell his house for ₹20 lakh. At the same time, B writes a letter to A offering to purchase the same house for ₹20 lakh.
+
+Both parties are unaware of each other's offers.
+
+Therefore, no contract is formed merely because the offers are identical.
+
+### 4. Meaning of Counter Offer
+
+When the person to whom an offer is made accepts it with certain changes, modifications or new conditions, it amounts to a counter offer.
+
+A counter offer generally results in the rejection of the original offer and the creation of a new offer.
+
+**Illustration:**
+
+A offers to sell his laptop to B for ₹50,000. B replies that he will purchase it for ₹40,000 only.
+
+This is a counter offer and not a valid acceptance.
+
+### 5. Characteristics of Counter Offer
+
+1. It introduces new terms or conditions.
+2. It does not amount to absolute acceptance.
+3. It generally terminates the original offer.
+4. It constitutes a fresh offer.
+5. The original offeror may accept or reject the counter offer.
+
+---
+
+## 6. Landmark Case Law
+
+### Hyde v. Wrench (1840)
+
+**Facts:**
+
+Wrench offered to sell his farm to Hyde for £1,000.
+
+Hyde made a counter offer of £950.
+
+Wrench refused the counter offer.
+
+Later, Hyde agreed to purchase the farm for the original price of £1,000, but Wrench refused to sell it.
+
+Hyde approached the court seeking specific performance.
+
+**Judgment:**
+
+The Court held that no valid contract existed between the parties because Hyde had rejected the original offer by making a counter offer of £950.
+
+Therefore, Hyde could not revive the original offer merely by subsequently agreeing to pay £1,000.
+
+**Legal Principle:**
+
+A counter offer amounts to rejection of the original offer, which cannot subsequently be accepted unless renewed by the original offeror.
+
+---
+
+## 7. Application to the Given Problem
+
+**This is the most important part of your examination answer because it is a problem-based question.**
+
+### Facts of the Problem
+
+- X offered to sell his car for ₹15 lakh.
+- Y made a counter offer of ₹10 lakh.
+- X rejected the counter offer.
+- Y subsequently agreed to pay ₹15 lakh.
+- X refused to sell the car.
+
+### Legal Issue
+
+Whether a valid contract exists between X and Y and whether Y is entitled to specific performance.
+
+### Applicable Legal Provision
+
+According to Section 7(1) of the Indian Contract Act, 1872, acceptance must be absolute and unqualified.
+
+In the present case, Y did not accept the original offer of ₹15 lakh. Instead, he introduced a new price of ₹10 lakh.
+
+Therefore, his reply amounted to a counter offer.
+
+### Application of Case Law
+
+The facts of the present problem are similar to **Hyde v. Wrench (1840)**.
+
+By making a counter offer of ₹10 lakh, Y rejected the original offer of ₹15 lakh.
+
+Y's subsequent willingness to pay ₹15 lakh amounts to a fresh offer, which X is free to reject.
+
+### 8. Decision and Conclusion
+
+There is no valid and binding contract between X and Y because there was no absolute and unconditional acceptance of the original offer.
+
+Therefore, Y is not entitled to obtain specific performance, and X cannot be compelled to sell his car.
+
+**The decision will be in favour of X.**
+
+---
+
+## Difference Between Cross Offer and Counter Offer
+
+```text
+CROSS OFFER
+─────────────────────────────
+1. Two independent offers.
+2. Identical terms.
+3. No knowledge of the
+   other person's offer.
+4. Neither offer amounts
+   to acceptance.
+
+COUNTER OFFER
+─────────────────────────────
+1. Reply to an existing offer.
+2. Different or modified terms.
+3. Knowledge of the original
+   offer exists.
+4. Original offer is generally
+   rejected.
+```
+
+## Important Exception — Mere Inquiry
+
+Don't confuse a counter offer with a request for information.
+
+**Original offer:** I will sell my bike for ₹2 lakh.
+
+- **Counter offer:** I will pay only ₹1.5 lakh.
+- **Mere inquiry:** Would you consider accepting ₹1.5 lakh?
+
+A mere inquiry does not, by itself, terminate the original offer.
+
+The wording and intention of the parties matter.
+
+---
+
+## Quick Revision
+
+- **Section 2(b):** Acceptance.
+- **Section 7(1):** Absolute and unqualified acceptance.
+- **Cross Offer:** Two independent offers, no acceptance.
+- **Counter Offer:** Modified offer, original offer rejected.
+- **Case Law:** Hyde v. Wrench (1840).
+- **Case Amount:** £1,000 → £950 → £1,000.
+- **Decision:** No contract, no specific performance.
+
+### Memory Trick for Problem-Based Questions
+
+**IRAC Method**
+
+- **I — Issue:** What is the legal problem?
+- **R — Rule:** Which section and case law apply?
+- **A — Application:** How does the law apply to the facts?
+- **C — Conclusion:** Who succeeds and why?
+
+For the actual November 2023 question, concentrate on **Counter Offer, Section 7, Hyde v. Wrench and application to the given facts**. You don't need to explain cross offers unless specifically asked.
+
+<!-- end original -->
+
+**Revision diagrams · separate from the original answer**
+
+*Distinguish cross-offers, counter-offers and enquiries.*
+
+```text
+        B replies about a lower price
+                      |
+       Does B insist on the new price?
+          /                       \
+         YES                      NO
+          |                       |
+    Counter-offer         A mere enquiry can
+                         leave the offer open
+```
+
+*The ₹15 lakh car problem: can Y obtain specific performance?*
+
+```text
+    Y returns to ₹15 lakh after rejection
+                      |
+       Did X accept Y’s fresh proposal?
+          /                       \
+         YES                      NO
+          |                       |
+Contract if otherwise    No contract on these
+        valid                   facts
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-2-6"></a>
+
+### 2.6 · Essentials of valid acceptance
+
+**Sony Notes: p. 12**
+
+- **Winter 2024 NEP · 11538 · Q1(c) · 5 marks inferred** — Write a short note on: Essentials of Valid Acceptance
+
+**Original answer · 23 December 2026**
+
+<!-- original:2.6:1 -->
+
+## First Understand in Simple Words
+
+Suppose you offer to sell your RR310 motorcycle to me for ₹2 lakh.
+
+Now consider my different responses.
+
+**Situation 1 — Valid Acceptance**
+
+You: I will sell my bike for ₹2 lakh.
+
+Me: I agree to purchase it for ₹2 lakh.
+
+✅ Valid acceptance.
+
+**Situation 2 — Counter Offer**
+
+Me: I will purchase it for ₹1.5 lakh only.
+
+❌ Not a valid acceptance because I changed the price.
+
+**Situation 3 — Conditional Acceptance**
+
+Me: I will purchase it for ₹2 lakh, provided you replace both tyres.
+
+❌ Not a valid acceptance because I introduced a new condition.
+
+**Situation 4 — Silence**
+
+I decide to purchase your bike but do not communicate my decision to you or act upon it.
+
+❌ Mere mental acceptance is not sufficient.
+
+**The basic rule is that acceptance must match the offer without introducing any new conditions.**
+
+---
+
+## Examination Answer — 5 Marks
+
+### Q. Write a short note on Essentials of Valid Acceptance.
+
+### 1. Introduction
+
+Acceptance is one of the essential elements of a valid contract. An offer becomes a promise when it is accepted by the person to whom it is made.
+
+For acceptance to be legally valid, it must satisfy certain requirements prescribed under the Indian Contract Act, 1872.
+
+### 2. Definition
+
+According to **Section 2(b) of the Indian Contract Act, 1872:**
+
+> When the person to whom the proposal is made signifies his assent thereto, the proposal is said to be accepted. A proposal, when accepted, becomes a promise.
+
+### 3. Essentials of Valid Acceptance
+
+**① Acceptance must be absolute and unqualified — Section 7(1)**
+
+Acceptance must be unconditional and must correspond with the terms of the original offer.
+
+Any modification of the terms amounts to a counter offer.
+
+**② Acceptance must be communicated**
+
+Acceptance must be communicated to the proposer through words or conduct.
+
+Mere mental acceptance or silence ordinarily does not amount to valid acceptance.
+
+**③ Acceptance must be made by the proper person**
+
+An offer must be accepted by the person to whom it is made or by an authorised person on their behalf.
+
+In the case of a general offer, any person who knows of the offer and fulfils its conditions may accept it.
+
+**④ Acceptance must be made in the prescribed manner — Section 7(2)**
+
+Where the proposer prescribes a particular manner of acceptance, it should be followed.
+
+If no manner is prescribed, acceptance must be made in a usual and reasonable manner.
+
+If a different manner is used, the proposer must insist on the prescribed manner within a reasonable time; otherwise, the acceptance stands.
+
+**⑤ Acceptance must be made within time**
+
+Acceptance must be made within the prescribed time. If no time is prescribed, it must be made within a reasonable time.
+
+**⑥ Acceptance must be made before the offer lapses or is revoked**
+
+An offer cannot be accepted after it has expired or been effectively withdrawn.
+
+**⑦ Acceptance must be made with knowledge of the offer**
+
+A person cannot ordinarily accept an offer without knowing about its existence.
+
+**⑧ Acceptance may be express or implied — Sections 8 and 9**
+
+Acceptance may be communicated through spoken words, writing or conduct, including the performance of the conditions of an offer.
+
+### 4. Illustration
+
+A offers to sell his motorcycle to B for ₹1,00,000.
+
+B agrees to purchase it for the same amount without imposing any additional condition.
+
+This constitutes a valid acceptance.
+
+### 5. Landmark Case Law
+
+**Trimex International v. Vedanta Aluminium (2010)**
+
+**Facts:** The parties negotiated a commercial transaction through emails. The buyer confirmed the purchase of five shipments of bauxite.
+
+**Judgment:** The Supreme Court held that a binding contract had been concluded because the essential terms had been accepted unconditionally, even though a formal contract had not subsequently been signed.
+
+**Legal Principle:** Clear and unconditional acceptance can create a binding contract through electronic communication.
+
+### 6. Conclusion
+
+Acceptance is necessary for converting an offer into a promise. It must be absolute, properly communicated and made within the prescribed or reasonable time.
+
+---
+
+## Quick Revision
+
+Remember these eight points:
+
+```text
+1. Absolute and unconditional
+2. Communication
+3. Proper person
+4. Prescribed manner
+5. Within time
+6. Before revocation or lapse
+7. Knowledge of offer
+8. Express or implied
+```
+
+### Important Sections
+
+- **Section 2(a)** — Offer.
+- **Section 2(b)** — Acceptance.
+- **Section 4** — Communication when complete.
+- **Section 5** — Revocation.
+- **Section 7** — Valid acceptance.
+- **Section 8** — Acceptance by performance.
+- **Section 9** — Express and implied promises.
+
+**Most important line to remember:**
+
+> Acceptance must be absolute and unqualified.
+
+For a 5-mark answer, write the introduction, definition, six to eight briefly explained points, one illustration and a short conclusion. Add the case law if time permits.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*State the essentials of valid acceptance.*
+
+```text
+        B replies to a definite offer
+                      |
+         Does B add a new condition?
+          /                       \
+         YES                      NO
+          |                       |
+    Counter-offer        Check communication
+                              and timing
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-2-7"></a>
+
+### 2.7 · When is communication of an offer and acceptance complete?
+
+**Sony Notes: p. 14**
+
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+**Original answer · 23 December 2026**
+
+<!-- original:2.7:1 -->
+
+## Q. Explain the rules regarding communication of offer and acceptance.
+
+### 1. Introduction
+
+Communication is an essential element in the formation of a contract. An offer and its acceptance must be communicated between the parties to create a legally binding agreement.
+
+Sections 3 and 4 of the Indian Contract Act, 1872, deal with the communication of proposals, acceptance and revocation.
+
+### 2. Definition
+
+According to **Section 3** of the Indian Contract Act, 1872, communication may be made through any act or omission by which a person intends to communicate a proposal, acceptance or revocation, or which has the effect of communicating it.
+
+**Section 4** specifies when such communication becomes complete.
+
+### 3. Illustration
+
+A offers to sell his motorcycle to B for ₹1,00,000 through a letter. Acceptance by post is authorised.
+
+- **1 January:** A posts the offer letter.
+- **3 January:** B receives and reads the offer.
+- **5 January:** B posts his acceptance letter.
+- **7 January:** A receives and reads the acceptance.
+
+```text
+1 January — Offer posted
+              ↓
+3 January — Offer received by B
+              ↓
+5 January — Acceptance posted by B
+              ↓
+7 January — Acceptance received by A
+```
+
+Here:
+
+- Communication of offer is complete on **3 January**.
+- Communication of acceptance against A is complete on **5 January**.
+- Communication of acceptance against B is complete on **7 January**.
+
+---
+
+### 4. Rules Regarding Communication — Section 4
+
+**A. Communication of Offer**
+
+The communication of a proposal is complete when it comes to the knowledge of the person to whom it is made.
+
+Merely posting a letter containing an offer does not complete its communication.
+
+**Example:** In the above illustration, communication of the offer is complete on 3 January.
+
+**B. Communication of Acceptance**
+
+The communication of acceptance is complete at different times against the proposer and the acceptor.
+
+**① Against the Proposer (Offeror)**
+
+Communication is complete when the acceptance is put into the course of transmission so that it is beyond the control of the acceptor.
+
+**Example:** When B properly posts the acceptance letter on 5 January, communication is complete against A.
+
+**② Against the Acceptor (Offeree)**
+
+Communication is complete when the acceptance comes to the knowledge of the proposer.
+
+**Example:** When A receives and reads the acceptance letter on 7 January, communication is complete against B.
+
+---
+
+### 5. Communication Through Telephone
+
+In the case of instantaneous communication, such as a telephone conversation, acceptance is generally complete when it is heard by the proposer.
+
+### 6. Landmark Case Law
+
+**Bhagwandas Goverdhandas Kedia v. Girdharilal Parshottamdas (1965)**
+
+**Facts:**
+
+The parties entered into a contract through a telephone conversation. The offer was made from Ahmedabad, and the acceptance was communicated from Khamgaon.
+
+A dispute arose regarding the place where the contract was formed.
+
+**Judgment:**
+
+The Supreme Court, by majority, held that the contract was formed at Ahmedabad because the acceptance was heard by the proposer at Ahmedabad.
+
+**Legal Principle:**
+
+In telephone contracts, acceptance is complete at the place where it is received and heard by the proposer.
+
+### 7. Conclusion
+
+Communication of offer and acceptance is necessary for the formation of a contract. Section 4 determines the exact time when communication becomes complete against the respective parties.
+
+---
+
+## Quick Revision — Very Easy to Remember
+
+```text
+COMMUNICATION OF OFFER
+           ↓
+When the other person receives
+and knows about the offer.
+
+
+COMMUNICATION OF ACCEPTANCE
+           ↓
+    By authorised post
+           ↓
+    ┌──────────────┴──────────────┐
+    Proposer                  Acceptor
+       ↓                         ↓
+ When posted              When received
+```
+
+### Memory Trick — PR
+
+- **P — Proposer → Posted**
+- **R — Acceptor → Received by proposer**
+
+### Important Sections
+
+- **Section 3:** Communication how made.
+- **Section 4:** Communication when complete.
+- **Case Law:** Bhagwandas v. Girdharilal.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*When is communication of an offer and acceptance complete?*
+
+```text
+       B posts an authorised acceptance
+                      |
+           Has A learned of it yet?
+          /                       \
+         YES                      NO
+          |                       |
+Complete against both    Complete against A,
+                          not yet against B
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-2-8"></a>
+
+### 2.8 · How and when may a proposal or acceptance be revoked?
+
+**Sony Notes: p. 16**
+
+**Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+**Original answer · 23 December 2026**
+
+<!-- original:2.8:1 -->
+
+## Q. Explain the rules regarding Revocation of Offer and Acceptance.
+
+### 1. Introduction
+
+An offer or acceptance does not always become final immediately after it is made. The Indian Contract Act, 1872, permits the parties to withdraw their offer or acceptance within a specified legal time.
+
+Such withdrawal is known as revocation.
+
+### 2. Definition
+
+Revocation means the withdrawal or cancellation of an offer or acceptance before it becomes legally binding against the person withdrawing it.
+
+**According to Section 5 of the Indian Contract Act, 1872:**
+
+> A proposal may be revoked at any time before the communication of its acceptance is complete as against the proposer, but not afterwards.
+
+> An acceptance may be revoked at any time before the communication of the acceptance is complete as against the acceptor, but not afterwards.
+
+### 3. Illustration
+
+A offers to sell his motorcycle to B for ₹1,00,000. Acceptance by post is authorised.
+
+- **1 January:** A posts the offer.
+- **3 January:** B receives the offer.
+- **5 January:** B posts his acceptance.
+- **7 January:** A receives the acceptance.
+
+**Revocation of Offer:** A can withdraw his offer by communicating the withdrawal to B before B posts his acceptance on 5 January.
+
+**Revocation of Acceptance:** B can withdraw his acceptance by communicating the withdrawal to A before A receives the acceptance letter on 7 January.
+
+For example, B may telephone A on 6 January and inform him that he is withdrawing his acceptance.
+
+```text
+1 January — Offer posted
+              ↓
+3 January — Offer received
+              ↓
+   A can still revoke the offer
+              ↓
+5 January — Acceptance posted
+              ↓
+   A cannot revoke the offer
+   B can still revoke acceptance
+              ↓
+7 January — Acceptance received
+              ↓
+   Neither can revoke under Sec. 5
+```
+
+---
+
+### 4. Rules Regarding Revocation — Section 5
+
+**A. Revocation of Offer**
+
+An offer may be revoked before the communication of acceptance becomes complete against the proposer.
+
+**B. Revocation of Acceptance**
+
+An acceptance may be revoked before its communication becomes complete against the acceptor.
+
+**C. Communication of Revocation — Section 4**
+
+- **Against the sender:** When the revocation is put into transmission beyond the sender's control.
+- **Against the recipient:** When the revocation comes to the recipient's knowledge.
+
+---
+
+### 5. Modes of Revocation of Offer — Section 6
+
+An offer may be revoked in the following four ways:
+
+**① By Notice of Revocation**
+
+The proposer may withdraw his offer by communicating notice of revocation to the other party in time.
+
+**Example:** A informs B that he no longer wishes to sell his motorcycle before B accepts the offer.
+
+**② By Lapse of Time**
+
+An offer comes to an end if it is not accepted within the prescribed time or, where no time is prescribed, within a reasonable time.
+
+**Example:** A gives B seven days to accept an offer. B fails to accept within seven days.
+
+**③ By Failure to Fulfil a Condition Precedent**
+
+An offer comes to an end when the acceptor fails to perform a condition required before acceptance.
+
+**Example:** A offers to sell his car to B on the condition that B deposits ₹10,000 before acceptance. B fails to deposit the amount within the stipulated time.
+
+**④ By Death or Insanity of the Proposer**
+
+An offer is revoked if the proposer dies or becomes insane and the acceptor comes to know about it before acceptance.
+
+**Example:** A offers to sell his house to B. A dies, and B learns about his death before accepting the offer.
+
+---
+
+### 6. Landmark Case Law
+
+**J.K. Enterprises v. State of Madhya Pradesh (AIR 1997 MP 68)**
+
+**Facts:** A contractor attempted to withdraw his offer by sending a fax message. However, the message was sent to an incorrect fax number and was not received by the concerned authority.
+
+**Judgment:** The Madhya Pradesh High Court rejected the contractor's claim that the offer had been effectively withdrawn.
+
+**Legal Principle:** Revocation must be properly communicated to the concerned party.
+
+### 7. Conclusion
+
+Revocation provides the parties with an opportunity to withdraw their offer or acceptance within the limits prescribed by law. Sections 4, 5 and 6 determine the communication, time and modes of revocation.
+
+---
+
+## Quick Revision
+
+### Important Sections
+
+- **Section 4** — Communication when complete.
+- **Section 5** — When revocation is possible.
+- **Section 6** — Modes of revocation of proposal.
+
+### Memory Trick — NLCD
+
+Remember the four modes of revocation:
+
+- **N** — Notice
+- **L** — Lapse of time
+- **C** — Condition not fulfilled
+- **D** — Death or insanity
+
+### Most Important Rule
+
+For authorised postal acceptance:
+
+```text
+Offer can be revoked
+BEFORE acceptance is posted.
+
+Acceptance can be revoked
+BEFORE acceptance is received.
+```
+
+In both situations, the withdrawal must reach the other party in time.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*How and when may a proposal or acceptance be revoked?*
+
+```text
+       B withdraws a posted acceptance
+                      |
+    Does notice reach A by delivery time?
+          /                       \
+         YES                      NO
+          |                       |
+ Acceptance withdrawn    Withdrawal too late
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+## Additional textbook material
+
+These are later Markdown study notes, not a recovered previous-year answer.
+
 ### 2.1 · What is an offer? Explain its legal rules.
 
-**Sony Notes: p. 9 · No standalone PYQ found · 5 marks suggested for revision**\
+**Sony Notes: p. 9 · No standalone PYQ found · 5 marks suggested for revision**  
 **Law:** Sections 2(a), 3, 4 and 29
 
 #### 1. Introduction
@@ -59,335 +1191,6 @@ The terms must be definite or ascertainable, communicated and intended to invite
 #### 5. Conclusion
 
 Look for a present commitment, not merely a statement about future plans.
-
-
----
-
-### 2.2 · Write a short note on implied offer.
-
-**Sony Notes: p. 9 (offer heading; separate page not indexed) · November 2023 · scheme unconfirmed · Q1(a) · 5 marks inferred**\
-**Law:** Sections 2(a), 8 and 9
-
-#### 1. Introduction
-
-An offer can be made by conduct without anyone speaking or writing the terms.
-
-#### 2. Definition
-
-An implied offer is a proposal inferred from conduct and circumstances. Section 9 distinguishes promises made in words from those made otherwise.
-
-#### 3. Illustration
-
-At a paid parking lot, A opens the barrier to admit cars under displayed tariff terms. B knowingly drives in and parks. The conduct indicates an offer of parking on those terms and acceptance by use.
-
-**Flowchart · Apply the rule**
-
-```text
-          Parking at a paid facility
-                      |
-    Did B knowingly take the paid service?
-          /                       \
-         YES                      NO
-          |                       |
-  Assent by conduct       Use alone may not
-                             prove assent
-```
-
-#### 4. Essentials and effect
-
-The conduct must objectively convey a proposal, its essential terms must be clear and the other person must know of it. Under Section 8, performing the stated conditions can constitute acceptance. A person who merely passes the entrance does not thereby agree to pay.
-
-#### 5. Conclusion
-
-Conduct can communicate assent, but silence alone does not ordinarily create an agreement.
-
-
----
-
-### 2.3 · What is an invitation to offer?
-
-**Sony Notes: p. 10 · Winter 2024 CBCS (NEP) 11538 · Q1(b) · 5 marks inferred**\
-**Sony Notes: p. 10 · Winter 2025 NCBS 6366 · supplementary · Q1(a) · 5 marks inferred**\
-**Sony Notes: p. 10 · May 2024 · scheme unconfirmed · Q1(c) · 5 marks inferred**\
-**Law:** Section 2(a); distinction drawn from the nature of a proposal
-
-#### 1. Introduction
-
-An invitation encourages others to make offers while leaving the final decision with the person inviting them.
-
-#### 2. Definition
-
-An invitation to offer is a preliminary communication, not itself a proposal capable of acceptance. The Act defines a proposal, not the expression “invitation to offer”.
-
-#### 3. Illustration
-
-A shirt marked ₹700 is on a rack. B takes it to the counter and offers to buy it. Picking up the shirt did not bind B to pay. The shop accepts the offer at checkout.
-
-**Flowchart · Apply the rule**
-
-```text
-    Customer presents a shirt at checkout
-                      |
-       Has the shop accepted the offer?
-          /                       \
-         YES                      NO
-          |                       |
-    Sale concluded           No sale yet
-```
-
-#### 4. Case law
-
-**Pharmaceutical Society of Great Britain v. Boots Cash Chemists (English illustration)**
-
-- **Facts:** Customers selected medicines from shelves and took them to a supervised checkout.
-- **Held:** The sale took place at the checkout, not when the customer picked up the goods.
-- **Legal principle:** An ordinary shelf display invites the customer’s offer; the shop retains the choice to accept.
-
-#### 5. Conclusion
-
-The customer ordinarily makes the offer. By contrast, a definite public reward promise can itself be an offer accepted by performance.
-
-
----
-
-### 2.4 · Distinguish cross-offers, counter-offers and enquiries.
-
-**Sony Notes: p. 12 · No standalone PYQ found · 5 marks suggested for revision**\
-**Law:** Sections 2(a)–(b) and 7(1)
-
-#### 1. Introduction
-
-Two communications containing the same price are not necessarily an offer and acceptance.
-
-#### 2. Definition
-
-Cross-offers are identical proposals made independently without knowing of the other proposal. A counter-offer responds to a known proposal by substituting different terms.
-
-#### 3. Illustration
-
-A writes offering a bike at ₹50,000. B independently writes offering to buy at ₹50,000. Neither letter accepts the other. If B reads A’s offer and replies “only ₹45,000”, that is a counter-offer.
-
-**Flowchart · Apply the rule**
-
-```text
-        B replies about a lower price
-                      |
-       Does B insist on the new price?
-          /                       \
-         YES                      NO
-          |                       |
-    Counter-offer         A mere enquiry can
-                         leave the offer open
-```
-
-#### 4. Legal effect
-
-Cross-offers need a further acceptance. A true counter-offer ordinarily rejects the original proposal and itself needs acceptance. “Would you consider ₹45,000?” may be only an enquiry; it does not necessarily reject the offer.
-
-#### 5. Conclusion
-
-Identify knowledge first, then decide whether the reply assents, asks a question or substitutes a term.
-
-
----
-
-### 2.5 · The ₹15 lakh car problem: can Y obtain specific performance?
-
-**Sony Notes: p. 12 · November 2023 · scheme unconfirmed · Q2 · 10 marks**\
-**Law:** Sections 2(a), 2(b), 2(h) and 7(1); Specific Relief Act, 1963, Section 10
-
-#### 1. Introduction
-
-Y must establish a concluded contract before the court can order X to sell the car.
-
-#### 2. Definition
-
-Acceptance is the offeree’s signified assent to the proposal under Section 2(b). Section 7(1) requires it to be absolute and unqualified. A conditional substitution is a fresh proposal.
-
-#### 3. Illustration
-
-**November 2023 Q2 — given facts:** X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said, he is ready to purchase car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain is there a valid contract between X and Y.
-
-**Flowchart · Apply the rule**
-
-```text
-    Y returns to ₹15 lakh after rejection
-                      |
-       Did X accept Y’s fresh proposal?
-          /                       \
-         YES                      NO
-          |                       |
-Contract if otherwise    No contract on these
-        valid                   facts
-```
-
-#### 4. Issue
-
-Did Y accept the first offer while it was still open? If not, did the parties form a fresh contract at ₹15 lakh?
-
-#### 5. Rule and authority
-
-**Hyde v. Wrench (English illustration)**
-
-- **Facts:** The seller offered a farm for £1,000. The buyer offered £950, which the seller refused. The buyer then tried to accept £1,000.
-- **Held:** The court refused specific performance because there was no concluded sale.
-- **Legal principle:** A rejected counter-offer does not revive the original offer. The original proposer must renew it or accept a fresh proposal.
-
-#### 6. Application in chronological order
-
-1. X’s proposal identifies the car and the price. Y could have accepted it without qualification.
-2. Y says he will pay **only** ₹10 lakh. This is not an enquiry about a possible discount. It rejects the original price and puts forward a counter-offer.
-3. X refuses that counter-offer. There is no agreement at ₹10 lakh, and X does not renew his original offer.
-4. Y’s later willingness to pay ₹15 lakh is therefore a fresh offer to buy. X declines. There is no acceptance of this fresh offer either.
-
-#### 7. Remedy
-
-Specific performance enforces an existing obligation. It cannot convert unsuccessful negotiations into a sale. Y cannot compel delivery merely because he eventually agreed to the figure X originally proposed.
-
-#### 8. Conclusion
-
-X succeeds. There was no valid contract at either price, and Y cannot obtain specific performance.
-
-
----
-
-### 2.6 · State the essentials of valid acceptance.
-
-**Sony Notes: p. 12 · Winter 2024 CBCS (NEP) 11538 · Q1(c) · 5 marks inferred**\
-**Law:** Sections 2(b), 3–5 and 7–9
-
-#### 1. Introduction
-
-A proposal becomes a promise only when it is validly accepted.
-
-#### 2. Definition
-
-Under Section 2(b), acceptance means that the person to whom the proposal is made signifies assent to it.
-
-#### 3. Illustration
-
-A offers a scooter for ₹40,000. B replies “Agreed, provided you replace both tyres.” B has added a condition, so B has not accepted the original bargain.
-
-**Flowchart · Apply the rule**
-
-```text
-        B replies to a definite offer
-                      |
-         Does B add a new condition?
-          /                       \
-         YES                      NO
-          |                       |
-    Counter-offer        Check communication
-                              and timing
-```
-
-#### 4. Requirements
-
-- The right person must know of the offer and accept it while it remains open.
-- Assent must be absolute and unqualified under Section 7(1).
-- Follow the prescribed mode or, if none is given, a usual and reasonable one. If another mode is used, the proposer must insist on the prescribed mode within a reasonable time or is taken to accept the departure.
-- Communicate assent in words or by effective conduct. Performing the offered conditions can suffice under Section 8.
-
-#### 5. Conclusion
-
-A change to the bargain differs from a change in the method of communicating assent.
-
-
----
-
-### 2.7 · When is communication of an offer and acceptance complete?
-
-**Sony Notes: p. 14 · No standalone PYQ found · 5 marks suggested for revision**\
-**Law:** Sections 3–4
-
-#### 1. Introduction
-
-The answer depends on the communication method and the party against whom completion is being tested.
-
-#### 2. Definition
-
-Communication occurs through an act or omission intended to communicate a proposal or acceptance, or having that effect. An offer is complete when it comes to the offeree’s knowledge.
-
-#### 3. Illustration
-
-A’s offer reaches B on Monday. Authorised post is used. B properly posts acceptance on Tuesday and A reads it on Thursday on delivery. The relevant dates are Monday for the offer, Tuesday against A and Thursday against B.
-
-**Flowchart · Apply the rule**
-
-```text
-       B posts an authorised acceptance
-                      |
-           Has A learned of it yet?
-          /                       \
-         YES                      NO
-          |                       |
-Complete against both    Complete against A,
-                          not yet against B
-```
-
-#### 4. The postal rule
-
-Against the proposer, acceptance is complete once in transmission beyond the acceptor’s control. Against the acceptor, it is complete when the proposer learns of it. The two dates matter for withdrawal.
-
-#### 5. Contrast with instantaneous communication
-
-**Bhagwandas Goverdhandas Kedia v. Girdharilal Parshottamdas (Supreme Court, majority)**
-
-- **Facts:** An offer was spoken from Ahmedabad and accepted by telephone from Khamgaon. The parties disputed jurisdiction.
-- **Held:** Acceptance was heard in Ahmedabad, which had jurisdiction.
-- **Legal principle:** In a live telephone conversation, look to receipt of the acceptance, not merely where the words were spoken.
-
-#### 6. Conclusion
-
-For post, name the party and the time. For a live call, identify where assent was heard.
-
-
----
-
-### 2.8 · How and when may a proposal or acceptance be revoked?
-
-**Sony Notes: p. 16 · No standalone PYQ found · 5 marks suggested for revision**\
-**Law:** Sections 4–6
-
-#### 1. Introduction
-
-Revocation is withdrawal before the relevant communication becomes final against its maker.
-
-#### 2. Definition
-
-Under Section 5, a proposal may be withdrawn before acceptance is complete against the proposer. An acceptance may be withdrawn before it is complete against the acceptor.
-
-#### 3. Illustration
-
-B properly posts an authorised acceptance on Tuesday; it reaches A on Thursday. A’s withdrawal must reach B before or at posting on Tuesday. B can still withdraw by a faster message reaching A before or at delivery of acceptance on Thursday.
-
-**Flowchart · Apply the rule**
-
-```text
-       B withdraws a posted acceptance
-                      |
-    Does notice reach A by delivery time?
-          /                       \
-         YES                      NO
-          |                       |
- Acceptance withdrawn    Withdrawal too late
-```
-
-#### 4. Notice and other modes
-
-Notice is complete against its sender on transmission beyond control, but against its recipient only on knowledge. Under Section 6 a proposal ends by communicated revocation, expiry of specified or reasonable time, failure of a condition precedent to acceptance, or the proposer’s death or insanity known to the acceptor before acceptance.
-
-#### 5. Case law
-
-**J.K. Enterprises v. State of M.P.**
-
-- **Facts:** A bidder relied on a withdrawal fax sent to the wrong address.
-- **Held:** The court did not accept that the alleged fax established timely notice to the authority.
-- **Legal principle:** Dispatch to a wrong address does not prove receipt.
-
-#### 6. Conclusion
-
-Compare the moment of actual notice with the correct deadline; the date of sending alone is insufficient.
 
 ---
 

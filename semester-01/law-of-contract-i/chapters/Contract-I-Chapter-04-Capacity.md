@@ -1,45 +1,163 @@
-# Law of Contract I · Questions and model answers
+# Chapter 4 — Capacity of Parties
 
-**RTMNU · Three-year LL.B. · Semester I · Winter 2026 revision**
+**RTMNU · LL.B. Semester I · Law of Contract I · Sony Notes: pp. 24–28**
 
-## Chapter 4 — Capacity of Parties
+## Previous-year questions
 
-**Sony Notes: pp. 24–28** · Indian Contract Act, 1872, unless otherwise stated. Rules and questions are summarised; the page references are from the photographed contents.
+Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
 
-### Previous-year questions
+| Paper | Question | Marks | Question or short-note topic | Answer |
+|---|---|---|---|---|
+| Winter 2025 NEP · 11556 | Q9(a) | 10 marks shared with Q9(b) | Contract by minor and its effect | [4.2](#lesson-4-2) |
+| Winter 2024 NEP · 11538 | Q3 | 10 marks | Discuss the legal effects of minor's agreement with decided case laws. | [4.2](#lesson-4-2) |
+| Winter 2025 NCBS · 6366 · supplementary | Q1(e) | 5 marks inferred | Contract by a minor & its effect | [4.2](#lesson-4-2) |
+| May 2024 · scheme unconfirmed | Q4 | 10 marks | Discuss provisions with regard to competence to contract in detail. | [4.1](#lesson-4-1) |
+| November 2023 · scheme unconfirmed | Q1(b) | 5 marks inferred | Minor's agreement | [4.2](#lesson-4-2) |
 
-| Paper | Question | What was asked | Marks | Answer |
-|---|---|---|---:|---|
-| Winter 2025 CBCS (NEP) 11556 | Q9(a) | Minor’s contract and its effect. Paired with remoteness of damages, Ch. 10. | 10 shared | 4.2 |
-| Winter 2024 CBCS (NEP) 11538 | Q3 | Explain the legal effects of a minor’s agreement with decided cases. | 10 | 4.3 |
-| Winter 2025 NCBS 6366 · supplementary | Q1(e) | Contract by a minor and its effect. | 5\* | 4.2 |
-| May 2024 · scheme unconfirmed | Q4 | Discuss the provisions on competency to contract in detail. | 10 | 4.1 |
-| November 2023 · scheme unconfirmed | Q1(b) | Minor’s agreement. | 5\* | 4.2 |
+**How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-\* **5 marks inferred:** Q1 offers 20 marks for any four notes. The two Winter 2025 schemes are one sitting, not two years. Suggested marks are not printed marks. Winter 2025 NEP Q9(a) and (b) share 10 marks; no split is printed.
+For Winter 2025 NEP Q9(b), use [Remedies for Breach of Contract](Contract-I-Chapter-10-Remedies.md) → 10.3 (remoteness).
 
-**Revise first:** **4.1** covers all three tests. **4.2** is the short note; **4.3** is the case-based essay. The companion under **4.2** is only for the paired paper.
+The December 20 minor’s agreement lesson is paired with its December 21 worked problem. The broader competency answer is from December 23.
+
+**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
 
 ---
 
-### 4.1 · Discuss the provisions relating to competency to contract.
+<a name="lesson-4-1"></a>
 
-**Sony Notes: pp. 24, 27–28 · May 2024 · scheme unconfirmed · Q4 · 10 marks**\
-**Law:** Sections 10–12 and 68; Majority Act, 1875, Section 3
+### 4.1 · Competency to contract
 
-#### 1. Introduction
+**Sony Notes: pp. 24, 27–28**
 
-The issue is whether a person has the legal capacity to bind themselves by this particular agreement when it is made.
+- **May 2024 · scheme unconfirmed · Q4 · 10 marks** — Discuss provisions with regard to competence to contract in detail.
 
-#### 2. Definition
+**Original answer · 23 December 2026**
 
-Section 11 requires majority under the law applicable to the person, a sound mind and absence of disqualification under any law to which the person is subject. All three conditions must coexist.
+<!-- original:4.1:1 -->
 
-#### 3. Illustration
+## Q. Discuss the provisions with regard to competency to contract in detail. (10 Marks)
 
-An adult selling land during severe delirium may understand that a document is being signed without being able to judge its consequences. A sale made after recovery may satisfy Section 12. Age alone does not decide the case.
+### 1. Introduction
 
-**Flowchart · Apply the rule**
+Competency of parties is one of the essential elements of a valid contract. Section 10 of the Indian Contract Act, 1872, provides that an agreement must be made by parties competent to contract.
+
+The law protects persons who are incapable of understanding the nature and consequences of contractual obligations.
+
+### 2. Definition
+
+According to **Section 11 of the Indian Contract Act, 1872:**
+
+> Every person is competent to contract who is of the age of majority according to the law to which he is subject, and who is of sound mind and is not disqualified from contracting by any law to which he is subject.
+
+### 3. Illustration
+
+A, aged 16 years, purchases a motorcycle from B for ₹1,00,000 on credit.
+
+Later, A refuses to pay the amount.
+
+B cannot enforce the contractual promise against A because A is a minor and is not competent to contract.
+
+### 4. Essentials of Competency to Contract
+
+```text
+        Competency to Contract
+                  |
+      ┌───────────┼───────────┐
+   Majority    Sound Mind   No Legal
+                          Disqualification
+```
+
+### A. Age of Majority — Section 11
+
+Under Section 3 of the Majority Act, 1875, a person domiciled in India ordinarily attains majority upon completing **18 years of age**.
+
+A person below 18 years is a minor.
+
+**Legal effects of a minor's agreement:**
+
+- A minor's own agreement is void ab initio.
+- A minor cannot ratify a void agreement merely upon attaining majority.
+- A minor can be a beneficiary.
+- The doctrine of estoppel cannot ordinarily be used to enforce a minor's void agreement.
+- A minor may act as an agent but is not personally responsible to the principal under Section 184.
+- A minor cannot be held personally liable under a contract for necessaries.
+
+**Section 68 — Necessaries**
+
+A person supplying necessaries suitable to a minor's condition in life can obtain reimbursement from the minor's property.
+
+Examples include necessary food, clothing, education and medical treatment.
+
+### B. Persons of Unsound Mind — Section 12
+
+📖 **Sony Page 27**
+
+A person is said to be of sound mind for contracting if, at the time of entering into the contract, he is capable of:
+
+- Understanding the contract.
+- Forming a rational judgment regarding its effect upon his interests.
+
+The following situations may arise:
+
+**① Person usually of unsound mind**
+
+A person who is usually of unsound mind but occasionally becomes capable of understanding and judging a contract may contract during such a period, known as a lucid interval.
+
+**② Person usually of sound mind**
+
+A person who is generally of sound mind cannot enter into a valid contract while temporarily incapable of understanding or judging it.
+
+**Example:** A person suffering from severe delirium due to fever or extreme intoxication cannot contract while such incapacity continues.
+
+### C. Persons Disqualified by Law
+
+📖 **Sony Page 28**
+
+Certain persons may be restricted by law from entering into particular contracts.
+
+Examples include:
+
+- **Alien enemies:** Trading with an enemy during war may be prohibited without government permission.
+- **Insolvents:** They cannot freely deal with property vested in an insolvency trustee.
+- **Corporations:** A company cannot enter into transactions beyond its lawful corporate powers.
+- **Persons subject to statutory restrictions:** Their contractual powers may be restricted by specific legislation.
+
+These restrictions depend upon the applicable law and do not necessarily prohibit every contract.
+
+### 5. Landmark Case Laws
+
+**A. Mohori Bibee v. Dharmodas Ghose (1903)**
+
+**Facts:** Dharmodas Ghose, a minor, mortgaged his property to secure a loan.
+
+**Judgment:** The Privy Council held that the mortgage agreement was void from the beginning.
+
+**Legal Principle:** A minor's agreement is void ab initio.
+
+**B. Indar Singh v. Parmeshwardhari Singh (1957)**
+
+**Facts:** Purchasers claimed ownership of property through a registered sale deed executed by a person whose mental capacity was questioned.
+
+**Judgment:** The Patna High Court found that the seller was incapable of exercising rational judgment regarding his interests.
+
+**Legal Principle:** Mere outwardly normal behaviour does not establish contractual capacity. The person must understand the transaction and judge its consequences.
+
+### 6. Conclusion
+
+Competency is essential for the validity of a contract. A person must have attained majority, be of sound mind and not be disqualified by law.
+
+**Memory Trick — MSD**
+
+- **M** — Majority
+- **S** — Sound mind
+- **D** — Disqualification must be absent
+
+<!-- end original -->
+
+**Revision diagrams · separate from the original answer**
+
+*Discuss the provisions relating to competency to contract.*
 
 ```text
    An adult with no legal disqualification
@@ -52,59 +170,279 @@ An adult selling land during severe delirium may understand that a document is b
                                  time
 ```
 
-#### 4. Majority
+*When is a person of sound mind for contracting?*
 
-For a person domiciled in India, the general age of majority for contracting is 18 under Section 3 of the Majority Act as amended. The old distinction based on a court-appointed guardian is not the current rule. A minor’s own agreement purporting to impose contractual liability is void from inception. Under Section 68, necessaries may give rise to reimbursement from property rather than a personal debt.
+```text
+         A patient signs a sale deed
+                      |
+    Can A understand and judge its effect?
+          /                       \
+         YES                      NO
+          |                       |
+ Section 12 satisfied      No capacity then
+```
 
-#### 5. Soundness of mind
+*Who is disqualified by law from contracting?*
 
-Section 12 asks whether the person can understand the transaction and form a rational judgment about its effect on their interests. A normally unsound person may contract during a lucid interval. A normally sound person may be incapable during delirium or sufficiently severe intoxication.
+```text
+        A company proposes a donation
+                      |
+        Is it within its legal powers?
+          /                       \
+         YES                      NO
+          |                       |
+  Check due approval      Beyond its powers
+```
 
-#### 6. Legal disqualification
-
-Identify the law and the transaction it restricts. A company may lack power to enter a transaction outside its objects and incidental powers. A person cannot dispose as owner of assets already vested by law in an insolvency trustee. These are specific restrictions, not a universal inability to contract.
-
-#### 7. Authorities
-
-**Mohori Bibee v. Dharmodas Ghose (Privy Council)**
-
-- **Facts:** A minor mortgaged his property to secure a loan. The lender’s agent knew of the minority.
-- **Held:** The mortgage was void from the outset, not merely voidable.
-- **Legal principle:** A person incompetent under Section 11 cannot bind himself by such a contract.
-
-**Indar Singh v. Parmeshwardhari Singh (Patna High Court)**
-
-- **Facts:** Purchasers relied on a registered sale deed and evidence about the seller’s outward behaviour.
-- **Held:** The court found that the seller could not exercise rational judgment about the effect of the sale on his interests. The purchasers’ appeal failed.
-- **Legal principle:** Ordinary appearance and registration do not replace the test of capacity at execution.
-
-#### 8. Conclusion
-
-Apply the three tests to the same person, transaction and moment. Capacity is distinct from whether consent was obtained freely.
-
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 4.2 · Short note: a minor’s agreement and its effect.
+<a name="lesson-4-2"></a>
 
-**Sony Notes: p. 24 · Winter 2025 CBCS (NEP) 11556 · Q9(a) · 10 marks shared with the other part; split unspecified**\
-**Sony Notes: p. 24 · Winter 2025 NCBS 6366 · supplementary · Q1(e) · 5 marks inferred**\
-**Sony Notes: p. 24 · November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred**\
-**Law:** Sections 11 and 68; Majority Act, Section 3
+### 4.2 · Minor’s agreement and its legal effects
 
-#### 1. Introduction
+**Sony Notes: p. 24**
 
-A minor is protected against personal contractual liability even if the other side expected performance.
+- **Winter 2025 NEP · 11556 · Q9(a) · 10 marks shared with Q9(b)** — Write explanatory notes on: Contract by minor and its effect
+- **Winter 2024 NEP · 11538 · Q3 · 10 marks** — Discuss the legal effects of minor's agreement with decided case laws.
+- **Winter 2025 NCBS · 6366 · supplementary · Q1(e) · 5 marks inferred** — Write a short note on: Contract by a minor & its effect
+- **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
 
-#### 2. Definition
+> **Reading guide:** The full lesson is from December 20. The December 21 follow-up answers the laptop problem: a 17-year-old bought a gaming laptop on credit after claiming to be 19. For the other part of Winter 2025 Q9 see 10.3.
 
-For ordinary contracts, a person domiciled in India below 18 is a minor. Under Section 11 the minor lacks capacity to undertake a binding contractual obligation.
+**Original answer · 20 December 2026**
 
-#### 3. Illustration
+<!-- original:4.2:1 -->
 
-A 17-year-old borrows money to buy a luxury phone. The lender cannot sue on the minor’s promise to repay. Necessary medical treatment suited to the minor’s needs raises a different claim against property.
+## 1. Who is competent to contract?
 
-**Flowchart · Apply the rule**
+### Section 11 — Indian Contract Act, 1872
+
+**Bare Act definition:**
+
+> Every person is competent to contract who is of the age of majority according to the law to which he is subject, and who is of sound mind and is not disqualified from contracting by any law to which he is subject.
+
+### Simple explanation
+
+A person must satisfy three conditions to enter into a valid contract:
+
+1. **Majority:** Must have attained 18 years of age under Indian law.
+2. **Sound mind:** Must be capable of understanding the contract and forming a rational judgment about its effect on their interests.
+3. **Not disqualified by law:** Must not be legally prohibited from entering into that contract.
+
+### Who is incompetent to contract?
+
+- Minors.
+- Persons of unsound mind at the time of contracting.
+- Persons disqualified by law.
+
+---
+
+## 2. Minor's Agreement and Its Legal Effects
+
+**Previous-year questions:**
+
+- November 2023 — Minor's agreement (5 marks).
+- May 2024 — Competency to contract (10 marks).
+- Winter 2024 — Legal effects of minor's agreement with decided cases (10 marks).
+- Winter 2025 — Contract by minor and its effect (part of Q9).
+
+### Who is a minor?
+
+According to **Section 3 of the Majority Act, 1875**, a person domiciled in India who has not completed 18 years of age is a minor.
+
+## 3. Legal Effects of Minor's Agreement
+
+### ① Minor's agreement is void ab initio
+
+**Void ab initio means void from the beginning.**
+
+An agreement entered into by a minor personally is not enforceable against the minor.
+
+**Example:** A, aged 17, borrows ₹50,000 from B. B cannot enforce the loan agreement against A.
+
+### ② No ratification
+
+Ratification means subsequently approving an earlier transaction.
+
+A minor cannot ratify a void agreement merely by attaining majority.
+
+**Example:** A borrows ₹50,000 at age 17. After turning 18, A simply promises to repay the same loan. The original agreement does not become valid by this promise alone. A fresh contract with valid consideration would be required.
+
+### ③ No estoppel against a minor
+
+Estoppel generally prevents a person from denying something they previously represented.
+
+However, a minor can plead minority even if they falsely represented themselves as a major.
+
+**Example:** A, aged 16, falsely claims to be 20 and obtains a loan. A can still plead minority to resist enforcement of the loan agreement.
+
+### ④ Minor can be a beneficiary
+
+A minor can receive benefits under a contract without being personally burdened with contractual obligations.
+
+**Example:** A minor can receive property through a valid gift.
+
+### ⑤ Liability for necessaries — Section 68
+
+If a person supplies necessaries suitable to a minor's condition in life, that person is entitled to reimbursement from the minor's property.
+
+Examples include:
+
+- Food
+- Clothing
+- Education
+- Medical treatment
+- Accommodation
+
+**Important:** The minor is not personally liable. Reimbursement is made from the minor's property.
+
+### ⑥ Minor can be an agent — Section 184
+
+A minor can act as an agent and bind the principal within the scope of authority but cannot be held responsible to the principal as a competent adult agent would be.
+
+### ⑦ Minor cannot become a full partner
+
+Under **Section 30 of the Indian Partnership Act, 1932**, a minor cannot become a full partner but may be admitted to the benefits of partnership with the consent of all partners.
+
+### ⑧ Parents are not automatically liable
+
+Parents are not automatically responsible for agreements entered into by their minor children merely because they are parents.
+
+### ⑨ Restitution of benefits
+
+A court may require a minor to restore benefits received under a void agreement to the extent that the minor or their estate has benefited.
+
+**Section 33 of the Specific Relief Act, 1963.**
+
+This does not make the original agreement enforceable.
+
+---
+
+## 4. Landmark Case Law — Must Remember
+
+### Mohori Bibee v. Dharmodas Ghose (1903)
+
+**Facts:**
+
+- Dharmodas Ghose was a minor.
+- He mortgaged his property to a moneylender for a loan of ₹20,000.
+- The moneylender's agent knew that Dharmodas was a minor.
+- The minor subsequently sought cancellation of the mortgage.
+
+**Issue:**
+
+Whether an agreement entered into by a minor is valid, void or voidable.
+
+**Judgment:**
+
+The Privy Council held that the minor was incompetent to contract under Section 11 of the Indian Contract Act. Therefore, the mortgage agreement was void from the beginning.
+
+**Legal principle:**
+
+> A minor's agreement is void ab initio and not merely voidable.
+
+## 5. Quick Revision
+
+```text
+Section 11  – Competency to contract
+Section 12  – Sound mind
+Section 68  – Necessaries supplied to minor
+Section 184 – Minor as agent
+
+Majority    – 18 years
+Case law    – Mohori Bibee v. Dharmodas Ghose
+Year        – 1903
+Status      – Void ab initio
+```
+
+## 6. What to write in the examination
+
+**For 5 marks:**
+- Definition of minor.
+- Section 11.
+- Four legal effects.
+- Mohori Bibee case.
+
+**For 10 marks:**
+- Introduction and definition.
+- Section 11 and conditions of competency.
+- Eight or nine legal effects with examples.
+- Mohori Bibee case with facts and judgment.
+- Conclusion.
+
+<!-- end original -->
+
+**Original laptop problem · 20 December 2026**
+
+<!-- original:4.2:2 -->
+
+A 17-year-old boy purchases a ₹1 lakh gaming laptop on credit by falsely claiming that he is 19 years old. He subsequently refuses to pay.
+
+1. Is the agreement valid, void or voidable?
+2. Can the seller enforce the agreement because the boy lied about his age?
+3. Can the seller demand the return of the laptop if it is still in the minor's possession?
+4. What if the money was instead spent on necessary emergency medical treatment?
+
+<!-- end original -->
+
+**Answers to the laptop problem · 21 December 2026**
+
+<!-- original:4.2:3 -->
+
+## Answers — Minor's Agreement
+
+### Q1. Is the agreement valid, void or voidable?
+
+**Answer: Void ab initio.**
+
+Under Section 11 of the Indian Contract Act, 1872, a minor is incompetent to contract. Since the boy is only 17 years old, the agreement is void from the beginning.
+
+**Case law:** Mohori Bibee v. Dharmodas Ghose (1903).
+
+### Q2. Can the seller enforce the agreement because the boy lied about his age?
+
+**Answer: No.**
+
+The doctrine of estoppel does not apply against a minor to prevent him from pleading minority.
+
+Even though the boy falsely represented himself as 19 years old, the seller cannot enforce the agreement and recover ₹1 lakh as a contractual debt.
+
+### Q3. Can the seller demand the return of the laptop if it is still in the minor's possession?
+
+**Answer: Yes, the seller can seek its return.**
+
+Under the doctrine of restitution, the court may direct the minor to return the laptop if it is still in his possession.
+
+However, the seller cannot enforce the original agreement merely because the minor misrepresented his age.
+
+**Relevant section:** Section 33 of the Specific Relief Act, 1963.
+
+### Q4. What if the money was instead spent on necessary emergency medical treatment?
+
+**Answer: Reimbursement can be claimed from the minor's property for necessary treatment supplied.**
+
+Under Section 68 of the Indian Contract Act, a person who supplies necessaries to a minor is entitled to reimbursement from the minor's property.
+
+- Emergency medical treatment is a necessary.
+- The minor is not personally liable.
+- If the minor has no property, the supplier cannot recover the amount from him personally under Section 68.
+
+## Remember these four principles
+
+- **Minor enters a contract** → Void ab initio.
+- **Minor lies about age** → No estoppel against minor.
+- **Minor retains goods** → Restitution may apply.
+- **Minor receives necessaries** → Reimbursement from minor's property.
+
+These four principles will help you solve most problem-based questions on minor's agreements.
+
+<!-- end original -->
+
+**Revision diagrams · separate from the original answer**
+
+*Short note: a minor’s agreement and its effect.*
 
 ```text
        A minor receives goods on credit
@@ -117,63 +455,7 @@ A 17-year-old borrows money to buy a luxury phone. The lender cannot sue on the 
        property              the promise
 ```
 
-#### 4. Effects
-
-The minor’s own promise is void from the outset. Mere ratification on majority cannot validate it. A minor may receive a benefit. A supplier of suitable necessaries may seek reimbursement from the minor’s property, not a personal decree on the promise.
-
-#### 5. Authority
-
-**Mohori Bibee v. Dharmodas Ghose (Privy Council)**
-
-- **Facts:** A minor mortgaged his property to secure a loan. The lender’s agent knew of the minority.
-- **Held:** The mortgage was void from the outset, not merely voidable.
-- **Legal principle:** A person incompetent under Section 11 cannot bind himself by such a contract.
-
-#### 6. Conclusion
-
-A minor’s own loan promise is void, but the supplier of necessaries may still have a claim against property.
-
-##### Winter 2025 NEP Q9(b) only · companion note on remoteness
-
-**Sony Notes: p. 78 (damages heading; exact subpage unconfirmed) · Winter 2025 NEP Q9(b) · 10 marks shared with Q9(a)**
-
-**1. Introduction.** Breach does not make the party in default responsible for every later financial setback.
-
-**2. Definition.** Remoteness is the limit on compensation under Section 73. Loss must arise naturally in the usual course or have been known to both sides as likely when they contracted. Remote or indirect loss is excluded.
-
-**3. Illustration.** A seller fails to deliver cloth. A reasonable increase in replacement cost is ordinary loss. An unusual penalty under a secret resale arrangement is ordinarily too remote.
-
-**4. Application.** Prove the causal link and amount. Account for reasonable steps available to reduce the loss.
-
-**Murlidhar Chiranjilal v. Harishchandra Dwarkadas**
-
-- **Facts:** A buyer of canvas claimed a loss without proving the comparable market price at Kanpur on the breach date.
-- **Held:** The Supreme Court refused damages on the evidence.
-- **Legal principle:** A recoverable kind of loss still requires proof of the correct amount.
-
-**Conclusion.** The test is ordinary or known likely loss at formation, followed by proof, not every consequence visible afterwards.
-
-
----
-
-### 4.3 · Discuss the legal effects of a minor’s agreement with decided cases.
-
-**Sony Notes: p. 24 · Winter 2024 CBCS (NEP) 11538 · Q3 · 10 marks**\
-**Law:** Sections 10, 11, 68, 183–184; Specific Relief Act, Section 33(2)(b)
-
-#### 1. Introduction
-
-Protection against a minor’s own contractual liability does not prevent the minor from receiving property or enjoying an enforceable benefit.
-
-#### 2. Definition
-
-A minor has not attained the age of majority under the applicable law. Section 11 excludes a minor from competence to bind themselves by contract. Void from inception means no enforceable contractual obligation arose in the first place.
-
-#### 3. Illustration
-
-M, aged 17, mortgages land for a loan. The lender cannot enforce M’s mortgage merely because M signed it. Reverse the roles: if an adult executes a mortgage in favour of M after the whole advance is made, M may be able to enforce the benefit.
-
-**Flowchart · Apply the rule**
+*Discuss the legal effects of a minor’s agreement with decided cases.*
 
 ```text
          A mortgage involves a minor
@@ -186,139 +468,7 @@ M, aged 17, mortgages land for a loan. The lender cannot enforce M’s mortgage 
                         rights as beneficiary
 ```
 
-#### 4. Principal legal effects
-
-1. **No enforcement or simple ratification:** A void promise does not become enforceable merely because the maker confirms it after turning 18. A fresh contract needs its own lawful basis.
-2. **No estoppel to create capacity:** A false claim of majority does not itself make the promise enforceable. A claim merely disguised as a tort cannot be used to enforce the loan indirectly.
-3. **Benefits:** A minor can be a beneficiary or promisee where enforcement does not depend on enforcing a personal obligation against the minor.
-4. **Guardian and agency:** A lawful guardian acting within authority for necessity or benefit is different from the minor personally contracting. A minor can act as an agent to affect the principal’s relations with others but is not responsible to the principal as a competent agent would be.
-5. **Parents:** They do not become liable merely by being parents. An independent undertaking or authority must be shown.
-
-#### 5. Necessaries and restoration
-
-Under Section 68, a supplier of necessaries suited to the person’s condition in life, actually needed by the minor or a person the minor is legally bound to support, can claim reimbursement from the minor’s property.
-
-Under Section 33(2)(b) of the Specific Relief Act, where a defendant successfully resists enforcement due to incapacity, the court may direct restoration so far as possible to the extent the defendant or estate actually benefited. This does not enforce the agreed interest or convert the loan into a valid contract.
-
-#### 6. Decided cases
-
-**Mohori Bibee v. Dharmodas Ghose (Privy Council)**
-
-- **Facts:** A minor mortgaged his property to secure a loan. The lender’s agent knew of the minority.
-- **Held:** The mortgage was void from the outset, not merely voidable.
-- **Legal principle:** A person incompetent under Section 11 cannot bind himself by such a contract.
-
-**Ajudhia Prasad v. Chandan Lal (Allahabad High Court)**
-
-- **Facts:** Lenders sought to enforce a mortgage executed by persons found to have been minors.
-- **Held:** The mortgage could not be enforced through estoppel.
-- **Legal principle:** A plea of representation cannot override statutory incapacity.
-
-**A.T. Raghava Chariar v. O.A. Srinivasa Raghava Chariar (Madras High Court)**
-
-- **Facts:** An adult had executed a mortgage in favour of a minor who had advanced the whole amount.
-- **Held:** The mortgage could be enforced for the minor’s benefit.
-- **Legal principle:** Receiving an enforceable benefit differs from undertaking a personal liability.
-
-#### 7. Conclusion
-
-The minor is protected against the contractual burden. Test any benefit, reimbursement or restoration separately.
-
-
----
-
-### 4.4 · When is a person of sound mind for contracting?
-
-**Sony Notes: p. 27 · No standalone PYQ found · 5 marks suggested for revision**\
-**Law:** Section 12
-
-#### 1. Introduction
-
-Soundness is assessed when the person contracts, not by a permanent label.
-
-#### 2. Definition
-
-The person must be able both to understand the transaction and to form a rational judgment about its effect on their interests.
-
-#### 3. Illustration
-
-A patient understands a sale and can weigh its consequences in the morning. During severe delirium that evening the patient cannot do either. Capacity may exist in the morning but not that evening.
-
-**Flowchart · Apply the rule**
-
-```text
-         A patient signs a sale deed
-                      |
-    Can A understand and judge its effect?
-          /                       \
-         YES                      NO
-          |                       |
- Section 12 satisfied      No capacity then
-```
-
-#### 4. Application
-
-A lucid interval may permit a valid contract. Temporary incapacity can prevent one. A diagnosis, a signature or an unwise bargain is not by itself decisive.
-
-#### 5. Case law
-
-**Indar Singh v. Parmeshwardhari Singh (Patna High Court)**
-
-- **Facts:** Purchasers relied on a registered sale deed and evidence about the seller’s outward behaviour.
-- **Held:** The court found that the seller could not exercise rational judgment about the effect of the sale on his interests. The purchasers’ appeal failed.
-- **Legal principle:** Ordinary appearance and registration do not replace the test of capacity at execution.
-
-#### 6. Conclusion
-
-Test understanding and judgment at the actual time of agreement.
-
-
----
-
-### 4.5 · Who is disqualified by law from contracting?
-
-**Sony Notes: p. 28 · No standalone PYQ found · 5 marks suggested for revision**\
-**Law:** Section 11 and the particular law governing the transaction
-
-#### 1. Introduction
-
-A person may be an adult of sound mind and still lack power to enter a particular transaction.
-
-#### 2. Definition
-
-Legal disqualification is a restriction imposed by an applicable law on the ability to undertake the obligation in question.
-
-#### 3. Illustration
-
-A company proposes a donation outside its authorised objects. Shareholders approve it. Approval alone cannot supply a power that the company lacks.
-
-**Flowchart · Apply the rule**
-
-```text
-        A company proposes a donation
-                      |
-        Is it within its legal powers?
-          /                       \
-         YES                      NO
-          |                       |
-  Check due approval      Beyond its powers
-```
-
-#### 4. Extent of the restriction
-
-Identify the source and scope of the restriction. If specific property has vested in an insolvency trustee, the former owner cannot sell it as their own. That does not prohibit every unrelated purchase. Immunity from suit is also different from inability to contract.
-
-#### 5. Case law
-
-**A. Lakshmanaswami Mudaliar v. LIC (Supreme Court)**
-
-- **Facts:** A company resolved to donate funds for a purpose outside its authorised objects and incidental powers.
-- **Held:** The resolution was beyond the company’s powers.
-- **Legal principle:** An internal approval cannot supply a power the company lacks.
-
-#### 6. Conclusion
-
-State the precise disability and the act it prevents instead of declaring an entire class incapable.
+[Back to questions](#previous-year-questions)
 
 ---
 

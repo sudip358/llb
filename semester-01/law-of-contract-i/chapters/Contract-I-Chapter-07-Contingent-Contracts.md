@@ -1,44 +1,144 @@
-# Law of Contract I · Questions and model answers
+# Chapter 7 — Contingent Contracts
 
-**RTMNU · Three-year LL.B. · Semester I · Winter 2026 revision**
+**RTMNU · LL.B. Semester I · Law of Contract I · Sony Notes: pp. 50–52**
 
-## Chapter 7 — Contingent Contracts
+## Previous-year questions
 
-**Sony Notes: pp. 50–52** · Indian Contract Act, 1872, unless otherwise stated. Rules and questions are summarised; the page references are from the photographed contents.
+Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
 
-### Previous-year questions
+| Paper | Question | Marks | Question or short-note topic | Answer |
+|---|---|---|---|---|
+| Winter 2024 NEP · 11538 | Q1(a) | 5 marks inferred | Contingent contract | [7.1](#lesson-7-1) |
+| May 2024 · scheme unconfirmed | Q1(e) | 5 marks inferred for one ambiguous entry | Impossibility of performance Contingent contract. | [7.1](#lesson-7-1), [7.3](#lesson-7-3) |
 
-| Paper | Question | What was asked | Marks | Answer |
-|---|---|---|---:|---|
-| Winter 2024 CBCS (NEP) 11538 | Q1(a) | Contingent contract. | 5\* | 7.1 |
-| May 2024 · scheme unconfirmed | Q1(e) | Impossibility of performance / contingent contract. One printed entry; see also Ch. 9. | 5\* ? | 7.3 |
+**How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-\* **5 marks inferred:** Q1 offers 20 marks for any four notes. The two Winter 2025 schemes are one sitting, not two years. Suggested marks are not printed marks. May 2024 Q1(e) runs two topics together without a separate (f). Read **7.3** as one alternative-reading note, not two questions.
+The May reprint joins both topics under (e); no (f) is printed. See also [Discharge of Contract](Contract-I-Chapter-09-Discharge.md).
 
-**Revise first:** **7.1** for the short note. Use the same ship in **7.2** and reverse the condition to remember Sections 32 and 33.
+**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
 
 ---
 
-### 7.1 · Write a short note on contingent contracts.
+<a name="lesson-7-1"></a>
 
-**Sony Notes: p. 50 · Winter 2024 CBCS (NEP) 11538 · Q1(a) · 5 marks inferred**\
-**Principal provision:** Section 31 · **Related provisions:** Sections 32–36, Indian Contract Act, 1872
+### 7.1 · Contingent contract: meaning and essentials
 
-#### 1. Introduction
+**Sony Notes: p. 50**
 
-Suppose you insure your motorcycle against theft. You pay the premium today, but the insurer does not have to pay you today. The insurer’s duty to compensate you depends on whether a covered theft occurs during the policy period. This is the idea behind a contingent contract.
+- **Winter 2024 NEP · 11538 · Q1(a) · 5 marks inferred** — Write a short note on: Contingent contract
+- **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
-#### 2. Definition — Section 31
+> **Reading guide:** May Q1(e) prints two topics on one line. Its alternative reading is covered in 7.3. Do not count two notes.
 
-> A “contingent contract” is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen.
+**Original answer · 23 December 2026**
 
-**What does “collateral” mean?** It means a separate event on which the duty depends. Paying the premium is something the owner promises to do. Theft is different. Neither party promises to make the theft happen.
+<!-- original:7.1:1 -->
 
-#### 3. Illustration
+## First Understand in Simple Words
 
-A insures a motorcycle against theft for one year. If the motorcycle is stolen in the third month and the policy conditions are satisfied, A may claim compensation. If the year ends without a theft, A cannot demand the insured amount merely because the premium was paid. The premium bought protection for that year.
+Suppose you purchase insurance for your RR310 motorcycle.
 
-**Flowchart · The same policy, two outcomes**
+The insurance company promises to compensate you if your motorcycle is stolen, subject to the policy conditions.
+
+Now there are two possibilities:
+
+- If your motorcycle is stolen, the insurance company becomes liable under the policy.
+- If your motorcycle is not stolen during the policy period, the company need not pay a theft claim.
+
+The obligation to compensate depends upon the happening of an uncertain future event.
+
+**This is a contingent contract.**
+
+```text
+          Insurance Contract
+                  |
+       Motorcycle is stolen?
+            /          \
+          YES           NO
+           |             |
+   Compensation     No theft claim
+```
+
+---
+
+# QUESTION 1 — CONTINGENT CONTRACT
+
+⭐ Winter 2024 — Q1(a) — **5 Marks**
+
+## Q. Define contingent contract and explain its essential elements.
+
+### 1. Introduction
+
+The Indian Contract Act, 1872, recognises certain contracts in which the obligation to perform depends upon the happening or non-happening of an uncertain event.
+
+Such contracts are known as contingent contracts and are governed by Sections 31 to 36 of the Indian Contract Act, 1872.
+
+### 2. Definition
+
+According to **Section 31 of the Indian Contract Act, 1872:**
+
+> A "contingent contract" is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen.
+
+In simple words, a contingent contract is a contract whose performance depends upon the happening or non-happening of an uncertain collateral event.
+
+### 3. Illustration
+
+A contracts to pay B ₹1,00,000 if B's house is destroyed by fire.
+
+Here, the destruction of the house by fire is an uncertain future event.
+
+- If the house is destroyed by fire, A becomes liable to pay.
+- If the specified event does not occur within the agreed period, A is not liable to pay.
+
+Therefore, it is a contingent contract.
+
+### 4. Essential Elements of a Contingent Contract
+
+**① There must be a valid contract**
+
+The agreement must satisfy the essential requirements of a valid contract under Section 10.
+
+**② Performance must depend upon an event**
+
+The obligation to perform must depend upon the happening or non-happening of an event.
+
+**③ The event must be uncertain**
+
+The happening of the event must not be certain at the time of entering into the contract.
+
+**④ The event must be collateral to the contract**
+
+The event must be separate from the promises forming the direct performance of the contract.
+
+**Example:** In a fire insurance contract, the occurrence of fire is a collateral event.
+
+**⑤ The event must be possible**
+
+An agreement contingent upon an impossible event is void under Section 36.
+
+**⑥ The event must not depend merely upon the promisor's unrestricted will**
+
+The obligation should depend upon a genuine uncertain event and not merely upon whether the promisor feels like performing.
+
+### 5. Landmark Case Law
+
+**Energy Watchdog v. Central Electricity Regulatory Commission (2017)**
+
+**Facts:** Power-generating companies entered into agreements to supply electricity. Subsequently, changes affecting imported coal substantially increased their costs.
+
+**Judgment:** The Supreme Court held that the increase in fuel prices did not qualify for relief under the relevant force majeure provisions of those agreements.
+
+**Legal Principle:** Where a contract itself provides for a particular contingency, its effect is generally determined under Section 32. Mere increase in the cost of performance does not automatically discharge the contract.
+
+### 6. Conclusion
+
+A contingent contract is a valid contract whose enforceability depends upon the happening or non-happening of a collateral uncertain event. Sections 31 to 36 regulate its enforceability.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Write a short note on contingent contracts.*
 
 ```text
           Motorcycle insurance
@@ -51,56 +151,522 @@ A insures a motorcycle against theft for one year. If the motorcycle is stolen i
      the policy            for that year
 ```
 
-#### 4. Essentials of a contingent contract
-
-1. **A valid contract:** The parties must satisfy the ordinary requirements of Section 10, including capacity, free consent and a lawful object.
-2. **An uncertain event:** When the contract is made, it is uncertain whether the theft will occur. A fixed payment date alone is not such a contingency.
-3. **A collateral event:** Theft is separate from the promises to pay the premium and compensate a covered loss. By contrast, payment against delivery is an exchange of reciprocal promises.
-4. **Performance depends on the event:** The agreement must specify what is to happen if the event occurs or fails to occur. In the example, the insurer’s duty to compensate depends on a covered theft.
-5. **A possible condition:** If the event was impossible from the very beginning, the agreement depending on it is void under Section 36.
-
-#### 5. Related provisions — When can the promise be enforced?
-
-**Section 32:** If payment depends on something happening, the promisee must wait until it happens. If it becomes impossible, the contingent contract becomes void.
-
-**Section 33:** If payment depends on an event **not** happening and no deadline is fixed, waiting for a while is not enough. A ship being late does not prove that it will never return. Its sinking beyond recovery does.
-
-**Sections 34–36:** Section 34 deals with future human conduct, Section 35 with a fixed time limit, and Section 36 with an event impossible from the outset. The worked examples in 7.2 show how the answer changes with the wording of the condition.
-
-#### 6. Case law — Energy Watchdog v. Central Electricity Regulatory Commission (2017)
-
-**Facts:** Power producers sought relief when imported coal became more expensive. Their contracts contained clauses specifying which events would excuse performance.
-
-**Held:** The Supreme Court found that the fuel price rise did not qualify for the force majeure relief claimed on that ground.
-
-**Legal principle:** First read the event described in the agreement. Where the contract itself provides for that contingency, its terms govern under Section 32. Higher cost alone does not excuse the promise.
-
-#### 7. Conclusion
-
-A contingent contract can be valid even before the condition is fulfilled. What must wait is enforcement of the conditional promise. In the motorcycle example, the policy exists from the start, but payment for theft depends on a covered loss.
-
-> **For 5 marks:** State Section 31, give the motorcycle illustration and explain the essentials. Add the relevant rule on enforcement and a short case principle. Use 7.2 for the detailed answer on all the rules.
+[Back to questions](#previous-year-questions)
 
 ---
 
-### 7.2 · Explain the rules for enforcing contingent contracts.
+<a name="lesson-7-2"></a>
 
-**Sony Notes: p. 50 · No standalone PYQ found · 10 marks suggested for revision**\
-**Law:** Sections 31–36
+### 7.2 · Enforceability and comparison with a wager
 
-#### 1. Introduction
+**Sony Notes: pp. 50, 52**
 
-The result depends on how the condition is expressed. A promise conditional on a ship returning is the opposite of a promise conditional on it not returning.
+**Textbook revision** · No standalone question in the five papers · 10 marks suggested for the rules; 5 marks suggested for the comparison
 
-#### 2. Definition
+> **Reading guide:** Textbook extension of the short note. The first passage contains both the rules and the comparison; the earlier lesson is retained separately.
 
-A contingent contract links performance to the occurrence or non-occurrence of a collateral event. The law distinguishes waiting for the event from the point at which it has become impossible.
+**Original answer · 23 December 2026**
 
-#### 3. Illustration
+<!-- original:7.2:1 -->
 
-A promises to pay B if a particular ship returns. While the ship is at sea the promise is not enforceable. If it sinks beyond recovery, the return condition fails. Reverse the wording to “if the ship does not return” and the same sinking now fulfils the condition.
+# QUESTION 2 — RULES REGARDING CONTINGENT CONTRACTS
 
-**Flowchart · Apply the rule**
+📖 **Sony Page 50**  
+⚖️ **Sections 32–36**
+
+## Q. Explain the rules regarding enforceability of contingent contracts under the Indian Contract Act, 1872.
+
+### 1. Introduction
+
+The enforceability of a contingent contract depends upon the occurrence or non-occurrence of an uncertain event.
+
+The Indian Contract Act provides specific rules to determine when such a contract becomes enforceable or void.
+
+### 2. Definition
+
+Under **Section 31**, a contingent contract is a contract to do or not to do something depending upon the happening or non-happening of an event collateral to the contract.
+
+### 3. Illustration
+
+A promises to purchase B's car for ₹5 lakh if A receives a bank loan.
+
+If the bank sanctions the loan, the contractual obligation becomes enforceable.
+
+If obtaining the specified loan becomes impossible, the contingent obligation becomes void.
+
+### 4. Rules Regarding Enforceability
+
+This is the most important portion of Chapter 7.
+
+### A. Contract Depending on the Happening of an Event — Section 32
+
+A contingent contract depending upon the happening of an uncertain future event cannot be enforced until that event happens.
+
+If the event becomes impossible, the contract becomes void.
+
+**Illustration:**
+
+A promises to pay B ₹50,000 if B marries C.
+
+- If B marries C, the contract becomes enforceable.
+- If C dies before the marriage, the contract becomes void.
+
+**Remember:** Event must happen.
+
+---
+
+### B. Contract Depending on the Non-Happening of an Event — Section 33
+
+A contingent contract depending upon the non-happening of an uncertain future event becomes enforceable when the happening of that event becomes impossible.
+
+**Illustration:**
+
+A agrees to pay B ₹1 lakh if a particular ship does not return.
+
+The ship sinks in the sea.
+
+Since the return of the ship has become impossible, the contract becomes enforceable.
+
+**Remember:** Event must not happen.
+
+---
+
+### C. Contract Depending on the Future Conduct of a Living Person — Section 34
+
+When a contract depends upon the future conduct of a living person, the event is considered impossible when that person acts in a manner that makes the specified event impossible within any definite time or possible only through further contingencies.
+
+**Illustration:**
+
+A promises to pay B ₹50,000 if B marries C.
+
+However, C marries D.
+
+The marriage of B and C is considered impossible for this purpose, even though D may subsequently die and C may later marry B.
+
+**Remember:** Future conduct of a person.
+
+---
+
+### D. Contract Depending on an Event Within a Fixed Time — Section 35
+
+Section 35 deals with two situations.
+
+**① Happening of an event within a fixed time**
+
+The contract becomes void if:
+
+- The event does not happen within the specified time; or
+- The event becomes impossible before the expiry of that time.
+
+**Illustration:**
+
+A promises to pay B ₹1 lakh if a particular ship returns within one year.
+
+If the ship returns within one year, the contract becomes enforceable.
+
+If the ship is destroyed within the year, the contract becomes void.
+
+**② Non-happening of an event within a fixed time**
+
+The contract becomes enforceable if:
+
+- The specified time expires without the event happening; or
+- It becomes certain before the expiry of time that the event will not happen.
+
+**Illustration:**
+
+A promises to pay B ₹1 lakh if a ship does not return within one year.
+
+If the ship sinks after three months, B can enforce the contract immediately without waiting for the remaining period.
+
+**Remember:** Fixed time limit.
+
+---
+
+### E. Agreement Contingent on an Impossible Event — Section 36
+
+An agreement depending upon the happening of an impossible event is void, whether or not the parties knew about its impossibility when making the agreement.
+
+**Illustration:**
+
+A promises to pay B ₹50,000 if two straight lines enclose a space.
+
+Since the event is impossible in ordinary plane geometry, the agreement is void from the beginning.
+
+**Remember:** Impossible event = Void ab initio.
+
+### 5. Landmark Case Law
+
+**Energy Watchdog v. CERC (2017)**
+
+The Supreme Court distinguished between events governed by contractual conditions under Section 32 and subsequent impossibility outside the contract governed by Section 56.
+
+### 6. Conclusion
+
+Sections 32 to 36 determine the enforceability of contingent contracts according to the nature of the uncertain event, its possibility and the time prescribed for its occurrence.
+
+## Memory Trick — Sections 31 to 36
+
+```text
+31 — Definition
+32 — Happening
+33 — Non-happening
+34 — Human conduct
+35 — Fixed time
+36 — Impossible event
+```
+
+This sequence is worth memorising exactly.
+
+---
+
+# QUESTION 3 — DIFFERENCE BETWEEN CONTINGENT CONTRACT AND WAGERING AGREEMENT
+
+📖 **Sony Page 52**  
+⚖️ **Sections 30 and 31**
+
+**Suggested preparation: 5 marks**
+
+## Q. Distinguish between a contingent contract and a wagering agreement.
+
+### 1. Introduction
+
+Both contingent contracts and wagering agreements depend upon uncertain events. However, they differ in their nature, purpose and legal enforceability.
+
+A contingent contract may be legally enforceable, whereas a wagering agreement is void under the Indian Contract Act, 1872.
+
+### 2. Definition
+
+**A. Contingent Contract — Section 31**
+
+A contract whose performance depends upon the happening or non-happening of a collateral uncertain event.
+
+**B. Wagering Agreement — Section 30**
+
+An agreement under which two parties agree to win or lose money depending upon an uncertain event, without having any genuine interest in that event apart from the stake.
+
+### 3. Illustration
+
+**Contingent Contract:**
+
+A insures his motorcycle against theft. The insurance company agrees to compensate him if the motorcycle is stolen, subject to the policy.
+
+This is a contingent contract.
+
+**Wagering Agreement:**
+
+A and B bet ₹10,000 on the result of a cricket match.
+
+This is a wagering agreement.
+
+### 4. Difference Between Contingent Contract and Wagering Agreement
+
+**① Meaning**
+
+- Contingent: Performance depends upon a collateral uncertain event.
+- Wagering: Payment depends upon winning or losing a bet.
+
+**② Section**
+
+- Contingent: Sections 31–36.
+- Wagering: Section 30.
+
+**③ Legal Validity**
+
+- Contingent: Valid when legal requirements are satisfied.
+- Wagering: Void.
+
+**④ Interest in the Event**
+
+- Contingent: There may be a genuine interest apart from the uncertain event.
+- Wagering: The parties have no interest apart from winning or losing the stake.
+
+**⑤ Nature of Event**
+
+- Contingent: The event is collateral to the contract.
+- Wagering: The uncertain event is the basis of the betting transaction.
+
+**⑥ Mutual Gain and Loss**
+
+- Contingent: Mutual chances of winning and losing are not essential.
+- Wagering: Mutual chances of gain and loss are essential.
+
+**⑦ Enforceability**
+
+- Contingent: Can be enforced when the required condition is satisfied.
+- Wagering: Winnings cannot be recovered through a suit under Section 30.
+
+**⑧ Example**
+
+- Contingent: Fire insurance.
+- Wagering: Betting on a cricket match.
+
+### 5. Landmark Case Law
+
+**Gherulal Parakh v. Mahadeodas Maiya (1959)**
+
+**Facts:** Two persons entered into a partnership for wagering transactions and agreed to share profits and losses.
+
+**Judgment:** The Supreme Court held that the wagering transactions were void, but the partnership agreement in that case was not unlawful merely because it was connected with those transactions.
+
+**Legal Principle:** A wagering agreement is void under Section 30, but it is not necessarily illegal under the general provisions of the Contract Act.
+
+### 6. Conclusion
+
+Although both agreements involve uncertainty, a contingent contract involves a conditional contractual obligation, whereas a wagering agreement is essentially a betting arrangement.
+
+**Important line for the examination:**
+
+> Not every contingent contract is a wagering agreement.
+
+<!-- end original -->
+
+<details>
+<summary>Earlier preparation of the same topic · 21 December 2026</summary>
+
+<!-- original:7.2:2 -->
+
+## 2. Meaning of Contingent Contract
+
+A contingent contract is a contract in which the performance of an obligation depends upon the happening or non-happening of an uncertain event.
+
+In simple words, it is a **contract based on a condition involving a separate, uncertain event.**
+
+### Definition — Section 31
+
+> A "contingent contract" is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen.
+
+### Simple Example
+
+Suppose you purchase insurance for your RR310 motorcycle.
+
+The insurance company agrees to compensate you if your motorcycle is stolen, subject to the policy conditions.
+
+- If the motorcycle is stolen, the insurance company's payment obligation arises.
+- If the motorcycle is not stolen, no theft compensation is payable.
+
+The payment depends upon an uncertain event.
+
+Therefore, it is a contingent contract.
+
+### What Does Collateral Event Mean?
+
+A collateral event is an event that is separate from the actual promise made in the contract.
+
+In the above example:
+
+- **Main promise:** Payment of compensation.
+- **Collateral event:** Theft of the motorcycle.
+
+The theft is not an act that either party has promised to perform.
+
+---
+
+## 3. Essentials of a Contingent Contract
+
+### A. Existence of a Valid Contract
+
+There must be a contract satisfying the essential requirements of a valid contract, including free consent, competency and lawful consideration.
+
+### B. Happening or Non-Happening of an Event
+
+The performance of the contract must depend upon whether a particular event happens or does not happen.
+
+**Example:** A agrees to pay B ₹50,000 if B's house is damaged by fire under an insurance arrangement.
+
+### C. Uncertainty of the Event
+
+The event must be uncertain. It may or may not happen.
+
+**Example:** Fire, theft, accident or the arrival of a particular ship.
+
+### D. Event Must Be Collateral
+
+The event must be independent of the performance promised under the contract. It must not itself constitute the consideration or promised performance.
+
+### E. Event Must Not Depend Merely on the Will of the Promisor
+
+The condition must not be entirely dependent upon the unrestricted choice of the person making the promise.
+
+**Example:** A promises to pay B ₹10,000 whenever A feels like paying.
+
+This is not a valid contingent obligation.
+
+---
+
+## 4. Rules Regarding Enforcement of Contingent Contracts
+
+### Section 32 — Happening of an Event
+
+A contract dependent upon the happening of an uncertain future event can be enforced only when that event happens.
+
+If the event becomes impossible, the contract becomes void.
+
+**Example:** A agrees to purchase B's house if A obtains approval for a housing loan.
+
+A's purchase obligation becomes enforceable upon loan approval.
+
+### Section 33 — Non-Happening of an Event
+
+When a contract depends upon an event not happening, it can be enforced when the happening of that event becomes impossible.
+
+**Example:** A agrees to pay B ₹1 lakh if a particular ship does not return.
+
+The ship sinks.
+
+The contract becomes enforceable because the return of the ship is now impossible.
+
+### Section 34 — Future Conduct of a Living Person
+
+When a contract depends upon the future conduct of a person, the event is considered impossible if that person acts in a manner that prevents the contemplated event without further contingencies.
+
+**Example:** A agrees to pay B ₹1 lakh if B marries C.
+
+C marries D.
+
+The contemplated marriage between B and C is treated as impossible under Section 34.
+
+### Section 35 — Event Within a Fixed Time
+
+When a contract depends upon an event happening within a specified time, it becomes void if:
+
+- The event does not happen within that period; or
+- The event becomes impossible before the expiry of the period.
+
+**Example:** A agrees to pay B ₹50,000 if a ship returns within six months.
+
+If the ship does not return within six months, the contract becomes void.
+
+Conversely, where payment depends on the ship **not returning** within six months, payment becomes enforceable when the period expires without its return or when its return becomes impossible.
+
+### Section 36 — Impossible Events
+
+An agreement dependent upon an impossible event is void, whether or not the parties knew about the impossibility.
+
+**Example:** A agrees to pay B ₹1 lakh if B brings a dead person back to life.
+
+The agreement is void from the beginning.
+
+---
+
+## 5. Landmark Case Law
+
+### Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)
+
+**Facts:**
+- A developer entered into an agreement for the sale of land after development.
+- During the Second World War, the government requisitioned the land.
+- The developer claimed that performance had become impossible.
+
+**Judgment:**
+
+The Supreme Court held that temporary requisition did not, in the circumstances, make performance impossible.
+
+The court also explained the distinction between contractual contingencies and the doctrine of frustration.
+
+**Principle:**
+- Where the contract provides for the relevant contingency, Section 32 generally applies.
+- Where performance becomes impossible outside the contractual provisions, Section 56 may apply.
+
+---
+
+## 6. Difference Between Contingent Contract and Wagering Agreement
+
+⭐ **Sony Publication — Page 52**
+
+This is an important comparison to prepare alongside both chapters.
+
+### 1. Meaning
+
+**Contingent Contract:** Performance depends upon the happening or non-happening of a collateral uncertain event.
+
+**Wagering Agreement:** Parties agree to win or lose money depending upon an uncertain event.
+
+### 2. Relevant Section
+
+- Contingent Contract — Sections 31–36.
+- Wagering Agreement — Section 30.
+
+### 3. Legal Status
+
+- Contingent Contract — Valid if legal requirements are satisfied.
+- Wagering Agreement — Void.
+
+### 4. Interest of Parties
+
+- Contingent Contract — Parties have a genuine interest apart from merely winning a stake.
+- Wagering Agreement — Parties have no interest except winning or losing the stake.
+
+### 5. Nature of Event
+
+- Contingent Contract — The event is collateral to the contract.
+- Wagering Agreement — The uncertain event is the very basis of the wager.
+
+### 6. Mutual Gain or Loss
+
+- Contingent Contract — Mutual chances of winning and losing are not essential.
+- Wagering Agreement — Mutual chances of winning and losing are essential.
+
+### 7. Enforceability
+
+- Contingent Contract — Enforceable upon fulfilment of the relevant condition.
+- Wagering Agreement — Not enforceable under Section 30.
+
+### 8. Example
+
+- Contingent Contract — Motorcycle insurance.
+- Wagering Agreement — Betting on a cricket match.
+
+**Important sentence to remember:**
+
+> All wagering agreements are contingent in nature, but all contingent contracts are not wagering agreements.
+
+---
+
+## 7. Conclusion
+
+A contingent contract is a conditional contract whose performance depends upon a collateral uncertain event. Sections 31 to 36 of the Indian Contract Act, 1872, govern its meaning and enforceability. Unlike wagering agreements, genuine contingent contracts are recognised and enforceable by law when their conditions are satisfied.
+
+---
+
+## Quick Revision
+
+```text
+Section 30 — Wagering Agreement
+Section 31 — Definition of Contingent Contract
+Section 32 — Happening of event
+Section 33 — Non-happening of event
+Section 34 — Conduct of living person
+Section 35 — Fixed time
+Section 36 — Impossible event
+Section 56 — Impossibility of performance
+```
+
+### For 5 Marks
+
+Write:
+- Definition under Section 31.
+- One insurance example.
+- Essentials of contingent contract.
+- Brief rules of enforcement.
+- Conclusion.
+
+### For 10 Marks
+
+Write:
+- Introduction and definition.
+- Essentials.
+- Sections 32–36 with illustrations.
+- Case law.
+- Conclusion.
+
+<!-- end original -->
+
+</details>
+
+**Revision diagrams · separate from the original answer**
+
+*Explain the rules for enforcing contingent contracts.*
 
 ```text
         A ship sinks and cannot return
@@ -114,113 +680,7 @@ A promises to pay B if a particular ship returns. While the ship is at sea the p
                                payment
 ```
 
-#### 4. Happening and non-happening
-
-**Section 32 — event must happen.** No enforcement until it happens. If the specified ship returns, payment may be demanded. If its return becomes impossible, the contract becomes void.
-
-**Section 33 — event must not happen.** Where no deadline is fixed, delay alone is not enough. The promise becomes enforceable when the event’s occurrence becomes impossible.
-
-#### 5. Future conduct of a person — Section 34
-
-A promises to pay B if B marries C. No deadline is fixed. C then marries D. Must A keep waiting because C might someday become free to marry B?
-
-Under the statutory illustration, **no**. C’s conduct makes the proposed marriage impossible unless further uncertain events occur. Section 34 treats the condition as impossible without requiring the parties to wait indefinitely.
-
-#### 6. A fixed period — Section 35
-
-Imagine a one-year deadline. What if the ship sinks beyond recovery in the third month? The answer depends entirely on whether the contract says **returns** or **does not return**. In the second case, the promisee does not need to wait until the end of the year.
-
-| Condition | Ship returns in time | Time expires without return | Ship sinks before expiry |
-|---|---|---|---|
-| Pay if it returns within a year | Pay | Contract becomes void | Void at sinking |
-| Pay if it does not return within a year | Condition fails | Pay at expiry | Pay when timely return becomes impossible |
-
-#### 7. Impossible event — Section 36
-
-An agreement conditional on an impossible event is void from the beginning whether or not the parties knew of the impossibility. A promise to pay if two parallel straight lines enclose an area is the statutory type of example.
-
-#### 8. Case law
-
-**Energy Watchdog v. CERC (Supreme Court)**
-
-- **Facts:** Power producers invoked contractual relief after an increase in imported coal prices.
-- **Held:** The price rise did not give the claimed force-majeure relief or frustrate the bargain on those facts.
-- **Legal principle:** Apply an agreed contingency clause on its own terms under Section 32. Section 56 addresses frustration outside the agreed allocation of risk.
-
-#### 9. Conclusion
-
-Read the exact condition, look for a deadline and determine whether the event occurred, remains possible or has become impossible.
-
-
----
-
-### 7.3 · May 2024 Q1(e): contingent contract and impossibility of performance.
-
-**Sony Notes: p. 50; pp. 71–72 for subsequent impossibility · May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous option**\
-**Law:** Sections 31, 32, 36, 56 and 65 · single ambiguous option
-
-#### 1. Introduction
-
-A condition attached to a promise is not the same thing as the act that someone promises to perform.
-
-#### 2. Definition
-
-Section 31 concerns a collateral event. Section 36 makes an agreement contingent on an impossible event void. Section 56 concerns an impossible promised act or a valid obligation later becoming impossible or unlawful.
-
-#### 3. Illustration
-
-A agrees to pay B if a ship returns. Its permanent loss defeats that condition. Compare A agreeing to sing personally on a fixed night and then becoming seriously ill without fault. The promised performance itself is now impossible.
-
-**Flowchart · Apply the rule**
-
-```text
-    A singer falls ill before a fixed show
-                      |
-   Is personal performance now impossible?
-          /                       \
-         YES                      NO
-          |                       |
-Section 56 may excuse    Difficulty alone is
-       the show               not enough
-```
-
-#### 4. Contingent contract: the condition
-
-A collateral event is separate from the promised act. If payment requires an event to occur, payment waits until occurrence under Section 32. If the condition was impossible from the beginning, Section 36 applies whether the parties knew or not.
-
-#### 5. Impossibility: the act itself
-
-An inherently impossible undertaking is void from inception. A valid contract becomes void when later performance becomes impossible or unlawful through a qualifying event outside the promisor’s control. Check any agreed risk clause first. Under Section 65 an advance received for the cancelled personal performance ordinarily has to be restored.
-
-#### 6. Case law — Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)
-
-**Facts:** The government temporarily took over land that a developer had agreed to develop. **Held:** The Supreme Court found that the delay had not defeated the whole purpose of the transaction. **Legal principle:** Difficulty or delay by itself does not make performance impossible. Contrast the singer above, whose personal performance was essential on that particular night.
-
-#### 7. Conclusion
-
-An impossible condition and impossible performance have different statutory bases. The printed option does not establish two separate questions.
-
-
----
-
-### 7.4 · Distinguish a contingent contract from a wagering agreement.
-
-**Sony Notes: p. 52 · No standalone PYQ found · 5 marks suggested for revision**\
-**Law:** Sections 30–32
-
-#### 1. Introduction
-
-Both use an uncertain event, but the parties’ interests and legal rights differ.
-
-#### 2. Definition
-
-A contingent contract depends on a collateral event. A wager creates opposing chances to win or lose a stake with no genuine independent interest in the event.
-
-#### 3. Illustration
-
-A motorcycle owner takes theft insurance. Two strangers separately stake ₹500 each on whether the motorcycle will be stolen. The owner faces an existing financial risk. The strangers created theirs by betting.
-
-**Flowchart · Apply the rule**
+*Distinguish a contingent contract from a wagering agreement.*
 
 ```text
            Payment depends on theft
@@ -233,26 +693,98 @@ A motorcycle owner takes theft insurance. Two strangers separately stake ₹500 
         valid
 ```
 
-#### 4. Comparison
+[Back to questions](#previous-year-questions)
 
-| Test | Contingent contract | Wager |
-|---|---|---|
-| Role of event | Collateral condition | Basis of the bet itself |
-| Independent interest | Genuine underlying transaction | Nothing beyond the stake |
-| Mutual chance of winning | Not essential | Essential |
-| Enforcement | According to the condition and Sections 32–36 | No suit for winnings under Section 30 |
+---
 
-#### 5. Related provision — Section 30 and the right to sue
+<a name="lesson-7-3"></a>
 
-If a covered theft occurs and the policy conditions are met, the owner may enforce the insurer’s promise. A person who wins the separate bet cannot sue for the winnings under Section 30. The owner already stood to lose a motorcycle. The bettors had no financial interest until they created the bet.
+### 7.3 · Impossibility of performance
 
-#### 6. Case law — Gherulal Parakh v. Mahadeodas Maiya (1959)
+**Sony Notes: p. 50; pp. 71–72 for impossibility**
 
-**Facts:** Two partners shared wagering transactions in wheat. After one partner paid the losses, the other refused to contribute. **Held:** The Supreme Court distinguished the void wagers from the separate partnership before it. **Legal principle:** Under the general Contract Act rule, a void wager is not necessarily forbidden by law. Check applicable special legislation before applying that principle to a collateral transaction.
+- **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
-#### 7. Conclusion
+> **Reading guide:** This is the second reading of the same printed option, also indexed in Chapter 9.
 
-The owner seeks protection against loss. The bettors seek to gain from the event itself.
+**Original answer · 23 December 2026**
+
+<!-- original:7.3:1 -->
+
+## Q. Write a short note on Impossibility of Performance. (5-Mark Preparation)
+
+### 1. Introduction
+
+The law does not compel a person to perform an act that is impossible. The Indian Contract Act recognises this principle under Section 56.
+
+It is based upon the legal maxim:
+
+> Lex non cogit ad impossibilia.
+
+**Meaning:** The law does not compel a person to do the impossible.
+
+### 2. Definition
+
+Impossibility of performance means a situation in which the performance of a contractual obligation is impossible from the beginning or becomes impossible or unlawful subsequently.
+
+### 3. Illustration
+
+A agrees to provide his marriage hall to B for a wedding.
+
+Before the wedding, the hall is completely destroyed by an accidental fire without the fault of either party.
+
+The performance of the contract becomes impossible, and the contract becomes void under Section 56.
+
+### 4. Types of Impossibility
+
+**① Initial Impossibility**
+
+When the act is impossible from the beginning, the agreement is void ab initio.
+
+**Example:** A promises to discover hidden treasure by magic.
+
+**② Subsequent or Supervening Impossibility**
+
+When a valid contract subsequently becomes impossible or unlawful to perform because of an event beyond the parties' control, the contract becomes void.
+
+Examples:
+
+- Destruction of the subject matter.
+- Death in contracts involving personal skill.
+- Subsequent change in law prohibiting performance.
+
+### 5. Landmark Case Law
+
+**Satyabrata Ghose v. Mugneeram Bangur & Co. (AIR 1954 SC 44)**
+
+**Facts:** The government temporarily requisitioned land involved in a development agreement.
+
+**Judgment:** The Supreme Court held that temporary requisition had not destroyed the foundation of the contract.
+
+**Legal Principle:** Mere difficulty or delay does not necessarily amount to impossibility of performance.
+
+### 6. Conclusion
+
+Section 56 protects contracting parties where performance is genuinely impossible or subsequently becomes unlawful. However, mere inconvenience or increased expenditure does not ordinarily excuse performance.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*May 2024 Q1(e): contingent contract and impossibility of performance.*
+
+```text
+    A singer falls ill before a fixed show
+                      |
+   Is personal performance now impossible?
+          /                       \
+         YES                      NO
+          |                       |
+Section 56 may excuse    Difficulty alone is
+       the show               not enough
+```
+
+[Back to questions](#previous-year-questions)
 
 ---
 

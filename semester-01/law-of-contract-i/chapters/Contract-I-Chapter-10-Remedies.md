@@ -1,0 +1,889 @@
+# Chapter 10 — Remedies for Breach of Contract
+
+**RTMNU · LL.B. Semester I · Law of Contract I · Sony Notes: pp. 77–85**
+
+## Previous-year questions
+
+Select an answer number to open the original preparation. Entries that use the same lesson share a link. Where a question needs multiple lessons, use all the listed parts in order.
+
+| Paper | Question | Marks | Question or short-note topic | Answer |
+|---|---|---|---|---|
+| Winter 2025 NEP · 11556 | Q1(d) | 5 marks inferred | Restitution | [10.6](#lesson-10-6) |
+| Winter 2025 NEP · 11556 | Q7 | 10 marks | What is meant by Injunction? Discuss various kinds of Injunction. | [10.5](#lesson-10-5) |
+| Winter 2025 NEP · 11556 | Q8 | 10 marks | Explain specific performance of contract. When is specific relief granted? | [10.4](#lesson-10-4) |
+| Winter 2025 NEP · 11556 | Q9(b) | 10 marks shared with Q9(a) | Remoteness of damages. | [10.3](#lesson-10-3) |
+| Winter 2024 NEP · 11538 | Q4 | 10 marks | Define the term damage and distinguish it from damages. Discuss the various kinds of damages. | [10.2](#lesson-10-2) |
+| Winter 2024 NEP · 11538 | Q8 | 10 marks | What are the criteria for specific performance? What is the remedy of specific performance? | [10.4](#lesson-10-4) |
+| Winter 2025 NCBS · 6366 · supplementary | Q3 | 10 marks | What is meant by specific performance of a contract? When is it granted by the Court? | [10.4](#lesson-10-4) |
+| Winter 2025 NCBS · 6366 · supplementary | Q7 | 10 marks | What is meant by injunction? Discuss various kinds of injunction. | [10.5](#lesson-10-5) |
+| Winter 2025 NCBS · 6366 · supplementary | Q8(a) | 10 marks shared with Q8(b) | Remoteness of damages | [10.3](#lesson-10-3) |
+| May 2024 · scheme unconfirmed | Q8 | 10 marks | What is meant by damages? Elaborate various kinds of damages. | [10.2](#lesson-10-2) |
+| May 2024 · scheme unconfirmed | Q9(a) | 10 marks shared with Q9(b) | Injunction - when granted and when refuse. | [10.5](#lesson-10-5) |
+| May 2024 · scheme unconfirmed | Q9(b) | 10 marks shared with Q9(a) | Specific performance when granted and when not granted. | [10.4](#lesson-10-4) |
+| November 2023 · scheme unconfirmed | Q1(c) | 5 marks inferred | Injunction | [10.5](#lesson-10-5) |
+| November 2023 · scheme unconfirmed | Q6 | 10 marks | When is specific performance granted in Contract? Explain giving examples. | [10.4](#lesson-10-4) |
+| Winter 2025 NEP · 11556 | Q5 | 10 marks | What is Anticipatory Breach of Contract? Explain remedies for breach of Contract. | [10.1](#lesson-10-1) |
+
+**How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
+
+Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; [Void Agreements and Wagering](Contract-I-Chapter-06-Void-Agreements.md) → 6.6. For the first half of Winter 2025 NEP Q5, see [Discharge of Contract](Contract-I-Chapter-09-Discharge.md) → 9.3.
+
+**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+
+---
+
+<a name="lesson-10-1"></a>
+
+### 10.1 · Remedies for breach
+
+**Sony Notes: p. 77; pp. 69–70 for anticipatory breach**
+
+- **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
+
+> **Reading guide:** This is the same Winter 2025 question as 9.4, not a separate marks allocation.
+
+**Original answer · 22 December 2026**
+
+<!-- original:10.1:1 -->
+
+# Question 1 — Remedies for Breach of Contract
+**Winter 2025 — Q5 | 10 Marks (including anticipatory breach)**
+**Sony Publication: Page 77**
+
+## 1. Introduction
+
+When one party fails or refuses to perform their contractual obligations without lawful justification, the other party may suffer financial loss or injury.
+
+The law provides various remedies to protect the rights of the aggrieved party and compensate them for the loss suffered due to breach of contract.
+
+These remedies are primarily governed by the Indian Contract Act, 1872, and the Specific Relief Act, 1963.
+
+## 2. Definition
+
+**A remedy for breach of contract is a legal means available to an aggrieved party to enforce contractual rights or obtain relief against the failure of another party to perform contractual obligations.**
+
+Anticipatory breach occurs when a party clearly refuses to perform or disables themselves from performing the contract before the due date.
+
+Under Section 39, the aggrieved party may accept such repudiation and terminate the contract immediately or keep the contract alive.
+
+## 3. Illustration
+
+A agrees to supply 100 bags of cement to B on 10 January.
+
+On 5 January, A informs B that he will not supply the cement.
+
+B purchases the cement from another supplier at a higher price.
+
+B may claim compensation from A for the additional reasonable expenditure caused by the breach.
+
+## 4. Remedies Available for Breach of Contract
+
+### A. Rescission of Contract — Page 77
+
+Rescission means cancellation of the contract.
+
+When one party commits a breach entitling the other party to terminate the contract, the aggrieved party may rescind it and be released from further performance.
+
+Under **Section 75**, a person who rightfully rescinds a contract is entitled to compensation for the damage sustained through its non-fulfilment.
+
+**Example:** A singer refuses to perform at a contracted event. The organiser may terminate the contract and claim compensation where entitled.
+
+### B. Suit for Damages — Page 78
+
+Damages are monetary compensation awarded to the aggrieved party for the loss suffered due to breach of contract.
+
+They are governed by **Sections 73–75**.
+
+**Example:** A agrees to sell goods to B for ₹50,000 but refuses to deliver them. B purchases equivalent goods from the market for ₹60,000.
+
+B may ordinarily recover the difference of ₹10,000 as damages.
+
+### C. Quantum Meruit — Page 81
+
+Quantum meruit is a Latin expression meaning **as much as is earned** or **as much as deserved**.
+
+It allows a person, in appropriate circumstances, to claim reasonable remuneration for work already performed or benefits provided.
+
+**Section 70** provides a relevant statutory basis where lawful, non-gratuitous work is performed and its benefit is enjoyed by another person.
+
+**Example:** A agrees to construct a house for B. After completing part of the work, B wrongfully prevents A from continuing.
+
+A may claim reasonable compensation for the work already performed, subject to the applicable legal conditions.
+
+### D. Specific Performance — Page 82
+
+Specific performance is a remedy under which the court directs the defaulting party to perform the contractual obligation.
+
+It is governed by the **Specific Relief Act, 1963**.
+
+**Example:** A agrees to sell a particular plot of land to B but subsequently refuses. B may approach the court to enforce the agreement, subject to statutory requirements.
+
+### E. Injunction — Page 85
+
+An injunction is an order of the court restraining a person from doing a particular act or directing them to perform a specified act.
+
+**Example:** A singer agrees to perform exclusively for a particular theatre but subsequently agrees to perform for a competing theatre.
+
+The court may restrain the singer from performing for the competing theatre if the legal requirements are satisfied.
+
+### F. Substituted Performance — Section 20, Specific Relief Act
+
+Under the 2018 amendment, an aggrieved party may, subject to the statutory conditions, arrange for performance through a third party or their own agency and recover the expenses actually incurred.
+
+Generally, written notice of at least 30 days must first be given to the defaulting party to perform.
+
+## 5. Landmark Case Law
+
+**Hochster v. De La Tour (1853)**
+
+The defendant employed the plaintiff as a travelling courier but repudiated the agreement before employment was due to commence.
+
+The court held that the plaintiff could immediately sue for damages without waiting until the date of performance.
+
+## 6. Conclusion
+
+The remedies for breach of contract protect the contractual rights of the aggrieved party. Depending upon the circumstances, the injured party may obtain compensation, terminate the contract or seek enforcement of contractual obligations.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Cement due on 10 January*
+
+```text
+         Cement due on 10 January
+                    |
+        Did A refuse on 5 January?
+         /                     \
+        YES                    NO
+         |                     |
+    Anticipatory        No early refusal
+       breach             on that date
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-10-2"></a>
+
+### 10.2 · Damage, damages and their kinds
+
+**Sony Notes: p. 78**
+
+- **Winter 2024 NEP · 11538 · Q4 · 10 marks** — Define the term damage and distinguish it from damages. Discuss the various kinds of damages.
+- **May 2024 · scheme unconfirmed · Q8 · 10 marks** — What is meant by damages? Elaborate various kinds of damages.
+
+**Original answer · 22 December 2026**
+
+<!-- original:10.2:1 -->
+
+# Question 2 — Damages and Its Types
+**Winter 2024 — 10 Marks**
+**May 2024 — 10 Marks**
+**Winter 2025 — Remoteness of Damages**
+**Sony Publication: Page 78**
+
+## 1. Introduction
+
+Damages are one of the most common remedies available for breach of contract.
+
+The main objective of awarding damages is to compensate the aggrieved party for the loss suffered and, as far as money can do so, place them in the position they would have occupied if the contract had been performed.
+
+The primary purpose is compensation rather than punishment.
+
+## 2. Definition
+
+**Damage** means the actual loss, harm or injury suffered by a person.
+
+**Damages** means the monetary compensation awarded by a court for the loss or injury suffered.
+
+Under **Section 73 of the Indian Contract Act, 1872**, the injured party is entitled to compensation for loss that naturally arises from the breach or that the parties knew was likely to result when they entered into the contract.
+
+## 3. Difference Between Damage and Damages
+
+**Damage**
+- Refers to the actual loss or injury.
+- It is the consequence of a wrongful act.
+- It is the reason for claiming compensation.
+
+**Damages**
+- Refers to monetary compensation.
+- It is a legal remedy.
+- It is awarded to compensate for the loss.
+
+**Example:** If a supplier's breach causes you a financial loss of ₹10,000, the loss itself is damage. The compensation awarded by the court is damages.
+
+## 4. Types of Damages
+
+### A. Ordinary or General Damages
+
+These are damages that arise naturally and directly from the breach of contract in the ordinary course of events.
+
+**Example:** A fails to deliver goods agreed to be sold for ₹50,000. B purchases equivalent goods for ₹60,000.
+
+The additional ₹10,000 may be recovered as ordinary damages.
+
+### B. Special Damages
+
+Special damages arise due to special circumstances known to both parties at the time of making the contract.
+
+**Example:** A informs a machinery supplier that delayed delivery will prevent him from fulfilling a particular business order.
+
+If the supplier breaches the contract, the resulting foreseeable and proven loss may be recoverable as special damages.
+
+### C. Nominal Damages
+
+Nominal damages are a small amount awarded when a legal right has been violated but no substantial financial loss has been established.
+
+**Example:** A fails to supply goods to B, but B purchases identical goods at the same price without suffering any substantial financial loss.
+
+### D. Exemplary or Vindictive Damages
+
+These damages are intended to punish wrongful conduct rather than merely compensate for loss.
+
+They are not ordinarily awarded for breach of contract. Traditional textbook discussions recognise exceptional situations, such as wrongful dishonour of a customer's cheque by a banker.
+
+### E. Liquidated Damages and Penalty
+
+When the parties specify an amount payable in the event of breach, **Section 74** applies.
+
+- **Liquidated damages:** An amount agreed in advance as an estimate of potential loss.
+- **Penalty:** An amount intended primarily to discourage breach through a threat of excessive payment.
+
+Under Indian law, the court awards reasonable compensation not exceeding the stipulated amount. The entire amount is not automatically recoverable.
+
+### F. Unliquidated Damages
+
+When the amount of compensation is not fixed in advance by the parties, the court determines the compensation according to the loss established and applicable legal principles.
+
+## 5. Remoteness of Damages
+
+⭐ **Winter 2025 — Q9(b)**
+
+Remoteness of damages refers to the principle that a person committing breach is not responsible for every possible consequence of the breach.
+
+Under Section 73, compensation is generally recoverable for:
+
+1. Loss arising naturally in the ordinary course of events.
+2. Loss that both parties knew was likely to result from the breach at the time of contracting.
+
+Remote and indirect losses are not recoverable.
+
+The injured party must also take reasonable steps to minimise the loss. This is known as **mitigation of damages**.
+
+## 6. Landmark Case Law
+
+### Hadley v. Baxendale (1854)
+
+**Facts:**
+- The plaintiff operated a flour mill.
+- The mill's crankshaft broke.
+- The defendant was appointed to transport the broken shaft for replacement.
+- Delivery was delayed, causing the mill to remain closed.
+- The plaintiff claimed compensation for lost profits.
+
+**Judgment:**
+
+The court held that the lost profits were not recoverable because the defendant had not been adequately informed that the mill would remain completely closed until the shaft was returned.
+
+**Legal Principle:**
+
+Only losses arising naturally from the breach or reasonably contemplated by both parties at the time of contracting are recoverable.
+
+## 7. Conclusion
+
+Damages are intended to compensate the aggrieved party for the loss caused by breach of contract. Sections 73–75 regulate compensation and prevent recovery of remote and indirect losses.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Loss after breach*
+
+```text
+            Loss after breach
+                    |
+         Is the loss too remote?
+         /                     \
+        YES                    NO
+         |                     |
+  No compensation        Prove the loss
+   for that loss         and its amount
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-10-3"></a>
+
+### 10.3 · Remoteness of damages
+
+**Sony Notes: p. 78 (damages heading)**
+
+- **Winter 2025 NEP · 11556 · Q9(b) · 10 marks shared with Q9(a)** — Write explanatory notes on: Remoteness of damages.
+- **Winter 2025 NCBS · 6366 · supplementary · Q8(a) · 10 marks shared with Q8(b)** — Write explanatory notes on: Remoteness of damages
+
+> **Reading guide:** Winter 2025 NEP Q9(a) also requires the minor’s agreement (4.2). NCBS Q8(b) also requires wagering agreements (6.6). The second passage below is the short version prepared with NCBS Q8.
+
+**Original answer · 23 December 2026**
+
+<!-- original:10.3:1 -->
+
+## Q. Write an explanatory note on Remoteness of Damages.
+
+### 1. Introduction
+
+When a contract is broken, the aggrieved party is entitled to claim compensation. However, the defaulting party is not responsible for every loss arising after the breach.
+
+The principle of remoteness of damages determines which losses are legally recoverable.
+
+### 2. Definition
+
+Remoteness of damages means the legal limitation on compensation for losses that are too remote or indirect a consequence of breach of contract.
+
+According to **Section 73 of the Indian Contract Act, 1872:**
+
+> Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.
+
+### 3. Illustration
+
+A agrees to supply goods to B for ₹50,000 but fails to deliver them.
+
+B purchases similar goods from another seller for ₹60,000.
+
+B also claims that he lost an unusual business opportunity worth ₹5 lakh because of the delay. A had no knowledge of that opportunity when the contract was made.
+
+- Additional purchase cost of ₹10,000 — Ordinarily recoverable.
+- Loss of the undisclosed business opportunity — Ordinarily too remote to recover.
+
+### 4. Rules Regarding Remoteness of Damages
+
+**① Natural and Direct Loss**
+
+Compensation may be awarded for losses that arise naturally in the ordinary course of events from the breach.
+
+**② Special or Contemplated Loss**
+
+Compensation may be awarded for unusual losses when both parties knew, at the time of making the contract, that such losses were likely to result from the breach.
+
+**③ Remote and Indirect Loss**
+
+Compensation cannot be claimed for losses that are too remote or outside the parties' reasonable contemplation.
+
+**④ Duty to Mitigate Loss**
+
+The aggrieved party must take reasonable steps to minimise the loss resulting from the breach.
+
+### 5. Landmark Case Law
+
+**Hadley v. Baxendale (1854) — English Case**
+
+**Facts:** The plaintiffs owned a flour mill. Its crankshaft broke and was sent through a carrier for repair. The carrier delayed delivery, resulting in loss of profits while the mill remained closed.
+
+The carrier had not been informed of the special circumstances showing that the mill would necessarily remain closed until the shaft was returned.
+
+**Judgment:** The Court held that the particular loss of profits was not recoverable because it was too remote.
+
+**Legal Principle:** Compensation is recoverable for losses arising naturally from the breach or reasonably contemplated by both parties when the contract was made.
+
+**Indian Authority:** *Murlidhar Chiranjilal v. Harishchandra Dwarkadas* (AIR 1962 SC 366) applied these principles under Section 73 and emphasised the need to prove recoverable loss.
+
+### 6. Conclusion
+
+The doctrine of remoteness of damages protects the aggrieved party by providing reasonable compensation while preventing unlimited liability for indirect and unforeseeable losses.
+
+## Quick Revision
+
+```text
+Natural Loss          → Recoverable
+Known Special Loss    → Recoverable
+Remote Loss           → Not recoverable
+```
+
+**Case Law:** Hadley v. Baxendale (1854).
+
+<!-- end original -->
+
+**Short version prepared with NCBS Q8(b) · 23 December 2026**
+
+<!-- original:10.3:2 -->
+
+### Remoteness of Damages
+
+**1. Introduction**
+
+A person committing a breach of contract is not responsible for every loss suffered by the other party.
+
+**2. Definition**
+
+Under Section 73, compensation is available for losses arising naturally from the breach or those which the parties knew were likely to arise when making the contract.
+
+Remote and indirect losses are not recoverable.
+
+**3. Illustration**
+
+A agrees to supply goods to B for ₹50,000 but fails to deliver. B purchases identical goods for ₹60,000.
+
+B may ordinarily recover the additional ₹10,000, but not an extraordinary business loss arising from special circumstances unknown to A.
+
+**4. Rules**
+
+- Natural and direct losses are recoverable.
+- Special losses may be recovered when the relevant circumstances were known to both parties.
+- Remote and indirect losses are excluded.
+- Reasonable steps must be taken to minimise loss.
+
+**5. Case Law — Murlidhar Chiranjilal v. Harishchandra Dwarkadas (AIR 1962 SC 366)**
+
+**Facts:** A buyer claimed damages following failure to supply canvas.
+
+**Judgment:** The Supreme Court refused damages because the buyer failed to prove the relevant market rate at Kanpur on the date of breach.
+
+**Principle:** Recoverable losses must be legally relevant and properly proved.
+
+**6. Conclusion**
+
+The principle of remoteness ensures reasonable compensation without imposing unlimited liability.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Unusual resale profit*
+
+```text
+          Unusual resale profit
+                    |
+       Was this risk known to both?
+         /                     \
+        YES                    NO
+         |                     |
+    May recover            Generally
+     if proved             too remote
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-10-4"></a>
+
+### 10.4 · Specific performance: when granted and refused
+
+**Sony Notes: p. 82**
+
+- **Winter 2025 NEP · 11556 · Q8 · 10 marks** — Explain specific performance of contract. When is specific relief granted?
+- **Winter 2024 NEP · 11538 · Q8 · 10 marks** — What are the criteria for specific performance? What is the remedy of specific performance?
+- **Winter 2025 NCBS · 6366 · supplementary · Q3 · 10 marks** — What is meant by specific performance of a contract? When is it granted by the Court?
+- **May 2024 · scheme unconfirmed · Q9(b) · 10 marks shared with Q9(a)** — Write notes on: Specific performance when granted and when not granted.
+- **November 2023 · scheme unconfirmed · Q6 · 10 marks** — When is specific performance granted in Contract? Explain giving examples.
+
+**Original answer · 22 December 2026**
+
+<!-- original:10.4:1 -->
+
+# Question 3 — Specific Performance
+**Sony Publication: Page 82**
+
+- ⭐ Winter 2025 — **10 Marks**
+- ⭐ Winter 2024 — **10 Marks**
+- ⭐ May 2024 — Part of **10 Marks**
+- ⭐ November 2023 — **10 Marks**
+
+**This is one of the most important individual questions in your entire Contract-I preparation.**
+
+## 1. Introduction
+
+Generally, when a contract is broken, the aggrieved party may claim monetary compensation. However, in certain circumstances, the aggrieved party seeks the actual performance of the promise rather than compensation.
+
+The Specific Relief Act, 1963, provides the remedy of specific performance for enforcing contractual obligations.
+
+## 2. Definition
+
+**Specific performance is a legal remedy by which a court directs a party to perform the contractual obligations undertaken by that party.**
+
+According to **Section 10 of the Specific Relief Act, 1963**, as amended in 2018:
+
+> The specific performance of a contract shall be enforced by the court subject to the provisions contained in sub-section (2) of section 11, section 14 and section 16.
+
+## 3. Illustration
+
+A agrees to sell a particular plot of land in Nagpur to B for ₹20 lakh.
+
+B pays an advance and is ready and willing to pay the remaining amount.
+
+However, A refuses to execute the sale deed because property prices have increased.
+
+B may approach the court seeking an order directing A to complete the sale.
+
+## 4. Conditions for Granting Specific Performance
+
+### A. Existence of a Valid Contract
+
+There must be a legally valid and enforceable contract between the parties.
+
+### B. Certainty of Terms
+
+The terms and conditions must be sufficiently clear and certain for the court to enforce them.
+
+### C. Readiness and Willingness
+
+Under Section 16, the plaintiff must establish that they have performed or have always been ready and willing to perform their essential contractual obligations, except those prevented or waived by the defendant.
+
+### D. Possibility of Performance
+
+The contractual obligation must be capable of being performed.
+
+### E. Absence of Statutory Restrictions
+
+The contract must not fall within the prohibited categories under the Specific Relief Act.
+
+## 5. When Specific Performance Cannot Be Granted
+
+Under **Section 14**, the following contracts cannot be specifically enforced:
+
+**A. Contracts where substituted performance has already been obtained**
+
+Where the aggrieved party has already obtained substituted performance under Section 20.
+
+**B. Contracts involving continuous duties**
+
+Where performance involves continuous duties that the court cannot supervise.
+
+**C. Contracts involving personal qualifications**
+
+Where performance depends upon personal skill, talent or qualifications that the court cannot practically enforce.
+
+*Example:* Compelling a particular singer to perform at a wedding.
+
+**D. Determinable contracts**
+
+Contracts that are, by their nature, terminable.
+
+**E. Personal bars under Section 16**
+
+Specific performance may also be refused where the plaintiff fails to establish readiness and willingness or violates other applicable statutory requirements.
+
+## 6. Landmark Case Law
+
+### P. Ravindranath v. Sasikala (2024)
+
+**Facts:**
+- The parties entered into an agreement for the sale of immovable property.
+- The purchasers paid an advance.
+- A dispute arose regarding payment of the remaining consideration.
+
+**Judgment:**
+
+The Supreme Court found that the purchasers had failed to establish continuous readiness and willingness to perform their contractual obligations.
+
+Specific performance was refused, although monetary relief was directed.
+
+**Legal Principle:** Readiness and willingness are essential requirements for obtaining specific performance.
+
+## 7. Conclusion
+
+Specific performance ensures that contractual promises are actually fulfilled where the statutory conditions are satisfied. It protects the interests of the aggrieved party by enforcing the agreed obligation rather than merely awarding monetary compensation.
+
+**Important exam correction:** Following the 2018 amendment, do not write that specific performance is available only when monetary compensation is inadequate. That reflects the older general rule.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Sale of land*
+
+```text
+               Sale of land
+                    |
+         Buyer ready and willing?
+         /                     \
+        YES                    NO
+         |                     |
+  Check the other       Relief generally
+    requirements             barred
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-10-5"></a>
+
+### 10.5 · Injunctions: kinds, grant and refusal
+
+**Sony Notes: p. 85**
+
+- **Winter 2025 NEP · 11556 · Q7 · 10 marks** — What is meant by Injunction? Discuss various kinds of Injunction.
+- **Winter 2025 NCBS · 6366 · supplementary · Q7 · 10 marks** — What is meant by injunction? Discuss various kinds of injunction.
+- **May 2024 · scheme unconfirmed · Q9(a) · 10 marks shared with Q9(b)** — Write notes on: Injunction - when granted and when refuse.
+- **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
+
+> **Reading guide:** The longer lesson also covers the November short-note topic. May Q9 includes 10.4 and 10.5 under one total.
+
+**Original answer · 22 December 2026**
+
+<!-- original:10.5:1 -->
+
+# Question 4 — Injunction and Its Types
+
+**Sony Publication: Page 85**
+
+- ⭐ Winter 2025 — **10 Marks**
+- ⭐ May 2024 — Part of **10 Marks**
+- ⭐ November 2023 — **5 Marks**
+
+## 1. Introduction
+
+An injunction is an important preventive remedy provided under the Specific Relief Act, 1963. It protects legal rights by preventing a person from committing a wrongful act or by requiring the performance of a necessary act.
+
+In contractual matters, an injunction may prevent the violation of an enforceable contractual obligation.
+
+## 2. Definition
+
+**An injunction is a judicial order directing a person to refrain from doing a particular act or requiring a person to perform a particular act.**
+
+It is primarily governed by **Sections 36–42 of the Specific Relief Act, 1963**.
+
+## 3. Illustration
+
+A singer enters into a contract to perform exclusively for a particular theatre for six months.
+
+During that period, the singer agrees to perform for another competing theatre.
+
+The original theatre owner may apply to the court for an injunction restraining the singer from performing for the competitor.
+
+## 4. Types of Injunction
+
+### A. Temporary Injunction — Section 37(1)
+
+A temporary injunction is granted for a limited period or until further orders of the court.
+
+Its purpose is to protect the rights of the parties until the dispute is finally decided.
+
+It is regulated by the Code of Civil Procedure, 1908.
+
+**Example:** A court temporarily restrains a property owner from selling disputed property until the case is decided.
+
+### B. Perpetual or Permanent Injunction — Sections 37(2) and 38
+
+A perpetual injunction is granted through a final decree after hearing the case on its merits.
+
+It permanently restrains the defendant from violating the plaintiff's established rights.
+
+**Example:** A court permanently restrains a person from unlawfully interfering with another person's property rights.
+
+### C. Mandatory Injunction — Section 39
+
+A mandatory injunction directs a person to perform a particular act necessary to prevent the breach of an obligation.
+
+**Example:** A court directs a person to remove an unlawful structure blocking another person's legally established right of way.
+
+### D. Prohibitory Injunction
+
+A prohibitory injunction restrains a person from doing a particular wrongful act.
+
+**Example:** A court restrains a person from making an unauthorised disclosure of confidential business information.
+
+### E. Injunction to Enforce Negative Agreements — Section 42
+
+When a contract contains a negative promise not to perform a particular act, the court may enforce that negative promise through an injunction, subject to statutory conditions.
+
+**Example:** A singer may be restrained from performing for a competing theatre during an enforceable period of exclusivity, even though the court cannot compel the singer to sing.
+
+## 5. When Injunction May Be Granted
+
+An injunction may be granted when:
+
+1. There is an enforceable legal right.
+2. There is an actual or threatened violation of that right.
+3. Monetary compensation would not adequately protect the right in the circumstances.
+4. An injunction is necessary to prevent continuing injury or multiple legal proceedings.
+5. The applicant satisfies the relevant legal requirements.
+
+For a temporary injunction, courts generally consider a prima facie case, balance of convenience and irreparable injury.
+
+## 6. When Injunction May Be Refused
+
+Under **Section 41**, an injunction may be refused in circumstances including:
+
+- Where an equally effective ordinary remedy is available, subject to statutory exceptions.
+- Where the applicant has no personal interest in the matter.
+- Where the applicant's conduct disentitles them to relief.
+- Where it would improperly restrain criminal proceedings.
+- Where it seeks to prevent breach of a contract that cannot be specifically enforced, subject to Section 42.
+
+## 7. Landmark Case Law
+
+### Lumley v. Wagner (1852)
+
+**Facts:**
+- The defendant was a famous opera singer.
+- She agreed to perform exclusively at the plaintiff's theatre.
+- She subsequently agreed to perform for a competing theatre.
+
+**Judgment:**
+
+The court granted an injunction restraining her from singing at the competing theatre during the contractual period.
+
+However, the court did not compel her to perform at the plaintiff's theatre.
+
+**Legal Principle:** A negative contractual promise may be enforced through an injunction even when the positive obligation involving personal skill cannot be specifically enforced.
+
+## 8. Conclusion
+
+An injunction is an effective preventive remedy that protects legal rights and prevents the violation of contractual obligations. Depending upon the circumstances, it may be temporary, permanent, prohibitory or mandatory.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Theatre agreement*
+
+```text
+            Theatre agreement
+                    |
+        Valid exclusivity clause?
+         /                     \
+        YES                    NO
+         |                     |
+     Injunction           No restraint
+  may be possible        on that basis
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+<a name="lesson-10-6"></a>
+
+### 10.6 · Restitution
+
+**Sony Notes: p. 77 (chapter start; no separate page confirmed)**
+
+- **Winter 2025 NEP · 11556 · Q1(d) · 5 marks inferred** — Write a short note on: Restitution
+
+> **Reading guide:** The chapter starts on p. 77. A separate Sony page for restitution was not confirmed.
+
+**Original answer · 23 December 2026**
+
+<!-- original:10.6:1 -->
+
+## Q. Write a short note on Restitution. (5 Marks)
+
+### 1. Introduction
+
+Restitution is an important principle of contract law which prevents a person from retaining an unjust benefit received at the expense of another person.
+
+Its purpose is to restore the benefit received when the legal basis for retaining it no longer exists.
+
+### 2. Definition
+
+Restitution means the restoration of a benefit received under an agreement or contract, or payment of compensation for its value, in circumstances recognised by law.
+
+The principle is primarily recognised under **Sections 64 and 65 of the Indian Contract Act, 1872.**
+
+### 3. Illustration
+
+A books B's marriage hall for ₹1 lakh and pays ₹30,000 in advance.
+
+Before the wedding, the marriage hall is completely destroyed by an accidental fire without the fault of either party.
+
+The contract becomes void under Section 56.
+
+B must return the advance amount of ₹30,000 to A under Section 65.
+
+This restoration of money is known as restitution.
+
+### 4. Legal Provisions Regarding Restitution
+
+**A. Section 64 — Rescission of Voidable Contract**
+
+When a person rescinds a voidable contract, he must restore, as far as possible, any benefit received from the other party under that contract.
+
+**B. Section 65 — Void Agreement or Contract Becoming Void**
+
+When an agreement is discovered to be void or a contract subsequently becomes void, the person who received an advantage must:
+
+- Restore the advantage received; or
+- Compensate the person from whom it was received.
+
+### 5. Landmark Case Law
+
+**Kuju Collieries Ltd. v. Jharkhand Mines Ltd. (1974)**
+
+**Facts:** Money was paid under an unlawful mining arrangement. The party subsequently claimed repayment under Section 65.
+
+**Judgment:** The Supreme Court refused relief because the party should have been aware of the illegality from the beginning.
+
+**Legal Principle:** Section 65 does not automatically allow recovery where the parties entered into an agreement knowing it was unlawful. The agreement must be discovered to be void or the contract must subsequently become void.
+
+### 6. Conclusion
+
+Restitution prevents unjust enrichment and ensures restoration of benefits received in circumstances where the law requires repayment.
+
+## Quick Revision
+
+- **Section 64:** Voidable contract rescinded.
+- **Section 65:** Agreement discovered void or contract becomes void.
+- **Restitution:** Return the benefit.
+- **Damages:** Compensate the loss.
+
+<!-- end original -->
+
+**Revision diagram · separate from the original answer**
+
+*Wedding hall destroyed*
+
+```text
+          Wedding hall destroyed
+                    |
+           Was an advance paid?
+         /                     \
+        YES                    NO
+         |                     |
+     Restore it            No advance
+  under Section 65         to refund
+```
+
+[Back to questions](#previous-year-questions)
+
+---
+
+## Chapter 10 — Final Revision Sheet
+
+**Indian Contract Act, 1872**
+
+```text
+Section 39 — Refusal to perform
+Section 70 — Non-gratuitous benefits
+Section 73 — Compensation for breach
+Section 74 — Liquidated damages and penalty
+Section 75 — Rightful rescission
+```
+
+**Specific Relief Act, 1963**
+
+```text
+Section 10 — Specific performance
+Section 14 — Contracts not enforceable specifically
+Section 16 — Personal bars to relief
+Section 20 — Substituted performance
+Section 36 — Preventive relief
+Section 37 — Temporary and perpetual injunction
+Section 38 — Perpetual injunction
+Section 39 — Mandatory injunction
+Section 41 — Refusal of injunction
+Section 42 — Negative agreement
+```
+
+**Important case laws to memorise**
+
+- **Hochster v. De La Tour (1853)** — Anticipatory breach.
+- **Hadley v. Baxendale (1854)** — Remoteness of damages.
+- **P. Ravindranath v. Sasikala (2024)** — Specific performance.
+- **Lumley v. Wagner (1852)** — Injunction.
+
+[Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Specific Relief Act](https://indiankanoon.org/doc/1671917/) · [2018 amendments](https://indiankanoon.org/doc/63322196/)
