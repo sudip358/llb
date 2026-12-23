@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 11](../revision/Contract-I-Rapid-Revision.pdf#page=11)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 11](../revision/Contract-I-Rapid-Revision.pdf#page=11)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -384,6 +384,53 @@ State the source of the duty and the remedy. A mistaken transfer calls for repay
 ---
 
 [Indian Contract Act, Sections 68–72](https://indiankanoon.org/doc/171398/) · [State of West Bengal v. B.K. Mondal](https://indiankanoon.org/doc/197048/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 11 · Comparison tables
+
+**Sony Notes: p. 88** · 3 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+<a name="compare-19"></a>
+
+### Obligations without a bargain
+
+> Start with the benefit received and why the law requires a response. Reimbursement, restoration and compensation for breach are different claims.
+
+#### 52 · Contract and quasi-contract
+
+| Basis | Contract | Quasi-contract |
+| --- | --- | --- |
+| Source | An agreement enforceable by law, Section 2(h). | A duty the law imposes in specified circumstances, Sections 68–72. |
+| Consent | The parties agree to the obligation. | No contractual promise is needed to create this particular duty. |
+| Example | A orders goods from B and agrees to pay the price. | A accidentally pays B twice. B must return the duplicate payment under Section 72. |
+| Result | Enforce the bargain or seek an appropriate remedy for breach. | Apply the particular statutory duty rather than invent an agreed price. |
+
+[Read answer 11.1](#lesson-11-1) · [Comparison index](#comparison-tables)
+
+#### 53 · Necessaries, payment of another’s debt and beneficial work
+
+| Basis | Section 68 | Section 69 | Section 70 |
+| --- | --- | --- | --- |
+| Trigger | Suitable necessaries for a person lacking capacity or someone they must legally support. | An interested person pays money another is legally bound to pay. | Lawful work or delivery, not intended as a gift, with benefit enjoyed by another. |
+| Example | Essential treatment supplied to a minor. | A tenant pays the landlord’s overdue revenue to protect the lease from a forced sale. | An authority knowingly uses lawful work supplied for payment despite a defective agreement. |
+| Effect | Reimbursement from the incapable person’s property, not personal debt. | Reimbursement by the person legally bound to pay. | Compensate for the benefit or restore what was received. Partial work alone is not enough. |
+
+[Read answer 11.1](#lesson-11-1) · [Comparison index](#comparison-tables)
+
+#### 54 · Restitution, quantum meruit and damages
+
+| Basis | Restitution | Quantum meruit | Damages |
+| --- | --- | --- | --- |
+| Measure | Benefit to be returned or its value. | Reasonable value of work where a legal basis exists. | Compensable loss caused by breach. |
+| Example | An excess payment of ₹5,000 by mistake is returned. | The recipient enjoys lawful non-gratuitous work. Reasonable value may be due. | Failure to deliver forces a reasonable ₹3,000 extra replacement cost. |
+| Authority | Check Sections 64, 65 or 72 according to the facts. | Section 70 is one possible basis. This can be restitutionary. | Section 73. Test remoteness, proof and reasonable mitigation. |
+
+[Read answer 11.2](#lesson-11-2) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

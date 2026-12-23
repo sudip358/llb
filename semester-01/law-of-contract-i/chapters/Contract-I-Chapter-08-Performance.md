@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 8](../revision/Contract-I-Rapid-Revision.pdf#page=8)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 8](../revision/Contract-I-Rapid-Revision.pdf#page=8)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -1403,6 +1403,94 @@ Identify the legal ground and its extent. A duty may end, be reduced or simply f
 - [Indian Contract Act, 1872](https://indiankanoon.org/doc/171398/) — Section 2 and Sections 37–67, including the statutory illustrations.
 - [M.C. Chacko v. State Bank of Travancore](https://indiankanoon.org/doc/942900/) · [Satyabrata Ghose v. Mugneeram Bangur & Co.](https://indiankanoon.org/doc/1214064/) · [Soniram Jeetmull v. Tata & Co.](https://indiankanoon.org/doc/939458/)
 - [Hind Construction Contractors v. State of Maharashtra](https://indiankanoon.org/doc/1533730/) · [Nathulal v. Phoolchand](https://indiankanoon.org/doc/1009465/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 8 · Comparison tables
+
+**Sony Notes: pp. 53–66** · 6 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+[Performance and tender](#compare-12) · [Order, prevention and delay](#compare-13)
+
+<a name="compare-12"></a>
+
+### Performance and tender
+
+> Do not confuse offering performance with completing it. Also distinguish who must perform from who may insist on receiving performance.
+
+#### 31 · Actual and attempted performance
+
+| Basis | Actual performance | Attempted performance or tender |
+| --- | --- | --- |
+| Provision | Section 37. | Section 38. |
+| Same delivery | A delivers 100 bags as agreed. B accepts them. | A offers all 100 bags unconditionally at the proper time and place, ready for inspection. B wrongly refuses. |
+| Result | A has completed this delivery obligation. | A retains contractual rights and is not responsible for non-performance caused by the refusal. |
+| Limit | Check whether the other side still owes payment. | A refused money tender does not by itself extinguish the debt. |
+
+[Read answer 8.2](#lesson-8-2) · [Comparison index](#comparison-tables)
+
+#### 32 · Who performs and who can demand performance?
+
+| Basis | Person performing | Person entitled to demand |
+| --- | --- | --- |
+| Starting point | The promisor, Sections 37 and 40. | The promisee, or someone with a lawful enforcement right. |
+| Personal skill | A commissioned artist must personally paint if that was the intention. | The customer can insist on the agreed artist, not an unsolicited substitute. |
+| Other cases | An authorised person may perform a non-personal duty. Section 41 covers accepted performance from a third person. | Representatives or a lawful assignee may enforce a surviving right. Mere payment by an outsider is insufficient. |
+
+[Read answer 8.3](#lesson-8-3) · [Comparison index](#comparison-tables)
+
+#### 33 · Joint promisors and joint promisees
+
+| Basis | Several people owe one duty | Several people hold one right |
+| --- | --- | --- |
+| Provisions | Sections 42–44. | Section 45. |
+| Example | A, B and C jointly owe D ₹30,000. | D owes ₹30,000 to A, B and C jointly. |
+| External claim | Absent a contrary express agreement, D can demand the whole from A. No double recovery. | The right to demand ordinarily belongs to A, B and C together, subject to contrary intention. |
+| Internal effect | With equal shares, A paying all can normally recover ₹10,000 each from B and C. | Do not assume one joint promisee may enforce alone merely because a tender may be made to one. |
+
+[Read answer 8.8](#lesson-8-8) · [Comparison index](#comparison-tables)
+
+<a name="compare-13"></a>
+
+### Order, prevention and delay
+
+> For reciprocal promises, write the order of work before deciding who defaulted. For delay, ask whether the timing was essential to the transaction.
+
+#### 34 · Simultaneous and successive promises
+
+| Basis | Simultaneous | Successive |
+| --- | --- | --- |
+| Provisions | Section 51. | Section 52. |
+| Example | A hands over the goods against B’s immediate cash payment. | A first prepares a foundation. B then installs machinery. |
+| Test | Is the other party ready and willing to exchange now? | What order is fixed by the contract or required by the nature of the work? |
+| Effect | A need not hand over goods while B is not ready and willing to pay. | The later duty follows the agreed or necessary earlier step. |
+
+[Read answer 8.7a](#lesson-8-7a) · [Comparison index](#comparison-tables)
+
+#### 35 · Prevention and failure to act first
+
+| Basis | Section 53: prevention | Section 54: prior default |
+| --- | --- | --- |
+| Whose act? | One party blocks the other’s performance. | The party who must act first fails to do so. |
+| Worksite | The owner locks out a contractor who is ready to begin. | The owner must provide plans first but fails to supply them, then demands completed work. |
+| Effect | The prevented party may avoid the contract and seek compensation for resulting loss. | The first defaulter cannot demand the dependent work and must compensate the other for resulting loss. |
+
+[Read answer 8.7](#lesson-8-7) · [Comparison index](#comparison-tables)
+
+#### 36 · Essential and non-essential time
+
+| Basis | Time is essential | Time is not essential |
+| --- | --- | --- |
+| Section 55 | The parties intended the deadline to be fundamental. | The date matters, but missing it does not defeat the agreed purpose. |
+| Example | The wedding cake is due before the reception and arrives the next day. | A routine desk delivery is a day late; the bargain shows the date was flexible. |
+| Result | The promisee may avoid the unperformed part. It is not automatically void. | Delay alone gives no right to avoid under Section 55. Proven delay loss may be compensated. |
+| Late acceptance | If accepting late despite a right to avoid, give notice then to preserve a claim for delay compensation. | Do not extend that special notice rule to every case of late delivery. |
+
+[Read answer 8.6](#lesson-8-6) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 7](../revision/Contract-I-Rapid-Revision.pdf#page=7)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 7](../revision/Contract-I-Rapid-Revision.pdf#page=7)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -858,6 +858,55 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 - [Section 65](https://indiankanoon.org/doc/340124/)
 - [Satyabrata Ghose v. Mugneeram Bangur & Co.](https://indiankanoon.org/doc/1214064/)
 - [Gherulal Parakh v. Mahadeodas Maiya](https://indiankanoon.org/doc/930662/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 7 · Comparison tables
+
+**Sony Notes: pp. 50–52** · 3 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+<a name="compare-11"></a>
+
+### Contingencies and wagers
+
+> Identify the promised act first. Then ask whether the uncertain event is separate from performance or is itself the entire bet.
+
+#### 28 · Contingent contract and wagering agreement
+
+| Basis | Contingent contract | Wagering agreement |
+| --- | --- | --- |
+| Provision | Sections 31–36. | Section 30. |
+| Purpose | A real duty depends on a collateral uncertain event. | Each party risks the stake solely for a chance of winning. |
+| Example | The owner insures a bike against covered theft. The owner has an interest in the bike. | Two spectators bet ₹1,000 solely on whether that bike will be stolen. |
+| Result | A valid policy may be enforced when the covered condition occurs, subject to its terms. | The general rule bars recovery of winnings by suit. Check applicable local law separately. |
+
+[Read answer 7.2](#lesson-7-2) · [Comparison index](#comparison-tables)
+
+#### 29 · Event happening and event not happening
+
+| Basis | Payment if the ship returns | Payment if the ship does not return |
+| --- | --- | --- |
+| No deadline | Section 32: wait for the return. | Section 33: wait until return becomes impossible. Mere delay is insufficient. |
+| Ship returns | The stated condition is met. | The condition fails. |
+| Ship sinks beyond recovery | Return is impossible. The contingent contract becomes void. | The negative condition is met. Payment can be enforced. |
+| Fixed deadline | Section 35: no timely return, or earlier impossibility, defeats the condition. | Section 35: enforce at expiry without return, or earlier if it becomes certain there will be no timely return. |
+
+[Read answer 7.2](#lesson-7-2) · [Comparison index](#comparison-tables)
+
+#### 30 · Impossible condition and impossible performance
+
+| Basis | Impossible collateral event | Impossible promised act |
+| --- | --- | --- |
+| Provision | Section 36. | Section 56, paragraph 1. |
+| Example | A promises B money if two straight lines enclose a plane area. | A promises to perform an act that is itself impossible, such as finding treasure by magic. |
+| Where is the problem? | A can pay, but the condition for payment cannot occur. | The promised performance cannot be done at all. |
+| Result | Void from the start, whether or not the parties knew. | Void from the start. If impossibility arises later, consider paragraph 2 instead. |
+
+[Read answer 7.3](#lesson-7-3) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

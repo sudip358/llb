@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 10](../revision/Contract-I-Rapid-Revision.pdf#page=10)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 10](../revision/Contract-I-Rapid-Revision.pdf#page=10)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -1027,6 +1027,94 @@ Section 42 — Negative agreement
 [Lumley v. Wagner · English judgment](https://www.bailii.org/ew/cases/EWHC/Ch/1852/J96.html)
 
 [Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Specific Relief Act · older text](https://indiankanoon.org/doc/1671917/) read with the [2018 amendments](https://indiankanoon.org/doc/63322196/) · [Murlidhar Chiranjilal · proof of loss](https://indiankanoon.org/doc/1813747/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 10 · Comparison tables
+
+**Sony Notes: pp. 77–85** · 6 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+[Loss and compensation](#compare-17) · [Orders a court can give](#compare-18)
+
+<a name="compare-17"></a>
+
+### Loss and compensation
+
+> Direct PYQ · Winter 2024 NEP Q4 · 10 marks. Define damage, distinguish damages and discuss the kinds. A definition alone misses the last part.
+
+#### 46 · Damage and damages
+
+| Basis | Damage | Damages |
+| --- | --- | --- |
+| Meaning | The injury or loss caused by the breach. | Money awarded as compensation for legally recoverable loss. |
+| Question | What harm did the breach cause? | What amount can the claimant establish and recover? |
+| Laptop | The seller defaults. A reasonable replacement costs ₹53,000 rather than ₹50,000. The extra outlay is ₹3,000. | The court may award the proven ₹3,000 difference under Section 73. The original ₹50,000, if prepaid, is a separate refund issue. |
+| Proof | A breach can occur without substantial financial harm. | Do not invent a replacement loss when equivalent goods cost the same. |
+
+[Read answer 10.2](#lesson-10-2) · [Comparison index](#comparison-tables)
+
+#### 47 · Ordinary, special and remote loss
+
+| Basis | Ordinary loss | Special loss | Remote loss |
+| --- | --- | --- | --- |
+| Section 73 | Arises naturally in the usual course. | Depends on special circumstances both parties knew made the loss likely when contracting. | Too indirect or outside the applicable test. |
+| Example | A reasonable market-price increase to replace undelivered parts. | The seller knew the buyer’s only production line would stop without this part and no spare was available. | An exceptional resale profit under a private deal unknown to the seller and not an ordinary result. |
+| Recovery | Prove cause and amount. | Prove the special knowledge, cause and amount. | Not recoverable merely because the loss occurred. |
+
+[Read answer 10.3](#lesson-10-3) · [Comparison index](#comparison-tables)
+
+#### 48 · Liquidated damages and a penalty
+
+| Basis | Agreed estimate of loss | Penalty |
+| --- | --- | --- |
+| Purpose | Reasonably estimates the likely harm in advance. | Primarily deters default with a disproportionate burden. |
+| Example | A daily sum linked to anticipated equipment hire during delay. | A large fixed sum for even a trivial delay, regardless of its likely impact. |
+| Indian rule | Section 74 allows reasonable compensation up to the sum named. A genuine estimate can help assess hard-to-measure loss. | The label does not compel full payment. Reasonable compensation cannot exceed the stipulated limit. |
+
+[Read answer 10.2](#lesson-10-2) · [Comparison index](#comparison-tables)
+
+<a name="compare-18"></a>
+
+### Orders a court can give
+
+> SRA means Specific Relief Act, 1963, as amended. Contract Act Section 39 concerns refusal to perform the whole promise. SRA Section 39 concerns mandatory injunctions.
+
+#### 49 · Specific performance and substituted performance
+
+| Basis | Specific performance | Substituted performance |
+| --- | --- | --- |
+| Provision | SRA Section 10, subject to Sections 11(2), 14 and 16. | SRA Section 20, subject to the agreement and statutory process. |
+| Who performs? | The court orders the original promisor to perform the enforceable obligation. | The injured party obtains performance through another provider or its own agency. |
+| Requirements | Show an enforceable contract, readiness and willingness, and no applicable statutory bar. | Give written notice allowing at least 30 days to perform. On refusal or failure, obtain replacement performance before claiming its costs. |
+| Example | The buyer seeks execution of the agreed sale deed for a particular plot. | After the required notice and default, the owner gets another builder to complete the work. |
+| Limit | Not every contract can be specifically enforced. | Once obtained under Section 20, specific performance is barred. A compensation claim may survive. |
+
+[Read answer 10.4](#lesson-10-4) · [Comparison index](#comparison-tables)
+
+#### 50 · Temporary and perpetual injunctions
+
+| Basis | Temporary | Perpetual |
+| --- | --- | --- |
+| Classification | Duration: interim protection under SRA Section 37(1) and procedural law. | Duration: final relief under SRA Sections 37(2) and 38. |
+| When? | At a stage of proceedings, until a specified time or further court order. | By decree after hearing and deciding the merits. |
+| Same land | Pause construction on disputed land while the dispute is pending. | After trial, permanently restrain the established unlawful encroachment. |
+
+[Read answer 10.5](#lesson-10-5) · [Comparison index](#comparison-tables)
+
+#### 51 · Prohibitory and mandatory injunctions
+
+| Basis | Prohibitory | Mandatory |
+| --- | --- | --- |
+| Direction | Do not do an act. | Do a particular act needed to prevent the breach of an obligation. |
+| Example | Do not build across the neighbour’s lawful access route. | Remove the obstruction already blocking the lawful route. |
+| Rule | For final restraint, consider SRA Section 38 and the refusal grounds in Section 41. | SRA Section 39 requires an act the court can enforce. Section 41 also matters. |
+| Exam cue | This is about the order’s effect, not duration. | An order to act is not the same as an order merely to stop. |
+
+[Read answer 10.5](#lesson-10-5) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

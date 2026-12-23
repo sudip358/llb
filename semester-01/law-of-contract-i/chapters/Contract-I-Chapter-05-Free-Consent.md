@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Undue influence · proof and examples](#lesson-5-3) · [Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
+[Undue influence · proof and examples](#lesson-5-3) · [Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -1531,6 +1531,95 @@ Identify the power, its use and the unfair advantage. Apply the burden rule befo
 - [Tarsem Singh](https://indiankanoon.org/doc/247033/)
 - [Bishundeo Narain](https://indiankanoon.org/doc/684433/)
 - [Mithoolal Nayak](https://indiankanoon.org/doc/1135652/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 5 · Comparison tables
+
+**Sony Notes: pp. 30–42** · 6 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+[Consent and free choice](#compare-8) · [Mistake and proof of consent](#compare-9)
+
+<a name="compare-8"></a>
+
+### Consent and free choice
+
+> Related PYQ · Winter 2024 NEP Q9 by sequence · 10 marks. Explain consent, free consent and every circumstance that can prevent free consent.
+
+#### 19 · Consent and free consent
+
+| Basis | Consent | Free consent |
+| --- | --- | --- |
+| Test | Section 13: did the parties agree on the same thing in the same sense? | Section 14: what caused them to agree? Check coercion, undue influence, fraud, misrepresentation and the rules on mistake. |
+| Motorcycle | Two bikes fit “my bike”. A means the red one and B the blue one. Nothing resolves the ambiguity. | Both identify the red bike, but A unlawfully detains B’s property to obtain B’s signature. |
+| Effect | Without agreement on the subject, there is no consensus. | Consent exists, but coercion makes the contract voidable at B’s option. Mistake has its own rules. |
+
+[Read answer 5.1](#lesson-5-1) · [Comparison index](#comparison-tables)
+
+#### 20 · Coercion and undue influence
+
+| Basis | Coercion | Undue influence |
+| --- | --- | --- |
+| Provision | Sections 15 and 19. | Sections 16 and 19A. |
+| Pressure | A prohibited act or threat, or unlawful detention of property or a threat to detain it, used to induce agreement. | A position of dominance is used to gain an unfair advantage. |
+| Relationship | No relationship of trust is required. | Show a position capable of dominating the other’s will and its misuse. Kinship alone is insufficient. |
+| Example | A refuses to return B’s jewellery unless B signs a deed. | A medical adviser exploits a distressed patient’s dependence to obtain land at a nominal price. |
+| Relief | The affected party may avoid the contract. | The court may set it aside outright or on just terms if a benefit was received. |
+
+[Read answer 5.3](#lesson-5-3) · [Comparison index](#comparison-tables)
+
+#### 21 · Fraud and misrepresentation
+
+| Basis | Fraud: Section 17 | Misrepresentation: Section 18 |
+| --- | --- | --- |
+| Belief | The seller deliberately deceives the buyer in this example. | The seller honestly believes a positive assertion but lacks adequate grounds for it. |
+| Same mileage | The seller knows the bike ran 50,000 km and changes the display to 10,000 km. | The seller repeats an unreliable claim of 10,000 km as a fact, believing it true. |
+| Effect | If the deception caused assent, Section 19 generally lets the buyer avoid the sale. | If the assertion caused assent, Section 19 may allow avoidance, subject to its exception. |
+| Diligence | The ordinary-diligence exception does not generally excuse active fraud. Fraudulent silence is different. | Avoidance is barred on this ground if ordinary diligence would have revealed the truth. |
+
+[Read answer 5.6](#lesson-5-6) · [Comparison index](#comparison-tables)
+
+<a name="compare-9"></a>
+
+### Mistake and proof of consent
+
+> Ask who was mistaken, what the mistake concerned and whether the parties ever agreed on the same thing. A bad estimate of value is not enough.
+
+#### 22 · Mistake of fact and mistake of law
+
+| Basis | Essential fact | Indian law | Foreign law |
+| --- | --- | --- | --- |
+| Provision | Section 20. | Section 21. | Section 21. |
+| Test | Both parties share an error about a fact essential to the bargain. | The parties misunderstand a rule of law in force in India. | They misunderstand a rule in force outside India. |
+| Example | Both think an identified painting still exists. It has already burnt. | Both wrongly think an Indian limitation rule has changed. | Both misunderstand an essential foreign legal requirement affecting their bargain. |
+| Effect | The agreement is void. | The contract is not voidable merely because of that error. | Treat the error as one of fact. Apply the relevant fact tests; it is not automatically fatal. |
+
+[Read answer 5.7](#lesson-5-7) · [Comparison index](#comparison-tables)
+
+#### 23 · Shared mistake and one-sided mistake
+
+| Basis | Both parties mistaken | Only one party mistaken |
+| --- | --- | --- |
+| Provision | Section 20. | Section 22. |
+| Example | Both believe a particular cargo exists. In fact, it has perished. | A alone misreads a clearly specified quantity, without misleading conduct by B. |
+| Effect | If the fact is essential, the agreement is void. | The contract is not voidable merely for that error. |
+| First check | Do not treat a wrong opinion of value as an essential factual mistake. | First rule out no consent under Section 13 or deception under Sections 17–19. |
+
+[Read answer 5.7](#lesson-5-7) · [Comparison index](#comparison-tables)
+
+#### 24 · Silence and active concealment
+
+| Basis | Mere silence | Active concealment |
+| --- | --- | --- |
+| Conduct | A seller does not volunteer a fact. | A seller takes a deliberate step to hide the truth. |
+| Example | A says nothing about a past repair in an ordinary sale, with no duty to disclose and no misleading statement. | A deliberately covers a cracked frame so B cannot discover the defect. |
+| Rule | Silence is not ordinarily fraud unless there is a duty to speak or silence itself amounts to speech. | Intentional concealment may be fraud under Section 17. Show that it induced consent before claiming avoidance. |
+
+[Read answer 5.5](#lesson-5-5) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

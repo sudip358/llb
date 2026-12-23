@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Sections 57, 58 and 66](#related-57-58-66) · [Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
+[Sections 57, 58 and 66](#related-57-58-66) · [Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -2396,6 +2396,130 @@ B agreed to buy because A coerced B. B may avoid the contract under Section 19. 
 - **Breach:** [Hochster v. De La Tour](https://law.justia.com/cases/foreign/united-kingdom/2-ellis-bi-678-1853.html) · [Jawaharlal Wadhwa](https://indiankanoon.org/doc/398258/).
 - **Operation of law:** [Sambangi Applaswamy Naidu](https://indiankanoon.org/doc/601351/) · [Seth Loonkaran Sethiya](https://indiankanoon.org/doc/1012649/).
 - **Frustration and payments:** [Satyabrata Ghose](https://indiankanoon.org/doc/1214064/) · [Energy Watchdog](https://indiankanoon.org/doc/29719380/) · [ICDS v. Smithaben H. Patel](https://indiankanoon.org/doc/444318/).
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 9 · Comparison tables
+
+**Sony Notes: pp. 67–76** · 9 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+[Breach and impossibility](#compare-14) · [Discharge by Agreement](#compare-15) · [How obligations end or survive](#compare-16)
+
+<a name="compare-14"></a>
+
+### Breach and impossibility
+
+> Direct PYQs · Winter 2024 NEP Q5 and May 2024 Q6 (scheme unconfirmed), 10 marks each. Define breach and compare its kinds. Winter 2025 NEP Q5 (10 marks) asks for anticipatory breach and remedies.
+
+#### 37 · Actual breach and anticipatory breach
+
+| Basis | Actual breach | Anticipatory breach |
+| --- | --- | --- |
+| Timing | At the due time or in the course of performance. | Before the due time, by a clear refusal or conduct making full performance impossible. |
+| Delivery due 10 January | On 10 January the seller first refuses to deliver without excuse. | On 5 January the seller says, “I will not deliver on 10 January.” |
+| Remedy | The buyer can seek compensation for legally recoverable loss under Section 73. | For total repudiation, the buyer may end the contract and sue now or affirm and stay ready to perform. See Section 39. |
+| Exam point | Not every breach automatically ends the whole contract. | An uncertain request for more time is not by itself a clear repudiation. |
+
+[Read answer 9.3](#lesson-9-3) · [Comparison index](#comparison-tables)
+
+#### 38 · Initial and supervening impossibility
+
+| Basis | Initial impossibility | Supervening impossibility |
+| --- | --- | --- |
+| Provision | Section 56, paragraph 1. | Section 56, paragraph 2. |
+| Timing | The promised act was impossible at formation. | Performance was possible when agreed but later becomes impossible or unlawful without the promisor causing it. |
+| Example | A promises to find treasure by magic. | A personally contracted singer becomes too ill to sing on the fixed concert date. |
+| Effect | Void from inception. Check paragraph 3 for unequal knowledge and compensation. | The contract becomes void when the legal test is met. Consider Section 65 for restoration. |
+
+[Read answer 9.6a](#lesson-9-6a) · [Comparison index](#comparison-tables)
+
+#### 39 · Force majeure and frustration
+
+| Basis | Contract allocates the risk | Law discharges performance |
+| --- | --- | --- |
+| Starting point | Apply the clause and Section 32 where the bargain makes relief contingent on the event. | If no term governs the risk, test Section 56, paragraph 2. |
+| Example | The flood clause suspends work for 15 days if prompt notice is given. | Flood destroys the unique venue for the fixed event. No applicable clause, alternative or fault. |
+| Consequence | Follow the clause: notice, suspension, extension or termination as agreed. | A qualifying event ends future performance. Greater cost or inconvenience alone is insufficient. |
+
+[Read answer 9.6](#lesson-9-6) · [Comparison index](#comparison-tables)
+
+<a name="compare-15"></a>
+
+### Discharge by Agreement
+
+> Section 62 changes or cancels the original bargain by agreement. Section 63 lets the promisee accept less, wait longer or accept a substitute.
+
+#### 40 · Novation, rescission and alteration under Section 62
+
+| Basis | Novation | Mutual rescission | Alteration |
+| --- | --- | --- | --- |
+| What changes? | A new contract replaces the original. | Both agree to cancel the original. | The parties change agreed terms. |
+| One order | All agree C will supply the desks instead of A and release A. | A and B agree to cancel the unperformed desk order. | A and B keep their deal but change 100 desks to 80 at a revised price. |
+| Result | Enforce the replacement, not the extinguished bargain. | No further supply duty under the cancelled bargain. | Perform the bargain as altered, not on the old terms. |
+
+[Read answer 9.2](#lesson-9-2) · [Comparison index](#comparison-tables)
+
+#### 41 · Section 62 and Section 63
+
+| Basis | Section 62: change the bargain | Section 63: relax performance |
+| --- | --- | --- |
+| Who acts? | The affected parties agree to replace, cancel or alter the contract. | The promisee can dispense with or remit performance, extend time or accept other satisfaction. |
+| A owes B ₹10,000 | All agree C becomes the debtor in A’s place. A is released. | B accepts ₹8,000 in full satisfaction. The other ₹2,000 is remitted. |
+| What remains? | The substituted obligation governs. | Only what the promisee still requires. Part-payment alone need not cancel the balance. |
+
+[Read answer 9.2](#lesson-9-2) · [Comparison index](#comparison-tables)
+
+#### 42 · Four different endings to the same ₹10,000 debt
+
+| Section 63 | What B agrees to or accepts | What remains due? |
+| --- | --- | --- |
+| Remission | B takes ₹8,000 in full settlement today. | Nothing. Without full settlement, ₹2,000 remains. |
+| Waiver | B clearly gives up the whole right to payment. | Nothing. No substitute was required. |
+| Extension | B permits A to pay next month instead. | The full ₹10,000 remains due on the new date. |
+| Accord and satisfaction | B agrees to take a laptop instead and receives it in full satisfaction. | Nothing once the agreed substitute is accepted in satisfaction. |
+
+[Read answer 9.2](#lesson-9-2) · [Comparison index](#comparison-tables)
+
+<a name="compare-16"></a>
+
+### How obligations end or survive
+
+> Identify the duty that ends. Ending future performance is not the same as erasing an accrued right to payment or compensation.
+
+#### 43 · Discharge by agreement and by operation of law
+
+| Basis | By agreement | By operation of law |
+| --- | --- | --- |
+| Trigger | The parties choose to cancel or replace their bargain, Section 62. | The law attaches an effect to an event without a new agreement. |
+| Example | An artist and customer agree to cancel a portrait commission. | The artist dies before painting the portrait. The duty depended on that artist’s personal skill. |
+| Effect | The parties’ agreed release determines what survives. | The personal duty ends. Under Sections 37 and 40, non-personal obligations may still bind the estate. |
+
+[Read answer 9.5](#lesson-9-5) · [Comparison index](#comparison-tables)
+
+#### 44 · Accepting repudiation and keeping the contract alive
+
+| Basis | Accept the repudiation | Affirm the contract |
+| --- | --- | --- |
+| Choice | The innocent party treats the other side’s clear total refusal as ending future performance. | The innocent party elects to continue the bargain despite the refusal. |
+| Example | On 5 January the buyer ends the order and reasonably arranges replacement goods. | The buyer keeps the original 10 January delivery date and stays ready to pay. |
+| Consequence | The buyer may claim resulting loss but cannot also insist on performance of the terminated bargain. | Both sides remain bound. A later event that legally frustrates performance may affect the claim. |
+
+[Read answer 9.4](#lesson-9-4) · [Comparison index](#comparison-tables)
+
+#### 45 · Appropriation of payment: who chooses the debt?
+
+| Basis | Debtor: Section 59 | Creditor: Section 60 | Law: Section 61 |
+| --- | --- | --- | --- |
+| When? | Debtor specifies the debt or circumstances indicate it. | No such direction or indication. | Neither side allocates the payment. |
+| Rule | If the payment is accepted, apply it as directed. | Choose any lawful debt actually due and payable, even one barred by limitation. | Oldest debts first, including time-barred debts. Debts of equal standing share proportionately. |
+| Example | A marks payment “Loan B”. B accepts; Loan B is reduced. | A gives no indication. B applies the money to an eligible newer loan. | Equal-standing debts of ₹10,000 and ₹20,000 split ₹15,000 as ₹5,000 and ₹10,000. |
+| Limit | Start with several distinct debts. | Do not treat one loan’s interest and principal as separate debts. | The rule is not an automatic equal split. |
+
+[Read answer 9.8](#lesson-9-8) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

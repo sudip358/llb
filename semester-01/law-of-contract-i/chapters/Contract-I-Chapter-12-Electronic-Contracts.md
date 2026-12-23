@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 12](../revision/Contract-I-Rapid-Revision.pdf#page=12)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 12](../revision/Contract-I-Rapid-Revision.pdf#page=12)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -737,6 +737,52 @@ Identify the offer, the act of acceptance, the intention to be bound and the evi
 ---
 
 [IT Act, Section 10A](https://indiankanoon.org/doc/123351751/) · [Indian Contract Act](https://indiankanoon.org/doc/171398/) · [Trimex v. Vedanta](https://indiankanoon.org/doc/658803/) · [IT Act, Section 12 · acknowledgement](https://indiankanoon.org/doc/1968067/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 12 · Comparison tables
+
+**Sony Notes: pp. 91–95** · 3 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+<a name="compare-20"></a>
+
+### Electronic contracts
+
+> Under IT Act Section 10A, electronic form alone does not defeat a contract. Still check ordinary contract requirements, applicable formalities, notice and assent.
+
+#### 55 · Clickwrap, browsewrap and shrinkwrap
+
+| Basis | Clickwrap | Browsewrap | Shrinkwrap |
+| --- | --- | --- | --- |
+| How terms appear | The user is shown or linked to terms and asked to agree. | The site links terms and claims use signals assent. | Terms accompany packaged goods or software, often with a stated return option. |
+| Example | The user ticks “I agree” before subscribing. | A website places terms in the footer with no separate click. | The licence says opening or using the package indicates assent. |
+| What to prove | What terms were shown and what the click meant. | Whether the user had adequate notice and conduct demonstrated agreement. | Whether terms were communicated in time and there was a meaningful opportunity to reject them. |
+
+[Read answer 12.1](#lesson-12-1) · [Comparison index](#comparison-tables)
+
+#### 56 · Acknowledgement and acceptance
+
+| Basis | Acknowledgement of receipt | Acceptance of offer |
+| --- | --- | --- |
+| Law | IT Act Section 12 deals with acknowledgement of electronic records. | Contract Act Sections 2(b) and 7 govern assent; IT Act Section 10A recognises electronic formation. |
+| Phone order | “Order received” confirms the system got the ₹25,000 order. | “Your order has been dispatched” counts as acceptance if the checkout terms specify that event. |
+| Effect | Receipt alone need not bind the seller. | Unqualified assent can conclude the bargain if the other legal requirements are met. Read the actual terms. |
+
+[Read answer 12.3](#lesson-12-3) · [Comparison index](#comparison-tables)
+
+#### 57 · Refund and damages for the same online order
+
+| Basis | Refund of prepaid price | Damages for extra loss |
+| --- | --- | --- |
+| Question | What sum did the seller receive that should be returned? | What extra, legally recoverable loss did the breach cause? |
+| Example | The buyer prepaid ₹50,000. The seller refuses delivery without excuse. Assume the buyer validly ends the sale and is entitled to repayment. | A reasonable replacement costs ₹53,000. The difference is ₹3,000, subject to proof and mitigation under Section 73. |
+| Avoid duplication | Recovering the price reverses the payment. | Do not claim the entire replacement price again on top of the refund. |
+
+[Read answer 12.2](#lesson-12-2) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

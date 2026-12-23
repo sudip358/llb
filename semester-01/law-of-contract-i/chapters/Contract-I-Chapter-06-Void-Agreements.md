@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 6](../revision/Contract-I-Rapid-Revision.pdf#page=6)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 6](../revision/Contract-I-Rapid-Revision.pdf#page=6)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -1463,6 +1463,54 @@ Therefore, the collateral partnership agreement was not automatically illegal.
 - [Murlidhar Chiranjilal](https://indiankanoon.org/doc/1813747/)
 
 - [Maharashtra: Act for Avoiding Wagers (Amendment) Act, 1865 · connected transactions](https://indiankanoon.org/doc/73242185/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 6 · Comparison tables
+
+**Sony Notes: pp. 43–49** · 3 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+<a name="compare-10"></a>
+
+### What makes an agreement void?
+
+> Every illegal agreement is void. A void agreement is not necessarily illegal. Identify the reason for non-enforcement before discussing related transactions.
+
+#### 25 · Void and illegal agreements
+
+| Basis | Void but not necessarily illegal | Illegal agreement |
+| --- | --- | --- |
+| Question | Does the law refuse to enforce it? Section 2(g). | Is the object or consideration unlawful? Section 23. |
+| Example | The parties agree on a quantity with no way of identifying what is to be supplied. Section 29 applies. | A hires B to forge an official certificate. |
+| Effect | The bargain cannot be enforced, but a separate lawful deal is not automatically affected. | The unlawful bargain is void. A connected transaction that helps carry out the unlawful purpose may also fail. |
+| Caution | Section 30 makes a wager void under the general rule. | Check local legislation before deciding whether a wager or connected transaction is also prohibited. |
+
+[Read answer 6.1](#lesson-6-1) · [Comparison index](#comparison-tables)
+
+#### 26 · Consideration and object
+
+| Basis | Consideration | Object |
+| --- | --- | --- |
+| Test | What is given, done or promised in exchange? Section 2(d). | What purpose does the bargain seek to achieve? Section 23. |
+| Lawful version | A promises B ₹5,000 for preparing an application. | The aim is to file a truthful application. |
+| Unlawful version | A offers the same ₹5,000, this time for B to falsify the application. | The fraudulent purpose makes the agreement void. Changing the price does not cure it. |
+
+[Read answer 6.2](#lesson-6-2) · [Comparison index](#comparison-tables)
+
+#### 27 · Restraint of marriage and restraint of trade
+
+| Basis | Marriage | Trade or occupation |
+| --- | --- | --- |
+| Provision | Section 26. | Section 27. |
+| Example | A promises payment if B, an adult, never marries. | A former employer bars an employee from working in the industry indefinitely. |
+| Effect | The agreement restraining the adult’s marriage is void. | A restraint on lawful work is generally void to the extent of the restraint. |
+| Limit | The statutory wording concerning minors does not authorise child marriage. | Check the goodwill exception and other specific laws. Reasonableness alone does not save every restraint. |
+
+[Read answer 6.4](#lesson-6-4) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

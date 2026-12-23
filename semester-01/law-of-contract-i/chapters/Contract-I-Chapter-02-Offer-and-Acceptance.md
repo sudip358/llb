@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 2](../revision/Contract-I-Rapid-Revision.pdf#page=2)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 2](../revision/Contract-I-Rapid-Revision.pdf#page=2)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -1321,6 +1321,94 @@ Look for a present commitment, not merely a statement about future plans.
 - [Bhagwandas](https://indiankanoon.org/doc/1386912/)
 - [J.K. Enterprises](https://indiankanoon.org/doc/1739865/)
 - [Specific Relief (Amendment) Act, 2018](https://indiankanoon.org/doc/63322196/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 2 · Comparison tables
+
+**Sony Notes: pp. 9–16** · 6 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+[Offers and replies](#compare-3) · [Communication and withdrawal](#compare-4)
+
+<a name="compare-3"></a>
+
+### Offers and replies
+
+> The decisive question is what the reply does: it may accept the offer, ask for information or propose a different bargain.
+
+#### 04 · Express and implied offers
+
+| Basis | Express offer | Implied offer |
+| --- | --- | --- |
+| Provision | Section 9: words. | Section 9: conduct or circumstances. |
+| How made | The proposer speaks or writes the terms. | The proposal is inferred from conduct and circumstances. |
+| Example | A says, “I will take you to the station for ₹200.” | At a fixed-fare rank, a driver opens the door and gestures to the waiting passenger to board. |
+| Effect | Clear words can communicate the offer. | The facts must show a proposal. Silence alone ordinarily proves neither offer nor acceptance. |
+
+[Read answer 2.2](#lesson-2-2) · [Comparison index](#comparison-tables)
+
+#### 05 · Offer and invitation to offer
+
+| Basis | Offer | Invitation to offer |
+| --- | --- | --- |
+| Test | Shows willingness to be bound on assent to definite terms, Section 2(a). | Invites the other person to make a proposal. |
+| Next step | Unqualified acceptance makes a promise under Section 2(b). | The response is normally the offer; the first person can still accept or reject it. |
+| Same shop | The customer presents the item at checkout on the indicated terms. | An ordinary shelf display shows the item and price. |
+| Exam cue | A definite reward notice can itself be an offer. | Do not classify every advertisement as an invitation. |
+
+[Read answer 2.3](#lesson-2-3) · [Comparison index](#comparison-tables)
+
+#### 06 · Cross-offer, counter-offer and enquiry
+
+| Basis | Cross-offer | Counter-offer | Enquiry |
+| --- | --- | --- | --- |
+| Knowledge | Made independently, before learning of the other offer. | Replies to a known offer with changed terms. | Asks about a known offer without insisting on change. |
+| Car at ₹15 lakh | X offers to sell and Y independently offers to buy at ₹15 lakh. | Y says, “I will pay only ₹10 lakh.” | Y asks, “Would you consider ₹10 lakh?” |
+| Effect | Neither is acceptance under Section 2(b). | Normally rejects the original. No assent under Section 7. | Normally leaves the offer open if nothing else ends it. |
+| Later reply | One side must still accept an offer. | Y cannot revive the old price alone. | Y may still accept while the offer is open. |
+
+[Read answer 2.5a](#lesson-2-5a) · [Comparison index](#comparison-tables)
+
+<a name="compare-4"></a>
+
+### Communication and withdrawal
+
+> Assume authorised post and correct addressing. For a live telephone call, do not substitute the postal rule for receipt of the assent.
+
+#### 07 · Changing the terms and changing the method
+
+| Basis | Different terms | Different method |
+| --- | --- | --- |
+| Provision | Section 7(1): absolute and unqualified assent. | Section 7(2): prescribed manner of accepting. |
+| Reply | “I accept only if delivery is free.” The offer charged for delivery. | “I accept” by email when the offer requested acceptance by post. |
+| Result | A counter-offer, not acceptance. The proposer must assent to the new bargain. | The proposer may insist on the stated method within a reasonable time. If not, the different mode is accepted. |
+
+[Read answer 2.6](#lesson-2-6) · [Comparison index](#comparison-tables)
+
+#### 08 · Communication of offer and acceptance
+
+| Basis | Offer | Acceptance by authorised post |
+| --- | --- | --- |
+| Section 4 | Complete when the offer comes to the offeree’s knowledge. | There are two completion points, one against each party. |
+| Timeline | A posts on 1 June. B first learns of it on 3 June. | B posts acceptance beyond B’s control on 4 June. A learns of it on 6 June. |
+| Legal result | The offer is communicated on 3 June, not 1 June. | Complete against A on 4 June and against B on 6 June. |
+
+[Read answer 2.7](#lesson-2-7) · [Comparison index](#comparison-tables)
+
+#### 09 · Revoking the offer and revoking the acceptance
+
+| Basis | Revocation by A, the proposer | Revocation by B, the acceptor |
+| --- | --- | --- |
+| Sections 4–5 | Withdrawal must become known to B before or at the moment B posts the authorised acceptance. | Withdrawal must become known to A before or at the moment A receives the acceptance in this example. |
+| Same dates | On 4 June, the precise time of posting matters. | On 6 June, the precise time of receipt matters. |
+| Change one fact | B first hears of A’s withdrawal on 5 June. Too late. | A learns of B’s withdrawal on 5 June. In time. |
+| Exam cue | Posting a withdrawal does not by itself notify B. | A faster message can overtake the posted acceptance. |
+
+[Read answer 2.8](#lesson-2-8) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

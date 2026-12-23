@@ -17,6 +17,10 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 ## Semester I · Law of Contract I
 
+**[Comparison tables · all 12 chapters](semester-01/law-of-contract-i/Contract-I-Comparison-Tables.md)** · [Printable PDF · 20 pages](semester-01/law-of-contract-i/Contract-I-Comparison-Tables.pdf) · [100 common contract terms](semester-01/law-of-contract-i/Common-Contract-Terms.md)
+
+Each chapter includes its own comparisons before Rapid Revision. Select **Compare key terms** at the top of the chapter to jump there.
+
 **[Illustrations by chapter](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md)** · [Printable book · 50 pages](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.pdf) · [Other examples](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md#extras)
 
 The examples and diagrams are inside the answers. The printable book collects them by chapter.

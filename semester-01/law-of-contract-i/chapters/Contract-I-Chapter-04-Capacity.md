@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 4](../revision/Contract-I-Rapid-Revision.pdf#page=4)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 4](../revision/Contract-I-Rapid-Revision.pdf#page=4)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -640,6 +640,53 @@ The complete earlier lesson and laptop problem are in [4.2](#lesson-4-2).
 - [Indar Singh](https://indiankanoon.org/doc/1704622/)
 - [A. Lakshmanaswami Mudaliar](https://indiankanoon.org/doc/1682214/)
 - [Murlidhar Chiranjilal](https://indiankanoon.org/doc/1813747/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 4 · Comparison tables
+
+**Sony Notes: pp. 24–28** · 3 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+<a name="compare-7"></a>
+
+### Capacity and a minor’s rights
+
+> Check capacity when the agreement is made. A minor receiving a benefit is different from a minor taking on a personal debt.
+
+#### 16 · Minority and unsoundness of mind
+
+| Basis | Minority | Lack of sound mind |
+| --- | --- | --- |
+| Legal test | Section 11: has the person attained majority under the applicable law? | Sections 11–12: can the person understand this contract and rationally judge its effect on their interests? |
+| Timing | An intelligent minor does not acquire capacity merely by understanding the terms. | Capacity can vary. A lucid interval can permit contracting; severe delirium can prevent it. |
+| Example | A 17-year-old understands a loan but cannot bind himself as an adult borrower. | An adult temporarily unable to judge a loan during severe delirium cannot contract then. |
+
+[Read answer 4.1](#lesson-4-1) · [Comparison index](#comparison-tables)
+
+#### 17 · A minor as borrower and as beneficiary
+
+| Basis | Minor as borrower | Minor as beneficiary |
+| --- | --- | --- |
+| Promise | The lender seeks to make the minor repay a loan personally. | The minor seeks to enforce a lawful benefit given by a competent adult. |
+| Effect | The minor’s own loan agreement is void from the outset. A false age statement does not create capacity. | Minority need not defeat a right in the minor’s favour where no personal obligation is imposed. |
+| Case contrast | Mohori Bibee: the minor’s own mortgage could not be enforced. | Raghava Chariar: a mortgage executed in the minor’s favour could be enforced on those facts. |
+
+[Read answer 4.2a](#lesson-4-2a) · [Comparison index](#comparison-tables)
+
+#### 18 · Personal debt and reimbursement for necessaries
+
+| Basis | Ordinary credit bargain | Necessaries under Section 68 |
+| --- | --- | --- |
+| Source | The seller relies on the minor’s promise to pay. | The law permits reimbursement for necessaries suited to the incapable person’s circumstances. |
+| Example | A luxury watch bought on credit by the minor. | Essential emergency treatment supplied to the minor. |
+| Recovery | The seller cannot enforce the minor’s promise as a personal debt. | The supplier claims from the minor’s property, not against the minor personally. |
+| Limit | Separate restoration rules are not enforcement of the price. | Not every useful or expensive item is a necessary. |
+
+[Read answer 4.3](#lesson-4-3) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 1](../revision/Contract-I-Rapid-Revision.pdf#page=1)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 1](../revision/Contract-I-Rapid-Revision.pdf#page=1)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -848,6 +848,55 @@ Release future duty       B may affirm
 - [Indian Contract Act, 1872](https://indiankanoon.org/doc/171398/)
 - [Balfour v. Balfour · judgment](https://www.uni-trier.de/fileadmin/fb5/FFA/KURSUNTERLAGEN/Anglo-Amerikanisches_Recht/Contract_Law/Siry_WS_2015_16/contract_p1_balfour_v_balfour.pdf)
 - [Ajudhia Prasad · discussion of Mohori Bibee](https://indiankanoon.org/doc/994996/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 1 · Comparison tables
+
+**Sony Notes: pp. 1–5** · 3 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+<a name="compare-2"></a>
+
+### When does an agreement bind?
+
+> Direct PYQ · November 2023, scheme unconfirmed · Q9 · 10 marks. Compare all three categories and explain their legal effects.
+
+#### 01 · Agreement and contract
+
+| Basis | Agreement | Contract |
+| --- | --- | --- |
+| Provision | Section 2(e). | Sections 2(h) and 10. |
+| Meaning | A promise or set of promises forming consideration for each other. | An agreement enforceable by law. |
+| Legal effect | An agreement may fail a requirement for enforcement. | A breach may give the injured party a legal remedy. |
+| Example | Two adults agree to pay each other according to a wager. Section 30 bars enforcement. | Two competent adults freely agree on a lawful sale of a specific bike for ₹1 lakh. |
+
+[Read answer 1.3](#lesson-1-3) · [Comparison index](#comparison-tables)
+
+#### 02 · Valid, void and voidable
+
+| Basis | Valid contract | Void agreement | Voidable contract |
+| --- | --- | --- | --- |
+| Provision | Sections 2(h), 10. | Sections 2(g), 20 here. | Sections 2(i), 19 here. |
+| Who can enforce? | Either side may enforce rights as they fall due. | Neither can enforce the promised exchange. | The protected party may affirm or avoid it. |
+| Hall booking | Both freely book an existing hall on clear, lawful terms. | Unknown to both, the hall had already burnt down. | The owner unlawfully holds B’s goods to force B to book. |
+| Result | The parties must perform unless excused. | No right to demand the event there. Check Section 65 for benefits received. | B may avoid the contract. Check restoration under Section 64. |
+
+[Read answer 1.4](#lesson-1-4) · [Comparison index](#comparison-tables)
+
+#### 03 · Void at the outset and a contract that becomes void
+
+| Basis | Void from the beginning | Becomes void later |
+| --- | --- | --- |
+| Provision | Section 2(g); here, Section 20. | Section 2(j); here, Section 56, paragraph 2. |
+| Timing | The essential fact was already missing when the parties agreed. | A valid contract existed before an outside event made performance impossible. |
+| Same hall | The hall burnt down before the booking. Neither party knew. | The only agreed hall burns down after booking, without fault or a governing risk clause. |
+| Effect | No enforceable bargain arose. | Future performance ends when it becomes impossible. Check Section 65 in both situations. |
+
+[Read answer 1.4](#lesson-1-4) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 

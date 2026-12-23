@@ -4,7 +4,7 @@
 
 ## Previous-year questions
 
-[Rapid revision](#rapid-revision) · [Print page 3](../revision/Contract-I-Rapid-Revision.pdf#page=3)
+[Compare key terms](#comparison-tables) · [Rapid revision](#rapid-revision) · [Print page 3](../revision/Contract-I-Rapid-Revision.pdf#page=3)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
@@ -1087,6 +1087,91 @@ See [3.1](#lesson-3-1), [3.3](#lesson-3-3) and [3.6](#lesson-3-6) for the origin
 - [Khwaja Muhammad Khan](https://indiankanoon.org/doc/1020411/)
 - [Central Inland Water Transport](https://indiankanoon.org/doc/477313/)
 - [Gherulal Parakh](https://indiankanoon.org/doc/930662/)
+
+---
+
+<a name="comparison-tables"></a>
+
+## Chapter 3 · Comparison tables
+
+**Sony Notes: pp. 17–21** · 6 comparisons. Read each row across. The table numbers match the full comparison guide.
+
+[Consideration and privity](#compare-5) · [Who gives value and who can sue?](#compare-6)
+
+<a name="compare-5"></a>
+
+### Consideration and privity
+
+> Keep three questions separate: what was exchanged, who provided it and who has the right to sue?
+
+#### 10 · Stranger to consideration and stranger to contract
+
+| Basis | Party who did not supply value | Non-party who supplied value |
+| --- | --- | --- |
+| Question | Can another person provide consideration? Section 2(d) says yes, at the promisor’s desire. | Can an outsider enforce a contract? Generally no, unless a recognised right applies. |
+| One repair | A contracts with B to repair A’s chair. At B’s request, C pays. A is still a party. | C paid the bill but did not join the repair contract. |
+| Effect | A may enforce B’s promise despite not personally paying. | Payment alone gives C no right to demand repair. Check any independent right, such as a trust. |
+
+[Read answer 3.5](#lesson-3-5) · [Comparison index](#comparison-tables)
+
+#### 11 · No consideration and inadequate consideration
+
+| Basis | No consideration | Inadequate consideration |
+| --- | --- | --- |
+| Rule | Section 25: generally void unless an exception applies. | Section 25, Explanation 2: inequality of value alone does not make the agreement void. |
+| Example | A gratuitously promises a future gift of a watch. No exception applies. | A freely sells a ₹10,000 watch for ₹2,000. The price is real but low. |
+| Result | The bare promise is generally unenforceable. | The sale is not void for price alone. The disparity can be evidence about free consent. |
+
+[Read answer 3.1](#lesson-3-1) · [Comparison index](#comparison-tables)
+
+#### 12 · Three exceptions within Section 25
+
+| Basis | Love and affection | Voluntary service | Time-barred debt |
+| --- | --- | --- | --- |
+| Core test | Near relatives and actual natural love and affection. | Promise to compensate for a voluntary act already done for the promisor, or something the promisor was legally bound to do. | Promise to pay all or part of a debt enforceable but for limitation. |
+| Form | Written and registered. | Section 25(2) does not itself require writing or registration. | Written and signed by the person to be charged or an authorised agent. |
+| Example | A parent makes a qualifying registered promise to a child. | B finds and returns A’s purse. A later promises payment. | A signs a promise to pay ₹5,000 of an otherwise time-barred loan. |
+| Do not confuse | A completed gift is preserved separately. | An act already requested may instead be consideration under Section 2(d). | A bare oral promise does not meet Section 25(3). |
+
+[Read answer 3.3](#lesson-3-3) · [Comparison index](#comparison-tables)
+
+<a name="compare-6"></a>
+
+### Who gives value and who can sue?
+
+> Consideration may come from a third person. A right to enforce the bargain still needs a separate legal basis. See also Chapter 9 for novation.
+
+#### 13 · Assignment and novation
+
+| Basis | Assignment of a right | Novation of a contract |
+| --- | --- | --- |
+| What changes? | A transferable right passes to another person. Check legal and contractual restrictions. | By agreement, a replacement bargain takes the place of the old one under Section 62. |
+| Invoice example | A transfers to C the right to collect B’s unpaid invoice. A’s own supply duties do not automatically move. | A, B and C agree C will supply instead of A and release A from future supply. |
+| Consent | A debt may often be assigned without the debtor’s consent. Check restrictions, formalities and notice. | The affected parties must agree. A debtor cannot release itself merely by appointing a substitute. |
+
+[Read answer 3.5](#lesson-3-5) · [Comparison index](#comparison-tables)
+
+#### 14 · Past consideration and later gratitude
+
+| Basis | Requested earlier act | Voluntary act followed by a promise |
+| --- | --- | --- |
+| Provision | Section 2(d): the promisor requested the earlier act. | Section 25(2): check the statutory exception for a later promise to compensate. |
+| Example | A asks B to retrieve a parcel for payment. B does so and the amount is settled later. | Without being asked, B finds and returns A’s purse. A then promises B ₹500 for the service. |
+| Test | Was the act done at the promisor’s desire? | Was the qualifying voluntary act done for this promisor, who later promised compensation? |
+
+[Read answer 3.3](#lesson-3-3) · [Comparison index](#comparison-tables)
+
+#### 15 · Charitable subscription and completed gift
+
+| Basis | Bare subscription | Requested liability incurred | Completed gift |
+| --- | --- | --- | --- |
+| Fact | A promises ₹10,000 to a charity. It neither promises nor does anything in return. | A requests building work on the strength of a subscription. The committee contracts for the work on that basis. | A validly transfers a watch to B, who accepts it. |
+| Decisive point | A worthy purpose alone is not consideration. | The liability incurred at A’s request may supply consideration. | The transfer is already complete. Section 25, Explanation 1 protects a gift actually made. |
+| Result | Generally unenforceable absent an exception. | Potentially enforceable on proof of the request and liability. | The gift does not fail merely for lack of consideration. |
+
+[Read answer 3.3](#lesson-3-3) · [Comparison index](#comparison-tables)
+
+[Back to questions](#previous-year-questions) · [Continue to rapid revision](#rapid-revision)
 
 ---
 
