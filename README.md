@@ -2,6 +2,8 @@
 
 Three-year LL.B. • Chapter notes, worked examples and past papers.
 
+[Three-year LL.B. syllabus (2019, 83-page PDF)](syllabus/RTMNU-LLB-3-Year-Syllabus-2019.pdf) · Law of Contract I: pp. 9–10. Use this edition as a reference; its units have not been verified against the current CBCS (NEP) scheme.
+
 ## Semester I · Law of Contract I
 
 **Start with a question:** [Chapter-wise question index](semester-01/law-of-contract-i/revision/Question-Index.md) · [Printable index](semester-01/law-of-contract-i/revision/Question-Index.pdf) · [Answer-sheet examples](semester-01/law-of-contract-i/revision/Answer-Sheet-Examples.pdf)
