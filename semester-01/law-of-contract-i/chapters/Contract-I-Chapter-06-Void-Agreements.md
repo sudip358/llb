@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 6 illustrations](../revision/Contract-I-Illustrations.md#a-6) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=11)
+
 [Rapid revision](#rapid-revision) · [Print page 6](../revision/Contract-I-Rapid-Revision.pdf#page=6)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -35,6 +37,8 @@ For the paired NCBS Q8(a) use [Remedies for Breach of Contract](Contract-I-Chapt
 
 - **Winter 2024 NEP · 11538 · Q1(d) · 5 marks inferred** — Write a short note on: Legality of Object
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(d) · 5 marks inferred** — Write a short note on: Legality of object
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-2) · [PDF p. 11](../revision/Contract-I-Illustrations.pdf#page=11)
 
 #### Exam guide · 6.2
 
@@ -149,6 +153,8 @@ The object of every valid agreement must be lawful. Section 23 prevents the enfo
 **Sony Notes: p. 43 (chapter start)**
 
 - **Winter 2024 NEP · 11538 · Q1(e) · 5 marks inferred** — Write a short note on: Agreement in restraint of marriage
+
+[First version](../revision/Contract-I-Illustrations.md#illustration-6-3) · [Second version](../revision/Contract-I-Illustrations.md#illustration-6-3-2) · [PDF p. 11](../revision/Contract-I-Illustrations.pdf#page=11)
 
 #### Exam guide · 6.3
 
@@ -297,6 +303,8 @@ Section 26 protects the freedom of an adult to marry and declares agreements res
 **Sony Notes: p. 43 (chapter start)**
 
 - **November 2023 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Agreement in restraint of trade
+
+[First version](../revision/Contract-I-Illustrations.md#illustration-6-4) · [Second version](../revision/Contract-I-Illustrations.md#illustration-6-4-2) · [PDF p. 12](../revision/Contract-I-Illustrations.pdf#page=12)
 
 #### Exam guide · 6.4
 
@@ -476,6 +484,8 @@ Section 27 protects freedom of trade and profession while recognising specified 
 - **November 2023 · scheme unconfirmed · Q1(e) · 5 marks inferred** — Write a short note on: Wagering Contract
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(b) · 10 marks shared with Q8(a)** — Write explanatory notes on: Wagering Agreements.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-5) · [PDF p. 12](../revision/Contract-I-Illustrations.pdf#page=12)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -527,6 +537,8 @@ Mutual risk over the stake, without a genuine independent interest, is the centr
 - **Winter 2025 NEP · 11556 · Q1(b) · 5 marks inferred** — Write a short note on: Wagering Agreements
 - **November 2023 · scheme unconfirmed · Q1(e) · 5 marks inferred** — Write a short note on: Wagering Contract
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(b) · 10 marks shared with Q8(a)** — Write explanatory notes on: Wagering Agreements.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-6) · [PDF p. 13](../revision/Contract-I-Illustrations.pdf#page=13)
 
 > **Reading guide:** Use the detailed lesson for Q7 and its original five-mark guidance for the short notes. For the paired NCBS Q8(a), use 10.3. The two headings below distinguish the later and earlier preparations.
 
@@ -917,6 +929,8 @@ For a **5-mark short note**, write the definition, one example, essentials in br
 **Sony Notes: p. 43**
 
 **Textbook revision** · No standalone question in the five papers · 10 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-1) · [PDF p. 11](../revision/Contract-I-Illustrations.pdf#page=11)
 
 #### Exam guide · 6.1
 

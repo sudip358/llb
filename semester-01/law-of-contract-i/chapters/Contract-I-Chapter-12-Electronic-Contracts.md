@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 12 illustrations](../revision/Contract-I-Illustrations.md#a-12) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=23)
+
 [Rapid revision](#rapid-revision) · [Print page 12](../revision/Contract-I-Rapid-Revision.pdf#page=12)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -32,6 +34,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 - **Winter 2024 NEP · 11538 · Q1(f) · 5 marks inferred** — Write a short note on: Legal effect of E-contract.
 - **Winter 2025 NCBS · 6366 · supplementary · Q6 · 10 marks** — What is an E-Contract? State the legal effect of E-contracts.
 - **May 2024 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Electronics Contracts
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-1) · [PDF p. 23](../revision/Contract-I-Illustrations.pdf#page=23)
 
 > **Reading guide:** See the separate short-note guidance at the end of the lesson. The NCBS prompt asks for meaning and legal effect.
 
@@ -392,6 +396,8 @@ Write:
 
 - **November 2023 · scheme unconfirmed · Q8 · 10 marks** — Describe what is meant by E-contracts? Explain the remedies available for breach of E-contract.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-2) · [PDF p. 24](../revision/Contract-I-Illustrations.pdf#page=24)
+
 #### Exam guide · 12.2
 
 **Build the remedy from the timeline.** Save the displayed terms, acceptance email, payment record, promised delivery date and refusal. If a binding sale was formed and the seller unjustifiably refuses to deliver or refund, explain the election on repudiation, recovery of the price where due, and any additional direct loss proved. Do not claim the same sum twice. *Trimex* supports formation, not an award of consumer damages. A contractual payment dispute is not, by itself, proof of online fraud.
@@ -625,6 +631,8 @@ Simply write:
 
 - **Winter 2024 NEP · 11538 · Q1(f) · 5 marks inferred** — Write a short note on: Legal effect of E-contract.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-3) · [PDF p. 24](../revision/Contract-I-Illustrations.pdf#page=24)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -673,6 +681,8 @@ The digital medium alone does not defeat the agreement. Proof of assent and the 
 **Sony Notes: pp. 91–94**
 
 - **May 2024 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Electronics Contracts
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-4) · [PDF p. 24](../revision/Contract-I-Illustrations.pdf#page=24)
 
 **Additional exam answer · separate from the original chat**
 

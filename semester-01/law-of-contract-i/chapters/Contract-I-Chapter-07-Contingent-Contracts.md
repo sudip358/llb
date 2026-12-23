@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 7 illustrations](../revision/Contract-I-Illustrations.md#a-7) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=13)
+
 [Rapid revision](#rapid-revision) · [Print page 7](../revision/Contract-I-Rapid-Revision.pdf#page=7)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -29,6 +31,8 @@ The May reprint joins both topics under (e); no (f) is printed. See also [Discha
 
 - **Winter 2024 NEP · 11538 · Q1(a) · 5 marks inferred** — Write a short note on: Contingent contract
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-7-1) · [PDF p. 13](../revision/Contract-I-Illustrations.pdf#page=13)
 
 > **Reading guide:** May Q1(e) prints two topics on one line. Its alternative reading is covered in 7.3. Do not count two notes.
 
@@ -168,6 +172,8 @@ A contingent contract is a valid contract whose enforceability depends upon the 
 **Sony Notes: pp. 50, 52**
 
 **Textbook revision** · No standalone question in the five papers · 10 marks suggested for the rules; 5 marks suggested for the comparison
+
+[Enforceability](../revision/Contract-I-Illustrations.md#illustration-7-2) · [Contingency and wager](../revision/Contract-I-Illustrations.md#illustration-7-2-2) · [PDF p. 13](../revision/Contract-I-Illustrations.pdf#page=13) · [PDF p. 14](../revision/Contract-I-Illustrations.pdf#page=14)
 
 > **Reading guide:** Textbook extension of the short note. The first passage contains both the rules and the comparison; the earlier lesson is retained separately.
 
@@ -726,6 +732,8 @@ Write:
 **Sony Notes: p. 50; pp. 71–72 for impossibility**
 
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-7-3) · [PDF p. 14](../revision/Contract-I-Illustrations.pdf#page=14)
 
 > **Reading guide:** This is the second reading of the same printed option, also indexed in Chapter 9.
 

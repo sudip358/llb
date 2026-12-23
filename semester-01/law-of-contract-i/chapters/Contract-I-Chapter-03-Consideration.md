@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 3 illustrations](../revision/Contract-I-Illustrations.md#a-3) · [Other examples](../revision/Contract-I-Illustrations.md#b-3) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=5)
+
 [Rapid revision](#rapid-revision) · [Print page 3](../revision/Contract-I-Rapid-Revision.pdf#page=3)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -36,6 +38,8 @@ The December 20 lessons supply the definition, exceptions and later addition on 
 - **November 2023 · scheme unconfirmed · Q3 · 10 marks** — Define and explain the term "Consideration". State when consideration is not required in contract.
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 - **May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Nudum Pactum
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-3-1) · [PDF p. 27](../revision/Contract-I-Illustrations.pdf#page=27)
 
 > **Reading guide:** Nudum pactum was explained within the general rule. The second passage gives the exact definition and example. For a new standalone short note, see [3.2](#lesson-3-2). For the two essays continue with 3.3; May Q2 also needs 3.6.
 
@@ -202,6 +206,8 @@ However, there are certain circumstances where an agreement is valid even withou
 
 - **May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Nudum Pactum
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-2) · [PDF p. 5](../revision/Contract-I-Illustrations.pdf#page=5)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -253,6 +259,8 @@ Ask whether value is absent, whether an exception applies, and whether the trans
 - **Winter 2024 NEP · 11538 · Q6 · 10 marks** — "A contract without consideration is void, but in exceptional circumstances it is valid". Discuss the statement with apt illustrations and relevant case laws.
 - **November 2023 · scheme unconfirmed · Q3 · 10 marks** — Define and explain the term "Consideration". State when consideration is not required in contract.
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
+
+[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-3-3) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-3-3-2) · [PDF p. 28](../revision/Contract-I-Illustrations.pdf#page=28) · [PDF p. 29](../revision/Contract-I-Illustrations.pdf#page=29)
 
 > **Reading guide:** The second passage is the later addition on bailment and charity. Keep it with the exceptions lesson. The first three exceptions belong to Section 25; the other situations were discussed separately.
 
@@ -501,6 +509,8 @@ Prepare all seven with one example each for your **10-mark answer**.
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(b) · 5 marks inferred** — Write a short note on: Privity of Contract
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-4) · [PDF p. 6](../revision/Contract-I-Illustrations.pdf#page=6)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -550,6 +560,8 @@ Identify who contracted and the source of the claimant’s right, not just who s
 
 - **Winter 2024 NEP · 11538 · Q2 · 10 marks** — Explain the doctrine of privity of contract. State its exceptions.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(b) · 5 marks inferred** — Write a short note on: Privity of Contract
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-5) · [PDF p. 6](../revision/Contract-I-Illustrations.pdf#page=6)
 
 > **Reading guide:** The original answer was a long answer. NCBS asks for a note on the same doctrine, not a separate ten-mark essay.
 
@@ -825,6 +837,8 @@ Spend more time explaining the exceptions because the question specifically asks
 - **Winter 2025 NCBS · 6366 · supplementary · Q4 · 10 marks** — Explain in detail the circumstances making consideration unlawful with relevant case laws.
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-6) · [PDF p. 7](../revision/Contract-I-Illustrations.pdf#page=7)
+
 > **Reading guide:** For May Q2 use 3.1, 3.3 and 3.6 together. They were taught in separate lessons, not as a single combined script.
 
 #### Exam guide · 3.6
@@ -1023,6 +1037,8 @@ For the **May 2024 question**, additionally explain the three Section 25 excepti
 **Sony Notes: pp. 17–21; p. 43 for void agreements**
 
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-7) · [PDF p. 7](../revision/Contract-I-Illustrations.pdf#page=7)
 
 **Additional exam answer · separate from the original chat**
 

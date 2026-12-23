@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 2 illustrations](../revision/Contract-I-Illustrations.md#a-2) · [Other examples](../revision/Contract-I-Illustrations.md#b-2) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=3)
+
 [Rapid revision](#rapid-revision) · [Print page 2](../revision/Contract-I-Rapid-Revision.pdf#page=2)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -30,6 +32,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 **Sony Notes: p. 9 (offer heading)**
 
 - **November 2023 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Implied offer
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-2) · [PDF p. 3](../revision/Contract-I-Illustrations.pdf#page=3)
 
 #### Exam guide · 2.2
 
@@ -161,6 +165,8 @@ Remember that **mere silence is not ordinarily an implied offer or acceptance.**
 - **Winter 2024 NEP · 11538 · Q1(b) · 5 marks inferred** — Write a short note on: Invitation to offer
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(a) · 5 marks inferred** — Write a short note on: Invitation to offer
 - **May 2024 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Invitation to offer
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-2-3) · [PDF p. 26](../revision/Contract-I-Illustrations.pdf#page=26)
 
 #### Exam guide · 2.3
 
@@ -350,6 +356,8 @@ For 5 marks, write the introduction, definition, characteristics, one illustrati
 
 - **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-5a) · [PDF p. 4](../revision/Contract-I-Illustrations.pdf#page=4)
+
 **Additional exam answer · separate from the dated original**
 
 #### 1. Introduction
@@ -412,6 +420,8 @@ X offers the car for ₹15 lakh. Y says he will pay **only ₹10 lakh**. X refus
 **Sony Notes: p. 12**
 
 - **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-2-5) · [PDF p. 26](../revision/Contract-I-Illustrations.pdf#page=26)
 
 > **Reading guide:** Read the problem as printed below. The original lesson also contrasts cross-offers; that comparison was background, not an extra demand in Q2.
 
@@ -715,6 +725,8 @@ For the actual November 2023 question, concentrate on **Counter Offer, Section 7
 
 - **Winter 2024 NEP · 11538 · Q1(c) · 5 marks inferred** — Write a short note on: Essentials of Valid Acceptance
 
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-2-6) · [PDF p. 27](../revision/Contract-I-Illustrations.pdf#page=27)
+
 #### Exam guide · 2.6
 
 **Test terms before method.** “I accept if delivery is free” changes the bargain. “I accept” by email instead of the prescribed post raises a different issue: Section 7(2) allows the proposer to insist on the prescribed mode within a reasonable time. Failure to insist amounts to accepting that mode of acceptance. Also check knowledge, authority, timing and communication.
@@ -903,6 +915,8 @@ For a 5-mark answer, write the introduction, definition, six to eight briefly ex
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-7) · [PDF p. 4](../revision/Contract-I-Illustrations.pdf#page=4)
+
 #### Exam guide · 2.7
 
 **Put the dates beside the parties.** Use authorised, properly posted acceptance. A’s offer is known to B on 3 January. B posts acceptance beyond B’s control on 5 January: complete against A. A learns of it on 7 January: complete against B. For an ordinary live telephone call use receipt, not the postal exception.
@@ -1076,6 +1090,8 @@ COMMUNICATION OF ACCEPTANCE
 **Sony Notes: p. 16**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-8) · [PDF p. 5](../revision/Contract-I-Illustrations.pdf#page=5)
 
 #### Exam guide · 2.8
 
@@ -1256,10 +1272,14 @@ In both situations, the withdrawal must reach the other party in time.
 
 These are later Markdown study notes, not a recovered previous-year answer.
 
+<a name="lesson-2-1"></a>
+
 ### 2.1 · What is an offer? Explain its legal rules.
 
 **Sony Notes: p. 9 · No standalone PYQ found · 5 marks suggested for revision**  
 **Law:** Sections 2(a), 3, 4 and 29
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-1) · [PDF p. 3](../revision/Contract-I-Illustrations.pdf#page=3)
 
 #### 1. Introduction
 

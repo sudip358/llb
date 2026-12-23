@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 9 illustrations](../revision/Contract-I-Illustrations.md#a-9) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=16)
+
 [Sections 57, 58 and 66](#related-57-58-66) · [Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -35,6 +37,8 @@ May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contin
 **Sony Notes: pp. 67–72**
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q5 · 10 marks** — What does discharge of a contract mean? What are the various modes in which a contract may be discharged?
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-1) · [PDF p. 16](../revision/Contract-I-Illustrations.pdf#page=16)
 
 #### Exam guide · 9.1
 
@@ -218,6 +222,8 @@ A contract may be discharged through performance, agreement, impossibility, laps
 **Sony Notes: p. 67**
 
 - **Winter 2025 NEP · 11556 · Q1(c) · 5 marks inferred** — Write a short note on: Discharge by Agreement
+
+[Short note](../revision/Contract-I-Illustrations.md#illustration-9-2) · [Expanded version](../revision/Contract-I-Illustrations.md#illustration-9-2-2) · [PDF p. 17](../revision/Contract-I-Illustrations.pdf#page=17)
 
 > **Reading guide:** Use the corrected short note first. Its heading 5 preserves **Related Provisions Under Section 63**. The earlier expanded lesson is retained below it.
 
@@ -595,6 +601,8 @@ You don't need to write the entire detailed explanation above for five marks.
 - **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-3) · [PDF p. 17](../revision/Contract-I-Illustrations.pdf#page=17)
+
 > **Reading guide:** For November 2023 Q1(f) use [the separate short note](#lesson-9-3a). The original lesson contains the comparison, remedies and separate writing guidance for each paper. For the Winter 2025 NEP remedies answer continue to 9.4.
 
 #### Exam guide · 9.3
@@ -956,6 +964,8 @@ Write the definition, Section 39, both types with examples, one case law and a b
 
 - **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-3a) · [PDF p. 18](../revision/Contract-I-Illustrations.pdf#page=18)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -1008,6 +1018,8 @@ The timing of default determines the kind of breach. The injured party’s elect
 **Sony Notes: pp. 69–70, 77–85**
 
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-4) · [PDF p. 18](../revision/Contract-I-Illustrations.pdf#page=18)
 
 > **Reading guide:** This is the remedies lesson paired with the explanation of anticipatory breach in 9.3. There is a single 10-mark total.
 
@@ -1145,6 +1157,8 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 **Sony Notes: p. 71**
 
 - **November 2023 · scheme unconfirmed · Q7 · 10 marks** — Elaborate discharge of contract by operation of law giving suitable cases.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-5) · [PDF p. 18](../revision/Contract-I-Illustrations.pdf#page=18)
 
 #### Exam guide · 9.5
 
@@ -1428,6 +1442,8 @@ The difference between discharge by agreement and operation of law is supplement
 
 - **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-6a) · [PDF p. 19](../revision/Contract-I-Illustrations.pdf#page=19)
+
 > Use this focused version for Q5. The older lesson remains below for reference.
 
 **Additional exam answer · separate from the dated original**
@@ -1501,6 +1517,8 @@ Frustration operates by law from the time performance becomes impossible or unla
 **Sony Notes: pp. 71–72**
 
 - **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-6) · [PDF p. 19](../revision/Contract-I-Illustrations.pdf#page=19)
 
 > **Reading guide:** This lesson was followed by a correction: omit the headings on types of impossibility and the initial-versus-supervening comparison for a frustration-only question. Both passages are retained below.
 
@@ -1915,6 +1933,8 @@ You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell a
 
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-7) · [PDF p. 19](../revision/Contract-I-Illustrations.pdf#page=19)
+
 > **Reading guide:** Cross-reference to the same May Q1(e) in Chapter 7, not a new question. See 7.1 for the contingent contract answer.
 
 #### Exam guide · 9.7
@@ -2009,6 +2029,8 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 **Sony Notes: p. 74**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-8) · [PDF p. 20](../revision/Contract-I-Illustrations.pdf#page=20)
 
 #### Exam guide · 9.8
 

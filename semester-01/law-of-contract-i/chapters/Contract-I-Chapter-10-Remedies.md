@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 10 illustrations](../revision/Contract-I-Illustrations.md#a-10) · [Other examples](../revision/Contract-I-Illustrations.md#b-10) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=20)
+
 [Rapid revision](#rapid-revision) · [Print page 10](../revision/Contract-I-Rapid-Revision.pdf#page=10)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -41,6 +43,8 @@ Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; 
 **Sony Notes: p. 77; pp. 69–70 for anticipatory breach**
 
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-1) · [PDF p. 20](../revision/Contract-I-Illustrations.pdf#page=20)
 
 > **Reading guide:** This is the same Winter 2025 question as 9.4, not a separate marks allocation.
 
@@ -179,6 +183,8 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 
 - **Winter 2024 NEP · 11538 · Q4 · 10 marks** — Define the term damage and distinguish it from damages. Discuss the various kinds of damages.
 - **May 2024 · scheme unconfirmed · Q8 · 10 marks** — What is meant by damages? Elaborate various kinds of damages.
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-10-2) · [PDF p. 37](../revision/Contract-I-Illustrations.pdf#page=37)
 
 #### Exam guide · 10.2
 
@@ -334,6 +340,8 @@ Damages are intended to compensate the aggrieved party for the loss caused by br
 
 - **Winter 2025 NEP · 11556 · Q9(b) · 10 marks shared with Q9(a)** — Write explanatory notes on: Remoteness of damages.
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(a) · 10 marks shared with Q8(b)** — Write explanatory notes on: Remoteness of damages
+
+[Full version](../revision/Contract-I-Illustrations.md#illustration-10-3) · [Short version](../revision/Contract-I-Illustrations.md#illustration-10-3-2) · [PDF p. 20](../revision/Contract-I-Illustrations.pdf#page=20) · [PDF p. 21](../revision/Contract-I-Illustrations.pdf#page=21)
 
 > **Reading guide:** Winter 2025 NEP Q9(a) also requires the minor’s agreement (4.2). NCBS Q8(b) also requires wagering agreements (6.6). The second passage below is the short version prepared with NCBS Q8.
 
@@ -494,6 +502,8 @@ The principle of remoteness ensures reasonable compensation without imposing unl
 - **May 2024 · scheme unconfirmed · Q9(b) · 10 marks shared with Q9(a)** — Write notes on: Specific performance when granted and when not granted.
 - **November 2023 · scheme unconfirmed · Q6 · 10 marks** — When is specific performance granted in Contract? Explain giving examples.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-4) · [PDF p. 21](../revision/Contract-I-Illustrations.pdf#page=21)
+
 #### Exam guide · 10.4
 
 **Use the amended rule.** Section 10 of the Specific Relief Act directs enforcement subject to Sections 11(2), 14 and 16. Check a definite enforceable agreement, statutory exclusions and the claimant’s readiness and willingness. Compare a complying buyer of a particular plot with an attempt to compel a singer’s personal skill. Do not use inadequacy of damages as the universal post-amendment test.
@@ -638,6 +648,8 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 - **Winter 2025 NCBS · 6366 · supplementary · Q7 · 10 marks** — What is meant by injunction? Discuss various kinds of injunction.
 - **May 2024 · scheme unconfirmed · Q9(a) · 10 marks shared with Q9(b)** — Write notes on: Injunction - when granted and when refuse.
 - **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-5) · [PDF p. 21](../revision/Contract-I-Illustrations.pdf#page=21)
 
 > **Reading guide:** Use [10.5a](#lesson-10-5a) for the November short note. May Q9 includes 10.4 and 10.5 under one total.
 
@@ -792,6 +804,8 @@ An injunction is an effective preventive remedy that protects legal rights and p
 
 - **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-5a) · [PDF p. 22](../revision/Contract-I-Illustrations.pdf#page=22)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -844,6 +858,8 @@ The remedy is discretionary. State precisely what the court is asked to prohibit
 **Sony Notes: p. 77 (chapter start; no separate page confirmed)**
 
 - **Winter 2025 NEP · 11556 · Q1(d) · 5 marks inferred** — Write a short note on: Restitution
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-6) · [PDF p. 22](../revision/Contract-I-Illustrations.pdf#page=22)
 
 > **Reading guide:** The chapter starts on p. 77. A separate Sony page for restitution was not confirmed.
 

@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 11 illustrations](../revision/Contract-I-Illustrations.md#a-11) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=22)
+
 [Rapid revision](#rapid-revision) · [Print page 11](../revision/Contract-I-Rapid-Revision.pdf#page=11)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -27,6 +29,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 - **Winter 2025 NEP · 11556 · Q4 · 10 marks** — What are Quasi Contracts? Elucidate.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(c) · 5 marks inferred** — Write a short note on: Quasi Contract
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-11-1) · [PDF p. 22](../revision/Contract-I-Illustrations.pdf#page=22)
 
 > **Reading guide:** The NCBS short-note topic is part of this longer answer. Restitution has its own answer in 10.6.
 
@@ -336,6 +340,8 @@ Section 72 — Mistake or coercion.
 **Sony Notes: p. 88**
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(c) · 5 marks inferred** — Write a short note on: Quasi Contract
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-11-2) · [PDF p. 23](../revision/Contract-I-Illustrations.pdf#page=23)
 
 **Additional exam answer · separate from the original chat**
 

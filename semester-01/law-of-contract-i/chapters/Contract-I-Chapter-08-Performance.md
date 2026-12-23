@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 8 illustrations](../revision/Contract-I-Illustrations.md#a-8) · [Other examples](../revision/Contract-I-Illustrations.md#b-8) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=14)
+
 [Rapid revision](#rapid-revision) · [Print page 8](../revision/Contract-I-Rapid-Revision.pdf#page=8)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -28,6 +30,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 **Sony Notes: pp. 53, 55**
 
 - **May 2024 · scheme unconfirmed · Q7 · 10 marks** — What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act?
+
+[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-8-1) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-8-1-2) · [PDF p. 33](../revision/Contract-I-Illustrations.pdf#page=33) · [PDF p. 34](../revision/Contract-I-Illustrations.pdf#page=34)
 
 #### Exam guide · 8.1
 
@@ -273,6 +277,8 @@ Suggested answer structure, not an official marking scheme:
 **Sony Notes: p. 58**
 
 - **May 2024 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Time is an essence to contract
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-6) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
 
 > **Reading guide:** Use the first answer, which was the corrected version with separate Introduction and Definition. The earlier version is kept for comparison.
 
@@ -614,6 +620,8 @@ State of Maharashtra (1979)
 - **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-7a) · [PDF p. 16](../revision/Contract-I-Illustrations.pdf#page=16)
+
 > The two Q1(f) prompts come from different schemes in the same sitting, not two different years.
 
 **Additional exam answer · separate from the dated original**
@@ -674,6 +682,8 @@ First identify whose duty is due. Then distinguish prevention by the other party
 
 - **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
+
+[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-8-7) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-8-7-2) · [PDF p. 35](../revision/Contract-I-Illustrations.pdf#page=35) · [PDF p. 36](../revision/Contract-I-Illustrations.pdf#page=36)
 
 #### Exam guide · 8.7
 
@@ -869,6 +879,8 @@ You don't need to write everything above. Write:
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-2) · [PDF p. 14](../revision/Contract-I-Illustrations.pdf#page=14)
+
 #### Exam guide · 8.2
 
 **Refusal is not enough.** A offers all 100 bags of cement at the proper place and time, unconditionally, ready to deliver and allowing inspection. B refuses. Apply Section 38. Change 100 to 60 when the whole consignment is due: the same protection cannot be assumed. A rejected tender of money does not itself extinguish a debt.
@@ -984,6 +996,8 @@ Valid offer refused   = Protection under Section 38
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-3) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
+
 #### Exam guide · 8.3
 
 **Ask who holds the right.** The promisee normally demands performance. For joint promisees trace the joint right and representatives under Section 45, subject to contrary intention. A third person permitted to deliver the goods under Section 40 does not thereby acquire the right to demand the price.
@@ -1094,6 +1108,8 @@ Generally, the promisee has the right to demand performance. However, joint prom
 **Sony Notes: p. 56**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-5) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
 
 #### Exam guide · 8.5
 
@@ -1208,6 +1224,8 @@ Sections 46 to 50 ensure that contractual obligations are performed at a proper 
 **Sony Notes: p. 65**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-8) · [PDF p. 16](../revision/Contract-I-Illustrations.pdf#page=16)
 
 #### Exam guide · 8.8
 
@@ -1333,10 +1351,14 @@ The provisions relating to joint promises protect the rights of the promisee whi
 
 These are later Markdown study notes, not a recovered previous-year answer.
 
+<a name="lesson-8-4"></a>
+
 ### 8.4 · When is a party excused from performing a contract?
 
 **Sony Notes: p. 56 · No standalone PYQ in the five indexed papers · 5 marks suggested**  
 **Law:** Sections 37, 39, 41, 56, 62–64 and 67
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-4) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
 
 #### 1. Introduction
 

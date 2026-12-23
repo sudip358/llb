@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 1 illustrations](../revision/Contract-I-Illustrations.md#a-1) · [Other examples](../revision/Contract-I-Illustrations.md#b-1) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=2)
+
 [Rapid revision](#rapid-revision) · [Print page 1](../revision/Contract-I-Rapid-Revision.pdf#page=1)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -29,6 +31,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 **Sony Notes: pp. 1–2**
 
 - **Winter 2025 NEP · 11556 · Q1(a) · 5 marks inferred** — Write a short note on: Formation of Contract
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-1-1) · [PDF p. 25](../revision/Contract-I-Illustrations.pdf#page=25)
 
 #### Exam guide · 1.1
 
@@ -123,6 +127,8 @@ An agreement becomes a valid contract when it satisfies the essential legal requ
 - **Winter 2025 NEP · 11556 · Q2 · 10 marks** — What is a Contract? What are the essential requirements of a valid contract?
 - **Winter 2025 NCBS · 6366 · supplementary · Q2 · 10 marks** — What is a contract? What are the essential requirements of a valid contract?
 - **May 2024 · scheme unconfirmed · Q3 · 10 marks** — "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-1-2) · [PDF p. 2](../revision/Contract-I-Illustrations.pdf#page=2)
 
 > **Reading guide:** For the two Winter 2025 Q2 prompts, lead with the essentials. For May 2024 Q3, start with [1.3](#lesson-1-3) and use heading 6 below for the original comparison.
 
@@ -426,6 +432,8 @@ Thus, legal enforceability is the fundamental distinction between an agreement a
 
 - **May 2024 · scheme unconfirmed · Q3 · 10 marks** — "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract.
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-1-3) · [PDF p. 2](../revision/Contract-I-Illustrations.pdf#page=2)
+
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -494,6 +502,8 @@ See [1.2](#lesson-1-2) for the original detailed explanation of all ten essentia
 **Sony Notes: p. 5**
 
 - **November 2023 · scheme unconfirmed · Q9 · 10 marks** — Explain the difference between Valid, Void and Voidable Contract and the legal effects of each one of them.
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-1-4) · [PDF p. 25](../revision/Contract-I-Illustrations.pdf#page=25)
 
 #### Exam guide · 1.4
 

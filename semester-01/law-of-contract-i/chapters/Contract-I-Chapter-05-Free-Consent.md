@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 5 illustrations](../revision/Contract-I-Illustrations.md#a-5) · [Other examples](../revision/Contract-I-Illustrations.md#b-5) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=8)
+
 [Undue influence · proof and examples](#lesson-5-3) · [Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -29,6 +31,8 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 **Sony Notes: pp. 30–42**
 
 - **Winter 2024 NEP · 11538 · Q9 (by sequence) · 10 marks** — Explain the terms consent and free consent. State the various circumstances under which the consent is said not to be free.
+
+[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-5-1) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-5-1-2) · [PDF p. 31](../revision/Contract-I-Illustrations.pdf#page=31)
 
 > **Reading guide:** The question number is by sequence. The second passage is the earlier explanation of the provisions.
 
@@ -248,6 +252,8 @@ Free consent ensures that parties enter into contractual obligations voluntarily
 
 - **May 2024 · scheme unconfirmed · Q5 · 10 marks** — What is Consent? Under what circumstances the contract is said to be free?
 
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-5-1b) · [PDF p. 32](../revision/Contract-I-Illustrations.pdf#page=32)
+
 > **Reading guide:** “Question 2” in this earlier lesson refers to the Winter 2024 answer immediately above (5.1), not May Q2.
 
 #### Exam guide · 5.1b
@@ -347,6 +353,8 @@ Every valid contract requires free consent. Mere agreement between the parties i
 **Sony Notes: p. 30**
 
 - **November 2023 · scheme unconfirmed · Q4 · 10 marks** — Explain consent as an element of a valid contract and give suitable case laws in support of your answer.
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-5-1c) · [PDF p. 32](../revision/Contract-I-Illustrations.pdf#page=32)
 
 #### Exam guide · 5.1c
 
@@ -588,6 +596,8 @@ Section 22  — Unilateral Mistake
 
 - **Winter 2025 NEP · 11556 · Q1(e) · 5 marks inferred** — Write a short note on: Coercion
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-2) · [PDF p. 8](../revision/Contract-I-Illustrations.pdf#page=8)
+
 > **Reading guide:** The short note is followed by the earlier explanation of related provisions and authorities.
 
 #### Exam guide · 5.2
@@ -731,6 +741,8 @@ Explanation: it does not matter whether that law is in force in the place where 
 **Sony Notes: pp. 30–42; p. 34 for silence and comparison**
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q9 · 10 marks** — Discuss the essential ingredients of fraud under the Indian Contract Act, 1872 and explain how the Court should proceed in case where there is allegation of fraud, with relevant case laws.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-5) · [PDF p. 9](../revision/Contract-I-Illustrations.pdf#page=9)
 
 #### Exam guide · 5.5
 
@@ -934,6 +946,8 @@ Remember **FAPOL**.
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-4) · [PDF p. 9](../revision/Contract-I-Illustrations.pdf#page=9)
+
 #### Exam guide · 5.4
 
 **Compare belief and effect.** The seller gives an unsupported mileage figure honestly believed to be true. Check the precise Section 18 ground, inducement and the ordinary-diligence exception in Section 19. An error which did not influence the buyer does not justify avoidance on this basis.
@@ -1034,6 +1048,8 @@ Misrepresentation affects free consent even though there is no intention to dece
 **Sony Notes: p. 34**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-6) · [PDF p. 10](../revision/Contract-I-Illustrations.pdf#page=10)
 
 #### Exam guide · 5.6
 
@@ -1155,6 +1171,8 @@ Misrepresentation = Believes the false statement is true.
 **Sony Notes: p. 35**
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-7) · [PDF p. 10](../revision/Contract-I-Illustrations.pdf#page=10)
 
 #### Exam guide · 5.7
 
@@ -1289,6 +1307,8 @@ The legal effect of a mistake depends upon its nature. A bilateral mistake regar
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-8) · [PDF p. 10](../revision/Contract-I-Illustrations.pdf#page=10)
+
 #### Exam guide · 5.8
 
 **Look past the signature.** Did the executant understand the nature and consequences of the instrument? In a protected transaction the person relying on the deed must establish informed execution. Compare what was explained with what was signed. A thumb impression alone cannot answer that question.
@@ -1399,6 +1419,8 @@ These are later Markdown study notes, not a recovered previous-year answer.
 
 **Sony Notes: p. 31 · No standalone PYQ found · 5 marks suggested for revision**  
 **Law:** Sections 16 and 19A
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-3) · [PDF p. 9](../revision/Contract-I-Illustrations.pdf#page=9)
 
 #### 1. Introduction
 

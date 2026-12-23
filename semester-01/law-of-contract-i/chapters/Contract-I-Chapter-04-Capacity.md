@@ -4,6 +4,8 @@
 
 ## Previous-year questions
 
+[Chapter 4 illustrations](../revision/Contract-I-Illustrations.md#a-4) · [Other examples](../revision/Contract-I-Illustrations.md#b-4) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=7)
+
 [Rapid revision](#rapid-revision) · [Print page 4](../revision/Contract-I-Rapid-Revision.pdf#page=4)
 
 Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
@@ -33,6 +35,8 @@ The December 20 minor’s agreement lesson is paired with its December 21 worked
 **Sony Notes: pp. 24, 27–28**
 
 - **May 2024 · scheme unconfirmed · Q4 · 10 marks** — Discuss provisions with regard to competence to contract in detail.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-4-1) · [PDF p. 7](../revision/Contract-I-Illustrations.pdf#page=7)
 
 #### Exam guide · 4.1
 
@@ -216,6 +220,8 @@ Competency is essential for the validity of a contract. A person must have attai
 - **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
 - **Winter 2025 NEP · 11556 · Q9(a) · 10 marks shared with Q9(b)** — Write explanatory notes on: Contract by minor and its effect
 
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-4-2a) · [PDF p. 8](../revision/Contract-I-Illustrations.pdf#page=8)
+
 > Winter 2025 NEP Q9(b) also requires [remoteness of damages](Contract-I-Chapter-10-Remedies.md#lesson-10-3). Both parts share 10 marks; the split is unspecified.
 
 **Additional exam answer · separate from the dated original**
@@ -276,6 +282,8 @@ The minor is not personally bound by the void promise. A claim for suitable nece
 - **Winter 2024 NEP · 11538 · Q3 · 10 marks** — Discuss the legal effects of minor's agreement with decided case laws.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(e) · 5 marks inferred** — Write a short note on: Contract by a minor & its effect
 - **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
+
+[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-4-2) · [PDF p. 30](../revision/Contract-I-Illustrations.pdf#page=30)
 
 > **Reading guide:** The full lesson is from December 20. The December 21 follow-up answers the laptop problem: a 17-year-old bought a gaming laptop on credit after claiming to be 19. For the other part of Winter 2025 Q9 see 10.3.
 
@@ -540,6 +548,8 @@ These four principles will help you solve most problem-based questions on minor'
 **Sony Notes: p. 24**
 
 - **Winter 2024 NEP · 11538 · Q3 · 10 marks** — Discuss the legal effects of minor's agreement with decided case laws.
+
+[Illustration](../revision/Contract-I-Illustrations.md#illustration-4-3) · [PDF p. 8](../revision/Contract-I-Illustrations.pdf#page=8)
 
 **Additional exam answer · separate from the original chat**
 
