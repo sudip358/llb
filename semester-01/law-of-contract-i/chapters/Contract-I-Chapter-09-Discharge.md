@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 9 illustrations](../revision/Contract-I-Illustrations.md#a-9) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=16)
-
 [Sections 57, 58 and 66](#related-57-58-66) · [Rapid revision](#rapid-revision) · [Print page 9](../revision/Contract-I-Rapid-Revision.pdf#page=9)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -26,7 +24,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contingent-Contracts.md). For the second half of Winter 2025 NEP Q5, see 9.4.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -38,15 +36,13 @@ May Q1(e) also appears under [Contingent Contracts](Contract-I-Chapter-07-Contin
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q5 · 10 marks** — What does discharge of a contract mean? What are the various modes in which a contract may be discharged?
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-1) · [PDF p. 16](../revision/Contract-I-Illustrations.pdf#page=16)
-
 #### Exam guide · 9.1
 
 **Use one trigger and one effect for each mode.** Performance completes the duty. Agreement changes or ends it. Frustration can make further performance void. Operation of law can end a personal duty. Breach may allow termination and a damages claim. Limitation normally bars the remedy by suit rather than erasing every underlying debt.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:9.1:1 -->
+<!-- study-copy:9.1:1 -->
 
 ## Q. What does discharge of a contract mean? What are the various modes in which a contract may be discharged? (10 Marks)
 
@@ -64,11 +60,9 @@ Under **Section 37**, parties must perform or offer to perform their promises un
 
 ### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000.
+A promises to deliver his motorcycle to B in exchange for ₹1,00,000. A hands over the motorcycle and B pays the full price. Nothing else remains due under the sale.
 
-A delivers the motorcycle, and B pays the agreed amount.
-
-Both parties have performed their respective promises. Therefore, the contract is discharged by performance.
+Neither party had to cancel the agreement. The contract is discharged by performance because each has done exactly what was promised.
 
 ### 4. Various Modes of Discharge of Contract
 
@@ -194,7 +188,7 @@ A contract may be discharged through performance, agreement, impossibility, laps
 - **O** — Operation of law
 - **B** — Breach
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -223,8 +217,6 @@ A contract may be discharged through performance, agreement, impossibility, laps
 
 - **Winter 2025 NEP · 11556 · Q1(c) · 5 marks inferred** — Write a short note on: Discharge by Agreement
 
-[Short note](../revision/Contract-I-Illustrations.md#illustration-9-2) · [Expanded version](../revision/Contract-I-Illustrations.md#illustration-9-2-2) · [PDF p. 17](../revision/Contract-I-Illustrations.pdf#page=17)
-
 > **Reading guide:** Use the corrected short note first. Its heading 5 preserves **Related Provisions Under Section 63**. The earlier expanded lesson is retained below it.
 
 #### Exam guide · 9.2
@@ -242,9 +234,9 @@ A contract may be discharged through performance, agreement, impossibility, laps
 
 **A change of debtor.** If everyone agrees to replace A with C and releases A, that is novation. Merely asking C to pay is not substitution. In *Lata Construction* the stipulated full payment had not occurred; the earlier rights survived.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:9.2:1 -->
+<!-- study-copy:9.2:1 -->
 
 ## Q. Write a short note on Discharge by Agreement.
 **Winter 2025 — Q1(c) — 5 Marks**
@@ -266,9 +258,9 @@ According to **Section 62 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A agrees to sell his car to B for ₹5 lakh. Before delivery, both parties mutually agree to cancel the transaction.
+A agrees to sell a car to B for ₹5 lakh. Before either pays or delivers, B asks to cancel the sale. A agrees.
 
-Neither party is now required to perform the original agreement. This is known as discharge by agreement.
+B’s request alone would not release either party. Once both agree to cancel, Section 62 applies: A need not deliver the car and B need not pay. This is mutual rescission.
 
 ### 4. Modes of Discharge by Agreement
 
@@ -323,12 +315,12 @@ A — Alteration   — Modification
 
 **Section 62 is the principal provision for this question.** Section 63 is supplementary.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 22 December 2026</summary>
 
-<!-- original:9.2:2 -->
+<!-- study-copy:9.2:2 -->
 
 ## Q. Write a short note on Discharge by Agreement.
 **Winter 2025 — 5 Marks | Sony Page 67**
@@ -355,13 +347,9 @@ According to Section 62:
 
 ### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,50,000.
+A agrees to sell a motorcycle to B for ₹1,50,000. Before delivery, A and B agree to call off the sale and release each other from their promises.
 
-Before the delivery of the motorcycle, both A and B mutually decide to cancel the agreement.
-
-Neither party is now required to perform the original contract.
-
-This is known as **discharge by mutual agreement**.
+The price has not merely been reduced or postponed. The entire bargain has ended by mutual rescission under Section 62. Neither party commits a breach by not going ahead.
 
 ---
 
@@ -567,7 +555,7 @@ Suppose you owe me ₹1 lakh.
 
 You don't need to write the entire detailed explanation above for five marks.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -601,17 +589,15 @@ You don't need to write the entire detailed explanation above for five marks.
 - **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-3) · [PDF p. 17](../revision/Contract-I-Illustrations.pdf#page=17)
-
 > **Reading guide:** For November 2023 Q1(f) use [the separate short note](#lesson-9-3a). The original lesson contains the comparison, remedies and separate writing guidance for each paper. For the Winter 2025 NEP remedies answer continue to 9.4.
 
 #### Exam guide · 9.3
 
 **Put the breach on a calendar.** Delivery is due on 10 January. An unequivocal refusal on 5 January is anticipatory. An unjustified failure when performance is due on 10 January is actual. A warning that delivery “might be difficult” does not by itself establish total refusal. For the comparison distinguish timing, conduct and the innocent party’s options.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:9.3:1 -->
+<!-- study-copy:9.3:1 -->
 
 ## Q. What is breach of contract? State its kinds. Distinguish between actual breach and anticipatory breach. (10 Marks)
 
@@ -633,13 +619,9 @@ According to **Section 39 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,50,000 on 10 January.
+A agrees to sell his motorcycle to B for ₹1,50,000, with delivery and payment on 10 January. On that day B arrives ready to pay. A refuses to hand over the motorcycle without a lawful excuse.
 
-B is ready and willing to pay the agreed amount. However, A refuses to deliver the motorcycle without any lawful reason.
-
-This amounts to a breach of contract.
-
-B is entitled to seek appropriate legal remedies against A.
+This is **actual breach** because A first refuses when delivery is due. B may claim compensation under Section 73 for loss caused by the refusal, such as a reasonable extra cost of obtaining a comparable motorcycle.
 
 ---
 
@@ -935,7 +917,7 @@ Suppose you have agreed to deliver a motorcycle on **30 December**.
 
 Write the definition, Section 39, both types with examples, one case law and a brief conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -964,8 +946,6 @@ Write the definition, Section 39, both types with examples, one case law and a b
 
 - **November 2023 · scheme unconfirmed · Q1(f) · 5 marks inferred** — Write a short note on: Breach of Contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-3a) · [PDF p. 18](../revision/Contract-I-Illustrations.pdf#page=18)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -978,7 +958,9 @@ Breach means unjustified failure or refusal to perform a contractual duty. Secti
 
 #### 3. Illustration
 
-A promises to deliver a motorcycle to B on 10 January. On 5 January A clearly refuses to deliver it. This is anticipatory breach. If A first defaults when delivery falls due on 10 January, it is actual breach.
+A promises delivery of a motorcycle on 10 January. On 5 January A tells B, “I will not deliver it.” B may accept that clear refusal as anticipatory breach and act without waiting until 10 January.
+
+If A makes no earlier refusal and first defaults on 10 January, the breach is actual. The due date stays the same; the date of refusal changes the classification.
 
 ```text
         Delivery due on 10 January
@@ -1019,17 +1001,15 @@ The timing of default determines the kind of breach. The injured party’s elect
 
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-4) · [PDF p. 18](../revision/Contract-I-Illustrations.pdf#page=18)
-
 > **Reading guide:** This is the remedies lesson paired with the explanation of anticipatory breach in 9.3. There is a single 10-mark total.
 
 #### Exam guide · 9.4
 
 **Do not skip the election.** For a clear repudiation of the entire promise, B may end the contract and seek damages immediately or keep it alive and stay ready to perform. If B keeps it alive, a later frustrating event may intervene. Explain remedies separately. Do not demand specific performance of a bargain B has elected to terminate.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:9.4:1 -->
+<!-- study-copy:9.4:1 -->
 
 # Question 1 — Remedies for Breach of Contract
 **Winter 2025 — Q5 | 10 Marks (including anticipatory breach)**
@@ -1053,13 +1033,9 @@ Under Section 39, the aggrieved party may accept such repudiation and terminate 
 
 ## 3. Illustration
 
-A agrees to supply 100 bags of cement to B on 10 January.
+A agrees to supply B with 100 bags of cement on 10 January at ₹500 per bag. On 5 January A clearly refuses to supply any of them. B accepts the refusal, ends the contract and reasonably buys the same cement at ₹520 per bag for delivery on time.
 
-On 5 January, A informs B that he will not supply the cement.
-
-B purchases the cement from another supplier at a higher price.
-
-B may claim compensation from A for the additional reasonable expenditure caused by the breach.
+B need not wait until 10 January to act. The additional cost is **100 × ₹20 = ₹2,000**. B may claim that proven difference under Section 73, not the entire price of the replacement cement.
 
 ## 4. Remedies Available for Breach of Contract
 
@@ -1129,7 +1105,7 @@ The court held that the plaintiff could immediately sue for damages without wait
 
 The remedies for breach of contract protect the contractual rights of the aggrieved party. Depending upon the circumstances, the injured party may obtain compensation, terminate the contract or seek enforcement of contractual obligations.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1158,15 +1134,13 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 
 - **November 2023 · scheme unconfirmed · Q7 · 10 marks** — Elaborate discharge of contract by operation of law giving suitable cases.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-5) · [PDF p. 18](../revision/Contract-I-Illustrations.pdf#page=18)
-
 #### Exam guide · 9.5
 
 **Identify the duty that ends.** A portrait artist’s death prevents the promised personal performance, but an ordinary debt may remain enforceable against the estate. For merger test whether the complete interests coincide in the same person in the same right. Becoming a mortgagee is not automatically merger of a lease. Financial trouble alone is not a discharge order.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:9.5:1 -->
+<!-- study-copy:9.5:1 -->
 
 ## Q. Elaborate Discharge of Contract by Operation of Law Giving Suitable Cases. (10 Marks)
 
@@ -1184,13 +1158,9 @@ Unlike discharge by agreement, discharge by operation of law takes place because
 
 ## 3. Illustration
 
-A famous artist enters into a contract with B to paint his portrait for ₹50,000.
+B engages a particular artist to paint B’s portrait for ₹50,000 because B wants that artist’s distinctive style. The artist dies before completing it.
 
-Before completing the painting, the artist dies.
-
-Since the contract involves the personal skill and talent of the artist, his legal representatives cannot be compelled to complete the painting.
-
-Therefore, the contractual obligation is discharged by operation of law.
+B cannot require the artist’s children to finish the portrait or appoint another painter. The promise required that artist’s personal skill and ends on death. An ordinary obligation to repay money, by contrast, may survive against the estate.
 
 ---
 
@@ -1413,7 +1383,7 @@ Don't confuse the two types of alteration:
 
 The difference between discharge by agreement and operation of law is supplementary. Include it if time permits.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1442,8 +1412,6 @@ The difference between discharge by agreement and operation of law is supplement
 
 - **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-6a) · [PDF p. 19](../revision/Contract-I-Illustrations.pdf#page=19)
-
 > Use this focused version for Q5. The older lesson remains below for reference.
 
 **Additional exam answer · separate from the dated original**
@@ -1458,7 +1426,9 @@ Under the Indian Contract Act, 1872, a contract becomes void when, after formati
 
 #### 3. Illustration
 
-A hires B’s particular hall for a wedding on a fixed evening and pays an advance. Only this hall will do. The contract has no clause allocating fire risk. Before the wedding, an accidental fire destroys the hall without either party’s fault. The agreed use is now impossible. Contrast minor damage repaired before the ceremony: the agreed use remains possible.
+A pays B an advance to reserve a particular wedding hall for one evening. The contract does not allocate the fire risk. An accidental fire destroys the hall before the wedding, without fault by either party.
+
+The agreed venue cannot be supplied. Section 56 discharges future performance, and B must restore the advance under Section 65. If only the entrance had been damaged and repaired before the ceremony, the agreed use would still be possible.
 
 ```text
     Accidental fire before the wedding
@@ -1518,8 +1488,6 @@ Frustration operates by law from the time performance becomes impossible or unla
 
 - **November 2023 · scheme unconfirmed · Q5 · 10 marks** — Discuss the Doctrine of frustration and its applicability with reference to the provisions of Contract Act.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-6) · [PDF p. 19](../revision/Contract-I-Illustrations.pdf#page=19)
-
 > **Reading guide:** This lesson was followed by a correction: omit the headings on types of impossibility and the initial-versus-supervening comparison for a frustration-only question. Both passages are retained below.
 
 #### Exam guide · 9.6
@@ -1560,9 +1528,9 @@ They can be prepared separately if the question specifically asks about impossib
 
 <!-- end original -->
 
-**Full original lesson; apply the correction above · 22 December 2026**
+**Full lesson; apply the correction above · 22 December 2026**
 
-<!-- original:9.6:2 -->
+<!-- study-copy:9.6:2 -->
 
 ## Q. Discuss the Doctrine of Frustration and its applicability with reference to the provisions of the Indian Contract Act. (10 Marks)
 
@@ -1586,13 +1554,9 @@ According to the second paragraph of **Section 56 of the Indian Contract Act, 18
 
 ## 3. Illustration
 
-A agrees to provide his marriage hall to B for a wedding on 20 December for ₹1 lakh.
+B books A’s particular marriage hall for 20 December for ₹1 lakh. On 15 December, an accidental fire destroys it without fault by either party. No term covers this event or requires a substitute venue.
 
-On 15 December, the marriage hall is completely destroyed by an accidental fire without the fault of either party.
-
-Since the particular marriage hall no longer exists, performance of the contract becomes impossible.
-
-The contract becomes void under Section 56, and both parties are discharged from their future contractual obligations.
+The hall existed when they contracted. Performance became impossible **on 15 December**, not when the wedding date arrived. The contract became void then under Section 56. Neither party must perform the remaining promises, and any advance received must be restored under Section 65.
 
 ---
 
@@ -1904,7 +1868,7 @@ Section 56 contains three parts:
 
 You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell and Satyabrata Ghose.**
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1933,17 +1897,15 @@ You don't need to memorise all four judgments. **Prioritise Taylor v. Caldwell a
 
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-7) · [PDF p. 19](../revision/Contract-I-Illustrations.pdf#page=19)
-
 > **Reading guide:** Cross-reference to the same May Q1(e) in Chapter 7, not a new question. See 7.1 for the contingent contract answer.
 
 #### Exam guide · 9.7
 
 **Keep the May option together.** Distinguish an event which conditions payment (31–36) from the act the promisor undertook to perform (56). A singer becoming incapable of performing on the only agreed evening is about the promised act. A policy paying on covered illness concerns a condition. Do not assign two sets of marks.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:9.7:1 -->
+<!-- study-copy:9.7:1 -->
 
 ## Q. Write a short note on Impossibility of Performance. (5-Mark Preparation)
 
@@ -1963,11 +1925,9 @@ Impossibility of performance means a situation in which the performance of a con
 
 ### 3. Illustration
 
-A agrees to provide his marriage hall to B for a wedding.
+A agrees to let B use a particular hall for a wedding. The contract says nothing about fire. Before the wedding, an accidental fire destroys the hall without either party’s fault. The promised use becomes impossible under Section 56.
 
-Before the wedding, the hall is completely destroyed by an accidental fire without the fault of either party.
-
-The performance of the contract becomes impossible, and the contract becomes void under Section 56.
+If the agreement instead expressly provided for cancellation and a refund if the hall burnt down, the parties would already have agreed what should happen. The court would first apply that clause under Section 32.
 
 ### 4. Types of Impossibility
 
@@ -2001,7 +1961,7 @@ Examples:
 
 Section 56 protects contracting parties where performance is genuinely impossible or subsequently becomes unlawful. However, mere inconvenience or increased expenditure does not ordinarily excuse performance.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -2030,15 +1990,13 @@ Section 56 protects contracting parties where performance is genuinely impossibl
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-9-8) · [PDF p. 20](../revision/Contract-I-Illustrations.pdf#page=20)
-
 #### Exam guide · 9.8
 
 **Several debts, not just one loan.** If neither party allocates the payment, Section 61 applies it oldest first, even to time-barred debts. Equal-standing debts of ₹10,000 and ₹20,000 share ₹15,000 in the ratio 1:2: ₹5,000 and ₹10,000. *ICDS* separates this from allocating principal and interest on a single debt.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:9.8:1 -->
+<!-- study-copy:9.8:1 -->
 
 ## Q. Explain the rules regarding Appropriation of Payments. (5 Marks)
 
@@ -2054,7 +2012,7 @@ The Indian Contract Act, 1872, provides certain rules for determining the applic
 
 ### 3. Illustration
 
-Suppose A borrows money from B on three different occasions.
+A owes B three separate loans. All three are due, and the oldest loan fell due first.
 
 ```text
 January  — ₹10,000
@@ -2062,11 +2020,13 @@ February — ₹20,000
 March    — ₹30,000
 ```
 
-A subsequently pays ₹10,000 to B.
+A pays B ₹10,000. Which debt is reduced?
 
-The question arises whether the payment should be adjusted against the January, February or March debt.
+- **A specifies February:** If B accepts the payment, B must apply it to February. That loan falls to ₹10,000 (Section 59).
+- **A gives no indication:** B may choose a lawful debt actually due. If B chooses March, that loan falls to ₹20,000 (Section 60).
+- **Neither chooses:** The payment clears January’s ₹10,000 debt first (Section 61).
 
-The process of determining which debt should be discharged is known as appropriation of payments.
+These are three possible results of the same payment, not three payments.
 
 ---
 
@@ -2185,7 +2145,7 @@ Section 61 — Law decides.
 
 If neither party decides, the oldest debt is discharged first.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Follow-up: the case explained in simpler terms · 22 December 2026**
 

@@ -6,9 +6,9 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 ## Semester I · Law of Contract I
 
-**[Illustrations by chapter](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md)** · [Printable book · 37 pages](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.pdf) · [Other examples](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md#extras)
+**[Illustrations by chapter](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md)** · [Printable book · 38 pages](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.pdf) · [Other examples](semester-01/law-of-contract-i/revision/Contract-I-Illustrations.md#extras)
 
-Use the illustration link below each answer’s Sony Notes and question details. Part A keeps the original third-heading illustrations. Part B covers answers with examples elsewhere.
+The revised illustrations appear directly in the answers. The printable book collects the same text for revision.
 
 **[One-page revision sheets · all 12 chapters](semester-01/law-of-contract-i/revision/Contract-I-Rapid-Revision.pdf)** · Download the PDF to print. Each page includes a decision diagram, legal effects, cases and selected questions.
 
@@ -20,9 +20,9 @@ Use the illustration link below each answer’s Sony Notes and question details.
 
 **Start with a question:** [Chapter-wise question index](semester-01/law-of-contract-i/revision/Question-Index.md) · [Printable index](semester-01/law-of-contract-i/revision/Question-Index.pdf) · [Answer-sheet examples](semester-01/law-of-contract-i/revision/Answer-Sheet-Examples.pdf)
 
-**12 chapters · 72 question entries from five papers.** The chapter files preserve the original study answers, with their headings, examples, provisions, cases and memory aids. Select a question in a chapter’s opening table. Where several papers tested the same point, the table links them to the same lesson. When a new exam answer accompanies a shared lesson, its link appears first. The separate exam guides and new answers are not part of the dated originals.
+**12 chapters · 72 question entries from five papers.** The chapter files retain the earlier lessons, with revised examples in their original positions. Select a question in a chapter’s opening table. Where several papers tested the same point, the table links them to the same lesson. When a new exam answer accompanies a shared lesson, its link appears first. The separate exam guides and new answers are not part of the dated originals.
 
-**Where the answers came from:** December 21–23, 2026, before the chapter files were made. The earlier December 20 lessons on consideration and minors are included and dated. Separate follow-up corrections and additions are labelled, including Section 63 in Chapter 9.2. Revision diagrams, exam labels and navigation sit outside the original wording. Only study content is included, not conversation logs.
+**Where the answers came from:** December 21–23, 2026, before the chapter files were made. The earlier December 20 lessons on consideration and minors are included and dated. Separate follow-up corrections and additions are labelled, including Section 63 in Chapter 9.2. The illustrations have been edited for clarity. The original edition remains in the repository history at `e53aeb5`. Only study content is included, not conversation logs.
 
 **Reading the papers:** The later May 2024 reprint has one ambiguous Q1(e), not two questions. The two Winter 2025 schemes are distinct papers in one sitting. A paired question shares its total. Repeated references across chapters are counted once. The 2019 syllabus is a topic reference, not a source of model answers.
 

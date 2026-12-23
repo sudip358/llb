@@ -1,8 +1,8 @@
 # Law of Contract I · Illustrations by chapter
 
-**RTMNU · LL.B. Semester I** · Extracted from the chapter files at `e53aeb5`. Select an answer title to return to its chapter. [Download the printable PDF](Contract-I-Illustrations.pdf).
+**RTMNU · LL.B. Semester I** · These are the revised examples from the answers themselves. Select an answer title to return to its chapter. [Download the printable PDF](Contract-I-Illustrations.pdf).
 
-**Part A** contains every third-heading illustration, including the variants “3. Simple Illustration” and “3. Examples”. All versions and diagrams within those headings are preserved. **Part B** is a separate appendix for answers that used another heading or placed examples in the body.
+**Part A** contains every third-heading illustration, including the variants “3. Simple Illustration” and “3. Examples”. The diagrams are shown with the examples they explain. **Part B** is a separate appendix for answers that used another heading or placed examples in the body.
 
 Marks apply to the source question, not the illustration. Five marks per short note are inferred from 20 for four. A paired total is shared. The NCBS paper is supplementary.
 
@@ -28,11 +28,9 @@ Marks apply to the source question, not the illustration. Five marks per short n
 
 ##### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000. B accepts the offer and agrees to pay the amount.
+A offers to sell his motorcycle to B for ₹1,00,000. B accepts that price without adding a condition. Both are competent adults acting freely, and the motorcycle belongs to A.
 
-Both parties are competent, their consent is free, and the object and consideration are lawful.
-
-Therefore, it constitutes a valid contract.
+A’s promise to deliver the motorcycle and B’s promise to pay are consideration for each other. The sale is lawful and not expressly void. It therefore satisfies Section 10: each party can require the other to perform as agreed.
 
 ---
 
@@ -46,7 +44,9 @@ Therefore, it constitutes a valid contract.
 
 ##### 3. Illustration
 
-A and B agree to bring different dishes to a dinner with friends. Ordinarily they do not mean to sue if someone forgets. Now B accepts A’s offer to cater the same dinner for an agreed fee. Assuming all legal requirements are met, A can enforce the bargain. The occasion stayed the same; the nature of the undertaking changed.
+A tells B, “I’ll bring dinner if you bring dessert.” They are friends planning a meal and do not intend legal consequences. If B forgets dessert, A cannot ordinarily sue.
+
+For the same dinner, A hires B as a caterer for an agreed fee. B accepts the booking. Assuming the other legal requirements are met, A can enforce this promise. The occasion is the same; the second agreement creates a legal obligation.
 
 ```text
     +-------------------------------+
@@ -87,12 +87,14 @@ A and B agree to bring different dishes to a dinner with friends. Ordinarily the
 
 ##### 3. Illustration
 
-A tells B, “I will sell you this desk for ₹2,000 if you accept today.” B can accept directly. “I may sell my desk one day” merely expresses an intention.
+A tells B, “I am thinking of selling my desk for ₹2,000.” B cannot conclude a sale merely by saying yes, because A has expressed only an intention.
+
+A then says, “I offer to sell you this desk for ₹2,000. Let me know today.” B can now accept the stated terms. This is a proposal under Section 2(a).
 
 **Flowchart · Apply the rule**
 
 ```text
-        A quotes a price for a car
+  A mentions the desk and a ₹2,000 price
                     |
    Would a simple yes settle the terms?
          /                     \
@@ -114,11 +116,9 @@ A tells B, “I will sell you this desk for ₹2,000 if you accept today.” B c
 
 ##### 3. Illustration
 
-A person enters a paid parking area where the parking charges are already known. He hands over his car keys to the parking attendant without saying anything.
+A drives into a paid car park, reads the displayed charges and hands the keys to the attendant. Without speaking, the attendant takes the keys and parks the car.
 
-The attendant accepts the keys and parks the car.
-
-Here, handing over the keys amounts to an implied offer to obtain parking services, and parking the car amounts to acceptance by conduct.
+By handing over the keys, A offers to use the service at the displayed rate. The attendant accepts by parking the car. Under Section 9, their conduct shows agreement even though neither says “I agree.”
 
 ---
 
@@ -132,7 +132,9 @@ Here, handing over the keys amounts to an implied offer to obtain parking servic
 
 ##### 3. Illustration · facts in the question
 
-X offers the car for ₹15 lakh. Y says he will pay **only ₹10 lakh**. X refuses. Y then offers to pay ₹15 lakh, but X declines. Y asks the court to compel delivery of the car.
+X offers to sell his car to Y for ₹15 lakh. Y replies, “I will pay **only ₹10 lakh**.” X refuses. Y then says, “I will pay ₹15 lakh after all.” X declines, and Y asks the court to compel the sale.
+
+Y’s first reply changed the price. His later willingness to pay ₹15 lakh was a fresh offer, which X never accepted.
 
 ```text
   Y insists on ₹10 lakh, not ₹15 lakh
@@ -157,11 +159,11 @@ X offers the car for ₹15 lakh. Y says he will pay **only ₹10 lakh**. X refus
 
 ##### 3. Illustration
 
-A offers to sell his motorcycle to B for ₹1,00,000 through a letter. Acceptance by post is authorised.
+A offers to sell a motorcycle to B for ₹1,00,000 and authorises acceptance by post.
 
-- **1 January:** A posts the offer letter.
-- **3 January:** B receives and reads the offer.
-- **5 January:** B posts his acceptance letter.
+- **1 January:** A posts the offer. B does not yet know about it.
+- **3 January:** B reads the letter. Communication of the offer is complete.
+- **5 January:** B properly posts an unconditional acceptance beyond B’s control.
 - **7 January:** A receives and reads the acceptance.
 
 ```text
@@ -174,11 +176,7 @@ A offers to sell his motorcycle to B for ₹1,00,000 through a letter. Acceptanc
 7 January — Acceptance received by A
 ```
 
-Here:
-
-- Communication of offer is complete on **3 January**.
-- Communication of acceptance against A is complete on **5 January**.
-- Communication of acceptance against B is complete on **7 January**.
+Section 4 gives the acceptance two dates: **5 January against A**, the proposer, and **7 January against B**, the acceptor. The question is always: complete against whom?
 
 ---
 
@@ -192,18 +190,11 @@ Here:
 
 ##### 3. Illustration
 
-A offers to sell his motorcycle to B for ₹1,00,000. Acceptance by post is authorised.
+A posts an offer on 1 January to sell his motorcycle to B for ₹1,00,000. B reads it on 3 January. Post is authorised. B posts an acceptance on 5 January and A reads it on 7 January.
 
-- **1 January:** A posts the offer.
-- **3 January:** B receives the offer.
-- **5 January:** B posts his acceptance.
-- **7 January:** A receives the acceptance.
+**Can A withdraw the offer?** A’s withdrawal must reach B before or at the moment B posts the acceptance. A’s phone call on 6 January would be too late.
 
-**Revocation of Offer:** A can withdraw his offer by communicating the withdrawal to B before B posts his acceptance on 5 January.
-
-**Revocation of Acceptance:** B can withdraw his acceptance by communicating the withdrawal to A before A receives the acceptance letter on 7 January.
-
-For example, B may telephone A on 6 January and inform him that he is withdrawing his acceptance.
+**Can B withdraw the acceptance?** Yes, if B’s withdrawal reaches A before or at the moment the acceptance reaches A. A call from B received by A on 6 January would therefore be in time. Merely posting a withdrawal on that date is not enough.
 
 ```text
 1 January — Offer posted
@@ -238,7 +229,9 @@ For example, B may telephone A on 6 January and inform him that he is withdrawin
 
 ##### 3. Illustration
 
-A promises B ₹10,000 as a future gift. B gives or promises nothing in return. Without an applicable exception, B cannot enforce the promise.
+A tells B, “I will give you ₹10,000 next month.” B neither does anything nor promises anything in return. A changes his mind before paying.
+
+This is a bare promise, or **nudum pactum**. Unless a Section 25 exception applies, B cannot compel A to pay. No completed gift has been made.
 
 ```text
       Bare promise of a future gift
@@ -263,7 +256,9 @@ A promises B ₹10,000 as a future gift. B gives or promises nothing in return. 
 
 ##### 3. Illustration
 
-A buys a desk from B. C pays at B’s request, without joining the contract. C cannot enforce delivery merely because C paid.
+A buys a desk from B. At B’s request, C pays the price on A’s behalf. B keeps the money but refuses to deliver the desk.
+
+A can demand delivery because A is the buyer. Section 2(d) allows consideration to come from C, but payment alone does not make C a party entitled to enforce the sale.
 
 ```text
            C paid for A’s desk
@@ -273,7 +268,7 @@ A buys a desk from B. C pays at B’s request, without joining the contract. C c
         YES                    NO
          |                     |
   Check C’s rights    Payment alone gives
-  under the terms       no right to sue
+  under the terms      no buyer’s rights
 ```
 
 ---
@@ -289,9 +284,7 @@ A buys a desk from B. C pays at B’s request, without joining the contract. C c
 
 ##### 3. Illustration
 
-A enters into a contract with B under which B agrees to pay ₹50,000 to C.
-
-B subsequently refuses to make the payment.
+A repairs B’s shop under an agreement that B will pay the ₹50,000 repair bill directly to C. A finishes the work, but B refuses to pay C.
 
 ```text
        A ─── Contract ─── B
@@ -302,9 +295,7 @@ B subsequently refuses to make the payment.
                     (Third Party)
 ```
 
-C cannot ordinarily sue B because C is not a party to the contract.
-
-However, A can enforce the contractual obligation against B.
+A can enforce B’s promise because A contracted with B. C is named to receive the money, but did not contract with B. Unless a recognised exception applies, C cannot sue on the agreement merely because C would benefit.
 
 ---
 
@@ -319,17 +310,9 @@ However, A can enforce the contractual obligation against B.
 
 ##### 3. Illustration
 
-A promises to pay B ₹10,000 if B prepares a fake university marksheet for him.
+A offers B ₹10,000 to prepare a false university marksheet. B agrees. If B makes the document and A refuses to pay, can B enforce the promise?
 
-B agrees to prepare the fake marksheet.
-
-Here:
-
-- **Consideration for B's promise:** ₹10,000.
-- **Consideration for A's promise:** Preparation of a fake marksheet.
-- **Object:** Obtaining a fraudulent document.
-
-Although both parties have agreed, the agreement is void because its purpose and the promised act are unlawful.
+No. A offered money in exchange for falsifying a record. The promised act and the purpose of the bargain are unlawful under Section 23. Agreement on the price cannot make the bargain enforceable.
 
 ---
 
@@ -343,7 +326,9 @@ Although both parties have agreed, the agreement is void because its purpose and
 
 ##### 3. Illustration
 
-A asks B to repair a door for ₹1,000. Each gives something for the other’s promise. Change the task to forging a certificate: payment remains present but cannot legalise the purpose.
+A promises B ₹1,000 to repair a door. B agrees. Each promise is consideration for the other.
+
+Change only the work: A offers the same ₹1,000 to forge a certificate. The bargain still has an exchange of value, but its object is unlawful under Section 23. This is not a case of missing consideration under Section 25.
 
 ```text
         A offers ₹1,000 for a job
@@ -372,11 +357,9 @@ Payment cannot cure    exchange of value
 
 ##### 3. Illustration
 
-A, aged 16 years, purchases a motorcycle from B for ₹1,00,000 on credit.
+A, aged 16, buys a motorcycle from B on credit for ₹1,00,000 for weekend rides. A takes delivery but does not pay. B sues for the agreed price.
 
-Later, A refuses to pay the amount.
-
-B cannot enforce the contractual promise against A because A is a minor and is not competent to contract.
+The relevant date is the date of the agreement. A was then a minor and lacked capacity under Section 11. B cannot enforce A’s promise to pay merely because A took delivery.
 
 ---
 
@@ -392,7 +375,9 @@ B cannot enforce the contractual promise against A because A is a minor and is n
 
 ##### 3. Illustration
 
-A 17-year-old buys a luxury gaming laptop on credit. The seller cannot enforce the minor’s promise to pay. If the supplier had instead provided essential medical treatment, Section 68 could allow reimbursement from the minor’s property.
+A shop sells a 17-year-old a luxury gaming laptop on credit. It cannot enforce the minor’s promise to pay the price.
+
+If a hospital instead provides urgently needed treatment suited to the minor’s circumstances, Section 68 permits reimbursement from the minor’s property. It does not make the minor personally liable.
 
 ```text
        Supply to a minor on credit
@@ -417,7 +402,9 @@ A 17-year-old buys a luxury gaming laptop on credit. The seller cannot enforce t
 
 ##### 3. Illustration
 
-A 17-year-old mortgages property to secure a personal loan. The lender cannot enforce this mortgage as the minor’s binding contract. Contrast a mortgage validly executed in the minor’s favour by a competent adult.
+A, aged 17, mortgages his land to B to obtain a loan. B cannot enforce the mortgage on the strength of A’s promise: A lacked contractual capacity when he gave it.
+
+Reverse the roles. A competent adult executes a valid mortgage in the minor’s favour to secure money already advanced. The minor now receives the security rather than assuming a debt. Minority alone does not prevent enforcement of that benefit.
 
 ```text
         Mortgage involving a minor
@@ -446,10 +433,10 @@ Minor’s undertaking    Check beneficiary
 
 ##### 3. Examples
 
-- A threatens to kill B unless B sells his house for ₹5 lakh. B agrees out of fear.
-- A refuses to return B's gold jewellery unless B signs an agreement.
+- **Threat to a person:** A threatens to kill B unless B sells his house for ₹5 lakh. B signs because of the threat.
+- **Unlawful detention of property:** A wrongfully keeps B’s gold jewellery and refuses to return it unless B signs an agreement. B signs to recover the jewellery.
 
-Both are examples of coercion.
+In both cases B understands the terms but does not choose freely. The coercion under Section 15 makes the contract voidable at B’s option under Section 19.
 
 ---
 
@@ -463,7 +450,9 @@ Both are examples of coercion.
 
 ##### 3. Illustration
 
-A seriously ill patient depends on a medical adviser. The adviser exploits that dependence to procure an exorbitant payment unrelated to the treatment. The patient can seek to set the arrangement aside.
+B, a seriously ill patient, depends on medical adviser A. A uses that dependence to make B agree to pay an excessive sum unrelated to treatment.
+
+A used the power to dominate B’s will to gain an unfair advantage. That is undue influence under Section 16. B may ask the court to set the agreement aside under Section 19A. An ordinary fee freely agreed to would not, by itself, show undue influence.
 
 **Flowchart · Apply the rule**
 
@@ -490,13 +479,9 @@ A seriously ill patient depends on a medical adviser. The adviser exploits that 
 
 ##### 3. Illustration
 
-A sells his motorcycle to B for ₹1,50,000.
+A sells a motorcycle to B for ₹1,50,000. Without checking its history, A confidently says, “It has never been in an accident.” A believes this, but the service record later reveals a serious accident. B bought the motorcycle because of that assurance.
 
-A tells B that the motorcycle has never met with an accident. A honestly believes this statement but has no adequate information to support it.
-
-B purchases the motorcycle relying upon this statement. Later, B discovers that the motorcycle had previously met with a serious accident.
-
-Here, A has committed misrepresentation without an intention to deceive.
+A made an unsupported assertion believed to be true. This is misrepresentation under Section 18. B may ordinarily avoid the sale under Section 19, subject to the ordinary-diligence exception.
 
 ---
 
@@ -510,15 +495,9 @@ Here, A has committed misrepresentation without an intention to deceive.
 
 ##### 3. Illustration
 
-A wants to sell his motorcycle to B for ₹1,50,000.
+A’s motorcycle has travelled 50,000 km. Before showing it to B, A deliberately changes the odometer to 10,000 km. Believing the lower reading, B agrees to pay ₹1,50,000.
 
-The motorcycle has actually travelled 50,000 km. However, A deliberately changes the odometer reading to 10,000 km to obtain a higher price.
-
-B believes the reading and purchases the motorcycle.
-
-Here, A has intentionally concealed the actual mileage and deceived B.
-
-Therefore, fraud has been committed, and the contract is voidable at the option of B.
+The altered reading is evidence of deliberate concealment under Section 17. Because it induced the purchase, B may avoid the sale under Section 19. If B already knew the true mileage and bought it anyway, the deception would not have caused B’s consent.
 
 ---
 
@@ -532,11 +511,13 @@ Therefore, fraud has been committed, and the contract is voidable at the option 
 
 ##### 3. Illustration
 
-**Fraud:** A knows that his motorcycle has travelled 50,000 km but deliberately informs B that it has travelled only 10,000 km.
+A sells B a motorcycle that has travelled 50,000 km. B buys it because A says it has travelled only 10,000 km.
 
-**Misrepresentation:** A honestly believes that the motorcycle has travelled only 10,000 km and tells B so without having sufficient information. In reality, it has travelled 50,000 km.
+**Fraud:** A has read the service record and knows the statement is false.
 
-The first situation involves intentional deception, whereas the second involves an innocent false statement.
+**Misrepresentation:** A honestly believes the previous owner’s account and states it as a fact without sufficient grounds.
+
+The mileage and B’s reliance are identical. What changes is whether A believed the statement to be true.
 
 ---
 
@@ -550,13 +531,9 @@ The first situation involves intentional deception, whereas the second involves 
 
 ##### 3. Illustration
 
-A agrees to sell his horse to B for ₹50,000.
+A agrees to sell a particular horse to B for ₹50,000. Both believe the horse is alive. It had died the previous night, before either party agreed to the sale.
 
-Unknown to both parties, the horse had already died before the agreement was made.
-
-Both parties are mistaken regarding the existence of the subject matter.
-
-Therefore, the agreement is void under Section 20.
+The mistake concerns the existence of the horse, not its market value. Both parties were mistaken about an essential fact, so the agreement is void under Section 20. There was never a valid contract to discharge later.
 
 ---
 
@@ -570,13 +547,9 @@ Therefore, the agreement is void under Section 20.
 
 ##### 3. Illustration
 
-A is a Pardanashin woman who owns agricultural land.
+A, a pardanashin woman, owns agricultural land. Her relative B says that a document merely authorises him to manage it. A puts her thumb impression on it. The document actually transfers the land to B.
 
-Her relative B asks her to put her thumb impression on a document by telling her that it is a document for managing her property.
-
-In reality, the document transfers ownership of the property to B.
-
-If B cannot establish that A understood the true nature and consequences of the transaction and freely consented, the document may not be binding upon her.
+The thumb impression shows that A marked the document, not that she understood the transfer. Where the protective rule applies, B must show that A understood the nature and effect of the deed and executed it freely. Without that proof, B cannot rely on the mark alone.
 
 ---
 
@@ -594,13 +567,9 @@ If B cannot establish that A understood the true nature and consequences of the 
 
 ##### 3. Illustration
 
-A agrees to pay B ₹50,000 if B steals a motorcycle belonging to C.
+A promises B ₹50,000 to steal C’s motorcycle. B agrees and later demands the money.
 
-B agrees to perform the act.
-
-Although both parties have agreed, the object of the agreement is unlawful.
-
-Therefore, the agreement is void under Section 23.
+The parties agreed on the act and the payment, but theft is forbidden by law. Section 23 makes the agreement void. B cannot recover the promised ₹50,000 through a suit on the agreement.
 
 ---
 
@@ -615,13 +584,9 @@ Therefore, the agreement is void under Section 23.
 
 ##### 3. Illustration
 
-A promises to pay B ₹50,000 for obtaining a government job through bribery.
+A agrees to pay B ₹50,000 to bribe an official and obtain a government job for A. B accepts but does nothing. A asks the court to compel B to carry out the arrangement.
 
-B accepts the proposal.
-
-The object of the agreement is unlawful because it involves corruption and is opposed to public policy.
-
-Therefore, the agreement is void.
+The agreed means of obtaining the job is bribery. The object is unlawful under Section 23, so the court will not enforce the agreement even though both parties consented.
 
 ---
 
@@ -635,11 +600,9 @@ Therefore, the agreement is void.
 
 ##### 3. Illustration  /  First version
 
-A promises to pay B ₹5 lakh if B agrees never to marry.
+A promises B, an adult, ₹5 lakh in return for B’s promise never to marry. B accepts and remains unmarried. A later refuses to pay.
 
-B accepts the proposal.
-
-The agreement is void under Section 26 because it restricts B's freedom of marriage.
+B cannot enforce the promise. Section 26 makes the agreement void because it restrains B’s freedom to marry. Remaining unmarried does not cure that defect.
 
 ---
 
@@ -653,11 +616,7 @@ The agreement is void under Section 26 because it restricts B's freedom of marri
 
 ##### 3. Illustration  /  Second version
 
-A promises to pay B ₹5 lakh if B agrees never to marry.
-
-B accepts the proposal.
-
-The agreement is void under Section 26 because it restricts B's freedom to marry.
+A tells B, an adult, “I will pay you ₹5 lakh if you promise never to marry.” B agrees. The payment is the price of giving up the freedom to marry, not a wedding gift. The agreement is void under Section 26.
 
 ---
 
@@ -671,13 +630,9 @@ The agreement is void under Section 26 because it restricts B's freedom to marry
 
 ##### 3. Illustration  /  First version
 
-A and B are competing shopkeepers in Nagpur.
+A and B run competing shops in Nagpur. A offers B ₹2 lakh to close permanently and never open a similar shop anywhere. B agrees. A buys neither the shop nor its goodwill.
 
-A promises to pay B ₹2 lakh if B permanently closes his shop and never starts a similar business.
-
-B agrees.
-
-The agreement is generally void under Section 27 because it restrains B from carrying on a lawful business.
+The restriction prevents B from carrying on a lawful trade. Under Section 27 the restraint is void, and A cannot enforce it simply because B accepted the payment terms.
 
 ---
 
@@ -691,11 +646,9 @@ The agreement is generally void under Section 27 because it restrains B from car
 
 ##### 3. Illustration  /  Second version
 
-A and B are competing shopkeepers in Nagpur.
+Two Nagpur shopkeepers compete for the same customers. A offers B ₹2 lakh to stop trading and never run a similar business again. B accepts, but later opens another shop.
 
-A promises to pay B ₹2 lakh if B permanently closes his shop and never carries on the same business again.
-
-The agreement restrains B from carrying on a lawful business and is generally void under Section 27.
+A cannot rely on that restraint to stop B. This is a payment to remove competition, not a sale of goodwill subject to reasonable local limits. Section 27 applies.
 
 ---
 
@@ -711,7 +664,9 @@ The agreement restrains B from carrying on a lawful business and is generally vo
 
 ##### 3. Illustration
 
-A and B each risk ₹1,000 on opposite teams in a cricket match. Whoever predicts the winner receives ₹1,000 from the other. Neither has an interest in the match apart from the stake.
+A backs India and B backs Australia. Each agrees to pay the other ₹1,000 if the other’s team wins. Neither has any interest in the result beyond that sum.
+
+Both can win or lose on the same uncertain event. The promise is a wager, and the winner cannot sue for the ₹1,000 under Section 30.
 
 ```text
     Two people stake money on a result
@@ -739,14 +694,9 @@ A and B each risk ₹1,000 on opposite teams in a cricket match. Whoever predict
 
 ##### 3. Illustration
 
-A and B enter into an agreement regarding a cricket match between India and Australia.
+A and B agree that B will pay A ₹10,000 if India wins a cricket match, and A will pay B ₹10,000 if Australia wins. Neither has any other interest in the match. India wins, but B refuses to pay.
 
-- If India wins, B will pay A ₹10,000.
-- If Australia wins, A will pay B ₹10,000.
-
-India wins the match. However, B refuses to pay ₹10,000.
-
-A cannot recover the amount through a court because the agreement is void under Section 30.
+A has won the bet, not an enforceable debt. Under Section 30, A cannot sue for the winnings. The saving for contributions towards certain horse-race prizes does not apply to this bet.
 
 ---
 
@@ -765,14 +715,9 @@ A cannot recover the amount through a court because the agreement is void under 
 
 ##### 3. Illustration
 
-A contracts to pay B ₹1,00,000 if B's house is destroyed by fire.
+Under a valid fire policy, insurer A promises to pay B ₹1,00,000 if a covered fire destroys B’s house during the policy year. B pays the premium.
 
-Here, the destruction of the house by fire is an uncertain future event.
-
-- If the house is destroyed by fire, A becomes liable to pay.
-- If the specified event does not occur within the agreed period, A is not liable to pay.
-
-Therefore, it is a contingent contract.
+The premium purchases cover; it is not the event that triggers payment. If a covered fire destroys the house during the year, B can claim under the policy. If the year ends without that event, B cannot demand the ₹1,00,000. The fire is the uncertain collateral event under Section 31.
 
 ---
 
@@ -786,11 +731,9 @@ Therefore, it is a contingent contract.
 
 ##### 3. Illustration  /  Enforceability
 
-A promises to purchase B's car for ₹5 lakh if A receives a bank loan.
+A agrees to buy B’s car for ₹5 lakh only if a named bank grants A a specified loan. While the application is pending, B cannot insist on payment.
 
-If the bank sanctions the loan, the contractual obligation becomes enforceable.
-
-If obtaining the specified loan becomes impossible, the contingent obligation becomes void.
+If the bank grants the loan, the condition is satisfied. If obtaining that particular loan becomes impossible, the contract becomes void under Section 32. A delay in processing the application is not, by itself, impossibility.
 
 ---
 
@@ -804,17 +747,11 @@ If obtaining the specified loan becomes impossible, the contingent obligation be
 
 ##### 3. Illustration  /  Contingency and wager
 
-**Contingent Contract:**
+**Contingent contract:** A insures his motorcycle against theft. If it is stolen, A loses an asset he owns. The insurer compensates a covered loss under the policy.
 
-A insures his motorcycle against theft. The insurance company agrees to compensate him if the motorcycle is stolen, subject to the policy.
+**Wager:** A and B bet ₹10,000 on a cricket match. Neither stands to lose anything from the result except the stake.
 
-This is a contingent contract.
-
-**Wagering Agreement:**
-
-A and B bet ₹10,000 on the result of a cricket match.
-
-This is a wagering agreement.
+Both outcomes are uncertain. The difference is that A has an interest in keeping his motorcycle safe even without insurance. The bettors have no corresponding interest beyond the bet.
 
 ---
 
@@ -828,11 +765,9 @@ This is a wagering agreement.
 
 ##### 3. Illustration
 
-A agrees to provide his marriage hall to B for a wedding.
+A promises B the use of a particular marriage hall for a wedding. The agreement is unconditional. An accidental fire later destroys the only agreed hall, without fault by either party. No contract term allocates that risk.
 
-Before the wedding, the hall is completely destroyed by an accidental fire without the fault of either party.
-
-The performance of the contract becomes impossible, and the contract becomes void under Section 56.
+B did not bargain for a payment if a fire occurred. B bargained for the hall. Its destruction makes that performance impossible, so the contract becomes void under Section 56.
 
 ---
 
@@ -850,19 +785,11 @@ The performance of the contract becomes impossible, and the contract becomes voi
 
 ##### 3. Illustration
 
-A agrees to deliver 100 bags of cement to B on 10 January.
+A promises to deliver 100 bags of cement to B on 10 January. At the agreed time and place, A offers all 100 bags without conditions and gives B a reasonable opportunity to inspect them.
 
-**Situation 1 — Actual Performance**
+**Actual performance:** B accepts the bags. A has completed delivery.
 
-A delivers all 100 bags on the agreed date, and B accepts them.
-
-This is actual performance.
-
-**Situation 2 — Attempted Performance**
-
-A brings all 100 bags to the agreed place and offers delivery on the agreed date, but B refuses to accept them without justification.
-
-This is attempted performance or tender.
+**Attempted performance:** B refuses them without justification. A made a valid tender. Under Section 38, A is not responsible for the resulting non-performance and does not lose contractual rights merely because B refused.
 
 ---
 
@@ -876,13 +803,9 @@ This is attempted performance or tender.
 
 ##### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000.
+A agrees to sell a motorcycle to B for ₹1,00,000. B pays. When A delays delivery, B’s neighbour C demands that A hand over the motorcycle to C.
 
-B pays the agreed amount.
-
-B is entitled to demand delivery of the motorcycle from A.
-
-C, who is a stranger to the contract, cannot ordinarily demand delivery.
+B is the promisee and can require delivery. C is neither a party nor B’s authorised representative. Knowing that B has paid does not give C an independent right to demand performance.
 
 ---
 
@@ -896,7 +819,9 @@ C, who is a stranger to the contract, cannot ordinarily demand delivery.
 
 ##### 3. Illustration
 
-A hires B to paint two rooms but gives B access to only one. Under Section 67, B is excused from painting the locked room while access is denied. If B can paint the other room independently, the refusal does not excuse that work.
+A hires B to paint two rooms. A unlocks the first room but keeps the second locked despite B’s request for entry.
+
+B can paint the first room independently and must do so. Under Section 67, B is excused only from the non-performance caused by A’s refusal of access to the second room.
 
 ---
 
@@ -910,13 +835,9 @@ A hires B to paint two rooms but gives B access to only one. Under Section 67, B
 
 ##### 3. Illustration
 
-A agrees to deliver 50 bags of rice to B's warehouse on 10 January.
+A must deliver 50 bags of rice to B’s warehouse on 10 January without waiting for a request. The warehouse opens from 9 a.m. to 5 p.m. A arrives at 11 p.m. on 10 January and finds it closed.
 
-A brings the goods to the warehouse at midnight after the warehouse has closed.
-
-B refuses to accept delivery.
-
-A has not properly performed his obligation because delivery was not made during the usual business hours.
+A chose the right date and place but the wrong time. Under Section 47, delivery should have been offered during usual business hours. B is not at fault for failing to receive the rice that night.
 
 ---
 
@@ -930,13 +851,9 @@ A has not properly performed his obligation because delivery was not made during
 
 ##### 3. Illustration
 
-A agrees to supply a wedding cake to B on 10 January before 6 PM for B's wedding.
+B orders a wedding cake from A for the reception on 10 January. A knows it must arrive before 6 p.m. A brings it on 11 January, after the wedding is over.
 
-However, A delivers the cake on 11 January, after the wedding ceremony is over.
-
-In this case, the purpose of the contract is defeated because of delayed performance.
-
-Therefore, time is the essence of the contract, and B is entitled to avoid the contract.
+The cake may be perfectly made, but it can no longer serve the agreed purpose. Time was essential. Under Section 55, B may reject the late delivery and avoid the unperformed part. If B accepts it, B must give notice at acceptance to preserve a claim for delay compensation in these circumstances.
 
 ---
 
@@ -951,7 +868,9 @@ Therefore, time is the essence of the contract, and B is entitled to avoid the c
 
 ##### 3. Illustration
 
-A agrees to deliver a motorcycle to B against immediate payment. A need not hand it over if B is not ready and willing to pay. Equally, B need not pay if A is not ready and willing to deliver.
+A agrees to hand over a motorcycle to B against immediate payment. A brings the motorcycle and keys, but B says, “Give me the bike today. I will pay next week.”
+
+Section 51 allows A to withhold delivery because B is not ready to pay as agreed. Equally, if B brings the money but A cannot deliver, B need not pay first.
 
 ```text
     A is ready to deliver against cash
@@ -976,13 +895,11 @@ A agrees to deliver a motorcycle to B against immediate payment. A need not hand
 
 ##### 3. Illustration
 
-A, B and C jointly borrow ₹30,000 from D.
+A, B and C jointly borrow ₹30,000 from D. There is no contrary agreement, and the borrowers share the debt equally. D demands the full amount from A.
 
-They agree to repay the amount together.
+**D’s right:** Section 43 allows D to recover the entire ₹30,000 from A. D cannot recover the same debt again from B or C.
 
-When the amount becomes due, D may demand the entire ₹30,000 from A alone, unless the contract provides otherwise.
-
-If A pays the entire amount, he may ordinarily recover ₹10,000 each from B and C.
+**A’s right:** After paying D, A may ordinarily obtain ₹10,000 each from B and C. A’s own share is ₹10,000. The equal shares below are the final burden between borrowers, not a limit on D’s claim.
 
 ```text
            D — Creditor
@@ -1009,11 +926,9 @@ If A pays the entire amount, he may ordinarily recover ₹10,000 each from B and
 
 ##### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000.
+A promises to deliver his motorcycle to B in exchange for ₹1,00,000. A hands over the motorcycle and B pays the full price. Nothing else remains due under the sale.
 
-A delivers the motorcycle, and B pays the agreed amount.
-
-Both parties have performed their respective promises. Therefore, the contract is discharged by performance.
+Neither party had to cancel the agreement. The contract is discharged by performance because each has done exactly what was promised.
 
 ---
 
@@ -1027,9 +942,9 @@ Both parties have performed their respective promises. Therefore, the contract i
 
 ##### 3. Illustration  /  Short note
 
-A agrees to sell his car to B for ₹5 lakh. Before delivery, both parties mutually agree to cancel the transaction.
+A agrees to sell a car to B for ₹5 lakh. Before either pays or delivers, B asks to cancel the sale. A agrees.
 
-Neither party is now required to perform the original agreement. This is known as discharge by agreement.
+B’s request alone would not release either party. Once both agree to cancel, Section 62 applies: A need not deliver the car and B need not pay. This is mutual rescission.
 
 ---
 
@@ -1043,13 +958,9 @@ Neither party is now required to perform the original agreement. This is known a
 
 ##### 3. Illustration  /  Expanded version
 
-A agrees to sell his motorcycle to B for ₹1,50,000.
+A agrees to sell a motorcycle to B for ₹1,50,000. Before delivery, A and B agree to call off the sale and release each other from their promises.
 
-Before the delivery of the motorcycle, both A and B mutually decide to cancel the agreement.
-
-Neither party is now required to perform the original contract.
-
-This is known as **discharge by mutual agreement**.
+The price has not merely been reduced or postponed. The entire bargain has ended by mutual rescission under Section 62. Neither party commits a breach by not going ahead.
 
 ---
 
@@ -1066,13 +977,9 @@ This is known as **discharge by mutual agreement**.
 
 ##### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,50,000 on 10 January.
+A agrees to sell his motorcycle to B for ₹1,50,000, with delivery and payment on 10 January. On that day B arrives ready to pay. A refuses to hand over the motorcycle without a lawful excuse.
 
-B is ready and willing to pay the agreed amount. However, A refuses to deliver the motorcycle without any lawful reason.
-
-This amounts to a breach of contract.
-
-B is entitled to seek appropriate legal remedies against A.
+This is **actual breach** because A first refuses when delivery is due. B may claim compensation under Section 73 for loss caused by the refusal, such as a reasonable extra cost of obtaining a comparable motorcycle.
 
 ---
 
@@ -1086,7 +993,9 @@ B is entitled to seek appropriate legal remedies against A.
 
 ##### 3. Illustration
 
-A promises to deliver a motorcycle to B on 10 January. On 5 January A clearly refuses to deliver it. This is anticipatory breach. If A first defaults when delivery falls due on 10 January, it is actual breach.
+A promises delivery of a motorcycle on 10 January. On 5 January A tells B, “I will not deliver it.” B may accept that clear refusal as anticipatory breach and act without waiting until 10 January.
+
+If A makes no earlier refusal and first defaults on 10 January, the breach is actual. The due date stays the same; the date of refusal changes the classification.
 
 ```text
         Delivery due on 10 January
@@ -1111,13 +1020,9 @@ Anticipatory breach      Actual breach
 
 ##### 3. Illustration
 
-A agrees to supply 100 bags of cement to B on 10 January.
+A agrees to supply B with 100 bags of cement on 10 January at ₹500 per bag. On 5 January A clearly refuses to supply any of them. B accepts the refusal, ends the contract and reasonably buys the same cement at ₹520 per bag for delivery on time.
 
-On 5 January, A informs B that he will not supply the cement.
-
-B purchases the cement from another supplier at a higher price.
-
-B may claim compensation from A for the additional reasonable expenditure caused by the breach.
+B need not wait until 10 January to act. The additional cost is **100 × ₹20 = ₹2,000**. B may claim that proven difference under Section 73, not the entire price of the replacement cement.
 
 ---
 
@@ -1131,13 +1036,9 @@ B may claim compensation from A for the additional reasonable expenditure caused
 
 ##### 3. Illustration
 
-A famous artist enters into a contract with B to paint his portrait for ₹50,000.
+B engages a particular artist to paint B’s portrait for ₹50,000 because B wants that artist’s distinctive style. The artist dies before completing it.
 
-Before completing the painting, the artist dies.
-
-Since the contract involves the personal skill and talent of the artist, his legal representatives cannot be compelled to complete the painting.
-
-Therefore, the contractual obligation is discharged by operation of law.
+B cannot require the artist’s children to finish the portrait or appoint another painter. The promise required that artist’s personal skill and ends on death. An ordinary obligation to repay money, by contrast, may survive against the estate.
 
 ---
 
@@ -1151,13 +1052,9 @@ Therefore, the contractual obligation is discharged by operation of law.
 
 ##### 3. Illustration
 
-A agrees to provide his marriage hall to B for a wedding on 20 December for ₹1 lakh.
+B books A’s particular marriage hall for 20 December for ₹1 lakh. On 15 December, an accidental fire destroys it without fault by either party. No term covers this event or requires a substitute venue.
 
-On 15 December, the marriage hall is completely destroyed by an accidental fire without the fault of either party.
-
-Since the particular marriage hall no longer exists, performance of the contract becomes impossible.
-
-The contract becomes void under Section 56, and both parties are discharged from their future contractual obligations.
+The hall existed when they contracted. Performance became impossible **on 15 December**, not when the wedding date arrived. The contract became void then under Section 56. Neither party must perform the remaining promises, and any advance received must be restored under Section 65.
 
 ---
 
@@ -1171,7 +1068,9 @@ The contract becomes void under Section 56, and both parties are discharged from
 
 ##### 3. Illustration
 
-A hires B’s particular hall for a wedding on a fixed evening and pays an advance. Only this hall will do. The contract has no clause allocating fire risk. Before the wedding, an accidental fire destroys the hall without either party’s fault. The agreed use is now impossible. Contrast minor damage repaired before the ceremony: the agreed use remains possible.
+A pays B an advance to reserve a particular wedding hall for one evening. The contract does not allocate the fire risk. An accidental fire destroys the hall before the wedding, without fault by either party.
+
+The agreed venue cannot be supplied. Section 56 discharges future performance, and B must restore the advance under Section 65. If only the entrance had been damaged and repaired before the ceremony, the agreed use would still be possible.
 
 ```text
     Accidental fire before the wedding
@@ -1196,11 +1095,9 @@ No frustration here    Section 56 applies
 
 ##### 3. Illustration
 
-A agrees to provide his marriage hall to B for a wedding.
+A agrees to let B use a particular hall for a wedding. The contract says nothing about fire. Before the wedding, an accidental fire destroys the hall without either party’s fault. The promised use becomes impossible under Section 56.
 
-Before the wedding, the hall is completely destroyed by an accidental fire without the fault of either party.
-
-The performance of the contract becomes impossible, and the contract becomes void under Section 56.
+If the agreement instead expressly provided for cancellation and a refund if the hall burnt down, the parties would already have agreed what should happen. The court would first apply that clause under Section 32.
 
 ---
 
@@ -1214,7 +1111,7 @@ The performance of the contract becomes impossible, and the contract becomes voi
 
 ##### 3. Illustration
 
-Suppose A borrows money from B on three different occasions.
+A owes B three separate loans. All three are due, and the oldest loan fell due first.
 
 ```text
 January  — ₹10,000
@@ -1222,11 +1119,13 @@ February — ₹20,000
 March    — ₹30,000
 ```
 
-A subsequently pays ₹10,000 to B.
+A pays B ₹10,000. Which debt is reduced?
 
-The question arises whether the payment should be adjusted against the January, February or March debt.
+- **A specifies February:** If B accepts the payment, B must apply it to February. That loan falls to ₹10,000 (Section 59).
+- **A gives no indication:** B may choose a lawful debt actually due. If B chooses March, that loan falls to ₹20,000 (Section 60).
+- **Neither chooses:** The payment clears January’s ₹10,000 debt first (Section 61).
 
-The process of determining which debt should be discharged is known as appropriation of payments.
+These are three possible results of the same payment, not three payments.
 
 ---
 
@@ -1244,13 +1143,9 @@ The process of determining which debt should be discharged is known as appropria
 
 ##### 3. Illustration
 
-A agrees to supply 100 bags of cement to B on 10 January.
+A agrees to deliver 100 bags of cement to B on 10 January for ₹50,000. On 5 January A refuses to supply them. B accepts the refusal and obtains the same quantity and quality for ₹52,000, the reasonable market price. B has not paid A.
 
-On 5 January, A informs B that he will not supply the cement.
-
-B purchases the cement from another supplier at a higher price.
-
-B may claim compensation from A for the additional reasonable expenditure caused by the breach.
+The remedy is compensation for the extra **₹2,000**, not reimbursement of ₹52,000. B would have spent ₹50,000 even if A had performed. The replacement invoice helps prove the difference under Section 73.
 
 ---
 
@@ -1265,14 +1160,10 @@ B may claim compensation from A for the additional reasonable expenditure caused
 
 ##### 3. Illustration  /  Full version
 
-A agrees to supply goods to B for ₹50,000 but fails to deliver them.
+A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably buys equivalent goods for ₹60,000. B also claims ₹5 lakh in profits from an exceptional resale arrangement that A knew nothing about when they contracted.
 
-B purchases similar goods from another seller for ₹60,000.
-
-B also claims that he lost an unusual business opportunity worth ₹5 lakh because of the delay. A had no knowledge of that opportunity when the contract was made.
-
-- Additional purchase cost of ₹10,000 — Ordinarily recoverable.
-- Loss of the undisclosed business opportunity — Ordinarily too remote to recover.
+- **₹10,000 extra cost:** A replacement purchase is an ordinary consequence of non-delivery. B may recover the reasonable difference on proof.
+- **₹5 lakh special profit:** This does not ordinarily follow from such a breach. Without knowledge of the special circumstances at formation, it is too remote under Section 73.
 
 ---
 
@@ -1287,9 +1178,9 @@ B also claims that he lost an unusual business opportunity worth ₹5 lakh becau
 
 ##### 3. Illustration  /  Short version
 
-A agrees to supply goods to B for ₹50,000 but fails to deliver. B purchases identical goods for ₹60,000.
+A fails to deliver goods sold for ₹50,000. B reasonably spends ₹60,000 obtaining identical goods. The extra ₹10,000 is an ordinary loss that B can claim on proof.
 
-B may ordinarily recover the additional ₹10,000, but not an extraordinary business loss arising from special circumstances unknown to A.
+B also loses an exceptional resale profit. A did not know of that deal when the contract was made. Section 73 ordinarily excludes this second loss as too remote.
 
 ---
 
@@ -1307,13 +1198,9 @@ B may ordinarily recover the additional ₹10,000, but not an extraordinary busi
 
 ##### 3. Illustration
 
-A agrees to sell a particular plot of land in Nagpur to B for ₹20 lakh.
+A enters into a valid agreement to sell a specified plot in Nagpur to B for ₹20 lakh. B pays an advance, arranges the balance and attends registration as agreed. A refuses to sign because another buyer has offered more.
 
-B pays an advance and is ready and willing to pay the remaining amount.
-
-However, A refuses to execute the sale deed because property prices have increased.
-
-B may approach the court seeking an order directing A to complete the sale.
+B wants the agreed plot, not merely the advance back. B can seek an order directing A to execute the sale deed. B must prove continuing readiness and willingness to perform the essential obligations, and the court must check the statutory bars to specific performance.
 
 ---
 
@@ -1330,11 +1217,9 @@ B may approach the court seeking an order directing A to complete the sale.
 
 ##### 3. Illustration
 
-A singer enters into a contract to perform exclusively for a particular theatre for six months.
+A singer promises Theatre A to perform there exclusively for six months. In the third month the singer accepts a booking at rival Theatre B. Theatre A has fulfilled its own binding obligations.
 
-During that period, the singer agrees to perform for another competing theatre.
-
-The original theatre owner may apply to the court for an injunction restraining the singer from performing for the competitor.
+Theatre A may ask the court to restrain the rival performance during the agreed period. Under Section 42 of the Specific Relief Act, the court may enforce the promise **not to sing elsewhere** without ordering the singer to perform at Theatre A.
 
 ---
 
@@ -1348,7 +1233,9 @@ The original theatre owner may apply to the court for an injunction restraining 
 
 ##### 3. Illustration
 
-A singer agrees to perform exclusively at one theatre for six months but plans to sing at a rival theatre during that period. The first theatre asks the court to restrain the competing performance, not to compel the singer to sing.
+A singer agrees to perform exclusively at Theatre A for six months, then announces a concert at Theatre B within that period. Theatre A has performed its part.
+
+Theatre A may seek an injunction stopping the rival concert. It is asking the court to enforce the promise not to sing elsewhere, not to force the singer onto its own stage.
 
 ```text
        Exclusive theatre engagement
@@ -1373,15 +1260,9 @@ A singer agrees to perform exclusively at one theatre for six months but plans t
 
 ##### 3. Illustration
 
-A books B's marriage hall for ₹1 lakh and pays ₹30,000 in advance.
+A books B’s particular marriage hall for ₹1 lakh and pays ₹30,000 in advance. Before the wedding, an accidental fire destroys the hall without either party’s fault. No contractual term covers that risk.
 
-Before the wedding, the marriage hall is completely destroyed by an accidental fire without the fault of either party.
-
-The contract becomes void under Section 56.
-
-B must return the advance amount of ₹30,000 to A under Section 65.
-
-This restoration of money is known as restitution.
+The contract becomes void under Section 56. A need not pay the remaining ₹70,000. Under Section 65, B must return the ₹30,000 already received. Returning that benefit is restitution, not damages for causing the fire.
 
 ---
 
@@ -1400,16 +1281,9 @@ This restoration of money is known as restitution.
 
 ##### 3. Simple Illustration
 
-Suppose you accidentally transfer ₹10,000 through UPI to an unknown person instead of your friend.
+A intends to transfer ₹10,000 to a friend by UPI but selects the wrong payee. The money is credited to a stranger who has never dealt with A. The stranger says, “I never promised to pay you anything.”
 
-- You have never met that person.
-- There is no agreement between you.
-- There is no contractual relationship.
-- The person has received your money by mistake.
-
-However, the law imposes an obligation upon that person to return your money.
-
-This is an example of a **quasi contract under Section 72**.
+That is true, but it does not settle the matter. Section 72 requires the recipient to return money paid by mistake. This is a quasi-contractual obligation: the law imposes the duty even though the parties never agreed to it.
 
 ---
 
@@ -1423,7 +1297,7 @@ This is an example of a **quasi contract under Section 72**.
 
 ##### 3. Illustration
 
-A means to transfer ₹10,000 to B but accidentally sends the money to C. Section 72 requires C to repay it. C never promised to do so.
+A owes ₹10,000 to B but mistakenly transfers it to C. C must return the money to A under Section 72 even though C never promised to do so. Unless B authorised payment to C, A still owes B. The original debt and C’s duty to return the money have different legal bases.
 
 ```text
          C receives money from A
@@ -1455,14 +1329,13 @@ A means to transfer ₹10,000 to B but accidentally sends the money to C. Sectio
 
 ##### 3. Illustration
 
-A purchases a mobile phone through Amazon for ₹25,000.
+A orders a phone for ₹25,000 on Amazon. Suppose the terms shown at checkout say that the seller accepts the order by sending a dispatch confirmation.
 
-- A selects the mobile phone.
-- A accepts the applicable terms and conditions.
-- A places the order and makes an online payment.
-- The seller accepts the order in accordance with the platform's terms.
+- A clicks **“Place order”** and pays ₹25,000. This is A’s offer to buy the phone.
+- The first email says **“We have received your order.”** It confirms receipt, not acceptance.
+- The seller then emails **“Your phone has been dispatched.”** Under the stated terms, this is the seller’s acceptance.
 
-A legally binding electronic contract is formed between the concerned parties, provided the essential requirements of a valid contract are satisfied.
+Assuming the other requirements of a valid contract are satisfied, the parties are now bound. Section 10A of the Information Technology Act recognises that the parties may form a contract electronically.
 
 Other examples include:
 
@@ -1484,13 +1357,9 @@ Other examples include:
 
 ##### 3. Illustration
 
-A purchases a laptop worth ₹50,000 through an online shopping website.
+A pays ₹50,000 for a laptop online. The seller confirms acceptance and promises delivery by 10 January. On that date the seller refuses, without lawful excuse, to deliver the laptop or return the money. This is an actual breach of the accepted order.
 
-The seller accepts the order and receives the full payment but subsequently refuses to deliver the laptop or refund the money.
-
-The seller has committed a breach of electronic contract.
-
-A is entitled to seek appropriate legal remedies against the seller.
+A ends the contract and buys the same model elsewhere at the reasonable market price of ₹53,000. A can seek a **refund of ₹50,000** and claim **₹3,000 in damages** under Section 73 of the Indian Contract Act if the extra cost is proved. The refund returns the price already paid. The damages cover only the difference.
 
 ---
 
@@ -1504,7 +1373,9 @@ A is entitled to seek appropriate legal remedies against the seller.
 
 ##### 3. Illustration
 
-A emails definite supply terms. B replies accepting them without conditions. If both intend to be bound immediately and all requirements are met, a later formal document may be unnecessary.
+A emails B: “I will supply 100 chairs at ₹1,000 each, delivered to your office on 10 January.” B replies, “I accept your offer on those terms.” Neither party makes a signature on paper a condition of the deal.
+
+B’s reply accepts the quantity, price and delivery date without change. If Section 10 of the Indian Contract Act is satisfied, the parties can be bound without signing a paper agreement. Section 10A of the IT Act recognises electronic formation. A reply saying only “Email received” would not show assent.
 
 ```text
           B replies to A’s email
@@ -1529,7 +1400,9 @@ A emails definite supply terms. B replies accepting them without conditions. If 
 
 ##### 3. Illustration
 
-A shopper clicks “I agree” to displayed terms and places an order. The terms state that the seller accepts at dispatch. The seller’s automated receipt alone does not complete that sale.
+A clicks “I agree” and orders a book. The displayed terms say the seller accepts only when it dispatches the book. An instant email says “Order received.”
+
+A has agreed to the ordering terms, but the seller has not yet accepted the purchase offer. When the seller dispatches the book as stated, it accepts the offer. The first message confirms receipt; dispatch shows acceptance under these terms.
 
 ```text
    Acceptance stated to be at dispatch
@@ -1562,7 +1435,7 @@ A shopper clicks “I agree” to displayed terms and places an order. The terms
 
 ##### Heading 4 · Illustration
 
-A offers to sell his motorcycle to B for ₹1 lakh. B accepts the offer. If all the requirements of Section 10 are satisfied, a valid contract is formed.
+A offers B a particular motorcycle for ₹1 lakh. B replies, “I accept,” without changing the price. A promises delivery in return for B’s promise to pay. If Section 10 is satisfied, the agreement is enforceable even before they exchange the keys and money.
 
 ---
 
@@ -1574,40 +1447,25 @@ A offers to sell his motorcycle to B for ₹1 lakh. B accepts the offer. If all 
 
 - November 2023 · scheme unconfirmed · Q9 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Valid contract**
 
-A agrees to sell his motorcycle to B for ₹1,00,000. B accepts the offer.
-
-Both parties are adults, of sound mind and have given their consent freely.
-
-Therefore, it is a valid contract.
+A offers his motorcycle to B for ₹1,00,000. B accepts without conditions. Both are competent adults, act freely and agree to a lawful sale. The agreement binds both parties: A must deliver and B must pay as agreed.
 
 **Contract that becomes void**
 
-A agrees to rent his marriage hall to B for a wedding on 25 December.
-
-Before the wedding, the marriage hall is completely destroyed by an accidental fire, without the fault of either party.
-
-The contract becomes void because performance has become impossible.
+A agrees to let B use a particular marriage hall on 25 December. Before the wedding, an accidental fire destroys it without either party’s fault. No contractual term covers that risk. The agreement was enforceable when made but becomes void when the hall is destroyed.
 
 **Void agreement**
 
-**Example:** An agreement to commit theft.
+**Example:** A promises B money to steal a motorcycle. Neither can enforce the bargain, because its object was unlawful from the outset.
 
 **Voidable contract**
 
-A threatens to kill B unless B agrees to sell his house worth ₹50 lakh for ₹10 lakh.
+A threatens to kill B unless B sells a house worth ₹50 lakh for ₹10 lakh. B signs because of the threat.
 
-B agrees because of fear.
-
-The contract is voidable at the option of B because his consent was obtained through coercion.
-
-B has two options:
-
-- Accept and continue the contract.
-- Cancel the contract.
+The threat, not the low price alone, makes the sale voidable. B may affirm the agreement or rescind it. A cannot use A’s own threat to cancel the sale.
 
 ---
 
@@ -1625,35 +1483,19 @@ B has two options:
 - Winter 2025 NCBS · 6366 · supplementary · Q1(a) · 5 marks inferred
 - May 2024 · scheme unconfirmed · Q1(c) · 5 marks inferred
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **D-Mart · display and checkout**
 
-Suppose you visit D-Mart and see a packet of biscuits displayed on a shelf with a price tag of ₹50.
+At D-Mart, B picks up a packet of biscuits marked ₹50, then changes her mind. Can the shop insist that she pay?
 
-You pick it up and put it in your shopping basket.
-
-**Has a contract been formed?**
-
-No. You can still change your mind and put the biscuits back.
-
-- D-Mart displaying the biscuits — **Invitation to Offer.**
-- You presenting the biscuits at the billing counter — **Offer.**
-- The cashier accepting your offer — **Acceptance.**
-
-Now a contract is formed, assuming the other legal requirements are satisfied.
+No. The shelf display invites an offer. B can put the packet back. If B presents it at checkout, B offers to buy it. The shop accepts when the cashier agrees to complete the sale. The price label alone did not bind either side.
 
 **Heading 4 · examples**
 
-The following are generally considered invitations to offer:
-
-- Display of goods in a shop with price tags.
-- Distribution of price lists and catalogues.
-- Advertisements for the sale of goods.
-- Invitation to submit tenders.
-- Advertisement of an auction.
-
-**Exception:** An advertisement containing a definite promise, such as a reward for finding a lost dog, may constitute a general offer rather than an invitation to offer.
+- A shop display or a seller’s catalogue generally invites buyers to make offers.
+- An auction notice ordinarily invites bids. A tender notice generally invites suppliers to submit offers.
+- An advertisement of goods for sale is usually an invitation. A definite promise to reward anyone who returns a lost dog may instead be an offer accepted by performing the stated act.
 
 ---
 
@@ -1665,21 +1507,17 @@ The following are generally considered invitations to offer:
 
 - November 2023 · scheme unconfirmed · Q2 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Cross-offers**
 
-A writes a letter to B offering to sell his house for ₹20 lakh. At the same time, B writes a letter to A offering to purchase the same house for ₹20 lakh.
+A posts a letter offering to sell a house to B for ₹20 lakh. Before receiving it, B independently posts a letter offering to buy the same house for ₹20 lakh.
 
-Both parties are unaware of each other's offers.
-
-Therefore, no contract is formed merely because the offers are identical.
+The terms match, but neither letter responds to the other. They are cross-offers. Without acceptance, there is no contract.
 
 **Counter-offer**
 
-A offers to sell his laptop to B for ₹50,000. B replies that he will purchase it for ₹40,000 only.
-
-This is a counter offer and not a valid acceptance.
+A offers B a laptop for ₹50,000. B says, “I will pay ₹40,000 only.” B has changed the price and made a counter-offer. A is now free to accept or reject ₹40,000. B has not bought the laptop.
 
 ---
 
@@ -1693,11 +1531,7 @@ This is a counter offer and not a valid acceptance.
 
 ##### Heading 4 · Illustration
 
-A offers to sell his motorcycle to B for ₹1,00,000.
-
-B agrees to purchase it for the same amount without imposing any additional condition.
-
-This constitutes a valid acceptance.
+A offers his motorcycle to B for ₹1,00,000. B replies, “I accept your offer at ₹1,00,000.” This is unqualified acceptance. If B had said, “Only if you replace both tyres,” B would have introduced a new condition instead.
 
 ---
 
@@ -1715,36 +1549,32 @@ This constitutes a valid acceptance.
 - May 2024 · scheme unconfirmed · Q2 · 10 marks
 - May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Consideration on each side**
 
-Suppose you agree to sell your motorcycle to me for ₹2,00,000.
+You promise to deliver your motorcycle to me, and I promise to pay you ₹2,00,000.
 
-- You promise to give me your motorcycle.
-- I promise to give you ₹2,00,000.
+- What do you receive for promising the motorcycle? My promise to pay.
+- What do I receive for promising ₹2,00,000? Your promise to deliver.
 
-Here:
-- Consideration for you = ₹2,00,000.
-- Consideration for me = Motorcycle.
-
-Both parties are receiving something in return.
+Each promise is the consideration for the other. We need not exchange the money and keys immediately.
 
 **At the promisor’s request**
 
-**Example:** A asks B to paint his house and promises ₹10,000. B paints the house. Painting the house is consideration.
+**Example:** A asks B to paint A’s house for ₹10,000. B completes the painting. Because B did the work at A’s request, it supplies consideration for A’s promise to pay.
 
 **Payment by another person**
 
-**Example:** A promises to sell a laptop to B, and B's father pays for it at A's request. The consideration is valid.
+**Example:** A sells a laptop to B. At A’s request, B’s father pays the price. The sale does not fail for lack of consideration: Section 2(d) allows the price to come from another person.
 
 **Abstinence**
 
-**Example:** A owes B ₹50,000. A promises to pay interest if B agrees not to file a recovery suit for three months. B's agreement to refrain from suing is consideration.
+**Example:** A owes B ₹50,000. B has a right to sue now but agrees to wait three months in return for A’s promise to pay interest. B’s agreed forbearance is consideration because B gives up the immediate exercise of a legal right.
 
 **Bare promise**
 
-**Example:** A promises to give B ₹10,000 without expecting anything in return. If A subsequently refuses, B generally cannot enforce this promise.
+**Example:** A promises to give B ₹10,000 next month. B promises nothing in exchange. The promise is a nudum pactum: unless an exception applies, B cannot compel payment of the promised gift.
 
 ---
 
@@ -1759,33 +1589,23 @@ Both parties are receiving something in return.
 - November 2023 · scheme unconfirmed · Q3 · 10 marks
 - May 2024 · scheme unconfirmed · Q2 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Natural love and affection**
 
-**Example:** A father, out of natural love and affection, makes a written and registered agreement to give his son ₹5 lakh.
-
-This agreement is valid even though the son provides nothing in return.
+**Example:** A father, out of natural love and affection, promises his son ₹5 lakh. He puts the promise in writing and registers it. Section 25(1) can make it enforceable without consideration. Kinship alone would not satisfy the exception.
 
 **Voluntary act**
 
-**Example 1:** A finds B's lost wallet and returns it. B subsequently promises to pay A ₹1,000 as a reward.
-
-This promise is enforceable even though B did not originally request A to find the wallet.
+**Example 1:** A finds B’s lost wallet and returns it without being asked. B later promises A ₹1,000 for returning it. The later promise can be enforced under Section 25(2) because A had voluntarily done something for B.
 
 **Legal duty**
 
-**Example 2:** A supports B's minor child when B was legally responsible for maintaining the child. B subsequently promises to reimburse A.
-
-The promise is enforceable.
+**Example 2:** B is legally required to maintain B’s minor child. A provides that support, and B later promises to reimburse A. The promise falls within Section 25(2) because A did what B was legally bound to do.
 
 **Time-barred debt**
 
-**Example:** A borrowed ₹1 lakh from B. The limitation period for recovering the debt has expired.
-
-A subsequently makes a written and signed promise to repay ₹60,000.
-
-B can legally recover ₹60,000 under this fresh promise, even without fresh consideration.
+**Example:** A borrowed ₹1 lakh from B. After the limitation period expired, A signed a written promise to repay ₹60,000. Under Section 25(3), B can sue on that fresh promise for ₹60,000. The writing does not revive the entire ₹1 lakh.
 
 ---
 
@@ -1800,33 +1620,23 @@ B can legally recover ₹60,000 under this fresh promise, even without fresh con
 - November 2023 · scheme unconfirmed · Q3 · 10 marks
 - May 2024 · scheme unconfirmed · Q2 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Completed gift**
 
-**Example:** A voluntarily gifts a gold watch to B, and B accepts it. A cannot demand its return merely because B provided nothing in exchange.
-
-**Important difference:** A completed gift is different from a mere promise to make a gift in the future.
+**Example:** A gives B a gold watch and B accepts it. The gift is complete. A cannot take it back simply because B gave nothing in return. A promise to give the watch next month would be a different question.
 
 **Agency**
 
-**Example:** A requests his friend B to sell his motorcycle on his behalf. B agrees to do so without charging any commission.
-
-A valid agency relationship can exist.
+**Example:** A authorises B to sell A’s motorcycle. B accepts the task without charging commission. The agency is valid: Section 185 does not require consideration to create it.
 
 **Gratuitous bailment**
 
-**Example:** A goes on vacation and requests his friend B to take care of his motorcycle for ten days. B agrees without charging any money.
-
-This is gratuitous bailment. B must take reasonable care of the motorcycle and return it as agreed.
-
-Section 158 also provides for reimbursement of necessary expenses incurred by the bailee in such circumstances.
+**Example:** A leaves a motorcycle with B for ten days while away. B agrees to look after it without payment. B must still take reasonable care and return the motorcycle. No fee does not mean no duty. This is gratuitous bailment.
 
 **Charitable subscription**
 
-**Example:** A promises to donate ₹1 lakh for constructing a school. Relying on this promise, the school committee enters into a binding agreement with a contractor.
-
-A may be legally bound to fulfil his promise because the committee has incurred liability on its faith.
+**Example:** A promises ₹1 lakh towards a school building and asks the committee to engage a contractor on that basis. The committee signs a binding construction contract. The liability incurred at A’s request may supply consideration. A bare promise to donate, without that step, would ordinarily stand differently.
 
 ---
 
@@ -1845,23 +1655,23 @@ A may be legally bound to fulfil his promise because the committee has incurred 
 - Winter 2025 NCBS · 6366 · supplementary · Q1(e) · 5 marks inferred
 - November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Borrowing**
 
-**Example:** A, aged 17, borrows ₹50,000 from B. B cannot enforce the loan agreement against A.
+**Example:** A was 17 when A borrowed ₹50,000 from B. The court looks at A’s age when the promise was made. B cannot enforce that loan agreement against A as a personal debt.
 
 **Ratification**
 
-**Example:** A borrows ₹50,000 at age 17. After turning 18, A simply promises to repay the same loan. The original agreement does not become valid by this promise alone. A fresh contract with valid consideration would be required.
+**Example:** At 17, A borrows ₹50,000. On turning 18, A merely says, “I confirm the old loan.” Confirmation cannot turn an agreement void from its beginning into a binding contract.
 
 **False statement of age**
 
-**Example:** A, aged 16, falsely claims to be 20 and obtains a loan. A can still plead minority to resist enforcement of the loan agreement.
+**Example:** A, aged 16, falsely tells B, “I am 20,” and obtains a loan. A’s statement does not create capacity. B cannot use estoppel to enforce the loan, although restoration of a benefit is a separate question.
 
 **Benefit**
 
-**Example:** A minor can receive property through a valid gift.
+**Example:** An adult validly gives a minor a piece of property without imposing any personal obligation. The minor can receive the benefit. Receiving property is different from borrowing money on a promise to repay.
 
 ---
 
@@ -1877,41 +1687,27 @@ A may be legally bound to fulfil his promise because the committee has incurred 
 
 - Winter 2024 NEP · 11538 · Q9 (by sequence) · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Consent**
 
-**Example:** A agrees to sell his RR310 motorcycle to B for ₹1 lakh. B agrees to purchase the same motorcycle for the same price.
-
-Both parties understand the same transaction. Therefore, consent exists.
+**Example:** A offers to sell his RR310 to B for ₹1 lakh. B accepts, referring to the very same motorcycle and price. They agree on the same thing in the same sense, so consent exists under Section 13.
 
 **Coercion**
 
-**Example:** A threatens to kill B unless B transfers his land to A.
+**Example:** A threatens to kill B unless B transfers land to A. B understands the deed but signs only because of the threat. Consent exists, but it is not free.
 
 **Undue influence**
 
-**Example:** A spiritual guru uses his influence over a dependent follower to obtain her entire property for himself.
+**Example:** A spiritual adviser controls a dependent follower’s financial decisions. He exploits that trust to obtain all her property for himself. The abuse of his influence for personal gain, not his position alone, is the decisive fact.
 
 **Fraud**
 
-**Example:** A knows that his car has suffered a major accident. He deliberately hides this fact and tells B that the car has never been involved in an accident.
-
-B purchases the car believing A's statement.
-
-This is fraud.
-
-**Effect:** Generally voidable under Section 19.
+**Example:** A knows a car has been in a serious accident. A hides the repair records and tells B it has never been damaged. B buys it in reliance on that statement. The deliberate lie induced B’s consent and makes the sale voidable at B’s option under Section 19.
 
 **Misrepresentation**
 
-**Example:** A purchases a second-hand motorcycle. The previous owner tells him that it has never been involved in an accident.
-
-Without verifying this information, A later sells the motorcycle to B and honestly repeats the statement. It turns out to be false.
-
-This may amount to misrepresentation.
-
-**Effect:** Generally voidable under Section 19, subject to its exceptions.
+**Example:** A buys a used motorcycle and, relying only on the previous owner’s word, tells B as a fact that it has never been in an accident. A honestly believes this, but has no adequate basis for the claim. B relies on it and buys the motorcycle. The statement proves false. This can amount to misrepresentation, subject to the rules in Section 19.
 
 ---
 
@@ -1925,9 +1721,7 @@ This may amount to misrepresentation.
 
 ##### Mistake
 
-**Example:** A agrees to sell a horse to B. Unknown to both parties, the horse had already died before the agreement.
-
-**Effect:** Agreement is void.
+**Example:** A agrees to sell B a particular horse. Unknown to either, the horse died before the sale was agreed. The mistake concerns whether the horse exists, not how much it is worth. The agreement is void under Section 20.
 
 ---
 
@@ -1941,14 +1735,11 @@ This may amount to misrepresentation.
 
 ##### Heading 5 · Example
 
-A agrees to sell his house to B for ₹10 lakh because B threatens to harm A's family.
+B threatens to harm A’s family unless A sells a house for ₹10 lakh. A signs out of fear.
 
-- Both parties understand the property and price.
-- Therefore, consent exists.
-- However, consent is obtained through coercion.
-- Therefore, free consent does not exist.
+**Consent exists:** A and B mean the same house and the same price.
 
-The contract is voidable at A's option.
+**Free consent is absent:** The threat caused A to agree. A, as the affected party, may avoid the sale.
 
 ---
 
@@ -1960,37 +1751,19 @@ The contract is voidable at A's option.
 
 - November 2023 · scheme unconfirmed · Q4 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Different motorcycles**
 
-Imagine you own two motorcycles:
-- TVS Apache RR310
-- Royal Enfield Classic 350
+You own a Royal Enfield Classic 350 and a TVS Apache RR310. You tell a friend, “I will sell you my bike for ₹1 lakh.” Your friend agrees.
 
-You tell your friend, "I will sell you my bike for ₹1 lakh."
-
-Your friend agrees.
-
-However:
-- You intend to sell your Royal Enfield.
-- Your friend intends to purchase your RR310.
-- Neither specifies which motorcycle, and the circumstances do not clarify it.
-
-Although both of you have agreed to the price, you have not agreed upon the same motorcycle.
-
-**Therefore, there is no consent and no valid contract.**
+You mean the Royal Enfield; your friend means the RR310. Neither the words nor the circumstances identify which bike is meant. Even though the price matches, there is no agreement on the subject matter and therefore no consent.
 
 **Same motorcycle, no free choice**
 
-You agree to sell your RR310 for ₹1 lakh because someone threatens to kill you.
+Both parties identify the RR310 and agree on ₹1 lakh. This time, however, the buyer threatens to kill you unless you sell.
 
-- Both understand which motorcycle is being sold.
-- Both understand the price.
-- Therefore, consent exists.
-- However, your consent is obtained through coercion.
-
-**Result: Consent exists, but free consent does not. The contract is voidable at your option.**
+You agree on the same motorcycle, so consent exists. The threat caused your consent, so it is not free. The agreement is voidable at your option.
 
 ---
 
@@ -2006,42 +1779,27 @@ You agree to sell your RR310 for ₹1 lakh because someone threatens to kill you
 
 - May 2024 · scheme unconfirmed · Q7 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Completed exchange**
 
-You agree to sell your RR310 motorcycle to Rahul for ₹1,50,000.
-
-- You deliver the motorcycle to Rahul.
-- Rahul pays you ₹1,50,000.
-
-Both parties have fulfilled their obligations.
-
-This is called **performance of contract**.
+You agree to sell your RR310 to Rahul for ₹1,50,000. You hand over the motorcycle and Rahul pays the full price. Each has done what was promised. This is actual performance, not merely an offer to perform.
 
 **Actual performance**
 
-**Example:** A agrees to deliver 100 bags of rice to B for ₹50,000. A delivers the rice and B pays the agreed amount.
-
-Both parties have completed their obligations.
+**Example:** A promises to deliver 100 bags of rice to B for ₹50,000. B receives all 100 bags and pays the full amount. Neither party has any part of that exchange left to perform.
 
 **Tender**
 
-**Example:** A agrees to deliver 100 bags of rice to B on 10 January. A brings the rice to the agreed place and time, but B refuses to accept it.
-
-If the offer is valid, A is not responsible for the resulting non-performance and does not lose his rights under the contract.
+**Example:** A brings all 100 bags of rice to the agreed place on 10 January, at the proper time, and offers B a reasonable opportunity to inspect them. B refuses without justification. A made a valid tender and is not responsible for the non-delivery caused by B’s refusal.
 
 **Personal service**
 
-A famous singer agrees to perform at a wedding for ₹5 lakh.
-
-The singer cannot send another singer in his place without the consent of the organiser.
+A wedding organiser engages a particular singer for ₹5 lakh. The singer sends a substitute without consent. Even if the substitute is equally talented, the organiser need not accept: the promise required the chosen singer’s personal performance.
 
 **Delivery by an agent**
 
-A agrees to deliver 100 bags of cement to B.
-
-A can send his employee or delivery agent to deliver the cement.
+A agrees to deliver 100 bags of cement to B. A’s employee delivers all 100 conforming bags at the agreed time and place. B cannot reject them merely because A did not drive the truck personally.
 
 ---
 
@@ -2053,33 +1811,19 @@ A can send his employee or delivery agent to deliver the cement.
 
 - May 2024 · scheme unconfirmed · Q7 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Representatives**
 
-A borrows ₹1 lakh from B and dies before repayment.
-
-A's legal representatives may be required to repay the debt from the estate inherited from A.
-
-However, they are not ordinarily personally liable beyond the inherited estate.
+A borrows ₹1 lakh from B and dies before repayment. The debt does not disappear simply because A has died. B may ordinarily pursue the claim against A’s estate through the legal representatives, not their unrelated personal savings.
 
 **Third-party performance**
 
-A owes B ₹50,000.
-
-C, who is A's friend, pays ₹50,000 to B on behalf of A.
-
-B accepts the payment in satisfaction of A's debt.
-
-B cannot subsequently demand the same ₹50,000 from A.
+A owes B ₹50,000. C pays B ₹50,000 on A’s behalf, and B accepts it in full satisfaction. Under Section 41, B cannot demand the same payment again from A. C’s mere offer, without B’s acceptance, would not settle the debt.
 
 **Joint debt**
 
-A, B and C jointly borrow ₹3 lakh from D.
-
-D can recover the entire ₹3 lakh from A alone.
-
-After paying the amount, A can ordinarily recover the respective contributions from B and C.
+A, B and C jointly borrow ₹3 lakh from D. Unless they expressly agreed otherwise, D may recover the entire ₹3 lakh from A. If they share equally and A pays it all, A may ordinarily recover ₹1 lakh each from B and C.
 
 ---
 
@@ -2092,37 +1836,23 @@ After paying the amount, A can ordinarily recover the respective contributions f
 - Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred
 - Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Reciprocal exchange**
 
-You agree to sell your RR310 motorcycle to Rahul for ₹1,50,000.
-
-- You promise to deliver the motorcycle.
-- Rahul promises to pay ₹1,50,000.
-
-Your promise is consideration for Rahul's promise, and Rahul's promise is consideration for yours.
-
-These are called **reciprocal promises**.
+You promise Rahul your RR310 in exchange for ₹1,50,000. Rahul promises to pay that sum in exchange for the bike. Each promise is made in return for the other. These are reciprocal promises under Section 2(f).
 
 **Independent promises**
 
-**Example:** A agrees to deliver furniture to B on 10 January. B agrees to pay A on 15 January, irrespective of whether delivery has occurred, as expressly agreed.
+**Example:** A promises to deliver furniture on 10 January. B expressly agrees that payment is due on 15 January whether or not delivery has taken place. These duties are independent under the stated terms. B may still have a claim if A breaches the delivery promise.
 
 **Dependent promises**
 
-**Example:** A agrees to construct a house for B. B agrees to pay ₹20 lakh after completion of construction.
-
-A must first construct the house before demanding payment.
+**Example:** A agrees to build B’s house. The ₹20 lakh price is payable only on completion. A cannot demand that final payment merely because construction has started. B’s duty depends on completion.
 
 **Concurrent promises**
 
-**Example:** You order a mobile phone from Amazon using cash on delivery.
-
-- The delivery person delivers the mobile.
-- You make the payment simultaneously.
-
-Neither party is required to perform unless the other is ready and willing to perform.
+**Example:** B orders a phone on Amazon for cash on delivery. At the door, the courier is ready to hand over the parcel and B is ready to pay. The two acts are to take place together. Neither side must extend credit to the other.
 
 ---
 
@@ -2135,37 +1865,23 @@ Neither party is required to perform unless the other is ready and willing to pe
 - Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred
 - Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Section 51**
 
-**Example:** A agrees to sell a laptop to B for ₹50,000 against immediate payment.
-
-A need not deliver the laptop unless B is ready to pay.
-
-Similarly, B need not pay unless A is ready to deliver.
+**Example:** A brings a laptop to B against immediate payment of ₹50,000. B offers to pay tomorrow. A need not hand over the laptop today. Equally, B need not pay today if A is not ready to deliver it.
 
 **Section 52**
 
-**Example:** A agrees to construct a house for B for a fixed price payable on completion.
-
-A must first complete construction before claiming payment.
+**Example:** A agrees to construct a house for B, with the price payable on completion. A must first complete the house before claiming the agreed final payment. Section 52 gives effect to that sequence.
 
 **Section 53**
 
-**Example:** A hires B to paint his house for ₹20,000.
-
-B arrives with workers and materials, but A refuses to allow them inside.
-
-B can cancel the contract and claim compensation for the loss suffered.
+**Example:** A hires B to paint a house for ₹20,000. B arrives with workers and materials, but A refuses entry. A has prevented performance. B may avoid the contract and claim compensation for resulting loss, such as wasted travel costs.
 
 **Section 54**
 
-**Example:** A agrees to manufacture furniture for B. B promises to supply the necessary wood.
-
-B fails to supply the wood.
-
-B cannot demand completion of the furniture and must compensate A for any resulting loss.
+**Example:** B must supply the wood before A can make B’s furniture. B supplies none, then demands the finished furniture. Under Section 54, B cannot insist on A’s dependent performance and must compensate A for loss caused by that default.
 
 ---
 
@@ -2182,26 +1898,22 @@ B cannot demand completion of the furniture and must compensate A for any result
 - Winter 2024 NEP · 11538 · Q4 · 10 marks
 - May 2024 · scheme unconfirmed · Q8 · 10 marks
 
-##### Examples from the original answer
+##### Examples from the answer
 
 **Damage and damages**
 
-**Example:** If a supplier's breach causes you a financial loss of ₹10,000, the loss itself is damage. The compensation awarded by the court is damages.
+**Example:** A supplier’s breach forces B to spend an extra ₹10,000. The loss B suffers is **damage**. The sum the court awards to compensate that loss is **damages**. An award still requires proof.
 
 **Ordinary loss**
 
-**Example:** A fails to deliver goods agreed to be sold for ₹50,000. B purchases equivalent goods for ₹60,000.
-
-The additional ₹10,000 may be recovered as ordinary damages.
+**Example:** A fails to supply goods priced at ₹50,000. B reasonably buys identical goods for ₹60,000. B would have paid ₹50,000 anyway. The extra ₹10,000 is the ordinary loss B may claim under Section 73.
 
 **Special loss**
 
-**Example:** A informs a machinery supplier that delayed delivery will prevent him from fulfilling a particular business order.
-
-If the supplier breaches the contract, the resulting foreseeable and proven loss may be recoverable as special damages.
+**Example:** Before contracting, A tells a machinery supplier that late delivery will cost A a specific order. The supplier agrees to deliver on time but fails. If A proves the lost profit was a likely consequence known to both parties, A may recover it as special damages.
 
 **Nominal damages**
 
-**Example:** A fails to supply goods to B, but B purchases identical goods at the same price without suffering any substantial financial loss.
+**Example:** A fails to deliver goods. B immediately obtains identical goods for the same price and suffers no substantial loss. A breach occurred, but B cannot claim an invented price difference. The court may recognise the breach through nominal damages.
 
 ---

@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 6 illustrations](../revision/Contract-I-Illustrations.md#a-6) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=11)
-
 [Rapid revision](#rapid-revision) · [Print page 6](../revision/Contract-I-Rapid-Revision.pdf#page=6)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -25,7 +23,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 For the paired NCBS Q8(a) use [Remedies for Breach of Contract](Contract-I-Chapter-10-Remedies.md) → 10.3 (remoteness).
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -38,15 +36,13 @@ For the paired NCBS Q8(a) use [Remedies for Breach of Contract](Contract-I-Chapt
 - **Winter 2024 NEP · 11538 · Q1(d) · 5 marks inferred** — Write a short note on: Legality of Object
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(d) · 5 marks inferred** — Write a short note on: Legality of object
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-2) · [PDF p. 11](../revision/Contract-I-Illustrations.pdf#page=11)
-
 #### Exam guide · 6.2
 
 **Purpose and payment are different questions.** A fee for filing a lawful job application is not the same as a fee for bribing the officer. Use Section 23 to classify the purpose, then state why a court cannot enforce the bargain. A transaction arranged to evade a statute can fail even if not expressly named in it.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:6.2:1 -->
+<!-- study-copy:6.2:1 -->
 
 ## Q. Write a short note on Legality of Object.
 
@@ -66,13 +62,9 @@ According to **Section 23 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A promises to pay B ₹50,000 for obtaining a government job through bribery.
+A agrees to pay B ₹50,000 to bribe an official and obtain a government job for A. B accepts but does nothing. A asks the court to compel B to carry out the arrangement.
 
-B accepts the proposal.
-
-The object of the agreement is unlawful because it involves corruption and is opposed to public policy.
-
-Therefore, the agreement is void.
+The agreed means of obtaining the job is bribery. The object is unlawful under Section 23, so the court will not enforce the agreement even though both parties consented.
 
 ### 4. Circumstances Under Which an Object Is Unlawful
 
@@ -125,7 +117,7 @@ The object of every valid agreement must be lawful. Section 23 prevents the enfo
 - **I** — Immoral
 - **P** — Public policy
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -154,15 +146,13 @@ The object of every valid agreement must be lawful. Section 23 prevents the enfo
 
 - **Winter 2024 NEP · 11538 · Q1(e) · 5 marks inferred** — Write a short note on: Agreement in restraint of marriage
 
-[First version](../revision/Contract-I-Illustrations.md#illustration-6-3) · [Second version](../revision/Contract-I-Illustrations.md#illustration-6-3-2) · [PDF p. 11](../revision/Contract-I-Illustrations.pdf#page=11)
-
 #### Exam guide · 6.3
 
 **Identify the restraint.** A offers B ₹1 lakh on condition that B, an adult, never marries. The restraint makes the agreement void under Section 26. Contrast a simple wedding gift, which does not restrict the choice to marry. The statutory reference to minors is not permission for child marriage.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:6.3:1 -->
+<!-- study-copy:6.3:1 -->
 
 ## Q. Write a short note on Agreement in Restraint of Marriage.
 
@@ -180,11 +170,9 @@ According to **Section 26 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A promises to pay B ₹5 lakh if B agrees never to marry.
+A promises B, an adult, ₹5 lakh in return for B’s promise never to marry. B accepts and remains unmarried. A later refuses to pay.
 
-B accepts the proposal.
-
-The agreement is void under Section 26 because it restricts B's freedom of marriage.
+B cannot enforce the promise. Section 26 makes the agreement void because it restrains B’s freedom to marry. Remaining unmarried does not cure that defect.
 
 ### 4. Characteristics
 
@@ -216,12 +204,12 @@ Section 26 protects the freedom of adults to marry and declares agreements restr
 
 **Remember:** Section 26 = Marriage = Void.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 23 December 2026</summary>
 
-<!-- original:6.3:2 -->
+<!-- study-copy:6.3:2 -->
 
 ## Q. Write a short note on Agreement in Restraint of Marriage. (5 Marks)
 
@@ -239,11 +227,7 @@ According to **Section 26:**
 
 ### 3. Illustration
 
-A promises to pay B ₹5 lakh if B agrees never to marry.
-
-B accepts the proposal.
-
-The agreement is void under Section 26 because it restricts B's freedom to marry.
+A tells B, an adult, “I will pay you ₹5 lakh if you promise never to marry.” B agrees. The payment is the price of giving up the freedom to marry, not a wedding gift. The agreement is void under Section 26.
 
 ### 4. Characteristics
 
@@ -273,7 +257,7 @@ Section 26 protects the freedom of an adult to marry and declares agreements res
 
 **Quick Revision:** Section 26 = Restraint of Marriage = Void.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -304,15 +288,13 @@ Section 26 protects the freedom of an adult to marry and declares agreements res
 
 - **November 2023 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Agreement in restraint of trade
 
-[First version](../revision/Contract-I-Illustrations.md#illustration-6-4) · [Second version](../revision/Contract-I-Illustrations.md#illustration-6-4-2) · [PDF p. 12](../revision/Contract-I-Illustrations.pdf#page=12)
-
 #### Exam guide · 6.4
 
 **Fix the time and scope.** A restriction on competing work during an agreed term of employment may protect performance. A blanket ban on working after leaving is different. Under Section 27 check a genuine sale of goodwill, limits on the similar business, locality and duration of the buyer’s business. Do not treat reasonableness alone as a general exemption.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:6.4:1 -->
+<!-- study-copy:6.4:1 -->
 
 ## Q. Write a short note on Agreement in Restraint of Trade and its exceptions.
 
@@ -330,13 +312,9 @@ According to **Section 27 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A and B are competing shopkeepers in Nagpur.
+A and B run competing shops in Nagpur. A offers B ₹2 lakh to close permanently and never open a similar shop anywhere. B agrees. A buys neither the shop nor its goodwill.
 
-A promises to pay B ₹2 lakh if B permanently closes his shop and never starts a similar business.
-
-B agrees.
-
-The agreement is generally void under Section 27 because it restrains B from carrying on a lawful business.
+The restriction prevents B from carrying on a lawful trade. Under Section 27 the restraint is void, and A cannot enforce it simply because B accepted the payment terms.
 
 ### 4. Exceptions and Permissible Restrictions
 
@@ -383,12 +361,12 @@ Section 27 protects the freedom to carry on lawful trade, business and professio
 - **P** — Partnership
 - **E** — Employment during the contractual period
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 23 December 2026</summary>
 
-<!-- original:6.4:2 -->
+<!-- study-copy:6.4:2 -->
 
 ## Q. Write a short note on Agreement in Restraint of Trade.
 
@@ -404,11 +382,9 @@ According to **Section 27:**
 
 ### 3. Illustration
 
-A and B are competing shopkeepers in Nagpur.
+Two Nagpur shopkeepers compete for the same customers. A offers B ₹2 lakh to stop trading and never run a similar business again. B accepts, but later opens another shop.
 
-A promises to pay B ₹2 lakh if B permanently closes his shop and never carries on the same business again.
-
-The agreement restrains B from carrying on a lawful business and is generally void under Section 27.
+A cannot rely on that restraint to stop B. This is a payment to remove competition, not a sale of goodwill subject to reasonable local limits. Section 27 applies.
 
 ### 4. Exceptions to the General Rule
 
@@ -451,7 +427,7 @@ Section 27 protects freedom of trade and profession while recognising specified 
 - **P** — Partnership
 - **E** — Employment during the contractual period
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -484,8 +460,6 @@ Section 27 protects freedom of trade and profession while recognising specified 
 - **November 2023 · scheme unconfirmed · Q1(e) · 5 marks inferred** — Write a short note on: Wagering Contract
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(b) · 10 marks shared with Q8(a)** — Write explanatory notes on: Wagering Agreements.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-5) · [PDF p. 12](../revision/Contract-I-Illustrations.pdf#page=12)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -498,7 +472,9 @@ In a wager each party stands to win or lose according to an uncertain outcome an
 
 #### 3. Illustration
 
-A and B each risk ₹1,000 on opposite teams in a cricket match. Whoever predicts the winner receives ₹1,000 from the other. Neither has an interest in the match apart from the stake.
+A backs India and B backs Australia. Each agrees to pay the other ₹1,000 if the other’s team wins. Neither has any interest in the result beyond that sum.
+
+Both can win or lose on the same uncertain event. The promise is a wager, and the winner cannot sue for the ₹1,000 under Section 30.
 
 ```text
     Two people stake money on a result
@@ -538,17 +514,15 @@ Mutual risk over the stake, without a genuine independent interest, is the centr
 - **November 2023 · scheme unconfirmed · Q1(e) · 5 marks inferred** — Write a short note on: Wagering Contract
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(b) · 10 marks shared with Q8(a)** — Write explanatory notes on: Wagering Agreements.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-6) · [PDF p. 13](../revision/Contract-I-Illustrations.pdf#page=13)
-
 > **Reading guide:** Use the detailed lesson for Q7 and its original five-mark guidance for the short notes. For the paired NCBS Q8(a), use 10.3. The two headings below distinguish the later and earlier preparations.
 
 #### Exam guide · 6.6
 
 **Separate the saving from non-wagers.** Section 30 saves specified contributions towards a horse-racing prize worth at least ₹500; it does not legalise betting. Genuine insurance and commercial trades intended for delivery lack a defining feature of a wager. Under the general rule distinguish the wager from collateral dealings; for a Maharashtra problem check [the local legislation](https://indiankanoon.org/doc/73242185/) before deciding a connected claim: it can also bar contracts knowingly made to assist a wager. For short notes see [6.5](#lesson-6-5).
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:6.6:1 -->
+<!-- study-copy:6.6:1 -->
 
 ## Q. Write a detailed note on Wagering Agreement. Explain its exceptions. (10 Marks)
 
@@ -570,14 +544,9 @@ In simple words, a wagering agreement is a betting agreement in which the partie
 
 ### 3. Illustration
 
-A and B enter into an agreement regarding a cricket match between India and Australia.
+A and B agree that B will pay A ₹10,000 if India wins a cricket match, and A will pay B ₹10,000 if Australia wins. Neither has any other interest in the match. India wins, but B refuses to pay.
 
-- If India wins, B will pay A ₹10,000.
-- If Australia wins, A will pay B ₹10,000.
-
-India wins the match. However, B refuses to pay ₹10,000.
-
-A cannot recover the amount through a court because the agreement is void under Section 30.
+A has won the bet, not an enforceable debt. Under Section 30, A cannot sue for the winnings. The saving for contributions towards certain horse-race prizes does not apply to this bet.
 
 ### 4. Essential Elements of Wagering Agreement
 
@@ -676,7 +645,7 @@ A wagering agreement is based upon mutual chances of gain and loss arising from 
 
 **For 5 marks:** Write the introduction, definition, illustration, four essentials, legal effect and case law briefly.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 21 December 2026</summary>
@@ -930,15 +899,13 @@ For a **5-mark short note**, write the definition, one example, essentials in br
 
 **Textbook revision** · No standalone question in the five papers · 10 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-6-1) · [PDF p. 11](../revision/Contract-I-Illustrations.pdf#page=11)
-
 #### Exam guide · 6.1
 
 **State why the agreement fails.** A vague promise to sell “some oil” may be void for uncertainty if its meaning cannot be made certain. A promise to steal a motorcycle fails for an unlawful object. Both are unenforceable; the first does not thereby become illegal. Name the particular statutory bar.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:6.1:1 -->
+<!-- study-copy:6.1:1 -->
 
 ## Q. What is a void agreement? Explain the various types of void agreements under the Indian Contract Act, 1872.
 
@@ -958,13 +925,9 @@ A void agreement does not create legally enforceable contractual obligations bet
 
 ### 3. Illustration
 
-A agrees to pay B ₹50,000 if B steals a motorcycle belonging to C.
+A promises B ₹50,000 to steal C’s motorcycle. B agrees and later demands the money.
 
-B agrees to perform the act.
-
-Although both parties have agreed, the object of the agreement is unlawful.
-
-Therefore, the agreement is void under Section 23.
+The parties agreed on the act and the payment, but theft is forbidden by law. Section 23 makes the agreement void. B cannot recover the promised ₹50,000 through a suit on the agreement.
 
 ### 4. Characteristics of Void Agreements
 
@@ -1079,7 +1042,7 @@ Void agreements are not enforceable by law. The Indian Contract Act declares cer
 56 — Impossible act
 ```
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 21 December 2026</summary>

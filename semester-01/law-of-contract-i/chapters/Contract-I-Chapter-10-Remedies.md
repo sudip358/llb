@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 10 illustrations](../revision/Contract-I-Illustrations.md#a-10) · [Other examples](../revision/Contract-I-Illustrations.md#b-10) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=20)
-
 [Rapid revision](#rapid-revision) · [Print page 10](../revision/Contract-I-Rapid-Revision.pdf#page=10)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -32,7 +30,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; [Void Agreements and Wagering](Contract-I-Chapter-06-Void-Agreements.md) → 6.6. For the first half of Winter 2025 NEP Q5, see [Discharge of Contract](Contract-I-Chapter-09-Discharge.md) → 9.3.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -44,17 +42,15 @@ Paired notes: [Capacity of Parties](Contract-I-Chapter-04-Capacity.md) → 4.2; 
 
 - **Winter 2025 NEP · 11556 · Q5 · 10 marks** — What is Anticipatory Breach of Contract? Explain remedies for breach of Contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-1) · [PDF p. 20](../revision/Contract-I-Illustrations.pdf#page=20)
-
 > **Reading guide:** This is the same Winter 2025 question as 9.4, not a separate marks allocation.
 
 #### Exam guide · 10.1
 
 **Ask what the claimant wants.** End future duties after a qualifying repudiation; recover proved loss; seek performance if legally available; or restrain a threatened breach. For substituted performance, check the agreement and Section 20 of the Specific Relief Act: give written notice of at least 30 days calling for performance, then refusal or failure, then actual substitute performance. Once obtained under Section 20, specific performance is barred, though compensation may remain available.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:10.1:1 -->
+<!-- study-copy:10.1:1 -->
 
 # Question 1 — Remedies for Breach of Contract
 **Winter 2025 — Q5 | 10 Marks (including anticipatory breach)**
@@ -78,13 +74,9 @@ Under Section 39, the aggrieved party may accept such repudiation and terminate 
 
 ## 3. Illustration
 
-A agrees to supply 100 bags of cement to B on 10 January.
+A agrees to deliver 100 bags of cement to B on 10 January for ₹50,000. On 5 January A refuses to supply them. B accepts the refusal and obtains the same quantity and quality for ₹52,000, the reasonable market price. B has not paid A.
 
-On 5 January, A informs B that he will not supply the cement.
-
-B purchases the cement from another supplier at a higher price.
-
-B may claim compensation from A for the additional reasonable expenditure caused by the breach.
+The remedy is compensation for the extra **₹2,000**, not reimbursement of ₹52,000. B would have spent ₹50,000 even if A had performed. The replacement invoice helps prove the difference under Section 73.
 
 ## 4. Remedies Available for Breach of Contract
 
@@ -154,7 +146,7 @@ The court held that the plaintiff could immediately sue for damages without wait
 
 The remedies for breach of contract protect the contractual rights of the aggrieved party. Depending upon the circumstances, the injured party may obtain compensation, terminate the contract or seek enforcement of contractual obligations.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -184,15 +176,13 @@ The remedies for breach of contract protect the contractual rights of the aggrie
 - **Winter 2024 NEP · 11538 · Q4 · 10 marks** — Define the term damage and distinguish it from damages. Discuss the various kinds of damages.
 - **May 2024 · scheme unconfirmed · Q8 · 10 marks** — What is meant by damages? Elaborate various kinds of damages.
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-10-2) · [PDF p. 37](../revision/Contract-I-Illustrations.pdf#page=37)
-
 #### Exam guide · 10.2
 
 **Damage is the loss; damages are the money awarded.** Start with that distinction for Winter 2024. Then classify loss: ordinary loss flows naturally; special loss turns on knowledge of the circumstances at formation. Prove the amount and reasonable mitigation. A contract naming ₹50,000 for breach does not guarantee ₹50,000: Section 74 permits reasonable compensation up to the stipulated ceiling.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:10.2:1 -->
+<!-- study-copy:10.2:1 -->
 
 # Question 2 — Damages and Its Types
 **Winter 2024 — 10 Marks**
@@ -228,7 +218,7 @@ Under **Section 73 of the Indian Contract Act, 1872**, the injured party is enti
 - It is a legal remedy.
 - It is awarded to compensate for the loss.
 
-**Example:** If a supplier's breach causes you a financial loss of ₹10,000, the loss itself is damage. The compensation awarded by the court is damages.
+**Example:** A supplier’s breach forces B to spend an extra ₹10,000. The loss B suffers is **damage**. The sum the court awards to compensate that loss is **damages**. An award still requires proof.
 
 ## 4. Types of Damages
 
@@ -236,23 +226,19 @@ Under **Section 73 of the Indian Contract Act, 1872**, the injured party is enti
 
 These are damages that arise naturally and directly from the breach of contract in the ordinary course of events.
 
-**Example:** A fails to deliver goods agreed to be sold for ₹50,000. B purchases equivalent goods for ₹60,000.
-
-The additional ₹10,000 may be recovered as ordinary damages.
+**Example:** A fails to supply goods priced at ₹50,000. B reasonably buys identical goods for ₹60,000. B would have paid ₹50,000 anyway. The extra ₹10,000 is the ordinary loss B may claim under Section 73.
 
 ### B. Special Damages
 
 Special damages arise due to special circumstances known to both parties at the time of making the contract.
 
-**Example:** A informs a machinery supplier that delayed delivery will prevent him from fulfilling a particular business order.
-
-If the supplier breaches the contract, the resulting foreseeable and proven loss may be recoverable as special damages.
+**Example:** Before contracting, A tells a machinery supplier that late delivery will cost A a specific order. The supplier agrees to deliver on time but fails. If A proves the lost profit was a likely consequence known to both parties, A may recover it as special damages.
 
 ### C. Nominal Damages
 
 Nominal damages are a small amount awarded when a legal right has been violated but no substantial financial loss has been established.
 
-**Example:** A fails to supply goods to B, but B purchases identical goods at the same price without suffering any substantial financial loss.
+**Example:** A fails to deliver goods. B immediately obtains identical goods for the same price and suffers no substantial loss. A breach occurred, but B cannot claim an invented price difference. The court may recognise the breach through nominal damages.
 
 ### D. Exemplary or Vindictive Damages
 
@@ -311,7 +297,7 @@ Only losses arising naturally from the breach or reasonably contemplated by both
 
 Damages are intended to compensate the aggrieved party for the loss caused by breach of contract. Sections 73–75 regulate compensation and prevent recovery of remote and indirect losses.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -341,17 +327,15 @@ Damages are intended to compensate the aggrieved party for the loss caused by br
 - **Winter 2025 NEP · 11556 · Q9(b) · 10 marks shared with Q9(a)** — Write explanatory notes on: Remoteness of damages.
 - **Winter 2025 NCBS · 6366 · supplementary · Q8(a) · 10 marks shared with Q8(b)** — Write explanatory notes on: Remoteness of damages
 
-[Full version](../revision/Contract-I-Illustrations.md#illustration-10-3) · [Short version](../revision/Contract-I-Illustrations.md#illustration-10-3-2) · [PDF p. 20](../revision/Contract-I-Illustrations.pdf#page=20) · [PDF p. 21](../revision/Contract-I-Illustrations.pdf#page=21)
-
 > **Reading guide:** Winter 2025 NEP Q9(a) also requires the minor’s agreement (4.2). NCBS Q8(b) also requires wagering agreements (6.6). The second passage below is the short version prepared with NCBS Q8.
 
 #### Exam guide · 10.3
 
 **Separate two claims.** An extra ₹10,000 reasonably spent replacing goods may be ordinary loss. A lost profit on an exceptional deal unknown to the seller is ordinarily too remote. Even when a type of loss qualifies, prove its amount. Compare the knowledge test in *Hadley* with the need to prove the relevant market price in *Murlidhar*.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:10.3:1 -->
+<!-- study-copy:10.3:1 -->
 
 ## Q. Write an explanatory note on Remoteness of Damages.
 
@@ -371,14 +355,10 @@ According to **Section 73 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A agrees to supply goods to B for ₹50,000 but fails to deliver them.
+A agrees to supply goods to B for ₹50,000 but fails to deliver. B reasonably buys equivalent goods for ₹60,000. B also claims ₹5 lakh in profits from an exceptional resale arrangement that A knew nothing about when they contracted.
 
-B purchases similar goods from another seller for ₹60,000.
-
-B also claims that he lost an unusual business opportunity worth ₹5 lakh because of the delay. A had no knowledge of that opportunity when the contract was made.
-
-- Additional purchase cost of ₹10,000 — Ordinarily recoverable.
-- Loss of the undisclosed business opportunity — Ordinarily too remote to recover.
+- **₹10,000 extra cost:** A replacement purchase is an ordinary consequence of non-delivery. B may recover the reasonable difference on proof.
+- **₹5 lakh special profit:** This does not ordinarily follow from such a breach. Without knowledge of the special circumstances at formation, it is too remote under Section 73.
 
 ### 4. Rules Regarding Remoteness of Damages
 
@@ -426,11 +406,11 @@ Remote Loss           → Not recoverable
 
 **Case Law:** Hadley v. Baxendale (1854).
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Short version prepared with NCBS Q8(b) · 23 December 2026**
 
-<!-- original:10.3:2 -->
+<!-- study-copy:10.3:2 -->
 
 ### Remoteness of Damages
 
@@ -446,9 +426,9 @@ Remote and indirect losses are not recoverable.
 
 **3. Illustration**
 
-A agrees to supply goods to B for ₹50,000 but fails to deliver. B purchases identical goods for ₹60,000.
+A fails to deliver goods sold for ₹50,000. B reasonably spends ₹60,000 obtaining identical goods. The extra ₹10,000 is an ordinary loss that B can claim on proof.
 
-B may ordinarily recover the additional ₹10,000, but not an extraordinary business loss arising from special circumstances unknown to A.
+B also loses an exceptional resale profit. A did not know of that deal when the contract was made. Section 73 ordinarily excludes this second loss as too remote.
 
 **4. Rules**
 
@@ -469,7 +449,7 @@ B may ordinarily recover the additional ₹10,000, but not an extraordinary busi
 
 The principle of remoteness ensures reasonable compensation without imposing unlimited liability.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -502,15 +482,13 @@ The principle of remoteness ensures reasonable compensation without imposing unl
 - **May 2024 · scheme unconfirmed · Q9(b) · 10 marks shared with Q9(a)** — Write notes on: Specific performance when granted and when not granted.
 - **November 2023 · scheme unconfirmed · Q6 · 10 marks** — When is specific performance granted in Contract? Explain giving examples.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-4) · [PDF p. 21](../revision/Contract-I-Illustrations.pdf#page=21)
-
 #### Exam guide · 10.4
 
 **Use the amended rule.** Section 10 of the Specific Relief Act directs enforcement subject to Sections 11(2), 14 and 16. Check a definite enforceable agreement, statutory exclusions and the claimant’s readiness and willingness. Compare a complying buyer of a particular plot with an attempt to compel a singer’s personal skill. Do not use inadequacy of damages as the universal post-amendment test.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:10.4:1 -->
+<!-- study-copy:10.4:1 -->
 
 # Question 3 — Specific Performance
 **Sony Publication: Page 82**
@@ -538,13 +516,9 @@ According to **Section 10 of the Specific Relief Act, 1963**, as amended in 2018
 
 ## 3. Illustration
 
-A agrees to sell a particular plot of land in Nagpur to B for ₹20 lakh.
+A enters into a valid agreement to sell a specified plot in Nagpur to B for ₹20 lakh. B pays an advance, arranges the balance and attends registration as agreed. A refuses to sign because another buyer has offered more.
 
-B pays an advance and is ready and willing to pay the remaining amount.
-
-However, A refuses to execute the sale deed because property prices have increased.
-
-B may approach the court seeking an order directing A to complete the sale.
+B wants the agreed plot, not merely the advance back. B can seek an order directing A to execute the sale deed. B must prove continuing readiness and willingness to perform the essential obligations, and the court must check the statutory bars to specific performance.
 
 ## 4. Conditions for Granting Specific Performance
 
@@ -617,7 +591,7 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 
 **Important exam correction:** Following the 2018 amendment, do not write that specific performance is available only when monetary compensation is inadequate. That reflects the older general rule.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -649,8 +623,6 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 - **May 2024 · scheme unconfirmed · Q9(a) · 10 marks shared with Q9(b)** — Write notes on: Injunction - when granted and when refuse.
 - **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-5) · [PDF p. 21](../revision/Contract-I-Illustrations.pdf#page=21)
-
 > **Reading guide:** Use [10.5a](#lesson-10-5a) for the November short note. May Q9 includes 10.4 and 10.5 under one total.
 
 #### Exam guide · 10.5
@@ -662,9 +634,9 @@ Specific performance ensures that contractual promises are actually fulfilled wh
 | How long? | Temporary: until a stated time or further order. | Perpetual: granted by decree after determination on the merits. |
 | What must the person do? | Prohibitory: stop a threatened violation. | Mandatory: take a positive step, such as removing an obstruction, if justified. |
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:10.5:1 -->
+<!-- study-copy:10.5:1 -->
 
 # Question 4 — Injunction and Its Types
 
@@ -688,11 +660,9 @@ It is primarily governed by **Sections 36–42 of the Specific Relief Act, 1963*
 
 ## 3. Illustration
 
-A singer enters into a contract to perform exclusively for a particular theatre for six months.
+A singer promises Theatre A to perform there exclusively for six months. In the third month the singer accepts a booking at rival Theatre B. Theatre A has fulfilled its own binding obligations.
 
-During that period, the singer agrees to perform for another competing theatre.
-
-The original theatre owner may apply to the court for an injunction restraining the singer from performing for the competitor.
+Theatre A may ask the court to restrain the rival performance during the agreed period. Under Section 42 of the Specific Relief Act, the court may enforce the promise **not to sing elsewhere** without ordering the singer to perform at Theatre A.
 
 ## 4. Types of Injunction
 
@@ -775,7 +745,7 @@ However, the court did not compel her to perform at the plaintiff's theatre.
 
 An injunction is an effective preventive remedy that protects legal rights and prevents the violation of contractual obligations. Depending upon the circumstances, it may be temporary, permanent, prohibitory or mandatory.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -804,8 +774,6 @@ An injunction is an effective preventive remedy that protects legal rights and p
 
 - **November 2023 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Injunction
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-5a) · [PDF p. 22](../revision/Contract-I-Illustrations.pdf#page=22)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -818,7 +786,9 @@ An injunction is a court order restraining a person from an act or directing a p
 
 #### 3. Illustration
 
-A singer agrees to perform exclusively at one theatre for six months but plans to sing at a rival theatre during that period. The first theatre asks the court to restrain the competing performance, not to compel the singer to sing.
+A singer agrees to perform exclusively at Theatre A for six months, then announces a concert at Theatre B within that period. Theatre A has performed its part.
+
+Theatre A may seek an injunction stopping the rival concert. It is asking the court to enforce the promise not to sing elsewhere, not to force the singer onto its own stage.
 
 ```text
        Exclusive theatre engagement
@@ -859,17 +829,15 @@ The remedy is discretionary. State precisely what the court is asked to prohibit
 
 - **Winter 2025 NEP · 11556 · Q1(d) · 5 marks inferred** — Write a short note on: Restitution
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-10-6) · [PDF p. 22](../revision/Contract-I-Illustrations.pdf#page=22)
-
 > **Reading guide:** The chapter starts on p. 77. A separate Sony page for restitution was not confirmed.
 
 #### Exam guide · 10.6
 
 **Who received what, and why return it?** A booking advance received before a faultless destruction of the only hall may be restored under Section 65. Contrast the rescinding party’s duty under Section 64 and a duplicate transfer under Section 72. A refund reverses a benefit; damages compensate a qualifying loss.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:10.6:1 -->
+<!-- study-copy:10.6:1 -->
 
 ## Q. Write a short note on Restitution. (5 Marks)
 
@@ -887,15 +855,9 @@ The principle is primarily recognised under **Sections 64 and 65 of the Indian C
 
 ### 3. Illustration
 
-A books B's marriage hall for ₹1 lakh and pays ₹30,000 in advance.
+A books B’s particular marriage hall for ₹1 lakh and pays ₹30,000 in advance. Before the wedding, an accidental fire destroys the hall without either party’s fault. No contractual term covers that risk.
 
-Before the wedding, the marriage hall is completely destroyed by an accidental fire without the fault of either party.
-
-The contract becomes void under Section 56.
-
-B must return the advance amount of ₹30,000 to A under Section 65.
-
-This restoration of money is known as restitution.
+The contract becomes void under Section 56. A need not pay the remaining ₹70,000. Under Section 65, B must return the ₹30,000 already received. Returning that benefit is restitution, not damages for causing the fire.
 
 ### 4. Legal Provisions Regarding Restitution
 
@@ -931,7 +893,7 @@ Restitution prevents unjust enrichment and ensures restoration of benefits recei
 - **Restitution:** Return the benefit.
 - **Damages:** Compensate the loss.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 

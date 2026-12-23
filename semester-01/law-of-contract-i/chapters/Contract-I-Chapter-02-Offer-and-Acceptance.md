@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 2 illustrations](../revision/Contract-I-Illustrations.md#a-2) · [Other examples](../revision/Contract-I-Illustrations.md#b-2) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=3)
-
 [Rapid revision](#rapid-revision) · [Print page 2](../revision/Contract-I-Rapid-Revision.pdf#page=2)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -21,7 +19,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -33,15 +31,13 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 - **November 2023 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Implied offer
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-2) · [PDF p. 3](../revision/Contract-I-Illustrations.pdf#page=3)
-
 #### Exam guide · 2.2
 
 **Separate the two acts.** An attendant opens a staffed parking bay in circumstances that clearly indicate paid parking. The driver knowingly parks. The first act may communicate the offer; the second may accept it. A car merely passing the entrance has not taken the service. Use Sections 2(a), 8 and 9; do not treat silence as consent.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:2.2:1 -->
+<!-- study-copy:2.2:1 -->
 
 ## Examination Answer — 5 Marks
 
@@ -61,11 +57,9 @@ An implied offer is an offer which is inferred from the acts, conduct or circums
 
 ### 3. Illustration
 
-A person enters a paid parking area where the parking charges are already known. He hands over his car keys to the parking attendant without saying anything.
+A drives into a paid car park, reads the displayed charges and hands the keys to the attendant. Without speaking, the attendant takes the keys and parks the car.
 
-The attendant accepts the keys and parks the car.
-
-Here, handing over the keys amounts to an implied offer to obtain parking services, and parking the car amounts to acceptance by conduct.
+By handing over the keys, A offers to use the service at the displayed rate. The attendant accepts by parking the car. Under Section 9, their conduct shows agreement even though neither says “I agree.”
 
 ### 4. Characteristics of Implied Offer
 
@@ -135,7 +129,7 @@ Implied Offer = Actions
 
 Remember that **mere silence is not ordinarily an implied offer or acceptance.** There must be conduct or circumstances communicating the intention.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -166,31 +160,19 @@ Remember that **mere silence is not ordinarily an implied offer or acceptance.**
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(a) · 5 marks inferred** — Write a short note on: Invitation to offer
 - **May 2024 · scheme unconfirmed · Q1(c) · 5 marks inferred** — Write a short note on: Invitation to offer
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-2-3) · [PDF p. 26](../revision/Contract-I-Illustrations.pdf#page=26)
-
 #### Exam guide · 2.3
 
 **Follow the biscuits through the shop.** The display invites offers → the customer offers to buy at the counter → the shop accepts or refuses. A customer replacing the packet on the shelf before checkout ordinarily breaches nothing. In *Boots*, who could still refuse the sale was the important question.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:2.3:1 -->
+<!-- study-copy:2.3:1 -->
 
 ## First Understand in Simple Words
 
-Suppose you visit D-Mart and see a packet of biscuits displayed on a shelf with a price tag of ₹50.
+At D-Mart, B picks up a packet of biscuits marked ₹50, then changes her mind. Can the shop insist that she pay?
 
-You pick it up and put it in your shopping basket.
-
-**Has a contract been formed?**
-
-No. You can still change your mind and put the biscuits back.
-
-- D-Mart displaying the biscuits — **Invitation to Offer.**
-- You presenting the biscuits at the billing counter — **Offer.**
-- The cashier accepting your offer — **Acceptance.**
-
-Now a contract is formed, assuming the other legal requirements are satisfied.
+No. The shelf display invites an offer. B can put the packet back. If B presents it at checkout, B offers to buy it. The shop accepts when the cashier agrees to complete the sale. The price label alone did not bind either side.
 
 ```text
     Goods displayed on shelf
@@ -240,15 +222,9 @@ Section 2(a) of the Indian Contract Act, 1872 defines a proposal. However, an in
 
 ### 4. Examples of Invitation to Offer
 
-The following are generally considered invitations to offer:
-
-- Display of goods in a shop with price tags.
-- Distribution of price lists and catalogues.
-- Advertisements for the sale of goods.
-- Invitation to submit tenders.
-- Advertisement of an auction.
-
-**Exception:** An advertisement containing a definite promise, such as a reward for finding a lost dog, may constitute a general offer rather than an invitation to offer.
+- A shop display or a seller’s catalogue generally invites buyers to make offers.
+- An auction notice ordinarily invites bids. A tender notice generally invites suppliers to submit offers.
+- An advertisement of goods for sale is usually an invitation. A definite promise to reward anyone who returns a lost dog may instead be an offer accepted by performing the stated act.
 
 ### 5. Landmark Case Law
 
@@ -327,7 +303,7 @@ INVITATION TO OFFER
 
 For 5 marks, write the introduction, definition, characteristics, one illustration, Boots case and conclusion. No need to write the entire comparison unless asked.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -356,8 +332,6 @@ For 5 marks, write the introduction, definition, characteristics, one illustrati
 
 - **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-5a) · [PDF p. 4](../revision/Contract-I-Illustrations.pdf#page=4)
-
 **Additional exam answer · separate from the dated original**
 
 #### 1. Introduction
@@ -370,7 +344,9 @@ Under Section 2(a) of the Indian Contract Act, 1872, a proposal expresses willin
 
 #### 3. Illustration · facts in the question
 
-X offers the car for ₹15 lakh. Y says he will pay **only ₹10 lakh**. X refuses. Y then offers to pay ₹15 lakh, but X declines. Y asks the court to compel delivery of the car.
+X offers to sell his car to Y for ₹15 lakh. Y replies, “I will pay **only ₹10 lakh**.” X refuses. Y then says, “I will pay ₹15 lakh after all.” X declines, and Y asks the court to compel the sale.
+
+Y’s first reply changed the price. His later willingness to pay ₹15 lakh was a fresh offer, which X never accepted.
 
 ```text
   Y insists on ₹10 lakh, not ₹15 lakh
@@ -421,17 +397,15 @@ X offers the car for ₹15 lakh. Y says he will pay **only ₹10 lakh**. X refus
 
 - **November 2023 · scheme unconfirmed · Q2 · 10 marks** — X offers to sell his car to Y for Rs. 15 lakhs. Y said he will give only Rs. 10 lakhs. X refused it. Then Y said he is ready to purchase the car for Rs. 15 lakhs. X declined to adhere to his original offer and Y tried to obtain specific performance in the Court. Decide the example and state the legal provisions. Also explain whether there is a valid contract between X and Y.
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-2-5) · [PDF p. 26](../revision/Contract-I-Illustrations.pdf#page=26)
-
 > **Reading guide:** Read the problem as printed below. The original lesson also contrasts cross-offers; that comparison was background, not an extra demand in Q2.
 
 #### Exam guide · 2.5
 
 **Decide the printed facts in order.** X offers at ₹15 lakh → Y insists on ₹10 lakh, a counter-offer → X refuses → Y’s return to ₹15 lakh is a fresh proposal → X declines. Section 7 requires unqualified assent. As in *Hyde v. Wrench*, there is no concluded contract to enforce specifically. A question like “Would you consider less?” could leave the original offer open but would not itself accept it.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:2.5:1 -->
+<!-- study-copy:2.5:1 -->
 
 ## First Understand in Simple Words
 
@@ -527,11 +501,9 @@ Cross offers do not constitute a valid contract because there is no acceptance o
 
 **Illustration:**
 
-A writes a letter to B offering to sell his house for ₹20 lakh. At the same time, B writes a letter to A offering to purchase the same house for ₹20 lakh.
+A posts a letter offering to sell a house to B for ₹20 lakh. Before receiving it, B independently posts a letter offering to buy the same house for ₹20 lakh.
 
-Both parties are unaware of each other's offers.
-
-Therefore, no contract is formed merely because the offers are identical.
+The terms match, but neither letter responds to the other. They are cross-offers. Without acceptance, there is no contract.
 
 ### 4. Meaning of Counter Offer
 
@@ -541,9 +513,7 @@ A counter offer generally results in the rejection of the original offer and the
 
 **Illustration:**
 
-A offers to sell his laptop to B for ₹50,000. B replies that he will purchase it for ₹40,000 only.
-
-This is a counter offer and not a valid acceptance.
+A offers B a laptop for ₹50,000. B says, “I will pay ₹40,000 only.” B has changed the price and made a counter-offer. A is now free to accept or reject ₹40,000. B has not bought the laptop.
 
 ### 5. Characteristics of Counter Offer
 
@@ -683,7 +653,7 @@ The wording and intention of the parties matter.
 
 For the actual November 2023 question, concentrate on **Counter Offer, Section 7, Hyde v. Wrench and application to the given facts**. You don't need to explain cross offers unless specifically asked.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagrams · separate from the original answer**
 
@@ -725,15 +695,13 @@ For the actual November 2023 question, concentrate on **Counter Offer, Section 7
 
 - **Winter 2024 NEP · 11538 · Q1(c) · 5 marks inferred** — Write a short note on: Essentials of Valid Acceptance
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-2-6) · [PDF p. 27](../revision/Contract-I-Illustrations.pdf#page=27)
-
 #### Exam guide · 2.6
 
 **Test terms before method.** “I accept if delivery is free” changes the bargain. “I accept” by email instead of the prescribed post raises a different issue: Section 7(2) allows the proposer to insist on the prescribed mode within a reasonable time. Failure to insist amounts to accepting that mode of acceptance. Also check knowledge, authority, timing and communication.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:2.6:1 -->
+<!-- study-copy:2.6:1 -->
 
 ## First Understand in Simple Words
 
@@ -833,11 +801,7 @@ Acceptance may be communicated through spoken words, writing or conduct, includi
 
 ### 4. Illustration
 
-A offers to sell his motorcycle to B for ₹1,00,000.
-
-B agrees to purchase it for the same amount without imposing any additional condition.
-
-This constitutes a valid acceptance.
+A offers his motorcycle to B for ₹1,00,000. B replies, “I accept your offer at ₹1,00,000.” This is unqualified acceptance. If B had said, “Only if you replace both tyres,” B would have introduced a new condition instead.
 
 ### 5. Landmark Case Law
 
@@ -886,7 +850,7 @@ Remember these eight points:
 
 For a 5-mark answer, write the introduction, definition, six to eight briefly explained points, one illustration and a short conclusion. Add the case law if time permits.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -915,8 +879,6 @@ For a 5-mark answer, write the introduction, definition, six to eight briefly ex
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-7) · [PDF p. 4](../revision/Contract-I-Illustrations.pdf#page=4)
-
 #### Exam guide · 2.7
 
 **Put the dates beside the parties.** Use authorised, properly posted acceptance. A’s offer is known to B on 3 January. B posts acceptance beyond B’s control on 5 January: complete against A. A learns of it on 7 January: complete against B. For an ordinary live telephone call use receipt, not the postal exception.
@@ -931,9 +893,9 @@ For a 5-mark answer, write the introduction, definition, six to eight briefly ex
              Complete against B
 ```
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:2.7:1 -->
+<!-- study-copy:2.7:1 -->
 
 ## Q. Explain the rules regarding communication of offer and acceptance.
 
@@ -951,11 +913,11 @@ According to **Section 3** of the Indian Contract Act, 1872, communication may b
 
 ### 3. Illustration
 
-A offers to sell his motorcycle to B for ₹1,00,000 through a letter. Acceptance by post is authorised.
+A offers to sell a motorcycle to B for ₹1,00,000 and authorises acceptance by post.
 
-- **1 January:** A posts the offer letter.
-- **3 January:** B receives and reads the offer.
-- **5 January:** B posts his acceptance letter.
+- **1 January:** A posts the offer. B does not yet know about it.
+- **3 January:** B reads the letter. Communication of the offer is complete.
+- **5 January:** B properly posts an unconditional acceptance beyond B’s control.
 - **7 January:** A receives and reads the acceptance.
 
 ```text
@@ -968,11 +930,7 @@ A offers to sell his motorcycle to B for ₹1,00,000 through a letter. Acceptanc
 7 January — Acceptance received by A
 ```
 
-Here:
-
-- Communication of offer is complete on **3 January**.
-- Communication of acceptance against A is complete on **5 January**.
-- Communication of acceptance against B is complete on **7 January**.
+Section 4 gives the acceptance two dates: **5 January against A**, the proposer, and **7 January against B**, the acceptor. The question is always: complete against whom?
 
 ---
 
@@ -1062,7 +1020,7 @@ COMMUNICATION OF ACCEPTANCE
 - **Section 4:** Communication when complete.
 - **Case Law:** Bhagwandas v. Girdharilal.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1091,15 +1049,13 @@ COMMUNICATION OF ACCEPTANCE
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-8) · [PDF p. 5](../revision/Contract-I-Illustrations.pdf#page=5)
-
 #### Exam guide · 2.8
 
 **The deadline includes the precise moment.** Section 5’s postal illustration includes the boundary itself. A’s withdrawal of the offer must reach B no later than the moment B posts acceptance. B’s withdrawal of acceptance must reach A no later than the moment the acceptance reaches A. Posting a withdrawal alone is not notice to the recipient.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:2.8:1 -->
+<!-- study-copy:2.8:1 -->
 
 ## Q. Explain the rules regarding Revocation of Offer and Acceptance.
 
@@ -1121,18 +1077,11 @@ Revocation means the withdrawal or cancellation of an offer or acceptance before
 
 ### 3. Illustration
 
-A offers to sell his motorcycle to B for ₹1,00,000. Acceptance by post is authorised.
+A posts an offer on 1 January to sell his motorcycle to B for ₹1,00,000. B reads it on 3 January. Post is authorised. B posts an acceptance on 5 January and A reads it on 7 January.
 
-- **1 January:** A posts the offer.
-- **3 January:** B receives the offer.
-- **5 January:** B posts his acceptance.
-- **7 January:** A receives the acceptance.
+**Can A withdraw the offer?** A’s withdrawal must reach B before or at the moment B posts the acceptance. A’s phone call on 6 January would be too late.
 
-**Revocation of Offer:** A can withdraw his offer by communicating the withdrawal to B before B posts his acceptance on 5 January.
-
-**Revocation of Acceptance:** B can withdraw his acceptance by communicating the withdrawal to A before A receives the acceptance letter on 7 January.
-
-For example, B may telephone A on 6 January and inform him that he is withdrawing his acceptance.
+**Can B withdraw the acceptance?** Yes, if B’s withdrawal reaches A before or at the moment the acceptance reaches A. A call from B received by A on 6 January would therefore be in time. Merely posting a withdrawal on that date is not enough.
 
 ```text
 1 January — Offer posted
@@ -1247,7 +1196,7 @@ BEFORE acceptance is received.
 
 In both situations, the withdrawal must reach the other party in time.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1279,8 +1228,6 @@ These are later Markdown study notes, not a recovered previous-year answer.
 **Sony Notes: p. 9 · No standalone PYQ found · 5 marks suggested for revision**  
 **Law:** Sections 2(a), 3, 4 and 29
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-2-1) · [PDF p. 3](../revision/Contract-I-Illustrations.pdf#page=3)
-
 #### 1. Introduction
 
 The person making a proposal must show a willingness to be bound if the other person assents.
@@ -1291,12 +1238,14 @@ Under Section 2(a), a person makes a proposal by signifying willingness to do or
 
 #### 3. Illustration
 
-A tells B, “I will sell you this desk for ₹2,000 if you accept today.” B can accept directly. “I may sell my desk one day” merely expresses an intention.
+A tells B, “I am thinking of selling my desk for ₹2,000.” B cannot conclude a sale merely by saying yes, because A has expressed only an intention.
+
+A then says, “I offer to sell you this desk for ₹2,000. Let me know today.” B can now accept the stated terms. This is a proposal under Section 2(a).
 
 **Flowchart · Apply the rule**
 
 ```text
-        A quotes a price for a car
+  A mentions the desk and a ₹2,000 price
                     |
    Would a simple yes settle the terms?
          /                     \

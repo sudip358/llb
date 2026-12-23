@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 4 illustrations](../revision/Contract-I-Illustrations.md#a-4) · [Other examples](../revision/Contract-I-Illustrations.md#b-4) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=7)
-
 [Rapid revision](#rapid-revision) · [Print page 4](../revision/Contract-I-Rapid-Revision.pdf#page=4)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -24,7 +22,7 @@ For Winter 2025 NEP Q9(b), use [Remedies for Breach of Contract](Contract-I-Chap
 
 The December 20 minor’s agreement lesson is paired with its December 21 worked problem. The broader competency answer is from December 23.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -36,15 +34,13 @@ The December 20 minor’s agreement lesson is paired with its December 21 worked
 
 - **May 2024 · scheme unconfirmed · Q4 · 10 marks** — Discuss provisions with regard to competence to contract in detail.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-4-1) · [PDF p. 7](../revision/Contract-I-Illustrations.pdf#page=7)
-
 #### Exam guide · 4.1
 
 **Test all three conditions at the moment of agreement.** Age, soundness of mind and disqualification are distinct. A patient may understand a sale during a lucid interval but not during severe delirium. Section 12 requires understanding the terms **and** rational judgment about their effect. A diagnosis alone is insufficient.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:4.1:1 -->
+<!-- study-copy:4.1:1 -->
 
 ## Q. Discuss the provisions with regard to competency to contract in detail. (10 Marks)
 
@@ -62,11 +58,9 @@ According to **Section 11 of the Indian Contract Act, 1872:**
 
 ### 3. Illustration
 
-A, aged 16 years, purchases a motorcycle from B for ₹1,00,000 on credit.
+A, aged 16, buys a motorcycle from B on credit for ₹1,00,000 for weekend rides. A takes delivery but does not pay. B sues for the agreed price.
 
-Later, A refuses to pay the amount.
-
-B cannot enforce the contractual promise against A because A is a minor and is not competent to contract.
+The relevant date is the date of the agreement. A was then a minor and lacked capacity under Section 11. B cannot enforce A’s promise to pay merely because A took delivery.
 
 ### 4. Essentials of Competency to Contract
 
@@ -163,7 +157,7 @@ Competency is essential for the validity of a contract. A person must have attai
 - **S** — Sound mind
 - **D** — Disqualification must be absent
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagrams · separate from the original answer**
 
@@ -220,8 +214,6 @@ Competency is essential for the validity of a contract. A person must have attai
 - **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
 - **Winter 2025 NEP · 11556 · Q9(a) · 10 marks shared with Q9(b)** — Write explanatory notes on: Contract by minor and its effect
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-4-2a) · [PDF p. 8](../revision/Contract-I-Illustrations.pdf#page=8)
-
 > Winter 2025 NEP Q9(b) also requires [remoteness of damages](Contract-I-Chapter-10-Remedies.md#lesson-10-3). Both parts share 10 marks; the split is unspecified.
 
 **Additional exam answer · separate from the dated original**
@@ -236,7 +228,9 @@ Section 11 of the Indian Contract Act, 1872 requires a person to have attained m
 
 #### 3. Illustration
 
-A 17-year-old buys a luxury gaming laptop on credit. The seller cannot enforce the minor’s promise to pay. If the supplier had instead provided essential medical treatment, Section 68 could allow reimbursement from the minor’s property.
+A shop sells a 17-year-old a luxury gaming laptop on credit. It cannot enforce the minor’s promise to pay the price.
+
+If a hospital instead provides urgently needed treatment suited to the minor’s circumstances, Section 68 permits reimbursement from the minor’s property. It does not make the minor personally liable.
 
 ```text
        Supply to a minor on credit
@@ -283,8 +277,6 @@ The minor is not personally bound by the void promise. A claim for suitable nece
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(e) · 5 marks inferred** — Write a short note on: Contract by a minor & its effect
 - **November 2023 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Minor's agreement
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-4-2) · [PDF p. 30](../revision/Contract-I-Illustrations.pdf#page=30)
-
 > **Reading guide:** The full lesson is from December 20. The December 21 follow-up answers the laptop problem: a 17-year-old bought a gaming laptop on credit after claiming to be 19. For the other part of Winter 2025 Q9 see 10.3.
 
 #### Exam guide · 4.2
@@ -293,9 +285,9 @@ The minor is not personally bound by the void promise. A claim for suitable nece
 
 **Beneficiary contrast:** in *Raghava Chariar* a competent adult had executed the mortgage in the minor’s favour after the advance. Enforcing that benefit was different from enforcing a personal promise made by a minor.
 
-**Original answer · 20 December 2026**
+**Lesson · 20 December 2026**
 
-<!-- original:4.2:1 -->
+<!-- study-copy:4.2:1 -->
 
 ## 1. Who is competent to contract?
 
@@ -342,7 +334,7 @@ According to **Section 3 of the Majority Act, 1875**, a person domiciled in Indi
 
 An agreement entered into by a minor personally is not enforceable against the minor.
 
-**Example:** A, aged 17, borrows ₹50,000 from B. B cannot enforce the loan agreement against A.
+**Example:** A was 17 when A borrowed ₹50,000 from B. The court looks at A’s age when the promise was made. B cannot enforce that loan agreement against A as a personal debt.
 
 ### ② No ratification
 
@@ -350,7 +342,7 @@ Ratification means subsequently approving an earlier transaction.
 
 A minor cannot ratify a void agreement merely by attaining majority.
 
-**Example:** A borrows ₹50,000 at age 17. After turning 18, A simply promises to repay the same loan. The original agreement does not become valid by this promise alone. A fresh contract with valid consideration would be required.
+**Example:** At 17, A borrows ₹50,000. On turning 18, A merely says, “I confirm the old loan.” Confirmation cannot turn an agreement void from its beginning into a binding contract.
 
 ### ③ No estoppel against a minor
 
@@ -358,13 +350,13 @@ Estoppel generally prevents a person from denying something they previously repr
 
 However, a minor can plead minority even if they falsely represented themselves as a major.
 
-**Example:** A, aged 16, falsely claims to be 20 and obtains a loan. A can still plead minority to resist enforcement of the loan agreement.
+**Example:** A, aged 16, falsely tells B, “I am 20,” and obtains a loan. A’s statement does not create capacity. B cannot use estoppel to enforce the loan, although restoration of a benefit is a separate question.
 
 ### ④ Minor can be a beneficiary
 
 A minor can receive benefits under a contract without being personally burdened with contractual obligations.
 
-**Example:** A minor can receive property through a valid gift.
+**Example:** An adult validly gives a minor a piece of property without imposing any personal obligation. The minor can receive the benefit. Receiving property is different from borrowing money on a promise to repay.
 
 ### ⑤ Liability for necessaries — Section 68
 
@@ -454,7 +446,7 @@ Status      – Void ab initio
 - Mohori Bibee case with facts and judgment.
 - Conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Original laptop problem · 20 December 2026**
 
@@ -549,8 +541,6 @@ These four principles will help you solve most problem-based questions on minor'
 
 - **Winter 2024 NEP · 11538 · Q3 · 10 marks** — Discuss the legal effects of minor's agreement with decided case laws.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-4-3) · [PDF p. 8](../revision/Contract-I-Illustrations.pdf#page=8)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -563,7 +553,9 @@ Section 11 requires majority under the applicable law, soundness of mind and no 
 
 #### 3. Illustration
 
-A 17-year-old mortgages property to secure a personal loan. The lender cannot enforce this mortgage as the minor’s binding contract. Contrast a mortgage validly executed in the minor’s favour by a competent adult.
+A, aged 17, mortgages his land to B to obtain a loan. B cannot enforce the mortgage on the strength of A’s promise: A lacked contractual capacity when he gave it.
+
+Reverse the roles. A competent adult executes a valid mortgage in the minor’s favour to secure money already advanced. The minor now receives the security rather than assuming a debt. Minority alone does not prevent enforcement of that benefit.
 
 ```text
         Mortgage involving a minor

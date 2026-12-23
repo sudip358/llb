@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 12 illustrations](../revision/Contract-I-Illustrations.md#a-12) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=23)
-
 [Rapid revision](#rapid-revision) · [Print page 12](../revision/Contract-I-Rapid-Revision.pdf#page=12)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -20,7 +18,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -34,8 +32,6 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 - **Winter 2024 NEP · 11538 · Q1(f) · 5 marks inferred** — Write a short note on: Legal effect of E-contract.
 - **Winter 2025 NCBS · 6366 · supplementary · Q6 · 10 marks** — What is an E-Contract? State the legal effect of E-contracts.
 - **May 2024 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Electronics Contracts
-
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-1) · [PDF p. 23](../revision/Contract-I-Illustrations.pdf#page=23)
 
 > **Reading guide:** See the separate short-note guidance at the end of the lesson. The NCBS prompt asks for meaning and legal effect.
 
@@ -55,9 +51,9 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
        If accepted: duty and remedy
 ```
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:12.1:1 -->
+<!-- study-copy:12.1:1 -->
 
 ## Q. What is an E-contract? Explain its types and legal effects.
 **Winter 2025 — 10 Marks**
@@ -86,14 +82,13 @@ According to **Section 10A**:
 
 ## 3. Illustration
 
-A purchases a mobile phone through Amazon for ₹25,000.
+A orders a phone for ₹25,000 on Amazon. Suppose the terms shown at checkout say that the seller accepts the order by sending a dispatch confirmation.
 
-- A selects the mobile phone.
-- A accepts the applicable terms and conditions.
-- A places the order and makes an online payment.
-- The seller accepts the order in accordance with the platform's terms.
+- A clicks **“Place order”** and pays ₹25,000. This is A’s offer to buy the phone.
+- The first email says **“We have received your order.”** It confirms receipt, not acceptance.
+- The seller then emails **“Your phone has been dispatched.”** Under the stated terms, this is the seller’s acceptance.
 
-A legally binding electronic contract is formed between the concerned parties, provided the essential requirements of a valid contract are satisfied.
+Assuming the other requirements of a valid contract are satisfied, the parties are now bound. Section 10A of the Information Technology Act recognises that the parties may form a contract electronically.
 
 Other examples include:
 
@@ -367,7 +362,7 @@ Write:
 - Legal validity.
 - Conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -396,15 +391,13 @@ Write:
 
 - **November 2023 · scheme unconfirmed · Q8 · 10 marks** — Describe what is meant by E-contracts? Explain the remedies available for breach of E-contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-2) · [PDF p. 24](../revision/Contract-I-Illustrations.pdf#page=24)
-
 #### Exam guide · 12.2
 
 **Build the remedy from the timeline.** Save the displayed terms, acceptance email, payment record, promised delivery date and refusal. If a binding sale was formed and the seller unjustifiably refuses to deliver or refund, explain the election on repudiation, recovery of the price where due, and any additional direct loss proved. Do not claim the same sum twice. *Trimex* supports formation, not an award of consumer damages. A contractual payment dispute is not, by itself, proof of online fraud.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:12.2:1 -->
+<!-- study-copy:12.2:1 -->
 
 ## Q. Describe what is meant by E-contracts. Explain the remedies available for breach of E-contract.
 **November 2023 — 10 Marks**
@@ -429,13 +422,9 @@ A breach of an electronic contract occurs when either party fails or refuses to 
 
 ## 3. Illustration
 
-A purchases a laptop worth ₹50,000 through an online shopping website.
+A pays ₹50,000 for a laptop online. The seller confirms acceptance and promises delivery by 10 January. On that date the seller refuses, without lawful excuse, to deliver the laptop or return the money. This is an actual breach of the accepted order.
 
-The seller accepts the order and receives the full payment but subsequently refuses to deliver the laptop or refund the money.
-
-The seller has committed a breach of electronic contract.
-
-A is entitled to seek appropriate legal remedies against the seller.
+A ends the contract and buys the same model elsewhere at the reasonable market price of ₹53,000. A can seek a **refund of ₹50,000** and claim **₹3,000 in damages** under Section 73 of the Indian Contract Act if the extra cost is proved. The refund returns the price already paid. The damages cover only the difference.
 
 ---
 
@@ -602,7 +591,7 @@ Simply write:
 5. Trimex International case.
 6. Conclusion.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -631,8 +620,6 @@ Simply write:
 
 - **Winter 2024 NEP · 11538 · Q1(f) · 5 marks inferred** — Write a short note on: Legal effect of E-contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-3) · [PDF p. 24](../revision/Contract-I-Illustrations.pdf#page=24)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -645,7 +632,9 @@ Under Section 10A of the Information Technology Act, 2000, a contract cannot be 
 
 #### 3. Illustration
 
-A emails definite supply terms. B replies accepting them without conditions. If both intend to be bound immediately and all requirements are met, a later formal document may be unnecessary.
+A emails B: “I will supply 100 chairs at ₹1,000 each, delivered to your office on 10 January.” B replies, “I accept your offer on those terms.” Neither party makes a signature on paper a condition of the deal.
+
+B’s reply accepts the quantity, price and delivery date without change. If Section 10 of the Indian Contract Act is satisfied, the parties can be bound without signing a paper agreement. Section 10A of the IT Act recognises electronic formation. A reply saying only “Email received” would not show assent.
 
 ```text
           B replies to A’s email
@@ -682,8 +671,6 @@ The digital medium alone does not defeat the agreement. Proof of assent and the 
 
 - **May 2024 · scheme unconfirmed · Q1(b) · 5 marks inferred** — Write a short note on: Electronics Contracts
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-12-4) · [PDF p. 24](../revision/Contract-I-Illustrations.pdf#page=24)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -696,7 +683,9 @@ An electronic contract is an agreement formed through electronic communications 
 
 #### 3. Illustration
 
-A shopper clicks “I agree” to displayed terms and places an order. The terms state that the seller accepts at dispatch. The seller’s automated receipt alone does not complete that sale.
+A clicks “I agree” and orders a book. The displayed terms say the seller accepts only when it dispatches the book. An instant email says “Order received.”
+
+A has agreed to the ordering terms, but the seller has not yet accepted the purchase offer. When the seller dispatches the book as stated, it accepts the offer. The first message confirms receipt; dispatch shows acceptance under these terms.
 
 ```text
    Acceptance stated to be at dispatch

@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 3 illustrations](../revision/Contract-I-Illustrations.md#a-3) · [Other examples](../revision/Contract-I-Illustrations.md#b-3) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=5)
-
 [Rapid revision](#rapid-revision) · [Print page 3](../revision/Contract-I-Rapid-Revision.pdf#page=3)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -25,7 +23,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 The December 20 lessons supply the definition, exceptions and later addition on bailment and charity. The December 23 lessons supply privity and unlawful consideration. May Q2 uses all three parts of the question.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -39,17 +37,15 @@ The December 20 lessons supply the definition, exceptions and later addition on 
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 - **May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Nudum Pactum
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-3-1) · [PDF p. 27](../revision/Contract-I-Illustrations.pdf#page=27)
-
 > **Reading guide:** Nudum pactum was explained within the general rule. The second passage gives the exact definition and example. For a new standalone short note, see [3.2](#lesson-3-2). For the two essays continue with 3.3; May Q2 also needs 3.6.
 
 #### Exam guide · 3.1
 
 **Find the request.** B repairs A’s chair at A’s request. If A promises payment later, the earlier requested act can count under Section 2(d). If B acted voluntarily instead, do not assume Section 2(d) applies: test a later promise to compensate under Section 25(2). For the May short note use [3.2](#lesson-3-2).
 
-**Original answer · 20 December 2026**
+**Lesson · 20 December 2026**
 
-<!-- original:3.1:1 -->
+<!-- study-copy:3.1:1 -->
 
 ## 1. What is Consideration?
 
@@ -59,16 +55,12 @@ In Latin, it is called **Quid Pro Quo**, meaning *something for something*.
 
 ### Example
 
-Suppose you agree to sell your motorcycle to me for ₹2,00,000.
+You promise to deliver your motorcycle to me, and I promise to pay you ₹2,00,000.
 
-- You promise to give me your motorcycle.
-- I promise to give you ₹2,00,000.
+- What do you receive for promising the motorcycle? My promise to pay.
+- What do I receive for promising ₹2,00,000? Your promise to deliver.
 
-Here:
-- Consideration for you = ₹2,00,000.
-- Consideration for me = Motorcycle.
-
-Both parties are receiving something in return.
+Each promise is the consideration for the other. We need not exchange the money and keys immediately.
 
 ## 2. Bare Act Definition — Section 2(d)
 
@@ -82,13 +74,13 @@ Don't be intimidated by this definition. Let's break it down.
 
 The act must be performed at the request of the person making the promise.
 
-**Example:** A asks B to paint his house and promises ₹10,000. B paints the house. Painting the house is consideration.
+**Example:** A asks B to paint A’s house for ₹10,000. B completes the painting. Because B did the work at A’s request, it supplies consideration for A’s promise to pay.
 
 ### B. Promisee or any other person
 
 Under Indian law, consideration can come from the promisee or even a third person.
 
-**Example:** A promises to sell a laptop to B, and B's father pays for it at A's request. The consideration is valid.
+**Example:** A sells a laptop to B. At A’s request, B’s father pays the price. The sale does not fail for lack of consideration: Section 2(d) allows the price to come from another person.
 
 ### C. Has done, does or promises to do
 
@@ -102,7 +94,7 @@ Consideration can be of three types:
 
 Abstinence means **refraining from doing something that you have a legal right to do.**
 
-**Example:** A owes B ₹50,000. A promises to pay interest if B agrees not to file a recovery suit for three months. B's agreement to refrain from suing is consideration.
+**Example:** A owes B ₹50,000. B has a right to sue now but agrees to wait three months in return for A’s promise to pay interest. B’s agreed forbearance is consideration because B gives up the immediate exercise of a legal right.
 
 ## 4. Essentials of Valid Consideration
 
@@ -159,11 +151,11 @@ A bare promise without consideration is known as **Nudum Pactum**, meaning a nak
 - **Chinnaya v. Ramaya:** Third-party consideration.
 - **Three types:** Past, present and future.
 
-<!-- end original -->
+<!-- end study-copy -->
 
-**Nudum pactum: original definition and example from the exceptions lesson · 20 December 2026**
+**Nudum pactum: definition and example from the exceptions lesson · 20 December 2026**
 
-<!-- original:3.1:2 -->
+<!-- study-copy:3.1:2 -->
 
 ## 1. General Rule
 
@@ -173,11 +165,11 @@ Consideration means something in return. Generally, both parties must give or pr
 
 An agreement without consideration is known as **Nudum Pactum**, meaning a naked promise.
 
-**Example:** A promises to give B ₹10,000 without expecting anything in return. If A subsequently refuses, B generally cannot enforce this promise.
+**Example:** A promises to give B ₹10,000 next month. B promises nothing in exchange. The promise is a nudum pactum: unless an exception applies, B cannot compel payment of the promised gift.
 
 However, there are certain circumstances where an agreement is valid even without consideration.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -206,8 +198,6 @@ However, there are certain circumstances where an agreement is valid even withou
 
 - **May 2024 · scheme unconfirmed · Q1(a) · 5 marks inferred** — Write a short note on: Nudum Pactum
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-2) · [PDF p. 5](../revision/Contract-I-Illustrations.pdf#page=5)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -220,7 +210,9 @@ Nudum pactum means a bare promise. Section 25 generally makes an agreement witho
 
 #### 3. Illustration
 
-A promises B ₹10,000 as a future gift. B gives or promises nothing in return. Without an applicable exception, B cannot enforce the promise.
+A tells B, “I will give you ₹10,000 next month.” B neither does anything nor promises anything in return. A changes his mind before paying.
+
+This is a bare promise, or **nudum pactum**. Unless a Section 25 exception applies, B cannot compel A to pay. No completed gift has been made.
 
 ```text
       Bare promise of a future gift
@@ -260,8 +252,6 @@ Ask whether value is absent, whether an exception applies, and whether the trans
 - **November 2023 · scheme unconfirmed · Q3 · 10 marks** — Define and explain the term "Consideration". State when consideration is not required in contract.
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 
-[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-3-3) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-3-3-2) · [PDF p. 28](../revision/Contract-I-Illustrations.pdf#page=28) · [PDF p. 29](../revision/Contract-I-Illustrations.pdf#page=29)
-
 > **Reading guide:** The second passage is the later addition on bailment and charity. Keep it with the exceptions lesson. The first three exceptions belong to Section 25; the other situations were discussed separately.
 
 #### Exam guide · 3.3
@@ -270,9 +260,9 @@ Ask whether value is absent, whether an exception applies, and whether the trans
 
 **Keep separate:** a completed gift is protected by Explanation 1. Agency needs no consideration under Section 185. Gratuitous bailment means custody without reward, not a fourth Section 25 clause. For charity contrast liability incurred on the faith of the requested subscription (*Kedarnath*) with a bare pledge (*Abdul Aziz*).
 
-**Original answer · 20 December 2026**
+**Lesson · 20 December 2026**
 
-<!-- original:3.3:1 -->
+<!-- study-copy:3.3:1 -->
 
 ## 1. General Rule
 
@@ -297,9 +287,7 @@ An agreement made without consideration is valid if it satisfies the following f
 - The parties must be in a near relationship.
 - It must be made out of natural love and affection.
 
-**Example:** A father, out of natural love and affection, makes a written and registered agreement to give his son ₹5 lakh.
-
-This agreement is valid even though the son provides nothing in return.
+**Example:** A father, out of natural love and affection, promises his son ₹5 lakh. He puts the promise in writing and registers it. Section 25(1) can make it enforceable without consideration. Kinship alone would not satisfy the exception.
 
 **Case law: Rajlukhy Dabee v. Bhootnath Mookerjee (1900)**
 
@@ -315,13 +303,9 @@ When a person has voluntarily done something for another person, and that person
 
 It also applies where someone has performed an act that the promisor was legally bound to perform.
 
-**Example 1:** A finds B's lost wallet and returns it. B subsequently promises to pay A ₹1,000 as a reward.
+**Example 1:** A finds B’s lost wallet and returns it without being asked. B later promises A ₹1,000 for returning it. The later promise can be enforced under Section 25(2) because A had voluntarily done something for B.
 
-This promise is enforceable even though B did not originally request A to find the wallet.
-
-**Example 2:** A supports B's minor child when B was legally responsible for maintaining the child. B subsequently promises to reimburse A.
-
-The promise is enforceable.
+**Example 2:** B is legally required to maintain B’s minor child. A provides that support, and B later promises to reimburse A. The promise falls within Section 25(2) because A did what B was legally bound to do.
 
 **Remember:** Service first, promise afterwards.
 
@@ -336,11 +320,7 @@ However, a fresh promise to pay such a debt is enforceable if:
 - It is signed by the debtor or their duly authorised agent.
 - The promise may cover the whole debt or part of it.
 
-**Example:** A borrowed ₹1 lakh from B. The limitation period for recovering the debt has expired.
-
-A subsequently makes a written and signed promise to repay ₹60,000.
-
-B can legally recover ₹60,000 under this fresh promise, even without fresh consideration.
+**Example:** A borrowed ₹1 lakh from B. After the limitation period expired, A signed a written promise to repay ₹60,000. Under Section 25(3), B can sue on that fresh promise for ₹60,000. The writing does not revive the entire ₹1 lakh.
 
 **Remember:** Writing and signature are required. Registration is not necessary.
 
@@ -350,9 +330,7 @@ B can legally recover ₹60,000 under this fresh promise, even without fresh con
 
 A gift that has already been validly made does not become invalid merely because there was no consideration.
 
-**Example:** A voluntarily gifts a gold watch to B, and B accepts it. A cannot demand its return merely because B provided nothing in exchange.
-
-**Important difference:** A completed gift is different from a mere promise to make a gift in the future.
+**Example:** A gives B a gold watch and B accepts it. The gift is complete. A cannot take it back simply because B gave nothing in return. A promise to give the watch next month would be a different question.
 
 ### ⑤ Creation of Agency — Section 185
 
@@ -362,9 +340,7 @@ According to Section 185:
 
 A person may appoint another person as their agent without paying them any remuneration.
 
-**Example:** A requests his friend B to sell his motorcycle on his behalf. B agrees to do so without charging any commission.
-
-A valid agency relationship can exist.
+**Example:** A authorises B to sell A’s motorcycle. B accepts the task without charging commission. The agency is valid: Section 185 does not require consideration to create it.
 
 ## 4. Easy Memory Trick
 
@@ -404,11 +380,11 @@ Consideration is an essential element of a valid contract. However, the Indian C
 - Section 25: https://indiankanoon.org/doc/1903729/
 - Section 185: https://ibclaw.in/section-185-of-indian-contract-act-1872-consideration-not-necessary/
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Later addition: gratuitous bailment and charitable subscriptions · 20 December 2026**
 
-<!-- original:3.3:2 -->
+<!-- study-copy:3.3:2 -->
 
 ## ⑥ Gratuitous Bailment — Sections 148 and 158
 
@@ -419,11 +395,7 @@ Bailment means the delivery of goods by one person to another for a specific pur
 
 When bailment takes place without any remuneration, it is called **Gratuitous Bailment**.
 
-**Example:** A goes on vacation and requests his friend B to take care of his motorcycle for ten days. B agrees without charging any money.
-
-This is gratuitous bailment. B must take reasonable care of the motorcycle and return it as agreed.
-
-Section 158 also provides for reimbursement of necessary expenses incurred by the bailee in such circumstances.
+**Example:** A leaves a motorcycle with B for ten days while away. B agrees to look after it without payment. B must still take reasonable care and return the motorcycle. No fee does not mean no duty. This is gratuitous bailment.
 
 **Remember:** Custody of goods without payment.
 
@@ -431,9 +403,7 @@ Section 158 also provides for reimbursement of necessary expenses incurred by th
 
 A mere promise to donate money to charity is generally not enforceable. However, if the promisee incurs a legal liability on the faith of that promise, the promise may become enforceable.
 
-**Example:** A promises to donate ₹1 lakh for constructing a school. Relying on this promise, the school committee enters into a binding agreement with a contractor.
-
-A may be legally bound to fulfil his promise because the committee has incurred liability on its faith.
+**Example:** A promises ₹1 lakh towards a school building and asks the committee to engage a contractor on that basis. The committee signs a binding construction contract. The liability incurred at A’s request may supply consideration. A bare promise to donate, without that step, would ordinarily stand differently.
 
 ### Important case laws
 
@@ -480,7 +450,7 @@ A may be legally bound to fulfil his promise because the committee has incurred 
 
 Prepare all seven with one example each for your **10-mark answer**.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -509,8 +479,6 @@ Prepare all seven with one example each for your **10-mark answer**.
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(b) · 5 marks inferred** — Write a short note on: Privity of Contract
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-4) · [PDF p. 6](../revision/Contract-I-Illustrations.pdf#page=6)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -523,7 +491,9 @@ Privity ordinarily limits contractual enforcement to the parties. Section 2(d) p
 
 #### 3. Illustration
 
-A buys a desk from B. C pays at B’s request, without joining the contract. C cannot enforce delivery merely because C paid.
+A buys a desk from B. At B’s request, C pays the price on A’s behalf. B keeps the money but refuses to deliver the desk.
+
+A can demand delivery because A is the buyer. Section 2(d) allows consideration to come from C, but payment alone does not make C a party entitled to enforce the sale.
 
 ```text
            C paid for A’s desk
@@ -533,7 +503,7 @@ A buys a desk from B. C pays at B’s request, without joining the contract. C c
         YES                    NO
          |                     |
   Check C’s rights    Payment alone gives
-  under the terms       no right to sue
+  under the terms      no buyer’s rights
 ```
 
 #### 4. Essentials and legal effect
@@ -561,17 +531,15 @@ Identify who contracted and the source of the claimant’s right, not just who s
 - **Winter 2024 NEP · 11538 · Q2 · 10 marks** — Explain the doctrine of privity of contract. State its exceptions.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(b) · 5 marks inferred** — Write a short note on: Privity of Contract
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-5) · [PDF p. 6](../revision/Contract-I-Illustrations.pdf#page=6)
-
 > **Reading guide:** The original answer was a long answer. NCBS asks for a note on the same doctrine, not a separate ten-mark essay.
 
 #### Exam guide · 3.5
 
 **Draw the parties before the exceptions.** A contracts with B to repair A’s chair. C pays at B’s request. Payment from C is compatible with Section 2(d), but it does not, by itself, let C sue on A’s contract. For the essay distinguish a trust or settlement right from enforcement by an assignee or principal and illustrate each. For the short note use [3.4](#lesson-3-4).
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:3.5:1 -->
+<!-- study-copy:3.5:1 -->
 
 ## First Understand in Simple Words
 
@@ -617,9 +585,7 @@ The doctrine is based on judicial principles and is not expressly defined in a s
 
 ### 3. Illustration
 
-A enters into a contract with B under which B agrees to pay ₹50,000 to C.
-
-B subsequently refuses to make the payment.
+A repairs B’s shop under an agreement that B will pay the ₹50,000 repair bill directly to C. A finishes the work, but B refuses to pay C.
 
 ```text
        A ─── Contract ─── B
@@ -630,9 +596,7 @@ B subsequently refuses to make the payment.
                     (Third Party)
 ```
 
-C cannot ordinarily sue B because C is not a party to the contract.
-
-However, A can enforce the contractual obligation against B.
+A can enforce B’s promise because A contracted with B. C is named to receive the money, but did not contract with B. Unless a recognised exception applies, C cannot sue on the agreement merely because C would benefit.
 
 ### 4. Essential Principles of Privity of Contract
 
@@ -807,7 +771,7 @@ The doctrine ensures certainty in contractual relationships while protecting leg
 
 Spend more time explaining the exceptions because the question specifically asks for them.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -837,17 +801,15 @@ Spend more time explaining the exceptions because the question specifically asks
 - **Winter 2025 NCBS · 6366 · supplementary · Q4 · 10 marks** — Explain in detail the circumstances making consideration unlawful with relevant case laws.
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-6) · [PDF p. 7](../revision/Contract-I-Illustrations.pdf#page=7)
-
 > **Reading guide:** For May Q2 use 3.1, 3.3 and 3.6 together. They were taught in separate lessons, not as a single combined script.
 
 #### Exam guide · 3.6
 
 **Run two separate checks.** Money paid for a lawful delivery is consideration. If the payment is for forging documents, the object is unlawful. Under Section 23 explain prohibition, defeat of law, fraud, injury, immorality and public policy. Under Section 24 identify any inseparable unlawful part. Do not answer a lawfulness question with a list of Section 25 exceptions. For the complete May Q2 structure see [3.7](#lesson-3-7).
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:3.6:1 -->
+<!-- study-copy:3.6:1 -->
 
 **Part 2/4 — Examination Answer**
 
@@ -877,17 +839,9 @@ Section 23 provides:
 
 ### 3. Illustration
 
-A promises to pay B ₹10,000 if B prepares a fake university marksheet for him.
+A offers B ₹10,000 to prepare a false university marksheet. B agrees. If B makes the document and A refuses to pay, can B enforce the promise?
 
-B agrees to prepare the fake marksheet.
-
-Here:
-
-- **Consideration for B's promise:** ₹10,000.
-- **Consideration for A's promise:** Preparation of a fake marksheet.
-- **Object:** Obtaining a fraudulent document.
-
-Although both parties have agreed, the agreement is void because its purpose and the promised act are unlawful.
+No. A offered money in exchange for falsifying a record. The promised act and the purpose of the bargain are unlawful under Section 23. Agreement on the price cannot make the bargain enforceable.
 
 ### 4. Circumstances Making Consideration or Object Unlawful
 
@@ -1009,7 +963,7 @@ Do not confuse these three sections:
 
 For the **May 2024 question**, additionally explain the three Section 25 exceptions: natural love and affection subject to statutory conditions, compensation for past voluntary services, and a written and signed promise to pay a time-barred debt.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1038,8 +992,6 @@ For the **May 2024 question**, additionally explain the three Section 25 excepti
 
 - **May 2024 · scheme unconfirmed · Q2 · 10 marks** — What do you mean by Consideration? Explain exceptions to consideration. Explain in detail the circumstances making consideration unlawful with relevant case laws.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-3-7) · [PDF p. 7](../revision/Contract-I-Illustrations.pdf#page=7)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -1052,7 +1004,9 @@ Under Section 2(d), an act, abstinence or promise at the promisor’s desire can
 
 #### 3. Illustration
 
-A asks B to repair a door for ₹1,000. Each gives something for the other’s promise. Change the task to forging a certificate: payment remains present but cannot legalise the purpose.
+A promises B ₹1,000 to repair a door. B agrees. Each promise is consideration for the other.
+
+Change only the work: A offers the same ₹1,000 to forge a certificate. The bargain still has an exchange of value, but its object is unlawful under Section 23. This is not a case of missing consideration under Section 25.
 
 ```text
         A offers ₹1,000 for a job

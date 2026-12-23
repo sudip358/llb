@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 11 illustrations](../revision/Contract-I-Illustrations.md#a-11) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=22)
-
 [Rapid revision](#rapid-revision) · [Print page 11](../revision/Contract-I-Rapid-Revision.pdf#page=11)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -17,7 +15,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -29,8 +27,6 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 - **Winter 2025 NEP · 11556 · Q4 · 10 marks** — What are Quasi Contracts? Elucidate.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(c) · 5 marks inferred** — Write a short note on: Quasi Contract
-
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-11-1) · [PDF p. 22](../revision/Contract-I-Illustrations.pdf#page=22)
 
 > **Reading guide:** The NCBS short-note topic is part of this longer answer. Restitution has its own answer in 10.6.
 
@@ -46,9 +42,9 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 | 71 | A takes custody of a lost wallet. | Take reasonable care as a bailee; finding is not ownership. |
 | 72 | A pays the same invoice twice by mistake. | Return the excess payment. |
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:11.1:1 -->
+<!-- study-copy:11.1:1 -->
 
 ## Q. What are Quasi Contracts? Elucidate. (10 Marks)
 
@@ -76,16 +72,9 @@ The Indian Contract Act, 1872, deals with quasi contracts under **Sections 68 to
 
 ## 3. Simple Illustration
 
-Suppose you accidentally transfer ₹10,000 through UPI to an unknown person instead of your friend.
+A intends to transfer ₹10,000 to a friend by UPI but selects the wrong payee. The money is credited to a stranger who has never dealt with A. The stranger says, “I never promised to pay you anything.”
 
-- You have never met that person.
-- There is no agreement between you.
-- There is no contractual relationship.
-- The person has received your money by mistake.
-
-However, the law imposes an obligation upon that person to return your money.
-
-This is an example of a **quasi contract under Section 72**.
+That is true, but it does not settle the matter. Section 72 requires the recipient to return money paid by mistake. This is a quasi-contractual obligation: the law imposes the duty even though the parties never agreed to it.
 
 ## 4. Principle of Unjust Enrichment
 
@@ -312,7 +301,7 @@ Section 72 — Mistake or coercion.
 
 **Focus especially on Sections 68–72. These five provisions form the core of the answer.**
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -341,8 +330,6 @@ Section 72 — Mistake or coercion.
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(c) · 5 marks inferred** — Write a short note on: Quasi Contract
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-11-2) · [PDF p. 23](../revision/Contract-I-Illustrations.pdf#page=23)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -355,7 +342,7 @@ Sections 68–72 describe relations resembling those created by contract. A stat
 
 #### 3. Illustration
 
-A means to transfer ₹10,000 to B but accidentally sends the money to C. Section 72 requires C to repay it. C never promised to do so.
+A owes ₹10,000 to B but mistakenly transfers it to C. C must return the money to A under Section 72 even though C never promised to do so. Unless B authorised payment to C, A still owes B. The original debt and C’s duty to return the money have different legal bases.
 
 ```text
          C receives money from A

@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 7 illustrations](../revision/Contract-I-Illustrations.md#a-7) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=13)
-
 [Rapid revision](#rapid-revision) · [Print page 7](../revision/Contract-I-Rapid-Revision.pdf#page=7)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -19,7 +17,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 The May reprint joins both topics under (e); no (f) is printed. See also [Discharge of Contract](Contract-I-Chapter-09-Discharge.md).
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -32,17 +30,15 @@ The May reprint joins both topics under (e); no (f) is printed. See also [Discha
 - **Winter 2024 NEP · 11538 · Q1(a) · 5 marks inferred** — Write a short note on: Contingent contract
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-7-1) · [PDF p. 13](../revision/Contract-I-Illustrations.pdf#page=13)
-
 > **Reading guide:** May Q1(e) prints two topics on one line. Its alternative reading is covered in 7.3. Do not count two notes.
 
 #### Exam guide · 7.1
 
 **Name both promises and the event.** The owner pays a premium; the insurer promises compensation for a qualifying loss. Theft is the separate uncertain event. The owner has a genuine interest in the motorcycle. A year without theft does not mean no contract existed; it means no theft payment became due.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:7.1:1 -->
+<!-- study-copy:7.1:1 -->
 
 ## First Understand in Simple Words
 
@@ -93,14 +89,9 @@ In simple words, a contingent contract is a contract whose performance depends u
 
 ### 3. Illustration
 
-A contracts to pay B ₹1,00,000 if B's house is destroyed by fire.
+Under a valid fire policy, insurer A promises to pay B ₹1,00,000 if a covered fire destroys B’s house during the policy year. B pays the premium.
 
-Here, the destruction of the house by fire is an uncertain future event.
-
-- If the house is destroyed by fire, A becomes liable to pay.
-- If the specified event does not occur within the agreed period, A is not liable to pay.
-
-Therefore, it is a contingent contract.
+The premium purchases cover; it is not the event that triggers payment. If a covered fire destroys the house during the year, B can claim under the policy. If the year ends without that event, B cannot demand the ₹1,00,000. The fire is the uncertain collateral event under Section 31.
 
 ### 4. Essential Elements of a Contingent Contract
 
@@ -144,7 +135,7 @@ The obligation should depend upon a genuine uncertain event and not merely upon 
 
 A contingent contract is a valid contract whose enforceability depends upon the happening or non-happening of a collateral uncertain event. Sections 31 to 36 regulate its enforceability.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -173,8 +164,6 @@ A contingent contract is a valid contract whose enforceability depends upon the 
 
 **Textbook revision** · No standalone question in the five papers · 10 marks suggested for the rules; 5 marks suggested for the comparison
 
-[Enforceability](../revision/Contract-I-Illustrations.md#illustration-7-2) · [Contingency and wager](../revision/Contract-I-Illustrations.md#illustration-7-2-2) · [PDF p. 13](../revision/Contract-I-Illustrations.pdf#page=13) · [PDF p. 14](../revision/Contract-I-Illustrations.pdf#page=14)
-
 > **Reading guide:** Textbook extension of the short note. The first passage contains both the rules and the comparison; the earlier lesson is retained separately.
 
 #### Exam guide · 7.2
@@ -194,9 +183,9 @@ A contingent contract is a valid contract whose enforceability depends upon the 
      (Section 35)        Promise now void
 ```
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:7.2:1 -->
+<!-- study-copy:7.2:1 -->
 
 # QUESTION 2 — RULES REGARDING CONTINGENT CONTRACTS
 
@@ -217,11 +206,9 @@ Under **Section 31**, a contingent contract is a contract to do or not to do som
 
 ### 3. Illustration
 
-A promises to purchase B's car for ₹5 lakh if A receives a bank loan.
+A agrees to buy B’s car for ₹5 lakh only if a named bank grants A a specified loan. While the application is pending, B cannot insist on payment.
 
-If the bank sanctions the loan, the contractual obligation becomes enforceable.
-
-If obtaining the specified loan becomes impossible, the contingent obligation becomes void.
+If the bank grants the loan, the condition is satisfied. If obtaining that particular loan becomes impossible, the contract becomes void under Section 32. A delay in processing the application is not, by itself, impossibility.
 
 ### 4. Rules Regarding Enforceability
 
@@ -376,17 +363,11 @@ An agreement under which two parties agree to win or lose money depending upon a
 
 ### 3. Illustration
 
-**Contingent Contract:**
+**Contingent contract:** A insures his motorcycle against theft. If it is stolen, A loses an asset he owns. The insurer compensates a covered loss under the policy.
 
-A insures his motorcycle against theft. The insurance company agrees to compensate him if the motorcycle is stolen, subject to the policy.
+**Wager:** A and B bet ₹10,000 on a cricket match. Neither stands to lose anything from the result except the stake.
 
-This is a contingent contract.
-
-**Wagering Agreement:**
-
-A and B bet ₹10,000 on the result of a cricket match.
-
-This is a wagering agreement.
+Both outcomes are uncertain. The difference is that A has an interest in keeping his motorcycle safe even without insurance. The bettors have no corresponding interest beyond the bet.
 
 ### 4. Difference Between Contingent Contract and Wagering Agreement
 
@@ -448,7 +429,7 @@ Although both agreements involve uncertainty, a contingent contract involves a c
 
 > Not every contingent contract is a wagering agreement.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 21 December 2026</summary>
@@ -733,17 +714,15 @@ Write:
 
 - **May 2024 · scheme unconfirmed · Q1(e) · 5 marks inferred for one ambiguous entry** — Write a short note on: Impossibility of performance Contingent contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-7-3) · [PDF p. 14](../revision/Contract-I-Illustrations.pdf#page=14)
-
 > **Reading guide:** This is the second reading of the same printed option, also indexed in Chapter 9.
 
 #### Exam guide · 7.3
 
 **Identify what is impossible.** A promise to pay if an impossible event occurs fails under Section 36. A promise to do an act impossible in itself falls under Section 56. If personal performance becomes impossible later without fault, identify when the contract becomes void and consider restoration under Section 65. May Q1(e) remains a single printed option.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:7.3:1 -->
+<!-- study-copy:7.3:1 -->
 
 ## Q. Write a short note on Impossibility of Performance. (5-Mark Preparation)
 
@@ -763,11 +742,9 @@ Impossibility of performance means a situation in which the performance of a con
 
 ### 3. Illustration
 
-A agrees to provide his marriage hall to B for a wedding.
+A promises B the use of a particular marriage hall for a wedding. The agreement is unconditional. An accidental fire later destroys the only agreed hall, without fault by either party. No contract term allocates that risk.
 
-Before the wedding, the hall is completely destroyed by an accidental fire without the fault of either party.
-
-The performance of the contract becomes impossible, and the contract becomes void under Section 56.
+B did not bargain for a payment if a fire occurred. B bargained for the hall. Its destruction makes that performance impossible, so the contract becomes void under Section 56.
 
 ### 4. Types of Impossibility
 
@@ -801,7 +778,7 @@ Examples:
 
 Section 56 protects contracting parties where performance is genuinely impossible or subsequently becomes unlawful. However, mere inconvenience or increased expenditure does not ordinarily excuse performance.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 

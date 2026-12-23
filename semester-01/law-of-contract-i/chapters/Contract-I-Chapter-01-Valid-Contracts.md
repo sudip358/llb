@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 1 illustrations](../revision/Contract-I-Illustrations.md#a-1) · [Other examples](../revision/Contract-I-Illustrations.md#b-1) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=2)
-
 [Rapid revision](#rapid-revision) · [Print page 1](../revision/Contract-I-Rapid-Revision.pdf#page=1)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -20,7 +18,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -31,8 +29,6 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 **Sony Notes: pp. 1–2**
 
 - **Winter 2025 NEP · 11556 · Q1(a) · 5 marks inferred** — Write a short note on: Formation of Contract
-
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-1-1) · [PDF p. 25](../revision/Contract-I-Illustrations.pdf#page=25)
 
 #### Exam guide · 1.1
 
@@ -56,9 +52,9 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **Writing order:** definition → motorcycle → formation steps → Section 10 → conclusion. Acceptance makes a promise; it does not, by itself, establish enforceability.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:1.1:1 -->
+<!-- study-copy:1.1:1 -->
 
 ## What to Write for 5 Marks — Formation of Contract
 
@@ -91,13 +87,13 @@ A valid contract requires the following elements:
 
 ### 4. Illustration
 
-A offers to sell his motorcycle to B for ₹1 lakh. B accepts the offer. If all the requirements of Section 10 are satisfied, a valid contract is formed.
+A offers B a particular motorcycle for ₹1 lakh. B replies, “I accept,” without changing the price. A promises delivery in return for B’s promise to pay. If Section 10 is satisfied, the agreement is enforceable even before they exchange the keys and money.
 
 ### 5. Conclusion
 
 An agreement becomes a valid contract when it satisfies the essential legal requirements and becomes enforceable by law.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -128,8 +124,6 @@ An agreement becomes a valid contract when it satisfies the essential legal requ
 - **Winter 2025 NCBS · 6366 · supplementary · Q2 · 10 marks** — What is a contract? What are the essential requirements of a valid contract?
 - **May 2024 · scheme unconfirmed · Q3 · 10 marks** — "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-1-2) · [PDF p. 2](../revision/Contract-I-Illustrations.pdf#page=2)
-
 > **Reading guide:** For the two Winter 2025 Q2 prompts, lead with the essentials. For May 2024 Q3, start with [1.3](#lesson-1-3) and use heading 6 below for the original comparison.
 
 #### Exam guide · 1.2
@@ -157,9 +151,9 @@ An agreement becomes a valid contract when it satisfies the essential legal requ
 
 **Recall in two lines:** O–I–C–C–F: offer and acceptance, intention, consideration, capacity, free consent. O–C–P–V–F: object, certainty, possibility, no express voidness, formalities. For May Q3 start with [the proposition in 1.3](#lesson-1-3).
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:1.2:1 -->
+<!-- study-copy:1.2:1 -->
 
 ## Part 1/3 — Model Answer (10 Marks)
 
@@ -197,11 +191,9 @@ Agreement + Legal Enforceability
 
 ### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000. B accepts the offer and agrees to pay the amount.
+A offers to sell his motorcycle to B for ₹1,00,000. B accepts that price without adding a condition. Both are competent adults acting freely, and the motorcycle belongs to A.
 
-Both parties are competent, their consent is free, and the object and consideration are lawful.
-
-Therefore, it constitutes a valid contract.
+A’s promise to deliver the motorcycle and B’s promise to pay are consideration for each other. The sale is lawful and not expressly void. It therefore satisfies Section 10: each party can require the other to perform as agreed.
 
 ---
 
@@ -403,7 +395,7 @@ Thus, legal enforceability is the fundamental distinction between an agreement a
 - **29** — Certainty
 - **56** — Possibility of Performance
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -432,8 +424,6 @@ Thus, legal enforceability is the fundamental distinction between an agreement a
 
 - **May 2024 · scheme unconfirmed · Q3 · 10 marks** — "All contracts are agreement but all agreements are not contract." Write in detail essentials of formation of contract.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-1-3) · [PDF p. 2](../revision/Contract-I-Illustrations.pdf#page=2)
-
 **Additional exam answer · separate from the original chat**
 
 #### 1. Introduction
@@ -446,7 +436,9 @@ Under Section 2(e), promises forming consideration for each other constitute an 
 
 #### 3. Illustration
 
-A and B agree to bring different dishes to a dinner with friends. Ordinarily they do not mean to sue if someone forgets. Now B accepts A’s offer to cater the same dinner for an agreed fee. Assuming all legal requirements are met, A can enforce the bargain. The occasion stayed the same; the nature of the undertaking changed.
+A tells B, “I’ll bring dinner if you bring dessert.” They are friends planning a meal and do not intend legal consequences. If B forgets dessert, A cannot ordinarily sue.
+
+For the same dinner, A hires B as a caterer for an agreed fee. B accepts the booking. Assuming the other legal requirements are met, A can enforce this promise. The occasion is the same; the second agreement creates a legal obligation.
 
 ```text
     +-------------------------------+
@@ -503,8 +495,6 @@ See [1.2](#lesson-1-2) for the original detailed explanation of all ten essentia
 
 - **November 2023 · scheme unconfirmed · Q9 · 10 marks** — Explain the difference between Valid, Void and Voidable Contract and the legal effects of each one of them.
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-1-4) · [PDF p. 25](../revision/Contract-I-Illustrations.pdf#page=25)
-
 #### Exam guide · 1.4
 
 **One hall, four outcomes.** Each row is a different version of the same booking of a particular hall for ₹1 lakh. Assume no alternative venue or agreed risk clause.
@@ -520,9 +510,9 @@ See [1.2](#lesson-1-2) for the original detailed explanation of all ten essentia
 
 **Related provisions:** 2(a) proposal · 2(b) acceptance and promise · 2(d) consideration · 2(e) agreement · 2(g) void agreement · 2(h) contract · 2(i) voidable contract · 2(j) contract becoming void. For voidability distinguish Section 19 (coercion, fraud, misrepresentation) from Section 19A (undue influence).
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:1.4:1 -->
+<!-- study-copy:1.4:1 -->
 
 ## Q. Distinguish between Valid, Void and Voidable Contracts. Explain their legal effects. (10 Marks)
 
@@ -584,11 +574,7 @@ A valid contract is an agreement which satisfies all the essential requirements 
 
 ### Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000. B accepts the offer.
-
-Both parties are adults, of sound mind and have given their consent freely.
-
-Therefore, it is a valid contract.
+A offers his motorcycle to B for ₹1,00,000. B accepts without conditions. Both are competent adults, act freely and agree to a lawful sale. The agreement binds both parties: A must deliver and B must pay as agreed.
 
 ### Legal Effects
 
@@ -623,11 +609,7 @@ A void contract is a contract which was originally valid but subsequently become
 
 ### Illustration
 
-A agrees to rent his marriage hall to B for a wedding on 25 December.
-
-Before the wedding, the marriage hall is completely destroyed by an accidental fire, without the fault of either party.
-
-The contract becomes void because performance has become impossible.
+A agrees to let B use a particular marriage hall on 25 December. Before the wedding, an accidental fire destroys it without either party’s fault. No contractual term covers that risk. The agreement was enforceable when made but becomes void when the hall is destroyed.
 
 ### Legal Effects
 
@@ -647,7 +629,7 @@ According to Section 2(g):
 
 A void agreement is unenforceable from the beginning.
 
-**Example:** An agreement to commit theft.
+**Example:** A promises B money to steal a motorcycle. Neither can enforce the bargain, because its object was unlawful from the outset.
 
 **Case Law: Mohori Bibee v. Dharmodas Ghose (1903)**
 
@@ -683,16 +665,9 @@ The relevant legal effects are governed by Sections 19 and 19A, subject to their
 
 ### Illustration
 
-A threatens to kill B unless B agrees to sell his house worth ₹50 lakh for ₹10 lakh.
+A threatens to kill B unless B sells a house worth ₹50 lakh for ₹10 lakh. B signs because of the threat.
 
-B agrees because of fear.
-
-The contract is voidable at the option of B because his consent was obtained through coercion.
-
-B has two options:
-
-- Accept and continue the contract.
-- Cancel the contract.
+The threat, not the low price alone, makes the sale voidable. B may affirm the agreement or rescind it. A cannot use A’s own threat to cancel the sale.
 
 ### Legal Effects
 
@@ -788,7 +763,7 @@ This is a suggested layout, not a compulsory page count.
 
 **Don't skip the comparison table or legal effects**, as the question specifically asks for both.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 

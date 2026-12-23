@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 5 illustrations](../revision/Contract-I-Illustrations.md#a-5) · [Other examples](../revision/Contract-I-Illustrations.md#b-5) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=8)
-
 [Undue influence · proof and examples](#lesson-5-3) · [Rapid revision](#rapid-revision) · [Print page 5](../revision/Contract-I-Rapid-Revision.pdf#page=5)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -20,7 +18,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -32,17 +30,15 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 - **Winter 2024 NEP · 11538 · Q9 (by sequence) · 10 marks** — Explain the terms consent and free consent. State the various circumstances under which the consent is said not to be free.
 
-[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-5-1) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-5-1-2) · [PDF p. 31](../revision/Contract-I-Illustrations.pdf#page=31)
-
 > **Reading guide:** The question number is by sequence. The second passage is the earlier explanation of the provisions.
 
 #### Exam guide · 5.1
 
 **Use two questions in order.** If A means the blue motorcycle and B means another one, and the ambiguity cannot be resolved, they did not agree to the same subject. If they both mean the same bike but a threat caused B to agree, there is consent, but it is not free. Contrast Sections 13 and 14 before listing the five causes.
 
-**Original answer · 21 December 2026**
+**Lesson · 21 December 2026**
 
-<!-- original:5.1:1 -->
+<!-- study-copy:5.1:1 -->
 
 ## Question 2 — Winter 2024
 **Q9 — 10 Marks**
@@ -65,9 +61,7 @@ According to Section 13:
 
 This is called **Consensus ad idem**, meaning meeting of minds.
 
-**Example:** A agrees to sell his RR310 motorcycle to B for ₹1 lakh. B agrees to purchase the same motorcycle for the same price.
-
-Both parties understand the same transaction. Therefore, consent exists.
+**Example:** A offers to sell his RR310 to B for ₹1 lakh. B accepts, referring to the very same motorcycle and price. They agree on the same thing in the same sense, so consent exists under Section 13.
 
 ### 3. Meaning of Free Consent — Section 14
 
@@ -87,7 +81,7 @@ The factor must have actually caused the person to give consent.
 
 Coercion means obtaining consent through unlawful threats, prohibited acts or unlawful detention of property.
 
-**Example:** A threatens to kill B unless B transfers his land to A.
+**Example:** A threatens to kill B unless B transfers land to A. B understands the deed but signs only because of the threat. Consent exists, but it is not free.
 
 **Case:** Ranganayakamma v. Alwar Setti.
 
@@ -106,7 +100,7 @@ It may arise in relationships such as:
 
 The relationship alone is not sufficient. There must be an improper use of that influence.
 
-**Example:** A spiritual guru uses his influence over a dependent follower to obtain her entire property for himself.
+**Example:** A spiritual adviser controls a dependent follower’s financial decisions. He exploits that trust to obtain all her property for himself. The abuse of his influence for personal gain, not his position alone, is the decisive fact.
 
 **Case:** Mannu Singh v. Umadat Pande.
 
@@ -123,25 +117,13 @@ Fraud includes:
 - Making a promise without intending to fulfil it.
 - Committing an act intended to deceive.
 
-**Example:** A knows that his car has suffered a major accident. He deliberately hides this fact and tells B that the car has never been involved in an accident.
-
-B purchases the car believing A's statement.
-
-This is fraud.
-
-**Effect:** Generally voidable under Section 19.
+**Example:** A knows a car has been in a serious accident. A hides the repair records and tells B it has never been damaged. B buys it in reliance on that statement. The deliberate lie induced B’s consent and makes the sale voidable at B’s option under Section 19.
 
 ### D. Misrepresentation — Section 18
 
 Misrepresentation includes making an incorrect statement without intending to deceive, believing the statement to be true despite insufficient grounds.
 
-**Example:** A purchases a second-hand motorcycle. The previous owner tells him that it has never been involved in an accident.
-
-Without verifying this information, A later sells the motorcycle to B and honestly repeats the statement. It turns out to be false.
-
-This may amount to misrepresentation.
-
-**Effect:** Generally voidable under Section 19, subject to its exceptions.
+**Example:** A buys a used motorcycle and, relying only on the previous owner’s word, tells B as a fact that it has never been in an accident. A honestly believes this, but has no adequate basis for the claim. B relies on it and buys the motorcycle. The statement proves false. This can amount to misrepresentation, subject to the rules in Section 19.
 
 **Important difference:**
 - Fraud — The person knows the statement is false and intends to deceive.
@@ -155,9 +137,7 @@ Mistake means an incorrect belief regarding a fact or law.
 
 Both parties are mistaken about a fact essential to the agreement.
 
-**Example:** A agrees to sell a horse to B. Unknown to both parties, the horse had already died before the agreement.
-
-**Effect:** Agreement is void.
+**Example:** A agrees to sell B a particular horse. Unknown to either, the horse died before the sale was agreed. The mistake concerns whether the horse exists, not how much it is worth. The agreement is void under Section 20.
 
 **ii. Mistake of Law — Section 21**
 
@@ -175,7 +155,7 @@ Only one party is mistaken about a matter of fact.
 
 Free consent ensures that parties enter into contractual obligations voluntarily. In the absence of free consent, an agreement may be void or voidable depending upon the nature of the defect.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier provision map and illustrations · 21 December 2026</summary>
@@ -252,17 +232,15 @@ Free consent ensures that parties enter into contractual obligations voluntarily
 
 - **May 2024 · scheme unconfirmed · Q5 · 10 marks** — What is Consent? Under what circumstances the contract is said to be free?
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-5-1b) · [PDF p. 32](../revision/Contract-I-Illustrations.pdf#page=32)
-
 > **Reading guide:** “Question 2” in this earlier lesson refers to the Winter 2024 answer immediately above (5.1), not May Q2.
 
 #### Exam guide · 5.1b
 
 **Answer the affirmative wording.** Define consent under Section 13. Then explain when it is free by taking each cause in Section 14 in turn. End with the legal effect: coercion can give a right to avoid, whereas a shared mistake on an essential fact can make the agreement void. Do not say every defect produces the same remedy.
 
-**Original answer · 21 December 2026**
+**Lesson · 21 December 2026**
 
-<!-- original:5.1b:1 -->
+<!-- study-copy:5.1b:1 -->
 
 ## Question 3 — May 2024
 **Q5 — 10 Marks**
@@ -312,20 +290,17 @@ In the examination, expand each of these five points with the definitions and ex
 
 ### 5. Example
 
-A agrees to sell his house to B for ₹10 lakh because B threatens to harm A's family.
+B threatens to harm A’s family unless A sells a house for ₹10 lakh. A signs out of fear.
 
-- Both parties understand the property and price.
-- Therefore, consent exists.
-- However, consent is obtained through coercion.
-- Therefore, free consent does not exist.
+**Consent exists:** A and B mean the same house and the same price.
 
-The contract is voidable at A's option.
+**Free consent is absent:** The threat caused A to agree. A, as the affected party, may avoid the sale.
 
 ### 6. Conclusion
 
 Every valid contract requires free consent. Mere agreement between the parties is insufficient if their consent has been improperly obtained.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -354,13 +329,11 @@ Every valid contract requires free consent. Mere agreement between the parties i
 
 - **November 2023 · scheme unconfirmed · Q4 · 10 marks** — Explain consent as an element of a valid contract and give suitable case laws in support of your answer.
 
-[Examples from the lesson](../revision/Contract-I-Illustrations.md#illustration-5-1c) · [PDF p. 32](../revision/Contract-I-Illustrations.pdf#page=32)
-
 #### Exam guide · 5.1c
 
 **Lead with the case, not a catalogue.** Identify the two ships called *Peerless* in *Raffles*. The unresolved identity of the ship mattered because the parties attached different meanings to an essential term. Contrast *Ranganayakamma*: improper pressure, not uncertainty over the subject matter, was the problem.
 
-**Original answer · 21 December 2026**
+**Lesson · 21 December 2026**
 
 <!-- original:5.1c:1 -->
 
@@ -445,7 +418,7 @@ Consent forms the basis of every agreement, while free consent is necessary for 
 <details>
 <summary>Separate lesson on consent and free consent · 21 December 2026</summary>
 
-<!-- original:5.1c:2 -->
+<!-- study-copy:5.1c:2 -->
 
 ## 1. Definition of Consent
 
@@ -457,22 +430,9 @@ This principle is known as **Consensus ad idem**, which means **meeting of minds
 
 ## 2. Simple Explanation
 
-Imagine you own two motorcycles:
-- TVS Apache RR310
-- Royal Enfield Classic 350
+You own a Royal Enfield Classic 350 and a TVS Apache RR310. You tell a friend, “I will sell you my bike for ₹1 lakh.” Your friend agrees.
 
-You tell your friend, "I will sell you my bike for ₹1 lakh."
-
-Your friend agrees.
-
-However:
-- You intend to sell your Royal Enfield.
-- Your friend intends to purchase your RR310.
-- Neither specifies which motorcycle, and the circumstances do not clarify it.
-
-Although both of you have agreed to the price, you have not agreed upon the same motorcycle.
-
-**Therefore, there is no consent and no valid contract.**
+You mean the Royal Enfield; your friend means the RR310. Neither the words nor the circumstances identify which bike is meant. Even though the price matches, there is no agreement on the subject matter and therefore no consent.
 
 ## 3. Essentials of Consent
 
@@ -511,14 +471,9 @@ The court held that there was no binding contract because the parties had not ag
 
 **Example:**
 
-You agree to sell your RR310 for ₹1 lakh because someone threatens to kill you.
+Both parties identify the RR310 and agree on ₹1 lakh. This time, however, the buyer threatens to kill you unless you sell.
 
-- Both understand which motorcycle is being sold.
-- Both understand the price.
-- Therefore, consent exists.
-- However, your consent is obtained through coercion.
-
-**Result: Consent exists, but free consent does not. The contract is voidable at your option.**
+You agree on the same motorcycle, so consent exists. The threat caused your consent, so it is not free. The agreement is voidable at your option.
 
 ## 6. Remember for the Examination
 
@@ -529,7 +484,7 @@ You agree to sell your RR310 for ₹1 lakh because someone threatens to kill you
 - **Case law** — Raffles v. Wichelhaus (1864)
 - **No consent** — No agreement
 
-<!-- end original -->
+<!-- end study-copy -->
 
 </details>
 
@@ -596,17 +551,15 @@ Section 22  — Unilateral Mistake
 
 - **Winter 2025 NEP · 11556 · Q1(e) · 5 marks inferred** — Write a short note on: Coercion
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-2) · [PDF p. 8](../revision/Contract-I-Illustrations.pdf#page=8)
-
 > **Reading guide:** The short note is followed by the earlier explanation of related provisions and authorities.
 
 #### Exam guide · 5.2
 
 **Show the link to the agreement.** A unlawfully keeps B’s gold until B signs a sale agreement. Section 15 covers pressure through property, not only physical violence. If that pressure induced agreement, B may avoid it under Section 19. Distinguish returning a benefit after rescission (64) from repayment of money paid under coercion (72).
 
-**Original answer · 21 December 2026**
+**Lesson · 21 December 2026**
 
-<!-- original:5.2:1 -->
+<!-- study-copy:5.2:1 -->
 
 ## Question 1 — Winter 2025
 **Q1(e) — 5 Marks (Short Note)**
@@ -628,10 +581,10 @@ It is defined under **Section 15 of the Indian Contract Act, 1872**.
 
 ### 3. Examples
 
-- A threatens to kill B unless B sells his house for ₹5 lakh. B agrees out of fear.
-- A refuses to return B's gold jewellery unless B signs an agreement.
+- **Threat to a person:** A threatens to kill B unless B sells his house for ₹5 lakh. B signs because of the threat.
+- **Unlawful detention of property:** A wrongfully keeps B’s gold jewellery and refuses to return it unless B signs an agreement. B signs to recover the jewellery.
 
-Both are examples of coercion.
+In both cases B understands the terms but does not choose freely. The coercion under Section 15 makes the contract voidable at B’s option under Section 19.
 
 ### 4. Landmark Case
 
@@ -653,7 +606,7 @@ Under **Section 72**, money paid or goods delivered under coercion must be retur
 
 **Remember:** Coercion makes a contract voidable, not automatically void.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier lesson: provisions, cases and legal effects · 21 December 2026</summary>
@@ -742,15 +695,13 @@ Explanation: it does not matter whether that law is in force in the place where 
 
 - **Winter 2025 NCBS · 6366 · supplementary · Q9 · 10 marks** — Discuss the essential ingredients of fraud under the Indian Contract Act, 1872 and explain how the Court should proceed in case where there is allegation of fraud, with relevant case laws.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-5) · [PDF p. 9](../revision/Contract-I-Illustrations.pdf#page=9)
-
 #### Exam guide · 5.5
 
 **The question has two halves.** First classify the conduct under Section 17. Then explain the court’s steps: require particulars under Order VI Rule 4 CPC → test the evidence of intention and reliance → decide whether consent was caused → apply Section 19. A seller altering an odometer is active deception. The ordinary-diligence exception is not a general defence to active fraud.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:5.5:1 -->
+<!-- study-copy:5.5:1 -->
 
 **Part 2/4 — Examination Answer**
 
@@ -770,15 +721,9 @@ In simple words, fraud means intentionally deceiving another person to obtain hi
 
 ### 3. Illustration
 
-A wants to sell his motorcycle to B for ₹1,50,000.
+A’s motorcycle has travelled 50,000 km. Before showing it to B, A deliberately changes the odometer to 10,000 km. Believing the lower reading, B agrees to pay ₹1,50,000.
 
-The motorcycle has actually travelled 50,000 km. However, A deliberately changes the odometer reading to 10,000 km to obtain a higher price.
-
-B believes the reading and purchases the motorcycle.
-
-Here, A has intentionally concealed the actual mileage and deceived B.
-
-Therefore, fraud has been committed, and the contract is voidable at the option of B.
+The altered reading is evidence of deliberate concealment under Section 17. Because it induced the purchase, B may avoid the sale under Section 19. If B already knew the true mileage and bought it anyway, the deception would not have caused B’s consent.
 
 ### 4. Essential Ingredients of Fraud
 
@@ -917,7 +862,7 @@ Remember **FAPOL**.
 
 **Remember: Fraud makes a contract VOIDABLE, not automatically VOID.**
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -946,15 +891,13 @@ Remember **FAPOL**.
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-4) · [PDF p. 9](../revision/Contract-I-Illustrations.pdf#page=9)
-
 #### Exam guide · 5.4
 
 **Compare belief and effect.** The seller gives an unsupported mileage figure honestly believed to be true. Check the precise Section 18 ground, inducement and the ordinary-diligence exception in Section 19. An error which did not influence the buyer does not justify avoidance on this basis.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:5.4:1 -->
+<!-- study-copy:5.4:1 -->
 
 ## 1. Misrepresentation and Its Consequences
 
@@ -973,13 +916,9 @@ According to **Section 18 of the Indian Contract Act, 1872**, misrepresentation 
 
 ### 3. Illustration
 
-A sells his motorcycle to B for ₹1,50,000.
+A sells a motorcycle to B for ₹1,50,000. Without checking its history, A confidently says, “It has never been in an accident.” A believes this, but the service record later reveals a serious accident. B bought the motorcycle because of that assurance.
 
-A tells B that the motorcycle has never met with an accident. A honestly believes this statement but has no adequate information to support it.
-
-B purchases the motorcycle relying upon this statement. Later, B discovers that the motorcycle had previously met with a serious accident.
-
-Here, A has committed misrepresentation without an intention to deceive.
+A made an unsupported assertion believed to be true. This is misrepresentation under Section 18. B may ordinarily avoid the sale under Section 19, subject to the ordinary-diligence exception.
 
 ### 4. Types of Misrepresentation
 
@@ -1020,7 +959,7 @@ Misrepresentation affects free consent even though there is no intention to dece
 
 **Quick Revision:** Misrepresentation = Innocent misleading statement.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1049,15 +988,13 @@ Misrepresentation affects free consent even though there is no intention to dece
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-6) · [PDF p. 10](../revision/Contract-I-Illustrations.pdf#page=10)
-
 #### Exam guide · 5.6
 
 **Use the same motorcycle twice.** Deliberately reducing its displayed mileage to induce a sale points to fraud. Giving an unwarranted but honestly believed mileage figure may be misrepresentation. Compare knowledge, intention, reliance and remedies, rather than simply labelling one statement false.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:5.6:1 -->
+<!-- study-copy:5.6:1 -->
 
 ## 2. Difference Between Fraud and Misrepresentation
 
@@ -1080,11 +1017,13 @@ Misrepresentation includes misleading statements or conduct without an intention
 
 ### 3. Illustration
 
-**Fraud:** A knows that his motorcycle has travelled 50,000 km but deliberately informs B that it has travelled only 10,000 km.
+A sells B a motorcycle that has travelled 50,000 km. B buys it because A says it has travelled only 10,000 km.
 
-**Misrepresentation:** A honestly believes that the motorcycle has travelled only 10,000 km and tells B so without having sufficient information. In reality, it has travelled 50,000 km.
+**Fraud:** A has read the service record and knows the statement is false.
 
-The first situation involves intentional deception, whereas the second involves an innocent false statement.
+**Misrepresentation:** A honestly believes the previous owner’s account and states it as a fact without sufficient grounds.
+
+The mileage and B’s reliance are identical. What changes is whether A believed the statement to be true.
 
 ### 4. Distinction Between Fraud and Misrepresentation
 
@@ -1143,7 +1082,7 @@ Fraud             = Knows the truth but deceives.
 Misrepresentation = Believes the false statement is true.
 ```
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1172,15 +1111,13 @@ Misrepresentation = Believes the false statement is true.
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-7) · [PDF p. 10](../revision/Contract-I-Illustrations.pdf#page=10)
-
 #### Exam guide · 5.7
 
 **Ask who was wrong and about what.** Both sides mistakenly assume the specific horse still exists: test Section 20. An opinion about value is different. Mistake of Indian law generally gives no avoidance under Section 21; foreign law is treated as fact. One party’s factual error alone does not suffice under Section 22.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:5.7:1 -->
+<!-- study-copy:5.7:1 -->
 
 ## 3. Mistake of Fact and Mistake of Law
 
@@ -1199,13 +1136,9 @@ The Indian Contract Act, 1872, deals with mistake under Sections 20, 21 and 22.
 
 ### 3. Illustration
 
-A agrees to sell his horse to B for ₹50,000.
+A agrees to sell a particular horse to B for ₹50,000. Both believe the horse is alive. It had died the previous night, before either party agreed to the sale.
 
-Unknown to both parties, the horse had already died before the agreement was made.
-
-Both parties are mistaken regarding the existence of the subject matter.
-
-Therefore, the agreement is void under Section 20.
+The mistake concerns the existence of the horse, not its market value. Both parties were mistaken about an essential fact, so the agreement is void under Section 20. There was never a valid contract to discharge later.
 
 ### 4. Types of Mistake
 
@@ -1278,7 +1211,7 @@ The legal effect of a mistake depends upon its nature. A bilateral mistake regar
 - **Section 21** — Mistake of law.
 - **Section 22** — One party mistaken.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1307,15 +1240,13 @@ The legal effect of a mistake depends upon its nature. A bilateral mistake regar
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-8) · [PDF p. 10](../revision/Contract-I-Illustrations.pdf#page=10)
-
 #### Exam guide · 5.8
 
 **Look past the signature.** Did the executant understand the nature and consequences of the instrument? In a protected transaction the person relying on the deed must establish informed execution. Compare what was explained with what was signed. A thumb impression alone cannot answer that question.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:5.8:1 -->
+<!-- study-copy:5.8:1 -->
 
 ## 4. Contracts with Pardanashin Women
 
@@ -1336,13 +1267,9 @@ The legal protection is based on her actual circumstances and vulnerability, not
 
 ### 3. Illustration
 
-A is a Pardanashin woman who owns agricultural land.
+A, a pardanashin woman, owns agricultural land. Her relative B says that a document merely authorises him to manage it. A puts her thumb impression on it. The document actually transfers the land to B.
 
-Her relative B asks her to put her thumb impression on a document by telling her that it is a document for managing her property.
-
-In reality, the document transfers ownership of the property to B.
-
-If B cannot establish that A understood the true nature and consequences of the transaction and freely consented, the document may not be binding upon her.
+The thumb impression shows that A marked the document, not that she understood the transfer. Where the protective rule applies, B must show that A understood the nature and effect of the deed and executed it freely. Without that proof, B cannot rely on the mark alone.
 
 ### 4. Legal Protection Available to Pardanashin Women
 
@@ -1388,7 +1315,7 @@ A Pardanashin woman is not automatically incompetent to contract. However, the l
 
 > Mere execution of a document is not sufficient; understanding of its contents must also be established.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1420,8 +1347,6 @@ These are later Markdown study notes, not a recovered previous-year answer.
 **Sony Notes: p. 31 · No standalone PYQ found · 5 marks suggested for revision**  
 **Law:** Sections 16 and 19A
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-5-3) · [PDF p. 9](../revision/Contract-I-Illustrations.pdf#page=9)
-
 #### 1. Introduction
 
 Confidence or dependence can give one person power over another’s decisions. The law addresses abuse of that power.
@@ -1432,7 +1357,9 @@ Under Section 16, one party must be able to dominate the will of the other and m
 
 #### 3. Illustration
 
-A seriously ill patient depends on a medical adviser. The adviser exploits that dependence to procure an exorbitant payment unrelated to the treatment. The patient can seek to set the arrangement aside.
+B, a seriously ill patient, depends on medical adviser A. A uses that dependence to make B agree to pay an excessive sum unrelated to treatment.
+
+A used the power to dominate B’s will to gain an unfair advantage. That is undue influence under Section 16. B may ask the court to set the agreement aside under Section 19A. An ordinary fee freely agreed to would not, by itself, show undue influence.
 
 **Flowchart · Apply the rule**
 

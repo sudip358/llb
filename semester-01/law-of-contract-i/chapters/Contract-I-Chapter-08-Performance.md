@@ -4,11 +4,9 @@
 
 ## Previous-year questions
 
-[Chapter 8 illustrations](../revision/Contract-I-Illustrations.md#a-8) · [Other examples](../revision/Contract-I-Illustrations.md#b-8) · [Illustration book · PDF](../revision/Contract-I-Illustrations.pdf#page=14)
-
 [Rapid revision](#rapid-revision) · [Print page 8](../revision/Contract-I-Rapid-Revision.pdf#page=8)
 
-Select an answer number. A dedicated exam answer, where available, is linked first. Dated answers keep the original preparation; exam guides and additional answers are separate.
+Select an answer number. A dedicated exam answer, where available, is linked first. The examples are part of each answer. Exam guides and additional answers are labelled separately.
 
 | Paper | Question | Marks | Question or short-note topic | Answer |
 |---|---|---|---|---|
@@ -19,7 +17,7 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 **How to read the marks:** Short-note values are inferred from 20 marks for any four. A shared total belongs to the whole numbered question, not to each part. The Winter 2025 NCBS paper is supplementary, not an additional NEP year.
 
-**Text note:** The dated passages below preserve the wording, heading order and examples of the earlier lessons. The paper labels, navigation and any additional revision diagrams are separate. Some older lessons use a different heading sequence or refer to the papers known at the time. The paper list above reflects the later scans.
+**Text note:** The dates identify the earlier lessons. The illustrations have been revised in place; question labels follow the paper scans. The original wording is preserved in the archive.
 
 ---
 
@@ -31,15 +29,13 @@ Select an answer number. A dedicated exam answer, where available, is linked fir
 
 - **May 2024 · scheme unconfirmed · Q7 · 10 marks** — What is meant by performance of the contract? Who can perform the contract under the Indian Contract Act?
 
-[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-8-1) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-8-1-2) · [PDF p. 33](../revision/Contract-I-Illustrations.pdf#page=33) · [PDF p. 34](../revision/Contract-I-Illustrations.pdf#page=34)
-
 #### Exam guide · 8.1
 
 **Who may perform?** Start with Section 37. The named artist must paint a personal portrait; a competent substitute can ordinarily perform an ordinary delivery under Section 40. Death does not erase every transferable obligation. Once the promisee accepts performance of the promise from a third person, Section 41 prevents another demand against the promisor. Then address joint promises.
 
-**Original answer · 21 December 2026**
+**Lesson · 21 December 2026**
 
-<!-- original:8.1:1 -->
+<!-- study-copy:8.1:1 -->
 
 ## Q. What is meant by performance of contract? Who can perform the contract under the Indian Contract Act?
 
@@ -57,14 +53,7 @@ According to Section 37 of the Indian Contract Act, 1872:
 
 ### Simple Example
 
-You agree to sell your RR310 motorcycle to Rahul for ₹1,50,000.
-
-- You deliver the motorcycle to Rahul.
-- Rahul pays you ₹1,50,000.
-
-Both parties have fulfilled their obligations.
-
-This is called **performance of contract**.
+You agree to sell your RR310 to Rahul for ₹1,50,000. You hand over the motorcycle and Rahul pays the full price. Each has done what was promised. This is actual performance, not merely an offer to perform.
 
 ### Important Terminology
 
@@ -83,17 +72,13 @@ There are two types of performance.
 
 When the parties actually fulfil their contractual obligations according to the terms of the contract, it is known as actual performance.
 
-**Example:** A agrees to deliver 100 bags of rice to B for ₹50,000. A delivers the rice and B pays the agreed amount.
-
-Both parties have completed their obligations.
+**Example:** A promises to deliver 100 bags of rice to B for ₹50,000. B receives all 100 bags and pays the full amount. Neither party has any part of that exchange left to perform.
 
 ### B. Attempted Performance or Tender — Section 38
 
 When the promisor offers to perform his obligation, but the promisee refuses to accept it, it is called attempted performance or tender.
 
-**Example:** A agrees to deliver 100 bags of rice to B on 10 January. A brings the rice to the agreed place and time, but B refuses to accept it.
-
-If the offer is valid, A is not responsible for the resulting non-performance and does not lose his rights under the contract.
+**Example:** A brings all 100 bags of rice to the agreed place on 10 January, at the proper time, and offers B a reasonable opportunity to inspect them. B refuses without justification. A made a valid tender and is not responsible for the non-delivery caused by B’s refusal.
 
 ### Essentials of a Valid Tender
 
@@ -117,9 +102,7 @@ He cannot transfer his obligation to another person without the other party's ag
 
 **Example:**
 
-A famous singer agrees to perform at a wedding for ₹5 lakh.
-
-The singer cannot send another singer in his place without the consent of the organiser.
+A wedding organiser engages a particular singer for ₹5 lakh. The singer sends a substitute without consent. Even if the substitute is equally talented, the organiser need not accept: the promise required the chosen singer’s personal performance.
 
 Similarly:
 
@@ -135,9 +118,7 @@ When the contract does not involve personal skill or qualifications, the promiso
 
 **Example:**
 
-A agrees to deliver 100 bags of cement to B.
-
-A can send his employee or delivery agent to deliver the cement.
+A agrees to deliver 100 bags of cement to B. A’s employee delivers all 100 conforming bags at the agreed time and place. B cannot reject them merely because A did not drive the truck personally.
 
 Personal performance by A is not necessary.
 
@@ -149,11 +130,7 @@ Their liability is generally limited to the property inherited from the deceased
 
 **Example:**
 
-A borrows ₹1 lakh from B and dies before repayment.
-
-A's legal representatives may be required to repay the debt from the estate inherited from A.
-
-However, they are not ordinarily personally liable beyond the inherited estate.
+A borrows ₹1 lakh from B and dies before repayment. The debt does not disappear simply because A has died. B may ordinarily pursue the claim against A’s estate through the legal representatives, not their unrelated personal savings.
 
 **Exception:** If A was a famous painter who agreed to paint B's portrait and subsequently died, his legal representatives cannot be compelled to paint it.
 
@@ -163,13 +140,7 @@ When the promisee accepts performance of a promise from a third person, he canno
 
 **Example:**
 
-A owes B ₹50,000.
-
-C, who is A's friend, pays ₹50,000 to B on behalf of A.
-
-B accepts the payment in satisfaction of A's debt.
-
-B cannot subsequently demand the same ₹50,000 from A.
+A owes B ₹50,000. C pays B ₹50,000 on A’s behalf, and B accepts it in full satisfaction. Under Section 41, B cannot demand the same payment again from A. C’s mere offer, without B’s acceptance, would not settle the debt.
 
 ### E. Joint Promisors — Sections 42 and 43
 
@@ -181,11 +152,7 @@ The person who performs the obligation can ordinarily claim contribution from th
 
 **Example:**
 
-A, B and C jointly borrow ₹3 lakh from D.
-
-D can recover the entire ₹3 lakh from A alone.
-
-After paying the amount, A can ordinarily recover the respective contributions from B and C.
+A, B and C jointly borrow ₹3 lakh from D. Unless they expressly agreed otherwise, D may recover the entire ₹3 lakh from A. If they share equally and A pays it all, A may ordinarily recover ₹1 lakh each from B and C.
 
 ---
 
@@ -249,7 +216,7 @@ Suggested answer structure, not an official marking scheme:
 - Case law — **1 mark**
 - Conclusion — **1 mark**
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -278,17 +245,15 @@ Suggested answer structure, not an official marking scheme:
 
 - **May 2024 · scheme unconfirmed · Q1(d) · 5 marks inferred** — Write a short note on: Time is an essence to contract
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-6) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
-
 > **Reading guide:** Use the first answer, which was the corrected version with separate Introduction and Definition. The earlier version is kept for comparison.
 
 #### Exam guide · 8.6
 
 **Section 55 has three consequences.** A missed essential deadline gives the promisee a choice over what remains, not automatic cancellation. If time is not essential, proven delay loss may be compensable. If the promisee could avoid for lateness but accepts late performance, notice of the intention to claim delay compensation must be given at acceptance.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:8.6:1 -->
+<!-- study-copy:8.6:1 -->
 
 ## Q. Write a short note on Time as the Essence of Contract. (5 Marks)
 
@@ -308,13 +273,9 @@ According to Section 55, when time is essential and the promisor fails to perfor
 
 ### 3. Illustration
 
-A agrees to supply a wedding cake to B on 10 January before 6 PM for B's wedding.
+B orders a wedding cake from A for the reception on 10 January. A knows it must arrive before 6 p.m. A brings it on 11 January, after the wedding is over.
 
-However, A delivers the cake on 11 January, after the wedding ceremony is over.
-
-In this case, the purpose of the contract is defeated because of delayed performance.
-
-Therefore, time is the essence of the contract, and B is entitled to avoid the contract.
+The cake may be perfectly made, but it can no longer serve the agreed purpose. Time was essential. Under Section 55, B may reject the late delivery and avoid the unperformed part. If B accepts it, B must give notice at acceptance to preserve a claim for delay compensation in these circumstances.
 
 ---
 
@@ -446,7 +407,7 @@ State of Maharashtra (1979).
 **For 10 Marks:**
 - Write the complete answer above, including the determining factors, detailed illustrations and landmark judgment.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 <details>
 <summary>Earlier preparation of the same topic · 22 December 2026</summary>
@@ -620,8 +581,6 @@ State of Maharashtra (1979)
 - **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-7a) · [PDF p. 16](../revision/Contract-I-Illustrations.pdf#page=16)
-
 > The two Q1(f) prompts come from different schemes in the same sitting, not two different years.
 
 **Additional exam answer · separate from the dated original**
@@ -636,7 +595,9 @@ Under Section 2(f) of the Indian Contract Act, 1872, reciprocal promises form th
 
 #### 3. Illustration
 
-A agrees to deliver a motorcycle to B against immediate payment. A need not hand it over if B is not ready and willing to pay. Equally, B need not pay if A is not ready and willing to deliver.
+A agrees to hand over a motorcycle to B against immediate payment. A brings the motorcycle and keys, but B says, “Give me the bike today. I will pay next week.”
+
+Section 51 allows A to withhold delivery because B is not ready to pay as agreed. Equally, if B brings the money but A cannot deliver, B need not pay first.
 
 ```text
     A is ready to deliver against cash
@@ -683,15 +644,13 @@ First identify whose duty is due. Then distinguish prevention by the other party
 - **Winter 2025 NEP · 11556 · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal Promises.
 - **Winter 2025 NCBS · 6366 · supplementary · Q1(f) · 5 marks inferred** — Write a short note on: Reciprocal promises.
 
-[Examples · 1](../revision/Contract-I-Illustrations.md#illustration-8-7) · [Examples · 2](../revision/Contract-I-Illustrations.md#illustration-8-7-2) · [PDF p. 35](../revision/Contract-I-Illustrations.pdf#page=35) · [PDF p. 36](../revision/Contract-I-Illustrations.pdf#page=36)
-
 #### Exam guide · 8.7
 
 **Draw the order.** Cash on delivery: both sides must be ready and willing (51). Foundation before roof: follow the fixed or natural order (52). Owner blocks entry: test prevention and the other party’s choice under 53. Builder omits the required first step: under 54 the defaulter cannot demand the dependent promise and may owe compensation.
 
-**Original answer · 22 December 2026**
+**Lesson · 22 December 2026**
 
-<!-- original:8.7:1 -->
+<!-- study-copy:8.7:1 -->
 
 ## 1. Meaning and Definition
 
@@ -705,14 +664,7 @@ According to **Section 2(f)** of the Indian Contract Act, 1872:
 
 ### Example
 
-You agree to sell your RR310 motorcycle to Rahul for ₹1,50,000.
-
-- You promise to deliver the motorcycle.
-- Rahul promises to pay ₹1,50,000.
-
-Your promise is consideration for Rahul's promise, and Rahul's promise is consideration for yours.
-
-These are called **reciprocal promises**.
+You promise Rahul your RR310 in exchange for ₹1,50,000. Rahul promises to pay that sum in exchange for the bike. Each promise is made in return for the other. These are reciprocal promises under Section 2(f).
 
 ---
 
@@ -724,7 +676,7 @@ There are three types.
 
 When both parties are required to perform their respective promises independently of each other's performance.
 
-**Example:** A agrees to deliver furniture to B on 10 January. B agrees to pay A on 15 January, irrespective of whether delivery has occurred, as expressly agreed.
+**Example:** A promises to deliver furniture on 10 January. B expressly agrees that payment is due on 15 January whether or not delivery has taken place. These duties are independent under the stated terms. B may still have a claim if A breaches the delivery promise.
 
 Both obligations are independent. Each party retains a remedy for the other's breach.
 
@@ -732,20 +684,13 @@ Both obligations are independent. Each party retains a remedy for the other's br
 
 When the performance of one party depends upon the prior performance of the other party.
 
-**Example:** A agrees to construct a house for B. B agrees to pay ₹20 lakh after completion of construction.
-
-A must first construct the house before demanding payment.
+**Example:** A agrees to build B’s house. The ₹20 lakh price is payable only on completion. A cannot demand that final payment merely because construction has started. B’s duty depends on completion.
 
 ### C. Mutual and Concurrent Promises
 
 When both parties are required to perform their promises simultaneously.
 
-**Example:** You order a mobile phone from Amazon using cash on delivery.
-
-- The delivery person delivers the mobile.
-- You make the payment simultaneously.
-
-Neither party is required to perform unless the other is ready and willing to perform.
+**Example:** B orders a phone on Amazon for cash on delivery. At the door, the courier is ready to hand over the parcel and B is ready to pay. The two acts are to take place together. Neither side must extend credit to the other.
 
 ---
 
@@ -755,11 +700,7 @@ Neither party is required to perform unless the other is ready and willing to pe
 
 When reciprocal promises are to be performed simultaneously, neither party is bound to perform unless the other party is ready and willing to perform.
 
-**Example:** A agrees to sell a laptop to B for ₹50,000 against immediate payment.
-
-A need not deliver the laptop unless B is ready to pay.
-
-Similarly, B need not pay unless A is ready to deliver.
+**Example:** A brings a laptop to B against immediate payment of ₹50,000. B offers to pay tomorrow. A need not hand over the laptop today. Equally, B need not pay today if A is not ready to deliver it.
 
 ### Section 52 — Order of Performance
 
@@ -767,9 +708,7 @@ When the contract expressly specifies the order of performance, the parties must
 
 If no order is specified, the nature of the transaction determines the order.
 
-**Example:** A agrees to construct a house for B for a fixed price payable on completion.
-
-A must first complete construction before claiming payment.
+**Example:** A agrees to construct a house for B, with the price payable on completion. A must first complete the house before claiming the agreed final payment. Section 52 gives effect to that sequence.
 
 ### Section 53 — Prevention of Performance
 
@@ -777,21 +716,13 @@ When one party prevents the other party from performing their promise, the contr
 
 The affected party is also entitled to compensation for the resulting loss.
 
-**Example:** A hires B to paint his house for ₹20,000.
-
-B arrives with workers and materials, but A refuses to allow them inside.
-
-B can cancel the contract and claim compensation for the loss suffered.
+**Example:** A hires B to paint a house for ₹20,000. B arrives with workers and materials, but A refuses entry. A has prevented performance. B may avoid the contract and claim compensation for resulting loss, such as wasted travel costs.
 
 ### Section 54 — Default in Performance
 
 When one party is required to perform first but fails to do so, that party cannot demand performance from the other party and must compensate the other party for any resulting loss.
 
-**Example:** A agrees to manufacture furniture for B. B promises to supply the necessary wood.
-
-B fails to supply the wood.
-
-B cannot demand completion of the furniture and must compensate A for any resulting loss.
+**Example:** B must supply the wood before A can make B’s furniture. B supplies none, then demands the finished furniture. Under Section 54, B cannot insist on A’s dependent performance and must compensate A for loss caused by that default.
 
 ---
 
@@ -850,7 +781,7 @@ You don't need to write everything above. Write:
 4. Sections 51–54 in one sentence each.
 5. Nathulal v. Phoolchand case in brief.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -879,15 +810,13 @@ You don't need to write everything above. Write:
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-2) · [PDF p. 14](../revision/Contract-I-Illustrations.pdf#page=14)
-
 #### Exam guide · 8.2
 
 **Refusal is not enough.** A offers all 100 bags of cement at the proper place and time, unconditionally, ready to deliver and allowing inspection. B refuses. Apply Section 38. Change 100 to 60 when the whole consignment is due: the same protection cannot be assumed. A rejected tender of money does not itself extinguish a debt.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:8.2:1 -->
+<!-- study-copy:8.2:1 -->
 
 ## 5. Actual Performance and Attempted Performance
 
@@ -911,19 +840,11 @@ Attempted performance is also known as **Tender**.
 
 ### 3. Illustration
 
-A agrees to deliver 100 bags of cement to B on 10 January.
+A promises to deliver 100 bags of cement to B on 10 January. At the agreed time and place, A offers all 100 bags without conditions and gives B a reasonable opportunity to inspect them.
 
-**Situation 1 — Actual Performance**
+**Actual performance:** B accepts the bags. A has completed delivery.
 
-A delivers all 100 bags on the agreed date, and B accepts them.
-
-This is actual performance.
-
-**Situation 2 — Attempted Performance**
-
-A brings all 100 bags to the agreed place and offers delivery on the agreed date, but B refuses to accept them without justification.
-
-This is attempted performance or tender.
+**Attempted performance:** B refuses them without justification. A made a valid tender. Under Section 38, A is not responsible for the resulting non-performance and does not lose contractual rights merely because B refused.
 
 ### 4. Essentials of a Valid Tender — Section 38
 
@@ -967,7 +888,7 @@ Performance offered   = Attempted Performance
 Valid offer refused   = Protection under Section 38
 ```
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -996,15 +917,13 @@ Valid offer refused   = Protection under Section 38
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-3) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
-
 #### Exam guide · 8.3
 
 **Ask who holds the right.** The promisee normally demands performance. For joint promisees trace the joint right and representatives under Section 45, subject to contrary intention. A third person permitted to deliver the goods under Section 40 does not thereby acquire the right to demand the price.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:8.3:1 -->
+<!-- study-copy:8.3:1 -->
 
 ## 6. Who Can Demand Performance of a Contract?
 
@@ -1025,13 +944,9 @@ Demand of performance means the exercise of a legal right to require the promiso
 
 ### 3. Illustration
 
-A agrees to sell his motorcycle to B for ₹1,00,000.
+A agrees to sell a motorcycle to B for ₹1,00,000. B pays. When A delays delivery, B’s neighbour C demands that A hand over the motorcycle to C.
 
-B pays the agreed amount.
-
-B is entitled to demand delivery of the motorcycle from A.
-
-C, who is a stranger to the contract, cannot ordinarily demand delivery.
+B is the promisee and can require delivery. C is neither a party nor B’s authorised representative. Knowing that B has paid does not give C an independent right to demand performance.
 
 ### 4. Persons Entitled to Demand Performance
 
@@ -1080,7 +995,7 @@ Generally, the promisee has the right to demand performance. However, joint prom
 - **Who can perform?** Promisor and other legally authorised persons.
 - **Who can demand performance?** Promisee and other legally entitled persons.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1109,15 +1024,13 @@ Generally, the promisee has the right to demand performance. However, joint prom
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-5) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
-
 #### Exam guide · 8.5
 
 **Who must act first?** No time fixed and no request needed: reasonable time (46). Fixed day without request: proper place and business hours (47). If the fixed day requires a request, the promisee must apply at a proper place and within usual business hours (48). No place fixed: the promisor seeks a reasonable place from the promisee (49). Check any authorised method under 50.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:8.5:1 -->
+<!-- study-copy:8.5:1 -->
 
 ## 7. Time and Place of Performance of Contract
 
@@ -1136,13 +1049,9 @@ Sections 46 to 50 govern the relevant rules.
 
 ### 3. Illustration
 
-A agrees to deliver 50 bags of rice to B's warehouse on 10 January.
+A must deliver 50 bags of rice to B’s warehouse on 10 January without waiting for a request. The warehouse opens from 9 a.m. to 5 p.m. A arrives at 11 p.m. on 10 January and finds it closed.
 
-A brings the goods to the warehouse at midnight after the warehouse has closed.
-
-B refuses to accept delivery.
-
-A has not properly performed his obligation because delivery was not made during the usual business hours.
+A chose the right date and place but the wrong time. Under Section 47, delivery should have been offered during usual business hours. B is not at fault for failing to receive the rice that night.
 
 ### 4. Legal Provisions
 
@@ -1196,7 +1105,7 @@ Sections 46 to 50 ensure that contractual obligations are performed at a proper 
 
 **Do not confuse these sections with Section 55**, which deals with failure to perform at a fixed time and the consequences of time being essential.
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1225,15 +1134,13 @@ Sections 46 to 50 ensure that contractual obligations are performed at a proper 
 
 **Textbook revision** · No standalone question in the five papers · 5 marks suggested
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-8) · [PDF p. 16](../revision/Contract-I-Illustrations.pdf#page=16)
-
 #### Exam guide · 8.8
 
 **Separate the creditor from the co-promisors.** A, B and C jointly promise ₹30,000. Unless agreed otherwise, the creditor may demand the whole from A. If A pays, the ordinary equal share is ₹10,000 each. If C contributes nothing and is unable to pay, A and B ultimately bear ₹15,000 each, absent a contrary agreement.
 
-**Original answer · 23 December 2026**
+**Lesson · 23 December 2026**
 
-<!-- original:8.8:1 -->
+<!-- study-copy:8.8:1 -->
 
 ## 8. Joint Promises
 
@@ -1252,13 +1159,11 @@ The Indian Contract Act, 1872, governs joint promises under Sections 42 to 45.
 
 ### 3. Illustration
 
-A, B and C jointly borrow ₹30,000 from D.
+A, B and C jointly borrow ₹30,000 from D. There is no contrary agreement, and the borrowers share the debt equally. D demands the full amount from A.
 
-They agree to repay the amount together.
+**D’s right:** Section 43 allows D to recover the entire ₹30,000 from A. D cannot recover the same debt again from B or C.
 
-When the amount becomes due, D may demand the entire ₹30,000 from A alone, unless the contract provides otherwise.
-
-If A pays the entire amount, he may ordinarily recover ₹10,000 each from B and C.
+**A’s right:** After paying D, A may ordinarily obtain ₹10,000 each from B and C. A’s own share is ₹10,000. The equal shares below are the final burden between borrowers, not a limit on D’s claim.
 
 ```text
            D — Creditor
@@ -1326,7 +1231,7 @@ The provisions relating to joint promises protect the rights of the promisee whi
 45 — Joint rights
 ```
 
-<!-- end original -->
+<!-- end study-copy -->
 
 **Revision diagram · separate from the original answer**
 
@@ -1358,8 +1263,6 @@ These are later Markdown study notes, not a recovered previous-year answer.
 **Sony Notes: p. 56 · No standalone PYQ in the five indexed papers · 5 marks suggested**  
 **Law:** Sections 37, 39, 41, 56, 62–64 and 67
 
-[Illustration](../revision/Contract-I-Illustrations.md#illustration-8-4) · [PDF p. 15](../revision/Contract-I-Illustrations.pdf#page=15)
-
 #### 1. Introduction
 
 A contract normally binds both parties. Sometimes the original promise is replaced, performance has already been accepted from someone else, or the law excuses a failure to perform.
@@ -1370,7 +1273,9 @@ A party is excused from performance to the extent that the Contract Act or anoth
 
 #### 3. Illustration
 
-A hires B to paint two rooms but gives B access to only one. Under Section 67, B is excused from painting the locked room while access is denied. If B can paint the other room independently, the refusal does not excuse that work.
+A hires B to paint two rooms. A unlocks the first room but keeps the second locked despite B’s request for entry.
+
+B can paint the first room independently and must do so. Under Section 67, B is excused only from the non-performance caused by A’s refusal of access to the second room.
 
 #### 4. Grounds and their effects
 
