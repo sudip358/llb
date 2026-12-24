@@ -264,11 +264,21 @@ This is a **high-priority examination topic**, appearing in four papers in your 
 
 ### What does this question mean?
 
-Does a tort claim always end when the injured person or the wrongdoer dies? Explain the old rule and identify which claims can still continue under Indian law.
+The examiner wants to know **what happens to a legal claim when either the injured person or the wrongdoer dies.**
 
-### 1. Meaning
+- Does the case automatically come to an end?
+- Can the legal representatives continue the case?
+- Are there any exceptions to this rule?
 
-**Actio personalis moritur cum persona** (a personal action dies with the person).
+---
+
+### 1. Introduction
+
+Actio Personalis Moritur Cum Persona is a Latin maxim (legal principle) under the Law of Torts which deals with the effect of death on tortious liability.
+
+### 2. Meaning
+
+The Latin maxim consists of five words:
 
 - **Actio:** Action.
 - **Personalis:** Personal.
@@ -276,51 +286,113 @@ Does a tort claim always end when the injured person or the wrongdoer dies? Expl
 - **Cum:** With.
 - **Persona:** The person.
 
-### 2. Indian rule and exceptions
+Thus, it means **“A personal action dies with the person.”**
 
-1. **Survival:** Under Section 306 of the Indian Succession Act, 1925, executors or administrators can bring or face most claims after death.
-2. **Personal claims:** Claims for defamation, assault and other personal injuries not causing death are exceptions. A claim also ends if the relief becomes useless or no one can enjoy it.
-3. **Decree:** Representatives may defend an existing money decree on appeal. It belongs to the estate.
-4. **Procedure:** If the right continues, Order XXII CPC usually requires legal representatives to join the case within the time allowed.
-5. **Fatal injury:** A family’s legal claim for loss from wrongful death is separate from any inherited claim.
+According to this principle, certain personal claims come to an end with the death of either the plaintiff (injured person) or the defendant (wrongdoer).
 
-### 3. Illustration
+### 3. Application and Exceptions Under Indian Law
 
-A neighbour assaults Ravi and breaks his watch. Ravi dies of an unrelated illness. The watch claim normally continues.
+In India, this maxim is not absolute. Its application is limited by **Section 306 of the Indian Succession Act, 1925.**
+
+#### 1. Personal Injuries
+
+Claims relating to defamation, assault and other personal injuries not resulting in death generally come to an end upon the death of either party.
+
+#### 2. Damage to Property
+
+If a person dies, a claim for damage to property does not usually end. Their legal representatives (persons legally representing the deceased) can continue or defend the case.
+
+#### 3. Death Caused by a Wrongful Act
+
+Under the **Fatal Accidents Act, 1855**, if a person dies due to another person's wrongful act or negligence, certain family members, such as the spouse, parents or children, can claim compensation for the financial loss caused by the death.
+
+#### 4. Compensation Already Awarded
+
+If the court has already awarded compensation through a valid decree (formal decision of the court), the right to receive that compensation generally passes to the deceased's estate.
+
+### 4. Illustration
+
+A assaults B and damages B's car. Before filing a case, B dies due to an unrelated illness.
+
+- The claim for assault generally comes to an end.
+- The claim for damage to the car can be continued by B's legal representatives.
 
 #### Visual Explanation
 
 ```text
-   Ravi dies of an unrelated illness before
-                   judgment
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-     Assault claim            Broken watch
-           │                        │
-    Personal injury           Property loss
-           │                        │
-  Generally ends here       Estate may pursue
+                 A commits two wrongs
+                          │
+               ┌──────────┴──────────┐
+               │                     │
+           Assaults B          Damages B's Car
+               │                     │
+               └──────────┬──────────┘
+                          │
+                  B dies naturally
+                          │
+               ┌──────────┴──────────┐
+               │                     │
+        Personal Injury        Property Damage
+               │                     │
+         Maxim Applies          Maxim Does Not
+                                    Apply
+               │                     │
+           Claim Ends          Claim Survives
 ```
 
-#### Memory Trick
+### 5. Landmark Case Law
 
-- **Chot alag, ghadi alag.** (Separate personal injury from property damage.)
-- **Maut se har daava khatam nahin hota.** (Some claims survive.)
+#### Melepurath Sankunni Ezhuthassan v. Thekittil Gopalankutty Nair (1986)
 
-### 4. Leading case
+**Facts:** The plaintiff filed a suit claiming compensation for defamation. He died while his appeal against the dismissal of his claim was pending before the Supreme Court.
 
-**Melepurath Sankunni Ezhuthassan v Thekittil Gopalankutty Nair (Supreme Court)**
+**Judgment:** The Supreme Court held that the appeal abated (came to an end) upon his death.
 
-**Facts:** The High Court reversed a defamation award. The claimant died while appealing against that dismissal.
+**Principle:** A personal claim for defamation does not ordinarily survive the death of the injured person.
 
-**Judgment:** The appeal abated. His representatives could not continue it.
+### 6. Conclusion
 
-**Principle:** A personal claim fails here, but a subsisting money decree is an estate asset.
+The maxim Actio Personalis Moritur Cum Persona means that a personal action dies with the person. However, it has limited application in India because certain claims, particularly those relating to property, survive death.
 
-### 5. Conclusion
+---
 
-Death ends some personal claims, not all claims.
+### Memory Trick
+
+#### 1. Remember the Latin Maxim
+
+| Latin Word | English | Hindi |
+|---|---|---|
+| **Actio** | Action | Mukadma |
+| **Personalis** | Personal | Vyaktigat |
+| **Moritur** | Dies | Khatam ho jaata hai |
+| **Cum** | With | Ke saath |
+| **Persona** | Person | Vyakti |
+
+**Vyakti ke saath uska vyaktigat mukadma bhi khatam ho jaata hai.**
+
+#### 2. Remember Which Claims Survive
+
+| Type of claim | General position |
+|---|---|
+| Defamation | ❌ Claim ends |
+| Assault | ❌ Claim ends |
+| Personal injury not causing death | ❌ Claim ends |
+| Damage to property | ✅ Claim survives |
+| Compensation already awarded | ✅ Claim survives |
+| Wrongful death | ✅ Separate family claim available |
+
+#### 3. Remember the Acts
+
+- **Section 306 – Indian Succession Act, 1925:** Which claims survive death.
+- **Fatal Accidents Act, 1855:** Compensation to family members for wrongful death.
+
+#### Golden Line for Examination
+
+> **Death of a person does not necessarily mean the death of every legal claim.**
+
+*Insaan ki mrityu hone se har mukadma khatam nahi hota.*
+
+**Exam tip:** This question appeared as a short note in three previous examination papers in your collection. You can also reuse this answer while writing the 10-mark question on discharge of tortious liability.
 
 **Quick revision:** Reputation dies with the bare claim. A standing decree has value for the estate.
 
