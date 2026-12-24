@@ -38,25 +38,73 @@ The six 10-mark questions and two short notes total **70 marks offered across si
 
 **Winter 2025 CBCS NEP Q3 · 10 marks | Winter 2024 CBCS NEP Q3 · 10 marks | November 2022, scheme unconfirmed, Q8 · 10 marks**
 
-### 1. Meaning
+### What does this question mean?
 
-A **general defence** explains why the defendant may not be liable. The law may allow the act, or the claimant may fail to prove a necessary part of the tort, such as negligence.
+The examiner wants to know under what circumstances a person can escape legal liability even after causing injury or damage to another person.
 
-### 2. General defences
+### 1. Introduction
 
-1. **Volenti non fit injuria** (no legal wrong to one who freely consents): If a person knows a risk and freely accepts it, that person generally cannot claim compensation for that risk.
-   - **Volenti:** To one willing.
-   - **Non:** Not.
-   - **Fit:** Is done.
-   - **Injuria:** A legal wrong.
-2. **Plaintiff’s own unlawful act:** A claim may fail if it depends on the claimant’s illegal act. But a trespasser injured by a hidden trap may still sue the landowner.
-3. **Inevitable accident:** Even a careful person could not reasonably have prevented the harm. It is not enough to say, “I did not mean to do it.”
-4. **Act of God:** An unusual natural event alone causes the harm. Reasonable care could not prevent it. Ordinary monsoon rain does not qualify.
-5. **Private defence:** A person may use reasonable force to protect people or property from immediate danger. The law does not allow revenge once the danger ends.
-6. **Necessity:** A person may act to prevent greater harm that is about to happen. The person must act reasonably and do only what the emergency requires.
-7. **Statutory authority:** A law that allows certain work may also protect against harm that even careful work cannot prevent. It normally does not excuse carelessness.
+Generally, when a person commits a wrongful act and causes injury to another person, he is held liable under the Law of Torts.
 
-### 3. Proof and limits
+However, there are certain circumstances where the law provides protection to the defendant. These are known as General Defences.
+
+### 2. Meaning of General Defences
+
+General defences are legal justifications available to the defendant (person against whom a case is filed) to escape tortious liability.
+
+The defendant must generally prove the facts supporting his defence.
+
+### 3. General Defences Available Under the Law of Torts
+
+#### 1. Volenti Non Fit Injuria (Consent)
+
+It means “To a willing person, no legal injury is done.”
+
+When a person knowingly and voluntarily accepts a particular risk, he generally cannot claim compensation for injury resulting from that risk.
+
+**Example:** A boxer voluntarily accepts the risk of receiving blows within the rules of boxing.
+
+#### 2. Plaintiff Himself the Wrongdoer (Plaintiff's Own Illegal Act)
+
+When the plaintiff's claim is based upon his own illegal act, the court may refuse to grant compensation.
+
+However, merely committing an illegal act does not automatically prevent a person from claiming compensation.
+
+#### 3. Inevitable Accident (Unavoidable Accident)
+
+An inevitable accident is an accident which could not have been prevented even after taking reasonable care and precautions.
+
+**Example:** A bicycle breaks down due to a hidden manufacturing defect which could not have been discovered through reasonable inspection.
+
+#### 4. Act of God (Vis Major)
+
+When damage is caused exclusively by extraordinary natural forces which cannot reasonably be anticipated or prevented, the defendant may escape liability.
+
+**Examples:** An exceptional flood, earthquake or unprecedented storm.
+
+#### 5. Private Defence (Self-Defence)
+
+A person has the right to protect himself, another person or property against an immediate unlawful attack.
+
+However, the force used must be reasonable and necessary.
+
+**Example:** A attacks B with a stick. B pushes A away to protect himself.
+
+#### 6. Necessity (Prevention of Greater Harm)
+
+When a person causes smaller harm to prevent greater and immediate harm, he may take the defence of necessity.
+
+**Example:** A breaks the window of B's house to rescue a child trapped inside during a fire, when there is no safer alternative.
+
+#### 7. Statutory Authority (Authority Given by Law)
+
+When an act is authorised by law, the defendant may be protected against liability for unavoidable damage resulting from that act.
+
+However, statutory authority generally does not protect negligent acts.
+
+**Example:** Unavoidable inconvenience caused by legally authorised road construction carried out with reasonable care.
+
+#### Proof and limits
 
 1. **Burden of proof:** The claimant must prove the tort. The defendant usually has to prove the facts that justify the act.
 2. **Mistake:** Honestly believing that another’s land is yours does not usually excuse entering it.
