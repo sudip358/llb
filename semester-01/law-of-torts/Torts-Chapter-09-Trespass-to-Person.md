@@ -27,49 +27,43 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 36 | Summer 2025 (CBCS NEP) · Q9(a) · 10 marks shared with Q9(b); split unspecified**
 
-### 1. Introduction
+### 1. Meaning
 
-A person need not wait for the first blow. The law protects the security of the body even before contact.
+**Assault** is an intentional act that causes another person reasonably to expect immediate unlawful force. Physical contact is unnecessary.
 
-### 2. Definition
+### 2. Essentials
 
-In civil law, assault is an intentional act that makes another person reasonably expect immediate unlawful force. The distinction between threat and contact appears in *Collins v Wilcock*.
+1. **Intention:** The defendant means to create the expectation of force but need not intend to carry out the threat.
+2. **Awareness:** The claimant must notice the threat. An unseen gesture cannot cause apprehension.
+3. **Reasonable apprehension:** The defendant must appear able to act. A brave person may expect a blow without feeling afraid.
+4. **Immediacy:** Read words and gestures together. A threat to strike next month ordinarily fails this test. Words may also cancel a threatening gesture by making it clear that no blow will follow.
+5. **Unlawful force:** A threat of reasonable force in lawful self-defence may be justified.
 
 ### 3. Illustration
 
-Ravi raises his fist within striking distance of Ali. Ali sees the movement and expects a punch. Ravi stops short.
+Ravi swings a stick at Ali during an argument. Ali ducks in time.
 
 ```text
-           Ravi raises his fist
-                    |
-       Does Ali expect a blow now?
-          /                   \
-         YES                   NO
-         |                     |
-  Assault possible         No assault
+Ali sees the swing
+        ↓
+Reasonably expects a blow now
+        ↓
+Stick misses → Assault without battery
 ```
 
-### 4. Rules and application
+### 4. Case on the distinction from battery
 
-1. **Act or words.** Read the gesture and the words together. Words may create a threat or show that no immediate blow is intended.
-2. **Intention.** Ravi deliberately makes Ali expect a punch. He need not intend to carry it out.
-3. **Reasonable expectation.** Ravi appears able to strike immediately. Ali can expect the blow even if he is not afraid.
-4. **Immediacy.** A threat to hit Ali next month, without more, is insufficient.
-5. **Awareness.** If Ali never notices the raised fist, that gesture does not cause him to expect force.
+**Collins v Wilcock (England, 1984)**
 
-**Why timing matters:** A raised fist within reach can suggest that a blow is about to land. A threat to hit someone next month normally lacks that immediacy. The question is whether the person reasonably expected unlawful force then and there.
+**Facts:** An officer grabbed a woman’s arm without authority. The woman scratched her.
 
-### 5. Case law · Collins v Wilcock (England, 1984)
+**Judgment:** The court quashed the woman’s conviction for assaulting an officer acting in the execution of her duty.
 
-**Facts:** A police officer took a woman by the arm to stop her walking away during questioning. The woman scratched the officer.
+**Principle:** The unauthorised grip was battery because force was actually applied.
 
-**Held:** The officer had no power to detain her in that way. The court quashed the conviction for assaulting an officer acting in the execution of her duty.
+### 5. Conclusion
 
-**Legal principle:** Ordinary social contact is allowed. Taking hold of someone to restrain them needs lawful justification.
-
-### 6. Conclusion
-
-Ali can sue for assault without proving financial loss. An actual punch would also be battery.
+Ali can sue for assault without proving physical injury or financial loss.
 
 **Quick revision:** Assault = expecting immediate force. Battery = force applied.
 
@@ -82,60 +76,63 @@ Ali can sue for assault without proving financial loss. An actual punch would al
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 36, 37 · remedies: Ch. 14, p. 76 | Nov 2023 (scheme unknown) · Q2 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning of trespass to the person
 
-Trespass to the person protects control over one’s body. A deliberate insult by physical contact can violate this right without leaving a wound.
+**Trespass to the person** protects bodily security and personal liberty against direct, unjustified interference. Its principal forms are assault, battery and false imprisonment.
 
-### 2. Definition
+**Battery** means intentionally applying unlawful force to another person. The three acts in the question are batteries if done deliberately without consent or other lawful justification.
 
-Battery is the intentional, direct application of unlawful force to another person. Touching clothing being worn can be enough. *Collins v Wilcock* distinguishes ordinary contact from unlawful restraint.
+### 2. Why each act amounts to battery
 
-### 3. Illustration
+1. **Spitting in the face:** Saliva strikes the victim. The offensive contact itself violates bodily security even if it leaves no mark and causes no pain.
+2. **Throwing water:** Force may be applied through a substance set in motion by the defendant. Clean water deliberately thrown over another is sufficient. An accidental spill alone does not establish intentional battery.
+3. **Taking the collar:** Gripping a collar while it is worn interferes directly with the wearer. The defendant need not touch bare skin, tear the shirt or cause bruising.
+4. **Intention:** The relevant intention concerns the contact. A person who deliberately drenches another as a joke cannot rely merely on the absence of an intention to injure.
+5. **Justification:** Ordinary jostling in a crowd generally falls within accepted social contact. A deliberate collar grab normally exceeds that limit. Reasonable force in lawful self-defence may be justified.
 
-At a quarrel, Dev deliberately throws water over Mira without her consent. Compare the result if the water misses her completely.
+### 3. Distinction from related wrongs
+
+| Basis | Assault | Battery | Mayhem in historical English law |
+|---|---|---|---|
+| **Test** | Reasonable expectation of immediate unlawful force | Actual unlawful contact | Disabling injury impairing ability to fight or defend oneself |
+| **Example** | Threatened punch | Grabbed collar | Loss of a fighting hand |
+
+### 4. Remedies
+
+Battery is **actionable per se**, meaning that the interference itself supports an action.
+
+- **Per:** by.
+- **Se:** itself.
+
+1. **Nominal damages:** A small award recognises the violation even without proof of actual loss.
+2. **Compensatory damages:** The claimant may recover for pain, injury, reasonable treatment expenses and earnings lost because of the battery.
+3. **Aggravated damages:** Deliberate public humiliation may increase compensation for injured feelings.
+4. **Injunction:** A court may restrain repetition where a continuing or renewed attack is genuinely threatened.
+
+### 5. Illustration
+
+During an argument, Dev deliberately throws a wet towel at Mira. The result depends on what she notices and whether it hits her.
 
 ```text
-         Dev throws water at Mira
-                    |
-        Does the water touch her?
-          /                   \
-         YES                   NO
-         |                     |
-      Battery         No battery by water
+Towel thrown without justification
+├─ Blow expected, towel misses → Assault
+├─ Surprise hit from behind    → Battery
+└─ Blow expected, towel hits   → Both
 ```
 
-### 4. Issue, rule and application
+### 6. Leading case
 
-**Issue:** Must the wrongdoer use his hand or cause pain? Neither is necessary. Assume no consent or lawful excuse.
+**Collins v Wilcock (England, 1984)**
 
-1. **Spitting in the face.** The saliva touches the person directly. The offensive contact itself completes the battery.
-2. **Throwing water.** The thrower applies force through the water. Even clean water can produce unlawful contact.
-3. **Taking the collar.** Gripping a collar while it is worn physically interferes with the wearer. Skin contact is unnecessary.
-4. **Before contact.** If the victim sees the act coming and reasonably expects immediate force, assault may also arise. A surprise attack may be battery alone.
+**Facts:** A police officer grabbed a woman’s arm to stop her leaving. The woman scratched the officer.
 
-| Basis | Assault | Battery | Mayhem (historical English law) |
-| --- | --- | --- | --- |
-| What matters? | Immediate force expected | Unlawful force applied | Serious injury reducing ability to fight or defend oneself |
-| Example | A threatened blow | Grabbing a collar | Cutting off a fighting hand |
-| Injury needed? | No | No wound needed | Actual disabling injury |
+**Judgment:** The court quashed her conviction for assaulting an officer acting in the execution of her duty. The officer lacked power to restrain her.
 
-**Remedies:** A small award (nominal damages) can recognise the violation itself. The victim may also claim compensation for proven injuries and expenses.
+**Principle:** Ordinary social contact is permissible. Deliberate restraint beyond that limit needs lawful justification.
 
-**Additional relief:** Deliberate humiliation may justify aggravated damages. An injunction may stop a real threat of repetition.
+### 7. Conclusion
 
-**What if the water misses?:** If Mira sees the throw and reasonably expects immediate contact, there may be assault without battery. If the water strikes her from behind without warning, there may be battery without prior assault. If she sees it coming and is struck, both may occur. This is why the court examines expectation and contact separately.
-
-### 5. Case law · Collins v Wilcock (England, 1984)
-
-**Facts:** A police officer took a woman by the arm to stop her walking away during questioning. The woman scratched the officer.
-
-**Held:** The officer had no power to detain her in that way. The court quashed the conviction for assaulting an officer acting in the execution of her duty.
-
-**Legal principle:** Ordinary social contact is allowed. Taking hold of someone to restrain them needs lawful justification.
-
-### 6. Conclusion
-
-**Decision:** All three contacts are batteries on the stated assumption. Each is actionable per se, meaning that no separate proof of loss is necessary. None by itself establishes mayhem.
+All three acts are batteries on the stated assumptions. Compensation depends on the consequences proved; none of the acts alone establishes mayhem.
 
 **Quick revision:** Contact first; justification next; remedy last.
 
@@ -145,49 +142,44 @@ At a quarrel, Dev deliberately throws water over Mira without her consent. Compa
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | No standalone PYQ found | 5 marks suggested for practice**
 
-### 1. Introduction
+### 1. Meaning
 
-False imprisonment protects freedom of movement. A private shopkeeper as well as a police officer may interfere with this freedom.
+**False imprisonment** is the total restraint of a person’s freedom to leave a place without lawful justification.
 
-### 2. Definition
+### 2. Essentials and remedies
 
-False imprisonment means complete restraint of a person within limits fixed by another, without lawful justification. *Bhim Singh* illustrates unlawful detention by the State.
+1. **Complete restraint:** Blocking one route is insufficient if a safe, reasonable alternative is available. No one need risk injury to escape.
+2. **Means:** A locked door, physical force or a credible threat of immediate force may prevent departure. Prison walls are unnecessary.
+3. **Duration:** Even brief confinement can suffice. Its length affects the amount of compensation.
+4. **Authority:** A lawful arrest justifies detention only within the limits of the power exercised.
+5. **Relief:** Civil damages do not require proof of lost wages. During detention, a court may examine its legality and order release through **habeas corpus**.
+
+- **Habeas:** you may have or produce.
+- **Corpus:** the body of the detained person.
 
 ### 3. Illustration
 
-A guard deliberately locks Neha inside a shop for ten minutes to force her to buy goods. There is no other exit.
+A shopkeeper locks Neha inside until she buys something. The only window overlooks a steep drop.
 
 ```text
-          Neha is locked inside
-                    |
-     Is a safe, known exit available?
-          /                   \
-         YES                   NO
-         |                     |
-Not total restraint     Total restraint
+Door locked → Safe way out?
+├─ Yes → Restraint incomplete
+└─ No  → No authority → False imprisonment
 ```
 
-### 4. Rules and application
+### 4. Leading case
 
-1. **Total restraint.** Neha cannot leave in any direction. Blocking one door is insufficient if she can reasonably leave through another.
-2. **Means.** A lock, force or a credible threat of immediate force can keep someone inside. A dangerous jump is not a reasonable escape.
-3. **Duration.** Even a short detention may suffice. Its length affects compensation.
-4. **Authority.** A valid arrest within legal limits can justify detention. A demand to buy something gives the guard no such power.
-5. **Relief.** Neha can claim civil damages without proving lost wages. If detention continues, habeas corpus allows a court to examine its legality and order release if unlawful.
+**Bhim Singh v State of J&K (Supreme Court, 1985)**
 
-**What counts as a way out?:** A clearly marked, safe exit that Neha can use may mean she is not completely confined. A high window that she could reach only by risking injury is different. The law does not require a dangerous escape attempt.
+**Facts:** Police detained an MLA without promptly producing him before a magistrate. He missed an Assembly sitting.
 
-### 5. Case law · Bhim Singh v State of J&K (Supreme Court, 1985)
+**Judgment:** The Supreme Court directed the State to pay ₹50,000 despite his release.
 
-**Facts:** The police detained an MLA and failed to produce him promptly before a magistrate. He missed the Assembly sitting.
+**Principle:** This was constitutional compensation for unlawful State detention, distinct from ordinary tort damages.
 
-**Held:** The Court directed the State to pay ₹50,000 even though he had been released.
+### 5. Conclusion
 
-**Legal principle:** Release does not necessarily end the constitutional remedy for unlawful State detention.
-
-### 6. Conclusion
-
-The guard wrongfully confined Neha. Her civil claim is distinct from constitutional compensation against the State.
+Neha need not attempt a dangerous escape before suing.
 
 **Quick revision:** Complete restraint + no lawful authority.
 
@@ -200,53 +192,62 @@ The guard wrongfully confined Neha. Her civil claim is distinct from constitutio
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | Summer 2025 (CBCS NEP) · Q5 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning
 
-Reputation means what other people think of a person. A private insult may hurt feelings without harming reputation.
+**Civil defamation** is the publication of a statement concerning another person which tends to lower that person in the estimation of reasonable members of society. It protects reputation, meaning what others think of a person, rather than personal feelings alone.
 
-### 2. Definition
+### 2. Essentials of defamation
 
-**Civil defamation** means sharing a statement about someone that tends to lower their reputation in the eyes of reasonable people. At least one other person must receive and understand it.
+1. **Defamatory meaning:** The statement must tend to expose the claimant to hatred, contempt or ridicule, cause others to avoid the claimant or damage professional or business standing. Accusing a doctor of falsifying reports attacks professional honesty.
+2. **Reference to the claimant:** A reasonable recipient must understand that the statement concerns the claimant. A name is unnecessary if a photograph, job title or description identifies the person. A vague attack on a large class may identify no individual member.
+3. **Publication:** At least one person other than the claimant must receive and understand the statement. A private accusation read only by the claimant is insufficient. Sending it to a single customer who understands it may complete publication.
 
-**Case cue:** *Bala Ram* illustrates harm to business reputation.
+### 3. How the court determines meaning
 
-### 3. Illustration
+1. **Context:** Read the whole communication, including any headline, picture and explanation. A rude expression in a quarrel may be mere abuse rather than a charge of misconduct.
+2. **Innuendo:** Apparently innocent words may convey a damaging meaning to readers who know special facts. The claimant must plead and prove those facts and the relevant readers’ knowledge.
+3. **Intention:** A deliberate wish to injure is generally unnecessary in civil defamation. The question is what reasonable recipients understood, not simply what the writer meant.
 
-Rina falsely writes that Mohan steals money from customers. She sends the message to a customer who reads it. Compare a message read only by Mohan.
+### 4. Forms, defences and relief
+
+- **Libel:** Defamation in a lasting form, such as a newspaper notice or written online post.
+- **Slander:** Defamation in a passing form, usually speech.
+- **Defences:** Substantial truth, fair comment on true facts concerning a matter of public interest and privilege may defeat liability. Calling a factual accusation an opinion does not make it fair comment.
+- **Relief:** General damages may compensate injury to reputation. A particular financial loss must be specifically claimed and proved. An injunction may prevent threatened repetition.
+
+### 5. Illustration
+
+A trader falsely writes in a residents’ group that the only pharmacist in Lotus Market sells counterfeit medicines. A customer reads it and recognises Mohan as that pharmacist.
 
 ```text
-       Rina accuses Mohan of theft
-                    |
-      Does a customer also read it?
-          /                   \
-         YES                   NO
-         |                     |
-    Publication       Private message only
+Counterfeit medicines → Dishonesty alleged
+Only pharmacist       → Mohan identified
+Customer reads        → Publication
+            ↓
+Civil claim possible unless defended
 ```
 
-### 4. Essentials and application
+### 6. Leading cases
 
-1. **Defamatory meaning.** Read the whole statement in context: accusing Mohan of theft suggests dishonesty and may drive customers away. A rude remark alone is not necessarily defamatory.
-2. **Reference to the claimant.** Readers must reasonably understand that the words concern Mohan. His photograph or a description identifying his shop may be enough without his name.
-3. **Publication.** One customer who reads and understands the accusation is enough. A message seen only by Mohan does not meet this test.
-4. **Meaning by implication.** Even apparently innocent words may carry a harmful meaning to people who know special facts. This is legal innuendo.
-5. **Loss.** Mohan does not need to show a lost sale just to sue over the written charge. If he claims money for a particular cancelled order, he should prove that loss.
+**Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)**
 
-**Defences:** Substantial truth, fair comment on true facts of public interest and privilege may defeat liability. Calling an unsupported factual charge an opinion does not protect it.
+**Facts:** A newspaper notice attacked an estate agent’s business character.
 
-**Apply the three essentials separately:** Calling the owner of a particular shop a thief can harm a reputation. If readers cannot tell whose shop it is, the claim may fail on identification. If the writer sends the accusation only to Mohan, it may fail on publication. The same words can therefore lead to different results depending on who understands them and how.
+**Judgment:** The High Court reduced damages to ₹750 despite the absence of proof of particular lost sales.
 
-### 5. Case law · Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)
+**Principle:** Libel permits general damages for injury to business reputation.
 
-**Facts:** A newspaper notice attacked the character of an estate agent in his business. He claimed damages for libel.
+**Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)**
 
-**Held:** The court reduced the award to ₹750. General damages could stand even though particular lost transactions were not established.
+**Facts:** An engagement notice cast doubt on another woman’s marriage to the man pictured.
 
-**Legal principle:** An attack on business reputation can justify general damages. A specific loss claimed separately needs proper pleading and proof.
+**Judgment:** The Court of Appeal upheld the wife’s verdict.
 
-### 6. Conclusion
+**Principle:** Informed readers can identify an unnamed claimant.
 
-Mohan has a civil claim if the customer understood the false charge and no defence applies. He may seek damages for injury to his reputation.
+### 7. Conclusion
+
+Mohan can establish meaning, identification and publication without showing that a particular customer stopped buying from him.
 
 **Quick revision:** Meaning → person → publication → defence → relief.
 
@@ -259,61 +260,67 @@ Mohan has a civil claim if the customer understood the false charge and no defen
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41 | Winter 2024 (CBCS NEP) · Q2 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning
 
-One statement can injure a private right and also amount to a criminal offence. The civil court considers compensation. The criminal court considers punishment.
+**Defamation** is communicating an imputation about a person which tends to lower that person’s reputation in the eyes of others. An **imputation** is an allegation conveyed directly or by implication.
 
-### 2. Definition
+The same accusation may create a civil right to compensation and also constitute a criminal offence. Each proceeding has its own requirements.
 
-Defamation harms a person’s standing in the eyes of others. In civil law the published statement must refer to the claimant and carry a defamatory meaning. *Bala Ram* is a civil example. Section 356 of the Bharatiya Nyaya Sanhita, 2023 (BNS) governs the present Indian offence.
+### 2. Kinds of defamation
 
-### 3. Illustration
+| Basis | Libel | Slander |
+|---|---|---|
+| **Form** | Lasting representation | Passing communication |
+| **Means** | Writing, print or pictures | Usually spoken words |
+| **Example** | A notice accusing a cashier of theft | The same charge spoken at a meeting |
 
-Kavita knowingly publishes a false poster saying that a named doctor sells fake medicines. Patients read it. Compare her making the same charge orally to them.
+### 3. Defamation as a tort
+
+1. **Meaning:** The statement must tend to discredit the claimant personally or professionally. Mere hurt feelings do not establish reputational injury.
+2. **Identification:** A name, photograph or description must enable reasonable recipients to connect the statement with the claimant.
+3. **Publication:** Someone other than the claimant must receive and understand the defamatory statement.
+4. **Defences:** Substantial truth, fair comment on true facts of public interest or privilege may defeat the claim.
+
+### 4. Defamation as a crime in India
+
+1. **Provision:** Section 356(1) of the Bharatiya Nyaya Sanhita, 2023 covers making or publishing imputations through spoken words, words intended to be read, signs or visible representations. Older papers refer to IPC sections 499–500.
+2. **Mental element:** The accused must intend reputational harm, know it will follow or have reason to believe it will follow.
+3. **Exceptions:** The section contains ten exceptions. For example, Exception 8 protects a good-faith accusation to someone with lawful authority over the person complained against on that subject. Good faith requires due care and attention.
+
+### 5. Differences in proceedings
+
+| Basis | Civil tort | Criminal offence |
+|---|---|---|
+| **Object** | Repair reputational injury | Punish the offence |
+| **Proceedings** | Injured person sues | Ordinarily a complaint by the aggrieved person |
+| **Intention** | Intention to harm generally unnecessary | Statutory mental element required |
+| **Proof** | Balance of probabilities | Offence proved beyond reasonable doubt |
+| **Truth** | Substantial truth generally suffices | First exception requires truth and public good |
+| **Result** | Damages or appropriate injunction | Section 356(2): simple imprisonment up to two years, fine, both, or community service |
+
+### 6. Illustration
+
+A rival knowingly posts a false charge that a baker uses spoiled flour. Customers read it. The post attacks the baker’s trade and may also meet the criminal test.
 
 ```text
-       Patients receive the charge
-                    |
-        Is it on a printed poster?
-          /                   \
-         YES                   NO
-         |                     |
-       Libel           If spoken: slander
+Written charge → Libel
+├─ Civil claim → Damages
+└─ Section 356 satisfied, no exception → Punishment
 ```
 
-### 4. Kinds and legal consequences
+### 7. Civil authority
 
-1. **Libel** is defamation in lasting form, such as print, a picture or a written online post.
-2. **Slander** is defamation in passing form, usually spoken words. Both forms can fall under section 356.
+**Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)**
 
-| Basis | Civil tort | Criminal offence in India |
-| --- | --- | --- |
-| Object | Repair injury to reputation | Punish the offence |
-| Proceedings | Injured person sues | Ordinarily a complaint by the aggrieved person |
-| Mental element | Intention to harm generally unnecessary | Intention to harm, knowledge or reason to believe the imputation will harm reputation |
-| Proof | Balance of probabilities | Prosecution must prove the offence beyond reasonable doubt |
-| Truth | Substantial truth generally suffices | First exception requires truth **and** public good |
-| Result | Damages; injunction where appropriate | Section 356(2): simple imprisonment up to two years, fine, both, or community service |
+**Facts:** A newspaper notice attacked an estate agent’s character in the conduct of his business.
 
-**BNS Section 356(1), in simple words:** An *imputation* is an allegation about someone. It may be made or shared through speech, writing, signs or pictures.
+**Judgment:** The High Court reduced the award to ₹750 but allowed general damages despite the lack of proof of particular lost transactions.
 
-**What must the person know or intend?** They must intend to harm the person’s reputation, know it will cause harm or have reason to believe it will.
+**Principle:** Libel can injure business reputation without a measurable loss of sales. Specific losses must be pleaded and proved.
 
-**Exceptions:** The section lists ten exceptions, including a good-faith accusation to someone with lawful authority over the person on that matter. Older papers may refer to IPC Sections 499–500.
+### 8. Conclusion
 
-**Why truth works differently in the two cases:** In a civil action, proving the substance of the allegation true generally answers the claim. Under the first exception to BNS Section 356, truth alone is insufficient. Publication must also be for the public good. Warning customers about a proven fraud raises a different question from circulating private facts merely to embarrass someone.
-
-### 5. Case law · Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)
-
-**Facts:** A newspaper notice attacked the character of an estate agent in his business. He claimed damages for libel.
-
-**Held:** The court reduced the award to ₹750. General damages could stand even though particular lost transactions were not established.
-
-**Legal principle:** An attack on business reputation can justify general damages. A specific loss claimed separately needs proper pleading and proof.
-
-### 6. Conclusion
-
-The same poster may lead to both cases. A civil award does not prove criminal guilt; the criminal court must also check the required state of mind and any applicable exception.
+Both libel and slander can attract either proceeding. Civil liability does not itself prove guilt.
 
 **Quick revision:** Form tells the kind. The remedy and proof distinguish the proceedings.
 
@@ -326,49 +333,41 @@ The same poster may lead to both cases. A civil award does not prove criminal gu
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 41 | No standalone PYQ found | 5 marks suggested for practice**
 
-### 1. Introduction
+### 1. Meaning
 
-A spoken allegation may injure a person before anyone puts it in writing. The question is how listeners reasonably understand it.
+**Slander** is defamation in a temporary form, usually speech. Libel takes a lasting form, such as a printed notice.
 
-### 2. Definition
+### 2. Essentials and proof
 
-Slander is defamation in a temporary form, usually speech. *V.J. Prakash* shows the importance of the place, the audience and the standing of the parties.
+1. **Meaning:** The words in context must tend to lower the claimant’s reputation. Mere anger or hurt feelings will not suffice.
+2. **Reference:** Listeners must reasonably identify the claimant by name, description or surrounding circumstances.
+3. **Publication:** At least one other person must hear and understand the accusation.
+4. **Special damage:** This means a specific material loss caused by the words. Traditional English law generally required it but excepted attacks on professional fitness.
+5. **Indian position:** Indian courts have allowed recovery without such loss. Criminal liability separately depends on BNS section 356 and its exceptions.
 
 ### 3. Illustration
 
-At a parents’ meeting, Anil falsely says that teacher Leela sells examination answers. Several parents hear and understand him.
+Anil falsely tells parents that their tutor Leela sells examination answers. One parent cancels lessons for that reason.
 
 ```text
-            Anil accuses Leela
-                    |
-    Do other parents hear the charge?
-          /                   \
-         YES                   NO
-         |                     |
-    Publication        If Leela alone: no
+Parents hear charge → Professional reputation harmed
+                 ↓
+Cancellation caused by charge → Lost fees
 ```
 
-### 4. Rules and application
+### 4. Leading case
 
-1. **Meaning.** The allegation suggests professional dishonesty. It could make parents lose confidence in Leela.
-2. **Identification.** Anil names her. A description that reasonably identifies her to the listeners would also suffice.
-3. **Publication.** Others hear the accusation. An angry remark addressed privately to Leela alone would not satisfy this requirement.
-4. **Special damage.** This means a particular material loss, such as a cancelled tuition contract. Under traditional English law an attack on fitness for one’s profession fell within an exception to the usual need to prove such loss.
-5. **India.** Indian courts have allowed civil claims over spoken words without proof of a specific financial loss. For a criminal case, check BNS Section 356, including the speaker’s state of mind and the exceptions.
+**V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)**
 
-**What special damage looks like:** Suppose a parent hears a false accusation and cancels a paid tuition contract because of it. The lost fees are a specific loss. A teacher who relies on that loss must connect the cancellation to the words, not just show that it happened later.
+**Facts:** An officer called an employee an idiot before colleagues and chased him through the staff hall.
 
-### 5. Case law · V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)
+**Judgment:** The High Court upheld ₹500 in damages after considering the words, the manner of abuse and the public ridicule.
 
-**Facts:** An officer called an employee an idiot in front of colleagues and chased him in the staff hall.
+**Principle:** In these circumstances, the employee could recover without proving special damage. Not every insult is defamatory.
 
-**Held:** The court considered the words, setting and public ridicule together. It upheld ₹500 damages.
+### 5. Conclusion
 
-**Legal principle:** The court did not insist on specific financial loss in these circumstances. It did not declare every insult actionable.
-
-### 6. Conclusion
-
-Leela can seek civil damages for the false attack on her professional standing. The absence of a written statement is no answer.
+Leela can show both an attack on her calling and a specific loss.
 
 **Quick revision:** Speech + identifiable person + damaging meaning heard by others.
 
@@ -378,55 +377,44 @@ Leela can seek civil damages for the false attack on her professional standing. 
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 42, 44, 46 | No standalone PYQ found | 5 marks suggested for practice**
 
-### 1. Introduction
+### 1. Meaning
 
-People must sometimes speak freely to perform a public duty or protect a legitimate interest. Civil law protects certain occasions even when a statement turns out to be wrong.
+**Privilege** protects certain communications from civil liability for defamation because the occasion calls for freedom of speech.
 
-### 2. Definition
+### 2. Kinds of privilege
 
-Privilege is protection from a defamation claim because of the occasion on which a statement is made. *Pandey Surendra Nath Sinha* shows why the occasion must be examined first.
+| Basis | Absolute privilege | Qualified privilege |
+|---|---|---|
+| **Scope** | Complete protection within a recognised occasion | Speaker and recipient have corresponding duties or interests |
+| **Example** | A member speaking in Parliament under Article 105(2) | An employee reporting suspected theft to the manager |
+| **Malice** | Does not defeat protection | Claimant can defeat protection by proving a dominant improper motive |
+
+1. **Limits:** The defendant must establish the protected occasion. Repetition to outsiders needs separate justification. A knowingly false report to settle a score may show malice. Mere mistake does not.
+2. **Criminal law:** BNS section 356, Exception 8 protects good-faith accusations to lawful authority on the subject. Good faith requires due care and attention.
 
 ### 3. Illustration
 
-A cashier reports a suspected false refund privately to the manager responsible for checking accounts. Compare sending it to unrelated neighbours.
+A coach honestly reports suspected cheating to the referee, then repeats it to spectators.
 
 ```text
-    Cashier reports a suspected fraud
-                    |
-     Does the recipient need to know?
-          /                   \
-         YES                   NO
-         |                     |
- Privilege possible    Normally no shield
+Cheating report
+├─ Referee   → Matching duty possible
+└─ Spectators → No matching duty shown
 ```
 
-### 4. Rules and comparison
+### 4. Leading case
 
-| Basis | Absolute privilege | Qualified privilege |
-| --- | --- | --- |
-| Reason | Complete freedom within a protected proceeding | Honest communication of a duty or interest |
-| Occasion | For example, a member speaking in Parliament under Article 105(2) | A duty or interest to communicate and a corresponding duty or interest to receive |
-| Malice | Does not defeat protection within its scope | Proven improper dominant motive can defeat it |
-| Limit | Does not automatically cover repetition outside | Must stay within the purpose and proper audience |
+**Pandey Surendra Nath Sinha v Bageshwari Pd. (Patna High Court, 1960)**
 
-1. **Identify the occasion.** The cashier has a duty to report. The manager has a matching duty to investigate.
-2. **Check the scope.** Publishing the allegation to neighbours serves no apparent audit purpose.
-3. **Test malice.** Once qualified privilege is established, the claimant may defeat it by proving misuse, such as a knowingly false report to settle a score. Mere mistake is not enough.
-4. **Separate criminal law.** BNS section 356, Exception 8, concerns a good-faith accusation to a person with lawful authority over the accused on that subject. Good faith requires due care and attention.
+**Facts:** The plaintiffs sued over allegations in a petition to the Superintendent of Police.
 
-**Why the audience matters:** An employee may have a duty to report suspected theft to a manager who must investigate it. Sending the accusation to every customer is a separate publication. Those customers may have no matching duty or interest, so the same protection may not apply.
+**Judgment:** The High Court rejected absolute privilege and remanded the appeals. Qualified privilege had not been properly pleaded.
 
-### 5. Case law · Pandey Surendra Nath Sinha v Bageshwari Pd. (Patna High Court, 1960)
+**Principle:** A police complaint does not automatically enjoy judicial immunity.
 
-**Facts:** A petition to the Superintendent of Police contained allegations against the plaintiffs. They sued for libel.
+### 5. Conclusion
 
-**Held:** The High Court held that privilege was not properly pleaded. At most it could be qualified. The court sent the appeals back for decision, without awarding damages itself.
-
-**Legal principle:** A complaint to police is not automatically protected like a statement in a judicial proceeding.
-
-### 6. Conclusion
-
-The private report may be protected. Repetition to neighbours must be justified separately.
+Test each publication separately for occasion, audience and purpose.
 
 **Quick revision:** Who spoke, to whom, for what purpose, and with what motive?
 
@@ -439,60 +427,64 @@ The private report may be protected. Repetition to neighbours must be justified 
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41, 48 | Summer 2024 (CBCS NEP) · Q7 · 10 marks**
 
-### 1. Introduction
+### 1. Definitions
 
-The traditional distinction depends on the form of publication. Its practical importance was whether the claimant had to prove a particular material loss.
+- **Libel** is defamation in a lasting form, such as writing, print or a picture.
+- **Slander** is defamation in a temporary form, usually spoken words.
 
-### 2. Definition
+Both require a defamatory meaning concerning an identifiable claimant communicated to someone else. A private insult heard only by the claimant lacks publication.
 
-Libel is defamation in permanent form. Slander is defamation in passing form. **Actionable per se** means one may sue without proving special damage. *V.J. Prakash* illustrates the Indian approach.
-
-### 3. Illustration
-
-A trader falsely tells customers that a jeweller deliberately uses false weights. No cancelled sale can be proved. Compare a signed notice carrying the same charge.
-
-```text
-       Charge of dishonest weighing
-                    |
-        Is it in a written notice?
-          /                   \
-         YES                   NO
-         |                     |
-       Libel          Oral charge: slander
-```
-
-### 4. Comparison and traditional exceptions
+### 2. Distinction between libel and slander
 
 | Basis | Libel | Slander |
-| --- | --- | --- |
-| Form | Lasting representation | Temporary communication |
-| Example | Printed accusation | Spoken accusation |
-| Traditional English rule | No need to prove special damage | Special damage normally required unless an exception applied |
+|---|---|---|
+| **Form** | Lasting representation | Passing communication |
+| **Example** | Printed accusation of fraud | Oral accusation at a meeting |
+| **Traditional English rule** | No proof of special damage required | Special damage generally required unless an exception applied |
 
-**Historical English rules:** Special damage meant a specific material loss caused by the words, such as losing a job. The four textbook exceptions were:
+### 3. Meaning of actionable per se
 
-1. **Crime.** Charging someone with an offence punishable by imprisonment, such as theft.
-2. **Disease.** Attributing a contagious disease likely to cause social exclusion, historically exemplified by leprosy.
-3. **Calling.** Attacking fitness or honesty in a profession, office, trade or business. The charge against the jeweller directly concerns his trade.
-4. **Unchastity.** The Slander of Women Act 1891 covered allegations of unchastity or adultery concerning a woman or girl.
+- **Per:** by.
+- **Se:** itself.
 
-**England and Wales today:** Section 14 of the Defamation Act 2013 removed the special rules for disease and unchastity. Section 1 separately requires serious reputational harm or its likelihood. That is not the same as proving a particular lost sale.
+- **Effect:** The words themselves support an action without proof of a particular material loss. The claimant must still establish the other ingredients of defamation.
+- **Special damage:** A specific loss caused by the statement, such as loss of employment or cancellation of a profitable order. Embarrassment alone is not such loss.
 
-**India:** Civil decisions have not been uniform. Many courts allow oral defamation without special damage. The English list is not an exhaustive Indian code. BNS section 356 does not require proof of financial loss for spoken defamation.
+### 4. Four traditional English exceptions
 
-**Apply the professional exception:** Accusing a jeweller of using false weights attacks honesty in the very work customers pay for. Under the traditional English rule, this may be actionable without proof of a lost sale. A personal insult unrelated to the trade does not automatically fall within that exception. The signed notice is different again because it is in a lasting form.
+1. **Imputation of crime:** Falsely charging the claimant with an offence punishable by imprisonment, such as theft. A vague criticism of bad manners is insufficient.
+2. **Imputation of disease:** Attributing a contagious or infectious disease likely to result in social exclusion. Historical examples included leprosy and plague.
+3. **Injury to a calling:** Discrediting a person’s fitness, skill or honesty in an office, profession, trade or business. The accusation must affect the person in that capacity.
+4. **Imputation of unchastity:** The Slander of Women Act 1891 dispensed with special damage for words imputing unchastity or adultery to a woman or girl.
 
-### 5. Case law · V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)
+### 5. Present legal position
 
-**Facts:** An officer called an employee an idiot in front of colleagues and chased him in the staff hall.
+- **England and Wales:** Section 14 of the Defamation Act 2013 repealed the 1891 Act and removed the disease exception. Section 1 separately requires actual or likely serious reputational harm. This differs from proving a specific financial loss.
+- **India:** Civil decisions have varied. Many courts permit claims for spoken defamation without special damage. The historical English exceptions are not an exhaustive Indian code. BNS section 356 separately covers spoken imputations without requiring proof of financial loss.
 
-**Held:** The court considered the words, setting and public ridicule together. It upheld ₹500 damages.
+### 6. Illustration
 
-**Legal principle:** The court did not insist on specific financial loss in these circumstances. It did not declare every insult actionable.
+A rival falsely tells buyers that a jeweller uses false weights. The charge attacks honesty in the very trade on which the jeweller depends.
 
-### 6. Conclusion
+```text
+Buyers hear charge → Trade honesty attacked
+                   ↓
+Traditional exception → No lost sale needed
+```
 
-The jeweller’s case fits the traditional trade exception. Lack of a lost sale does not by itself defeat the claim.
+### 7. Indian authority
+
+**V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)**
+
+**Facts:** An officer called an employee an idiot before colleagues and chased him through the staff hall.
+
+**Judgment:** The High Court upheld ₹500 in damages after considering the words, the manner of abuse and the public ridicule.
+
+**Principle:** In these circumstances, the employee could recover without proving special damage. Not every insult is defamatory.
+
+### 8. Conclusion
+
+The jeweller falls within the traditional trade exception. In India, the court must apply the relevant Indian authorities.
 
 **Quick revision:** Historical list: crime, disease, calling, chastity. State the jurisdiction.
 
@@ -505,49 +497,47 @@ The jeweller’s case fits the traditional trade exception. Lack of a lost sale 
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 49 | Summer 2025 (CBCS NEP) · Q9(b) · 10 marks shared with Q9(a); split unspecified**
 
-### 1. Introduction
+### 1. Meaning
 
-A statement may look innocent to the public but harm a person among readers who know an additional fact.
+**Innuendo** means “by hinting”. It is a defamatory meaning conveyed indirectly. Apparently innocent words can harm a person’s reputation when read with facts known to particular readers.
 
-### 2. Definition
+### 2. Kinds
 
-A true or legal innuendo is a defamatory meaning that arises because the recipient knows facts outside the publication. *Cassidy v Daily Mirror* illustrates the rule.
+| Basis | Ordinary innuendo | Legal or true innuendo |
+|---|---|---|
+| **Meaning** | Inference from the words and context | Inference depending on special outside facts |
+| **Audience** | Ordinary reasonable reader | Reader who knows those facts |
 
-### 3. Illustration
+### 3. Proof of legal innuendo
 
-A newspaper says that Arun is engaged to Priya. Meena’s neighbours know that she lives with Arun and has introduced him as her husband. They may think she lied about the marriage.
+1. **Publication:** Identify the words or picture communicated to someone other than the claimant.
+2. **Knowledge:** Plead and prove the special facts and show that a recipient knew them at publication.
+3. **Reference:** Explain how that recipient could identify the claimant.
+4. **Meaning:** State the damaging inference a reasonable informed reader could draw. Personal suspicion is insufficient.
+
+### 4. Illustration
+
+A bulletin wrongly places Rita at a concert. Her colleagues know she claimed to be in hospital that evening.
 
 ```text
-     Neighbours read the announcement
-                    |
-     Do they know Meena’s connection?
-          /                   \
-         YES                   NO
-         |                     |
-Implication possible   No such inference
+Concert report + Hospital claim known
+                ↓
+Possible inference of dishonesty
 ```
 
-### 4. What the claimant must show
+### 5. Leading case
 
-1. **Publication.** Identify the exact statement or picture and show that someone else received it.
-2. **Special facts.** State the facts that give the words their second meaning. Here the neighbours know how Meena described Arun.
-3. **Knowledge.** Show that at least one recipient knew those facts when reading the statement. Meena’s own knowledge is insufficient.
-4. **Reference.** Explain why that reader would connect the announcement with Meena although it does not name her.
-5. **Meaning.** Explain the harmful meaning a reasonable reader would draw from the extra facts. If the words alone convey that meaning, no extra facts are needed.
+**Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)**
 
-**What the claimant must connect:** Identify the extra fact, the reader who knew it and the meaning that reader drew. If nobody who saw the words knew the extra fact, the proposed hidden meaning has no audience. The claimant’s own interpretation is not enough.
+**Facts:** A newspaper announced a married man’s engagement to another woman. Acquaintances doubted his wife’s marital status.
 
-### 5. Case law · Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)
+**Judgment:** The Court of Appeal upheld the verdict for the wife.
 
-**Facts:** A newspaper published a photograph announcing a man’s engagement to another woman. People who knew his wife doubted whether she was lawfully married to him.
-
-**Held:** The Court of Appeal upheld the verdict for the wife. The publication could reasonably convey the damaging implication to those readers.
-
-**Legal principle:** An unnamed person may be defamed through facts known to readers, even if the publisher did not intend that meaning.
+**Principle:** Readers’ knowledge can identify an unnamed claimant and give innocent words a defamatory meaning.
 
 ### 6. Conclusion
 
-Meena must show the link between the announcement, the neighbours’ knowledge and the harm to her standing. Mere embarrassment is insufficient.
+The wife’s claim depended on what informed readers reasonably understood.
 
 **Quick revision:** Words + outside fact known to a reader = possible legal innuendo.
 
@@ -560,54 +550,53 @@ Meena must show the link between the announcement, the neighbours’ knowledge a
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 49 | Nov 2022 (scheme unknown) · Q9 · 10 marks**
 
-### 1. Introduction
+### 1. Decision and issue
 
-The wife’s claim concerns her own reputation. She cannot recover merely because a newspaper reports something upsetting about her husband.
+**Mr AB’s wife is likely to succeed in libel by innuendo** if she proves that informed readers reasonably understood the announcement as discrediting her. The issue is whether a photograph naming only Mr AB and Miss X can injure the reputation of an unnamed third person.
 
-### 2. Definition
+### 2. Nature and ingredients of the tort
 
-Libel is defamation in a lasting form, including a picture and caption. Legal innuendo arises when outside facts known to readers give the publication a defamatory meaning. *Cassidy v Daily Mirror* is directly in point.
+**Libel** is defamation in a lasting form. The printed photograph and caption must be read together.
 
-### 3. Illustration
+1. **Defamatory meaning:** The publication must tend to lower the claimant in the estimation of reasonable people. Personal distress at the news is not enough.
+2. **Reference:** The statement must reasonably identify the claimant. Identification may depend on surrounding facts rather than an express name.
+3. **Publication:** At least one person other than the claimant must receive and understand the defamatory matter.
+4. **Legal innuendo:** When the damaging implication depends on special facts, the claimant must plead and prove those facts, the recipient’s knowledge and the meaning conveyed.
 
-**Facts:** A newspaper prints a photograph of Mr AB and Miss X with a caption announcing their engagement. Mr AB’s wife sues the publisher.
+### 3. Application to Mr AB’s wife
+
+1. **Ordinary reader:** A stranger may see only an engagement announcement. Without knowledge of the wife, that reader cannot connect the report with her.
+2. **Informed reader:** Friends who know that the claimant has introduced Mr AB as her husband may understand the engagement to mean that he is free to marry Miss X.
+3. **Harm to the wife:** Those friends may infer that she falsely represented herself as Mr AB’s lawful wife. This calls her honesty into question and may lower their opinion of her.
+4. **Alternative inference:** Readers might instead think Mr AB has deceived his wife. If they blame only him, the publication does not necessarily discredit her.
+5. **Evidence:** The question does not say who read the report. A friend could testify to knowing the couple, reading the report and doubting the wife’s account as a result.
+6. **Publisher’s intention:** Lack of an intention to refer to the wife does not by itself defeat civil liability.
+
+### 4. Separate illustration
+
+A college newsletter wrongly announces that a scholarship went unclaimed. Classmates know that Tara claimed to have received it.
 
 ```text
-    Readers see the engagement caption
-                    |
-      Can they link it to the wife?
-          /                   \
-         YES                   NO
-         |                     |
-Test harmful meaning    Her claim fails
+Scholarship reported unclaimed
+├─ Stranger → No link to Tara
+└─ Classmate knows her claim
+             ↓
+   May infer Tara lied → Innuendo
 ```
 
-### 4. Issue and applicable rule
+### 5. Leading case
 
-**Issue:** Can the announcement defame the wife even though the newspaper does not name her?
+**Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)**
 
-**Rule:** She must show publication to a third person, reasonable identification of herself and a defamatory meaning. For legal innuendo, she must plead and prove the special facts and the readers’ knowledge of them.
+**Facts:** A newspaper pictured a married man with another woman and announced their engagement. Acquaintances doubted the claimant’s status as his wife.
 
-### 5. Rule and authority · Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)
+**Judgment:** The Court of Appeal upheld the verdict for the wife. Readers who knew the circumstances could reasonably draw the damaging inference.
 
-**Facts:** A newspaper published a photograph announcing a man’s engagement to another woman. People who knew his wife doubted whether she was lawfully married to him.
+**Principle:** A publication can defame an unnamed person by implication even if the publisher intended no such meaning.
 
-**Held:** The Court of Appeal upheld the verdict for the wife. The publication could reasonably convey the damaging implication to those readers.
+### 6. Conclusion
 
-**Legal principle:** An unnamed person may be defamed through facts known to readers, even if the publisher did not intend that meaning.
-
-### 6. Application
-
-1. **Publication.** The photograph and caption appeared together in a newspaper. Show that someone other than the wife read them.
-2. **Identification.** Readers who know that she presents Mr AB as her husband may connect the news with her. The question does not expressly establish that such readers saw the report.
-3. **Effect on the wife.** The announcement suggests Mr AB is free to marry. Readers who know the wife may think she lied about being married to him, which harms her reputation.
-4. **Alternative reading.** If readers merely blame Mr AB for his conduct, their opinion of his wife may not fall. A publisher’s lack of intention to refer to her is not by itself a defence.
-
-**What would strengthen the wife’s case?:** A reader who knew her as Mr AB’s wife could explain what the announcement suggested about her. A stranger who knew nothing about the marriage could not make that same connection. The key is damage to her reputation in the eyes of other people, not her distress at seeing the photograph.
-
-### 7. Decision and conclusion
-
-**She is likely to succeed in libel by innuendo** if she proves the link and reasonable harmful meaning, as in *Cassidy*, and no defence applies. She may then recover damages without proving a specific money loss. Without that link, her claim fails.
+Following *Cassidy*, the wife may recover general damages without proving financial loss if she establishes the harmful link and no defence applies. Without that link, her claim fails.
 
 **Quick revision:** Ask what readers reasonably thought of the wife, not just of Mr AB.
 

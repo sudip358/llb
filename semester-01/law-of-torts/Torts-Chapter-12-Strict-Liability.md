@@ -29,53 +29,45 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-A hazardous industry creates risks that nearby residents cannot control.
+**Absolute liability** is the Indian rule that an enterprise engaged in a hazardous or inherently dangerous activity must compensate those harmed by that activity, even without proof of negligence.
 
-### 2. Definition
+### 2. Essential principles
 
-In *M.C. Mehta*, the Supreme Court said that a business carrying on a hazardous activity has an absolute duty to prevent harm from it. Hiring a contractor does not transfer this duty.
+1. **Hazardous activity:** The operation must create exceptional risks to workers or neighbours.
+2. **Non-delegable duty:** The enterprise cannot transfer its legal responsibility for safety by entrusting maintenance to an independent contractor.
+3. **Causal connection:** The claimant must show that the hazardous activity caused the injury. The location of the accident alone is insufficient.
+4. **No ordinary exceptions:** The traditional exceptions to *Rylands v. Fletcher* do not excuse the enterprise.
+5. **Compensation:** The award should reflect the harm and the enterprise’s resources to deter future harm.
 
 ### 3. Illustration
 
-A toxic gas leaks during a hazardous industrial process. Nearby residents suffer breathing injuries caused by the leak. The company says its contractor handled safety.
+Toxic fumes injure workers inside a chemical plant. Hiring a tank maintenance specialist does not discharge the enterprise’s duty.
 
 ```text
-Hazardous industrial activity
-              ↓
-   Gas leak causes injury
-              ↓
- Duty stays with enterprise
-              ↓
- Proof of care is not enough
+     Hazardous chemical operation
+                  ↓
+    Fumes cause injury to workers
+                  ↓
+No need to prove careless maintenance
+                  ↓
+      Enterprise must compensate
 ```
 
-### 4. Key points
+### 4. Case law
 
-1. **Scope:** Identify the hazardous activity and the enterprise responsible.
+**M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
 
-2. **Proof:** Show the connection between the activity and the injury. A claimant need not prove lack of care.
+**Facts:** Oleum gas escaped from Shriram’s industrial plant in Delhi.
 
-3. **Defences:** The usual Rylands exceptions do not excuse the enterprise under this rule.
+**Judgment:** The Supreme Court laid down an absolute duty of safety and directed arrangements for separate compensation claims.
 
-4. **Compensation:** The Court linked compensation to the scale of the enterprise and its capacity so that the award can deter harm.
+**Principle:** An enterprise cannot escape liability by proving that it took reasonable care.
 
-**Why the duty stays with the enterprise:** The enterprise chooses the hazardous process, benefits from it and can organise safety across the site. Residents cannot supervise the plant. They must connect their injury to the activity, but they need not trace the leak to one careless employee.
+### 5. Conclusion
 
-### 5. Case law
-
-**M.C. Mehta v Union of India (Oleum Gas Leak, 1987) · Supreme Court of India**
-
-**Facts:** Oleum gas escaped from an industrial unit in Delhi. The Court considered the duty of a hazardous enterprise.
-
-**Held:** The Court laid down absolute liability for harm resulting from the hazardous activity. It directed that compensation claims be pursued in the appropriate court.
-
-**Principle:** The duty cannot be passed to someone else. The ordinary Rylands exceptions do not apply.
-
-### 6. Conclusion
-
-The company cannot avoid responsibility simply by showing that it hired a competent contractor.
+The enterprise that creates the exceptional risk bears the cost of resulting harm.
 
 **Quick revision:** Absolute duty = cannot pass it on.
 
@@ -90,53 +82,44 @@ The company cannot avoid responsibility simply by showing that it hired a compet
 
 Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-Some risks are created by the unusual use of land. The traditional rule places the risk of escape on the person who creates it.
+**Strict liability** under *Rylands v. Fletcher* allows recovery for certain escapes from land without requiring the claimant to prove negligence.
 
-### 2. Definition
+### 2. Essential conditions
 
-**Strict liability** means liability without having to prove negligence, once the conditions of the rule are met. Defences are possible.
+1. **Accumulation:** The defendant brought or collected something likely to cause mischief if it escaped.
+2. **Non-natural use:** The use created an exceptional risk in the circumstances. Ordinary domestic water storage generally differs from a large industrial reservoir.
+3. **Escape:** The substance moved from an area under the defendant’s control to a place outside it.
+4. **Damage:** The escape caused harm of a reasonably foreseeable kind under the modern rule.
 
 ### 3. Illustration
 
-A stores a large amount of water in an unusual industrial reservoir. It escapes through a tunnel and floods B’s adjoining mine.
+A factory stores a large quantity of corrosive liquid. It escapes into a neighbouring field and destroys crops.
 
 ```text
-    Unusual accumulation
-              ↓
-    Escape beyond control
-              ↓
-   Neighbour’s mine floods
-              ↓
-    Check the exceptions
+Exceptional accumulation of liquid
+                 ↓
+  Escape beyond factory boundary
+                 ↓
+     Foreseeable crop damage
+                 ↓
+ Check for a recognised exception
 ```
 
-### 4. Key points
+### 4. Case law
 
-1. **Collection:** The defendant brings or collects something likely to cause harm if it escapes.
+**Rylands v. Fletcher (1868)**
 
-2. **Special use:** The use of land is extraordinary in its setting. An ordinary household water supply is different.
+**Facts:** The defendants employed contractors to build a reservoir. The contractors failed to seal disused mine shafts. When the reservoir filled, water escaped through the shafts and flooded the plaintiff’s mine.
 
-3. **Escape:** The thing moves beyond the area under the defendant’s control.
+**Judgment:** The House of Lords held the defendants liable despite the absence of personal negligence.
 
-4. **Harm:** The escape causes damage of the relevant foreseeable kind.
+**Principle:** A person who makes a non-natural use of land by accumulating something likely to cause harm if it escapes must answer for the resulting damage, subject to recognised exceptions.
 
-**Why escape matters:** Compare water flooding a neighbour’s mine with water injuring a visitor entirely inside the reservoir site. The first involves escape beyond the occupier’s control. The second does not meet that particular requirement, though another claim such as negligence may still be possible.
+### 5. Conclusion
 
-### 5. Case law
-
-**Rylands v Fletcher (1868) · UK**
-
-**Facts:** The owners had a reservoir built. Contractors failed to seal old mine shafts. Water escaped through them into Fletcher’s working mine.
-
-**Held:** The owners were liable despite the absence of proof of personal negligence.
-
-**Principle:** The owners made an unusual use of their land by collecting large amounts of water. They could be liable when the water escaped and flooded the mine, even without proof of negligence.
-
-### 6. Conclusion
-
-B may succeed without identifying a careless act. The defendant can still raise a recognised exception.
+Reasonable care alone is no defence, but a recognised exception may defeat the claim.
 
 **Quick revision:** Collect → unusual use → escape → damage.
 
@@ -151,55 +134,39 @@ B may succeed without identifying a careless act. The defendant can still raise 
 
 Winter 2024 CBCS NEP · Q1(e) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-The traditional English rule is strict, but it is not absolute.
+Strict liability under **Rylands v. Fletcher** does not require proof of negligence. It is nevertheless subject to recognised exceptions.
 
-### 2. Definition
+### 2. Five exceptions
 
-An **exception** is a recognised reason why liability under the rule may not follow despite an escape.
+1. **Plaintiff’s own default:** The claimant cannot recover under this rule where their own conduct alone caused the escape and resulting loss.
+2. **Act of God:** An extraordinary natural event which reasonable foresight and precautions could not guard against may excuse the defendant. Ordinary seasonal rain is insufficient.
+3. **Act of a stranger:** An independent outsider causes the escape through an act the defendant could not reasonably anticipate or prevent.
+4. **Consent:** The claimant freely accepted the particular accumulation and risk. A common benefit may support an inference of consent but does not establish it automatically.
+5. **Statutory authority:** A statute may protect unavoidable consequences of authorised work. It does not ordinarily protect negligent execution.
 
 ### 3. Illustration
 
-A reservoir overflows. Was the cause an extraordinary storm or an ordinary shower combined with a blocked drain?
+A stranger unexpectedly sabotages a properly secured tank. The defence depends on whether the interference could reasonably have been anticipated and prevented.
 
 ```text
-          Reservoir overflows
-                   |
-      Unavoidable natural event?
-              /         \
-            YES          NO
-             |            |
-  Test Act of God   Check other causes
+Independent stranger causes escape
+├─ Reasonably preventable → Defence fails
+└─ Beyond reasonable control → Defence possible
 ```
 
-### 4. Key points
+### 4. Case law – Nichols v. Marsland (1876)
 
-1. **Claimant’s own fault:** The escape or damage must be due to the claimant’s own act for this full defence to apply.
+**Facts:** Exceptional rainfall overwhelmed the safeguards of artificial pools.
 
-2. **Act of God:** An extraordinary natural force alone causes harm despite reasonable precautions.
+**Judgment:** The court rejected the claim for flood damage.
 
-3. **Independent stranger:** An unforeseeable act by someone outside the defendant’s control causes the escape. A person hired to build the reservoir is not automatically a stranger.
+**Principle:** Extraordinary natural forces may establish an Act of God.
 
-4. **Consent or common benefit:** The claimant agreed to the accumulation. A genuinely shared benefit may support an inference of consent.
+### 5. Conclusion
 
-5. **Statutory authority:** The law authorises the activity and the harm cannot be avoided despite due care. Permission alone is not enough.
-
-**How to test an exception:** Ask what actually caused the escape. An exceptional storm may support an Act of God defence if it alone caused the damage. If an ordinary maintenance check would have revealed a blocked outlet that contributed to the flood, the storm alone does not explain the loss.
-
-### 5. Case law
-
-**Nichols v Marsland (1876) · England**
-
-**Facts:** Extraordinary rain overwhelmed the safeguards of artificial pools. Escaping water caused damage.
-
-**Held:** The owner was not liable on those exceptional facts.
-
-**Principle:** Unforeseeable natural forces may excuse an escape under the traditional rule. Ordinary seasonal rain is not enough.
-
-### 6. Conclusion
-
-Do not automatically apply these exceptions to the Indian absolute liability rule for hazardous enterprises.
+These exceptions do not apply to Indian absolute liability.
 
 **Quick revision:** Claimant, nature, stranger, consent, statute.
 
@@ -220,82 +187,68 @@ Do not automatically apply these exceptions to the Indian absolute liability rul
 
 Nov 2023 (scheme unconfirmed) · Q7 · 10 marks; Nov 2022 (scheme unconfirmed) · Q6 · 10 marks; Summer 2024 CBCS NEP · Q5 · 10 marks
 
-### 1. Introduction
+### 1. Meaning of strict liability
 
-Can the owner of a reservoir be liable even when the owner personally took care? Rylands v Fletcher answered yes, provided the legal conditions are met.
+A person who creates an exceptional risk by accumulating a dangerous thing on land may have to compensate others for harm caused by its escape. The claimant need not identify a careless act by the defendant.
 
-### 2. Definition
+### 2. Origin and rule
 
-**Strict liability** can arise when someone makes an unusual use of land by storing something likely to cause harm if it escapes. If it escapes and causes foreseeable harm, the injured person need not prove negligence.
+**Rylands v. Fletcher (1868)**
 
-### 3. Illustration
+**Facts:** The defendants employed contractors to build a reservoir. The contractors failed to seal disused mine shafts. When the reservoir filled, water escaped through the shafts and flooded the plaintiff’s mine.
 
-A builds a large reservoir above old mine workings. A contractor overlooks an underground passage. Water enters B’s mine. Compare water stored in an ordinary bucket inside A’s home.
+**Judgment:** The House of Lords held the defendants liable despite the absence of personal negligence.
+
+**Principle:** A person who makes a non-natural use of land by accumulating something likely to cause harm if it escapes must answer for the resulting damage, subject to recognised exceptions.
+
+### 3. Essential conditions
+
+1. **Accumulation:** The defendant brings or collects something on the land. Even an ordinary substance like water can be dangerous in large quantities.
+2. **Non-natural use:** The court considers the quantity, location and purpose of storage. The use must create an unusual risk beyond ordinary use of the land.
+3. **Escape:** The thing must move beyond the area under the defendant’s control. Injury wholly within the premises does not satisfy this particular requirement.
+4. **Causation and damage:** The escape must cause the loss claimed. Under the modern English rule, the kind of damage must also be reasonably foreseeable.
+
+### 4. Exceptions
+
+The defendant may rely on the claimant’s own default, an extraordinary Act of God, an unforeseeable act of an independent stranger, consent or statutory authority. Hiring a contractor does not automatically establish the stranger defence.
+
+### 5. Application in India
+
+Indian courts recognise strict liability. For hazardous enterprises, however, the Supreme Court developed a more demanding rule suited to industrial risks.
+
+**M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+
+**Facts:** Oleum gas escaped from Shriram’s industrial plant in Delhi.
+
+**Judgment:** The Supreme Court laid down an absolute duty of safety and directed arrangements for separate compensation claims.
+
+**Principle:** An enterprise cannot escape liability by proving that it took reasonable care.
+
+### 6. Distinction between strict and absolute liability
+
+| Basis | Strict liability | Absolute liability |
+|---|---|---|
+| Leading case | Rylands v. Fletcher | M.C. Mehta v. Union of India |
+| Source of risk | Non-natural accumulation on land | Hazardous or inherently dangerous enterprise |
+| Escape | Essential | No separate requirement of escape beyond the premises |
+| Exceptions | Recognised defences available | Traditional Rylands exceptions unavailable |
+| Duty | Liability for the qualifying escape | Absolute duty that cannot be delegated |
+
+### 7. Illustration
+
+A reservoir floods a neighbouring orchard. Compare this with workers injured by toxic gas inside a hazardous chemical plant. Only the first claim necessarily turns on escape under the traditional rule.
 
 ```text
-        Stored water
-              ↓
-     Hidden mine passage
-              ↓
-   Water crosses boundary
-              ↓
-        Mine flooded
-              ↓
-   Test Rylands liability
+Identify the source of harm
+├─ Reservoir → Did water escape?
+│  └─ Check strict liability and defences
+└─ Hazardous plant → Did the activity cause harm?
+   └─ Apply absolute liability if established
 ```
 
-### 4. Key points
+### 8. Conclusion
 
-1. **Collection:** The defendant brought or collected something on the land. Water is ordinary, but storing a huge amount can create a special risk.
-
-2. **Unusual use:** Consider the place, purpose and quantity. A large industrial reservoir is different from ordinary domestic use.
-
-3. **Escape:** The water must pass outside the defendant’s control. Injury entirely within the site raises a different issue under this rule.
-
-4. **Causation:** The claimant must connect the escape with the loss. Flooding is the kind of harm that makes the stored water dangerous.
-
-5. **Exceptions:** Check the claimant’s fault, an Act of God, an independent stranger’s act, consent and statutory authority. In *Nichols*, extraordinary rainfall justified the defence.
-
-   **Contractor example:** Hiring someone to build the reservoir does not automatically make that person an independent stranger.
-
-6. **India:** Indian law recognises strict liability, but a stronger rule applies to hazardous enterprises under *M.C. Mehta*. Once that rule applies, proof of care and the usual *Rylands* exceptions do not excuse the enterprise.
-
-   **Limit:** An ordinary dispute over land does not automatically fall under absolute liability.
-
-| Basis | Traditional strict liability | Indian absolute liability |
-| --- | --- | --- |
-| Authority | Rylands v Fletcher | M.C. Mehta |
-| Activity | Extraordinary accumulation on land | Hazardous or inherently dangerous enterprise |
-| Escape | Required | No separate escape requirement in the Rylands sense |
-| Negligence | Need not be proved | Need not be proved |
-| Exceptions | Recognised exceptions possible | No ordinary Rylands exceptions |
-| Common requirement | Link escape to harm | Link hazardous activity to harm |
-
-**Why the reservoir owner was liable:** The owner chose to store water on a large scale for a private purpose. The mine owner did not create that risk. Once the water escaped through old shafts and flooded the mine, the claim did not depend on proving that the owner knew where the shafts were.
-
-**Why India developed a stronger rule:** A hazardous plant can injure workers inside the site as well as residents outside it. Under *M.C. Mehta*, the issue is whether the hazardous activity caused the harm. An injured worker need not first show that the gas crossed the factory boundary.
-
-### 5. Case law
-
-**Rylands v Fletcher (1868) · UK**
-
-**Facts:** The owners had a reservoir built. Contractors failed to seal old mine shafts. Water escaped through them into Fletcher’s working mine.
-
-**Held:** The owners were liable despite the absence of proof of personal negligence.
-
-**Principle:** The owners made an unusual use of their land by collecting large amounts of water. They could be liable when it escaped and flooded the mine, even without proof of negligence.
-
-**M.C. Mehta v Union of India (Oleum Gas Leak, 1987) · Supreme Court of India**
-
-**Facts:** Oleum gas escaped from an industrial unit in Delhi. The Court considered the duty of a hazardous enterprise.
-
-**Held:** The Court laid down absolute liability for harm resulting from the hazardous activity. It directed that compensation claims be pursued in the appropriate court.
-
-**Principle:** The duty cannot be passed to someone else. The ordinary Rylands exceptions do not apply.
-
-### 6. Conclusion
-
-B can rely on the escape without proving the owner personally acted carelessly. In India, identify the activity first. If it is inherently hazardous, explain why the stronger rule applies.
+Neither rule requires proof of negligence. The claimant must still establish that the qualifying risk caused the harm. The nature of the activity determines which rule applies.
 
 **Quick revision:** For the comparison question give both cases. For the Indian application question state why the type of activity matters.
 
@@ -310,57 +263,53 @@ B can rely on the escape without proving the owner personally acted carelessly. 
 
 Summer 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-In an ordinary negligence claim the claimant proves lack of care. Some laws remove this requirement for specified claims.
+**No-fault liability** permits compensation without proving negligence or another wrongful act where a specific legal rule so provides. The claimant must still establish the facts required by that rule.
 
-### 2. Definition
+### 2. Fault and no-fault liability distinguished
 
-**No-fault liability** means that proof of wrongful conduct or negligence is not required. The claimant must still prove the facts that bring the claim within the rule.
+| Basis | Fault liability in negligence | No-fault liability |
+|---|---|---|
+| Proof | Failure to exercise reasonable care | Conditions of the relevant rule |
+| Causation | Required | Required |
+| Reasonable care | May disprove breach | Does not by itself defeat liability |
 
-### 3. Illustration
+### 3. Section 164 of the Motor Vehicles Act, 1988
 
-A passenger suffers grievous hurt in an accident arising from the use of a motor vehicle. The passenger can prove the accident and injury but cannot say which driver was negligent.
+For an accident arising out of the use of a motor vehicle, the owner or authorised insurer is liable under this provision for:
+
+- **Death:** ₹5 lakh payable to the legal heirs.
+- **Grievous hurt:** ₹2.5 lakh payable to the victim.
+- **Adjustment:** Compensation already paid under another law for the same death or grievous hurt must be deducted.
+
+### 4. Illustration
+
+A passenger suffers grievous hurt in a bus collision. The passenger need not establish which driver was negligent.
 
 ```text
-       Motor accident
-              ↓
-       Qualifying harm
-              ↓
- Check statutory conditions
-              ↓
-No need to prove fault under s. 164
+          Motor vehicle accident
+                    ↓
+    Death or grievous hurt established
+                    ↓
+        Apply the statutory amount
+                    ↓
+Deduct overlapping statutory compensation
 ```
 
-### 4. Key points
+### 5. Another application – absolute liability
 
-1. **Section 164, Motor Vehicles Act, 1988:** This no-fault route provides ₹5 lakh for death and ₹2.5 lakh for grievous hurt. Compensation already paid under another law for the same death or grievous hurt must be deducted.
+**M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
 
-2. **Limit:** These are not universal values for all injury claims. A minor scratch is not automatically grievous hurt.
+**Facts:** Oleum gas escaped from Shriram’s industrial plant in Delhi.
 
-3. **Distinction:** Strict and absolute liability also remove the need to prove negligence, but each has its own conditions.
+**Judgment:** The Supreme Court laid down an absolute duty of safety and directed arrangements for separate compensation claims.
 
-| Basis | Fault liability | No-fault liability |
-| --- | --- | --- |
-| Proof | Breach of a duty of care in negligence | Qualifying facts under the rule |
-| Causation | Required | Still required |
-| Example | Careless driving claim | Motor Vehicles Act s. 164 |
-
-**Which fact no longer needs proof?:** Under Section 164, uncertainty about which driver made a mistake does not itself defeat a qualifying claim. Uncertainty about whether the accident caused the grievous hurt is different. No-fault liability removes the need to prove fault, not the need to prove the cause of injury.
-
-### 5. Case law
-
-**M.C. Mehta v Union of India (Oleum Gas Leak, 1987) · Supreme Court of India**
-
-**Facts:** Oleum gas escaped from an industrial unit in Delhi. The Court considered the duty of a hazardous enterprise.
-
-**Held:** The Court laid down absolute liability for harm resulting from the hazardous activity. It directed that compensation claims be pursued in the appropriate court.
-
-**Principle:** The duty cannot be passed to someone else. The ordinary Rylands exceptions do not apply.
+**Principle:** An enterprise cannot escape liability by proving that it took reasonable care.
 
 ### 6. Conclusion
 
-No fault does not mean no proof. The passenger must still establish the qualifying accident and injury.
+Causation remains essential.
 
 **Quick revision:** Identify the route before calculating relief.
 

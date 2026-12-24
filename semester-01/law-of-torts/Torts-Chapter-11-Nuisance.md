@@ -32,53 +32,42 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred; Nov 2022 (scheme unconfirmed) · Q1(d) · 5 marks inferred; Summer 2025 CBCS NEP · Q1(f) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning and kinds
 
-A person may use their property, but that freedom has limits when neighbours cannot use their homes normally.
+- **Private nuisance:** Substantial and unreasonable interference with the use or enjoyment of land or a right connected with it.
+- **Public nuisance:** Material interference with a right common to the public or a substantial section of it.
 
-### 2. Definition
+### 2. When is interference actionable?
 
-A **private nuisance** is a substantial and unreasonable interference with the use or enjoyment of land or a right connected with it. **Public nuisance** affects a public right or a section of the community.
+1. **Nature:** Smoke, vibration, noise or offensive smells may disturb ordinary use without anyone physically entering the property.
+2. **Degree:** Courts consider intensity, duration, frequency and time. A passing inconvenience ordinarily falls short of nuisance. The test is its effect on an ordinary person in that setting.
+3. **Locality:** Noise acceptable in an industrial district may unreasonably disturb ordinary comfort in a residential street.
+4. **Effect:** Physical damage or serious discomfort may suffice. Exceptional sensitivity alone generally cannot turn ordinary activity into a nuisance.
+5. **Remedies:** Damages compensate past harm. An injunction may prevent repetition.
 
 ### 3. Illustration
 
-A runs a machine beside B’s house every night. The vibration keeps an ordinary household awake. Compare one brief daytime repair.
+A bakery runs a noisy generator beneath bedroom windows every night. Ordinary residents repeatedly lose sleep.
 
 ```text
-           Nightly vibration
-                   |
-       Serious and unreasonable?
-              /         \
-            YES          NO
-             |            |
- Possible nuisance   Usually no claim
+Generator noise
+├─ Brief daytime test → Usually tolerable
+└─ Nightly loss of sleep → Possible nuisance
 ```
 
-### 4. Key points
-
-1. **Nature:** Noise, smoke, smells or vibration may interfere with ordinary use even without physical entry.
-
-2. **Degree:** Courts consider the locality, time, frequency, duration and intensity. An unusually sensitive person’s complaint alone may not be enough.
-
-3. **Effect:** Damage to property or serious loss of normal comfort may justify relief.
-
-4. **Remedy:** Compensation may cover past harm. An injunction may prevent repetition.
-
-**Why the same sound can lead to different results:** A short daytime repair may interfere very little with normal use of a home. The same noise every night can prevent sleep. The court considers the effect on ordinary residents, not simply whether a machine makes noise.
-
-### 5. Case law
+### 4. Leading case
 
 **Sturges v Bridgman (1879) · England**
 
-**Facts:** A confectioner’s machinery disturbed a doctor’s work after he built a consulting room next door.
+**Facts:** A confectioner’s machinery disturbed a doctor’s newly built consulting room.
 
-**Held:** The injunction stood. Earlier use did not count towards a right to cause a nuisance before it became actionable.
+**Judgment:** The court upheld an injunction. Earlier use before actionable interference did not count towards prescription.
 
-**Principle:** Context matters. Moving near an activity does not by itself defeat a claim.
+**Principle:** Coming to the nuisance is not itself a defence.
 
-### 6. Conclusion
+### 5. Conclusion
 
-Nightly disturbance is more likely to be actionable than a minor temporary inconvenience.
+The law protects ordinary enjoyment, not complete silence.
 
 **Quick revision:** Ask how much, how often, where and when.
 
@@ -93,56 +82,44 @@ Nightly disturbance is more likely to be actionable than a minor temporary incon
 
 Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-The distinction depends on the right affected, not simply how many people complain.
+**Nuisance** may interfere with a public right or with private enjoyment of land. The nature of the right determines the claim.
 
-### 2. Definition
+### 2. Differences
 
-Public nuisance interferes with a right shared by the public. Private nuisance interferes with a person’s rights over land.
+| Basis | Public nuisance | Private nuisance |
+|---|---|---|
+| **Right** | A common right, such as passage along a highway | Use or enjoyment of land |
+| **Extent** | Affects a substantial section of the community | Interference with one occupier may suffice |
+| **Claimant** | Public authorities or eligible individuals | Ordinarily a person with a proprietary or possessory interest |
+| **Individual claim** | Generally requires special damage different in kind from public inconvenience | Requires substantial and unreasonable interference with the claimant’s land rights |
+
+**Section 91 CPC:** The Advocate-General, or two or more persons with the court’s leave, may sue for public nuisance without proving special damage.
 
 ### 3. Illustration
 
-A blocks a public road with building material. B also loses the only access to his shop. The public faces obstruction; B may have a distinct personal loss.
+A builder blocks a public road with bricks. Travellers face delays, but Meera loses the only entrance to her shop. Loss of access differs in kind from delay and may support her individual claim.
 
 ```text
-     Blocked public road
-              ↓
-    Public right affected
-              ↓
-   Shop loses sole access
-              ↓
-  Check special damage to B
+Road obstruction
+├─ General delay → Public nuisance
+└─ Shop inaccessible → Possible special damage
 ```
 
-### 4. Key points
-
-1. **Individual claim:** A person suing independently for a public nuisance normally shows special damage beyond that suffered by the public generally.
-
-2. **Section 91 CPC:** The Advocate-General can bring a civil action for public nuisance. Alternatively, two or more people may sue with the court’s permission, even without special damage.
-
-| Basis | Public nuisance | Private nuisance |
-| --- | --- | --- |
-| Right | Shared by the public | Connected with land |
-| Example | Blocked road | Persistent smoke next door |
-| Who acts? | Public authority or eligible claimants | Normally a person with a sufficient right in the affected land |
-| Relief | Orders to stop or remove it; damages where available | Damages or injunction |
-
-**What makes B’s loss special?:** Everyone using the road may face a delay. B alone may lose access to the shop. Losing the only entrance is different in kind from waiting longer in traffic. This can support an individual claim distinct from proceedings on behalf of the public.
-
-### 5. Case law
+### 4. Leading case
 
 **Attorney General v PYA Quarries (1957) · England**
 
-**Facts:** Blasting and crushing at a quarry spread dust and vibration across a neighbourhood.
+**Facts:** Quarry operations spread dust and vibration across a neighbourhood.
 
-**Held:** The court upheld an injunction for public nuisance.
+**Judgment:** The Court of Appeal upheld an injunction against public nuisance.
 
-**Principle:** A substantial class of people may be affected even if every person in town is not.
+**Principle:** A substantial class may be affected without every resident suffering.
 
-### 6. Conclusion
+### 5. Conclusion
 
-A single activity may affect both public rights and individual land rights. Identify each separately.
+The same conduct may infringe both public and private rights.
 
 **Quick revision:** Road: public right. Home: private enjoyment.
 
@@ -154,53 +131,41 @@ A single activity may affect both public rights and individual land rights. Iden
 
 No standalone PYQ found · 5 marks suggested for revision
 
-### 1. Introduction
+### 1. Meaning
 
-The right remedy depends on whether the harm has already happened or is continuing.
+**Private nuisance** substantially and unreasonably interferes with the use or enjoyment of land. Relief may compensate past harm or prevent its continuation.
 
-### 2. Definition
+### 2. Remedies
 
-A **remedy** is a lawful way to protect a right or make good an injury. **Abatement** means removing the nuisance itself within legal limits.
+1. **Damages:** Compensation may cover reasonable repair costs and loss of ordinary enjoyment. Bills and photographs help establish the extent of physical damage.
+2. **Prohibitory injunction:** The court may restrain a continuing or recurring nuisance, for example by restricting noisy operations at night.
+3. **Mandatory injunction:** Where necessary, the court may require a positive step, such as removing an obstruction. Both forms of injunction are discretionary.
+4. **Abatement:** The affected person may remove the nuisance within lawful limits. Do only what is necessary, give notice where required and avoid needless damage. There is no general licence to enter neighbouring land.
+5. **Public remedy:** *Ratlam* concerned enforcement of municipal sanitation duties, not compensation for private loss.
 
 ### 3. Illustration
 
-Branches hang over B’s garden. B wants to remove the obstruction without damaging the neighbour’s tree.
+Water from a defective factory drain repeatedly floods Tara’s kitchen. She needs repairs and protection against further flooding.
 
 ```text
-   Branches cross boundary
-              ↓
-    Check law and safety
-              ↓
-  Limit action to own side
-              ↓
- Seek court help if disputed
+Repeated flooding
+├─ Damaged floor → Claim repair costs
+└─ Continuing leak → Seek order to fix drain
 ```
 
-### 4. Key points
-
-1. **Damages:** Claim the loss proved, for example reasonable repair costs for physical damage.
-
-2. **Injunction:** Ask the court to restrain a continuing disturbance or order a necessary corrective step. Relief is discretionary.
-
-3. **Abatement:** Remove only what is necessary and give notice where required. Do not assume a right to enter someone else’s land, destroy a tree or ignore local permission rules.
-
-4. **Public contrast:** In Ratlam, the Supreme Court required the municipality to address sanitation problems. This was public enforcement, not an award for private loss.
-
-**How to choose the remedy:** If branches have already damaged a roof, the repair bill can support a claim for damages. If the danger continues, a court order may be needed as well. Removing an obstruction today does not pay for yesterday’s damage.
-
-### 5. Case law
+### 4. Leading case
 
 **Lemmon v Webb (1895) · UK**
 
-**Facts:** Branches grew over a neighbour’s boundary. He cut the overhanging parts from his own land.
+**Facts:** A neighbour cut overhanging branches from his own garden.
 
-**Held:** The court allowed this limited removal.
+**Judgment:** The House of Lords permitted cutting back to the boundary without prior notice.
 
-**Principle:** Removing a nuisance does not give unlimited permission to enter or damage another person’s property. Check local tree laws.
+**Principle:** Limited abatement is lawful, subject to applicable local restrictions.
 
-### 6. Conclusion
+### 5. Conclusion
 
-B should prefer notice and a lawful, safe solution. A right to remove an obstruction is not a right to cause fresh harm.
+Past damage and continuing harm may require different remedies.
 
 **Quick revision:** Past loss: damages. Future risk: injunction. Limited removal: abatement.
 

@@ -38,67 +38,63 @@ The six 10-mark questions and two short notes total **70 marks offered across si
 
 **Winter 2025 CBCS NEP Q3 · 10 marks | Winter 2024 CBCS NEP Q3 · 10 marks | November 2022, scheme unconfirmed, Q8 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning
 
-A person may cause harm without being legally responsible for it. The court considers what happened, why the person acted and what the law allowed.
+A **general defence** is a ground on which a defendant may resist a tort claim. Some defences justify interference with a right. Others show that an essential element, such as negligence, is missing.
 
-### 2. Definition
+### 2. General defences
 
-A **general defence** is a legal reason why the defendant (the person sued) should not be held liable. Some defences justify an act. Others show that an essential part of the claim, such as negligence, is missing.
+1. **Consent (*volenti non fit injuria*):** A person who freely accepts a known risk generally cannot complain when that very risk occurs.
+   - **Volenti:** To one willing.
+   - **Non:** Not.
+   - **Fit:** Is done.
+   - **Injuria:** A legal wrong.
+2. **Plaintiff’s own unlawful act:** A claim may fail if it depends on the claimant’s illegal conduct. But even a trespasser may sue if a landowner injures them with a hidden trap.
+3. **Inevitable accident:** The harm could not reasonably have been avoided even with proper care. Saying “I did not mean to do it” is not enough.
+4. **Act of God:** An extraordinary natural event alone causes harm that reasonable care could not prevent. Ordinary monsoon rain is not enough.
+5. **Private defence:** A person may use reasonable force to protect people or property from an immediate threat. Once the danger ends, revenge is not a defence.
+6. **Necessity:** A person may act to prevent greater and immediate harm. The interference must be reasonable, limited to what the emergency requires.
+7. **Statutory authority:** If a law authorises work, it may protect the defendant against harm that proper care could not prevent. It does not normally excuse careless work.
 
-### 3. Illustration
+### 3. Proof and limits
 
-A sees a child trapped in a burning house. The only way to reach the child in time is to break B’s window. A breaks just enough glass to enter. The court can consider necessity even though B did not consent.
+1. **Burden of proof:** The claimant must establish the tort. A defendant relying on a special justification generally proves the facts supporting it.
+2. **Mistake:** Honest belief in ownership does not normally excuse entry onto another person’s land.
+3. **Contributory negligence:** Carelessness by the claimant that contributes to the injury usually reduces damages rather than defeating the whole claim.
+
+### 4. Illustration
+
+A breaks a locked window to reach a child trapped in a burning house. The danger comes from the fire, not an attack by the owner. The issue is necessity, not private defence.
 
 ```text
-          Child trapped in fire
-                    |
-        Must A break the window
-           to reach the child?
-              /          \
-            YES          NO
-             |            |
-       Necessity     Use the safe
-       may apply     alternative
+Child trapped in fire
+        ↓
+Equally safe route available in time?
+├─ Yes → Use it; breaking glass unnecessary
+└─ No  → Limited damage may be justified
 ```
 
-### 4. Main defences
+### 5. Leading cases
 
-1. **Consent — volenti non fit injuria.** A person who freely accepts a known risk generally cannot complain when that very risk occurs. A boxer accepts blows within the rules, not a deliberate attack after the match.
-2. **Plaintiff’s own unlawful act.** A claim may fail if it depends on the claimant’s illegal conduct. But even a trespasser may sue if a landowner injures them with a hidden trap.
-3. **Inevitable accident.** The harm could not reasonably have been avoided even with proper care. Saying “I did not mean to do it” is not enough.
-4. **Act of God.** An extraordinary natural event alone causes harm that reasonable care could not prevent. Ordinary monsoon rain is not enough.
-5. **Private defence.** A person may use reasonable force to protect people or property from an immediate threat. Once the danger ends, revenge is not a defence.
-6. **Necessity.** A person may act to prevent greater and immediate harm. The interference must be reasonable, as in the broken-window example.
-7. **Statutory authority.** If a law authorises work, it may protect the defendant against harm that proper care could not prevent. It does not normally excuse careless work.
-
-**Two common mistakes:** An honest mistake is not a general excuse. Entering the wrong plot may still be trespass. Also, **contributory negligence** means the claimant’s own carelessness helped cause the injury. It generally reduces compensation rather than defeating the whole claim.
-
-**Which defence fits the facts?:** A rescuer breaks a window to save a child. The danger comes from the fire, not an attack by the owner, so necessity fits better than private defence. If an unlocked door offered an equally quick, safe route, breaking the glass would be harder to justify.
-
-**Who must prove what?** The claimant first establishes the wrong. A defendant relying on a defence must usually prove the facts supporting it. Merely naming a defence does not excuse the conduct.
-
-### 5. Case law
-
-**Smith v Baker & Sons (1891)**
+**A. Smith v Baker & Sons (1891)**
 
 **Facts:** A worker knew that a crane sometimes carried stones over his head. A falling stone injured him.
 
-**Held:** The House of Lords held that continuing to work despite the danger did not, by itself, show consent.
+**Judgment:** The House of Lords held that continuing to work despite the danger did not, by itself, show consent.
 
 **Principle:** Knowing about a risk is not the same as agreeing to accept it.
 
-**Bird v Holbrook (1828)**
+**B. Bird v Holbrook (1828)**
 
 **Facts:** A landowner set a spring gun in his garden without warning. It injured a trespasser.
 
-**Held:** The landowner was liable. Protecting property did not justify this hidden danger.
+**Judgment:** The landowner was liable. Protecting property did not justify this hidden danger.
 
 **Principle:** The force used in defence must be reasonable. Trespass does not give the owner a free hand to injure someone.
 
 ### 6. Conclusion
 
-The court must match the defence to the facts. It asks whether the act was justified, the risk freely accepted or the harm unavoidable despite proper care.
+A defence succeeds only when the facts meet its conditions and the defendant stays within its limits.
 
 **Quick revision:** Group the seven points: consent and illegality; two accidents; private defence and necessity; statutory authority.
 
@@ -113,47 +109,43 @@ The court must match the defence to the facts. It asks whether the act was justi
 
 **November 2022, scheme unconfirmed, Q1(b) · 5 marks inferred**
 
-### 1. Introduction
+### 1. Meaning
 
-A person may agree to face a particular risk. The law usually respects that choice.
+**Volenti non fit injuria** means that no legal wrong is done to one who consents.
 
-### 2. Definition
+- **Volenti:** To a willing person.
+- **Non:** Not.
+- **Fit:** Is done.
+- **Injuria:** A legal wrong.
 
-**Volenti non fit injuria** means that a person who freely accepts a known risk generally cannot claim compensation for harm within that risk.
+### 2. Conditions and effect
+
+1. **Knowledge:** The claimant must understand the nature and extent of the particular danger. A general warning may not explain the risk.
+2. **Free choice:** The claimant must be capable of deciding and agree without coercion or deception.
+3. **Proof:** The defendant may show express agreement or conduct clearly indicating acceptance. Mere silence is insufficient.
+4. **Scope:** The defence defeats the claim only for harm within the risk accepted. It does not excuse an independent assault.
 
 ### 3. Illustration
 
-A agrees to a boxing match. B lands a permitted punch during a round. Change one fact: B waits until the match is over and then deliberately punches A.
+A boxer accepts an ordinary blow during a round. The opponent deliberately strikes again after the match.
 
 ```text
-       Was the blow within the
-         agreed sporting rules?
-             /          \
-           YES          NO
-            |            |
-      Consent may    Consent does
-      cover it       not cover it
+Which blow caused the injury?
+├─ Permitted punch → Consent may apply
+└─ Later attack    → Outside consent
 ```
 
-### 4. Conditions
-
-1. **Knowledge:** A understood the nature and extent of the risk.
-2. **Free choice:** A accepted it without force or deception.
-3. **Scope:** The injury arose from the particular risk accepted. Consent to a match is not consent to every possible blow.
-
-**What exactly was accepted?:** A player agrees to the ordinary risks of a lawful tackle, not a deliberate punch after play stops. The punch falls outside the risk accepted, so consent to play is not enough.
-
-### 5. Case law
+### 4. Leading case
 
 **Smith v Baker & Sons (1891)**
 
 **Facts:** A worker knew that a crane sometimes carried stones over his head. A falling stone injured him.
 
-**Held:** The House of Lords held that continuing to work despite the danger did not, by itself, show consent.
+**Judgment:** The House of Lords held that continuing to work despite the danger did not, by itself, show consent.
 
 **Principle:** Knowing about a risk is not the same as agreeing to accept it.
 
-### 6. Conclusion
+### 5. Conclusion
 
 The defence depends on free agreement to the risk, not knowledge alone.
 
@@ -170,61 +162,61 @@ The defence depends on free agreement to the risk, not knowledge alone.
 
 **November 2023, scheme unconfirmed, Q6 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning
 
-People take risks in sport, work and medical treatment. A court must decide exactly what the injured person agreed to.
+**Volenti non fit injuria** means that no legal wrong is done to a person who freely accepts the particular act or risk complained of.
 
-### 2. Definition
+- **Volenti:** To a willing person.
+- **Non:** Not.
+- **Fit:** Is done.
+- **Injuria:** A legal wrong.
 
-**Volenti non fit injuria** means that no legal wrong is done to a person who freely agrees to the particular act or risk complained of. Where the defence applies, it defeats the claim for that risk.
+### 2. Application
 
-### 3. Illustration
+1. **Knowledge:** The claimant must understand both the nature and the extent of the danger. A vague warning that an activity is risky may not disclose a particular hazard.
+2. **Capacity and freedom:** The claimant must be able to understand the choice. Coercion or deception about the nature of the act may invalidate consent.
+3. **Proof:** The defendant may establish express consent through words or implied consent through conduct. Joining a football match ordinarily shows acceptance of lawful tackles.
+4. **Effect:** The defence completely defeats a claim for the accepted risk. A court must therefore identify precisely what the claimant agreed to bear.
 
-B agrees to have a painful tooth removed. The dentist explains the ordinary risks. During the procedure, the dentist decides to remove another healthy tooth without asking B. There is no emergency.
+### 3. Limitations
+
+1. **Medical treatment:** Consent to an operation covers the authorised procedure, not careless performance. A signature alone does not establish informed consent to a different procedure.
+2. **Emergency:** Where a patient cannot decide and delay would unreasonably endanger life or health, necessity may justify urgent treatment. This is not actual consent.
+3. **Employment:** A worker who continues under orders for fear of losing wages may know the danger without freely accepting it.
+4. **Rescue:** A reasonable rescuer responding to danger created by the defendant does not ordinarily agree to bear the resulting loss.
+5. **Statutory duties:** Private agreement cannot remove a safety obligation which the law makes compulsory despite consent.
+
+### 4. Illustration
+
+A climber agrees to practise controlled falls on a safety rope. The instructor secretly removes the rope to test her confidence.
 
 ```text
-        Permission for one tooth
-                    |
-        Does it cover the second?
-                    |
-                    No
-                    |
-          Fresh consent needed
+What did the climber accept?
+├─ Secured fall   → Ordinary risk accepted
+└─ Unsecured fall → Outside consent
 ```
 
-### 4. How the rule applies and where it stops
+### 5. Leading cases
 
-1. **Understand the risk.** The person must know what may happen and appreciate the seriousness of the risk. A vague warning may not be enough.
-2. **Choose freely.** Consent obtained through pressure or deception about the nature of the act is not genuine consent. A person must also be capable of understanding the choice.
-3. **Words or conduct.** Saying “yes” can show express consent, while joining a match may show implied consent to normal play. Silence alone does not prove consent.
-4. **Identify the exact risk.** A patient who accepts the normal risks of an operation does not thereby agree to careless surgery. In the example, the second extraction was outside the permission given.
-5. **Consider an emergency separately.** If a patient cannot decide and waiting would unreasonably endanger life or health, urgent treatment may be justified by necessity. That is not the same as saying the patient consented.
-6. **Check the surrounding circumstances.** A worker may continue despite a danger without accepting legal responsibility for it. A person who reasonably rescues someone from danger is not usually giving up a right to claim.
-7. **Respect legal limits.** Consent cannot defeat a statutory protection that the law does not allow a person to give up. The defendant relying on consent must establish it.
-
-**Why a signature may not settle the issue:** A patient signs a form for one procedure. The doctor must still show that consent covered what was actually done. A different procedure normally needs fresh consent unless a recognised exception, such as urgent necessity, applies.
-
-### 5. Case law
-
-**Samira Kohli v Dr Prabha Manchanda (2008) · Supreme Court of India**
+**A. Samira Kohli v Dr Prabha Manchanda (2008) · Supreme Court of India**
 
 **Facts:** A patient agreed to a diagnostic procedure. The doctor also removed her uterus and ovaries without her valid consent to that surgery.
 
-**Held:** The Court allowed her claim in part. The additional operation was not justified by an emergency that made waiting unreasonable.
+**Judgment:** The Court allowed her claim in part. The additional operation was not justified by an emergency that made waiting unreasonable.
 
 **Principle:** Consent is limited to its scope. A doctor cannot assume permission for a different operation just because it may help the patient.
 
-**Haynes v Harwood (1935)**
+**B. Haynes v Harwood (1935)**
 
 **Facts:** Horses left unattended in a busy street bolted. A police officer was injured while stopping them to protect the public.
 
-**Held:** The English Court of Appeal upheld the officer’s claim.
+**Judgment:** The English Court of Appeal upheld the officer’s claim.
 
 **Principle:** A reasonable attempt to rescue others from danger created by the defendant is not normally consent to suffer injury.
 
 ### 6. Conclusion
 
-Consent is a defence only within its true limits. In the dental example, permission for one extraction does not justify the second.
+Consent protects the defendant only against the risk freely accepted, not a different danger introduced without permission.
 
 **Quick revision:** Ask: What did the person know? Was the choice free? Exactly what was accepted?
 
@@ -239,31 +231,17 @@ Consent is a defence only within its true limits. In the dental example, permiss
 
 **Summer 2025 CBCS NEP Q4 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning of the statement
 
-Knowing that an accident may happen is different from agreeing to take the risk. The distinction matters because people often face danger without freely choosing it.
+The law distinguishes awareness of danger from agreement to bear it. The maxim is *volenti non fit injuria*, not *scienti non fit injuria*.
 
-### 2. Definition
+- **Scienti:** To one who knows.
+- **Volenti:** To a willing person.
+- **Non:** Not.
+- **Fit:** Is done.
+- **Injuria:** A legal wrong.
 
-**Scienti** refers to a person who knows. **Volenti** refers to a person who willingly accepts. The defendant must show more than awareness. The claimant must have freely accepted the particular risk in circumstances showing agreement to bear it.
-
-### 3. Illustration
-
-A worker sees a crane carrying stones overhead. He complains about the danger but keeps working. A stone falls and injures him. His complaint shows he understood the danger. It does not show that he agreed to bear it.
-
-```text
-          A knows the risk
-                  |
-         Did A freely accept
-          that specific risk?
-             /          \
-           YES          NO
-            |            |
-         Volenti      Knowledge
-         may apply       only
-```
-
-### 4. Difference between knowledge and consent
+### 2. Knowledge and consent compared
 
 | Basis | Scienti: knowledge only | Volenti: willing acceptance |
 |---|---|---|
@@ -273,29 +251,41 @@ A worker sees a crane carrying stones overhead. He complains about the danger bu
 | Effect | Not a complete defence by itself | Can defeat the claim for the risk accepted |
 | Case | Smith v Baker | Morris v Murray |
 
-**Why a warning is not enough:** A warning sign may tell a worker that stones can fall. It does not by itself show that the worker excused the employer from taking proper care. The court looks at the worker’s actual choices.
+### 3. How courts decide whether knowledge became consent
 
-**When conduct matters:** The court may infer acceptance where the danger is obvious and the person freely helps create or take part in the risky activity. The person must still be capable of appreciating the danger.
+1. **Actual understanding:** The defendant must show that the claimant appreciated the particular danger and its seriousness. A person cannot agree to bear a risk concealed from them.
+2. **Opportunity to refuse:** A worker may continue under orders because refusing would cost wages. A complaint about unsafe equipment tends to show awareness, not approval.
+3. **Evidence of acceptance:** The court considers what the claimant said and did before the injury. Freely helping to organise an obviously dangerous activity may support an inference of acceptance.
+4. **Limits of a warning:** A warning can help a defendant discharge a duty of care. That is different from proving that the claimant agreed to excuse a breach of duty.
+5. **Contributory negligence:** Someone may carelessly encounter a known danger without agreeing to bear the loss. Such carelessness may reduce compensation rather than defeat the claim.
 
-**Do not confuse this with carelessness:** A claimant may fail to take reasonable care without agreeing to bear the risk. That is a question of contributory negligence and may reduce damages. It is not automatically volenti.
+### 4. Illustration
 
-**Why knowledge alone is insufficient:** A worker who objects to danger but continues under orders may be choosing between work and wages, not freely giving up a claim. The court asks what real choice the worker had and whether the conduct showed acceptance of that particular risk.
+A tenant reports a broken stair rail. The landlord delays repairs. The tenant uses the only staircase to leave for work and falls when the rail gives way.
 
-### 5. Case law
+```text
+Report of broken rail → Knowledge
+          ↓
+Only exit; repeated requests for repair
+          ↓
+No clear agreement to bear the risk
+```
 
-**Smith v Baker & Sons (1891)**
+### 5. Leading cases
+
+**A. Smith v Baker & Sons (1891)**
 
 **Facts:** A worker knew that a crane sometimes carried stones over his head. A falling stone injured him.
 
-**Held:** The House of Lords held that continuing to work despite the danger did not, by itself, show consent.
+**Judgment:** The House of Lords held that continuing to work despite the danger did not, by itself, show consent.
 
 **Principle:** Knowing about a risk is not the same as agreeing to accept it.
 
-**Morris v Murray (1991)**
+**B. Morris v Murray (reported in 1991)**
 
 **Facts:** After drinking with a pilot, a passenger helped prepare the aircraft and went flying with him. The plane crashed.
 
-**Held:** The English Court of Appeal accepted the defence. The passenger could understand the extreme danger and freely chose to take that risk.
+**Judgment:** The English Court of Appeal accepted the defence. The passenger could understand the extreme danger and freely chose to take that risk.
 
 **Principle:** A court may infer consent from conduct. This was an exceptional case, not a rule that every passenger accepts careless driving or flying.
 
@@ -316,76 +306,62 @@ The statement is correct. Knowledge is necessary for informed acceptance, but it
 
 **Summer 2024 CBCS NEP Q3 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning
 
-An accident is not always proof of negligence. The court asks what caused the harm and what a reasonable person could have done to prevent it.
+1. **Act of God:** An extraordinary natural event alone causes damage which reasonable foresight and care could not prevent. The Latin expression is *vis major*.
+   - **Vis:** Force.
+   - **Major:** Greater.
+2. **Inevitable accident:** An occurrence which reasonable care, caution and skill could not prevent. Human activity may be involved even though nobody was negligent.
 
-### 2. Definition
+### 2. Conditions for each defence
 
-**Act of God (vis major):** Harm caused solely by an extraordinary natural event that reasonable foresight and care could not have guarded against.
+1. **Natural cause:** For an Act of God, identify the natural force responsible. Ordinary seasonal rain is foreseeable. Calling a storm exceptional does not answer whether poor maintenance contributed to the loss.
+2. **Reasonable precautions:** Consider local conditions, earlier incidents and available warnings. If a sound drainage system could reasonably have prevented flooding, the owner cannot blame nature alone.
+3. **Unavoidable accident:** Explain how the accident occurred and why reasonable inspection or precautions would not have prevented it. A driver who ignored visibly worn brakes cannot rely on inevitability.
+4. **Standard of care:** The law asks what a prudent person could reasonably have done before the accident, not whether an imaginable precaution appears possible afterwards.
 
-**Inevitable accident:** An accident that could not have been prevented by reasonable care, caution and skill. It may involve human activity.
+### 3. Distinction
 
-### 3. Illustration
 
-A maintains a water tank. An extraordinary storm overwhelms every reasonable safeguard. Water escapes and damages B’s goods. Compare a second tank whose owner ignored a blocked outlet before ordinary seasonal rain.
+
+**Relationship:** An Act of God is a special kind of inevitable accident. An unavoidable accident involving human activity need not be an Act of God.
+
+### 4. Limits of the defences
+
+- **Negligence:** Proof of reasonable care may disprove breach. Lack of intention alone is insufficient.
+- **Strict liability:** An Act of God may be an exception under *Rylands v Fletcher*. Merely showing reasonable care is not enough.
+- **Absolute liability:** Under *M.C. Mehta v Union of India*, an enterprise engaged in hazardous or inherently dangerous activity cannot rely on the *Rylands* exceptions for harm resulting from that activity.
+
+### 5. Illustration
+
+A carefully serviced bicycle suffers a sudden internal fork fracture. No reasonable inspection could have revealed the defect. The rider falls against a parked car.
 
 ```text
-            Water escapes
-                   |
-        Could reasonable care
-        have prevented damage?
-             /          \
-           YES          NO
-            |            |
-       Defence fails   Check cause
-                          |
-                Natural forces alone?
-                  /            \
-                YES             NO
-                 |               |
-          Act of God?   Accident?
+Could reasonable inspection reveal the defect?
+├─ Yes → Check failure to inspect
+└─ No  → Inevitable accident possible
+         Not an extraordinary natural event
 ```
 
-### 4. Essential conditions and differences
+### 6. Leading cases
 
-**Act of God:** The event must be extraordinary in the circumstances. The natural force must be the effective cause, without a contributing failure to take reasonable precautions. The first owner may rely on the defence. The second cannot simply blame the rain.
-
-**Inevitable accident:** The defendant must explain why reasonable care could not have avoided the accident. A driver who ignores worn brakes cannot claim the crash was inevitable. A hidden defect that proper inspection could not reveal may lead to a different result.
-
-| Basis | Act of God | Inevitable accident |
-|---|---|---|
-| Cause | Extraordinary natural forces alone | Natural events or human activity |
-| Main question | Could a reasonable person guard against this natural event? | Could reasonable care and skill prevent the injury? |
-| Scope | Narrower | Wider |
-| Example | Exceptional rainfall overwhelms proper safeguards | A shot unexpectedly changes direction despite proper care |
-| Case | Nichols v Marsland | Stanley v Powell |
-
-**Relationship:** An Act of God is a special kind of unavoidable accident. Not every unavoidable accident is an Act of God.
-
-**Indian rule:** In *M.C. Mehta*, the Supreme Court laid down absolute liability for harm caused by hazardous industrial activity. When this rule applies, the usual exceptions to *Rylands v Fletcher* do not protect the enterprise.
-
-**How to classify the accident:** If normal rainfall causes a tank to overflow because its drain was blocked, proper maintenance might have prevented the harm. Neither defence follows merely because it rained. An extraordinary natural event that defeats all reasonable precautions may support both arguments. An unavoidable accident caused by human action is not an Act of God.
-
-### 5. Case law
-
-**Nichols v Marsland (1876)**
+**A. Nichols v Marsland (1876)**
 
 **Facts:** Exceptionally heavy rain overwhelmed safeguards around artificial pools. Water escaped and caused damage.
 
-**Held:** The English Court of Appeal found the owner not liable. The extraordinary rainfall could not reasonably have been anticipated on those facts.
+**Judgment:** The English Court of Appeal found the owner not liable. The extraordinary rainfall could not reasonably have been anticipated on those facts.
 
 **Principle:** The question is not simply whether it rained. Could reasonable precautions have prevented the damage?
 
-**Stanley v Powell (1891)**
+**B. Stanley v Powell (1891)**
 
-**Facts:** During a pheasant shoot, a shot struck a tree branch, changed direction and injured Stanley’s eye.
+**Facts:** During a pheasant shoot, a shot struck a tree, changed direction and injured Stanley’s eye.
 
-**Held:** The jury found no negligence in the shooting. Powell was not liable for the accidental injury.
+**Judgment:** The jury found no negligence in the shooting. Powell was not liable for the accidental injury.
 
 **Principle:** An unforeseen accident may occur even when a person takes reasonable care.
 
-### 6. Conclusion
+### 7. Conclusion
 
 Both require more than the absence of intention. For Act of God, also show that an extraordinary natural force alone caused the harm.
 
@@ -402,51 +378,41 @@ Both require more than the absence of intention. For Act of God, also show that 
 
 **Summer 2024 CBCS NEP Q1(f) · 5 marks inferred**
 
-### 1. Introduction
+### 1. Meaning
 
-An emergency may require a person to interfere with someone else’s rights to prevent more serious harm.
+**Necessity** may justify an otherwise unlawful interference with another person’s rights to prevent greater and immediate harm.
 
-### 2. Definition
+### 2. Conditions and limits
 
-**Necessity** may justify an act that would otherwise be wrongful when the danger is immediate and the response is reasonable.
+1. **Real danger:** The threat to life, safety or property must be imminent. A remote possibility or mere convenience is insufficient.
+2. **Practical need:** The defendant must show why a less harmful alternative would not work in the time available.
+3. **Proportion:** Compare the likely harm avoided with the interference caused. Saving a life may justify limited damage to property.
+4. **Duration:** The justification ends with the emergency. Further interference needs a separate reason.
+5. **Compensation:** Justifying entry does not necessarily settle liability for every loss caused during the emergency.
 
 ### 3. Illustration
 
-A fire is spreading towards nearby houses. B crosses A’s fenced land without permission because it is the only safe way to reach the fire in time.
+A cyclist swerves onto a private lawn to avoid a toddler who suddenly runs into the road. The cyclist leaves as soon as it is safe.
 
 ```text
-             Fire spreading
-                   |
-         Safe alternative in time?
-              /          \
-            YES          NO
-             |            |
-          Use it     Limited entry
-                     may be justified
+Could the cyclist brake safely in time?
+├─ Yes → Entry difficult to justify
+└─ No  → Brief entry may be necessary
 ```
 
-### 4. Conditions
-
-1. **Urgency:** The danger must be real and immediate.
-2. **Need:** No practical, less harmful step would work in time.
-3. **Proportion:** The harm caused should be reasonable in relation to the greater harm avoided.
-4. **Limit:** Once the danger ends, so does the justification. Convenience is not necessity.
-
-**How much damage is justified?:** Breaking one window may be necessary to reach a trapped child. Smashing every window after the child is safe serves no rescue purpose. The defence covers what the emergency reasonably required, not every act during it.
-
-### 5. Case law
+### 4. Leading case
 
 **Cope v Sharpe (No. 2) (1912)**
 
 **Facts:** A gamekeeper entered another person’s land to prevent a fire from spreading and threatening interests he was protecting.
 
-**Held:** The entry was justified by the danger and the reasonable steps taken to deal with it.
+**Judgment:** The entry was justified by the danger and the reasonable steps taken to deal with it.
 
 **Principle:** An immediate danger can justify limited interference with another person’s property.
 
-### 6. Conclusion
+### 5. Conclusion
 
-B may justify the entry. That does not give B permission to cause unnecessary damage or automatically settle who must pay for every loss.
+Necessity protects a reasonable emergency response, not avoidable damage.
 
 **Quick revision:** Immediate danger + no safer choice + reasonable action.
 

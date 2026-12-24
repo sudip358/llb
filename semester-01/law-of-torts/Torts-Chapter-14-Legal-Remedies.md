@@ -36,84 +36,70 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q6 · 10 marks; Winter 2024 CBCS NEP · Q6 · 10 marks; Nov 2023 (scheme unconfirmed) · Q9 · 10 marks; Summer 2024 CBCS NEP · Q6 · 10 marks
 
-### 1. Introduction
+### 1. Meaning and classification
 
-A person whose legal right is violated may need money for past loss, an order preventing future harm or the return of property. The proper remedy depends on the wrong.
+A remedy is the means by which the law protects a right or redresses its violation. A person injured by a tort may seek a court order or, in limited circumstances, take lawful steps without first approaching a court.
 
-### 2. Definition
+### 2. Judicial remedies
 
-**Judicial remedies** are granted by a court. **Extra-judicial remedies** are narrow forms of lawful self-help available without first obtaining a court order. They do not permit revenge.
+1. **Damages:** The court awards money for the wrong. Compensatory damages cover proven harm, while nominal damages recognise an infringement actionable without proof of loss.
+2. **Injunction:** The court orders a person to stop a wrongful act or take a necessary step. Sections 36–41 of the Specific Relief Act, 1963 govern preventive relief and its limits.
+3. **Specific restitution:** The claimant seeks restoration of the property itself rather than its monetary value. Sections 5–8 of the Act address recovery of possession of immovable and movable property.
 
-### 3. Illustration
+**Kinds of injunction**
 
-A neighbour’s tree branches extend over B’s garden. If local rules allow, B may safely trim the part on B’s side. If the tree is protected or the boundary disputed, B should seek permission or court relief.
+- **Temporary:** Operates for a specified period or until further orders.
+- **Perpetual:** Granted by final decree after deciding the merits.
+- **Mandatory:** Requires a positive act, such as removal of an unlawful obstruction.
 
-```text
-    Overhanging branches
-              ↓
-Check boundary and local law
-              ↓
-Safe limited action if lawful
-              ↓
-Otherwise seek a court order
-```
+### 3. Extra-judicial remedies
 
-### 4. Key points
+1. **Private defence:** Reasonable and necessary force may be used against an immediate unlawful threat. Retaliation after the danger ends is not defence.
+2. **Removal of a trespasser:** A lawful occupier may require a trespasser to leave. A person in settled possession must not be forcibly evicted outside legal process.
+3. **Re-entry and recapture:** Peaceful recovery of land or goods is subject to law. Ownership alone does not authorise threats or breaking locks.
+4. **Abatement of nuisance:** A person may remove an interference where lawful, giving notice when required and avoiding unnecessary damage.
+5. **Distress damage feasant:** Historically, a person could temporarily detain an animal found damaging land. Applicable cattle laws and local procedures govern modern cases.
 
-1. **Damages:** The court awards money to compensate for a wrong. Where the violation itself is enough to sue, a small award can recognise the right even without financial loss.
-
-2. **Injunction:** A court order can stop a wrong or require someone to take action. Sections 36–40 of the Specific Relief Act cover these remedies.
-
-   - **Temporary:** Lasts for a stated time or until the court orders otherwise.
-
-   - **Perpetual:** Granted by a final decree after the court decides the case.
-
-   - **Mandatory:** Requires a specific step, such as removing an unlawful obstruction.
-
-3. **Specific restitution:** The claimant seeks the actual property rather than its price. Sections 5–8 deal with recovery of possession of immovable and movable property in specified circumstances.
-
-4. **Private defence:** Use only necessary and reasonable force against an immediate threat. Once the threat ends, the right to defend ends.
-
-5. **Removal of a trespasser:** Ask the person to leave where appropriate and use only lawful, reasonable steps. Do not forcibly evict a person in settled possession; follow legal procedure.
-
-6. **Re-entry and recovery of goods:** Peaceful recovery does not mean a right to break locks or threaten people. If possession is disputed, seek a court order.
-
-7. **Abatement:** Where lawful, remove only what is causing the nuisance and give notice if required. Avoid unnecessary damage.
-
-8. **Distress damage feasant:** Historically, this meant temporarily holding an animal found damaging land. Today, follow the applicable cattle laws and local procedures rather than keeping or selling the animal yourself.
+### 4. Distinction
 
 | Basis | Judicial remedy | Extra-judicial remedy |
-| --- | --- | --- |
-| Who acts? | Court | Aggrieved person within legal limits |
-| Prior order | Required for court relief | Not required if self-help is lawful |
-| Example | Injunction against noise | Limited trimming on one’s own land |
-| Risk | Must prove entitlement | Excess may itself be a tort |
+|---|---|---|
+| Authority | Court order | Limited right of self-help |
+| Example | Injunction | Lawful abatement |
+| Main limit | Conditions for granting relief | Necessity and proportionality |
 
-**How the remedies work together:** Suppose a neighbour builds a wall across a lawful right of way. Damages may cover loss already caused by the blockage. A prohibitory injunction can stop further construction. A mandatory injunction can require removal of the wall. The court chooses relief that addresses the actual interference.
+### 5. Illustration
 
-**Why not remove the wall personally?** A dispute over the route or width of the path may need evidence. Knocking the wall down could damage property beyond the disputed area. A right of way is not unlimited permission to destroy another person’s property.
+Water from a neighbour’s pipe repeatedly floods a shop. The shopkeeper may seek compensation for damaged stock and an injunction against further flooding.
 
-### 5. Case law
+```text
+Repeated flooding of a shop
+├─ Stock already spoiled → Damages
+├─ Flooding continues → Seek injunction
+└─ Self-help → Check lawful authority first
+```
 
-**Lemmon v Webb (1895) · UK**
+### 6. Leading cases
 
-**Facts:** Branches grew over a neighbour’s boundary. He cut the overhanging parts from his own land.
+**Lemmon v. Webb (1895)**
 
-**Held:** The court allowed this limited removal.
+**Facts:** A neighbour cut overhanging branches from his side of the boundary.
 
-**Principle:** Removing a nuisance does not give unlimited permission to enter or damage another person’s property. Check local tree laws.
+**Judgment:** The House of Lords permitted the trimming without prior notice.
 
-**Sturges v Bridgman (1879) · England**
+**Principle:** Abatement must remain within lawful limits.
 
-**Facts:** A confectioner’s machinery disturbed a doctor’s work after he built a consulting room next door.
+**Sturges v. Bridgman (1879)**
 
-**Held:** The injunction stood. Earlier use did not count towards a right to cause a nuisance before it became actionable.
+**Facts:** Machinery disturbed a doctor’s consulting room.
 
-**Principle:** Context matters. Moving near an activity does not by itself defeat a claim.
+**Judgment:** The Court of Appeal upheld an injunction.
 
-### 6. Conclusion
+**Principle:** Long use alone did not establish a right to continue the nuisance.
 
-A court can compensate, restrain or restore. Self-help is narrower. Where there is doubt about title, safety or legal permission, the safer course is to seek court relief.
+### 7. Conclusion
+
+Courts can compensate, restrain or restore. Self-help is lawful only within narrow limits.
 
 **Quick revision:** Court: pay, stop or return. Self-help: lawful, necessary and limited.
 
@@ -128,74 +114,66 @@ A court can compensate, restrain or restore. Self-help is narrower. Where there 
 
 Summer 2025 CBCS NEP · Q7 · 10 marks
 
-### 1. Introduction
+### 1. Meaning
 
-Two similar words have different meanings in tort. A person suffers damage. A court awards damages.
+**Damage** is the harm suffered by a person. **Damages** are the monetary sum awarded by a court as a remedy for a legal wrong.
 
-### 2. Definition
-
-**Damage** means the harm suffered, such as a wound or lost income. **Damages** are money awarded by a court for a legal wrong. The main aim is usually compensation.
-
-### 3. Illustration
-
-A careless rider injures B. Hospital bills are ₹12,000. Proven lost wages are ₹8,000. Assume the court allows another ₹5,000 for pain. The figures are an illustration, not a fixed rate.
-
-```text
-Medical bills      ₹12,000
-Lost wages          ₹8,000
-Pain and suffering  ₹5,000
----------------------------
-Illustrative total ₹25,000
-```
-
-### 4. Key points
-
-1. **Nominal damages:** A small sum recognises the violation of a right where actual loss need not be proved. Example: unauthorised entry that leaves land undamaged.
-
-2. **Compensatory or substantial damages:** As far as money can, restore the claimant to the position they would have occupied without the tort. The compensation must relate to harm actually caused.
-
-3. **Special damages:** Specific financial losses, such as past wages and medical bills, should be stated and proved. In the example these amount to ₹20,000.
-
-4. **General damages:** The court estimates losses such as pain or loss of enjoyment of life because there is no exact bill for them. Do not count the same loss twice.
-
-5. **Aggravated damages:** Where the manner of the wrong increases humiliation or distress, additional compensation may be justified. The focus is the extra injury to the claimant.
-
-6. **Exemplary or punitive damages:** These awards punish and deter in exceptional cases where the law allows them. Bad behaviour alone does not automatically justify them.
-
-7. **Contemptuous damages:** A very small award may express the court’s low opinion of a technically successful claim. Unlike nominal damages, the emphasis is disapproval rather than simply recognising the right.
+### 2. Distinction between damage and damages
 
 | Basis | Damage | Damages |
-| --- | --- | --- |
-| Nature | Harm or loss | Money awarded |
-| Who experiences or decides it? | Claimant suffers it | Court assesses it |
-| Example | Broken wrist and missed work | Compensation for pain and lost wages |
-| Relationship | Loss alone may be lawful | Nominal relief may exist without actual loss |
+|---|---|---|
+| Nature | Injury, loss or harm | Monetary relief |
+| Assessment | Shown by evidence of injury or loss | Assessed and awarded by the court |
+| Example | A fractured wrist | Compensation for treatment and pain |
+| Legal effect | Loss alone does not establish a tort | Nominal damages may be awarded without measurable loss |
 
-**How a court avoids double counting:** The ₹12,000 hospital bill and ₹8,000 lost wages are examples of special damages. The ₹5,000 for pain is general damages. Together they make up the compensatory award. The court does not add another amount simply because the heading “compensatory damages” appears separately.
+### 3. Kinds of damages
 
-**Why the defendant’s conduct matters:** Public humiliation may increase the injury and justify aggravated damages. Exemplary damages serve a different purpose: punishing exceptional misconduct where the law permits it. A larger injury and a need to punish are different questions.
+1. **Nominal damages:** A small sum recognises an infringement where proof of actual loss is unnecessary. Unauthorised entry onto land without physical damage is an example.
+2. **Compensatory or substantial damages:** These aim to place the claimant, as far as money can, in the position they would have occupied had the tort not occurred.
+3. **Special damages:** Specific financial losses, such as past hospital bills and wages already lost, must be particularised and proved.
+4. **General damages:** The court assesses losses that cannot be calculated precisely from receipts, such as pain, suffering and loss of enjoyment of life.
+5. **Aggravated damages:** The manner of committing the wrong may cause additional humiliation or distress. The award compensates the claimant for that extra injury.
+6. **Exemplary or punitive damages:** In exceptional cases recognised by law, the court may punish and deter wrongful conduct. These damages serve a different purpose from aggravated damages.
+7. **Contemptuous damages:** A token sum may express the court’s disapproval of a technically successful claim. Nominal damages, by contrast, simply affirm the right.
 
-### 5. Case law
+### 4. Illustration
 
-**Ashby v White (1703–04) · England**
+A negligent driver injures a tailor’s wrist. The tailor incurs treatment expenses, misses work and experiences continuing pain.
 
-**Facts:** An election officer wrongly refused a qualified voter’s vote. The preferred candidate won anyway.
+- **Financial losses:** Bills and wage records support special damages.
+- **Personal suffering:** The court assesses general damages for pain and loss of enjoyment.
 
-**Held:** The voter’s claim succeeded even without proof of financial loss.
+Both compensate the tailor. The court must avoid counting the same loss twice.
 
-**Principle:** A court can recognise a violated right where the wrong is actionable without proof of loss.
+```text
+Fractured wrist → Damage
+├─ Medical bills → Special damages
+└─ Pain and suffering → General damages
+   Both form part of compensation
+```
 
-**Rookes v Barnard (1964) · UK**
+### 5. Leading cases
 
-**Facts:** Union officials threatened industrial action to get a worker dismissed. The case concerned intimidation and the damages awarded.
+**Ashby v. White (1703)**
 
-**Held:** The House of Lords recognised liability for intimidation but did not uphold the original damages award.
+**Facts:** An officer wrongfully refused a qualified voter’s vote.
 
-**Principle:** Aggravated damages compensate. Exemplary damages punish and are exceptional. This English decision does not set a universal Indian tariff.
+**Judgment:** The voter succeeded although his preferred candidate won.
+
+**Principle:** An actionable infringement can justify damages without financial loss.
+
+**Rookes v. Barnard (1964)**
+
+**Facts:** Union officials used strike threats to procure a worker’s dismissal.
+
+**Judgment:** The House of Lords ordered a new trial on damages alone.
+
+**Principle:** English law distinguishes compensation for aggravated injury from exceptional punishment through exemplary damages.
 
 ### 6. Conclusion
 
-B’s injuries and losses are the damage. The assumed ₹25,000 award is damages. The court must match the remedy to the proved wrong and avoid double recovery.
+Damage describes what happened to the claimant. Damages describe the monetary remedy and must reflect the purpose of the award.
 
 **Quick revision:** Damage = harm. Damages = money. Aggravated compensates; exemplary punishes.
 

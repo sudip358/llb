@@ -29,65 +29,48 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP · Q1(e) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-An accident may set off many events. The person at fault is not necessarily responsible for every later loss.
+**Remoteness of damage** limits the consequences for which a defendant is legally responsible. Even when a breach causes harm, the court must decide whether that harm falls within the defendant’s liability.
 
-### 2. Definition
+### 2. Tests of remoteness
 
-In negligence, a loss is generally **too remote** if a reasonable person could not have foreseen that type of harm. **Proximate damage** is closely enough connected to the wrong in law, even when it appears later.
+1. **Direct consequence:** The older test in *Re Polemis* covered direct consequences of a negligent act even if the kind of damage was unexpected.
+2. **Reasonable foreseeability:** Modern negligence law asks whether a reasonable person could have foreseen the kind of harm when the breach occurred. The precise sequence need not be predicted.
+3. **Thin skull rule:** Once bodily injury of the relevant kind is foreseeable, the defendant takes the victim as found, including unusual vulnerability.
 
 ### 3. Illustration
 
-A driver carelessly hits B. B suffers a fracture. Because B has unusually fragile bones, the injury is more serious than expected.
+A careless collision fractures a pedestrian’s fragile bones. An unexpectedly serious fracture is not automatically too remote.
 
 ```text
-          Collision
-              ↓
- Personal injury foreseeable
-              ↓
-      Unusual severity
-              ↓
-Not too remote for that alone
+Was bodily injury reasonably foreseeable?
+├─ No → Injury may be too remote
+└─ Yes → Unusual fragility increases harm
+         └─ Apply the thin skull rule
 ```
 
-### 4. Key points
+### 4. Leading cases
 
-1. **Kind of harm:** Ask whether personal injury was reasonably foreseeable, not whether the precise fracture was expected.
+**The Wagon Mound (No. 1) (1961)**
 
-2. **Thin skull rule:** Once that kind of injury is foreseeable, take the victim as found. A special weakness does not by itself reduce responsibility.
+**Facts:** Oil spilled into Sydney Harbour and later caught fire.
 
-3. **Limit:** A different and unforeseeable kind of loss may be too remote even if events follow one another directly.
+**Judgment:** The Privy Council denied recovery for unforeseeable fire damage.
 
-| Point | Proximate damage | Remote damage |
-| --- | --- | --- |
-| Meaning | Close enough in law | Outside the legal scope |
-| Time | May occur later | May follow quickly |
-| Result | Recoverable if otherwise proved | Not recoverable from this defendant |
+**Principle:** Foreseeability concerns the kind of harm.
 
-**Kind of harm versus amount of harm:** A driver may reasonably foresee a broken bone without predicting months of treatment. The extra treatment concerns the extent of a foreseeable injury. In *The Wagon Mound (No. 1)*, the problem was different: the fire itself was not a foreseeable kind of damage on the facts found.
+**Smith v. Leech Brain (1962)**
 
-### 5. Case law
+**Facts:** A workplace burn triggered cancer in a susceptible worker.
 
-**The Wagon Mound (No. 1) (1961) · Privy Council**
+**Judgment:** The employer was liable for the resulting death.
 
-**Facts:** Oil spilled into Sydney Harbour. It reached a wharf where welding was taking place. Floating debris caught fire and the fire spread.
+**Principle:** Unusual severity does not excuse liability.
 
-**Held:** On the evidence in this case, fire damage was not reasonably foreseeable. The defendant was not liable for that damage.
+### 5. Conclusion
 
-**Principle:** In negligence the kind of harm must be reasonably foreseeable. A direct sequence alone is not enough.
-
-**Smith v Leech Brain (1962) · England**
-
-**Facts:** A worker suffered a burn to his lip. An existing vulnerability meant the burn triggered cancer.
-
-**Held:** The defendant was liable for the full consequences of the foreseeable personal injury.
-
-**Principle:** Take the injured person as you find them. Unusual severity is not the same as an unforeseeable kind of harm.
-
-### 6. Conclusion
-
-The driver cannot reject the fracture claim merely because B suffered more than an ordinary person might.
+Distinguish an unexpected kind of harm from its unexpected extent.
 
 **Quick revision:** Foresee the kind, not the exact extent.
 
@@ -102,51 +85,42 @@ The driver cannot reject the fracture claim merely because B suffered more than 
 
 Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-A negligent act and an injury can occur together without one causing the other.
+**Causation** is the connection between the defendant’s wrongful conduct and the claimant’s injury. A breach of duty does not by itself establish a right to damages for every subsequent loss.
 
-### 2. Definition
+### 2. How causation is established
 
-**Causation** means the link between the wrongful act and the loss. The usual factual question is: would this loss have happened even without the wrong?
+1. **Factual causation:** Apply the “but for” test. Would the claimant have suffered the same harm even if the defendant had taken reasonable care?
+2. **Effect of the answer:** If the harm would have occurred anyway, the breach is ordinarily not its factual cause. If proper care would have prevented it, factual causation is established.
+3. **Intervening events:** An independent later event may break the chain of responsibility. A normal response to the original danger ordinarily does not.
+4. **Remoteness:** Even where the breach caused the loss, the court considers whether the kind of damage was reasonably foreseeable.
 
 ### 3. Illustration
 
-A hospital fails to examine B. Reliable evidence shows that by the time B arrived no treatment could have prevented the death.
+A shop fails to repair a loose step. A customer trips on it and fractures her wrist. A secure step would have prevented the fall.
 
 ```text
-        Assume timely treatment
-                   |
-       Would death still occur?
-              /         \
-            YES          NO
-             |            |
- Causal link fails   Check legal cause
+      Imagine the step was secure
+                   ↓
+ Would the customer still have fallen?
+                   ↓
+    No → Factual causation supported
+                   ↓
+Check intervening events and remoteness
 ```
 
-### 4. Key points
+### 4. Case law – Barnett v. Chelsea and Kensington Hospital (1969)
 
-1. **Factual cause:** Apply the “but for” test. Where the outcome would have been the same, the usual test is not met.
+**Facts:** A hospital sent a poisoned patient home without examination.
 
-2. **Legal cause:** If the breach made a difference, check for an independent later event and ask whether the harm is too remote.
+**Judgment:** The claim failed because proper treatment would not have saved him.
 
-3. **Proof:** The claimant generally has to show that the link is more likely than not. A sequence of events alone is not enough.
+**Principle:** Breach and causation require separate proof.
 
-**What would change the result?:** Compare two medical reports. One says the patient would have died even with prompt treatment. The other says prompt treatment would probably have saved the patient. Only the second supports the usual causal link between delay and death. Both still require separate proof of a breach of duty.
+### 5. Conclusion
 
-### 5. Case law
-
-**Barnett v Chelsea and Kensington Hospital (1969) · England**
-
-**Facts:** A man who drank arsenic-contaminated tea went to hospital. He was sent home without examination and died.
-
-**Held:** The hospital failed in its duty, but proper treatment at that stage would not have prevented his death.
-
-**Principle:** Proof of breach alone does not prove that the breach caused the loss.
-
-### 6. Conclusion
-
-The failure to examine B may have been wrong. It did not cause the death on the assumed evidence.
+The claimant must connect the particular injury to the breach.
 
 **Quick revision:** Would the result change without the breach?
 
@@ -161,51 +135,45 @@ The failure to examine B may have been wrong. It did not cause the death on the 
 
 Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred
 
-### 1. Introduction
+### 1. Meaning
 
-Sometimes a later event changes who is responsible for further damage.
+**Novus actus interveniens** means **“a new intervening act.”**
 
-### 2. Definition
+- **Novus** – New.
+- **Actus** – Act.
+- **Interveniens** – Intervening.
 
-**Novus actus interveniens** means a new intervening act. A later event alone does not break the chain. It must be independent and significant enough to replace the original wrong as the legal cause of the later harm.
+A later event may break the chain of causation and relieve the original defendant of responsibility for further damage.
+
+### 2. When does the chain break?
+
+1. **Independence:** The later event must be sufficiently independent of the original wrong. Merely occurring afterwards is not enough.
+2. **Foreseeability:** An ordinary response to the danger, such as a reasonable rescue attempt, generally leaves the chain intact.
+3. **Claimant’s conduct:** A highly unreasonable decision exposing the claimant to a fresh danger may become the effective cause of further injury.
+4. **Extent of liability:** The original defendant remains responsible for the harm already caused before the chain broke.
 
 ### 3. Illustration
 
-A driver injures B’s leg. B later ignores clear warnings and attempts a dangerous jump for fun. B breaks an ankle.
+A careless driver forces a pedestrian to jump aside. A sprained ankle sustained during that reasonable escape normally remains attributable to the driver.
 
 ```text
-        First injury
-              ↓
-    New independent risk
-              ↓
-        Second injury
-              ↓
- Assess each loss separately
+Later injury after an initial wrong
+├─ Reasonable escape → Chain usually intact
+└─ Independent new cause → Chain may break
+   └─ Original injury still recoverable
 ```
 
-### 4. Key points
+### 4. Case law – McKew v. Holland, Hannen and Cubitts (1969)
 
-1. **Identify the first injury:** The driver remains responsible for harm caused by the collision.
+**Facts:** Knowing his injured leg could give way, the claimant attempted steep stairs without a handrail.
 
-2. **Examine the later act:** Was it an ordinary response to the injury or a new unreasonable risk? A reasonable rescue does not normally break the chain.
+**Judgment:** The House of Lords denied recovery for the further injury.
 
-3. **Separate the losses:** A new cause may cut off liability for the ankle, not erase the earlier leg injury.
+**Principle:** His unreasonable conduct broke the chain on those facts.
 
-**Why the later act must be assessed separately:** An injured person may stumble while walking carefully because the leg is weak. That can be a consequence of the original injury. Taking an independent, unreasonable risk may instead explain the later accident. The court asks which cause best explains the second injury, not simply which happened last.
+### 5. Conclusion
 
-### 5. Case law
-
-**McKew v Holland (1969) · UK**
-
-**Facts:** A worker knew his injured leg might give way. He tried to descend steep steps without a handrail and suffered a further ankle injury.
-
-**Held:** On those facts the court treated his unreasonable choice as breaking the chain for the second injury.
-
-**Principle:** The first wrongdoer remained liable for the original injury, not for every later event.
-
-### 6. Conclusion
-
-The deliberate jump could break the chain. A normal effort to walk with support might lead to a different result.
+The question is whether the later event displaced the original wrong as the effective cause.
 
 **Quick revision:** New cause, not merely a later event.
 

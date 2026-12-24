@@ -31,50 +31,43 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 **Winter 2025 CBCS NEP · Q1(f) · 5 marks inferred | Winter 2024 CBCS NEP · Q9(b) · 10 marks shared with the other part; split unspecified | Summer 2024 CBCS NEP · Q1(e) · 5 marks inferred**
 
-### 1. Introduction
+### 1. Meaning
 
-The law protects the person who possesses land. A tenant can therefore object to an unauthorised entry even though someone else owns the land.
+**Trespass to land** is a direct, unjustified interference with land in another’s possession. Deliberate unauthorised entry is actionable without proof of actual damage.
 
-### 2. Definition
+### 2. Essentials and forms
 
-**Trespass to land** means directly interfering with land in another person’s possession without legal justification. Deliberate unauthorised entry is *actionable per se*: the person in possession need not prove actual damage.
-
-**Case cue:** *Rame Gowda* explains why possession matters.
+1. **Possession:** A tenant in exclusive possession can sue a stranger. Even the landlord must show a right to enter under the lease or law.
+2. **Direct interference:** Walking onto land or placing goods on it without permission may suffice. The defendant need not enter personally.
+3. **Remaining:** A lawful visitor may become a trespasser by staying after permission ends and a reasonable time to leave has passed.
+4. **Intention:** The act of entry must be voluntary. An honest mistake about the boundary does not excuse deliberate entry.
+5. **Relief:** Nominal damages recognise the infringement. Repeated entries may justify an injunction.
 
 ### 3. Illustration
 
-Rita rents a fenced garden. Ajay deliberately crosses it as a shortcut without permission or a right of way. Rita can sue although he has not damaged a single plant.
+Ajay knowingly takes a shortcut across Rita’s rented garden without permission or a right of way. He damages no plants.
 
 ```text
-           Ajay crosses Rita’s garden
-                       |
-            Valid right of way here?
-                    /     \
-          YES                      NO
-           |                       |
-   Crossing justified   Trespass on these facts
+Voluntary crossing → No right of way
+                           ↓
+                     No permission
+                           ↓
+               Trespass despite no loss
 ```
 
-### 4. Essentials and forms
+### 4. Leading case
 
-1. **Possession.** Rita controls the garden and can normally exclude strangers. She need not first establish ownership.
-2. **Direct act.** Walking in, placing a box on the soil or remaining after permission ends and reasonable time to leave has passed can amount to trespass.
-3. **Intention.** Ajay chose to walk there. An honest mistake about the boundary does not by itself excuse him.
-4. **Relief.** Rita may seek nominal damages without proven loss. Repeated crossings may justify an injunction.
+**Rame Gowda v M. Varadappa Naidu (2003)**
 
-**Why possession matters more than ownership:** A tenant in possession normally decides who can enter, subject to the lease and the law. A landlord cannot justify every entry by showing title. The court asks whether the landlord had a right to enter on that occasion.
+**Facts:** Neighbours disputed a strip of land. The plaintiff established possession, but neither side proved title.
 
-### 5. Case law
+**Judgment:** The Supreme Court upheld the injunction without deciding ownership.
 
-**Rame Gowda v M. Varadappa Naidu (Supreme Court, 2003)**
+**Principle:** Settled possession attracts protection against force. A stray entry does not establish settled possession.
 
-1. **Facts:** Neighbours disputed a strip of land. The plaintiff proved possession but neither side proved title.
-2. **Held:** The Court upheld the injunction without deciding ownership.
-3. **Principle:** Settled possession is protected against forcible interference. A stray entry does not create settled possession.
+### 5. Conclusion
 
-### 6. Conclusion
-
-The wrong is the unjustified interference itself, not merely the damage caused by it.
+The law protects possession itself, even where the land remains unharmed.
 
 **Quick revision:** Possession + direct entry − lawful justification.
 
@@ -89,61 +82,60 @@ The wrong is the unjustified interference itself, not merely the damage caused b
 
 **Nov 2022, scheme unknown · Q3 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning
 
-Trespass protects personal security and possession of property. It is wider than entering another person’s land.
+**Trespass** is direct and unlawful interference with a person, goods or land. It protects bodily security, freedom of movement and possession of property. Intentional trespass generally requires no proof of actual loss.
 
-### 2. Definition
+### 2. Kinds of trespass
 
-Trespass is a direct, unlawful interference with a person, goods or land. An intentional trespass generally needs no proof of actual financial loss. Rame Gowda illustrates protection of possession of land.
+1. **Trespass to the person:** It takes three principal forms:
+   - **Assault:** Causing reasonable apprehension of immediate unlawful force, as by raising a fist within striking distance. Contact is unnecessary.
+   - **Battery:** Intentionally applying unlawful force to another person. Even a push without physical injury may suffice.
+   - **False imprisonment:** Completely restraining someone’s freedom of movement without lawful justification. Blocking just one of several reasonable exits is insufficient.
+2. **Trespass to goods:** Directly taking, moving or damaging goods in another’s possession without justification. Returning the goods later does not erase the original interference.
+3. **Trespass to land:** Entering another’s land, depositing material there or remaining beyond permission without lawful excuse. A tenant in possession can sue even without ownership.
 
-### 3. Illustration
+### 3. Remedies · Sony p. 32
 
-Kiran enters Leela’s rented yard without permission, takes her bicycle and pushes her when she objects. Entry affects land, taking affects goods and the push affects her person.
+1. **Damages:** Nominal damages recognise a violation without measurable loss. Compensatory damages cover proved injury, repair expenses and loss of use.
+2. **Injunction:** Under Sections 38 and 39 of the Specific Relief Act, 1963, a court may prohibit repeated entries or require removal of an encroachment where appropriate.
+3. **Return of goods:** Section 7 allows a person entitled to possession of specific movable property to recover it.
+4. **Recovery of land:** The Act provides two distinct routes:
+
+| Basis | Section 5 | Section 6 |
+|---|---|---|
+| **Ground** | Present right to possession | Dispossession without consent and without due process |
+| **Inquiry** | Entitlement, including title where relevant | Prior possession and unlawful dispossession, irrespective of title |
+| **Limits** | Ordinary limitation rules apply | Sue within six months of dispossession; unavailable against Government |
+
+- **Title suit:** A Section 6 decision does not bar a separate suit to establish title and recover possession.
+- **Mesne profits:** A dispossessed claimant may seek profits the wrongful occupier received or could have obtained with ordinary diligence.
+- **Self-help:** Reasonable force may resist a fresh intrusion, not displace a settled occupier.
+
+### 4. Illustration
+
+Kiran enters Leela’s rented yard without permission, takes her bicycle and pushes her when she objects. Leela retains the yard.
 
 ```text
-           Kiran enters Leela’s yard
-                       |
-              Permission to enter?
-                    /     \
-          YES                      NO
-           |                       |
-   Entry alone lawful        Land trespass
+Kiran’s acts       Possible relief
+├─ Entry → Land   → Restrain repetition
+├─ Taking → Goods → Return bicycle
+└─ Push → Battery → Damages
 ```
 
-### 4. Kinds of trespass
+### 5. Leading case
 
-| Basis | To the person | To goods | To land |
-| --- | --- | --- | --- |
-| Interest | Body and liberty | Possession of movable things | Possession of premises |
-| Act | Push Leela | Take her bicycle | Enter her yard |
-| Relief | Damages for injury | Return or compensation | Injunction or recovery if dispossessed |
+**Rame Gowda v M. Varadappa Naidu (2003)**
 
-1. **Person.** Assault makes someone reasonably expect immediate unlawful force; battery involves unlawful physical contact. False imprisonment means completely restricting someone’s movement without lawful authority.
-2. **Goods.** Taking or damaging goods directly can be trespass even if the wrongdoer later returns them.
-3. **Land.** Entering, unlawfully remaining or depositing material on land can interfere with possession. Permission to enter does not authorise the push or taking.
+**Facts:** Neighbours disputed a strip of land. The plaintiff established possession, but neither side proved title.
 
-### Remedies · Sony p. 32
+**Judgment:** The Supreme Court upheld the injunction without deciding ownership.
 
-1. **Damages.** Nominal damages recognise a right infringed without measurable loss. Compensatory damages cover proved injury, repair costs or loss of use.
-2. **Injunction.** A court may prohibit repeated entry or order removal of an obstruction where appropriate.
-3. **Recovering possession.** Section 5 of the Specific Relief Act, 1963 allows a person entitled to possession to recover the property. Section 6 offers a quicker remedy if someone took possession without consent or lawful process.
-4. **Section 6 limits.** File within six months of losing possession; this procedure cannot be used against the Government. The court does not decide ownership in this suit, but a separate case can settle ownership.
-5. **Other relief.** Claim profits wrongfully earned during exclusion where proved. Only reasonable force may be used to resist a fresh intrusion, not to evict a settled occupier.
-
-**Match each wrong to the remedy:** Leela can seek compensation for the push and ask for the bicycle back. If Kiran threatens to return, she can seek an injunction against repeated entry. A claim to recover the yard itself is different: it matters if Kiran has actually put her out of possession.
-
-### 5. Case law
-
-**Rame Gowda v M. Varadappa Naidu (Supreme Court, 2003)**
-
-1. **Facts:** Neighbours disputed a strip of land. The plaintiff proved possession but neither side proved title.
-2. **Held:** The Court upheld the injunction without deciding ownership.
-3. **Principle:** Settled possession is protected against forcible interference. A stray entry does not create settled possession.
+**Principle:** Settled possession attracts protection against force. A stray entry does not establish settled possession.
 
 ### 6. Conclusion
 
-Leela still possesses the yard, so she needs no suit to recover it. She can seek return of the bicycle, damages and protection against repeated entry.
+Leela can seek damages and return of the bicycle. She need not sue to recover land she still possesses.
 
 **Quick revision:** Identify the interest, the interference and the matching relief.
 
@@ -155,49 +147,43 @@ Leela still possesses the yard, so she needs no suit to recover it. She can seek
 
 **No standalone PYQ found | 5 marks suggested for practice**
 
-### 1. Introduction
+### 1. Meaning
 
-An entry may look like trespass but have a lawful explanation. The defendant must show why the particular interference was justified.
+**Justification** means a lawful reason for entering or remaining on land in another’s possession. The defence must cover the particular act complained of.
 
-### 2. Definition
+### 2. Grounds of justification
 
-A justification is a legal reason for entering or remaining on land despite another person’s possession. Rame Gowda shows why ownership alone does not always justify taking physical possession.
+1. **Consent or licence:** Permission may be express or implied. An invitation to deliver a parcel at the door does not authorise searching a bedroom.
+2. **Easement:** A right of way permits crossing along the recognised route, not storing building materials there.
+3. **Legal authority:** An officer executing a valid warrant must respect its terms and follow the prescribed procedure.
+4. **Necessity:** Entry may be justified to prevent imminent serious harm. The interference must be reasonably necessary and proportionate to the danger.
+5. **Defence of possession:** An occupier may reasonably resist a fresh intrusion but cannot forcibly evict someone in settled possession.
 
 ### 3. Illustration
 
-Nina sees smoke and hears a child calling inside a fenced house. She enters the yard to rescue the child. If entry is reasonably necessary to meet the danger, necessity may protect her.
+Nina hears a child crying inside a burning house. She crosses the fenced yard through an open gate to rescue him.
 
 ```text
-             Nina crosses the fence
-                       |
-            Entry needed for rescue?
-                    /     \
-          YES                      NO
-           |                       |
-  Necessity may apply     Find another ground
+Immediate danger → Rescue requires entry
+                           ↓
+                   Open gate available
+                           ↓
+             Enter, avoid breaking the wall
 ```
 
-### 4. Grounds of justification
+### 4. Leading case
 
-1. **Consent or licence.** The occupier may invite a visitor inside. Permission to use the front path does not normally extend to searching the bedroom.
-2. **Right of way.** A neighbour may cross along a recognised easement. That does not permit storing building material on the path.
-3. **Lawful authority.** An officer executing a valid warrant must stay within its terms and follow the required procedure.
-4. **Necessity.** The danger must justify the interference. Nina should use a safe open gate rather than needlessly break a wall.
-5. **Protection of possession.** Reasonable resistance to a fresh invasion differs from forcibly removing an established occupier.
+**Rame Gowda v M. Varadappa Naidu (2003)**
 
-**When permission runs out:** Permission to deliver a parcel at the front door does not normally include permission to search the house. Entry can be lawful at first and become trespass when the visitor goes beyond the agreed purpose.
+**Facts:** Neighbours disputed a strip of land. The plaintiff established possession, but neither side proved title.
 
-### 5. Case law
+**Judgment:** The Supreme Court upheld the injunction without deciding ownership.
 
-**Rame Gowda v M. Varadappa Naidu (Supreme Court, 2003)**
+**Principle:** Settled possession attracts protection against force. A stray entry does not establish settled possession.
 
-1. **Facts:** Neighbours disputed a strip of land. The plaintiff proved possession but neither side proved title.
-2. **Held:** The Court upheld the injunction without deciding ownership.
-3. **Principle:** Settled possession is protected against forcible interference. A stray entry does not create settled possession.
+### 5. Conclusion
 
-### 6. Conclusion
-
-The defence must cover both the reason for entry and the extent of what was done.
+A lawful purpose does not justify excessive interference.
 
 **Quick revision:** Source of right → limits → conduct.
 
@@ -212,48 +198,45 @@ The defence must cover both the reason for entry and the extent of what was done
 
 **Summer 2024 CBCS NEP · Q9(a) · 10 marks shared with the other part; split unspecified**
 
-### 1. Introduction
+### 1. Meaning
 
-An entry may be lawful when it begins. Under a historical English common-law rule, later abuse can sometimes change how the law treats that original entry.
+- **Ab:** From.
+- **Initio:** The beginning.
 
-### 2. Definition
+**Trespass ab initio** is a historical English doctrine under which abuse of a lawful power of entry may make the entrant a trespasser from the outset.
 
-Ab initio means from the beginning. Under the Six Carpenters’ Case, a positive abuse of authority given by law may make the entrant a trespasser from the outset.
+### 2. Conditions and limits
+
+1. **Source of authority:** The law itself must confer the right of entry. An invitation from a private occupier does not satisfy this condition.
+2. **Misfeasance:** The entrant must commit a positive wrongful act amounting to abuse of the very authority under which entry was obtained.
+3. **Nonfeasance:** A mere failure to perform a duty does not make the earlier entry wrongful, even if another remedy exists.
+4. **Private permission:** A guest who damages furniture may answer for the damage without becoming a trespasser from the moment of arrival.
 
 ### 3. Illustration
 
-Suppose the law authorises an officer to enter a warehouse to inspect stock. Instead, he deliberately smashes the stock to punish the owner. Under the old rule this abuse may make even the entry wrongful.
+An officer lawfully enters a warehouse to inspect stock but deliberately smashes it to punish the trader.
 
 ```text
-        Officer enters under legal power
-                       |
-         Positive abuse of that power?
-                    /     \
-          YES                      NO
-           |                       |
-   Old rule may apply       No relation back
+Statutory inspection
+        ↓
+Deliberate destruction of stock
+        ↓
+Positive abuse → Entry may be wrongful from start
 ```
 
-### 4. Conditions and limits
-
-1. **Source.** The law itself must grant the right of entry. A private invitation is insufficient.
-2. **Positive act.** Misfeasance means doing a wrongful act. The deliberate destruction may show abuse of the very power used to enter.
-3. **Omission.** Nonfeasance means failing to do something. A mere omission does not make the original entry unlawful.
-4. **Effect.** With private permission, the visitor may still answer for later damage. Liability does not go back to the original entry merely because of that damage.
-
-**Why the source of authority matters:** Compare an officer entering under a legal power with a guest entering by invitation. Under the old doctrine, a positive abuse of the legal power may make the officer a trespasser from the start. A guest’s later misconduct does not normally cancel the original invitation retrospectively.
-
-### 5. Case law
+### 4. Leading case
 
 **Six Carpenters’ Case (England, 1610), 77 ER 695**
 
-1. **Facts:** Six men entered a public tavern and refused to pay for a later order of wine and bread.
-2. **Held:** They were not trespassers from the beginning.
-3. **Principle:** Non-payment was an omission, not a positive abuse.
+**Facts:** Six men entered a public tavern, paid for wine but refused to pay for a later order.
 
-### 6. Conclusion
+**Judgment:** They were not trespassers from the beginning.
 
-In India, examine the actual statutory power and remedy. The old English doctrine is not an automatic penalty for every official irregularity.
+**Principle:** Non-payment was an omission, not positive abuse.
+
+### 5. Conclusion
+
+In India, examine the governing statute. Not every official irregularity invalidates entry retrospectively.
 
 **Quick revision:** Lawful power + positive abuse, not mere omission.
 

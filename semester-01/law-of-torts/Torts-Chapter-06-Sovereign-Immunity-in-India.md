@@ -29,80 +29,78 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 **Winter 2024 CBCS NEP · Q8 · 10 marks | Nov 2023, scheme unknown · Q5 · 10 marks | Nov 2022, scheme unknown · Q7 · 10 marks**
 
-### 1. Introduction
+### 1. Meaning and constitutional basis
 
-A government employee may injure someone while working for the State. The first question is what work the employee was doing, not who paid the salary.
+**Sovereign immunity** is a limited defence by which the State may resist a civil claim for damages arising from the exercise of certain powers peculiar to government.
 
-### 2. Definition
+1. **Origin:** The English maxim “the King can do no wrong” did not give the East India Company complete protection for its commercial activities.
+2. **Article 300:** The Union of India and the States may sue and be sued in their respective names. The provision continues earlier rules of liability subject to legislation. It does not itself establish negligence.
+3. **General rule:** Like a private employer, the State may answer for a tort committed by its servant in the course of employment.
 
-**Sovereign immunity** is a limited defence the State may raise for certain acts linked to powers only a government can exercise. In *N. Nagendra Rao*, the Supreme Court rejected the idea that all government work is protected.
+### 2. Development through decided cases
 
-### 3. Illustration
+**A. Peninsular & Oriental Steam Navigation Co. v Secretary of State (1861)**
 
-A government driver returning a jeep from repairs carelessly hits Ravi. An ordinary employer could send a vehicle for repairs. The State cannot escape liability merely because it owns the jeep.
+**Facts:** Government dockyard workers negligently injured the company’s horse while carrying iron.
+
+**Judgment:** The court held the Secretary of State liable.
+
+**Principle:** Private persons could undertake such work. It did not require sovereign power.
+
+**B. State of Rajasthan v Vidhyawati (1962)**
+
+**Facts:** A driver returning a government jeep from repairs negligently killed a pedestrian.
+
+**Judgment:** The Supreme Court upheld the State’s liability.
+
+**Principle:** Maintaining the Collector’s vehicle was ordinary work, despite its official use.
+
+**C. Kasturi Lal v State of U.P. (1965)**
+
+**Facts:** Police seized gold. A constable absconded with it after police failed to safeguard it.
+
+**Judgment:** The Supreme Court rejected the damages claim against the State despite police negligence.
+
+**Principle:** It treated custody as part of the sovereign powers of arrest, search and seizure.
+
+**D. Nilabati Behera v State of Orissa (1993)**
+
+**Facts:** The petitioner’s son died from injuries inflicted in police custody.
+
+**Judgment:** The Supreme Court awarded his mother compensation for breach of Article 21.
+
+**Principle:** Sovereign immunity cannot defeat constitutional compensation for an established violation of fundamental rights.
+
+**E. N. Nagendra Rao v State of A.P. (1994)**
+
+**Facts:** Officials allowed seized fertiliser to deteriorate instead of dealing with it promptly.
+
+**Judgment:** The Supreme Court restored the trial court’s damages decree.
+
+**Principle:** Statutory power to seize goods did not excuse negligent care afterwards.
+
+### 3. Present relevance
+
+| Basis | Civil suit | Constitutional remedy |
+|---|---|---|
+| **Claim** | Damages for a proved tort | Public law compensation under Article 32 or 226 in appropriate cases |
+| **Immunity** | May survive for core functions such as national defence | No defence to an established fundamental rights violation |
+
+### 4. Illustration
+
+A State hospital employee carelessly leaves a wet corridor unmarked. A visitor slips and fractures her arm. Keeping the floor safe requires no special governmental power.
 
 ```text
-          Ravi hit by government jeep
-                       |
-         Only a State can do this work?
-                    /     \
-          YES                      NO
-           |                       |
-    Examine immunity      Apply ordinary rules
+Hospital maintenance → Ordinary duty
+            ↓
+Negligence caused injury?
+├─ Yes → State may answer in damages
+└─ No  → Ownership alone is insufficient
 ```
 
-### 4. Development of the rule
+### 5. Conclusion
 
-1. **English background.** The old maxim that the King could do no wrong did not give the East India Company complete immunity in India.
-2. **Article 300.** A person can sue the Union of India or a State. The earlier rules on government liability continue unless legislation changes them, and the claimant must still prove the wrong.
-3. **Which duty was broken?** National defence is a core government function. Keeping seized goods safe is a different task, even if only the State could lawfully seize them.
-
-| Basis | Civil suit | Constitutional claim |
-| --- | --- | --- |
-| Wrong | Proved tort connected with employment | Established fundamental-rights violation by the State |
-| Remedy | Damages; narrow immunity may arise | Appropriate compensation under Article 32 or 226; no sovereign immunity |
-
-**How the courts changed the rule:** In *P. & O.*, the court asked whether a private person could do the same work. In *Vidhyawati*, maintaining and driving a government jeep was ordinary work. In *Kasturi Lal*, the Court treated police seizure and custody as part of sovereign power. This made the nature of the work decisive.
-
-**Why the later cases matter:** *Nagendra Rao* drew a narrower boundary. A special power to seize goods does not automatically excuse careless storage afterwards. Separate the power to take the goods from the duty to look after them.
-
-**A different remedy:** In *Nilabati Behera*, the Court dealt with a violation of a fundamental right. Sovereign immunity did not defeat constitutional compensation. That public-law remedy is different from an ordinary civil suit for damages.
-
-### 5. Case law
-
-**P. & O. Steam Navigation Co. v Secretary of State (1861)**
-
-1. **Facts:** Government dockyard workers negligently injured the company’s horse.
-2. **Held:** The government was answerable.
-3. **Principle:** Private traders could undertake similar work.
-
-**State of Rajasthan v Vidhyawati (1962)**
-
-1. **Facts:** A driver returning a government jeep from repairs fatally injured a pedestrian.
-2. **Held:** The State was liable.
-3. **Principle:** Ordinary driving attracted employer liability.
-
-**Kasturi Lal v State of U.P. (1965)**
-
-1. **Facts:** A police employee ran away with gold the police had seized.
-2. **Held:** The civil claim against the State failed.
-3. **Principle:** The Court treated custody here as connected with sovereign police powers.
-
-**Nilabati Behera v State of Orissa (1993)**
-
-1. **Facts:** The petitioner’s son died in police custody.
-2. **Held:** The Supreme Court awarded compensation for violation of Article 21.
-3. **Principle:** Immunity cannot defeat this public law remedy.
-
-**N. Nagendra Rao v State of A.P. (1994)**
-
-1. **Facts:** Officials let seized fertiliser deteriorate.
-2. **Held:** The Supreme Court restored the damages decree.
-3. **Principle:** Statutory seizure did not excuse negligent storage.
-
-### 6. Conclusion
-
-Kasturi Lal has a narrow reach. It neither protects routine negligence nor bars constitutional relief for a proved violation.
+The State can be liable in tort. *Kasturi Lal* has a narrow reach; the duty breached and the remedy sought matter.
 
 **Quick revision:** Identify the function, then the remedy.
 
