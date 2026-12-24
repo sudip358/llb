@@ -45,7 +45,7 @@ Tortious liability arises when a person violates the legal rights of another per
 
 **Section 2(m), Limitation Act, 1963:** A tort is “a civil wrong which is not exclusively the breach of a contract or the breach of a trust”.
 
-**Winfield’s view (in simple words):** The law imposes a duty towards people generally. A breach of that duty may give rise to a claim for unliquidated damages.
+**Winfield’s view (in simple words):** The law imposes a duty towards people generally. If someone breaks that duty, the injured person may claim **unliquidated damages**. This means the court decides the amount because it was not fixed in advance.
 
 ### 3. Illustration
 
@@ -75,16 +75,16 @@ A owed B a duty of care even without a contract. The medical bill proves one exp
 
 | Basis | Tort | Crime | Breach of contract |
 |---|---|---|---|
-| Nature | Civil wrong | Public offence | Broken legal promise |
+| Nature | Civil wrong | Public offence | Failure to keep a binding promise |
 | Source of duty | Law | Criminal law | Enforceable agreement |
 | Duty owed to | People at risk, even strangers | Society | Usually the other party |
-| Who brings the case? | Injured person | Usually the State | Aggrieved party |
+| Who brings the case? | Injured person | Usually the State | Usually the party affected by the breach |
 | What to prove | Elements of the tort | Elements of the offence | Binding duty and breach |
 | Standard of proof | Balance of probabilities | Beyond reasonable doubt | Balance of probabilities |
-| Aim | Undo the harm as far as possible | Punish and deter | Give the benefit of the promise |
+| Aim | Make good the harm or prevent it | Punish and discourage crime | Give the injured party the benefit of the promise |
 | Relief or penalty | Damages or injunction | Fine or imprisonment, for example | Damages or specific performance where available |
 
-**November 2022 Q2:** A *right in rem* applies against people generally, such as the right to keep trespassers out. A *right in personam* applies against a particular person, such as the courier who promised delivery.
+**November 2022 Q2:** A *right in rem* is a right against people generally. For example, everyone must respect your right to keep trespassers off your land. A *right in personam* is a right against a particular person. Only the courier who promised delivery owes you that contractual duty.
 
 ### 6. Case law · Donoghue v Stevenson [1932] AC 562
 
@@ -92,7 +92,7 @@ A owed B a duty of care even without a contract. The medical bill proves one exp
 
 **Held:** She could pursue a negligence claim against the manufacturer without a contract. She still had to prove her case.
 
-**Principle:** A manufacturer may owe a duty of care to the final consumer.
+**Principle:** A manufacturer may owe a duty of care to the person who uses the product, even if someone else bought it.
 
 ### 7. Conclusion
 
@@ -140,9 +140,9 @@ Smoke from a factory regularly makes B’s home difficult to live in. If B prove
 
 ### 5. Case law · Donoghue v Stevenson
 
-**Facts:** A consumer alleged injury from a contaminated drink bought by her friend.
+**Facts:** A friend bought Mrs Donoghue a drink. She said it contained a snail and made her ill.
 
-**Held:** Her negligence claim against the manufacturer could proceed.
+**Held:** The court allowed her to bring a negligence claim against the maker of the drink.
 
 **Principle:** Tort law can protect a consumer even without a direct contract.
 
@@ -164,7 +164,7 @@ A tort is a civil wrong. To understand this definition, ask who imposed the duty
 
 ### 2. Definition
 
-Section 2(m) of the Limitation Act, 1963 excludes a wrong that is **only** a breach of contract or trust. A duty is independent of contract when the law would impose it even without a promise.
+A broken promise alone is not a tort. Under Section 2(m) of the Limitation Act, 1963, the wrong must be more than just a breach of contract or trust. Ask: **Would the law still impose this duty without the agreement?**
 
 ### 3. Illustration
 
@@ -186,13 +186,13 @@ B hires A to repair the brakes of a car. A repairs them carelessly. The brakes f
 
 2. **Independent duty:** A’s contract is with B. But A must also take reasonable care to avoid injuring road users such as C.
 
-3. **Breach and cause:** C must prove that A failed to take reasonable care and that this failure caused the injury. If an unrelated defect alone caused the accident, C cannot blame the brake repair.
+3. **Breach and cause:** C must show that A’s careless repair caused the injury. If a different fault alone caused the accident, C cannot hold A liable for the brake repair.
 
 4. **Unliquidated damages:** The amount is not fixed in advance. The court considers bills, lost wages and pain and suffering.
 
 5. **Other remedies:** Compensation is not the only remedy. For example, a court may order a person to stop a continuing nuisance.
 
-6. **Why the duty matters:** A court may also have to assess damages for a broken contract. The better way to distinguish the claims is to ask whether the duty existed without a promise.
+6. **Why the duty matters:** Courts can calculate compensation in both tort and contract cases. To tell them apart, ask where the duty came from.
 
 ### 5. Case law
 
@@ -240,7 +240,7 @@ A friend buys B a sealed drink. B falls ill after drinking it. Can the maker owe
 
 ### 4. Stages of development
 
-1. **Early law:** English courts recognised specific forms of claim. Trespass generally covered direct interference. An “action on the case” helped people claim for indirect harm.
+1. **Early English law:** The type of harm decided which claim a person could bring. *Trespass* generally covered direct interference. An *action on the case* helped people claim for indirect harm.
 
 2. **Later development:** Courts developed wider principles such as the duty to take reasonable care. Negligence became a separate tort.
 
@@ -252,7 +252,7 @@ A friend buys B a sealed drink. B falls ill after drinking it. Can the maker owe
 
 **Facts:** Oleum gas leaked from a factory in Delhi. The court had to decide how far a business is responsible for harm caused by a dangerous activity.
 
-**Held:** The Supreme Court laid down an **absolute and non-delegable duty** for businesses carrying on hazardous activities. They cannot transfer responsibility for safety to others. Claims for compensation were to go to the appropriate court.
+**Held:** The Supreme Court said that a business carrying on a dangerous activity has an **absolute duty** to ensure safety. It cannot pass this duty to someone else. This is called a **non-delegable duty**. The Court directed those seeking compensation to bring their claims before the appropriate court.
 
 **Principle:** Indian courts can develop a rule to meet India’s needs. They need not copy an old English rule when it does not fit the problem.
 
@@ -296,7 +296,7 @@ An earlier case involved a sealed drink. A later case involves sealed food. The 
 
 2. **Distinguish:** If an important fact changes the result, explain why the earlier rule does not apply.
 
-3. **Indian position:** English cases may guide Indian courts but do not automatically bind them. A conflicting common-law rule cannot override an applicable Indian statute.
+3. **Indian position:** English judgments can guide Indian judges. If an English rule conflicts with an Indian law that applies to the case, the Indian law prevails.
 
 ### 5. Case law
 
@@ -304,7 +304,7 @@ An earlier case involved a sealed drink. A later case involves sealed food. The 
 
 **Facts:** A friend bought Mrs Donoghue ginger beer. She said a snail in the bottle made her ill.
 
-**Held:** She could pursue negligence without a contract with the maker. She still had to prove her case.
+**Held:** Mrs Donoghue could sue the manufacturer even though she had no contract with it. She still had to prove negligence.
 
 **Principle:** Law can impose a duty of care without an agreement.
 
@@ -352,7 +352,7 @@ An airline loses goods. Before applying a foreign rule, the judge must check whe
 
 **Air Carrying Corporation v Shibendra Nath Bhattacharya, AIR 1964 Cal 396**
 
-**Facts:** A carrier lost tea sent by air. It relied on a contract term excluding liability.
+**Facts:** A shipment of tea was lost during a flight. The carrier pointed to a term in the contract that said it would not be liable for the loss.
 
 **Held:** The Calcutta High Court accepted the carrier’s appeal under the law then in force.
 
@@ -376,7 +376,7 @@ A judge may face a problem that no earlier case has fully answered. The decision
 
 ### 2. Definition
 
-**Justice, equity and good conscience** guide a court when no specific rule settles the issue. The court must choose a fair principle that suits local conditions.
+**Justice, equity and good conscience** help judges decide a case when no specific rule gives an answer. The judge must explain why the chosen rule is fair and suits Indian conditions.
 
 ### 3. Illustration
 
@@ -398,7 +398,7 @@ A factory starts a new process that puts nearby families at risk. The owner cite
 
 1. **Justice — protect rights:** Identify the residents’ rights and the factory owner’s legal duties. An accident alone does not settle who is legally responsible.
 
-2. **Equity — choose suitable relief:** Compensation may cover past harm. If the danger continues, the court may grant an injunction when the legal conditions are met.
+2. **Equity — choose suitable relief:** Compensation can cover past harm. If the danger continues, the judge may issue an injunction (an order to stop the harmful activity) if the law allows it.
 
 3. **Good conscience — give reasons:** The judge must explain the decision in a way that makes sense in similar cases. Personal likes and dislikes are irrelevant.
 
@@ -412,7 +412,7 @@ A factory starts a new process that puts nearby families at risk. The owner cite
 
 **Air Carrying Corporation v Shibendra Nath Bhattacharya, AIR 1964 Cal 396**
 
-**Facts:** A carrier lost a shipment of tea sent by air. The carrier relied on a contract term saying it was not responsible for the loss. The court first had to decide which law applied to the flight within India.
+**Facts:** A shipment of tea was lost during a flight within India. The carrier said the contract protected it from paying for the loss. The court had to decide which law applied.
 
 **Held:** The Calcutta High Court accepted the carrier’s appeal and dismissed the claim under the law then in force.
 
@@ -422,7 +422,7 @@ A factory starts a new process that puts nearby families at risk. The owner cite
 
 **Facts:** Oleum gas leaked from a factory in Delhi. The court had to decide how far a business is responsible for harm caused by a dangerous activity.
 
-**Held:** The Supreme Court laid down an **absolute and non-delegable duty** for businesses carrying on hazardous or inherently dangerous activities. They cannot escape that duty by giving the work to someone else. The Court directed that claims for compensation be brought before the appropriate court.
+**Held:** The Supreme Court said that a business carrying on a dangerous activity has an **absolute duty** to ensure safety. Even if it hires someone else to do the work, the duty stays with the business. This is called a **non-delegable duty**. The Court directed those seeking compensation to bring their claims before the appropriate court.
 
 **Principle:** Indian courts can develop a rule to meet India’s needs. They need not copy an old English rule when it does not fit the problem.
 
@@ -476,7 +476,7 @@ A shopkeeper knows that oil has spilled on the floor. He neither cleans it nor w
 
 **Facts:** A friend bought Mrs Donoghue ginger beer. She said a snail in the bottle made her ill.
 
-**Held:** She could pursue negligence without a contract with the maker. She still had to prove her case.
+**Held:** The court allowed Mrs Donoghue to sue the manufacturer without a contract. She still had to prove negligence.
 
 **Principle:** Law can impose a duty of care without an agreement.
 
@@ -531,7 +531,7 @@ An election officer wrongly stops a qualified voter from voting. The voter’s c
 
 **Facts:** An election officer wrongly refused to let a qualified voter vote. The voter’s preferred candidate won anyway.
 
-**Held:** The House of Lords reversed the earlier decision against the voter. He could bring a claim even though his candidate won.
+**Held:** The House of Lords overturned the earlier decision. The voter could sue even though his candidate won.
 
 **Principle:** The wrong was denying him his vote. He did not have to prove that his vote would have changed the result.
 
@@ -583,7 +583,7 @@ B opens a tea stall opposite A’s shop and competes fairly. A’s daily profit 
 
 **Mogul Steamship Co v McGregor, Gow & Co [1892] AC 25**
 
-**Facts:** A group of shipowners lowered freight charges and offered discounts to attract tea shipments. A rival shipping company lost business.
+**Facts:** Shipowners cut the price of carrying tea by sea and offered discounts. A rival shipping company lost customers.
 
 **Held:** The House of Lords rejected the rival’s claim. The shipowners had used lawful methods to compete in that case.
 
@@ -607,7 +607,7 @@ Sometimes the violation of a right is enough to bring a claim.
 
 ### 2. Definition
 
-**Injuria sine damnum** means violation of a legal right without actual loss. A wrong is **actionable per se** when the person can sue without proving actual damage.
+**Injuria sine damnum** means a legal right was violated, but no actual loss was proved. A wrong is **actionable per se** when the violation itself is enough to sue.
 
 ### 3. Illustration
 
@@ -637,9 +637,9 @@ A walks through B’s private garden without permission or legal justification. 
 
 **Facts:** An election officer wrongly refused to let a qualified voter vote. The voter’s preferred candidate won anyway.
 
-**Held:** The House of Lords reversed the earlier decision against the voter. He could bring a claim even though his candidate won.
+**Held:** The House of Lords ruled in the voter’s favour. He did not have to prove that the election result would have changed.
 
-**Principle:** The wrong was denying him his vote. He did not have to prove that his vote would have changed the result.
+**Principle:** The law protected his right to vote, not just the result of the election.
 
 ### 6. Conclusion
 
@@ -679,7 +679,7 @@ A shop loses customers to a fair competitor. Separately, a stranger enters its p
 |---|---|---|
 | Actual loss | Present | Not proved or absent |
 | Legal right | Not infringed | Infringed |
-| Claim | Loss alone is insufficient | Available for a wrong actionable per se |
+| Claim | Loss alone is not enough to sue | The violation itself is enough if the wrong is actionable per se |
 | Example | Lawful competition reduces profit | Unauthorised entry leaves the land undamaged |
 | Case | Mogul Steamship | Ashby v White |
 
@@ -689,7 +689,7 @@ A shop loses customers to a fair competitor. Separately, a stranger enters its p
 
 **Facts:** A qualified voter was turned away.
 
-**Held:** His claim succeeded despite his candidate winning.
+**Held:** The voter won his case even though his preferred candidate had won the election.
 
 **Principle:** The law protected his right to vote, not just his interest in the election result.
 
@@ -729,9 +729,9 @@ Consider the same shop in three situations. A rival offers lower prices. A stran
 
 1. **Loss without injury:** The shop loses customers through fair competition. It has no legal right to keep those customers. This is *damnum sine injuria*.
 
-2. **Injury without loss:** The shopkeeper in possession can sue for unjustified entry even if nothing is broken. Trespass is actionable per se. The court may award nominal damages to recognise the violation.
+2. **Injury without loss:** The stranger had no right to enter the private storeroom. The shopkeeper can sue for trespass even if nothing was broken. The court may award **nominal damages** (a small sum to recognise the violation).
 
-3. **Injury with loss:** The intruder breaks a shelf. A repair bill can help prove the amount of compensation. The entry violated the right and the broken shelf caused further loss.
+3. **Injury with loss:** The stranger also broke a shelf. The shopkeeper can use the repair bill to show how much compensation to claim.
 
 4. **Limit of the rule:** Carelessness without harm does not complete a negligence claim. The injured person must prove that the carelessness caused actual damage.
 
@@ -739,7 +739,7 @@ Consider the same shop in three situations. A rival offers lower prices. A stran
 |---|---|---|
 | Actual loss | Present | Not proved or absent |
 | Legal right | Not infringed | Infringed |
-| Claim | Loss alone is insufficient | Available for a wrong actionable per se |
+| Claim | Loss alone is not enough to sue | The violation itself is enough if the wrong is actionable per se |
 | Example | Lawful competition reduces profit | Unauthorised entry leaves the land undamaged |
 | Case | Mogul Steamship | Ashby v White |
 
@@ -755,7 +755,7 @@ Consider the same shop in three situations. A rival offers lower prices. A stran
 
 **Mogul Steamship Co v McGregor, Gow & Co [1892] AC 25**
 
-**Facts:** A group of shipowners lowered freight charges and offered discounts to attract tea shipments. A rival shipping company lost business.
+**Facts:** Shipowners cut the price of carrying tea by sea and offered discounts. A rival shipping company lost customers.
 
 **Held:** The House of Lords rejected the rival’s claim. The shipowners had used lawful methods to compete in that case.
 
@@ -804,8 +804,8 @@ A driver carelessly hits B. B claims medical expenses. The State may also prosec
 
 | Basis | Tort | Crime |
 |---|---|---|
-| Purpose | Redress an infringement | Enforce criminal law |
-| Proceedings | Injured claimant against defendant | Usually State against accused |
+| Purpose | Compensate the injured person or protect a right | Punish the offender and discourage crime |
+| Who brings the case? | Usually the injured person | Usually the State |
 | Proof | Balance of probabilities | Beyond reasonable doubt |
 | Result | Damages or other civil relief | Sentence on conviction |
 | Fault | Depends on the tort | Elements of the particular offence must be proved |
@@ -818,7 +818,7 @@ A driver carelessly hits B. B claims medical expenses. The State may also prosec
 
 **Held:** The Supreme Court quashed (stopped) the criminal proceedings against the doctor. It did not award civil damages.
 
-**Principle:** A mistake serious enough to create civil liability does not necessarily amount to criminal negligence. In this medical case, criminal liability required a much higher degree of negligence, known as **gross negligence**.
+**Principle:** A doctor may be liable in a civil case without being guilty of a crime. Criminal liability in this case required **gross negligence**, a much more serious failure to take care.
 
 ### 6. Conclusion
 
@@ -856,19 +856,21 @@ A courier promises delivery by noon but arrives late. He also carelessly hits a 
 
 | Basis | Tort | Breach of contract |
 |---|---|---|
-| Source | Law | Enforceable undertaking |
+| Source of duty | The law | A binding agreement |
 | Prior agreement | Not required | Required |
-| Right | Often a right against persons generally | Right against a particular obligor |
-| Damages | Generally assessed by court | May be unliquidated too; a stipulated sum is not automatically payable in full |
-| Usual aim | Restore the position without the wrong | Put claimant, so far as money can, in the position had the contract been performed |
+| Right | Often a right against people generally | A right against the person bound by the contract |
+| Damages | The court usually decides the amount | The court may also decide the amount. A sum named in the contract is not automatically payable in full. |
+| Usual aim of damages | Put the person in the position they would have been in without the wrong | Put the person in the position they would have been in if the promise had been kept |
 
-**Obligor** means the person who must perform the promise. A **stipulated sum** is an amount named in the agreement. **Specific performance** is a court order to carry out the promise.
+**Example:** If a courier injures a pedestrian, ask what the pedestrian lost because of the accident. If the courier breaks a delivery promise, ask what the customer lost because the parcel arrived late.
+
+**Specific performance** means a court order to carry out a promise. A **stipulated sum** is an amount written into the contract.
 
 ### 5. Case law
 
 **Donoghue v Stevenson**
 
-**Facts:** A friend bought the claimant’s drink.
+**Facts:** A friend bought Mrs Donoghue ginger beer. She said the drink made her ill.
 
 **Held:** The consumer could bring a negligence claim against the manufacturer.
 
@@ -919,16 +921,16 @@ A trader leaves rice at B’s house by mistake. B knows it was meant for sale an
 
 | Basis | Tort | Quasi-contract under section 70 |
 |---|---|---|
-| Starting point | Infringement of a protected interest | Enjoyment of a lawful non-gratuitous benefit |
-| Must defendant gain? | No | Enjoyment of the benefit is essential |
-| Focus of relief | Redress the wrong | Compensate for or restore the benefit |
+| Starting point | Someone violates a legal right | Someone benefits from a lawful act that was not meant to be free |
+| Must the defendant benefit? | No | Yes |
+| Aim | Make good the harm caused | Return the benefit or pay for it |
 | Example | Driver destroys rice | Recipient takes and uses delivered rice |
 
 ### 5. Case law
 
 **State of West Bengal v B.K. Mondal & Sons, AIR 1962 SC 779**
 
-**Facts:** A contractor built structures for the Government. The Government accepted and used them. The agreement did not meet the legal requirements for a binding government contract.
+**Facts:** A contractor built structures for the Government. The Government used them, but the agreement did not meet the legal rules for a valid government contract.
 
 **Held:** The Supreme Court dismissed the State’s appeal. The contractor was entitled to compensation under Section 70.
 
