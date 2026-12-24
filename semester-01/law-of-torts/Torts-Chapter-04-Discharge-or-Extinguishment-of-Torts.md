@@ -21,6 +21,18 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ## 4.1 · Modes of discharge, with special reference to death · essay
 
+> **PYQ · Winter 2025 CBCS NEP · Q7 · 10 marks**<br>
+> State in brief the grounds of discharge of liability in torts with special reference to the maxim 'Actio Personalis Moritur Cum Persona'.
+>
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q8 · 10 marks**<br>
+> What is meant by discharge of liability in tort ? Explain in detail the modes available for discharge of liability.
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q5 · 10 marks**<br>
+> Write a detailed note on the extinction of liability in tort.
+>
+> **PYQ · Summer 2024 CBCS NEP · Q4 · 10 marks**<br>
+> What are the various modes of discharge of a tort ?
+
 **Chapter 4 · Discharge or Extinguishment of Torts | Sony Notes p. 21 (related heading)**
 
 **Winter 2025 CBCS NEP Q7 · 10 marks | Nov 2023, scheme unknown, Q8 · 10 marks | Nov 2022, scheme unknown, Q5 · 10 marks | Summer 2024 CBCS NEP Q4 · 10 marks**
@@ -83,6 +95,15 @@ Identify the later event. Decide whether it ends liability, prevents another sui
 
 ## 4.2 · Actio personalis moritur cum persona · short note
 
+> **PYQ · Winter 2025 CBCS NEP · Q1(c) · 5 marks inferred**<br>
+> Write short notes on any four of the following: (c) Actio Personalis Moritur Cum Persona
+>
+> **PYQ · Winter 2024 CBCS NEP · Q1(d) · 5 marks inferred**<br>
+> Write short notes on any four of the following : (d) Actio Personalis Moritur Cum Persona
+>
+> **PYQ · Summer 2024 CBCS NEP · Q1(c) · 5 marks inferred**<br>
+> Write short notes on (any four) : (c) Actio Personalis Moritur Cum Persona
+
 **Chapter 4 · Discharge or Extinguishment of Torts | Sony Notes p. 21 (related heading)**
 
 **Winter 2025 CBCS NEP Q1(c) · 5 marks inferred | Winter 2024 CBCS NEP Q1(d) · 5 marks inferred | Summer 2024 CBCS NEP Q1(c) · 5 marks inferred**
@@ -133,6 +154,9 @@ First identify the injury. Then ask whether a live decree or only a personal cla
 <a id="lesson-4-3"></a>
 
 ## 4.3 · Accord and satisfaction · short note
+
+> **PYQ · Summer 2025 CBCS NEP · Q1(c) · 5 marks inferred**<br>
+> Write short notes on (any four) : (c) Accord and satisfaction
 
 **Chapter 4 · Discharge or Extinguishment of Torts | Sony Notes p. 21 (related heading)**
 

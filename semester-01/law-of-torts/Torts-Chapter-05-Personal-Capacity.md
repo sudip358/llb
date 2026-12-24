@@ -18,6 +18,9 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ## 5.1 · Who can sue and who may not be sued? · essay
 
+> **PYQ · Winter 2024 CBCS NEP · Q5 · 10 marks**<br>
+> Who is competent to sue in tort ? Enumerate the persons who may not be sued in tort.
+
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 
 **Winter 2024 CBCS NEP Q5 · 10 marks**
@@ -80,6 +83,9 @@ Manu needs representation, not special permission to own a claim. For a protecte
 
 ## 5.2 · Who may not be sued in tort? · short note
 
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q1(f) · 5 marks inferred**<br>
+> Write short notes on any FOUR of the following : (f) Who may not be sued in tort ?
+
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 
 **Nov 2022, scheme unknown, Q1(f) · 5 marks inferred**
@@ -132,6 +138,9 @@ A minor can be sued through a guardian. Unlike immunity, this only changes who c
 <a id="lesson-5-3"></a>
 
 ## 5.3 · Convict, corporation, minor and insolvent: both sides of a suit · essay
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q4 · 10 marks**<br>
+> Discuss the capacity of the following to sue and be sued (a) Convict (b) Corporation (c) Minor (d) Insolvent.
 
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 
@@ -196,6 +205,9 @@ Identify whose right was harmed and who may act for that person. Mira cannot rec
 
 ## 5.4 · Can a married woman sue and be sued? Unity of spouses · essay
 
+> **PYQ · Summer 2024 CBCS NEP · Q8 · 10 marks**<br>
+> Can a married woman sue and be sued – Explain with reference to the doctrine of "unity of spouses".
+
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 
 **Summer 2024 CBCS NEP Q8 · 10 marks**
@@ -254,6 +266,9 @@ Meera continues her own case. Ravi may answer for joining the damage, not simply
 <a id="lesson-5-5"></a>
 
 ## 5.5 · A minor’s right to sue and be sued · essay
+
+> **PYQ · Summer 2025 CBCS NEP · Q8 · 10 marks**<br>
+> Discuss minor's right to sue and be sued.
 
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 

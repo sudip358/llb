@@ -25,6 +25,15 @@ The six 10-mark questions and two short notes total **70 marks offered across si
 
 ## 3.1 · What general defences can a defendant raise in tort?
 
+> **PYQ · Winter 2025 CBCS NEP · Q3 · 10 marks**<br>
+> What are the defences available to the wrongdoer under law of torts?
+>
+> **PYQ · Winter 2024 CBCS NEP · Q3 · 10 marks**<br>
+> Enumerate justification that can be pleaded by the defendant to exempt from tortious liability.
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q8 · 10 marks**<br>
+> Discuss in brief the Law relating to general defences under the law of torts.
+
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
 **Winter 2025 CBCS NEP Q3 · 10 marks | Winter 2024 CBCS NEP Q3 · 10 marks | November 2022, scheme unconfirmed, Q8 · 10 marks**
@@ -97,6 +106,9 @@ The court must match the defence to the facts. It asks whether the act was justi
 
 ## 3.2 · Volenti non fit injuria — short note
 
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q1(b) · 5 marks inferred**<br>
+> Write short notes on any FOUR of the following : (b) Volenti non-fit injuria
+
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
 **November 2022, scheme unconfirmed, Q1(b) · 5 marks inferred**
@@ -150,6 +162,9 @@ The defence depends on free agreement to the risk, not knowledge alone.
 <a id="defence-3"></a>
 
 ## 3.3 · Explain the meaning, application and limitations of volenti
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q6 · 10 marks**<br>
+> Explain the meaning, application and limitations involved in the application of the maxim "Volenti non fit injuria".
 
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
@@ -216,6 +231,9 @@ Consent is a defence only within its true limits. In the dental example, permiss
 <a id="defence-4"></a>
 
 ## 3.4 · “Volenti non fit injuria is a defence, scienti non fit injuria is not.” Discuss with leading cases.
+
+> **PYQ · Summer 2025 CBCS NEP · Q4 · 10 marks**<br>
+> "Volenti non fit injuria is a defence, scienti non fit injuria is not a defence"—Discuss with leading case laws.
 
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
@@ -290,6 +308,9 @@ The statement is correct. Knowledge is necessary for informed acceptance, but it
 <a id="defence-5"></a>
 
 ## 3.5 · Act of God and inevitable accident — explain both with cases
+
+> **PYQ · Summer 2024 CBCS NEP · Q3 · 10 marks**<br>
+> Discuss 'Act of God' and 'Inevitable Accident' as general defences in tortious actions with case laws.
 
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
@@ -373,6 +394,9 @@ Both require more than the absence of intention. For Act of God, also show that 
 <a id="defence-6"></a>
 
 ## 3.6 · Necessity — short note
+
+> **PYQ · Summer 2024 CBCS NEP · Q1(f) · 5 marks inferred**<br>
+> Write short notes on (any four) : (f) Necessity.
 
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 

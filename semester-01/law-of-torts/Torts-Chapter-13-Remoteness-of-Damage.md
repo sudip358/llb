@@ -19,6 +19,12 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 ## 13.1 · Remoteness of damage
 
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred**<br>
+> Write short notes on any FOUR of the following : (e) Remoteness of damages
+>
+> **PYQ · Summer 2025 CBCS NEP · Q1(e) · 5 marks inferred**<br>
+> Write short notes on (any four) : (e) Remoteness of Damages
+
 **Ch. 13 · Remoteness of Damage | Sony Notes p. 72**
 
 Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP · Q1(e) · 5 marks inferred
@@ -89,6 +95,9 @@ The driver cannot reject the fracture claim merely because B suffered more than 
 
 ## 13.2 · Doctrine of causation
 
+> **PYQ · Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred**<br>
+> Write short notes on any four of the following : (f) Doctrine of Causation.
+
 **Ch. 13 · Remoteness of Damage | Sony Notes p. 72 (related heading)**
 
 Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
@@ -144,6 +153,9 @@ The failure to examine B may have been wrong. It did not cause the death on the 
 <a id="topic-13-3"></a>
 
 ## 13.3 · Novus actus interveniens
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred**<br>
+> Write short notes on (any four) : (f) Novus actus interveniens- Explain.
 
 **Ch. 13 · Remoteness of Damage | Sony Notes p. 72 (related heading)**
 

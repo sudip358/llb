@@ -22,6 +22,9 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 ## 12.1 · Absolute liability in India
 
+> **PYQ · Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred**<br>
+> Write short notes on any four of the following: (d) Absolute Liability
+
 **Ch. 12 · Strict Liability | Sony Notes p. 65**
 
 Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred
@@ -80,6 +83,9 @@ The company cannot avoid responsibility simply by showing that it hired a compet
 
 ## 12.2 · Rule in Rylands v Fletcher — short note
 
+> **PYQ · Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred**<br>
+> Write short notes on any four of the following: (b) Rule in Ryland Vs Fletcher
+
 **Ch. 12 · Strict Liability | Sony Notes pp. 65, 67 (related headings)**
 
 Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred
@@ -137,6 +143,9 @@ B may succeed without identifying a careless act. The defendant can still raise 
 <a id="topic-12-3"></a>
 
 ## 12.3 · Five exceptions to strict liability
+
+> **PYQ · Winter 2024 CBCS NEP · Q1(e) · 5 marks inferred**<br>
+> Write short notes on any four of the following : (e) Exceptions of doctrine of strict liability
 
 **Ch. 12 · Strict Liability | Sony Notes p. 67**
 
@@ -197,6 +206,15 @@ Do not automatically apply these exceptions to the Indian absolute liability rul
 <a id="topic-12-4"></a>
 
 ## 12.4 · Strict liability: facts, rule, Indian application and distinction from absolute liability
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q7 · 10 marks**<br>
+> Relating the facts of Rylands vs. Fletcher (1868), explain the principle laid down in this case. How does it differ from the principle of absolute liability?
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q6 · 10 marks**<br>
+> Explain the rule of strict liability with the help of relevant case law in detail.
+>
+> **PYQ · Summer 2024 CBCS NEP · Q5 · 10 marks**<br>
+> Explain the rule of strict liability laid down in Rylands Vs. Fletcher. Is it applied in India ?
 
 **Ch. 12 · Strict Liability | Sony Notes pp. 65, 67 (absolute liability and Rylands exceptions)**
 
@@ -284,6 +302,9 @@ B can rely on the escape without proving the owner personally acted carelessly. 
 <a id="topic-12-5"></a>
 
 ## 12.5 · Fault and no-fault liability
+
+> **PYQ · Summer 2025 CBCS NEP · Q1(b) · 5 marks inferred**<br>
+> Write short notes on (any four) : (b) Principle of no fault Liability
 
 **Ch. 12 · Strict Liability | Sony Notes p. 70**
 

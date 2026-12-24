@@ -16,6 +16,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 ## 6.1 · Can the State be liable in tort? Development and relevance of sovereign immunity
 
+> **PYQ · Winter 2024 CBCS NEP · Q8 · 10 marks**<br>
+> What is meant by Sovereign immunity ? Trace the development of the doctrine from the case of Peninsular and Steam Navigation Co., till the present times.
+>
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q5 · 10 marks**<br>
+> Can the state be made responsible for the commission of a Tort? Discuss with decided cases the relevance of the doctrine of sovereign immunity in India.
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q7 · 10 marks**<br>
+> Whether the doctrine of sovereign immunity is relevant today? Explain with the help of case laws.
+
 **Chapter 6 · Sovereign Immunity in India | Sony Notes p. 26**
 
 **Winter 2024 CBCS NEP · Q8 · 10 marks | Nov 2023, scheme unknown · Q5 · 10 marks | Nov 2022, scheme unknown · Q7 · 10 marks**

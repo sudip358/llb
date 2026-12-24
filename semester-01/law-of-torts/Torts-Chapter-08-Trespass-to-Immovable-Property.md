@@ -18,6 +18,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ## 8.1 · Trespass to land · short note
 
+> **PYQ · Winter 2025 CBCS NEP · Q1(f) · 5 marks inferred**<br>
+> Write short notes on any four of the following: (f) Trespass to Land.
+>
+> **PYQ · Winter 2024 CBCS NEP · Q9(b) · 10 marks shared by Q9(a) and (b); split not printed**<br>
+> Write notes on : (b) Trespass to land.
+>
+> **PYQ · Summer 2024 CBCS NEP · Q1(e) · 5 marks inferred**<br>
+> Write short notes on (any four) : (e) Trespass to Land
+
 **Chapter 8 · Trespass to Immovable Property | Sony Notes p. 30**
 
 **Winter 2025 CBCS NEP · Q1(f) · 5 marks inferred | Winter 2024 CBCS NEP · Q9(b) · 10 marks shared with the other part; split unspecified | Summer 2024 CBCS NEP · Q1(e) · 5 marks inferred**
@@ -72,6 +81,9 @@ The wrong is the unjustified interference itself, not merely the damage caused b
 <a id="lesson-8-2"></a>
 
 ## 8.2 · What is trespass? Kinds and remedies
+
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q3 · 10 marks**<br>
+> What is 'Trespass'? State the kinds of trespass. What are various remedies available for the tort of trespass?
 
 **Chapter 8 · Trespass to Immovable Property | Sony Notes pp. 30, 32; related Ch. 9 pp. 36, 37, 39**
 
@@ -192,6 +204,9 @@ The defence must cover both the reason for entry and the extent of what was done
 <a id="lesson-8-4"></a>
 
 ## 8.4 · Trespass ab initio · shared Q9 note
+
+> **PYQ · Summer 2024 CBCS NEP · Q9(a) · 10 marks shared by Q9(a) and (b); split not printed**<br>
+> Write short notes on : (a) Trespass-ab-initio
 
 **Chapter 8 · Trespass to Immovable Property | Sony Notes p. 34**
 

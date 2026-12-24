@@ -20,6 +20,18 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 ## 14.1 · Judicial and extra-judicial remedies available to a plaintiff
 
+> **PYQ · Winter 2025 CBCS NEP · Q6 · 10 marks**<br>
+> Briefly discuss the kinds of remedies for torts emphasizing judicial and extra-judicial remedies.
+>
+> **PYQ · Winter 2024 CBCS NEP · Q6 · 10 marks**<br>
+> Briefly discuss the kinds of remedies for torts.
+>
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q9 · 10 marks**<br>
+> What is meant by Judicial Remedies'? How does it differ from 'Extra Judicial Remedies'? What are the several kinds of remedies afforded to the 'Plaintiff?
+>
+> **PYQ · Summer 2024 CBCS NEP · Q6 · 10 marks**<br>
+> Discuss briefly the various remedies available in Law of Torts.
+
 **Ch. 14 · Legal Remedies | Sony Notes pp. 76, 80**
 
 Winter 2025 CBCS NEP · Q6 · 10 marks; Winter 2024 CBCS NEP · Q6 · 10 marks; Nov 2023 (scheme unconfirmed) · Q9 · 10 marks; Summer 2024 CBCS NEP · Q6 · 10 marks
@@ -108,6 +120,9 @@ A court can compensate, restrain or restore. Self-help is narrower. Where there 
 <a id="topic-14-2"></a>
 
 ## 14.2 · Damage and damages — distinguish and explain the kinds of damages
+
+> **PYQ · Summer 2025 CBCS NEP · Q7 · 10 marks**<br>
+> What is the difference between the terms "Damage" and "Damages"? Discuss various kinds of damages.
 
 **Ch. 14 · Legal Remedies | Sony Notes p. 76 (related: judicial remedies)**
 

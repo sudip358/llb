@@ -17,6 +17,12 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ## 7.1 · When is a master liable for a servant’s tort? Conditions and modern basis
 
+> **PYQ · Winter 2025 CBCS NEP · Q9 · 10 marks**<br>
+> Define the principle of vicarious liability in the law of tort. Explain the essential conditions required to establish the liability of a master for the wrongful acts of his servant, referring to the relevant case laws.
+>
+> **PYQ · Summer 2025 CBCS NEP · Q6 · 10 marks**<br>
+> Explain under what circumstances a master can be held liable for the tortious act of his servant ? What is the modern legal basis of such liability ?
+
 **Chapter 7 · Vicarious Liability | Sony Notes p. 28**
 
 **Winter 2025 CBCS NEP · Q9 · 10 marks | Summer 2025 CBCS NEP · Q6 · 10 marks**
@@ -89,6 +95,9 @@ Dev remains personally responsible. Mira is also liable because his negligence o
 
 ## 7.2 · Qui facit per alium facit per se · short note
 
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q1(c) · 5 marks inferred**<br>
+> Write short notes on (any four) : (c) Quit facit per alium facit per se - Explain.
+
 **Chapter 7 · Vicarious Liability | Sony Notes p. 28 (related chapter start)**
 
 **Nov 2023, scheme unknown · Q1(c) · 5 marks inferred**
@@ -141,6 +150,9 @@ The important question is whose work the agent carried out and what authority th
 <a id="lesson-7-3"></a>
 
 ## 7.3 · Vicarious liability · short note
+
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q1(c) · 5 marks inferred**<br>
+> Write short notes on any FOUR of the following : (c) Vicarious liability
 
 **Chapter 7 · Vicarious Liability | Sony Notes p. 28**
 

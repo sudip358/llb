@@ -21,6 +21,15 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 ## 10.1 · Negligence, contributory negligence and res ipsa loquitur
 
+> **PYQ · Winter 2025 CBCS NEP · Q5 · 10 marks**<br>
+> Define 'negligence' as a tort. Discuss the rule of Res Ipsa Loquitur, with the help of relevant cases.
+>
+> **PYQ · Winter 2024 CBCS NEP · Q7 · 10 marks**<br>
+> How is negligence a tort ? How does the Doctrine of Contributory Negligence influence liability determination ? Elaborate on concept of Res Ipsa Loquitur in Negligence cases.
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q4 · 10 marks**<br>
+> Define negligence. Discuss the rule 'Res Ipsa Loquitur' with the help of relevant cases.
+
 **Ch. 10 · Negligence | Sony Notes pp. 51, 56, 60**
 
 Winter 2025 CBCS NEP · Q5 · 10 marks; Winter 2024 CBCS NEP · Q7 · 10 marks; Nov 2022 (scheme unconfirmed) · Q4 · 10 marks
@@ -159,6 +168,9 @@ Examine the precautions taken and the cause of injury before calling an accident
 
 ## 10.3 · Contributory negligence
 
+> **PYQ · Summer 2024 CBCS NEP · Q1(d) · 5 marks inferred**<br>
+> Write short notes on (any four) : (d) Doctrine of Contributory Negligence
+
 **Ch. 10 · Negligence | Sony Notes p. 56**
 
 Summer 2024 CBCS NEP · Q1(d) · 5 marks inferred
@@ -276,6 +288,9 @@ Ask whether the victim was also careless. That determines which rule fits.
 
 ## 10.5 · Res ipsa loquitur — short note
 
+> **PYQ · Summer 2025 CBCS NEP · Q1(d) · 5 marks inferred**<br>
+> Write short notes on (any four) : (d) Res Ipsa Loquitur
+
 **Ch. 10 · Negligence | Sony Notes p. 60 (proof of negligence)**
 
 Summer 2025 CBCS NEP · Q1(d) · 5 marks inferred
@@ -333,6 +348,9 @@ The maxim helps where direct evidence is unavailable. It is not a rule of strict
 <a id="topic-10-6"></a>
 
 ## 10.6 · Problem: collapse of the municipal clock tower
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q3 · 10 marks**<br>
+> "In a busy marker place, an old dilapidated Clock Tower maintained by the Municipal Corporation suddenly collapsed. A number of persons died and several others were injured"- can the dead/injured persons seek a remedy for the harm? What is the nature of the wrong committed? Name and explain the legal maxim which came to be applied in this case.
 
 **Ch. 10 · Negligence | Sony Notes pp. 51, 60**
 

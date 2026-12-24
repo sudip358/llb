@@ -19,6 +19,9 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ## 2.1 · Intention, malice and motive · essay
 
+> **PYQ · Winter 2025 CBCS NEP · Q4 · 10 marks**<br>
+> Write down the place of Intention, Malice, and Motive Under Law of Tort in detail.
+
 **Chapter 2 · Place of Motive in Tort | Sony Notes p. 14**
 
 **Winter 2025 CBCS NEP Q4 · 10 marks**
@@ -78,6 +81,9 @@ Rani intended the entry. Her friendly motive neither gives permission nor makes 
 
 ## 2.2 · Place of motive in tort · shared answer
 
+> **PYQ · Winter 2024 CBCS NEP · Q9(a) · 10 marks shared by Q9(a) and (b); split not printed**<br>
+> Write notes on : (a) Place of motive in tort
+
 **Chapter 2 · Place of Motive in Tort | Sony Notes p. 14**
 
 **Winter 2024 CBCS NEP Q9(a) · 10 marks shared with Q9(b), split unknown**
@@ -129,6 +135,9 @@ Bala must identify an actionable wrong. Evidence of motive helps only where it a
 <a id="lesson-2-3"></a>
 
 ## 2.3 · Malice in law and malice in fact · short note
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q1(a) · 5 marks inferred**<br>
+> Write short notes on (any four) : (a) Malice in law and Malice in fact.
 
 **Chapter 2 · Place of Motive in Tort | Sony Notes p. 14**
 
@@ -185,6 +194,9 @@ Raj can prove interference without proving revenge. An allegation of improper pu
 
 ## 2.4 · Define tort and explain mental elements · essay
 
+> **PYQ · Summer 2025 CBCS NEP · Q3 · 10 marks**<br>
+> Define Tort. Explain the position of mental elements in tort.
+
 **Chapter 2 · Place of Motive in Tort | Sony Notes p. 14**
 
 **Summer 2025 CBCS NEP Q3 · 10 marks**
@@ -239,6 +251,12 @@ Neha’s lack of intention does not answer negligence. In each tort prove the me
 <a id="lesson-2-5"></a>
 
 ## 2.5 · Malfeasance, misfeasance and nonfeasance · short note
+
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q1(a) · 5 marks inferred**<br>
+> Write short notes on any FOUR of the following : (a) Malfeasance, Misfeasance, and Nonfeasance
+>
+> **PYQ · Summer 2024 CBCS NEP · Q1(b) · 5 marks inferred**<br>
+> Write short notes on (any four) : (b) Malfeasance, Misfeasance and Non-feasance
 
 **Chapter 2 · Place of Motive in Tort | Sony Notes p. 15**
 

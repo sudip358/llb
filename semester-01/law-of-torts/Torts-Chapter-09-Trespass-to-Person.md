@@ -22,6 +22,9 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 ## 9.1 · Assault · short note
 
+> **PYQ · Summer 2025 CBCS NEP · Q9(a) · 10 marks shared by Q9(a) and (b); split not printed**<br>
+> Write short notes on : (a) Assault
+
 **Chapter 9 · Trespass to Person | Sony Notes p. 36 | Summer 2025 (CBCS NEP) · Q9(a) · 10 marks shared with Q9(b); split unspecified**
 
 ### 1. Introduction
@@ -73,6 +76,9 @@ Ali can sue for assault without proving financial loss. An actual punch would al
 <a id="lesson-9-2"></a>
 
 ## 9.2 · Spitting, throwing water and taking the collar · trespass and remedies
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q2 · 10 marks**<br>
+> "Spitting in the face, throwing water over a person, taking a person by the collar are all instances of trespass to a person". Explain. What can be the remedy for such a wrong?
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 36, 37 · remedies: Ch. 14, p. 76 | Nov 2023 (scheme unknown) · Q2 · 10 marks**
 
@@ -189,6 +195,9 @@ The guard wrongfully confined Neha. Her civil claim is distinct from constitutio
 
 ## 9.4 · What is defamation? Explain its essentials
 
+> **PYQ · Summer 2025 CBCS NEP · Q5 · 10 marks**<br>
+> What is defamation ? What are the essentials of defamation ?
+
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | Summer 2025 (CBCS NEP) · Q5 · 10 marks**
 
 ### 1. Introduction
@@ -244,6 +253,9 @@ Mohan has a civil claim if the customer understood the false charge and no defen
 <a id="lesson-9-5"></a>
 
 ## 9.5 · Defamation as a tort and a crime · kinds
+
+> **PYQ · Winter 2024 CBCS NEP · Q2 · 10 marks**<br>
+> How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ?
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41 | Winter 2024 (CBCS NEP) · Q2 · 10 marks**
 
@@ -308,6 +320,9 @@ The same poster may lead to both cases. A civil award does not prove criminal gu
 <a id="lesson-9-6"></a>
 
 ## 9.6 · Slander · revision short note
+
+> **Related PYQ · Summer 2024 CBCS NEP · Q7 · 10 marks**<br>
+> Define Libel and Slander. Discuss under what circumstance slander became "actionable per se".
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 41 | No standalone PYQ found | 5 marks suggested for practice**
 
@@ -419,6 +434,9 @@ The private report may be protected. Repetition to neighbours must be justified 
 
 ## 9.8 · Define libel and slander. When is slander actionable per se?
 
+> **PYQ · Summer 2024 CBCS NEP · Q7 · 10 marks**<br>
+> Define Libel and Slander. Discuss under what circumstance slander became "actionable per se".
+
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41, 48 | Summer 2024 (CBCS NEP) · Q7 · 10 marks**
 
 ### 1. Introduction
@@ -482,6 +500,9 @@ The jeweller’s case fits the traditional trade exception. Lack of a lost sale 
 
 ## 9.9 · Innuendo · short note
 
+> **PYQ · Summer 2025 CBCS NEP · Q9(b) · 10 marks shared by Q9(a) and (b); split not printed**<br>
+> Write short notes on : (b) Innuendo.
+
 **Chapter 9 · Trespass to Person | Sony Notes p. 49 | Summer 2025 (CBCS NEP) · Q9(b) · 10 marks shared with Q9(a); split unspecified**
 
 ### 1. Introduction
@@ -533,6 +554,9 @@ Meena must show the link between the announcement, the neighbours’ knowledge a
 <a id="lesson-9-10"></a>
 
 ## 9.10 · Mr AB, Miss X and the newspaper · decide the wife’s claim
+
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q9 · 10 marks**<br>
+> The defendant published in a newspaper a photograph of one Mr. AB and Miss X together with the words "Mr. AB the racehorse owner and Miss X whose engagement has been announced". The wife of Mr. AB sued the defendant. Will she succeed? Name the tort committed by the defendant along with its ingredients. Support your answer with relevant case law.
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 49 | Nov 2022 (scheme unknown) · Q9 · 10 marks**
 

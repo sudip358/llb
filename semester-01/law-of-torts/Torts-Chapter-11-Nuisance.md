@@ -19,6 +19,15 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 ## 11.1 · Nuisance — short note
 
+> **PYQ · Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred**<br>
+> Write short notes on any four of the following: (e) Nuisance
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q1(d) · 5 marks inferred**<br>
+> Write short notes on any FOUR of the following : (d) Nuisance
+>
+> **PYQ · Summer 2025 CBCS NEP · Q1(f) · 5 marks inferred**<br>
+> Write short notes on (any four) : (f) Nuisance.
+
 **Ch. 11 · Nuisance / Disturbance | Sony Notes p. 62**
 
 Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred; Nov 2022 (scheme unconfirmed) · Q1(d) · 5 marks inferred; Summer 2025 CBCS NEP · Q1(f) · 5 marks inferred
@@ -76,6 +85,9 @@ Nightly disturbance is more likely to be actionable than a minor temporary incon
 <a id="topic-11-2"></a>
 
 ## 11.2 · Public and private nuisance
+
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred**<br>
+> Write short notes on (any four) : (e) Public and Private nuisance - the difference.
 
 **Ch. 11 · Nuisance / Disturbance | Sony Notes p. 63**
 

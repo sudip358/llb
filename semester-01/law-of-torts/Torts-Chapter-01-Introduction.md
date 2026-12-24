@@ -33,6 +33,21 @@ Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define to
 
 ## 1.1 · Define tort, explain its characteristics and distinguish it from crime and breach of contract
 
+> **PYQ · Winter 2025 CBCS NEP · Q2 · 10 marks**<br>
+> Define Tort. What are the important characteristics of Tort? Distinguish it from crime & breach of contract.
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q2 · 10 marks**<br>
+> 'A tort is an infringement of a right in rem of an individual, giving right of compensation at the suit of the injured party." Discuss this statement and state how a tort is different from a crime and breach of contract.
+>
+> **PYQ · Summer 2024 CBCS NEP · Q2 · 10 marks**<br>
+> "Tort is a civil wrong." Do you agree with the statement ? How does it differ from crime and breach of contract.
+>
+> **Related PYQ · Winter 2024 CBCS NEP · Q4 · 10 marks**<br>
+> "A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages". Explain.
+>
+> **Related PYQ · Summer 2025 CBCS NEP · Q3 · 10 marks**<br>
+> Define Tort. Explain the position of mental elements in tort.
+
 **Sony Notes pp. 1, 7, 9, 11 | Winter 2025 CBCS NEP Q2 · 10 marks**<br>
 **Sony Notes pp. 1, 9, 11 | Summer 2024 CBCS NEP Q2 · 10 marks | November 2022, scheme unconfirmed, Q2 · 10 marks**<br>
 **Related: Sony Notes pp. 1, 7, 11 | Winter 2024 CBCS NEP Q4 · 10 marks** — focus on duty independent of contract and unliquidated damages.
@@ -108,6 +123,9 @@ A tort breaks a legal duty. A crime breaks a criminal law. A breach of contract 
 
 ## 1.1A · Objects of the law of torts
 
+> **PYQ · Summer 2024 CBCS NEP · Q1(a) · 5 marks inferred**<br>
+> Write short notes on (any four) : (a) Objects of Law of Torts
+
 **Sony Notes p. 1 | Summer 2024 CBCS NEP Q1(a) · 5 marks inferred**
 
 ### 1. Introduction
@@ -161,6 +179,9 @@ The main aim is to protect rights and give relief to the injured person.
 <a id="lesson-1-1b"></a>
 
 ## 1.1B · Explain the definition: civil wrong, independent duty and unliquidated damages
+
+> **PYQ · Winter 2024 CBCS NEP · Q4 · 10 marks**<br>
+> "A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages". Explain.
 
 **Sony Notes pp. 1, 7, 11 | Winter 2024 CBCS NEP Q4 · 10 marks**
 
@@ -222,7 +243,12 @@ C’s claim rests on A’s duty of care, not on B’s contract. The court decide
 
 ## 1.2 · Evolution of the law of torts
 
+> **PYQ · Summer 2025 CBCS NEP · Q1(a) · 5 marks inferred**<br>
+> Write short notes on (any four) : (a) Evolution of Law of Torts
+
 **Sony Notes p. 2 | Summer 2025 CBCS NEP Q1(a) · 5 marks inferred**
+
+**Extended practice questions below · not the printed Summer 2025 prompt**
 
 **RTMNU (Nagpur University) | LL.B. 3 Years | Semester I**  
 **Subject: Law of Torts | Unit I | 10 Marks**
@@ -436,6 +462,9 @@ Modern Tort Law
 
 ## 1.2A · “Tort is based in common law.” Explain.
 
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q1(d) · 5 marks inferred**<br>
+> Write short notes on (any four) : (d) "Tort is based in common law"- Explain.
+
 **Sony Notes p. 2 (Evolution, related heading) | November 2023, scheme unconfirmed, Q1(d) · 5 marks inferred**
 
 ### 1. Introduction
@@ -490,6 +519,9 @@ Tort has common-law roots, but Indian judgments and legislation also shape it.
 
 ## 1.3 · Justice, equity and good conscience — short note
 
+> **PYQ · Winter 2024 CBCS NEP · Q1(a) · 5 marks inferred**<br>
+> Write short notes on any four of the following : (a) Principles of Justice, Equity and Good Conscience
+
 **Sony Notes p. 4 | Winter 2024 CBCS NEP Q1(a) · 5 marks inferred**
 
 ### 1. Introduction
@@ -541,6 +573,9 @@ These principles help fill gaps in the law. They do not replace the law.
 <a id="lesson-1-3a"></a>
 
 ## 1.3A · Discuss justice, equity and good conscience — full answer
+
+> **PYQ · Winter 2025 CBCS NEP · Q8 · 10 marks**<br>
+> Discuss the principles of justice, equity and good conscience.
 
 **Sony Notes p. 4 | Winter 2025 CBCS NEP Q8 · 10 marks**
 
@@ -612,6 +647,9 @@ Courts can borrow a suitable principle or develop one for Indian conditions. Nei
 
 ## 1.4 · Essential elements of tort
 
+> **PYQ · Winter 2024 CBCS NEP · Q1(c) · 5 marks inferred**<br>
+> Write short notes on any four of the following : (c) Essential elements of Torts
+
 **Sony Notes p. 7 | Winter 2024 CBCS NEP Q1(c) · 5 marks inferred**
 
 ### 1. Introduction
@@ -667,6 +705,9 @@ Identify the duty, explain how it was broken and show what relief the law allows
 <a id="lesson-1-4a"></a>
 
 ## 1.4A · Ubi jus ibi remedium
+
+> **PYQ · Summer 2024 CBCS NEP · Q9(b) · 10 marks shared by Q9(a) and (b); split not printed**<br>
+> Write short notes on : (b) Ubi-Jus-Ibi-Remedium.
 
 **Sony Notes p. 7 (related: essential elements) | Summer 2024 CBCS NEP Q9(b) · 10 marks shared with Q9(a), no individual split printed**
 
@@ -725,6 +766,9 @@ A person may have a remedy even when no money was lost.
 
 ## 1.5 · Damnum sine injuria
 
+> **PYQ · Winter 2025 CBCS NEP · Q1(a) · 5 marks inferred**<br>
+> Write short notes on any four of the following: (a) Damnum Sine Injuria
+
 **Sony Notes p. 8 | Winter 2025 CBCS NEP Q1(a) · 5 marks inferred**
 
 ### 1. Introduction
@@ -781,6 +825,12 @@ Loss alone is not enough. A must show which legal right B violated.
 
 ## 1.6 · Injuria sine damnum
 
+> **Related PYQ · Nov 2023 (scheme unconfirmed) · Q1(b) · 5 marks inferred**<br>
+> Write short notes on (any four) : (b) Injuria sine damnum and Damnum sine injuria- the difference.
+>
+> **Related PYQ · Summer 2025 CBCS NEP · Q2 · 10 marks**<br>
+> "Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable." Explain the statement with the help of decided cases.
+
 **Sony Notes p. 9 | No standalone PYQ in the six-paper set · 5 marks suggested; paired in November 2023 Q1(b) and Summer 2025 Q2**
 
 ### 1. Introduction
@@ -835,6 +885,9 @@ The unauthorised entry itself can amount to trespass.
 
 ## 1.6A · Distinguish the two maxims — short note
 
+> **PYQ · Nov 2023 (scheme unconfirmed) · Q1(b) · 5 marks inferred**<br>
+> Write short notes on (any four) : (b) Injuria sine damnum and Damnum sine injuria- the difference.
+
 **Sony Notes pp. 8, 9 | November 2023, scheme unconfirmed, Q1(b) · 5 marks inferred**
 
 ### 1. Introduction
@@ -888,6 +941,9 @@ In the first situation there is only a loss. In the second, there is a legal wro
 <a id="lesson-1-6b"></a>
 
 ## 1.6B · “Legal injury with or without damage is actionable, but damage without injury is not.” Explain with decided cases.
+
+> **PYQ · Summer 2025 CBCS NEP · Q2 · 10 marks**<br>
+> "Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable." Explain the statement with the help of decided cases.
 
 **Sony Notes pp. 8, 9 | Summer 2025 CBCS NEP Q2 · 10 marks**
 
@@ -959,6 +1015,15 @@ The law protects rights, not every financial expectation. Whether actual loss mu
 
 ## 1.7 · Tort and crime
 
+> **PYQ · Winter 2025 CBCS NEP · Q2 · 10 marks**<br>
+> Define Tort. What are the important characteristics of Tort? Distinguish it from crime & breach of contract.
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q2 · 10 marks**<br>
+> 'A tort is an infringement of a right in rem of an individual, giving right of compensation at the suit of the injured party." Discuss this statement and state how a tort is different from a crime and breach of contract.
+>
+> **PYQ · Summer 2024 CBCS NEP · Q2 · 10 marks**<br>
+> "Tort is a civil wrong." Do you agree with the statement ? How does it differ from crime and breach of contract.
+
 **Sony Notes p. 9 | Winter 2025 CBCS NEP Q2, Summer 2024 CBCS NEP Q2 and November 2022 (scheme unconfirmed) Q2 · each 10 marks for the whole question, not this part alone**
 
 ### 1. Introduction
@@ -1019,6 +1084,18 @@ The civil court decides whether relief is due. The criminal court decides whethe
 <a id="lesson-1-8"></a>
 
 ## 1.8 · Distinguish tort from breach of contract
+
+> **PYQ · Winter 2025 CBCS NEP · Q2 · 10 marks**<br>
+> Define Tort. What are the important characteristics of Tort? Distinguish it from crime & breach of contract.
+>
+> **PYQ · Winter 2024 CBCS NEP · Q1(b) · 5 marks inferred**<br>
+> Write short notes on any four of the following : (b) Distinction between Tort and Contract
+>
+> **PYQ · Nov 2022 (scheme unconfirmed) · Q2 · 10 marks**<br>
+> 'A tort is an infringement of a right in rem of an individual, giving right of compensation at the suit of the injured party." Discuss this statement and state how a tort is different from a crime and breach of contract.
+>
+> **PYQ · Summer 2024 CBCS NEP · Q2 · 10 marks**<br>
+> "Tort is a civil wrong." Do you agree with the statement ? How does it differ from crime and breach of contract.
 
 **Sony Notes p. 11 | Winter 2024 CBCS NEP Q1(b) · 5 marks inferred | Also part of Winter 2025 and Summer 2024 NEP Q2 and November 2022 Q2 (scheme unconfirmed), 10 marks each overall**
 
