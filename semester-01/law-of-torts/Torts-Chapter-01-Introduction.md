@@ -1,0 +1,969 @@
+# Chapter 1 · Introduction to Law of Torts
+
+RTMNU • LL.B. Semester I • Phase 1 | Study copy, not a verbatim transcript
+
+## All 15 chapter questions · six papers
+
+NEP: Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537), Winter 2025 (11555). November 2022 and 2023: scheme unconfirmed. Questions lightly edited. 5* = inferred from 20 marks for any four notes. † Summer 2024 Q9(b) shares 10 marks with Q9(a), Trespass ab initio (Ch. 8, p. 34); no split printed.
+
+Evolution: p. 2. Ubi jus ibi remedium: related heading, essential elements, p. 7.
+
+| Session | Q. | Marks | Sony | Question | Answer |
+| --- | --- | --- | --- | --- | --- |
+| Winter 2025 NEP | Q1(a) | 5* | p. 8 | Damnum sine injuria. | [1.5](#lesson-1-5) |
+| Winter 2025 NEP | Q2 | 10 | pp. 1, 7, 9, 11 | Define tort. What are its important characteristics? Distinguish it from crime and breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
+| Winter 2025 NEP | Q8 | 10 | p. 4 | Discuss the principles of justice, equity and good conscience. | [1.3A](#lesson-1-3a) |
+| Winter 2024 NEP | Q1(a) | 5* | p. 4 | Principles of justice, equity and good conscience. | [1.3](#lesson-1-3) |
+| Winter 2024 NEP | Q1(b) | 5* | p. 11 | Distinction between tort and contract. | [1.8](#lesson-1-8) |
+| Winter 2024 NEP | Q1(c) | 5* | p. 7 | Essential elements of torts. | [1.4](#lesson-1-4) |
+| Winter 2024 NEP | Q4 | 10 | pp. 1, 7, 11 | Explain the statement: “A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages.” | [1.1B](#lesson-1-1b) |
+| Nov 2023 | Q1(b) | 5* | pp. 8, 9 | Distinguish injuria sine damnum from damnum sine injuria. | [1.6A](#lesson-1-6a) |
+| Nov 2023 | Q1(d) | 5* | p. 2 | Explain the statement “Tort is based in common law.” | [1.2A](#lesson-1-2a) |
+| Nov 2022 | Q2 | 10 | pp. 1, 9, 11 | Discuss the statement that a tort infringes an individual’s right in rem and gives the injured party a right to compensation. Distinguish tort from crime and breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
+| Summer 2024 NEP | Q1(a) | 5* | p. 1 | Objects of the law of torts. | [1.1A](#lesson-1-1a) |
+| Summer 2024 NEP | Q2 | 10 | pp. 1, 9, 11 | “Tort is a civil wrong.” Do you agree? How does it differ from crime and breach of contract? | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
+| Summer 2024 NEP | Q9(b) | Shared† | p. 7 | Ubi jus ibi remedium. | [1.4A](#lesson-1-4a) |
+| Summer 2025 NEP | Q1(a) | 5* | p. 2 | Evolution of the law of torts. | [1.2](#lesson-1-2) |
+| Summer 2025 NEP | Q2 | 10 | pp. 8, 9 | “Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable.” Explain with decided cases. | [1.6B](#lesson-1-6b) |
+
+Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define tort (p. 1) and explain mental elements (p. 14).
+
+
+<a id="lesson-1-1"></a>
+
+## 1.1 · Define tort, explain its characteristics and distinguish it from crime and breach of contract
+
+**Sony Notes pp. 1, 7, 9, 11 | Winter 2025 CBCS NEP Q2 · 10 marks**<br>
+**Sony Notes pp. 1, 9, 11 | Summer 2024 CBCS NEP Q2 · 10 marks | November 2022, scheme unconfirmed, Q2 · 10 marks**<br>
+**Related: Sony Notes pp. 1, 7, 11 | Winter 2024 CBCS NEP Q4 · 10 marks** — focus on duty independent of contract and unliquidated damages.
+
+### 1. Introduction
+
+Tortious liability arises when a person violates the legal rights of another person. The injured person can approach a civil court and claim compensation from the wrongdoer.
+
+### 2. Definition
+
+**Section 2(m), Limitation Act, 1963:** A tort is “a civil wrong which is not exclusively the breach of a contract or the breach of a trust”.
+
+**Winfield’s view (in simple words):** The law imposes a duty towards people generally. A breach of that duty may give rise to a claim for unliquidated damages.
+
+### 3. Illustration
+
+A looks at his phone while riding a motorcycle and hits B. B spends ₹20,000 on treatment.
+
+```text
+       A rides carelessly
+               ↓
+       A injures B
+               ↓
+       B can claim compensation
+```
+
+A owed B a duty of care even without a contract. The medical bill proves one expense, not the total compensation.
+
+### 4. Features of a tort
+
+1. **Civil wrong:** The injured person can seek relief in a civil court.
+2. **Duty imposed by law:** A driver must take reasonable care even towards strangers.
+3. **Independent duty:** Breaking a contract or trust alone is not a tort. The act must also violate a separate legal duty to amount to a tort.
+4. **Legal injury:** Losing money alone is not enough. In some torts, such as trespass to land, a person can sue even without actual loss.
+5. **Unliquidated damages:** The amount is not fixed in advance. The court decides it.
+6. **Distinct from crime:** The same act can be both a tort and a crime. Each must be proved separately.
+7. **Largely uncodified:** India has no single law covering all torts. Courts have developed many rules through judgments.
+
+### 5. Tort, crime and breach of contract
+
+| Basis | Tort | Crime | Breach of contract |
+|---|---|---|---|
+| Nature | Civil wrong | Public offence | Broken legal promise |
+| Source of duty | Law | Criminal law | Enforceable agreement |
+| Duty owed to | People at risk, even strangers | Society | Usually the other party |
+| Who brings the case? | Injured person | Usually the State | Aggrieved party |
+| What to prove | Elements of the tort | Elements of the offence | Binding duty and breach |
+| Standard of proof | Balance of probabilities | Beyond reasonable doubt | Balance of probabilities |
+| Aim | Undo the harm as far as possible | Punish and deter | Give the benefit of the promise |
+| Relief or penalty | Damages or injunction | Fine or imprisonment, for example | Damages or specific performance where available |
+
+**November 2022 Q2:** A *right in rem* applies against people generally, such as the right to keep trespassers out. A *right in personam* applies against a particular person, such as the courier who promised delivery.
+
+### 6. Case law · Donoghue v Stevenson [1932] AC 562
+
+**Facts:** A friend bought Mrs Donoghue ginger beer. She said a snail in the bottle made her ill.
+
+**Held:** She could pursue a negligence claim against the manufacturer without a contract. She still had to prove her case.
+
+**Principle:** A manufacturer may owe a duty of care to the final consumer.
+
+### 7. Conclusion
+
+A tort breaks a legal duty. A crime breaks a criminal law. A breach of contract breaks an enforceable promise.
+
+**Revision cue:** Tort → What if the wrong had not happened? Contract → What if the promise had been kept?
+
+<a id="lesson-1-1a"></a>
+
+## 1.1A · Objects of the law of torts
+
+**Sony Notes p. 1 | Summer 2024 CBCS NEP Q1(a) · 5 marks inferred**
+
+### 1. Introduction
+
+Tort law protects people against civil wrongs. It also helps prevent further harm.
+
+### 2. Definition
+
+Section 2(m) of the Limitation Act, 1963 describes a tort as a civil wrong that is not merely a breach of contract or trust.
+
+### 3. Illustration
+
+Smoke from a factory regularly makes B’s home difficult to live in. If B proves private nuisance, she may seek compensation and an order to stop the nuisance.
+
+```text
+       Repeated smoke nuisance
+                 |
+          What relief helps?
+             /       \
+        Past harm   Future harm
+            |           |
+         Damages    Injunction
+```
+
+### 4. Main objects
+
+1. **Protection:** Safeguard the body, property and reputation of a person.
+
+2. **Compensation:** As far as money can, put the injured person in the position they would have been in without the wrong.
+
+3. **Prevention:** An injunction is a court order that can stop a continuing wrong.
+
+4. **Deterrence:** The risk of liability encourages people to take care.
+
+### 5. Case law · Donoghue v Stevenson
+
+**Facts:** A consumer alleged injury from a contaminated drink bought by her friend.
+
+**Held:** Her negligence claim against the manufacturer could proceed.
+
+**Principle:** Tort law can protect a consumer even without a direct contract.
+
+### 6. Conclusion
+
+The main aim is to protect rights and give relief to the injured person.
+
+**Memory cue:** Protect, compensate, prevent, deter.
+
+<a id="lesson-1-1b"></a>
+
+## 1.1B · Explain the definition: civil wrong, independent duty and unliquidated damages
+
+**Sony Notes pp. 1, 7, 11 | Winter 2024 CBCS NEP Q4 · 10 marks**
+
+### 1. Introduction
+
+A tort is a civil wrong. To understand this definition, ask who imposed the duty and who decides the compensation.
+
+### 2. Definition
+
+Section 2(m) of the Limitation Act, 1963 excludes a wrong that is **only** a breach of contract or trust. A duty is independent of contract when the law would impose it even without a promise.
+
+### 3. Illustration
+
+B hires A to repair the brakes of a car. A repairs them carelessly. The brakes fail and the car injures C, a pedestrian. B made the contract, but C may still sue A for negligence.
+
+```text
+        Careless brake repair
+                  |
+        Brakes fail and injure C
+                  |
+        No contract with C
+                  |
+        Test duty, breach and harm
+```
+
+### 4. Explain each phrase
+
+1. **Civil wrong:** C can seek compensation in a civil court. A criminal prosecution is not necessary for C to bring the claim.
+
+2. **Independent duty:** A’s contract is with B. But A must also take reasonable care to avoid injuring road users such as C.
+
+3. **Breach and cause:** C must prove that A failed to take reasonable care and that this failure caused the injury. If an unrelated defect alone caused the accident, C cannot blame the brake repair.
+
+4. **Unliquidated damages:** The amount is not fixed in advance. The court considers bills, lost wages and pain and suffering.
+
+5. **Other remedies:** Compensation is not the only remedy. For example, a court may order a person to stop a continuing nuisance.
+
+6. **Why the duty matters:** A court may also have to assess damages for a broken contract. The better way to distinguish the claims is to ask whether the duty existed without a promise.
+
+### 5. Case law
+
+**Donoghue v Stevenson [1932] AC 562**
+
+**Facts:** A friend bought Mrs Donoghue a bottle of ginger beer. She could not see inside it. She said the drink contained a decomposed snail and made her ill.
+
+**Held:** The House of Lords allowed her negligence claim to go ahead even though she had no contract with the manufacturer.
+
+**Principle:** The law can impose a duty of care without a promise. Mrs Donoghue still had to prove negligence. The court did not award damages at this stage.
+
+### 6. Conclusion
+
+C’s claim rests on A’s duty of care, not on B’s contract. The court decides the amount after examining the harm proved.
+
+**Quick revision:** Civil wrong → independent duty → court-assessed relief.
+
+<a id="lesson-1-2"></a>
+
+## 1.2 · Evolution of the law of torts
+
+**Sony Notes p. 2 | Summer 2025 CBCS NEP Q1(a) · 5 marks inferred**
+
+### 1. Introduction
+
+Tort law developed as courts dealt with new kinds of harm.
+
+### 2. Definition
+
+Common law develops through court decisions. An earlier decision that guides a later case is called a **precedent**.
+
+### 3. Illustration
+
+A friend buys B a sealed drink. B falls ill after drinking it. Can the maker owe B a duty even though B did not buy it?
+
+```text
+       Manufacturer makes drink
+                  |
+         Friend buys drink
+                  |
+        Consumer suffers harm
+                  |
+       Court examines duty of care
+```
+
+### 4. Stages of development
+
+1. **Early law:** English courts recognised specific forms of claim. Trespass generally covered direct interference. An “action on the case” helped people claim for indirect harm.
+
+2. **Later development:** Courts developed wider principles such as the duty to take reasonable care. Negligence became a separate tort.
+
+3. **India:** Indian courts adapted suitable common-law rules. Indian judgments and statutes also developed the law.
+
+### 5. Case law
+
+**M.C. Mehta v Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+
+**Facts:** Oleum gas leaked from a factory in Delhi. The court had to decide how far a business is responsible for harm caused by a dangerous activity.
+
+**Held:** The Supreme Court laid down an **absolute and non-delegable duty** for businesses carrying on hazardous activities. They cannot transfer responsibility for safety to others. Claims for compensation were to go to the appropriate court.
+
+**Principle:** Indian courts can develop a rule to meet India’s needs. They need not copy an old English rule when it does not fit the problem.
+
+### 6. Conclusion
+
+Tort law grew from specific forms of claim into wider rules that address new risks.
+
+**Quick revision:** Forms of action → general duties → Indian development.
+
+<a id="lesson-1-2a"></a>
+
+## 1.2A · “Tort is based in common law.” Explain.
+
+**Sony Notes p. 2 (Evolution, related heading) | November 2023, scheme unconfirmed, Q1(d) · 5 marks inferred**
+
+### 1. Introduction
+
+Many rules of tort were first explained by judges deciding actual disputes.
+
+### 2. Definition
+
+**Common law** is law developed through judgments. A lower court must follow a binding legal rule laid down by a higher court in a similar case.
+
+### 3. Illustration
+
+An earlier case involved a sealed drink. A later case involves sealed food. The judge asks whether the risk and the chance to inspect the product were similar.
+
+```text
+       Earlier case: sealed drink
+                   |
+       New case: sealed food
+                   |
+        Compare risk and inspection
+                   |
+          Apply or distinguish
+```
+
+### 4. Why the statement is substantially correct
+
+1. **Follow:** Apply the binding rule when the important facts are similar.
+
+2. **Distinguish:** If an important fact changes the result, explain why the earlier rule does not apply.
+
+3. **Indian position:** English cases may guide Indian courts but do not automatically bind them. A conflicting common-law rule cannot override an applicable Indian statute.
+
+### 5. Case law
+
+**Donoghue v Stevenson [1932] AC 562**
+
+**Facts:** A friend bought Mrs Donoghue ginger beer. She said a snail in the bottle made her ill.
+
+**Held:** She could pursue negligence without a contract with the maker. She still had to prove her case.
+
+**Principle:** Law can impose a duty of care without an agreement.
+
+### 6. Conclusion
+
+Tort has common-law roots, but Indian judgments and legislation also shape it.
+
+**Quick revision:** Evolution asks how law changed; common law asks where the rule comes from.
+
+<a id="lesson-1-3"></a>
+
+## 1.3 · Justice, equity and good conscience — short note
+
+**Sony Notes p. 4 | Winter 2024 CBCS NEP Q1(a) · 5 marks inferred**
+
+### 1. Introduction
+
+Sometimes no specific law directly answers a dispute. The court still has to decide it fairly.
+
+### 2. Definition
+
+**Justice** protects rights. **Equity** means fairness. **Good conscience** means deciding honestly, for reasons the judge can explain.
+
+### 3. Illustration
+
+An airline loses goods. Before applying a foreign rule, the judge must check whether Indian law already answers the question.
+
+```text
+       Does binding law settle it?
+                /       \
+              YES        NO
+               |          |
+            Apply it   Test a fair rule
+```
+
+### 4. Application
+
+1. **Check the law:** Look for a statute or a binding judgment.
+
+2. **Consider similar cases:** If a gap remains, ask whether the earlier rule suits Indian conditions.
+
+3. **Give reasons:** Explain why the rule is fair. A judge cannot ignore a clear law simply because another result seems kinder.
+
+### 5. Case law
+
+**Air Carrying Corporation v Shibendra Nath Bhattacharya, AIR 1964 Cal 396**
+
+**Facts:** A carrier lost tea sent by air. It relied on a contract term excluding liability.
+
+**Held:** The Calcutta High Court accepted the carrier’s appeal under the law then in force.
+
+**Principle:** English rules should be used only if they suit Indian conditions.
+
+### 6. Conclusion
+
+These principles help fill gaps in the law. They do not replace the law.
+
+**Quick revision:** Fill a gap; do not override a rule.
+
+<a id="lesson-1-3a"></a>
+
+## 1.3A · Discuss justice, equity and good conscience — full answer
+
+**Sony Notes p. 4 | Winter 2025 CBCS NEP Q8 · 10 marks**
+
+### 1. Introduction
+
+A judge may face a problem that no earlier case has fully answered. The decision must rest on legal reasons, not sympathy alone.
+
+### 2. Definition
+
+**Justice, equity and good conscience** guide a court when no specific rule settles the issue. The court must choose a fair principle that suits local conditions.
+
+### 3. Illustration
+
+A factory starts a new process that puts nearby families at risk. The owner cites an old foreign case about a different danger. Should the judge apply that decision?
+
+```text
+        Identify the precise dispute
+                     |
+          Check binding Indian law
+                     |
+           Is a question still open?
+                 /        \
+               YES         NO
+                |           |
+         Test analogy   Apply the rule
+```
+
+### 4. Meaning, operation and limits
+
+1. **Justice — protect rights:** Identify the residents’ rights and the factory owner’s legal duties. An accident alone does not settle who is legally responsible.
+
+2. **Equity — choose suitable relief:** Compensation may cover past harm. If the danger continues, the court may grant an injunction when the legal conditions are met.
+
+3. **Good conscience — give reasons:** The judge must explain the decision in a way that makes sense in similar cases. Personal likes and dislikes are irrelevant.
+
+4. **Use of English law:** Indian courts historically borrowed English rules when local law left a gap. They first considered whether those rules suited Indian society.
+
+5. **Limits:** A judge cannot ignore a binding law or judgment. The person bringing the claim must still prove the facts.
+
+6. **Apply to the factory:** Compare the two dangers. If the old rule does not address the new risk, the court must explain why it is unsuitable rather than copy it blindly.
+
+### 5. Case law
+
+**Air Carrying Corporation v Shibendra Nath Bhattacharya, AIR 1964 Cal 396**
+
+**Facts:** A carrier lost a shipment of tea sent by air. The carrier relied on a contract term saying it was not responsible for the loss. The court first had to decide which law applied to the flight within India.
+
+**Held:** The Calcutta High Court accepted the carrier’s appeal and dismissed the claim under the law then in force.
+
+**Principle:** English rules could guide Indian courts only if they suited Indian conditions. This decision does not mean that every contract term excluding liability is valid today.
+
+**M.C. Mehta v Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+
+**Facts:** Oleum gas leaked from a factory in Delhi. The court had to decide how far a business is responsible for harm caused by a dangerous activity.
+
+**Held:** The Supreme Court laid down an **absolute and non-delegable duty** for businesses carrying on hazardous or inherently dangerous activities. They cannot escape that duty by giving the work to someone else. The Court directed that claims for compensation be brought before the appropriate court.
+
+**Principle:** Indian courts can develop a rule to meet India’s needs. They need not copy an old English rule when it does not fit the problem.
+
+### 6. Conclusion
+
+Courts can borrow a suitable principle or develop one for Indian conditions. Neither approach permits them to disregard binding law.
+
+**Quick revision:** Rights → suitable remedy → defensible reasons. Cite Air Carrying for reception and M.C. Mehta for adaptation.
+
+<a id="lesson-1-4"></a>
+
+## 1.4 · Essential elements of tort
+
+**Sony Notes p. 7 | Winter 2024 CBCS NEP Q1(c) · 5 marks inferred**
+
+### 1. Introduction
+
+Not every accident gives the injured person a right to compensation.
+
+### 2. Definition
+
+A tort is a civil wrong arising from a duty imposed by law. An **omission** means failing to do something the law requires.
+
+### 3. Illustration
+
+A shopkeeper knows that oil has spilled on the floor. He neither cleans it nor warns B. B slips on the oil and breaks her wrist.
+
+```text
+        Duty to take reasonable care
+                      |
+          Known spill left untreated
+                      |
+             B slips on the oil
+                      |
+              Fracture follows
+```
+
+### 4. Three essentials
+
+1. **Wrongful act or omission:** The shopkeeper failed to take reasonable precautions despite knowing the danger.
+
+2. **Legal injury:** B suffered bodily harm. She must show that the oil caused her fall.
+
+3. **Legal remedy:** B can claim compensation and use her medical bills as evidence.
+
+4. **Remember:** Negligence requires actual harm. Trespass to land can be actionable even without physical damage.
+
+### 5. Case law
+
+**Donoghue v Stevenson [1932] AC 562**
+
+**Facts:** A friend bought Mrs Donoghue ginger beer. She said a snail in the bottle made her ill.
+
+**Held:** She could pursue negligence without a contract with the maker. She still had to prove her case.
+
+**Principle:** Law can impose a duty of care without an agreement.
+
+### 6. Conclusion
+
+Identify the duty, explain how it was broken and show what relief the law allows.
+
+**Quick revision:** Wrongful conduct + legal injury + available remedy.
+
+<a id="lesson-1-4a"></a>
+
+## 1.4A · Ubi jus ibi remedium
+
+**Sony Notes p. 7 (related: essential elements) | Summer 2024 CBCS NEP Q9(b) · 10 marks shared with Q9(a), no individual split printed**
+
+### 1. Introduction
+
+A legal right has practical value when the court can protect it.
+
+### 2. Definition
+
+**Ubi jus ibi remedium** means “where there is a right, there is a remedy.” It refers to a legal right, not a mere wish or moral expectation.
+
+### 3. Illustration
+
+An election officer wrongly stops a qualified voter from voting. The voter’s candidate wins. The voter’s own right was still violated.
+
+```text
+       Candidate wins the election
+                     |
+        Was the voter still denied
+               a legal right?
+                     |
+                    Yes
+                     |
+         A remedy may still lie
+```
+
+### 4. Operation and limitation
+
+1. **Right:** Identify the right and the person who had to respect it.
+
+2. **Breach:** Explain how that person violated the right.
+
+3. **Remedy:** The court may award money, issue an injunction or formally declare the parties’ rights.
+
+4. **Limit:** The maxim cannot create a right, override a legal restriction or guarantee a particular remedy.
+
+### 5. Case law
+
+**Ashby v White (1703–04)**
+
+**Facts:** An election officer wrongly refused to let a qualified voter vote. The voter’s preferred candidate won anyway.
+
+**Held:** The House of Lords reversed the earlier decision against the voter. He could bring a claim even though his candidate won.
+
+**Principle:** The wrong was denying him his vote. He did not have to prove that his vote would have changed the result.
+
+### 6. Conclusion
+
+A person may have a remedy even when no money was lost.
+
+**Quick revision:** First establish the right, then ask for the remedy.
+
+<a id="lesson-1-5"></a>
+
+## 1.5 · Damnum sine injuria
+
+**Sony Notes p. 8 | Winter 2025 CBCS NEP Q1(a) · 5 marks inferred**
+
+### 1. Introduction
+
+A person may lose money without suffering a legal wrong.
+
+### 2. Definition
+
+**Damnum** means loss. **Injuria** means violation of a legal right. The maxim means loss without violation of a right.
+
+### 3. Illustration
+
+B opens a tea stall opposite A’s shop and competes fairly. A’s daily profit falls from ₹1,000 to ₹600.
+
+```text
+         Profit before       ₹1,000
+         Profit after          ₹600
+         Daily loss            ₹400
+                    |
+         Right to keep customers?
+                    |
+                    No
+                    |
+        No claim for that loss alone
+```
+
+### 4. Why there is no action
+
+1. **Actual loss:** A loses ₹400 per day.
+
+2. **No legal injury:** A can sell tea but cannot force customers to buy from him.
+
+3. **Change one fact:** If B blocks A’s entrance, A may have a claim for interference with access. That is different from fair competition.
+
+### 5. Case law
+
+**Mogul Steamship Co v McGregor, Gow & Co [1892] AC 25**
+
+**Facts:** A group of shipowners lowered freight charges and offered discounts to attract tea shipments. A rival shipping company lost business.
+
+**Held:** The House of Lords rejected the rival’s claim. The shipowners had used lawful methods to compete in that case.
+
+**Principle:** Losing business through lawful competition is not enough to prove a tort. Modern competition laws still apply.
+
+### 6. Conclusion
+
+Loss alone is not enough. A must show which legal right B violated.
+
+**Quick revision:** Money lost, no right infringed.
+
+<a id="lesson-1-6"></a>
+
+## 1.6 · Injuria sine damnum
+
+**Sony Notes p. 9 | No standalone PYQ in the six-paper set · 5 marks suggested; paired in November 2023 Q1(b) and Summer 2025 Q2**
+
+### 1. Introduction
+
+Sometimes the violation of a right is enough to bring a claim.
+
+### 2. Definition
+
+**Injuria sine damnum** means violation of a legal right without actual loss. A wrong is **actionable per se** when the person can sue without proving actual damage.
+
+### 3. Illustration
+
+A walks through B’s private garden without permission or legal justification. B is in possession. Not a single flower is damaged.
+
+```text
+        Unauthorised entry
+                 |
+          No physical damage
+                 |
+       Possession still infringed
+                 |
+       Nominal damages possible
+```
+
+### 4. Effect
+
+1. **Right:** The law protects B’s possession of the garden.
+
+2. **Remedy:** B may receive nominal damages, a small amount recognising the violation.
+
+3. **Limit:** In negligence, B would still have to prove actual harm.
+
+### 5. Case law
+
+**Ashby v White (1703–04)**
+
+**Facts:** An election officer wrongly refused to let a qualified voter vote. The voter’s preferred candidate won anyway.
+
+**Held:** The House of Lords reversed the earlier decision against the voter. He could bring a claim even though his candidate won.
+
+**Principle:** The wrong was denying him his vote. He did not have to prove that his vote would have changed the result.
+
+### 6. Conclusion
+
+The unauthorised entry itself can amount to trespass.
+
+**Quick revision:** Right infringed, no measurable loss.
+
+<a id="lesson-1-6a"></a>
+
+## 1.6A · Distinguish the two maxims — short note
+
+**Sony Notes pp. 8, 9 | November 2023, scheme unconfirmed, Q1(b) · 5 marks inferred**
+
+### 1. Introduction
+
+Financial loss and legal injury are different. Either can occur without the other.
+
+### 2. Definition
+
+**Damnum sine injuria** means loss without violation of a right. **Injuria sine damnum** means violation of a right without actual loss.
+
+### 3. Illustration
+
+A shop loses customers to a fair competitor. Separately, a stranger enters its private storeroom without lawful authority but takes nothing.
+
+```text
+       Competitor       Intruder
+           |                |
+       Lost sales       No loss
+           |                |
+       No breach        Trespass
+```
+
+### 4. Comparison
+
+| Basis | Damnum sine injuria | Injuria sine damnum |
+|---|---|---|
+| Actual loss | Present | Not proved or absent |
+| Legal right | Not infringed | Infringed |
+| Claim | Loss alone is insufficient | Available for a wrong actionable per se |
+| Example | Lawful competition reduces profit | Unauthorised entry leaves the land undamaged |
+| Case | Mogul Steamship | Ashby v White |
+
+### 5. Case law
+
+**Ashby v White**
+
+**Facts:** A qualified voter was turned away.
+
+**Held:** His claim succeeded despite his candidate winning.
+
+**Principle:** The law protected his right to vote, not just his interest in the election result.
+
+### 6. Conclusion
+
+In the first situation there is only a loss. In the second, there is a legal wrong even without loss.
+
+**Quick revision:** The word before sine is what exists; the word after it is what is absent.
+
+<a id="lesson-1-6b"></a>
+
+## 1.6B · “Legal injury with or without damage is actionable, but damage without injury is not.” Explain with decided cases.
+
+**Sony Notes pp. 8, 9 | Summer 2025 CBCS NEP Q2 · 10 marks**
+
+### 1. Introduction
+
+A loss in a shop’s accounts does not prove that someone violated the owner’s rights. The court must examine how the loss occurred.
+
+### 2. Definition
+
+**Legal injury** means violation of a right protected by law. **Damage** is the harm suffered. **Damages** are money awarded by a court as compensation.
+
+### 3. Illustration
+
+Consider the same shop in three situations. A rival offers lower prices. A stranger enters the private storeroom without permission. In the last situation, the stranger also breaks a shelf.
+
+```text
+          What happened to the shop?
+                      |
+       Lawful rival takes sales: loss only
+       Intruder enters: breach only
+       Intruder breaks shelf: both
+```
+
+### 4. Apply the rule to all three situations
+
+1. **Loss without injury:** The shop loses customers through fair competition. It has no legal right to keep those customers. This is *damnum sine injuria*.
+
+2. **Injury without loss:** The shopkeeper in possession can sue for unjustified entry even if nothing is broken. Trespass is actionable per se. The court may award nominal damages to recognise the violation.
+
+3. **Injury with loss:** The intruder breaks a shelf. A repair bill can help prove the amount of compensation. The entry violated the right and the broken shelf caused further loss.
+
+4. **Limit of the rule:** Carelessness without harm does not complete a negligence claim. The injured person must prove that the carelessness caused actual damage.
+
+| Basis | Damnum sine injuria | Injuria sine damnum |
+|---|---|---|
+| Actual loss | Present | Not proved or absent |
+| Legal right | Not infringed | Infringed |
+| Claim | Loss alone is insufficient | Available for a wrong actionable per se |
+| Example | Lawful competition reduces profit | Unauthorised entry leaves the land undamaged |
+| Case | Mogul Steamship | Ashby v White |
+
+### 5. Case law
+
+**Ashby v White (1703–04)**
+
+**Facts:** An election officer wrongly refused to let a qualified voter vote. The voter’s preferred candidate won anyway.
+
+**Held:** The House of Lords reversed the earlier decision against the voter. He could bring a claim even though his candidate won.
+
+**Principle:** The wrong was denying him his vote. He did not have to prove that his vote would have changed the result.
+
+**Mogul Steamship Co v McGregor, Gow & Co [1892] AC 25**
+
+**Facts:** A group of shipowners lowered freight charges and offered discounts to attract tea shipments. A rival shipping company lost business.
+
+**Held:** The House of Lords rejected the rival’s claim. The shipowners had used lawful methods to compete in that case.
+
+**Principle:** Losing business through lawful competition is not enough to prove a tort. Modern competition laws still apply.
+
+### 6. Conclusion
+
+The law protects rights, not every financial expectation. Whether actual loss must be proved depends on the tort.
+
+**Quick revision:** Write all three situations, then cite one case for each maxim.
+
+<a id="lesson-1-7"></a>
+
+## 1.7 · Tort and crime
+
+**Sony Notes p. 9 | Winter 2025 CBCS NEP Q2, Summer 2024 CBCS NEP Q2 and November 2022 (scheme unconfirmed) Q2 · each 10 marks for the whole question, not this part alone**
+
+### 1. Introduction
+
+One act can lead to a civil claim and a criminal case.
+
+### 2. Definition
+
+A **tort** is a civil wrong for which the injured person may seek relief. A **crime** is an act or omission punishable under criminal law.
+
+### 3. Illustration
+
+A driver carelessly hits B. B claims medical expenses. The State may also prosecute the driver if the facts establish an offence.
+
+```text
+             One collision
+              /         \
+        Civil claim    Prosecution
+             |              |
+        Compensation    Punishment
+                         if guilty
+```
+
+### 4. Differences
+
+1. **Civil proof:** Balance of probabilities means more likely than not.
+
+2. **Criminal proof:** The prosecution must prove guilt beyond reasonable doubt.
+
+3. **Separate results:** An acquittal means the accused was not found guilty. It does not automatically defeat the civil claim.
+
+| Basis | Tort | Crime |
+|---|---|---|
+| Purpose | Redress an infringement | Enforce criminal law |
+| Proceedings | Injured claimant against defendant | Usually State against accused |
+| Proof | Balance of probabilities | Beyond reasonable doubt |
+| Result | Damages or other civil relief | Sentence on conviction |
+| Fault | Depends on the tort | Elements of the particular offence must be proved |
+
+### 5. Case law
+
+**Jacob Mathew v State of Punjab (2005) 6 SCC 1**
+
+**Facts:** A patient had difficulty breathing and later died. The complaint alleged that an oxygen cylinder brought for him was empty.
+
+**Held:** The Supreme Court quashed (stopped) the criminal proceedings against the doctor. It did not award civil damages.
+
+**Principle:** A mistake serious enough to create civil liability does not necessarily amount to criminal negligence. In this medical case, criminal liability required a much higher degree of negligence, known as **gross negligence**.
+
+### 6. Conclusion
+
+The civil court decides whether relief is due. The criminal court decides whether the accused is guilty.
+
+**Quick revision:** Civil relief versus criminal punishment; compare proof too.
+
+<a id="lesson-1-8"></a>
+
+## 1.8 · Distinguish tort from breach of contract
+
+**Sony Notes p. 11 | Winter 2024 CBCS NEP Q1(b) · 5 marks inferred | Also part of Winter 2025 and Summer 2024 NEP Q2 and November 2022 Q2 (scheme unconfirmed), 10 marks each overall**
+
+### 1. Introduction
+
+Both are civil wrongs. The difference is the source of the duty.
+
+### 2. Definition
+
+In **tort**, the law imposes the duty. A **breach of contract** occurs when a person breaks a binding promise without legal excuse.
+
+### 3. Illustration
+
+A courier promises delivery by noon but arrives late. He also carelessly hits a pedestrian. The delay concerns the promise. The injury concerns road safety.
+
+```text
+                Courier
+               /       \
+       Late delivery   Injures stranger
+             |                 |
+          Contract            Tort
+```
+
+### 4. Comparison
+
+| Basis | Tort | Breach of contract |
+|---|---|---|
+| Source | Law | Enforceable undertaking |
+| Prior agreement | Not required | Required |
+| Right | Often a right against persons generally | Right against a particular obligor |
+| Damages | Generally assessed by court | May be unliquidated too; a stipulated sum is not automatically payable in full |
+| Usual aim | Restore the position without the wrong | Put claimant, so far as money can, in the position had the contract been performed |
+
+**Obligor** means the person who must perform the promise. A **stipulated sum** is an amount named in the agreement. **Specific performance** is a court order to carry out the promise.
+
+### 5. Case law
+
+**Donoghue v Stevenson**
+
+**Facts:** A friend bought the claimant’s drink.
+
+**Held:** The consumer could bring a negligence claim against the manufacturer.
+
+**Principle:** The manufacturer’s duty to take care did not depend on a contract with the consumer.
+
+### 6. Conclusion
+
+Ask whether the duty would still exist without the promise. The courier must take care on the road even without a delivery contract.
+
+**Quick revision:** Would the duty still exist without the promise?
+
+<a id="lesson-1-9"></a>
+
+## 1.9 · Tort and quasi-contract
+
+**Sony Notes p. 12 | No standalone PYQ in the six papers · 5 marks suggested for revision**
+
+### 1. Introduction
+
+A person may have to pay money even without making a promise. The reason for payment tells us which rule applies.
+
+### 2. Definition
+
+A **quasi-contract** is a duty imposed by law that resembles a contract. It is not an actual agreement. Chapter V of the Indian Contract Act, 1872 covers these duties.
+
+### 3. Illustration
+
+A trader leaves rice at B’s house by mistake. B knows it was meant for sale and uses it. Compare this with a driver who carelessly destroys B’s rice.
+
+```text
+           Two different events
+             /             \
+       B uses rice      B loses rice
+             |                |
+       Account for       Claim for
+       benefit kept      harm caused
+```
+
+### 4. Section 70 and the distinction
+
+1. **Lawful act:** The trader delivered the rice lawfully.
+
+2. **Not a gift:** He did not intend to give it away free of charge. This is called a non-gratuitous act.
+
+3. **Benefit enjoyed:** B used the rice. Section 70 requires compensation or restoration of the benefit. Since B has used the rice, payment is appropriate.
+
+4. **Change one fact:** If B refuses the bag and keeps it ready for collection, delivery alone does not force B to buy it.
+
+| Basis | Tort | Quasi-contract under section 70 |
+|---|---|---|
+| Starting point | Infringement of a protected interest | Enjoyment of a lawful non-gratuitous benefit |
+| Must defendant gain? | No | Enjoyment of the benefit is essential |
+| Focus of relief | Redress the wrong | Compensate for or restore the benefit |
+| Example | Driver destroys rice | Recipient takes and uses delivered rice |
+
+### 5. Case law
+
+**State of West Bengal v B.K. Mondal & Sons, AIR 1962 SC 779**
+
+**Facts:** A contractor built structures for the Government. The Government accepted and used them. The agreement did not meet the legal requirements for a binding government contract.
+
+**Held:** The Supreme Court dismissed the State’s appeal. The contractor was entitled to compensation under Section 70.
+
+**Principle:** The Government had to pay because it accepted and used work that was not meant to be free. The court did not enforce the defective agreement.
+
+### 6. Conclusion
+
+Tort asks what wrong caused the harm. Section 70 asks what benefit was received and used.
+
+**Quick revision:** Tort repairs harm. Section 70 accounts for benefit.
+
+## Rapid revision · Chapter 1
+
+| Sony Notes | Recall cue | Authority |
+|---|---|---|
+| 1, 7 | Independent duty; assess harm and remedy | Limitation Act s. 2(m); Donoghue |
+| 2, 4 | Precedent develops; Indian conditions matter | Air Carrying; M.C. Mehta |
+| 8 | Lawful competition: loss alone | Mogul Steamship |
+| 9 | Wrongful refusal of vote: right infringed | Ashby |
+| 9 | Civil negligence does not automatically prove criminal negligence | Jacob Mathew |
+| 11 | Ask whether liability depends on the promise | Donoghue |
+| 12 | Lawful act + no gift intended + benefit enjoyed | Contract Act s. 70; B.K. Mondal |
+
+**Change one fact:** ₹400 lost to a fair competitor is not enough. If the competitor instead deliberately enters your private storeroom without authority, the entry can be actionable even if you lost ₹0. Start with the right, not the amount.
+
+**Exam cue:** For a 5-mark distinction use 1.6A. For the 10-mark statement use 1.6B: cover all three situations and both judgments. For the definition essay use 1.1B, not a bare list of differences.
+
+## Sources
+
+- [Limitation Act s. 2(m)](https://indiankanoon.org/doc/103447/)
+- [Indian Contract Act, Chapter V and ss. 73–74](https://indiankanoon.org/doc/171398/)
+- [Donoghue v Stevenson — case summary](https://www.lawteacher.net/cases/donoghue-v-stevenson.php)
+- [Air Carrying Corporation](https://indiankanoon.org/doc/1367379/)
+- [M.C. Mehta](https://indiankanoon.org/doc/1486949/)
+- [Ashby v White — case summary](https://lawstories.in/cases/ashby-v-white-1703)
+- [Mogul Steamship — case summary](https://www.lawteacher.net/cases/mogul-steamship-co-v-mcgregor.php)
+- [State of West Bengal v B.K. Mondal](https://indiankanoon.org/doc/197048/)
+- [Jacob Mathew](https://indiankanoon.org/doc/871062/)
