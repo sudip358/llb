@@ -39,23 +39,72 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### What does this question mean?
 
-**Discharge** means that liability or the right to pursue a claim comes to an end. Explain the different ways this can happen, especially what happens when either party dies.
+The examiner wants you to explain three things:
 
-### 1. Meaning
+1. **Meaning:** What is meant by discharge of liability in tort?
+2. **Grounds of discharge:** Under what circumstances does the legal liability of a wrongdoer come to an end?
+3. **Special reference to death:** What happens to a tort claim when either the injured person or the wrongdoer dies? Can their legal representatives continue the case?
 
-**Discharge of tortious liability** means that a tort claim ends. Sometimes the right itself ends. Sometimes only a fresh suit or the remedy is barred.
+---
 
-### 2. Modes of discharge
+### 1. Introduction
 
-1. **Waiver or election** (giving up a right or choosing between alternatives): A person may knowingly give up a right or finally choose between two remedies that cannot go together. If both fit, the person need not give up either.
-2. **Release:** A valid release frees the wrongdoer only within its terms. Check which people and injuries it covers.
-3. **Accord and satisfaction** (settlement agreement and its performance): Accord means agreeing on a settlement. Satisfaction means doing what the claimant agreed to accept, such as completing a repair in full settlement.
-4. **Final judgment:** Once the claimant wins, the claim becomes part of the decree. The claimant must enforce it, not sue again. If Section 11 CPC applies, the same parties cannot reopen a finally decided issue.
-5. **Limitation:** Under Section 3 of the Limitation Act, courts generally reject late suits unless a legal exception applies. Under Section 27, missing the deadline to sue for possession can also end the property right itself.
+Generally, when a person commits a tort, he becomes legally liable to compensate the injured person.
 
-### 3. Death and the common-law maxim
+However, under certain circumstances, this liability or the right to enforce it may come to an end. This is known as **Discharge or Extinguishment of Tortious Liability**.
 
-The old rule was *Actio personalis moritur cum persona* (a personal action dies with the person). India limits this rule.
+### 2. Meaning of Discharge of Liability
+
+Discharge of liability means the termination of the legal obligation arising from a tort.
+
+In certain cases, only the legal remedy is barred, while the right itself may continue to exist.
+
+### 3. Grounds of Discharge of Liability in Torts
+
+#### 1. Waiver (Voluntary Giving Up of a Right)
+
+When an injured person voluntarily gives up a known legal right, it is called waiver.
+
+Where two remedies are inconsistent, choosing one may prevent the person from exercising the other.
+
+#### 2. Release (Freeing the Wrongdoer from Liability)
+
+When the injured person expressly frees the wrongdoer from legal liability, it is known as release.
+
+**Example:** A damages B's bicycle. B voluntarily releases A from the obligation to pay compensation.
+
+#### 3. Accord and Satisfaction (Mutual Settlement)
+
+When both parties agree to settle their dispute and the agreement is fulfilled, the liability comes to an end.
+
+- **Accord:** Agreement between the parties to settle the dispute.
+- **Satisfaction:** Actual performance of that agreement.
+
+**Example:** A agrees to pay B ₹5,000 in full settlement of a claim. Once A pays the agreed amount, the claim is discharged.
+
+#### 4. Final Judgment (Decision of the Court)
+
+When a competent court finally decides a dispute, the same parties generally cannot file another suit on the same claim.
+
+This is based on the principle of **Res Judicata** (a matter already decided by a court).
+
+#### 5. Limitation (Expiry of the Prescribed Time)
+
+When the injured person fails to file a suit within the time prescribed under the **Limitation Act, 1963**, the legal remedy is generally barred, subject to statutory exceptions.
+
+#### 6. Death of Either Party
+
+In certain personal torts, the death of the plaintiff (injured person) or defendant (wrongdoer) brings the claim to an end.
+
+This is based on the following Latin maxim.
+
+---
+
+### 4. Actio Personalis Moritur Cum Persona
+
+#### Meaning
+
+The Latin maxim consists of five words:
 
 - **Actio:** Action.
 - **Personalis:** Personal.
@@ -63,48 +112,136 @@ The old rule was *Actio personalis moritur cum persona* (a personal action dies 
 - **Cum:** With.
 - **Persona:** The person.
 
-### 4. Indian law on survival of claims
+Thus, it means **“A personal action dies with the person.”**
 
-1. **General rule:** Under Section 306 of the Indian Succession Act, 1925, most existing claims continue after death. Executors or administrators can bring or face such claims. Property damage normally affects the estate.
-2. **Personal exceptions:** Claims for defamation, assault and other personal injuries not causing death are exceptions. A claim also ends if no one can enjoy the relief or it would be useless after death.
-3. **Stage of proceedings:** A pending personal claim differs from a money decree already won. The decree belongs to the estate. If the defendant appeals, the claimant’s representatives may defend it.
-4. **Procedure:** If the right continues, Order XXII CPC usually requires the necessary legal representatives to be added to the case within the time allowed.
-5. **Wrongful death:** The Fatal Accidents Act, 1855 allows a separate claim for relatives named by law who suffer loss because of the death.
+According to the traditional English common law principle, certain personal claims come to an end with the death of either the injured person or the wrongdoer.
 
-### 5. Illustration
+The legal representatives cannot ordinarily continue such personal claims.
 
-Dev breaks Tara’s shop window. Tara agrees to settle only when Dev fits a new pane. His promise alone is not enough. Tara dies before the repair.
+### 5. Application and Exceptions Under Indian Law
+
+In India, this maxim is not absolute. Its application is limited by **Section 306 of the Indian Succession Act, 1925**.
+
+#### 1. Personal Injuries
+
+Claims relating to the following personal wrongs generally come to an end upon death:
+
+- Defamation (injury to reputation).
+- Assault.
+- Other personal injuries not resulting in death.
+
+#### 2. Damage to Property
+
+The maxim generally does not apply to claims relating to damage to property. Such claims survive and may be continued by or against the legal representatives.
+
+#### 3. Death Caused by a Wrongful Act
+
+Under the **Fatal Accidents Act, 1855**, a separate claim for compensation may be brought for the benefit of specified family members who suffer loss due to the death.
+
+#### 4. Compensation Already Awarded
+
+If the injured person has already obtained a valid decree (formal decision of the court) awarding compensation, the benefit of that decree generally passes to his estate.
+
+### 6. Illustration
+
+A damages B's car and also makes defamatory statements against B.
+
+Before filing either case, B dies due to an unrelated illness.
+
+- **Defamation:** The personal claim generally comes to an end.
+- **Damage to car:** B's legal representatives may claim compensation.
 
 #### Visual Explanation
 
 ```text
-Tara dies before the window is repaired
-                  ↓
-Property claim generally survives
-                  ↓
-Has Dev completed the agreed repair?
-├─ Yes → Claim discharged by performance
-└─ No  → Estate may pursue the surviving claim
+                  Death of B
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+     Personal Injury        Property Damage
+          │                       │
+       Defamation            Damage to Car
+          │                       │
+     Maxim Applies         Maxim Generally
+                            Does Not Apply
+          │                       │
+       Claim Ends            Claim Survives
+          │                       │
+    Representatives        Representatives
+    Cannot Continue          Can Continue
 ```
 
-#### Memory Trick
+### 7. Landmark Case Law
 
-- **Maut hui toh pehle daave ka prakaar dekho.** (Check which claims survive death.)
-- **Vaada hua ya poora bhi hua?** (Agreement or performance?)
+#### Melepurath Sankunni Ezhuthassan v. Thekittil Gopalankutty Nair (1986)
 
-### 6. Leading case
+**Facts:** The plaintiff filed a suit claiming damages for defamation. The High Court dismissed his claim. He died while his appeal was pending before the Supreme Court.
 
-**Melepurath Sankunni Ezhuthassan v Thekittil Gopalankutty Nair (Supreme Court)**
+**Judgment:** The Supreme Court held that the appeal abated (came to an end) upon the death of the plaintiff.
 
-**Facts:** The High Court reversed a defamation award. The claimant died while appealing against that dismissal.
+**Principle:** A personal claim for defamation does not ordinarily survive the death of the plaintiff. However, an existing decree awarding damages forms part of his estate.
 
-**Judgment:** The appeal abated. His representatives could not continue it.
+### 8. Conclusion
 
-**Principle:** A personal claim fails here, but a subsisting money decree is an estate asset.
+Tortious liability may be discharged through waiver, release, settlement, final judgment, limitation or death.
 
-### 7. Conclusion
+However, the maxim *Actio Personalis Moritur Cum Persona* has limited application in India. Personal claims generally end with death, whereas claims relating to property ordinarily survive.
 
-Did the later event end liability, prevent another suit or only block the remedy?
+---
+
+### Memory Trick
+
+#### 1. Six Grounds of Discharge — **W R A J L D**
+
+| Letter | Ground | Hindi Memory Trick |
+|---|---|---|
+| **W** | Waiver | Khud apna adhikar chhod diya. |
+| **R** | Release | Galti karne wale ko zimmedari se mukt kar diya. |
+| **A** | Accord and Satisfaction | Samjhauta hua aur poora bhi hua. |
+| **J** | Judgment | Court ne faisla suna diya. |
+| **L** | Limitation | Case karne ka samay khatam ho gaya. |
+| **D** | Death | Kisi ek party ki mrityu ho gayi. |
+
+#### 2. Remember the Latin Maxim
+
+**Actio Personalis Moritur Cum Persona**
+
+| Latin word | English | Hindi |
+|---|---|---|
+| Actio | Action | Mukadma |
+| Personalis | Personal | Vyaktigat |
+| Moritur | Dies | Khatam ho jaata hai |
+| Cum | With | Ke saath |
+| Persona | Person | Vyakti |
+
+**Vyakti ke saath uska vyaktigat mukadma bhi khatam ho jaata hai.**
+
+#### 3. Which Claims Survive Death?
+
+| Nature of claim | General position |
+|---|---|
+| Defamation | ❌ Claim ends |
+| Assault | ❌ Claim ends |
+| Personal injury not causing death | ❌ Claim generally ends |
+| Damage to property | ✅ Claim survives |
+| Compensation already awarded by a subsisting decree | ✅ Survives |
+| Wrongful death | ✅ Separate statutory claim available |
+
+##### Important Difference: Waiver vs. Release vs. Accord and Satisfaction
+
+| Basis | Waiver | Release | Accord and Satisfaction |
+|---|---|---|---|
+| Meaning | Giving up one's right | Freeing another from liability | Settlement and its performance |
+| Focus | Injured person's right | Wrongdoer's liability | Agreement between parties |
+| Hindi | Apna haq chhodna | Doosre ko zimmedari se mukt karna | Samjhauta karke poora karna |
+
+##### Golden Line for Examination
+
+> **Death may extinguish a purely personal claim, but it does not necessarily extinguish a claim relating to property.**
+
+**Exam tip:** Since the question specifically mentions *“with special reference to the maxim”*, briefly explain all six grounds but give greater attention to the maxim, Section 306, its exceptions and the landmark judgment.
+
+This is a **high-priority examination topic**, appearing in four papers in your previous-year question collection.
 
 **Quick revision:** Election · release · settlement · judgment · time · death.
 
