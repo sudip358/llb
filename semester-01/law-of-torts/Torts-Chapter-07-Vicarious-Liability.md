@@ -57,13 +57,24 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 Mira forbids Dev to speed while delivering medicines. He speeds to finish her delivery and injures a cyclist. The ban concerns his method, not the delivery itself.
 
+#### Visual Explanation
+
 ```text
-Why was Dev driving?
-├─ Delivering medicines → Improper method
-│                         Mira may be liable
-└─ Unrelated holiday → Private trip
-                       Normally no liability for Mira
+      Dev disobeys a driving instruction
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+Wrong way to do the job      Outside the job
+           │                        │
+ Speeds on a delivery       Takes a personal
+                                 holiday
+           │                        │
+Employer may be liable   Generally no liability
 ```
+
+#### Memory Trick
+
+- **Kaam galat tareeke se kiya ya apna kaam kar raha tha?** (Improper method or personal venture?)
 
 ### 6. Leading cases
 
@@ -123,13 +134,26 @@ Dev remains personally liable. The cyclist may also recover from Mira, but canno
 
 Asha orders her clerk to remove Neha’s crate without permission. Asha may be liable even though she never touched it.
 
+#### Visual Explanation
+
 ```text
-Asha orders removal
-         ↓
-Clerk takes Neha’s crate
-         ↓
-Removal attributed to Asha
+      Asha orders removal of Neha’s crate
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+       Principal                  Agent
+           │                        │
+  Who authorised it?       Who carried it out?
+           │                        │
+  Asha gave the order     Clerk took the crate
+           │                        │
+May answer for the act   May answer for own tort
 ```
+
+#### Memory Trick
+
+- **Kisne kaha? Kisne kiya?** (Who authorised and who acted?)
+- **Adhikaar ke andar kaam hua?** (Check the scope of authority.)
 
 ### 4. Leading case
 
@@ -173,13 +197,25 @@ Liability depends on the scope of authority.
 
 Zoya reverses carelessly while delivering bread and breaks a shop window. The bakery may also answer for the damage.
 
+#### Visual Explanation
+
 ```text
-Bakery delivery → Reversing van
-                         ↓
-                 Negligent damage
-                         ↓
-             Zoya and bakery may answer
+     Zoya breaks a window delivering bread
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    Employee’s act         Employer’s business
+           │                        │
+  Careless reversing         Bakery delivery
+           │                        │
+  Personal liability       Vicarious liability
+                                possible
 ```
+
+#### Memory Trick
+
+- **Naukri ka rishta aur naukri ka kaam.** (Employment and course of employment.)
+- **Sirf naukar hona kaafi nahin.** (Employment alone is insufficient.)
 
 ### 4. Leading case
 

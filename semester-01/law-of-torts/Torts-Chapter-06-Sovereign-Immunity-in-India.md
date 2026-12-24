@@ -90,13 +90,25 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 A State hospital employee carelessly leaves a wet corridor unmarked. A visitor slips and fractures her arm. Keeping the floor safe requires no special governmental power.
 
+#### Visual Explanation
+
 ```text
-Hospital maintenance → Ordinary duty
-            ↓
-Negligence caused injury?
-├─ Yes → State may answer in damages
-└─ No  → Ownership alone is insufficient
+          State hospital: unmarked wet floor
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+ Nature of work     Breach of duty        Causation
+        │                  │                  │
+ Routine upkeep       No warning      Slip and fracture
+        │                  │                  │
+  Not uniquely     Check precautions    State may be
+    sovereign                              liable
 ```
+
+#### Memory Trick
+
+- **Sarkari kaam ya khaas sarkari shakti?** (Ordinary work or sovereign power?)
+- **Muawza kis aadhaar par maanga?** (Distinguish a tort claim from a constitutional remedy.)
 
 ### 5. Conclusion
 

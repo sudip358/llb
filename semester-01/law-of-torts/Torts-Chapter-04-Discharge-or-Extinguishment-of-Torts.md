@@ -71,13 +71,22 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 Dev damages Tara’s shop window. Tara accepts installation of a new pane in full settlement, not merely Dev’s promise. She dies before the repair.
 
+#### Visual Explanation
+
 ```text
-Window damage → Property claim survives
-              ↓
+Tara dies before the window is repaired
+                  ↓
+Property claim generally survives
+                  ↓
 Has Dev completed the agreed repair?
-├─ Yes → Settlement satisfied
-└─ No  → Estate may pursue outstanding relief
+├─ Yes → Claim discharged by performance
+└─ No  → Estate may pursue the surviving claim
 ```
+
+#### Memory Trick
+
+- **Maut hui toh pehle daave ka prakaar dekho.** (Check which claims survive death.)
+- **Vaada hua ya poora bhi hua?** (Agreement or performance?)
 
 ### 6. Leading case
 
@@ -134,11 +143,25 @@ Identify the later event. Decide whether it ends liability, prevents another sui
 
 A neighbour assaults Ravi and smashes his watch. Ravi later dies from an unrelated illness.
 
+#### Visual Explanation
+
 ```text
-Ravi dies before judgment
-├─ Personal assault claim → Normally ends
-└─ Watch damage           → Normally survives
+   Ravi dies of an unrelated illness before
+                   judgment
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+     Assault claim            Broken watch
+           │                        │
+    Personal injury           Property loss
+           │                        │
+  Generally ends here       Estate may pursue
 ```
+
+#### Memory Trick
+
+- **Chot alag, ghadi alag.** (Separate personal injury from property damage.)
+- **Maut se har daava khatam nahin hota.** (Some claims survive.)
 
 ### 4. Leading case
 
@@ -189,15 +212,27 @@ Death ends certain personal actions, not every claim.
 
 A courier damages Pia’s bicycle. Pia agrees to accept a new wheel in full settlement once fitted. A promise alone does not meet that condition.
 
+#### Visual Explanation
+
 ```text
-        Courier owes Pia a wheel
-                   |
-      New wheel fitted as agreed?
-               /        \
-            YES          NO
-             |            |
-  Claim discharged    Performance due
+Pia agrees to settle when a new wheel is fitted
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+        Accord                Satisfaction
+           │                        │
+   What was agreed?         Was it performed?
+           │                        │
+   Replace the wheel        New wheel fitted
+           │                        │
+   Promise alone not        Claim discharged
+        enough
 ```
+
+#### Memory Trick
+
+- **Accord = Kya tay hua?** (Agreed settlement.)
+- **Satisfaction = Jo tay hua, woh mila?** (Agreed performance.)
 
 ### 5. Leading case
 

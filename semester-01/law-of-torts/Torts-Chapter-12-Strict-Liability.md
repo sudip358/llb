@@ -45,15 +45,24 @@ Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
 Toxic fumes injure workers inside a chemical plant. Hiring a tank maintenance specialist does not discharge the enterprise’s duty.
 
+#### Visual Explanation
+
 ```text
-     Hazardous chemical operation
-                  ↓
-    Fumes cause injury to workers
-                  ↓
-No need to prove careless maintenance
-                  ↓
-      Enterprise must compensate
+              Toxic fumes injure workers
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+      Risk               Cause              Duty
+        │                  │                  │
+Hazardous process  Fumes caused harm   Cannot delegate
+        │                  │                  │
+  Special rule      Prove the link    Care is no excuse
 ```
+
+#### Memory Trick
+
+- **Khatarnak kaam, usse hua nuksan.** (Hazardous activity and resulting harm.)
+- **Kaam saunpa, zimmedari nahin.** (Work can be delegated, responsibility cannot.)
 
 ### 4. Case law
 
@@ -97,15 +106,24 @@ Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
 A factory stores a large quantity of corrosive liquid. It escapes into a neighbouring field and destroys crops.
 
+#### Visual Explanation
+
 ```text
-Exceptional accumulation of liquid
-                 ↓
-  Escape beyond factory boundary
-                 ↓
-     Foreseeable crop damage
-                 ↓
- Check for a recognised exception
+Factory stores corrosive liquid in bulk
+                   ↓
+        Exceptional use of land
+                   ↓
+      Liquid escapes into a field
+                   ↓
+      Foreseeable damage to crops
+                   ↓
+Check strict liability and any defences
 ```
+
+#### Memory Trick
+
+- **Jama kiya, bahar nikla, nuksan hua.** (Accumulation, escape, damage.)
+- **Istemaal aam tha ya asadharan?** (Check non-natural use of land.)
 
 ### 4. Case law
 
@@ -150,11 +168,22 @@ Strict liability under **Rylands v. Fletcher** does not require proof of neglige
 
 A stranger unexpectedly sabotages a properly secured tank. The defence depends on whether the interference could reasonably have been anticipated and prevented.
 
+#### Visual Explanation
+
 ```text
-Independent stranger causes escape
-├─ Reasonably preventable → Defence fails
-└─ Beyond reasonable control → Defence possible
+A stranger sabotages a storage tank
+                ↓
+Could the operator reasonably anticipate
+or prevent the interference?
+├─ Yes → Stranger defence unlikely
+└─ No  → Defence may apply if the outsider
+         independently caused the escape
 ```
+
+#### Memory Trick
+
+- **Apni galti, kudrat, baahari vyakti.** (Claimant’s fault, Act of God, stranger.)
+- **Razaamandi aur kanooni adhikaar.** (Consent and statutory authority.)
 
 ### 4. Case law – Nichols v. Marsland (1876)
 
@@ -238,13 +267,26 @@ Indian courts recognise strict liability. For hazardous enterprises, however, th
 
 A reservoir floods a neighbouring orchard. Compare this with workers injured by toxic gas inside a hazardous chemical plant. Only the first claim necessarily turns on escape under the traditional rule.
 
+#### Visual Explanation
+
 ```text
-Identify the source of harm
-├─ Reservoir → Did water escape?
-│  └─ Check strict liability and defences
-└─ Hazardous plant → Did the activity cause harm?
-   └─ Apply absolute liability if established
+          Which liability rule fits?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+ Industrial reservoir     Hazardous enterprise
+           │                        │
+  Rylands v. Fletcher          M.C. Mehta
+           │                        │
+    Escape required      No separate escape test
+           │                        │
+   Defences possible      No Rylands exceptions
 ```
+
+#### Memory Trick
+
+- **Rylands = Bahar nikla? Bachaav hai?** (Escape and possible defences.)
+- **Mehta = Khatarnak kaam se nuksan?** (Harm caused by a hazardous activity.)
 
 ### 8. Conclusion
 
@@ -287,15 +329,27 @@ For an accident arising out of the use of a motor vehicle, the owner or authoris
 
 A passenger suffers grievous hurt in a bus collision. The passenger need not establish which driver was negligent.
 
+#### Visual Explanation
+
 ```text
-          Motor vehicle accident
-                    ↓
-    Death or grievous hurt established
-                    ↓
-        Apply the statutory amount
-                    ↓
-Deduct overlapping statutory compensation
+        Passenger suffers grievous hurt
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   Negligence claim         Section 164 claim
+           │                        │
+ Prove driver’s breach    No fault proof needed
+           │                        │
+  Link breach to harm     Link harm to vehicle
+                                   use
+           │                        │
+      Proved loss           Statutory amount
 ```
+
+#### Memory Trick
+
+- **Galti ka saboot nahin, sambandh ka saboot chahiye.** (No proof of fault, but prove the causal link.)
+- **Dhara 164 = Maut ya gambhir chot.** (Death or grievous hurt.)
 
 ### 5. Another application – absolute liability
 

@@ -72,12 +72,25 @@ A remedy is the means by which the law protects a right or redresses its violati
 
 Water from a neighbour’s pipe repeatedly floods a shop. The shopkeeper may seek compensation for damaged stock and an injunction against further flooding.
 
+#### Visual Explanation
+
 ```text
-Repeated flooding of a shop
-├─ Stock already spoiled → Damages
-├─ Flooding continues → Seek injunction
-└─ Self-help → Check lawful authority first
+            Neighbour’s pipe floods a shop
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+    Past harm         Future harm         Self-help
+        │                  │                  │
+  Stock spoiled     Recurring leak    May I intervene?
+        │                  │                  │
+     Damages          Injunction       Only if lawful
+                                        and necessary
 ```
+
+#### Memory Trick
+
+- **Paisa, rok, vaapsi.** (Damages, injunction, restitution.)
+- **Khud kadam uthao toh kanooni seema mein.** (Self-help must stay within legal limits.)
 
 ### 6. Leading cases
 
@@ -146,12 +159,27 @@ A negligent driver injures a tailor’s wrist. The tailor incurs treatment expen
 
 Both compensate the tailor. The court must avoid counting the same loss twice.
 
+#### Visual Explanation
+
 ```text
-Fractured wrist → Damage
-├─ Medical bills → Special damages
-└─ Pain and suffering → General damages
-   Both form part of compensation
+               Tailor fractures a wrist
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+     Damage         Special damages    General damages
+        │                  │                  │
+ What happened?     What can bills       What needs
+                         show?           assessment?
+        │                  │                  │
+ Injury and pain     Expenses and         Pain and
+                      wages lost          suffering
 ```
+
+#### Memory Trick
+
+- **Damage = Kya nuksan hua?** (Harm suffered.)
+- **Damages = Adalat ne kitni rakam di?** (Money awarded.)
+- **Aggravated = Zyada chot ki bharpai. Exemplary = Saza.** (Compensation versus punishment.)
 
 ### 5. Leading cases
 

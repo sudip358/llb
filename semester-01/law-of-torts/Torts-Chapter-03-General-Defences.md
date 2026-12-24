@@ -66,13 +66,27 @@ A **general defence** is a ground on which a defendant may resist a tort claim. 
 
 A breaks a locked window to reach a child trapped in a burning house. The danger comes from the fire, not an attack by the owner. The issue is necessity, not private defence.
 
+#### Visual Explanation
+
 ```text
-Child trapped in fire
-        ↓
-Equally safe route available in time?
-├─ Yes → Use it; breaking glass unnecessary
-└─ No  → Limited damage may be justified
+      A breaks a window to rescue a child
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+       Necessity             Private defence
+           │                        │
+   Danger from fire         Unlawful attack?
+           │                        │
+ Was damage needed to     No attacker in these
+    save the child?               facts
+           │                        │
+   Possible defence       Not the right defence
 ```
+
+#### Memory Trick
+
+- **Hamla roka? Private defence.** (Protection against an unlawful attack.)
+- **Bada khatra taala? Necessity.** (A proportionate response to danger.)
 
 ### 5. Leading cases
 
@@ -129,11 +143,24 @@ A defence succeeds only when the facts meet its conditions and the defendant sta
 
 A boxer accepts an ordinary blow during a round. The opponent deliberately strikes again after the match.
 
+#### Visual Explanation
+
 ```text
-Which blow caused the injury?
-├─ Permitted punch → Consent may apply
-└─ Later attack    → Outside consent
+           A boxer agrees to a match
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    Permitted blow       Attack after the match
+           │                        │
+  Within agreed rules     Outside agreed rules
+           │                        │
+  Consent may protect    Consent does not cover
 ```
+
+#### Memory Trick
+
+- **Ring mein haan, match ke baad nahin.** (Consent has limits.)
+- **Kis baat ki razaamandi thi?** (Identify the agreed risk.)
 
 ### 4. Leading case
 
@@ -190,11 +217,26 @@ The defence depends on free agreement to the risk, not knowledge alone.
 
 A climber agrees to practise controlled falls on a safety rope. The instructor secretly removes the rope to test her confidence.
 
+#### Visual Explanation
+
 ```text
-What did the climber accept?
-├─ Secured fall   → Ordinary risk accepted
-└─ Unsecured fall → Outside consent
+       What risk did the climber accept?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Controlled practice     Rope secretly removed
+         fall
+           │                        │
+ Known and agreed risk     New and undisclosed
+                                  risk
+           │                        │
+   Consent may apply     No consent to that risk
 ```
+
+#### Memory Trick
+
+- **Rassi ke saath haan, bina rassi nahin.** (Only the agreed risk is covered.)
+- **Khatra samjha aur marzi se maana?** (Knowledge plus free acceptance.)
 
 ### 5. Leading cases
 
@@ -263,13 +305,27 @@ The law distinguishes awareness of danger from agreement to bear it. The defence
 
 A tenant reports a broken stair rail. The landlord delays repairs. The tenant uses the only staircase to leave for work and falls when the rail gives way.
 
+#### Visual Explanation
+
 ```text
-Report of broken rail → Knowledge
-          ↓
-Only exit; repeated requests for repair
-          ↓
-No clear agreement to bear the risk
+        Tenant uses the only staircase
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+        Scienti                  Volenti
+           │                        │
+   Knew the danger?         Accepted the risk
+                                 freely?
+           │                        │
+ Reported broken rail      No alternative exit
+           │                        │
+    Knowledge shown      Consent not established
 ```
+
+#### Memory Trick
+
+- **Scienti = Mujhe pata tha.** (I knew.)
+- **Volenti = Maine apni marzi se maana.** (I freely accepted.)
 
 ### 5. Leading cases
 
@@ -336,12 +392,26 @@ The statement is correct. Knowledge is necessary for informed acceptance, but it
 
 A carefully serviced bicycle suffers a sudden internal fork fracture. No reasonable inspection could have revealed the defect. The rider falls against a parked car.
 
+#### Visual Explanation
+
 ```text
-Could reasonable inspection reveal the defect?
-├─ Yes → Check failure to inspect
-└─ No  → Inevitable accident possible
-         Not an extraordinary natural event
+    A hidden bicycle defect causes a crash
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Inevitable accident          Act of God
+           │                        │
+Could care prevent it?    Natural forces alone?
+           │                        │
+ No detectable defect      Mechanical failure
+           │                        │
+   Defence possible         Not an Act of God
 ```
+
+#### Memory Trick
+
+- **Saavdhani ke baad bhi na tale = Inevitable accident.** (Unavoidable despite reasonable care.)
+- **Sirf kudrat ka asadharan zor?** (Check for extraordinary natural forces alone.)
 
 ### 6. Leading cases
 
@@ -394,11 +464,21 @@ Both require more than the absence of intention. For Act of God, also show that 
 
 A cyclist swerves onto a private lawn to avoid a toddler who suddenly runs into the road. The cyclist leaves as soon as it is safe.
 
+#### Visual Explanation
+
 ```text
-Could the cyclist brake safely in time?
-├─ Yes → Entry difficult to justify
-└─ No  → Brief entry may be necessary
+Toddler runs into the cyclist’s path
+                ↓
+Can the cyclist stop safely?
+├─ Yes → Avoid entering the lawn
+└─ No  → Is a brief detour proportionate?
+         ├─ Yes → Necessity may justify it
+         └─ No  → Defence may fail
 ```
+
+#### Memory Trick
+
+- **Bada khatra, chhota nuksan, aur koi raasta nahin?** (Urgent danger, proportionate harm, no reasonable alternative.)
 
 ### 4. Leading case
 

@@ -61,20 +61,31 @@ The word **malice** has two distinct meanings:
 
 Rani enters Dev’s private garden without permission or lawful authority to photograph flowers for a surprise gift.
 
-```text
-Deliberate entry into Dev’s garden
-              ↓
-Permission or other lawful justification?
-├─ Yes → Entry lawful within its scope
-└─ No  → Friendly motive is no defence
-         └─ Trespass despite no spite
-```
-
 | Question | Answer |
 |---|---|
 | What did Rani intend? | To enter the garden. |
 | What was her motive? | To make a gift. |
 | Was there malice in fact? | Nothing suggests an improper purpose. |
+
+#### Visual Explanation
+
+```text
+        Another example: A pushes B for revenge
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+    Intention           Motive         Malice in fact
+        │                  │                  │
+      What?              Why?         Improper purpose?
+        │                  │                  │
+    To push B       To take revenge   Desire to hurt B
+```
+
+#### Memory Trick
+
+- **Intention = Kya karna hai?** (What?)
+- **Motive = Kyun karna hai?** (Why?)
+- **Malice in fact = Galat niyat se karna.** (Improper purpose.)
 
 ### 6. Leading cases
 
@@ -132,12 +143,26 @@ Motive is generally immaterial in tort.
 
 Asha lowers her prices because she dislikes Bala. Bala loses customers. Asha’s dislike alone does not make fair competition unlawful.
 
+#### Visual Explanation
+
 ```text
-Asha wants to hurt Bala’s business
-├─ Lawful price cut → No tort from spite alone
-└─ False attack on Bala’s reputation
-   └─ Examine defamation and any defence
+       Asha dislikes her competitor Bala
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    Cuts her prices          Spreads a false
+                               accusation
+           │                        │
+  Lawful competition       Possible defamation
+           │                        │
+ Spite alone is not a    Check publication, harm
+         tort                 and defences
 ```
+
+#### Memory Trick
+
+- **Buri niyat se sahi kaam apne aap galat nahin hota.** (Spite alone does not make a lawful act unlawful.)
+- **Achchi niyat se galat kaam sahi nahin ho jaata.** (Good motive alone is no excuse.)
 
 ### 5. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
 
@@ -186,11 +211,28 @@ In tort law, **malice** does not always mean personal hatred. It may refer to a 
 
 Uma deliberately blocks Raj’s lawful right of way without justification. A message threatening revenge would provide additional evidence of her purpose.
 
+#### Visual Explanation
+
 ```text
-Uma deliberately blocks the path
-├─ No lawful excuse → Malice in law
-└─ Threat of revenge → Evidence of malice in fact
+         Uma blocks Raj’s right of way
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+     Malice in law           Malice in fact
+           │                        │
+Was the act justified?    What was her purpose?
+           │                        │
+Deliberate obstruction     A threat points to
+    without excuse               revenge
+           │                        │
+  No hatred required      Evidence of improper
+                                 purpose
 ```
+
+#### Memory Trick
+
+- **Malice in law = Bina kanooni wajah ke galat kaam.** (Unjustified deliberate wrong.)
+- **Malice in fact = Galat maksad.** (Actual improper purpose.)
 
 ### 5. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
 
@@ -245,15 +287,26 @@ Mental elements concern what the defendant intended, knew or believed when actin
 
 Neha reads a message while driving and injures a cyclist. Her lack of intention to cause injury does not excuse a failure to take reasonable care.
 
+#### Visual Explanation
+
 ```text
-Driver injures a cyclist
-├─ Deliberately drives into the cyclist
-│  └─ Consider battery
-└─ Looks at a phone instead of the road
-   └─ Did that breach cause the injury?
-      ├─ Yes → Negligence may be proved
-      └─ No  → Causation not established
+           Neha’s car hits a cyclist
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Deliberate contact       Distracted driving
+           │                        │
+  Did she aim at him?     Did she fail to take
+                                  care?
+           │                        │
+   Consider battery      Prove breach, cause and
+                                 damage
 ```
+
+#### Memory Trick
+
+- **Jaan-boojhkar kiya ya dhyaan nahin diya?** (Intention or negligence?)
+- **Kuch daavon mein galti saabit karna zaroori nahin.** (Some claims do not require proof of fault.)
 
 ### 6. Leading cases
 
@@ -313,13 +366,26 @@ A contractor digs a trench near a footpath.
 | Misfeasance | Installs a required barrier carelessly | Defective performance |
 | Nonfeasance | Omits the required barrier entirely | Failure to act |
 
+#### Visual Explanation
+
 ```text
-Was the digging authorised?
-├─ No → Malfeasance
-└─ Yes → A safety barrier is required
-         ├─ Fitted badly → Misfeasance
-         └─ Not fitted   → Nonfeasance
+              A contractor digs a trench
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+   Malfeasance        Misfeasance        Nonfeasance
+        │                  │                  │
+  Forbidden act     Bad performance     Duty omitted
+        │                  │                  │
+  Digs without       Fits a loose     Omits a required
+    authority           barrier            barrier
 ```
+
+#### Memory Trick
+
+- **Malfeasance = Galat kaam kiya.** (Wrongful act.)
+- **Misfeasance = Sahi kaam galat tareeke se kiya.** (Improper performance.)
+- **Nonfeasance = Zaroori kaam nahin kiya.** (Omission of a legal duty.)
 
 ### 4. Importance of legal duty
 

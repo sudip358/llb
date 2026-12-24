@@ -47,13 +47,24 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 Ajay knowingly takes a shortcut across Rita’s rented garden without permission or a right of way. He damages no plants.
 
+#### Visual Explanation
+
 ```text
-Voluntary crossing → No right of way
-                           ↓
-                     No permission
-                           ↓
-               Trespass despite no loss
+           Ajay crosses Rita’s rented garden
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+   Possession            Entry              Loss
+        │                  │                  │
+Rita occupies it    No right of way   Plants undamaged
+        │                  │                  │
+   She may sue       Unauthorised     No loss required
 ```
+
+#### Memory Trick
+
+- **Kabza kiska? Ijazat thi?** (Who had possession? Was entry authorised?)
+- **Paudhe bache, phir bhi trespass ho sakta hai.** (Physical damage is unnecessary.)
 
 ### 4. Leading case
 
@@ -116,12 +127,27 @@ The law protects possession itself, even where the land remains unharmed.
 
 Kiran enters Leela’s rented yard without permission, takes her bicycle and pushes her when she objects. Leela retains the yard.
 
+#### Visual Explanation
+
 ```text
-Kiran’s acts       Possible relief
-├─ Entry → Land   → Restrain repetition
-├─ Taking → Goods → Return bicycle
-└─ Push → Battery → Damages
+         Kiran interferes with Leela’s rights
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+   Enters yard       Takes bicycle      Pushes Leela
+        │                  │                  │
+      Land               Goods             Person
+        │                  │                  │
+Trespass to land   Interference with       Battery
+                         goods
+        │                  │                  │
+ Seek injunction      Seek return       Claim damages
 ```
+
+#### Memory Trick
+
+- **Zameen, samaan, insaan.** (Land, goods, person.)
+- **Ghusna, le jaana, dhakka dena.** (Entry, taking goods, physical contact.)
 
 ### 5. Leading case
 
@@ -163,13 +189,22 @@ Leela can seek damages and return of the bicycle. She need not sue to recover la
 
 Nina hears a child crying inside a burning house. She crosses the fenced yard through an open gate to rescue him.
 
+#### Visual Explanation
+
 ```text
-Immediate danger → Rescue requires entry
-                           ↓
-                   Open gate available
-                           ↓
-             Enter, avoid breaking the wall
+Child in danger inside a burning house
+                 ↓
+Is entry reasonably necessary?
+├─ No  → No necessity defence
+└─ Yes → Use the open gate
+         ↓
+         Avoid needless damage to the fence
 ```
+
+#### Memory Trick
+
+- **Bachana zaroori tha, todna bhi zaroori tha kya?** (Were both entry and damage necessary?)
+- **Khula gate ho toh fence mat todo.** (Use the less harmful route.)
 
 ### 4. Leading case
 
@@ -216,13 +251,27 @@ A lawful purpose does not justify excessive interference.
 
 An officer lawfully enters a warehouse to inspect stock but deliberately smashes it to punish the trader.
 
+#### Visual Explanation
+
 ```text
-Statutory inspection
-        ↓
-Deliberate destruction of stock
-        ↓
-Positive abuse → Entry may be wrongful from start
+   Officer enters under statutory authority
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    Positive abuse            Mere omission
+           │                        │
+     Smashes stock         Fails to do a duty
+           │                        │
+      Misfeasance              Nonfeasance
+           │                        │
+  May taint original      Not enough by itself
+         entry
 ```
+
+#### Memory Trick
+
+- **Ab initio = Shuru se.** (From the beginning.)
+- **Kanooni adhikaar ka durupyog ya sirf chook?** (Positive abuse of legal authority or mere omission?)
 
 ### 4. Leading case
 

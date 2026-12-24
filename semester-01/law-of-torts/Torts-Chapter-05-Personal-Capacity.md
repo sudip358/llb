@@ -49,15 +49,24 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 A delivery van hits twelve-year-old Manu. His mother has no conflicting interest and brings his claim as next friend. If Manu were the defendant, the court would appoint a guardian for the suit.
 
+#### Visual Explanation
+
 ```text
-            Manu is a party
-                   |
-      Is Manu bringing the claim?
-               /        \
-            YES          NO
-             |            |
-    Next friend     Court names guardian
+      Manu is twelve: who represents him?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Manu brings a claim      Manu faces a claim
+           │                        │
+      Next friend         Guardian for the suit
+           │                        │
+  Acts in Manu’s name      Appointed by court
 ```
+
+#### Memory Trick
+
+- **Bachcha daava kare = Next friend.** (Representative for a minor claimant.)
+- **Bachche par daava ho = Guardian for the suit.** (Representative for a minor defendant.)
 
 ### 5. Leading cases
 
@@ -109,11 +118,24 @@ Manu needs representation, not special permission to own a claim. For a protecte
 
 A judge negligently damages a parked scooter on a private trip. Judicial protection does not cover the collision.
 
+#### Visual Explanation
+
 ```text
-Conduct of judge
-├─ Judicial ruling → Protected act
-└─ Private driving → Ordinary liability rules
+    A judge causes harm: in what capacity?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   Judicial decision         Private driving
+           │                        │
+Check judicial immunity   Ordinary duty of care
+           │                        │
+ Protection may apply    Office gives no shield
 ```
+
+#### Memory Trick
+
+- **Kursi nahin, kaam dekho.** (Check the function, not just the office.)
+- **Faisla dena aur gaadi chalana alag hain.** (Judicial and private acts differ.)
 
 ### 4. Leading case
 
@@ -167,15 +189,24 @@ Check the particular act and exception before treating a defendant as immune.
 
 A truck damages the delivery van of Mira Foods Ltd. Mira is its largest shareholder. The company owns the van, so the company claims repair costs. Mira may separately claim for her broken wrist.
 
+#### Visual Explanation
+
 ```text
-       Truck hits Mira Foods’ van
-                   |
-     Is the claim for van repairs?
-               /        \
-            YES          NO
-             |            |
-    Company sues      Wrist: Mira sues
+         A truck hits the company van
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+     Damage to van           Injury to Mira
+           │                        │
+   Who owns the van?      Who suffered injury?
+           │                        │
+Company claims repairs   Mira claims personally
 ```
+
+#### Memory Trick
+
+- **Gaadi company ki, chot Mira ki.** (The company owns the van; Mira suffered the injury.)
+- **Jiska haq, uska daava.** (Identify the correct claimant.)
 
 ### 5. Leading cases
 
@@ -242,15 +273,25 @@ Identify whose right was harmed and who may act for that person. Mira cannot rec
 
 A neighbour carelessly damages Meera’s sewing machine. Meera sues and later marries Ravi. Her suit continues. If Meera deliberately damages the neighbour’s machine, the neighbour may sue her.
 
+#### Visual Explanation
+
 ```text
-        Meera damages a machine
-                   |
-      Did Ravi join in the wrong?
-               /        \
-            YES          NO
-             |            |
-  Both may answer   Marriage not enough
+              Meera marries Ravi
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   Her pending claim      Her own wrongful act
+           │                        │
+ She remains claimant        She can be sued
+           │                        │
+  Marriage is no bar       Ravi not liable by
+                             marriage alone
 ```
+
+#### Memory Trick
+
+- **Shaadi se apna haq nahin jaata.** (Marriage does not remove separate legal rights.)
+- **Sirf shaadi se doosre ki galti apni nahin hoti.** (Marriage alone does not transfer liability.)
 
 ### 6. Leading case
 
@@ -311,15 +352,26 @@ A **minor** is a person below legal majority, ordinarily eighteen in India. Unde
 
 Fourteen-year-old Tara deliberately smashes a shop window. The owner may sue Tara through a guardian for the suit. If falling glass instead injured her because the owner carelessly fitted it, she could claim through a next friend.
 
+#### Visual Explanation
+
 ```text
-        Tara and the shop window
-                   |
-      Is Tara claiming for injury?
-               /        \
-            YES          NO
-             |            |
-    Next friend      Defence: guardian
+           Tara and the shop window
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+ Tara injured by loose   Tara smashes the window
+         glass
+           │                        │
+       Plaintiff                Defendant
+           │                        │
+  Sue by next friend         Defend by court
+                                guardian
 ```
+
+#### Memory Trick
+
+- **Tara ko chot = Tara ka daava.** (A next friend brings her claim.)
+- **Tara ne sheesha toda = Tara ka bachaav.** (A guardian represents her in the suit.)
 
 ### 6. Leading case
 

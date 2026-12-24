@@ -68,17 +68,26 @@ Negligence is a breach of a legal duty to take reasonable care which causes lega
 
 A heavy sign falls from a shopfront in calm weather and injures a pedestrian. The pedestrian cannot examine the concealed fittings. The shopkeeper can produce maintenance records to explain the accident.
 
+#### Visual Explanation
+
 ```text
-    Sign falls in ordinary weather
-                  ↓
-     Shop controlled the fittings
-                  ↓
-     No obvious independent cause
-                  ↓
-      Court may infer negligence
-                  ↓
-Consider the shopkeeper’s explanation
+           Shop sign falls onto a pedestrian
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+      Event             Control           Inference
+        │                  │                  │
+  Calm weather       Shop fittings    No obvious other
+                                            cause
+        │                  │                  │
+  Unusual fall     Shop can explain   Negligence may be
+                                          inferred
 ```
+
+#### Memory Trick
+
+- **Farz, chook, kaaran, nuksan.** (Duty, breach, causation, damage.)
+- **Ghatna kya kehti hai?** (Does the event support an inference of negligence?)
 
 ### 6. Leading cases
 
@@ -128,15 +137,24 @@ A negligence claim may fail because the claimant cannot prove an essential eleme
 
 A patient misses an appointment because a taxi arrives late. The clinic had already cancelled it. The delay did not cause the missed consultation.
 
+#### Visual Explanation
+
 ```text
-Assume the taxi arrived on time
-               ↓
-  Clinic had already cancelled
-               ↓
-    Same outcome either way
-               ↓
-        Causation fails
+         Taxi arrives late
+                  ↓
+  Imagine the taxi arrived on time
+                  ↓
+    Clinic had already cancelled
+                  ↓
+      Same outcome either way
+                  ↓
+Delay did not cause the missed visit
 ```
+
+#### Memory Trick
+
+- **Galti hatao, nateeja badla?** (Would the result change without the breach?)
+- **Wahi nateeja toh kaaran par sawaal.** (Same outcome casts doubt on causation.)
 
 ### 4. Case law – Latimer v. AEC Ltd. (1953)
 
@@ -178,15 +196,27 @@ Summer 2024 CBCS NEP · Q1(d) · 5 marks inferred
 
 A speeding driver hits a pedestrian who stepped into traffic without looking. The court considers whether each could reasonably have avoided the collision.
 
+#### Visual Explanation
+
 ```text
-       Assess the full loss
-                 ↓
-Identify each party’s contribution
-                 ↓
-   Deduct the claimant’s share
-                 ↓
-        Award the balance
+           Driver hits a pedestrian
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    Driver’s fault         Pedestrian’s fault
+           │                        │
+       Speeding          Crossed without looking
+           │                        │
+ Did speed contribute?        Did crossing
+                               contribute?
+           │                        │
+   Assess full loss      Deduct claimant’s share
 ```
+
+#### Memory Trick
+
+- **Apni galti ka kitna hissa?** (What share of fault belongs to the claimant?)
+- **Utna hissa muawze se ghatao.** (Reduce the award proportionately.)
 
 ### 4. Case law – T.O. Anthony v. Karvarnan (2008)
 
@@ -233,13 +263,24 @@ No standalone PYQ found · 5 marks suggested for revision
 
 Two careless drivers collide. An innocent passenger and one driver suffer injuries. The same collision raises different questions for their claims.
 
+#### Visual Explanation
+
 ```text
-Two negligent drivers collide
-├─ Innocent passenger → Composite negligence
-│  └─ Full recovery, once only
-└─ Injured negligent driver → Contributory fault
-   └─ Deduct that driver’s share
+         Two careless drivers collide
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Innocent passenger     Injured careless driver
+           │                        │
+ Composite negligence    Contributory negligence
+           │                        │
+  Full recovery once        Deduct own share
 ```
+
+#### Memory Trick
+
+- **Contributory = Peedit ki bhi galti.** (Claimant shares fault.)
+- **Composite = Kai logon ki galti, peedit nirdosh.** (Multiple wrongdoers, innocent claimant.)
 
 ### 5. Case law – Khenyei v. New India Assurance Co. Ltd. (2015)
 
@@ -290,13 +331,22 @@ The defendant may explain the accident by producing inspection records or eviden
 
 A sealed crate falls from a warehouse hoist onto a pedestrian. Only warehouse staff operated the hoist. The precise fastening that failed remains unknown.
 
+#### Visual Explanation
+
 ```text
-Unusual fall + defendant’s control
+Crate falls from a warehouse hoist
                 ↓
-       Negligence inferred?
-       ├─ Credible explanation → Reassess
-       └─ None → Inference may stand
+Unusual event + control by staff
+                ↓
+Is there a credible alternative cause?
+├─ Yes → Weigh that explanation
+└─ No  → Negligence may be inferred
 ```
+
+#### Memory Trick
+
+- **Ghatna khud bolti hai.** (The thing speaks for itself.)
+- **Andaaza hai, aakhri faisla nahin.** (An inference, not automatic liability.)
 
 ### 5. Case law
 
@@ -355,17 +405,26 @@ An old, dilapidated clock tower maintained by the Municipal Corporation collapse
 2. **Control and evidence:** The Corporation maintained the tower and had access to inspection reports, repair records and expert advice. Passers-by had no comparable access.
 3. **Possible rebuttal:** The Corporation could show that competent inspections revealed no discoverable danger or that an exceptional event caused the collapse despite reasonable precautions. The question supplies no such explanation. Showing that staff occasionally looked at the outside would not necessarily establish that they checked the weakened supports.
 
+#### Visual Explanation
+
 ```text
-   Old tower under municipal control
-                   ↓
- Unexplained collapse in a busy market
-                   ↓
-   Inference of negligent maintenance
-                   ↓
-Consider inspection and repair evidence
-                   ↓
-      Assess each claim separately
+            Municipal clock tower collapses
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+      Duty             Evidence            Remedy
+        │                  │                  │
+   Inspect and     Unexplained fall      Who claims?
+     repair
+        │                  │                  │
+  Public safety    Negligence may be    Survivors or
+                       inferred        representatives
 ```
+
+#### Memory Trick
+
+- **Tower kisne sambhala? Jaanch kab hui?** (Control and inspection.)
+- **Kaun ghayal hua? Kis parivaar ka sahaara gaya?** (Identify injuries and loss of support.)
 
 ### 5. Leading case – Municipal Corporation of Delhi v. Subhagwanti (1966)
 

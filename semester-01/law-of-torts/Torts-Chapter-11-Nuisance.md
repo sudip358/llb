@@ -49,11 +49,24 @@ Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred; Nov 2022 (scheme unconfirmed)
 
 A bakery runs a noisy generator beneath bedroom windows every night. Ordinary residents repeatedly lose sleep.
 
+#### Visual Explanation
+
 ```text
-Generator noise
-├─ Brief daytime test → Usually tolerable
-└─ Nightly loss of sleep → Possible nuisance
+        Bakery tests a noisy generator
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Brief daytime test        Noise every night
+           │                        │
+  Limited disturbance    Repeated loss of sleep
+           │                        │
+Less likely a nuisance    Nuisance more likely
 ```
+
+#### Memory Trick
+
+- **Awaaz kitni, kab aur kitni der?** (Intensity, timing and duration.)
+- **Ek baar aur har raat mein farq hai.** (Frequency affects reasonableness.)
 
 ### 4. Leading case
 
@@ -101,11 +114,27 @@ Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred
 
 A builder blocks a public road with bricks. Travellers face delays, but Meera loses the only entrance to her shop. Loss of access differs in kind from delay and may support her individual claim.
 
+#### Visual Explanation
+
 ```text
-Road obstruction
-├─ General delay → Public nuisance
-└─ Shop inaccessible → Possible special damage
+         Bricks block the public road
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+      Travellers              Meera’s shop
+           │                        │
+     General delay        Only entrance blocked
+           │                        │
+ Public inconvenience    Distinct personal loss
+           │                        │
+ Public nuisance issue       Individual suit
+                                possible
 ```
+
+#### Memory Trick
+
+- **Sabko deri, Meera ka raasta band.** (Public delay versus loss of access.)
+- **Sirf zyada nahin, alag tarah ka nuksan.** (Different in kind, not merely degree.)
 
 ### 4. Leading case
 
@@ -147,11 +176,24 @@ No standalone PYQ found · 5 marks suggested for revision
 
 Water from a defective factory drain repeatedly floods Tara’s kitchen. She needs repairs and protection against further flooding.
 
+#### Visual Explanation
+
 ```text
-Repeated flooding
-├─ Damaged floor → Claim repair costs
-└─ Continuing leak → Seek order to fix drain
+Factory drain repeatedly floods Tara’s kitchen
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+      Past damage             Ongoing risk
+           │                        │
+     Floor repairs        Prevent another flood
+           │                        │
+     Claim damages           Seek injunction
 ```
+
+#### Memory Trick
+
+- **Jo toot gaya, uski bharpai.** (Damages for past loss.)
+- **Jo baar-baar ho raha hai, use roko.** (Injunction against continuing harm.)
 
 ### 4. Leading case
 

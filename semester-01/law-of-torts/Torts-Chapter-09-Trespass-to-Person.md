@@ -43,13 +43,25 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 Ravi swings a stick at Ali during an argument. Ali ducks in time.
 
+#### Visual Explanation
+
 ```text
-Ali sees the swing
-        ↓
-Reasonably expects a blow now
-        ↓
-Stick misses → Assault without battery
+          Ravi swings a stick at Ali
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   What did Ali see?     Did the stick hit him?
+           │                        │
+   Immediate threat           No, he ducked
+           │                        │
+   Assault possible        No battery from the
+                                  swing
 ```
+
+#### Memory Trick
+
+- **Abhi vaar hone ka andaaza = Assault ka sawaal.** (Reasonable anticipation of immediate unlawful force.)
+- **Chhoona zaroori nahin.** (Contact is unnecessary.)
 
 ### 4. Case on the distinction from battery
 
@@ -113,12 +125,26 @@ Battery is **actionable per se** (without proof of actual damage), meaning that 
 
 During an argument, Dev deliberately throws a wet towel at Mira. The result depends on what she notices and whether it hits her.
 
+#### Visual Explanation
+
 ```text
-Towel thrown without justification
-├─ Blow expected, towel misses → Assault
-├─ Surprise hit from behind    → Battery
-└─ Blow expected, towel hits   → Both
+          Dev deliberately throws a wet towel
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+  Seen, misses       Unseen, hits        Seen, hits
+        │                  │                  │
+  Blow expected      Contact only        Threat and
+                                           contact
+        │                  │                  │
+     Assault            Battery         Both possible
 ```
+
+#### Memory Trick
+
+- **Vaar ka andaaza = Assault.** (Apprehension of immediate unlawful force.)
+- **Gair-kanooni tareeke se chhua = Battery.** (Unlawful physical contact.)
+- **Dono hue toh dono ho sakte hain.** (Both torts can arise together.)
 
 ### 6. Leading case
 
@@ -161,11 +187,22 @@ All three acts are batteries on the stated assumptions. Compensation depends on 
 
 A shopkeeper locks Neha inside until she buys something. The only window overlooks a steep drop.
 
+#### Visual Explanation
+
 ```text
-Door locked → Safe way out?
-├─ Yes → Restraint incomplete
-└─ No  → No authority → False imprisonment
+Neha is locked inside a shop
+             ↓
+Is there a safe, reasonable exit?
+├─ Yes → Restraint may be incomplete
+└─ No  → A dangerous drop is not a safe exit
+         ↓
+         No lawful authority? → False imprisonment
 ```
+
+#### Memory Trick
+
+- **Darwaaza band, par surakshit raasta hai?** (Is there a reasonable way out?)
+- **Poora rokna, bina kanooni adhikaar.** (Total restraint without lawful authority.)
 
 ### 4. Leading case
 
@@ -219,13 +256,23 @@ Neha need not attempt a dangerous escape before suing.
 
 A trader falsely writes in a residents’ group that the only pharmacist in Lotus Market sells counterfeit medicines. A customer reads it and recognises Mohan as that pharmacist.
 
+#### Visual Explanation
+
 ```text
-Counterfeit medicines → Dishonesty alleged
-Only pharmacist       → Mohan identified
-Customer reads        → Publication
-            ↓
-Civil claim possible unless defended
+        False accusation in a residents’ group
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+     Meaning           Reference         Publication
+        │                  │                  │
+Counterfeit drugs   Only pharmacist   Customer reads it
+        │                  │                  │
+Reputation harmed  Mohan identified   Third party knows
 ```
+
+#### Memory Trick
+
+- **Kya kaha? Kiske baare mein? Kisne padha?** (Defamatory meaning, identification, publication.)
 
 ### 6. Leading cases
 
@@ -302,11 +349,27 @@ The same accusation may create a civil right to compensation and also constitute
 
 A rival knowingly posts a false charge that a baker uses spoiled flour. Customers read it. The post attacks the baker’s trade and may also meet the criminal test.
 
+#### Visual Explanation
+
 ```text
-Written charge → Libel
-├─ Civil claim → Damages
-└─ Section 356 satisfied, no exception → Punishment
+A rival publishes a false charge about a baker
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   Civil defamation        Criminal defamation
+           │                        │
+Claim for reputational       Section 356 BNS
+         harm
+           │                        │
+      Civil proof        Beyond reasonable doubt
+           │                        │
+ Damages or injunction   Punishment if convicted
 ```
+
+#### Memory Trick
+
+- **Ek post, do tarah ki kaarvaai.** (One publication, distinct civil and criminal proceedings.)
+- **Muawza ya saza?** (Compensation or punishment?)
 
 ### 7. Civil authority
 
@@ -349,11 +412,24 @@ Both libel and slander can attract either proceeding. Civil liability does not i
 
 Anil falsely tells parents that their tutor Leela sells examination answers. One parent cancels lessons for that reason.
 
+#### Visual Explanation
+
 ```text
-Parents hear charge → Professional reputation harmed
-                 ↓
-Cancellation caused by charge → Lost fees
+      Anil accuses Leela of selling exam answers
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+  Spoken charge     Parents hear it   Lessons cancelled
+        │                  │                  │
+     Slander          Publication      Financial loss
+        │                  │                  │
+  Form of words      Third parties       Causal link
 ```
+
+#### Memory Trick
+
+- **Bola, doosre ne suna, kaam chhoota.** (Speech, publication, financial loss.)
+- **Nuksan dikhana hai ya apvaad hai?** (Check whether special damage is required.)
 
 ### 4. Leading case
 
@@ -396,11 +472,25 @@ Leela can show both an attack on her calling and a specific loss.
 
 A coach honestly reports suspected cheating to the referee, then repeats it to spectators.
 
+#### Visual Explanation
+
 ```text
-Cheating report
-├─ Referee   → Matching duty possible
-└─ Spectators → No matching duty shown
+       Coach reports suspected cheating
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    To the referee            To spectators
+           │                        │
+  Duty to investigate        No obvious duty
+           │                        │
+  Qualified privilege    Protection not presumed
+       possible
 ```
+
+#### Memory Trick
+
+- **Kisko bataya aur kyun?** (Audience and purpose matter.)
+- **Referee ka farz, darshak ki dilchaspi alag.** (Official duty differs from curiosity.)
 
 ### 4. Leading case
 
@@ -466,11 +556,27 @@ Both require a defamatory meaning concerning an identifiable claimant communicat
 
 A rival falsely tells buyers that a jeweller uses false weights. The charge attacks honesty in the very trade on which the jeweller depends.
 
+#### Visual Explanation
+
 ```text
-Buyers hear charge → Trade honesty attacked
-                   ↓
-Traditional exception → No lost sale needed
+  A rival says a jeweller uses false weights
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   Ordinary slander          Attack on trade
+           │                        │
+  Traditional English     Traditional exception
+         rule
+           │                        │
+ Prove special damage     No separate financial
+                               loss needed
 ```
+
+#### Memory Trick
+
+- **Libel = Likhit ya tikau roop.** (Lasting form.)
+- **Slander = Aam taur par boli hui baat.** (Usually spoken.)
+- **Peshe par seedha aarop?** (Check the traditional trade exception.)
 
 ### 7. Indian authority
 
@@ -519,11 +625,25 @@ The jeweller falls within the traditional trade exception. In India, the court m
 
 A bulletin wrongly places Rita at a concert. Her colleagues know she claimed to be in hospital that evening.
 
+#### Visual Explanation
+
 ```text
-Concert report + Hospital claim known
-                ↓
-Possible inference of dishonesty
+       Bulletin places Rita at a concert
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+    Ordinary reader        Informed colleague
+           │                        │
+ Only knows of concert     Knows her hospital
+                                  claim
+           │                        │
+   No obvious sting       May infer dishonesty
 ```
+
+#### Memory Trick
+
+- **Seedhe shabd, chhupa matlab.** (Ordinary words, implied meaning.)
+- **Padhne wale ko aur kya pata tha?** (What special facts did the reader know?)
 
 ### 5. Leading case
 
@@ -576,13 +696,26 @@ The wife’s claim depended on what informed readers reasonably understood.
 
 A college newsletter wrongly announces that a scholarship went unclaimed. Classmates know that Tara claimed to have received it.
 
+#### Visual Explanation
+
 ```text
-Scholarship reported unclaimed
-├─ Stranger → No link to Tara
-└─ Classmate knows her claim
-             ↓
-   May infer Tara lied → Innuendo
+       Scholarship reported as unclaimed
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+       Stranger             Tara’s classmates
+           │                        │
+    No link to Tara       Know she said she won
+           │                        │
+  Cannot identify her      May infer she lied
+           │                        │
+  No sting about Tara       Possible innuendo
 ```
+
+#### Memory Trick
+
+- **Naam nahin, phir bhi pehchaan?** (Can readers identify the unnamed person?)
+- **Tasveer aur khabar saath padho.** (Read the photograph and caption together.)
 
 ### 5. Leading case
 

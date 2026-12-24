@@ -43,12 +43,21 @@ Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP
 
 A careless collision fractures a pedestrian’s fragile bones. An unexpectedly serious fracture is not automatically too remote.
 
+#### Visual Explanation
+
 ```text
+Collision fractures unusually fragile bones
+                    ↓
 Was bodily injury reasonably foreseeable?
-├─ No → Injury may be too remote
-└─ Yes → Unusual fragility increases harm
-         └─ Apply the thin skull rule
+├─ No  → That kind of harm may be remote
+└─ Yes → Apply the thin skull rule
+         └─ Unexpected severity alone is no defence
 ```
+
+#### Memory Trick
+
+- **Nuksan ka prakaar ya uski had?** (Kind of damage or its extent?)
+- **Chot ka andaaza zaroori, poori gambhirta ka nahin.** (Foresee the kind, not the exact severity.)
 
 ### 4. Leading cases
 
@@ -100,15 +109,21 @@ Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
 A shop fails to repair a loose step. A customer trips on it and fractures her wrist. A secure step would have prevented the fall.
 
+#### Visual Explanation
+
 ```text
-      Imagine the step was secure
-                   ↓
- Would the customer still have fallen?
-                   ↓
-    No → Factual causation supported
-                   ↓
-Check intervening events and remoteness
+Customer falls on a loose step
+              ↓
+Would a secure step have prevented the fall?
+├─ No  → Factual causation usually fails
+└─ Yes → Factual causation supported
+         └─ Check later events and remoteness
 ```
+
+#### Memory Trick
+
+- **Chook hata kar socho.** (Imagine reasonable care instead.)
+- **Kya tab bhi wahi hota?** (Would the same harm still occur?)
 
 ### 4. Case law – Barnett v. Chelsea and Kensington Hospital (1969)
 
@@ -156,12 +171,28 @@ A later event may break the chain of causation and relieve the original defendan
 
 A careless driver forces a pedestrian to jump aside. A sprained ankle sustained during that reasonable escape normally remains attributable to the driver.
 
+#### Visual Explanation
+
 ```text
-Later injury after an initial wrong
-├─ Reasonable escape → Chain usually intact
-└─ Independent new cause → Chain may break
-   └─ Original injury still recoverable
+            Driver creates a danger
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Reasonable reaction     Independent new cause
+           │                        │
+Pedestrian jumps aside    Fresh risk displaces
+                           the original cause
+           │                        │
+ Chain usually intact        Chain may break
+           │                        │
+ Driver may answer for     Original harm still
+        sprain                 recoverable
 ```
+
+#### Memory Trick
+
+- **Baad mein hua ya naya kaaran bana?** (Later event or independent new cause?)
+- **Kadi tooti toh kis nuksan ke liye?** (Which later harm falls outside liability?)
 
 ### 4. Case law – McKew v. Holland, Hannen and Cubitts (1969)
 

@@ -86,14 +86,28 @@ A taxi driver may face different claims depending on what happened:
 - **Tort:** The driver negligently injures a pedestrian who has no contract with the driver.
 - **Crime:** The State may prosecute if the driving also amounts to an offence.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-Taxi driver: which duty was broken?
-├─ Missed booking → contract claim
-├─ Negligent injury → possible tort
-└─ Offence proved → criminal liability
+         Taxi driver: which duty is in issue?
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+    Contract             Tort               Crime
+        │                  │                  │
+    A promise        Duty of care         Penal law
+        │                  │                  │
+ Missed booking     Pedestrian hurt    Offence proved
+                     by negligence
+        │                  │                  │
+  Civil remedy       Compensation        Punishment
 ```
+
+#### Memory Trick
+
+- **Tort = Kanooni farz toda.** (Breach of a legal duty.)
+- **Contract = Samjhaute ka farz toda.** (Breach of an enforceable promise.)
+- **Crime = Kanoon ne saza rakhi hai.** (Punishable offence.)
 
 ### 5. Leading cases
 
@@ -144,15 +158,24 @@ The main object of the law of torts is to provide a civil remedy when one person
 - **Damages** may compensate for the harvest already lost.
 - **An injunction** may prevent further damage to the next crop.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-Factory fumes damage crops
-├─ Protect → use of land
-├─ Compensate → past crop loss
-├─ Prevent → restrain further fumes
-└─ Deter → encourage precautions
+              Factory fumes damage a crop
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+     Protect          Compensate           Prevent
+        │                  │                  │
+   Use of land     Crop already lost     Future harm
+        │                  │                  │
+ Enforce rights      Award damages     Seek injunction
 ```
+
+#### Memory Trick
+
+- **Haq bachao, nuksan ki bharpai karao.** (Protect rights and compensate loss.)
+- **Aage ka nuksan roko.** (Prevent further harm.)
 
 ### 3. Case law – Donoghue v. Stevenson (1932)
 
@@ -215,17 +238,25 @@ Unliquidated damages are compensation whose amount has not been fixed in advance
 
 No prior agreement fixes the amount of compensation.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-Motorist owes cyclist a duty
-              ↓
-Careless turn causes injury
-              ↓
-     No contract needed
-              ↓
-   Court assesses damages
+             A motorist injures a cyclist
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+   Civil wrong           Duty              Damages
+        │                  │                  │
+ What happened?       Why liable?         How much?
+        │                  │                  │
+  Careless turn     Road users owe     Court assesses
+  causes injury     reasonable care       the loss
 ```
+
+#### Memory Trick
+
+- **Pehle farz, phir galti, phir bharpai.** (Duty, breach and compensation.)
+- **Rakam kaun tay karega? Adalat.** (The court assesses unliquidated damages.)
 
 Contract damages may also be unliquidated. The source of the duty therefore remains important when distinguishing the two actions.
 
@@ -282,17 +313,24 @@ In **Donoghue v. Stevenson (1932)**, the House of Lords recognised that manufact
 - **Reception of English law:** Indian courts applied suitable English principles through justice, equity and good conscience.
 - **Independent development:** After the Delhi oleum gas leak, the Supreme Court developed **absolute liability** for hazardous enterprises in *M.C. Mehta v. Union of India* (1987).
 
-**Timeline**
+#### Visual Explanation
 
 ```text
-         Medieval writs: trespass and case
+          Medieval writs → Trespass and case
                           ↓
-          1868 · Rylands: strict liability
+          1868 · Rylands → Strict liability
                           ↓
-           1932 · Donoghue: duty of care
+            1932 · Donoghue → Duty of care
                           ↓
-India · M.C. Mehta: absolute liability (1987 report)
+1987 report · M.C. Mehta → Absolute liability (India)
 ```
+
+#### Memory Trick
+
+- **Paani, bottle, gas.** (Reservoir, ginger beer, gas leak.)
+- **Rylands = Sakht zimmedari.** (Strict liability.)
+- **Donoghue = Dekhbhal ka farz.** (Duty of care.)
+- **Mehta = Poori zimmedari.** (Absolute liability.)
 
 ### 4. Conclusion
 
@@ -321,17 +359,21 @@ Common law consists of legal rules developed by courts while deciding cases. Tor
 
 **Illustration:** A court deciding whether a careless drone operator owed pedestrians a duty may draw on earlier cases involving foreseeable injury to bystanders.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-    Earlier case: risk to bystanders
-                   ↓
-       Identify the binding rule
-                   ↓
-  Compare the drone operator’s conduct
-                   ↓
-Apply the rule or distinguish the facts
+Earlier case: duty to nearby pedestrians
+                  ↓
+Does the principle fit the drone accident?
+├─ Yes → Apply it to the new facts
+└─ No  → Explain the material difference
+         and distinguish the earlier case
 ```
+
+#### Memory Trick
+
+- **Purana faisla, naya maamla.** (Precedent applied to new facts.)
+- **Zaroori baat alag? Farq samjhao.** (Distinguish materially different facts.)
 
 ### 3. Case law – Donoghue v. Stevenson (1932)
 
@@ -379,14 +421,26 @@ A new industrial process damages neighbouring property.
 - **Issue:** No specific statute settles liability.
 - **Application:** The court may examine comparable decisions and adopt a principle suited to Indian conditions.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-New industrial harm: a gap in the law
-├─ Justice → whose rights are affected?
-├─ Equity → what relief is fair?
-└─ Good conscience → why is it justified?
+    No specific rule settles the industrial dispute
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+     Justice            Equity         Good conscience
+        │                  │                  │
+  Whose rights?      What relief?       What reasons?
+        │                  │                  │
+  Identify harm       Choose fair     Explain the legal
+                        relief              basis
 ```
+
+#### Memory Trick
+
+- **Justice = Haq kiska?** (Whose right?)
+- **Equity = Uchit rahat kya hai?** (What relief is fair?)
+- **Good conscience = Faisle ka sahi kaaran kya hai?** (What justifies the decision?)
 
 ### 4. Case law – Air Carrying Corporation v. Shibendra Nath Bhattacharya (1964)
 
@@ -435,17 +489,22 @@ The court considers:
 - **Duration:** How often and for how long do the fumes persist?
 - **Severity:** How seriously do they affect residents?
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-Does a binding rule settle the dispute?
-├─ Yes → Apply it
-└─ No  → Consider analogous cases
+Does binding law settle the dispute?
+├─ Yes → Apply the statute or precedent
+└─ No  → Consider similar decisions
          ↓
-         Does the rule fit local conditions?
-         ├─ Yes → Adopt it with reasons
-         └─ No  → Develop a suitable rule
+         Do they fit Indian conditions?
+         ├─ Yes → Adopt the suitable rule
+         └─ No  → Give reasons for adapting it
 ```
+
+#### Memory Trick
+
+- **Pehle kanoon dekho, phir kami bharo.** (Check binding law before filling a gap.)
+- **Niyam apnao, aankh band karke nahin.** (Test suitability before adopting a rule.)
 
 ### 4. Leading decisions
 
@@ -503,19 +562,26 @@ A shopkeeper discovers oil on the floor of the shop.
 - **Injury:** A customer slips on the oil and fractures her wrist.
 - **Remedy:** She may claim compensation for the injury caused by the breach.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-Duty to keep customers reasonably safe
-                   ↓
-   Known spill left without warning
-                   ↓
-  Customer slips and fractures wrist
-                   ↓
-         Breach caused injury
-                   ↓
-   Claim for damages in negligence
+         A customer slips on a known oil spill
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+     Breach          Legal injury          Remedy
+        │                  │                  │
+What was omitted?   What resulted?      What can she
+                                            seek?
+        │                  │                  │
+ No cleaning or    Fall causes wrist  Compensation for
+     warning           fracture            injury
 ```
+
+#### Memory Trick
+
+- **Galti kya? Haq kiska? Ilaaj kya?** (Wrong, legal injury, remedy.)
+- **Negligence mein nuksan ka rishta bhi dikhao.** (Connect the breach to actual damage.)
 
 ### 4. Case law – Ashby v. White (1703)
 
@@ -559,17 +625,26 @@ B is in lawful possession of a field. A enters without permission or lawful auth
 
 This illustrates **Injuria Sine Damno** (legal injury without actual damage).
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-      B has lawful possession
-                 ↓
- A enters without consent or authority
-                 ↓
-Trespass even if nothing is damaged
-                 ↓
-    B may claim nominal damages
+         A crosses B’s field without authority
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+      Right            Violation           Remedy
+        │                  │                  │
+   B’s lawful      A enters without     B can sue for
+   possession           consent           trespass
+        │                  │                  │
+Protected by law    No loss needed     Nominal damages
+                                          possible
 ```
+
+#### Memory Trick
+
+- **Haq hai toh upaay hai.** (A legal right generally has a remedy.)
+- **Sirf naitik farz kaafi nahin.** (A moral duty alone is insufficient.)
 
 ### 4. Case Law – Ashby v. White (1703)
 
@@ -625,19 +700,24 @@ A opens a grocery shop near B’s existing shop and sells goods at lower prices.
 
 However, B cannot successfully claim damages from A because lawful competition does not violate B’s legal rights.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-   Rival offers lower prices
-               ↓
-     Customers change shops
-               ↓
-         B loses income
-               ↓
-  No right to retain customers
-               ↓
-No claim for lawful competition
+          A competes lawfully with B
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+     Actual loss?             Legal injury?
+           │                        │
+   Yes: B earns less       No right infringed
+           │                        │
+        Damnum                Sine injuria
 ```
+
+#### Memory Trick
+
+- **Jeb khaali, par haq salaamat.** (Financial loss without violation of a right.)
+- **Sirf ghaata, toh daava nahin.** (Loss alone gives no claim.)
 
 ### 3. Case law – Gloucester Grammar School Case (1410)
 
@@ -681,17 +761,26 @@ Certain wrongs are **actionable per se** (actionable without proof of actual los
 
 A walks across B’s private garden without permission or lawful authority. B loses no income, no plants are damaged, and the garden needs no repairs. B may nevertheless sue for trespass because the unauthorised entry interferes with B’s possession of the land.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
- B has possession of the garden
-               ↓
-  A crosses without consent or authority
-               ↓
-Right infringed, no loss proved
-               ↓
- Trespass is actionable per se
+    A crosses B’s garden without authority
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+     Legal injury?            Actual loss?
+           │                        │
+Yes: B’s possession is   No: garden is undamaged
+       infringed
+           │                        │
+Trespass is actionable       Nominal damages
+                                possible
 ```
+
+#### Memory Trick
+
+- **Haq toota, jeb salaamat.** (Legal injury without financial loss.)
+- **Trespass mein nuksan dikhana zaroori nahin.** (Trespass to land is actionable in itself.)
 
 ### 3. Case law – Ashby v. White (1703)
 
@@ -735,18 +824,27 @@ Where the wrong is actionable *per se* (by itself), the infringement itself is e
 | Remedy | Loss alone gives no claim | A claim lies if the wrong is actionable per se (without proof of loss) |
 | Illustration | A trader loses customers through lawful competition | A stranger enters private land without authority but causes no damage |
 
-**Illustration: two legal outcomes**
+#### Visual Explanation
 
 ```text
-              What happened?
-             /              \
-    Lawful rivalry       Trespass
-     Loss alone        Injury alone
-          ↓                  ↓
- Damnum sine injuria  Injuria sine damno
-          ↓                  ↓
-       No claim         Claim lies
+    Which is missing: loss or legal injury?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+  Damnum sine injuria      Injuria sine damno
+           │                        │
+   Fair competition        Unauthorised entry
+           │                        │
+   Loss but no legal       Legal injury but no
+        injury                    loss
+           │                        │
+No claim on loss alone     Trespass claim lies
 ```
+
+#### Memory Trick
+
+- **Sine = Bina.** (Without.)
+- **Pehla shabd bataata hai kya hua, doosra kya nahin hua.** (The first term is present, the second absent.)
 
 ### 3. Leading cases
 
@@ -799,15 +897,26 @@ Where a person breaches a legal duty and causes the kind of harm the law protect
 2. **Financial loss:** The pedestrian incurs medical expenses and loses wages.
 3. **Claim:** The pedestrian may recover damages by proving the driver’s breach of duty, causation and resulting loss.
 
-**Decision tree**
+#### Visual Explanation
 
 ```text
-Was a legal right infringed?
-├─ No  → Loss alone is insufficient
-└─ Yes → Is actual damage required?
-         ├─ No  → Infringement may suffice
-         └─ Yes → Prove damage and causation
+               When can a claimant sue?
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+ Injury and loss     Injury alone        Loss alone
+        │                  │                  │
+Negligent driving  Wrongful refusal   Fair competition
+                        of vote
+        │                  │                  │
+ Prove causation     Actionable in        No right
+   and damage           itself            infringed
 ```
+
+#### Memory Trick
+
+- **Haq toota ya sirf paisa gaya?** (Legal injury or loss alone?)
+- **Har tort mein nuksan ka saboot zaroori nahin.** (Some wrongs are actionable in themselves.)
 
 ### 3. Injuria sine damno (legal injury without actual loss)
 
@@ -889,15 +998,27 @@ The same act can give rise to both kinds of proceedings.
 
 A deliberately strikes B without justification. B may sue for compensation for the injury. A may also face prosecution under criminal law.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-A strikes B without justification
-├─ Civil claim → balance of probabilities
-│  └─ Damages if proved
-└─ Prosecution → beyond reasonable doubt
-   └─ Punishment on conviction
+A deliberately strikes B without justification
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+         Tort                     Crime
+           │                        │
+   B claims damages         State prosecutes
+           │                        │
+      Balance of         Beyond reasonable doubt
+     probabilities
+           │                        │
+     Civil remedy         Penalty if convicted
 ```
+
+#### Memory Trick
+
+- **Tort = Peedit ko rahat.** (Civil relief for the injured person.)
+- **Crime = Dosh saabit hua toh saza.** (Punishment on conviction.)
 
 ### 4. Case law – Jacob Mathew v. State of Punjab (2005)
 
@@ -949,15 +1070,25 @@ Civil and criminal proceedings may arise from the same facts, but their purposes
 
 A courier who fails to deliver a parcel as promised may break a contract. If the courier negligently injures a pedestrian, the pedestrian may sue in tort without any agreement.
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-Courier: where does the duty come from?
-├─ Delivery promise → contract
-│  └─ Customer claims for non-delivery
-└─ Duty of care → tort
-   └─ Injured pedestrian claims damages
+       Which duty did the courier break?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+   Delivery promise           Duty of care
+           │                        │
+ Customer’s parcel not     Pedestrian hurt by
+       delivered            careless driving
+           │                        │
+  Breach of contract       Negligence in tort
 ```
+
+#### Memory Trick
+
+- **Vaada hatao, farz phir bhi bacha?** (Would the duty exist without a promise?)
+- **Haan toh tort bhi ho sakta hai.** (An independent tort claim may exist.)
 
 ### 4. Case law – Donoghue v. Stevenson (1932)
 
@@ -1006,15 +1137,29 @@ A carelessly damages B’s wall. Compare this with B knowingly using goods that 
 | Measure | Harm suffered | Value of benefit enjoyed |
 | Example | Repair cost of wall | Value of goods used |
 
-**Visual illustration**
+#### Visual Explanation
 
 ```text
-What is the claim about?
-├─ Wall damaged → harm caused by A
-│  └─ Tort → compensation for damage
-└─ Goods used → B accepts goods not given as a gift
-   └─ If s. 70 applies → pay or restore
+   Why does one person owe the other money?
+                       │
+           ┌────────────┴────────────┐
+           │                        │
+         Tort                Quasi-contract
+           │                        │
+  A damages B’s wall     B uses goods delivered
+                               by mistake
+           │                        │
+What harm did B suffer?    What benefit did B
+                                  take?
+           │                        │
+    Cost of repair          Value received if
+                           Section 70 applies
 ```
+
+#### Memory Trick
+
+- **Tort = Kya nuksan hua?** (What harm was caused?)
+- **Quasi-contract = Kya faayda mila?** (What benefit was received?)
 
 ### 4. Case law – State of West Bengal v. B.K. Mondal & Sons, AIR 1962 SC 779
 
