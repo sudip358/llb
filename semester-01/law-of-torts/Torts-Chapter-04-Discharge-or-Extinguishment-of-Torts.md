@@ -132,7 +132,7 @@ Claims relating to the following personal wrongs generally come to an end upon d
 
 #### 2. Damage to Property
 
-The maxim generally does not apply to claims relating to damage to property. Such claims survive and may be continued by or against the legal representatives.
+If a person dies, a claim for damage to property does not usually end. Their legal representatives (persons legally representing the deceased) can continue the case or face the claim on their behalf.
 
 #### 3. Death Caused by a Wrongful Act
 
