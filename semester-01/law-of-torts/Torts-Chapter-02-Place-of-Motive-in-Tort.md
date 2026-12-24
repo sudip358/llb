@@ -124,41 +124,36 @@ Intention tells us **what** a person meant to do. Motive tells us **why**. Malic
 
 **Winter 2024 CBCS NEP Q9(a) · 10 marks shared with Q9(b), split unknown**
 
-### 1. Meaning
+Here, **“Place of Motive” means the importance or role of motive in deciding tortious liability.** Does the reason behind an act matter in deciding whether a person is liable?
 
-**Motive** is the reason for doing an act. Intention answers **“What did the person mean to do?”** Motive answers **“Why?”**
+### 1. Introduction
 
-### 2. General rule
+In the law of torts, the court generally considers whether a person's legal right has been violated rather than the reason behind the act.
 
-Motive is generally immaterial in tort.
+### 2. Definition
 
-1. **Bad motive:** Spite alone cannot turn an otherwise lawful act into a tort.
-2. **Good motive:** A wish to help cannot, by itself, excuse an unlawful entry onto another’s land.
+Motive means the reason that encourages a person to perform a particular act. It may be good or bad.
 
-### 3. When motive matters
+### 3. Illustration
 
-1. **Malicious prosecution:** Using criminal proceedings for revenge may establish malice. The claimant must separately prove absence of reasonable and probable cause as well as a favourable termination of the proceedings and resulting damage.
-2. **Defamation:** An honest report to a person with a corresponding duty or interest may enjoy qualified privilege. Proof of actual malice can defeat this defence.
-3. **Private nuisance:** Making noise solely to disturb a neighbour may help show that the interference was unreasonable.
+A and B are shopkeepers. A reduces the prices of his products because he hates B and wants to cause him financial loss.
 
-### 4. Illustration
+Customers start purchasing from A, and B suffers losses.
 
-Asha lowers her prices because she dislikes Bala. Bala loses customers. Asha’s dislike alone does not make fair competition unlawful.
+Although A has a bad motive, he is not liable because reducing prices through lawful competition is not a wrongful act.
 
 #### Visual Explanation
 
 ```text
-       Asha dislikes her competitor Bala
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-    Cuts her prices          Spreads a false
-                               accusation
-           │                        │
-  Lawful competition       Possible defamation
-           │                        │
- Spite alone is not a    Check publication, harm
-         tort                 and defences
+       A reduces his prices
+                |
+          Bad motive?
+               YES
+                |
+       Legal right violated?
+               NO
+                |
+          No liability
 ```
 
 #### Memory Trick
@@ -166,7 +161,37 @@ Asha lowers her prices because she dislikes Bala. Bala loses customers. Asha’s
 - **Buri niyat se sahi kaam apne aap galat nahin hota.** (Spite alone does not make a lawful act unlawful.)
 - **Achchi niyat se galat kaam sahi nahin ho jaata.** (Good motive alone is no excuse.)
 
-### 5. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
+### 4. Place of Motive in Tort
+
+**1. Motive is generally irrelevant**
+
+Generally, a person is not liable merely because they have a bad motive. The court examines whether the act itself constitutes a legal wrong.
+
+**2. Bad motive does not make a lawful act unlawful**
+
+If a person exercises their legal right, a bad intention behind exercising that right does not ordinarily make them liable.
+
+**3. Good motive does not make an unlawful act lawful**
+
+A person cannot escape liability merely because they acted with a good motive.
+
+For example, A enters B's private garden without permission to collect flowers for a charitable function. A may still be liable for trespass.
+
+### 5. Exceptions — When Motive Becomes Relevant
+
+**1. Malicious Prosecution**
+
+When a person starts legal proceedings against another person for revenge without reasonable cause, motive becomes relevant. Other essential elements must also be proved.
+
+**2. Defamation**
+
+A person may lose the protection of qualified privilege if it is proved that they acted with actual malice.
+
+**3. Nuisance**
+
+If a person deliberately creates unnecessary noise solely to disturb a neighbour, their malicious motive may help establish nuisance.
+
+### 6. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
 
 **Facts:** An engineer alleged an improper purpose behind his suspension.
 
@@ -174,7 +199,7 @@ Asha lowers her prices because she dislikes Bala. Bala loses customers. Asha’s
 
 **Principle:** Suspicion alone cannot establish malice.
 
-### 6. Conclusion
+### 7. Conclusion
 
 Motive matters when it helps prove a particular wrong or defeats a defence.
 
