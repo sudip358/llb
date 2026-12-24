@@ -109,7 +109,7 @@ The law protects possession itself, even where the land remains unharmed.
 | **Limits** | Ordinary limitation rules apply | Sue within six months of dispossession; unavailable against Government |
 
 - **Title suit:** A Section 6 decision does not bar a separate suit to establish title and recover possession.
-- **Mesne profits:** A dispossessed claimant may seek profits the wrongful occupier received or could have obtained with ordinary diligence.
+- **Mesne profits** (profits from wrongful possession): A dispossessed claimant may seek profits the wrongful occupier received or could have obtained with ordinary diligence.
 - **Self-help:** Reasonable force may resist a fresh intrusion, not displace a settled occupier.
 
 ### 4. Illustration
@@ -154,7 +154,7 @@ Leela can seek damages and return of the bicycle. She need not sue to recover la
 ### 2. Grounds of justification
 
 1. **Consent or licence:** Permission may be express or implied. An invitation to deliver a parcel at the door does not authorise searching a bedroom.
-2. **Easement:** A right of way permits crossing along the recognised route, not storing building materials there.
+2. **Easement** (a limited right over another’s land): A right of way permits crossing along the recognised route, not storing building materials there.
 3. **Legal authority:** An officer executing a valid warrant must respect its terms and follow the prescribed procedure.
 4. **Necessity:** Entry may be justified to prevent imminent serious harm. The interference must be reasonably necessary and proportionate to the danger.
 5. **Defence of possession:** An occupier may reasonably resist a fresh intrusion but cannot forcibly evict someone in settled possession.
@@ -203,13 +203,13 @@ A lawful purpose does not justify excessive interference.
 - **Ab:** From.
 - **Initio:** The beginning.
 
-**Trespass ab initio** is a historical English doctrine under which abuse of a lawful power of entry may make the entrant a trespasser from the outset.
+**Trespass ab initio** (trespass from the beginning) is a historical English doctrine under which abuse of a lawful power of entry may make the entrant a trespasser from the outset.
 
 ### 2. Conditions and limits
 
 1. **Source of authority:** The law itself must confer the right of entry. An invitation from a private occupier does not satisfy this condition.
-2. **Misfeasance:** The entrant must commit a positive wrongful act amounting to abuse of the very authority under which entry was obtained.
-3. **Nonfeasance:** A mere failure to perform a duty does not make the earlier entry wrongful, even if another remedy exists.
+2. **Misfeasance** (wrongful exercise of authority): The entrant must commit a positive wrongful act amounting to abuse of the very authority under which entry was obtained.
+3. **Nonfeasance** (failure to perform a duty): A mere failure to perform a duty does not make the earlier entry wrongful, even if another remedy exists.
 4. **Private permission:** A guest who damages furniture may answer for the damage without becoming a trespasser from the moment of arrival.
 
 ### 3. Illustration

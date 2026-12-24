@@ -44,7 +44,7 @@ A remedy is the means by which the law protects a right or redresses its violati
 
 1. **Damages:** The court awards money for the wrong. Compensatory damages cover proven harm, while nominal damages recognise an infringement actionable without proof of loss.
 2. **Injunction:** The court orders a person to stop a wrongful act or take a necessary step. Sections 36–41 of the Specific Relief Act, 1963 govern preventive relief and its limits.
-3. **Specific restitution:** The claimant seeks restoration of the property itself rather than its monetary value. Sections 5–8 of the Act address recovery of possession of immovable and movable property.
+3. **Specific restitution** (return of the actual property): The claimant seeks the item rather than its price. Sections 5–8 of the Act address recovery of possession of immovable and movable property.
 
 **Kinds of injunction**
 
@@ -58,7 +58,7 @@ A remedy is the means by which the law protects a right or redresses its violati
 2. **Removal of a trespasser:** A lawful occupier may require a trespasser to leave. A person in settled possession must not be forcibly evicted outside legal process.
 3. **Re-entry and recapture:** Peaceful recovery of land or goods is subject to law. Ownership alone does not authorise threats or breaking locks.
 4. **Abatement of nuisance:** A person may remove an interference where lawful, giving notice when required and avoiding unnecessary damage.
-5. **Distress damage feasant:** Historically, a person could temporarily detain an animal found damaging land. Applicable cattle laws and local procedures govern modern cases.
+5. **Distress damage feasant** (detaining an animal causing damage): This historical remedy allowed temporary detention, not acquisition of ownership. Applicable cattle laws and local procedures govern modern cases.
 
 ### 4. Distinction
 
@@ -133,8 +133,8 @@ Summer 2025 CBCS NEP · Q7 · 10 marks
 2. **Compensatory or substantial damages:** These aim to place the claimant, as far as money can, in the position they would have occupied had the tort not occurred.
 3. **Special damages:** Specific financial losses, such as past hospital bills and wages already lost, must be particularised and proved.
 4. **General damages:** The court assesses losses that cannot be calculated precisely from receipts, such as pain, suffering and loss of enjoyment of life.
-5. **Aggravated damages:** The manner of committing the wrong may cause additional humiliation or distress. The award compensates the claimant for that extra injury.
-6. **Exemplary or punitive damages:** In exceptional cases recognised by law, the court may punish and deter wrongful conduct. These damages serve a different purpose from aggravated damages.
+5. **Aggravated damages** (compensation for added injury): The manner of committing the wrong may cause additional humiliation or distress. The award compensates the claimant for that extra injury.
+6. **Exemplary or punitive damages** (an exceptional award to punish and deter): In exceptional cases recognised by law, the court may punish and deter wrongful conduct. These damages serve a different purpose from aggravated damages.
 7. **Contemptuous damages:** A token sum may express the court’s disapproval of a technically successful claim. Nominal damages, by contrast, simply affirm the right.
 
 ### 4. Illustration

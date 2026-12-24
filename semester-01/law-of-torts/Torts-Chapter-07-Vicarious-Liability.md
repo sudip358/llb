@@ -33,7 +33,7 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ### 2. Essential conditions
 
-1. **Master and servant:** The wrongdoer must be an employee. Courts consider who directs the work, supplies equipment, pays wages and can dismiss the worker. No single label settles the issue.
+1. **Master and servant** (employer and employee): The wrongdoer must be an employee. Courts consider who directs the work, supplies equipment, pays wages and can dismiss the worker. No single label settles the issue.
 2. **Independent contractor:** A contractor generally runs a separate business and decides how to achieve the agreed result. The person engaging the contractor is not ordinarily liable on this basis.
 3. **Commission of a tort:** Prove the underlying wrong. In negligence, the servant must owe a duty of care, breach it and thereby cause legally recognised damage.
 4. **Course of employment:** The wrong must arise in carrying out the master’s business. It may be an authorised wrongful act or an unauthorised way of doing authorised work. Being on duty is not enough.
@@ -110,12 +110,12 @@ Dev remains personally liable. The cyclist may also recover from Mira, but canno
 - **Per:** By
 - **Se:** Himself
 
-**Meaning:** He who acts through another acts himself. The law treats an authorised act of an agent as the act of the principal.
+**Qui facit per alium facit per se** (one who acts through another acts personally). The law treats an authorised act of an agent as the act of the principal.
 
 ### 2. Application and limits
 
-1. **Express authority:** The principal gives a specific instruction. If carrying it out infringes another person’s rights, the principal cannot escape responsibility by pointing to the agent.
-2. **Implied authority:** An agent may take steps ordinarily necessary to perform the assigned task without separate instructions for each step.
+1. **Express authority** (permission given directly): The principal gives a specific instruction. If carrying it out infringes another person’s rights, the principal cannot escape responsibility by pointing to the agent.
+2. **Implied authority** (permission inferred from circumstances): An agent may take steps ordinarily necessary to perform the assigned task without separate instructions for each step.
 3. **Personal acts:** The maxim alone does not cover an independent act done solely for the agent’s private benefit.
 4. **Employment:** An employer may also answer for an improper method of doing assigned work without ordering it.
 

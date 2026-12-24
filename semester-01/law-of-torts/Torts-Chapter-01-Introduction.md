@@ -63,7 +63,9 @@ Under **Section 2(m) of the Limitation Act, 1963**, a tort is a civil wrong whic
 1. **Legal duty:** The law requires a person to respect the rights of others. For example, a motorist owes a duty of reasonable care to other road users.
 2. **Wrongful act or omission:** A person may break this duty by doing something unlawful or by failing to take a precaution required by law.
 3. **Legal injury:** The conduct must infringe a protected interest. A mere financial loss caused by lawful competition is insufficient.
-4. **Right in rem:** Many torts protect a right enforceable against people generally. For instance, everyone must respect another person’s lawful possession of land. A contractual right is generally a **right in personam**, enforceable against a specific person.
+4. **Right in rem** (enforceable against everyone): The law protects a person’s lawful possession of land against unauthorised entry by anyone.
+
+   **Right in personam** (enforceable against a particular person): A buyer can enforce the delivery promise against the seller.
 5. **Remedy:** A court may award unliquidated damages, meaning compensation assessed by the court, or grant an injunction to prevent a continuing wrong.
 
 ### 3. Distinction between tort, crime and breach of contract
@@ -313,7 +315,7 @@ Common law consists of legal rules developed by courts while deciding cases. Tor
 
 ### 2. Role of judicial precedent
 
-1. **Stare decisis:** Courts follow binding principles established in earlier decisions.
+1. **Stare decisis** (stand by decided cases): Courts follow binding principles established in earlier decisions.
 2. **Flexibility:** Judges can apply an established principle to a new risk.
 3. **Uncodified nature:** India has no single comprehensive code of torts.
 
@@ -525,7 +527,7 @@ Duty to keep customers reasonably safe
 
 ### 5. Conclusion
 
-This illustrates *injuria sine damno*: a right actionable by itself can be enforced without proof of financial loss.
+This illustrates *injuria sine damno* (legal injury without actual loss): a right actionable by itself can be enforced without proof of financial loss.
 
 **Quick revision:** Wrongful conduct + legal injury + available remedy.
 
@@ -540,7 +542,7 @@ This illustrates *injuria sine damno*: a right actionable by itself can be enfor
 
 ### 1. Introduction
 
-**Ubi Jus Ibi Remedium** means **“Where there is a right, there is a remedy.”**
+**Ubi Jus Ibi Remedium** (where there is a right, there is a remedy).
 
 ### 2. Meaning
 
@@ -555,7 +557,7 @@ The law generally provides relief for a violation of a legal right.
 
 B is in lawful possession of a field. A enters without permission or lawful authority. B can sue for trespass even though A damages nothing.
 
-This illustrates **Injuria Sine Damno**, meaning legal injury without actual damage.
+This illustrates **Injuria Sine Damno** (legal injury without actual damage).
 
 **Visual illustration**
 
@@ -575,7 +577,7 @@ Trespass even if nothing is damaged
 
 **Judgment:** The House of Lords held that the plaintiff was entitled to damages because his legal right to vote had been violated.
 
-**Principle:** Where a right is actionable *per se*, the infringement itself is sufficient.
+**Principle:** Where a right is actionable *per se* (by itself), the infringement itself is sufficient.
 
 ### 5. Remedies Available
 
@@ -609,7 +611,7 @@ The maxim protects existing rights; it neither creates a right nor guarantees a 
 
 ### 1. Introduction and Meaning
 
-**Damnum Sine Injuria** is a Latin maxim which means **“Damage without legal injury.”**
+**Damnum Sine Injuria** (damage without legal injury) is a Latin maxim.
 
 - **Damnum** – Actual damage or loss.
 - **Sine** – Without.
@@ -667,13 +669,13 @@ Mere damage is not sufficient to constitute a tort. The plaintiff must show that
 
 ### 1. Meaning
 
-**Injuria Sine Damno** means **“Legal injury without actual damage.”** The question paper transcription also uses *injuria sine damnum*.
+**Injuria Sine Damno** (legal injury without actual damage) is also written as *injuria sine damnum*.
 
 - **Injuria** – Violation of a legal right.
 - **Sine** – Without.
 - **Damno** – Actual loss or damage.
 
-Certain wrongs are **actionable per se**, meaning that infringement of the right itself is sufficient to bring an action.
+Certain wrongs are **actionable per se** (actionable without proof of actual loss).
 
 ### 2. Illustration
 
@@ -706,7 +708,7 @@ Right infringed, no loss proved
 
 ### 5. Conclusion
 
-Where the wrong is actionable *per se*, the infringement itself is enough to sue.
+Where the wrong is actionable *per se* (by itself), the infringement itself is enough to sue.
 
 **Quick revision:** Right infringed, no measurable loss.
 
@@ -721,8 +723,8 @@ Where the wrong is actionable *per se*, the infringement itself is enough to sue
 
 ### 1. Meaning
 
-- **Damnum sine injuria:** Actual loss without violation of a legal right.
-- **Injuria sine damno:** Violation of a legal right without actual loss.
+- **Damnum sine injuria** (loss without legal injury): Lawful competition can reduce a trader’s income without violating a right.
+- **Injuria sine damno** (legal injury without actual loss): Trespass can violate possession without damaging the land.
 
 ### 2. Points of distinction
 
@@ -730,7 +732,7 @@ Where the wrong is actionable *per se*, the infringement itself is enough to sue
 |---|---|---|
 | Meaning | Actual loss without legal injury | Legal injury without actual loss |
 | Legal right | No right is infringed | A protected right is infringed |
-| Remedy | Loss alone gives no claim | A claim lies if the wrong is actionable per se |
+| Remedy | Loss alone gives no claim | A claim lies if the wrong is actionable per se (without proof of loss) |
 | Illustration | A trader loses customers through lawful competition | A stranger enters private land without authority but causes no damage |
 
 **Illustration: two legal outcomes**
@@ -807,9 +809,9 @@ Was a legal right infringed?
          └─ Yes → Prove damage and causation
 ```
 
-### 3. Injuria sine damno – legal injury without actual loss
+### 3. Injuria sine damno (legal injury without actual loss)
 
-Some rights are protected against interference even when the claimant cannot prove measurable loss. These wrongs are called **actionable per se**. For example, an unauthorised entry upon another person’s land may constitute trespass even if nothing is damaged.
+Some rights are protected against interference even when the claimant cannot prove measurable loss. These wrongs are called **actionable per se** (actionable in themselves). For example, an unauthorised entry upon another person’s land may constitute trespass even if nothing is damaged.
 
 **Ashby v. White (1703)**
 
@@ -819,7 +821,7 @@ Some rights are protected against interference even when the claimant cannot pro
 
 **Principle:** The denial of his right to vote was itself a legal injury. He did not have to prove that his vote would have altered the result.
 
-### 4. Damnum sine injuria – actual loss without legal injury
+### 4. Damnum sine injuria (actual loss without legal injury)
 
 A person who suffers loss through another’s lawful conduct cannot recover damages merely by proving the amount lost. For instance, a trader has no exclusive right to the continued custom of the public.
 
@@ -939,7 +941,7 @@ Civil and criminal proceedings may arise from the same facts, but their purposes
 | Basis | Tort | Breach of contract |
 |---|---|---|
 | Source of duty | Imposed by law | Undertaken by agreement |
-| Persons protected | Often people generally (*in rem*) | Usually specific parties (*in personam*) |
+| Against whom is the right enforceable? | Often **in rem** (against everyone) | Generally **in personam** (against a particular person) |
 | Aim of damages | Restore the position the claimant would have occupied without the wrong | Give the benefit of promised performance |
 | Other remedies | Injunction against a nuisance | Specific performance in appropriate cases |
 

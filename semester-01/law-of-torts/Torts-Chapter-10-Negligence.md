@@ -42,14 +42,14 @@ Negligence is a breach of a legal duty to take reasonable care which causes lega
 
 1. **Duty of care:** The defendant must owe the claimant a duty to take reasonable care against the relevant risk.
 2. **Breach:** The defendant falls below the standard of care expected of a reasonable person in similar circumstances.
-3. **Causation:** The claimant must connect the breach to the injury. Ordinarily, would the injury have occurred even with reasonable care?
+3. **Causation** (link between breach and harm): The claimant must connect the breach to the injury. Ordinarily, would the injury have occurred even with reasonable care?
 4. **Damage:** The claimant must prove actual harm of a reasonably foreseeable kind, such as bodily injury or property damage.
 
 ### 3. Effect of contributory negligence
 
 1. **Claimant’s conduct:** The injured person also failed to take reasonable care for their own safety.
 2. **Causal contribution:** The carelessness must contribute to the accident or the extent of the injury. Unrelated misconduct does not reduce recovery.
-3. **Apportionment:** The court assesses the full loss and reduces compensation according to the claimant’s share of responsibility. It does not automatically divide blame equally.
+3. **Apportionment** (division of responsibility): The court assesses the full loss and reduces compensation according to the claimant’s share of responsibility. It does not automatically divide blame equally.
 
 ### 4. Rule of res ipsa loquitur
 
@@ -57,7 +57,7 @@ Negligence is a breach of a legal duty to take reasonable care which causes lega
 - **Ipsa** – Itself.
 - **Loquitur** – Speaks.
 
-The maxim means **“The thing speaks for itself.”** It allows a court to infer negligence from the circumstances where the precise cause is difficult for the claimant to prove.
+**Res ipsa loquitur** (the thing speaks for itself) allows a court to infer negligence from the circumstances where the precise cause is difficult for the claimant to prove.
 
 - **Unusual occurrence:** The accident ordinarily would not happen if reasonable care had been taken.
 - **Control:** The probable cause lay within the defendant’s management at the relevant time.
@@ -268,7 +268,7 @@ Summer 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
 ### 1. Meaning
 
-**Res ipsa loquitur** means **“The thing speaks for itself.”**
+**Res ipsa loquitur** (the thing speaks for itself).
 
 - **Res** – Thing.
 - **Ipsa** – Itself.
@@ -347,7 +347,7 @@ An old, dilapidated clock tower maintained by the Municipal Corporation collapse
 - **Ipsa** – Itself.
 - **Loquitur** – Speaks.
 
-The expression means **“The thing speaks for itself.”** The circumstances of an accident may provide evidence of negligence even if the victims cannot prove exactly how the structure failed.
+**Res ipsa loquitur** (the thing speaks for itself) applies here. The circumstances of an accident may provide evidence of negligence even if the victims cannot prove exactly how the structure failed.
 
 ### 4. Application to the given facts
 

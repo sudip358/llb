@@ -36,7 +36,7 @@ Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred
 ### 2. Essential principles
 
 1. **Hazardous activity:** The operation must create exceptional risks to workers or neighbours.
-2. **Non-delegable duty:** The enterprise cannot transfer its legal responsibility for safety by entrusting maintenance to an independent contractor.
+2. **Non-delegable duty** (responsibility that cannot be transferred): Hiring an independent maintenance contractor does not relieve the enterprise of its safety obligations.
 3. **Causal connection:** The claimant must show that the hazardous activity caused the injury. The location of the accident alone is insufficient.
 4. **No ordinary exceptions:** The traditional exceptions to *Rylands v. Fletcher* do not excuse the enterprise.
 5. **Compensation:** The award should reflect the harm and the enterprise’s resources to deter future harm.
@@ -89,7 +89,7 @@ Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred
 ### 2. Essential conditions
 
 1. **Accumulation:** The defendant brought or collected something likely to cause mischief if it escaped.
-2. **Non-natural use:** The use created an exceptional risk in the circumstances. Ordinary domestic water storage generally differs from a large industrial reservoir.
+2. **Non-natural use** (exceptional use of land): The use created an exceptional risk in the circumstances. Ordinary domestic water storage generally differs from a large industrial reservoir.
 3. **Escape:** The substance moved from an area under the defendant’s control to a place outside it.
 4. **Damage:** The escape caused harm of a reasonably foreseeable kind under the modern rule.
 
@@ -144,7 +144,7 @@ Strict liability under **Rylands v. Fletcher** does not require proof of neglige
 2. **Act of God:** An extraordinary natural event which reasonable foresight and precautions could not guard against may excuse the defendant. Ordinary seasonal rain is insufficient.
 3. **Act of a stranger:** An independent outsider causes the escape through an act the defendant could not reasonably anticipate or prevent.
 4. **Consent:** The claimant freely accepted the particular accumulation and risk. A common benefit may support an inference of consent but does not establish it automatically.
-5. **Statutory authority:** A statute may protect unavoidable consequences of authorised work. It does not ordinarily protect negligent execution.
+5. **Statutory authority** (power granted by legislation): A statute may protect unavoidable consequences of authorised work. It does not ordinarily protect negligent execution.
 
 ### 3. Illustration
 
@@ -204,7 +204,7 @@ A person who creates an exceptional risk by accumulating a dangerous thing on la
 ### 3. Essential conditions
 
 1. **Accumulation:** The defendant brings or collects something on the land. Even an ordinary substance like water can be dangerous in large quantities.
-2. **Non-natural use:** The court considers the quantity, location and purpose of storage. The use must create an unusual risk beyond ordinary use of the land.
+2. **Non-natural use** (exceptional use of land): The court considers the quantity, location and purpose of storage. The use must create an unusual risk beyond ordinary use of the land.
 3. **Escape:** The thing must move beyond the area under the defendant’s control. Injury wholly within the premises does not satisfy this particular requirement.
 4. **Causation and damage:** The escape must cause the loss claimed. Under the modern English rule, the kind of damage must also be reasonably foreseeable.
 

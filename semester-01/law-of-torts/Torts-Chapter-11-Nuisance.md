@@ -138,9 +138,9 @@ No standalone PYQ found · 5 marks suggested for revision
 ### 2. Remedies
 
 1. **Damages:** Compensation may cover reasonable repair costs and loss of ordinary enjoyment. Bills and photographs help establish the extent of physical damage.
-2. **Prohibitory injunction:** The court may restrain a continuing or recurring nuisance, for example by restricting noisy operations at night.
-3. **Mandatory injunction:** Where necessary, the court may require a positive step, such as removing an obstruction. Both forms of injunction are discretionary.
-4. **Abatement:** The affected person may remove the nuisance within lawful limits. Do only what is necessary, give notice where required and avoid needless damage. There is no general licence to enter neighbouring land.
+2. **Prohibitory injunction** (order to stop an act): The court may restrain a continuing or recurring nuisance, for example by restricting noisy operations at night.
+3. **Mandatory injunction** (order to take action): Where necessary, the court may require a positive step, such as removing an obstruction. Both forms of injunction are discretionary.
+4. **Abatement** (lawful removal of a nuisance): The affected person should do only what is necessary, give notice where required and avoid needless damage. There is no general licence to enter neighbouring land.
 5. **Public remedy:** *Ratlam* concerned enforcement of municipal sanitation duties, not compensation for private loss.
 
 ### 3. Illustration

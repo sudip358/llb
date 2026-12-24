@@ -43,15 +43,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### 2. Modes of discharge
 
-1. **Waiver or election:** A person may knowingly give up a right or finally choose one of two inconsistent remedies. Compatible remedies need not be abandoned.
+1. **Waiver or election** (giving up a right or choosing between alternatives): A person may knowingly give up a right or finally choose one of two inconsistent remedies. Compatible remedies need not be abandoned.
 2. **Release:** A valid release frees the wrongdoer within its terms. Check which injuries and parties it covers.
-3. **Accord and satisfaction:** Accord is the agreement to settle. Satisfaction is the accepted performance, such as completing a repair in full settlement.
+3. **Accord and satisfaction** (settlement agreement and its performance): Accord is the agreement to settle. Satisfaction is the accepted performance, such as completing a repair in full settlement.
 4. **Final judgment:** A successful claim merges in the decree. The claimant must enforce it instead of suing again. Section 11 CPC prevents the same parties from reopening an issue finally decided, if its conditions are met.
 5. **Limitation:** Section 3 of the Limitation Act generally bars a late suit, subject to statutory exceptions. Under Section 27, expiry of the time to sue for possession can also end the right to that property.
 
 ### 3. Death and the common-law maxim
 
-*Actio personalis moritur cum persona* means that a personal action dies with the person. The rule is limited in India.
+*Actio personalis moritur cum persona* (a personal action dies with the person) states the traditional rule. The rule is limited in India.
 
 - **Actio:** Action.
 - **Personalis:** Personal.
@@ -114,7 +114,7 @@ Identify the later event. Decide whether it ends liability, prevents another sui
 
 ### 1. Meaning
 
-*Actio personalis moritur cum persona* means **a personal action dies with the person**.
+**Actio personalis moritur cum persona** (a personal action dies with the person).
 
 - **Actio:** Action.
 - **Personalis:** Personal.

@@ -37,7 +37,7 @@ Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP
 
 1. **Direct consequence:** The older test in *Re Polemis* covered direct consequences of a negligent act even if the kind of damage was unexpected.
 2. **Reasonable foreseeability:** Modern negligence law asks whether a reasonable person could have foreseen the kind of harm when the breach occurred. The precise sequence need not be predicted.
-3. **Thin skull rule:** Once bodily injury of the relevant kind is foreseeable, the defendant takes the victim as found, including unusual vulnerability.
+3. **Thin skull rule** (take the victim as found): Once bodily injury of the relevant kind is foreseeable, the defendant may be liable for the full injury even if the victim was unusually vulnerable.
 
 ### 3. Illustration
 
@@ -91,7 +91,7 @@ Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
 ### 2. How causation is established
 
-1. **Factual causation:** Apply the “but for” test. Would the claimant have suffered the same harm even if the defendant had taken reasonable care?
+1. **Factual causation** (the “but for” test): Would the claimant have suffered the same harm even if the defendant had taken reasonable care?
 2. **Effect of the answer:** If the harm would have occurred anyway, the breach is ordinarily not its factual cause. If proper care would have prevented it, factual causation is established.
 3. **Intervening events:** An independent later event may break the chain of responsibility. A normal response to the original danger ordinarily does not.
 4. **Remoteness:** Even where the breach caused the loss, the court considers whether the kind of damage was reasonably foreseeable.
@@ -137,7 +137,7 @@ Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred
 
 ### 1. Meaning
 
-**Novus actus interveniens** means **“a new intervening act.”**
+**Novus actus interveniens** (a new intervening act).
 
 - **Novus** – New.
 - **Actus** – Act.

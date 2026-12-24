@@ -44,7 +44,7 @@ A **general defence** is a ground on which a defendant may resist a tort claim. 
 
 ### 2. General defences
 
-1. **Consent (*volenti non fit injuria*):** A person who freely accepts a known risk generally cannot complain when that very risk occurs.
+1. **Volenti non fit injuria** (no legal wrong to one who freely consents): A person who freely accepts a known risk generally cannot complain when that very risk occurs.
    - **Volenti:** To one willing.
    - **Non:** Not.
    - **Fit:** Is done.
@@ -111,7 +111,7 @@ A defence succeeds only when the facts meet its conditions and the defendant sta
 
 ### 1. Meaning
 
-**Volenti non fit injuria** means that no legal wrong is done to one who consents.
+**Volenti non fit injuria** (no legal wrong to one who freely consents).
 
 - **Volenti:** To a willing person.
 - **Non:** Not.
@@ -164,7 +164,7 @@ The defence depends on free agreement to the risk, not knowledge alone.
 
 ### 1. Meaning
 
-**Volenti non fit injuria** means that no legal wrong is done to a person who freely accepts the particular act or risk complained of.
+**Volenti non fit injuria** (no legal wrong to one who freely consents) applies only to the act or risk actually accepted.
 
 - **Volenti:** To a willing person.
 - **Non:** Not.
@@ -233,7 +233,7 @@ Consent protects the defendant only against the risk freely accepted, not a diff
 
 ### 1. Meaning of the statement
 
-The law distinguishes awareness of danger from agreement to bear it. The maxim is *volenti non fit injuria*, not *scienti non fit injuria*.
+The law distinguishes awareness of danger from agreement to bear it. The defence is *volenti non fit injuria* (free acceptance of the risk), not *scienti non fit injuria* (the mistaken idea that knowledge alone is enough).
 
 - **Scienti:** To one who knows.
 - **Volenti:** To a willing person.
@@ -308,7 +308,7 @@ The statement is correct. Knowledge is necessary for informed acceptance, but it
 
 ### 1. Meaning
 
-1. **Act of God:** An extraordinary natural event alone causes damage which reasonable foresight and care could not prevent. The Latin expression is *vis major*.
+1. **Act of God:** An extraordinary natural event alone causes damage which reasonable foresight and care could not prevent. The Latin expression is *vis major* (superior force).
    - **Vis:** Force.
    - **Major:** Greater.
 2. **Inevitable accident:** An occurrence which reasonable care, caution and skill could not prevent. Human activity may be involved even though nobody was negligent.

@@ -99,7 +99,7 @@ Ali can sue for assault without proving physical injury or financial loss.
 
 ### 4. Remedies
 
-Battery is **actionable per se**, meaning that the interference itself supports an action.
+Battery is **actionable per se** (without proof of actual damage), meaning that the interference itself supports an action.
 
 - **Per:** by.
 - **Se:** itself.
@@ -152,7 +152,7 @@ All three acts are batteries on the stated assumptions. Compensation depends on 
 2. **Means:** A locked door, physical force or a credible threat of immediate force may prevent departure. Prison walls are unnecessary.
 3. **Duration:** Even brief confinement can suffice. Its length affects the amount of compensation.
 4. **Authority:** A lawful arrest justifies detention only within the limits of the power exercised.
-5. **Relief:** Civil damages do not require proof of lost wages. During detention, a court may examine its legality and order release through **habeas corpus**.
+5. **Relief:** Civil damages do not require proof of lost wages. During detention, a court may examine its legality and order release through **habeas corpus** (produce the detained person before the court).
 
 - **Habeas:** you may have or produce.
 - **Corpus:** the body of the detained person.
@@ -205,13 +205,13 @@ Neha need not attempt a dangerous escape before suing.
 ### 3. How the court determines meaning
 
 1. **Context:** Read the whole communication, including any headline, picture and explanation. A rude expression in a quarrel may be mere abuse rather than a charge of misconduct.
-2. **Innuendo:** Apparently innocent words may convey a damaging meaning to readers who know special facts. The claimant must plead and prove those facts and the relevant readers’ knowledge.
+2. **Innuendo** (indirect meaning): Apparently innocent words may convey a damaging meaning to readers who know special facts. The claimant must plead and prove those facts and the relevant readers’ knowledge.
 3. **Intention:** A deliberate wish to injure is generally unnecessary in civil defamation. The question is what reasonable recipients understood, not simply what the writer meant.
 
 ### 4. Forms, defences and relief
 
-- **Libel:** Defamation in a lasting form, such as a newspaper notice or written online post.
-- **Slander:** Defamation in a passing form, usually speech.
+- **Libel** (defamation in lasting form): Examples include a defamatory newspaper notice or written online post.
+- **Slander** (defamation in temporary form): An example is a defamatory remark spoken to a third person.
 - **Defences:** Substantial truth, fair comment on true facts concerning a matter of public interest and privilege may defeat liability. Calling a factual accusation an opinion does not make it fair comment.
 - **Relief:** General damages may compensate injury to reputation. A particular financial loss must be specifically claimed and proved. An injunction may prevent threatened repetition.
 
@@ -442,7 +442,7 @@ Both require a defamatory meaning concerning an identifiable claimant communicat
 | **Example** | Printed accusation of fraud | Oral accusation at a meeting |
 | **Traditional English rule** | No proof of special damage required | Special damage generally required unless an exception applied |
 
-### 3. Meaning of actionable per se
+### 3. Actionable per se (without proof of actual damage)
 
 - **Per:** by.
 - **Se:** itself.
@@ -499,7 +499,7 @@ The jeweller falls within the traditional trade exception. In India, the court m
 
 ### 1. Meaning
 
-**Innuendo** means “by hinting”. It is a defamatory meaning conveyed indirectly. Apparently innocent words can harm a person’s reputation when read with facts known to particular readers.
+**Innuendo** (an implied meaning) can convey a defamatory allegation indirectly. Apparently innocent words can harm a person’s reputation when read with facts known to particular readers.
 
 ### 2. Kinds
 

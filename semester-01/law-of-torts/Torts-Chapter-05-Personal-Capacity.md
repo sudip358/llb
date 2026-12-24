@@ -33,7 +33,7 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 1. **Individuals:** A competent adult may sue for infringement of a personal or property right. Marriage or conviction does not by itself take away that right.
 2. **Companies:** Section 9 of the Companies Act, 2013 allows a registered company to sue in its own name for injury to its property or business.
-3. **Minors:** Under Order XXXII CPC, a next friend sues in the child’s name. The claim belongs to the child.
+3. **Minors:** Under Order XXXII CPC, a *next friend* (a minor’s representative in bringing a suit) sues in the child’s name. The claim belongs to the child.
 4. **Mental incapacity:** Rule 15 covers persons adjudged of unsound mind. It also extends safeguards where the court finds on inquiry that mental infirmity prevents someone from protecting their interests.
 5. **Insolvency:** A receiver may control claims concerning property vested in the receiver. Purely personal injury claims normally remain with the individual.
 6. **Foreigners:** Under Section 83 CPC, alien friends may sue. Enemy aliens may sue if resident in India with Central Government permission, not if abroad or resident here without permission.
@@ -218,7 +218,7 @@ Identify whose right was harmed and who may act for that person. Mira cannot rec
 
 ### 2. Doctrine of unity of spouses
 
-1. **Meaning:** Under the old English doctrine of **coverture**, husband and wife were treated as one legal person represented by the husband.
+1. **Meaning:** Under the old English doctrine of **coverture** (historical legal unity of spouses), husband and wife were treated as one legal person represented by the husband.
 2. **Effect on litigation:** The husband generally had to join proceedings involving his wife. The fiction also restricted tort claims between spouses because one legal person could not ordinarily sue itself.
 3. **Change:** English legislation later removed these general disabilities. The historical fiction is not the general rule governing Indian civil suits.
 
@@ -256,7 +256,7 @@ A neighbour carelessly damages Meera’s sewing machine. Meera sues and later ma
 
 **Pratibha Rani v Suraj Kumar (Supreme Court)**
 
-**Facts:** A wife alleged that her entrusted stridhan was withheld.
+**Facts:** A wife alleged that her entrusted *stridhan* (a woman’s own property) was withheld.
 
 **Judgment:** The majority restored her criminal complaint. It did not convict or award tort damages.
 

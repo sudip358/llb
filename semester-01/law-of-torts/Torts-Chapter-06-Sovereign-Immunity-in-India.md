@@ -31,7 +31,7 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 ### 1. Meaning and constitutional basis
 
-**Sovereign immunity** is a limited defence by which the State may resist a civil claim for damages arising from the exercise of certain powers peculiar to government.
+**Sovereign immunity** (limited protection from civil liability) allows the State to resist a civil claim for damages arising from the exercise of certain powers peculiar to government.
 
 1. **Origin:** The English maxim “the King can do no wrong” did not give the East India Company complete protection for its commercial activities.
 2. **Article 300:** The Union of India and the States may sue and be sued in their respective names. The provision continues earlier rules of liability subject to legislation. It does not itself establish negligence.

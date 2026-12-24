@@ -42,13 +42,13 @@ A person may deliberately perform an act without intending to cause harm. In dec
 
 The word **malice** has two distinct meanings:
 
-- **Malice in law:** Deliberately doing a wrongful act without lawful justification. Personal hostility need not be proved.
-- **Malice in fact:** Acting from an improper purpose, such as revenge. The court may infer it from threats, correspondence or conduct.
+- **Malice in law** (wrong without lawful excuse): Deliberately doing a wrongful act without lawful justification. Personal hostility need not be proved.
+- **Malice in fact** (improper purpose): Revenge is one example. The court may infer purpose from threats, correspondence or conduct.
 
 **When does actual malice matter?**
 
 1. **Malicious prosecution:** The claimant must prove that the defendant instituted the prosecution maliciously and without reasonable and probable cause. The proceedings must have ended in the claimant’s favour and caused damage.
-2. **Defamation:** A communication made on an occasion of qualified privilege may lose that protection if the claimant proves actual malice.
+2. **Defamation:** A communication made on an occasion of qualified privilege (conditional protection) may lose that protection if the claimant proves actual malice.
 
 ### 4. Place of motive
 
@@ -179,8 +179,8 @@ In tort law, **malice** does not always mean personal hatred. It may refer to a 
 
 ### 3. Legal effect
 
-- **Malice in law:** A person cannot justify a deliberate infringement merely by denying ill will.
-- **Malice in fact:** In malicious prosecution, the claimant must establish an improper purpose. Failure of the prosecution alone is insufficient.
+- **Malice in law** (wrong without lawful excuse): A person cannot justify a deliberate infringement merely by denying ill will.
+- **Malice in fact** (improper purpose): In malicious prosecution, the claimant must establish an improper purpose. Failure of the prosecution alone is insufficient.
 
 ### 4. Illustration
 
@@ -299,9 +299,9 @@ These terms describe three ways of breaking a legal duty.
 
 ### 2. Three forms of wrongful conduct
 
-1. **Malfeasance:** Doing an act that is itself unlawful. The wrong lies in doing it at all, regardless of how carefully it was performed.
-2. **Misfeasance:** Performing a lawful act in an improper manner. The person may have authority to act but fails to exercise the required care.
-3. **Nonfeasance:** Failing to perform an act required by a legal duty. A moral duty to help, without a corresponding legal duty, is insufficient.
+1. **Malfeasance** (wrongful act): The wrong lies in doing the prohibited act at all, regardless of how carefully it was performed.
+2. **Misfeasance** (improper performance): The person may have authority to act but fails to exercise the required care.
+3. **Nonfeasance** (failure to act despite a duty): The law must require the person to act. A moral duty to help is insufficient.
 
 ### 3. Illustration and distinction
 
