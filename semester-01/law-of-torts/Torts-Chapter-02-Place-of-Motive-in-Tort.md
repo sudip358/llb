@@ -441,65 +441,88 @@ Mental elements play an important role in determining tortious liability. Howeve
 
 **Nov 2022, scheme unknown, Q1(a) · 5 marks inferred | Summer 2024 CBCS NEP Q1(b) · 5 marks inferred**
 
+### What does this question mean?
+
+The examiner wants to know the difference between **doing a wrong act, doing a right act in a wrong manner and not doing an act which is legally required.**
+
 ### 1. Introduction
 
-Legal duties can be broken in three ways.
+Under the Law of Torts, a person may be held liable for committing a wrongful act or failing to perform a legal duty. Such conduct can be classified into three categories.
 
-### 2. Three forms of wrongful conduct
+### 2. Malfeasance (Doing a Wrongful Act)
 
-1. **Malfeasance (doing a wrongful act):** The act is prohibited by law. Even if the work is done carefully, the act itself is wrong.
+Malfeasance means doing an act which is unlawful or prohibited by law. The act itself is wrongful, irrespective of how carefully it is performed.
 
-2. **Misfeasance (doing a lawful act improperly):** The person is allowed to do the work but does it carelessly. The fault lies in how the work is done.
+**Example:** A contractor digs a trench on B's private land without permission or legal authority.
 
-3. **Nonfeasance (failure to act):** The person does nothing when the law requires action. A moral duty to help is not enough.
+### 3. Misfeasance (Doing a Lawful Act Improperly)
 
-### 3. Illustration and distinction
+Misfeasance means performing a lawful act in an improper or negligent manner. The person has the right to perform the act but performs it carelessly.
 
-A contractor digs a trench near a footpath.
+**Example:** A contractor has permission to dig a trench but installs a loose safety barrier which falls on a pedestrian.
 
-| Conduct | Example | What went wrong? |
-|---|---|---|
-| Malfeasance | Digs on private land without permission or authority | The act itself |
-| Misfeasance | Puts up a loose barrier | The way it was done |
-| Nonfeasance | Fails to put up a required barrier | Nothing was done |
+### 4. Nonfeasance (Failure to Perform a Legal Duty)
 
-#### Visual Explanation
+Nonfeasance means failure to perform an act which a person is legally bound to perform.
+
+A mere failure to perform a moral duty does not ordinarily create legal liability.
+
+**Example:** A contractor is legally required to install a safety barrier around a trench but fails to install one.
+
+### 5. Visual Explanation
 
 ```text
-              A contractor digs a trench
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-   Malfeasance        Misfeasance        Nonfeasance
-        │                  │                  │
-  Forbidden act     Bad performance     Duty omitted
-        │                  │                  │
-  Digs without       Fits a loose     Omits a required
-    authority           barrier            barrier
+              A Contractor Digs a Trench
+                          │
+        ┌─────────────────┼─────────────────┐
+        │                 │                 │
+   Malfeasance       Misfeasance       Nonfeasance
+        │                 │                 │
+   Wrongful Act      Improper Act      Failure to Act
+        │                 │                 │
+   No permission     Permission        Permission
+     to dig            to dig            to dig
+        │                 │                 │
+   Digs illegally    Installs faulty   Does not install
+                     safety barrier    required barrier
 ```
 
-#### Memory Trick
+### 6. Difference Between the Three
 
-- **Malfeasance = Galat kaam kiya.** (Wrongful act.)
-- **Misfeasance = Sahi kaam galat tareeke se kiya.** (Improper performance.)
-- **Nonfeasance = Zaroori kaam nahin kiya.** (Omission of a legal duty.)
+| Basis | Malfeasance | Misfeasance | Nonfeasance |
+|---|---|---|---|
+| Meaning | Doing a wrongful act | Doing a lawful act improperly | Failure to perform a legal duty |
+| Nature | Illegal act | Improper performance | Omission |
+| Fault | Act itself | Manner of doing the act | Failure to act |
+| Example | Illegal digging | Faulty barrier | No required barrier |
 
-### 4. Importance of legal duty
+### 7. Conclusion
 
-- **Contractor:** Creating the danger may give the contractor a duty to guard the trench.
-- **Passer-by:** Seeing the trench does not ordinarily create the same duty.
+Thus, malfeasance refers to a wrongful act, misfeasance refers to improper performance of a lawful act, and nonfeasance refers to failure to perform a legal duty. Each may give rise to tortious liability when the necessary legal conditions are satisfied.
 
-### 5. Case law – Regional Transport Officer v. P.S. Rajendran (2009)
+---
+
+### Memory Trick
+
+| Term | Hindi Memory Trick | English Meaning |
+|---|---|---|
+| **Malfeasance** | Galat kaam karna. | Doing a wrong act |
+| **Misfeasance** | Sahi kaam galat tareeke se karna. | Doing a right act wrongly |
+| **Nonfeasance** | Jo kaam karna zaroori tha, woh nahi karna. | Failure to perform a legal duty |
+
+#### Easiest way to remember
+
+- **MAL = Wrong Act**
+- **MIS = Wrong Method**
+- **NON = No Action**
+
+#### Additional case for revision – Regional Transport Officer v. P.S. Rajendran (2009)
 
 **Facts:** Officials seized a vehicle over unpaid tax.
 
 **Judgment:** The Madras High Court set aside the damages award against the officials who acted within their statutory powers.
 
 **Principle:** Check the legal authority for the act before treating it as wrongful.
-
-### 6. Conclusion
-
-For negligence, the breach must also cause damage.
 
 **Quick revision:** Wrong act · bad performance · failure to act.
 
