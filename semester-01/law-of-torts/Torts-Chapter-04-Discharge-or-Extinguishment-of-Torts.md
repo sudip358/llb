@@ -96,7 +96,7 @@ When the injured person fails to file a suit within the time prescribed under th
 
 In certain personal torts, the death of the plaintiff (injured person) or defendant (wrongdoer) brings the claim to an end.
 
-This is based on the following Latin maxim.
+This is based on the following Latin maxim (legal principle).
 
 ---
 
