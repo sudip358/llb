@@ -286,80 +286,144 @@ The same act may show both kinds of malice, but proving one does not automatical
 
 **Summer 2025 CBCS NEP Q3 · 10 marks**
 
-### 1. Definition of tort
+**What does this question mean?**
 
-Under **Section 2(m) of the Limitation Act, 1963**, a tort means “a civil wrong which is not exclusively the breach of a contract or the breach of a trust”.
+The examiner wants to know whether a person's intention, motive, knowledge or state of mind is necessary to hold them liable under the Law of Torts.
 
-The duty arises by law. The usual remedy is **unliquidated damages**, meaning compensation assessed by the court.
+---
 
-### 2. Meaning of mental elements
+### 1. Introduction
 
-**Mental elements** refer to what a person intended, knew or believed while acting. The proof required depends on the tort.
+The Law of Torts deals with civil wrongs and provides compensation to persons whose legal rights have been violated.
 
-### 3. When the defendant’s state of mind matters
+In certain torts, the mental condition of the wrongdoer is important, whereas in others, a person may be held liable even without any intention to cause harm.
 
-1. **Intention:** A person who deliberately pushes someone without lawful justification may commit battery (unlawful physical contact). It is not necessary to prove that the person also intended the resulting injury.
+### 2. Definition of Tort
 
-2. **Knowledge and recklessness:** In deceit (fraudulent misrepresentation), a person makes a false statement knowing it is false, without believing it, or without caring whether it is true. An honest mistake alone is not fraud.
+According to **Section 2(m) of the Limitation Act, 1963**:
 
-3. **Intention to make someone act on a lie:** In deceit, a seller might lie about mileage to persuade someone to buy a car. The buyer must rely on that lie and suffer loss.
+> “Tort means a civil wrong which is not exclusively the breach of a contract or the breach of a trust.”
 
-4. **Motive:** This means the reason for acting. A shopkeeper may reduce prices to take customers away from a rival. A bad motive alone does not make fair competition unlawful.
+In simple words, a tort is a civil wrong arising from the breach of a legal duty for which the injured person can claim compensation.
 
-5. **Malice:** In malicious prosecution, the person bringing the claim must prove an improper purpose, such as revenge. This is **malice in fact**. **Malice in law** means deliberately doing a wrong without lawful excuse.
+### 3. Meaning of Mental Elements
 
-### 4. When intention to cause harm is unnecessary
+Mental elements refer to the state of mind of a person at the time of committing a wrongful act.
 
-- **Negligence:** Did the person take reasonable care? The injured person must prove a duty of care, a breach of that duty and damage caused by the breach.
-- **Strict liability:** Under *Rylands v. Fletcher*, a person may be liable when a dangerous thing stored on land for an unusual use escapes and causes foreseeable damage. Negligence need not be proved, but certain defences are available.
-- **Absolute liability:** In India, an enterprise must compensate people harmed by its hazardous activity. It cannot rely on the usual exceptions to strict liability.
+They help determine whether the person acted intentionally, maliciously, knowingly or negligently.
 
-### 5. Illustration
+### 4. Position of Mental Elements in Tort
 
-Neha reads a message while driving and hits a cyclist. Did her carelessness cause the injury?
+#### 1. Intention (Doing an act deliberately)
 
-#### Visual Explanation
+Intention means deliberately performing an act or bringing about a particular result.
+
+In certain torts, such as assault and battery, intention plays an important role.
+
+**Example:** A deliberately pushes B without lawful justification. A may be liable for battery even if he did not intend to cause serious injury.
+
+#### 2. Motive (Reason behind an act)
+
+Motive means the reason that encourages a person to perform an act. It may be good or bad.
+
+Generally, a bad motive does not make a lawful act unlawful, and a good motive does not make an unlawful act lawful.
+
+**Example:** A opens a shop near B's shop to reduce B's business. A is not liable merely because of his bad motive.
+
+#### 3. Malice (Improper purpose or wrongful conduct)
+
+Malice is of two kinds:
+
+- **Malice in Law:** Deliberately committing a wrongful act without lawful justification.
+- **Malice in Fact:** Acting with an improper purpose, such as hatred or revenge.
+
+Malice becomes particularly important in malicious prosecution.
+
+#### 4. Knowledge and Recklessness
+
+Knowledge means being aware of a particular fact. Recklessness means acting without caring whether something is true or false in the context of deceit.
+
+**Example:** A knowingly makes a false statement to persuade B to purchase a defective car. If B relies on it and suffers loss, A may be liable for deceit (fraud).
+
+#### 5. Negligence (Failure to take reasonable care)
+
+Negligence occurs when a person fails to exercise reasonable care and thereby causes damage to another person.
+
+An intention to cause injury is not necessary.
+
+**Example:** A driver uses his mobile phone while driving and injures a pedestrian.
+
+#### 6. Liability Without Fault
+
+In certain cases, a person may be held liable without proof of intention or negligence.
+
+- **Strict Liability:** Established in *Rylands v. Fletcher (1868)*, subject to certain exceptions.
+- **Absolute Liability:** Established in *M.C. Mehta v. Union of India (1987)* for hazardous enterprises, without the traditional exceptions to strict liability.
+
+### 5. Visual Explanation
 
 ```text
-           Neha’s car hits a cyclist
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-  Deliberate contact       Distracted driving
-           │                        │
-  Did she aim at him?     Did she fail to take
-                                  care?
-           │                        │
-   Consider battery      Prove breach, cause and
-                                 damage
+                 Mental Elements in Tort
+                           │
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+    Intention            Motive             Malice
+        │                  │                  │
+      What?               Why?          Bad purpose?
+        │                  │                  │
+    To push B          To take            Desire to
+                        revenge             harm B
+
+        ┌──────────────────┼──────────────────┐
+        │                  │                  │
+    Knowledge          Negligence         No Fault
+        │                  │                  │
+   Was he aware?      Did he take       Is fault
+                     proper care?       necessary?
+        │                  │                  │
+   Knows the         Careless           Strict and
+   statement         driving             absolute
+    is false                             liability
 ```
 
-#### Memory Trick
+### 6. Landmark Case Laws
 
-- **Jaan-boojhkar kiya ya dhyaan nahin diya?** (Intention or negligence?)
-- **Kuch daavon mein galti saabit karna zaroori nahin.** (Some claims do not require proof of fault.)
+#### A. Samira Kohli v. Dr. Prabha Manchanda (2008)
 
-### 6. Leading cases
+**Facts:** A doctor performed additional surgery without the patient's consent when no emergency required it.
 
-**A. Samira Kohli v. Dr. Prabha Manchanda (2008)**
+**Judgment:** The Supreme Court awarded compensation to the patient.
 
-**Facts:** A doctor performed additional surgery without the patient’s consent or an emergency justifying it.
+**Principle:** A good motive cannot justify an unauthorised act.
 
-**Judgment:** The Supreme Court awarded compensation for the unauthorised procedure.
+#### B. M.C. Mehta v. Union of India (1987)
 
-**Principle:** A good motive cannot replace consent.
+**Facts:** Oleum gas escaped from an industrial plant in Delhi, causing death and injuries.
 
-**B. M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+**Judgment:** The Supreme Court established the principle of absolute liability.
 
-**Facts:** Oleum gas escaped from a factory in Delhi.
-
-**Judgment:** The Supreme Court recognised an absolute, non-delegable duty of safety and directed arrangements for separate compensation claims.
-
-**Principle:** Proof of reasonable care does not excuse the enterprise.
+**Principle:** Hazardous enterprises may be held liable for harm caused by their hazardous activities without proof of negligence.
 
 ### 7. Conclusion
 
-Some torts require proof of intention. Others depend on a failure to take care. In certain cases, liability arises even without fault.
+Mental elements play an important role in determining tortious liability. However, their presence is not necessary in every tort. Liability depends upon the nature of the wrongful act and the legal principles applicable to it.
+
+---
+
+### Memory Trick
+
+| Mental element | Hindi memory trick | Meaning |
+|---|---|---|
+| **Intention** | Kya karna hai? | What? |
+| **Motive** | Kyun karna hai? | Why? |
+| **Malice in Fact** | Galat niyat se karna. | Improper purpose |
+| **Knowledge** | Pehle se pata tha. | Awareness |
+| **Recklessness** | Sach ya jhooth ki parwah nahi. | Disregard for truth in deceit |
+| **Negligence** | Dhyaan nahi diya. | Lack of reasonable care |
+| **No-fault liability** | Galti saabit karna zaroori nahi. | Proof of fault unnecessary |
+
+**Remember:** *Har tort mein galat niyat hona zaroori nahi hai.*  
+(A wrongful intention is not necessary in every tort.)
 
 **Quick revision:** Purpose, knowledge, carelessness or no fault required.
 
