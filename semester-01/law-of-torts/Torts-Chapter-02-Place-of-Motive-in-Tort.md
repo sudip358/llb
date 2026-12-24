@@ -28,52 +28,75 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### 1. Introduction
 
-Two people may intend the same act for different reasons. The court asks which state of mind the particular wrong requires.
+A person may deliberately perform an act without intending to cause harm. In deciding liability, courts distinguish **what the person intended**, **why the person acted** and **whether the purpose was improper**.
 
-### 2. Definition
+### 2. Place of intention
 
-**Intention** means aiming at an act or result. **Motive** means the reason for doing it. **Malice** may mean an improper purpose or a deliberate wrong without lawful excuse (Dilip Kumar Ray).
+**Intention** means a conscious decision to do an act or bring about a particular result.
 
-### 3. Illustration
+1. **Intentional torts:** In battery, the defendant intentionally applies force to another person without consent or lawful justification. A deliberate push may be enough even if no injury was intended.
+2. **Mistake:** A person who deliberately enters another’s land may commit trespass despite honestly believing it to be their own.
+3. **Negligence:** Intention to injure is unnecessary. Liability may arise when a breach of the duty to take reasonable care causes damage.
 
-Rani deliberately enters Dev’s locked garden to photograph flowers. She wants to make him a gift. Without permission or other justification, her kindness does not excuse the entry.
+### 3. Place of malice
+
+The word **malice** has two distinct meanings:
+
+- **Malice in law:** Deliberately doing a wrongful act without lawful justification. Personal hostility need not be proved.
+- **Malice in fact:** Acting from an improper purpose, such as revenge. The court may infer it from threats, correspondence or conduct.
+
+**When does actual malice matter?**
+
+1. **Malicious prosecution:** The claimant must prove that the defendant instituted the prosecution maliciously and without reasonable and probable cause. The proceedings must have ended in the claimant’s favour and caused damage.
+2. **Defamation:** A communication made on an occasion of qualified privilege may lose that protection if the claimant proves actual malice.
+
+### 4. Place of motive
+
+**Motive** is the reason that prompts a person to act.
+
+- **Bad motive:** Personal dislike does not by itself make lawful competition a tort.
+- **Good motive:** A desire to help does not by itself justify interference with another person’s rights.
+
+### 5. Illustration
+
+Rani enters Dev’s private garden without permission or lawful authority to photograph flowers for a surprise gift.
 
 ```text
-        Rani enters Dev’s garden
-                   |
-       Did Dev allow this entry?
-               /        \
-            YES          NO
-             |            |
- Within permission        Trespass
+Deliberate entry into Dev’s garden
+              ↓
+Permission or other lawful justification?
+├─ Yes → Entry lawful within its scope
+└─ No  → Friendly motive is no defence
+         └─ Trespass despite no spite
 ```
 
-### 4. How the three elements affect liability
+| Question | Answer |
+|---|---|
+| What did Rani intend? | To enter the garden. |
+| What was her motive? | To make a gift. |
+| Was there malice in fact? | Nothing suggests an improper purpose. |
 
-1. **Intention.** For trespass to land, the entry must be voluntary. Rani need not intend damage or know that Dev owns the garden.
-2. **Motive.** A spiteful reason alone does not normally make a lawful act wrongful. A good reason alone does not excuse a wrong.
-3. **Malice in fact.** Revenge can show an improper purpose, but revenge alone does not prove malicious prosecution.
+### 6. Leading cases
 
-   **What else must be proved?** The defendant brought the prosecution without reasonable and probable cause. It ended in the claimant’s favour, and the claimant suffered damage.
-4. **Malice in law.** Deliberately violating a right without lawful excuse need not involve hatred. The label cannot replace proof of the tort.
-5. **Other wrongs.** A careless driver may be negligent without intending injury. In an appropriate defamation claim, proof of actual malice can defeat qualified privilege.
+**A. Samira Kohli v. Dr. Prabha Manchanda (2008)**
 
-| Basis | Intention | Motive | Malice in fact |
-| --- | --- | --- | --- |
-| Question | What did she mean to do? | Why? | Was the purpose improper? |
-| Rani | Enter | Give a present | No spite shown |
+**Facts:** During a diagnostic procedure, a doctor performed additional surgery without the adult patient’s consent. No emergency required immediate surgery.
 
-**Which fact changes the answer?:** Rani’s wish to give a present explains her motive. Her decision to enter proves the entry was deliberate. A different motive would not give her permission. If Dev had invited her in, the same deliberate entry would normally be lawful within the invitation.
+**Judgment:** The Supreme Court awarded the patient compensation for the unauthorised surgery.
 
-### 5. Case law · Samira Kohli v Dr Prabha Manchanda (Supreme Court)
+**Principle:** A beneficial motive cannot substitute for valid consent.
 
-1. **Facts:** A doctor removed an adult patient’s uterus and ovaries during a diagnostic procedure. Her mother agreed while the patient was under anaesthesia.
-2. **Held:** The Court partly allowed the patient’s claim. No emergency justified proceeding without her own authority.
-3. **Principle:** A beneficial purpose cannot replace valid consent.
+**B. West Bengal State Electricity Board v. Dilip Kumar Ray (2006)**
 
-### 6. Conclusion
+**Facts:** An engineer alleged that disciplinary action was taken for an improper purpose.
 
-Rani intended the entry. Her friendly motive neither gives permission nor makes proof of hatred necessary.
+**Judgment:** The Supreme Court set aside the award because the finding rested on conjecture.
+
+**Principle:** Malice must be supported by evidence.
+
+### 7. Conclusion
+
+Intention concerns the act, motive explains the reason, and actual malice concerns improper purpose. Their legal importance depends on the tort alleged.
 
 **Quick revision:** Act → reason → improper purpose → test the particular tort.
 
@@ -88,47 +111,45 @@ Rani intended the entry. Her friendly motive neither gives permission nor makes 
 
 **Winter 2024 CBCS NEP Q9(a) · 10 marks shared with Q9(b), split unknown**
 
-### 1. Introduction
+### 1. Meaning
 
-A claimant generally proves a violation of a right, not the defendant’s private feelings.
+**Motive** is the reason for doing an act. Intention answers **“What did the person mean to do?”** Motive answers **“Why?”**
 
-### 2. Definition
+### 2. General rule
 
-**Motive** is the reason behind an intended act. An improper purpose matters where the legal test makes it relevant, as in Dilip Kumar Ray.
+Motive is generally immaterial in tort.
 
-### 3. Illustration
+1. **Bad motive:** Spite alone cannot turn an otherwise lawful act into a tort.
+2. **Good motive:** A wish to help cannot, by itself, excuse an unlawful entry onto another’s land.
 
-Asha lowers her tea price to attract customers away from Bala. Assume ordinary lawful competition. If she also tells buyers a damaging lie about his hygiene, the publication raises a separate claim.
+### 3. When motive matters
+
+1. **Malicious prosecution:** Using criminal proceedings for revenge may establish malice. The claimant must separately prove absence of reasonable and probable cause as well as a favourable termination of the proceedings and resulting damage.
+2. **Defamation:** An honest report to a person with a corresponding duty or interest may enjoy qualified privilege. Proof of actual malice can defeat this defence.
+3. **Private nuisance:** Making noise solely to disturb a neighbour may help show that the interference was unreasonable.
+
+### 4. Illustration
+
+Asha lowers her prices because she dislikes Bala. Bala loses customers. Asha’s dislike alone does not make fair competition unlawful.
 
 ```text
-        Asha competes for buyers
-                   |
-       False attack on Bala too?
-               /        \
-            YES          NO
-             |            |
-  Check defamation    Price cut lawful
+Asha wants to hurt Bala’s business
+├─ Lawful price cut → No tort from spite alone
+└─ False attack on Bala’s reputation
+   └─ Examine defamation and any defence
 ```
 
-### 4. General rule and exceptions
+### 5. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
 
-1. **Bad motive.** Even personal dislike does not by itself give Bala a right to damages for lost sales.
-2. **Good motive.** A person who enters another’s shop without authority cannot rely only on a wish to help. Check consent or necessity separately.
-3. **Malicious prosecution.** Using proceedings for revenge may prove improper purpose. Absence of reasonable cause and the other elements still require proof.
-4. **Qualified privilege.** A report made to someone with a corresponding duty or interest may be protected. Proof of actual malice can defeat that protection.
-5. **Nuisance.** Noise made solely to disturb a neighbour may help show unreasonable use of land.
+**Facts:** An engineer alleged an improper purpose behind his suspension.
 
-**When motive makes a difference:** Compare two reports to an employer. An honest report made to someone responsible for investigating it may be protected by qualified privilege. A knowingly false report made to settle a grudge can lose that protection. Here motive matters because it helps show abuse of the occasion.
+**Judgment:** The Supreme Court set aside the damages award because the allegation rested on speculation.
 
-### 5. Case law · West Bengal State Electricity Board v Dilip Kumar Ray (Supreme Court)
-
-1. **Facts:** An engineer claimed damages after disciplinary proceedings and a police report.
-2. **Held:** The Court set aside the award. The finding of improper purpose rested on guesses.
-3. **Principle:** An unsuccessful proceeding alone does not prove malice.
+**Principle:** Suspicion alone cannot establish malice.
 
 ### 6. Conclusion
 
-Bala must identify an actionable wrong. Evidence of motive helps only where it affects that legal test.
+Motive matters when it helps prove a particular wrong or defeats a defence.
 
 **Quick revision:** Why was it done? Does the rule ask why?
 
@@ -143,50 +164,45 @@ Bala must identify an actionable wrong. Evidence of motive helps only where it a
 
 **Nov 2023, scheme unknown, Q1(a) · 5 marks inferred**
 
-### 1. Introduction
+### 1. Meaning
 
-Malice has two legal meanings. Only one necessarily asks about the defendant’s actual purpose.
+In tort law, **malice** does not always mean personal hatred. It may refer to a wrongful act without justification or to the defendant’s actual purpose.
 
-### 2. Definition
-
-In **Dilip Kumar Ray**, the Court discussed legal malice, meaning a deliberate wrong without lawful excuse, and actual malice, meaning ill will or another improper purpose.
-
-### 3. Illustration
-
-Uma deliberately blocks a path over which Raj has a right of way. She has no lawful excuse. A message saying she wants revenge would also support actual malice.
-
-```text
-      Uma blocks Raj’s lawful path
-                   |
-          Evidence of revenge?
-               /        \
-            YES          NO
-             |            |
-   Supports both      Spite not proved
-```
-
-### 4. Distinction
-
-1. **Proof.** A court can infer purpose from conduct or messages. A bare allegation of spite is not proof.
-2. **Effect.** Malice in law does not automatically establish actual malice in a claim for malicious prosecution.
+### 2. Distinction between the two forms of malice
 
 | Basis | Malice in law | Malice in fact |
-| --- | --- | --- |
-| Focus | Unjustified wrong | Actual improper purpose |
-| Personal hatred | Unnecessary | Possible, not essential |
-| Example | Blocking the right of way | Blocking it for revenge |
+|---|---|---|
+| Meaning | A deliberate wrong without lawful excuse | An improper purpose behind the act |
+| Main question | Was the act legally justified? | Why did the defendant act? |
+| Personal hostility | Need not be proved | Revenge is one example of an improper purpose |
+| Evidence | The right infringed and absence of lawful authority | Threats, messages or conduct revealing the real purpose |
 
-**How to prove the difference:** For malice in fact, look for evidence of an improper purpose, such as a threat of revenge. For malice in law, identify the deliberate wrongful act and ask whether there was lawful justification. Personal hatred need not be proved in the second inquiry.
+### 3. Legal effect
 
-### 5. Case law · West Bengal State Electricity Board v Dilip Kumar Ray (Supreme Court)
+- **Malice in law:** A person cannot justify a deliberate infringement merely by denying ill will.
+- **Malice in fact:** In malicious prosecution, the claimant must establish an improper purpose. Failure of the prosecution alone is insufficient.
 
-1. **Facts:** An engineer claimed damages after disciplinary proceedings and a police report.
-2. **Held:** The Court set aside the award. The finding of improper purpose rested on guesses.
-3. **Principle:** An unsuccessful proceeding alone does not prove malice.
+### 4. Illustration
+
+Uma deliberately blocks Raj’s lawful right of way without justification. A message threatening revenge would provide additional evidence of her purpose.
+
+```text
+Uma deliberately blocks the path
+├─ No lawful excuse → Malice in law
+└─ Threat of revenge → Evidence of malice in fact
+```
+
+### 5. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
+
+**Facts:** An engineer challenged the purpose behind disciplinary action.
+
+**Judgment:** The Supreme Court rejected the speculative finding of improper purpose and set aside the award.
+
+**Principle:** Actual malice requires supporting evidence.
 
 ### 6. Conclusion
 
-Raj can prove interference without proving revenge. An allegation of improper purpose needs supporting facts.
+An unjustified act and an improper purpose may coexist, but proving one does not automatically prove the other.
 
 **Quick revision:** Law: no excuse. Fact: improper purpose.
 
@@ -201,50 +217,65 @@ Raj can prove interference without proving revenge. An allegation of improper pu
 
 **Summer 2025 CBCS NEP Q3 · 10 marks**
 
-### 1. Introduction
+### 1. Definition of tort
 
-Civil liability does not always depend on a guilty mind. The starting point is the duty imposed by law.
+Under **Section 2(m) of the Limitation Act, 1963**, a tort means “a civil wrong which is not exclusively the breach of a contract or the breach of a trust”.
 
-### 2. Definition
+The duty arises by law. The usual remedy is **unliquidated damages**, meaning compensation assessed by the court.
 
-Under **section 2(m), Limitation Act 1963** (Ch. 1, Sony p. 1), a tort is a civil wrong which is not exclusively a breach of contract or breach of trust. Damages assessed by a court are the usual remedy.
+### 2. Meaning of mental elements
 
-### 3. Illustration
+Mental elements concern what the defendant intended, knew or believed when acting. A guilty mind is not a universal requirement in tort. The claimant must prove the elements of the particular wrong.
 
-Neha reads a message while driving and hits a cyclist. She meant no harm. If keeping watch would have prevented the collision, her failure to do so may make her liable.
+### 3. When the defendant’s state of mind matters
+
+1. **Intention:** In battery, a deliberate push without consent or lawful justification may be actionable. The defendant need not intend the full extent of the resulting injury.
+2. **Knowledge and recklessness:** In deceit, the defendant makes a false representation knowing it is false, without believing it, or recklessly indifferent to its truth. An honest mistake alone is insufficient.
+3. **Intention to induce reliance:** In deceit, the defendant must also intend the claimant to act on the statement. The claimant must rely on it and suffer loss.
+4. **Motive:** The reason for acting is generally irrelevant. For example, a spiteful motive does not make lawful competition actionable.
+5. **Malice:** Malice in fact means an improper purpose. It is essential in malicious prosecution. Malice in law refers to deliberate wrongdoing without lawful excuse.
+
+### 4. When intention to cause harm is unnecessary
+
+- **Negligence:** The court compares the defendant’s conduct with the care expected of a reasonable person. The claimant must prove duty, breach, causation and damage.
+- **Strict liability:** Under *Rylands v. Fletcher*, a person who brings a dangerous thing onto land for a non-natural use may be liable if it escapes and causes foreseeable damage, even without negligence. Recognised defences remain available.
+- **Absolute liability:** In India, an enterprise is liable for harm resulting from its hazardous activity without the exceptions recognised under *Rylands v. Fletcher*.
+
+### 5. Illustration
+
+Neha reads a message while driving and injures a cyclist. Her lack of intention to cause injury does not excuse a failure to take reasonable care.
 
 ```text
-          Neha hits a cyclist
-                   |
-     Did distraction cause injury?
-               /        \
-            YES          NO
-             |            |
- Negligence likely   That link missing
+Driver injures a cyclist
+├─ Deliberately drives into the cyclist
+│  └─ Consider battery
+└─ Looks at a phone instead of the road
+   └─ Did that breach cause the injury?
+      ├─ Yes → Negligence may be proved
+      └─ No  → Causation not established
 ```
 
-### 4. When the state of mind matters
+### 6. Leading cases
 
-1. **Intention.** Deliberately pushing a stranger without justification may be battery. There need be no plan to break a bone.
-2. **Knowledge in deceit.** The speaker knows the statement is false, does not believe it, or is reckless about whether it is true.
+**A. Samira Kohli v. Dr. Prabha Manchanda (2008)**
 
-   **Reliance:** The speaker must intend the claimant to act on the statement. The claimant must then act on it and suffer loss.
-3. **Motive.** The reason for acting is generally immaterial. A useful aim does not itself justify an unlawful act.
-4. **Malice.** An improper purpose is essential to malicious prosecution. Legal malice instead describes deliberate wrongdoing without lawful excuse.
-5. **Negligence.** Apply the care expected of a reasonable person. Prove duty, breach, causation and legally recoverable damage.
-6. **Liability without fault.** The rule in Rylands v Fletcher for exceptional land use and escape admits defences. India’s absolute liability rule for hazardous enterprises does not admit those exceptions.
+**Facts:** A doctor performed additional surgery without the patient’s consent or an emergency justifying it.
 
-**One act, different mental states:** A driver may hit a cyclist while looking at a phone. The issue is failure to take care, not a wish to injure. If the driver deliberately steers into the cyclist, the contact may amount to battery. The same injury calls for a different legal test.
+**Judgment:** The Supreme Court awarded compensation for the unauthorised procedure.
 
-### 5. Case law · M.C. Mehta v Union of India (Supreme Court)
+**Principle:** A good motive cannot replace consent.
 
-1. **Facts:** Oleum gas escaped from Shriram’s plant in Delhi.
-2. **Held:** The Court stated an absolute duty for hazardous enterprises and directed arrangements for separate compensation claims.
-3. **Principle:** Reasonable care does not excuse the enterprise for harm resulting from its hazardous activity.
+**B. M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
 
-### 6. Conclusion
+**Facts:** Oleum gas escaped from a factory in Delhi.
 
-Neha’s lack of intention does not answer negligence. In each tort prove the mental element, if any, required by its rule.
+**Judgment:** The Supreme Court recognised an absolute, non-delegable duty of safety and directed arrangements for separate compensation claims.
+
+**Principle:** Proof of reasonable care does not excuse the enterprise.
+
+### 7. Conclusion
+
+Some torts require a particular state of mind, negligence concerns the standard of conduct, and liability without fault requires neither intention nor negligence.
 
 **Quick revision:** Purpose, knowledge, carelessness or no fault required.
 
@@ -264,47 +295,48 @@ Neha’s lack of intention does not answer negligence. In each tort prove the me
 
 ### 1. Introduction
 
-A duty may be broken by doing a forbidden act, doing permitted work badly or failing to act.
+These terms describe three ways of breaking a legal duty.
 
-### 2. Definition
+### 2. Three forms of wrongful conduct
 
-These terms classify conduct. As the discussion of public duties in **Regional Transport Officer v P.S. Rajendran** shows, a power to act does not by itself settle liability.
+1. **Malfeasance:** Doing an act that is itself unlawful. The wrong lies in doing it at all, regardless of how carefully it was performed.
+2. **Misfeasance:** Performing a lawful act in an improper manner. The person may have authority to act but fails to exercise the required care.
+3. **Nonfeasance:** Failing to perform an act required by a legal duty. A moral duty to help, without a corresponding legal duty, is insufficient.
 
-### 3. Illustration
+### 3. Illustration and distinction
 
-A contractor must guard a trench. He puts up a loose barrier which falls onto a pedestrian. Putting it up badly is misfeasance. Leaving the trench entirely unguarded would be nonfeasance.
+A contractor digs a trench near a footpath.
+
+| Conduct | Example | Nature of wrong |
+|---|---|---|
+| Malfeasance | Digs on private land without authority | Forbidden act |
+| Misfeasance | Installs a required barrier carelessly | Defective performance |
+| Nonfeasance | Omits the required barrier entirely | Failure to act |
 
 ```text
-         Trench must be guarded
-                   |
-        Loose barrier installed?
-               /        \
-            YES          NO
-             |            |
-  Work done badly    None: duty omitted
+Was the digging authorised?
+├─ No → Malfeasance
+└─ Yes → A safety barrier is required
+         ├─ Fitted badly → Misfeasance
+         └─ Not fitted   → Nonfeasance
 ```
 
-### 4. Three forms of conduct
+### 4. Importance of legal duty
 
-1. **Duty first.** A passer-by who merely notices the trench does not ordinarily have the contractor’s duty.
-2. **Damage.** For negligence, connect the breach to foreseeable injury. The label alone does not establish liability.
+- **Contractor:** A duty to guard the trench may arise because the contractor created the danger.
+- **Passer-by:** Merely noticing the trench does not ordinarily impose the same duty.
 
-| Basis | Malfeasance | Misfeasance | Nonfeasance |
-| --- | --- | --- | --- |
-| Meaning | Act itself wrongful | Lawful work done badly | Required act omitted |
-| Example | Dig without authority on private land | Fit loose barrier | Omit required barrier |
+### 5. Case law – Regional Transport Officer v. P.S. Rajendran (2009)
 
-**Why a duty is important:** A passer-by who merely notices the trench does not automatically owe the contractor’s duty to guard it. Before blaming someone for doing nothing, identify the duty that required that person to act.
+**Facts:** Officials seized a vehicle over unpaid tax.
 
-### 5. Case law · Regional Transport Officer v P.S. Rajendran (Madras High Court)
+**Judgment:** The Madras High Court set aside the damages award against the officials who acted within their statutory powers.
 
-1. **Facts:** A vehicle owner sought damages following seizure for unpaid tax.
-2. **Held:** The court set aside the award against the officials who acted under statutory powers on those facts.
-3. **Principle:** Identify the actual legal duty and its breach.
+**Principle:** Check the legal authority for the act before treating it as wrongful.
 
 ### 6. Conclusion
 
-The contractor’s careless work and complete omission differ in form. Either may cause actionable injury.
+In negligence, the breach must cause damage.
 
 **Quick revision:** Wrong act · bad performance · failure to act.
 
