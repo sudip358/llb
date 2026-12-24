@@ -711,54 +711,33 @@ Identify the duty, explain how it was broken and show what relief the law allows
 
 **Sony Notes p. 7 (related: essential elements) | Summer 2024 CBCS NEP Q9(b) · 10 marks shared with Q9(a), no individual split printed**
 
-### 1. Introduction
+### 1. Introduction and Meaning
 
-A legal right has practical value when the court can protect it.
+Ubi Jus Ibi Remedium is a fundamental maxim of the Law of Torts which means **“Where there is a right, there is a remedy.”**
 
-### 2. Definition
+According to this maxim, whenever a legal right is violated, the law generally provides an appropriate remedy. It applies to legal rights and not merely to moral or social obligations.
 
-**Ubi jus ibi remedium** means “where there is a right, there is a remedy.” It refers to a legal right, not a mere wish or moral expectation.
+### 2. Illustration
 
-### 3. Illustration
+A enters B's land without permission but causes no damage. B can still sue A for trespass because his legal right has been violated.
 
-An election officer wrongly stops a qualified voter from voting. The voter’s candidate wins. The voter’s own right was still violated.
+This illustrates **Injuria Sine Damno**, meaning legal injury without actual damage.
 
-```text
-       Candidate wins the election
-                     |
-        Was the voter still denied
-               a legal right?
-                     |
-                    Yes
-                     |
-         A remedy may still lie
-```
+### 3. Case Law – Ashby v. White (1703)
 
-### 4. Operation and limitation
+**Facts:** The plaintiff was wrongfully prevented from voting, although his preferred candidate won the election.
 
-1. **Right:** Identify the right and the person who had to respect it.
+**Judgment:** The House of Lords held that the plaintiff was entitled to damages because his legal right to vote had been violated.
 
-2. **Breach:** Explain how that person violated the right.
+### 4. Remedies and Limitations
 
-3. **Remedy:** The court may award money, issue an injunction or formally declare the parties’ rights.
+Remedies include damages, injunction and restitution.
 
-4. **Limit:** The maxim cannot create a right, override a legal restriction or guarantee a particular remedy.
+However, mere financial loss without violation of a legal right does not ordinarily provide a remedy. This is known as **Damnum Sine Injuria**.
 
-**Why the right comes first:** A shopkeeper has no right to keep every customer. Losing customers to honest competition therefore gives no remedy. But a right to vote is protected even if the rejected vote would not have changed the result.
+### 5. Conclusion
 
-### 5. Case law
-
-**Ashby v White (1703–04)**
-
-**Facts:** An election officer wrongly refused to let a qualified voter vote. The voter’s preferred candidate won anyway.
-
-**Held:** The House of Lords overturned the earlier decision. The voter could sue even though his candidate won.
-
-**Principle:** The wrong was denying him his vote. He did not have to prove that his vote would have changed the result.
-
-### 6. Conclusion
-
-A person may have a remedy even when no money was lost.
+Thus, the maxim ensures the protection and enforcement of legal rights and forms an important foundation of the Law of Torts.
 
 **Quick revision:** First establish the right, then ask for the remedy.
 
