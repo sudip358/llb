@@ -1,0 +1,194 @@
+# Chapter 7 · Vicarious Liability
+
+RTMNU · Three-year LL.B. · Semester I · Sony printed pages
+
+## Previous questions
+
+NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 20 marks for any four notes.
+
+| Session | Q. | Marks | Sony page | Question | Answer |
+| --- | --- | --- | --- | --- | --- |
+| Winter 2025 NEP | Q9 | 10 | p. 28 | Define vicarious liability. Explain the essential conditions for a master’s liability for a servant’s wrongful acts, with relevant cases. | [7.1](#lesson-7-1) |
+| Nov 2023 | Q1(c) | 5* | p. 28 | Explain qui facit per alium facit per se. | [7.2](#lesson-7-2) |
+| Nov 2022 | Q1(c) | 5* | p. 28 | Vicarious liability. | [7.3](#lesson-7-3) |
+| Summer 2025 NEP | Q6 | 10 | p. 28 | When can a master be liable for the tortious act of his servant? What is the modern legal basis of this liability? | [7.1](#lesson-7-1) |
+
+<a id="lesson-7-1"></a>
+
+## 7.1 · When is a master liable for a servant’s tort? Conditions and modern basis
+
+**Chapter 7 · Vicarious Liability | Sony Notes p. 28**
+
+**Winter 2025 CBCS NEP · Q9 · 10 marks | Summer 2025 CBCS NEP · Q6 · 10 marks**
+
+### 1. Introduction
+
+A customer injured by a delivery driver may sue the driver. The employer may also have to pay even if the employer took care in selecting the driver.
+
+### 2. Definition
+
+Vicarious liability means legal responsibility for another person’s wrong because of their relationship and the connection between the wrong and the work. Sitaram requires a tort committed in the course of employment.
+
+### 3. Illustration
+
+Mira employs Dev to deliver medicines. Dev ignores her speed limit and injures a cyclist while making a delivery. Mira prohibited speeding, but Dev was still doing her work.
+
+```text
+         Dev speeds and hits a cyclist
+                       |
+              Delivering for Mira?
+                    /     \
+          YES                      NO
+           |                       |
+   Mira may be liable    Check for private trip
+```
+
+### 4. Essential conditions
+
+1. **Relationship.** Establish that the wrongdoer was a servant (employee). Ask who directed the work, supplied the vehicle and could dismiss the worker. No one label settles the question.
+2. **Tort.** Prove the underlying wrong. Here Dev owed road users care, drove too fast and caused the injury.
+3. **Course of employment.** The employer answers for a wrongful act authorised by the employer or an improper way of doing authorised work. Working hours alone are insufficient.
+
+| Basis | Improper way of working | Independent personal trip |
+| --- | --- | --- |
+| Purpose | Deliver medicines faster | Visit a friend after abandoning deliveries |
+| Effect of prohibition | Limits how Dev drives | Trip itself falls outside assigned work |
+| Result | Mira normally liable | Mira normally not liable |
+
+### Modern legal basis
+
+1. **Agency.** Traditionally, one who acts through another acts personally. But Mira never actually ordered speeding.
+2. **Enterprise risk.** Mira organises and benefits from deliveries. The business should bear the ordinary risks its work creates.
+3. **Compensation and prevention.** Employers can insure against losses and improve safety through training and supervision. Ability to pay alone cannot establish liability.
+
+### 5. Case law
+
+**Sitaram Motilal Kalal v Santanuprasad (Supreme Court, 1966)**
+
+1. **Facts:** A taxi driver let another man take the taxi for a driving test. The man injured the claimant while the driver was absent.
+2. **Held:** The majority allowed the owner’s appeal. Authority to entrust the taxi for that test was not proved.
+3. **Principle:** Ownership and permission from the driver did not establish the owner’s liability.
+
+**Pushpabai Purshottam Udeshi v Ranjit Ginning & Pressing Co. (Supreme Court, 1977)**
+
+1. **Facts:** A company manager drove on company business. His negligent driving killed a passenger he had given a lift.
+2. **Held:** The company was liable. Giving the lift fell within the manager’s authority.
+3. **Principle:** Authority may follow from the employee’s position and duties.
+
+### 6. Conclusion
+
+Dev remains personally responsible. Mira is also liable because his negligence occurred while carrying out her delivery. The cyclist cannot recover twice for the same injury.
+
+**Quick revision:** Relationship → tort → course of employment.
+
+<a id="lesson-7-2"></a>
+
+## 7.2 · Qui facit per alium facit per se · short note
+
+**Chapter 7 · Vicarious Liability | Sony Notes p. 28 (related chapter start)**
+
+**Nov 2023, scheme unknown · Q1(c) · 5 marks inferred**
+
+### 1. Introduction
+
+A person need not perform every act personally. A trader may send an employee to take goods from a warehouse.
+
+### 2. Definition
+
+The maxim means that one who acts through another acts himself. An authorised act of the agent is treated as the act of the principal. Pushpabai illustrates authority implied from the work.
+
+### 3. Illustration
+
+Asha tells her clerk to remove a particular crate from a warehouse. The crate belongs to Neha, who never consented. Asha cannot escape responsibility for the wrongful removal by saying she never touched it.
+
+```text
+            Clerk takes Neha’s crate
+                       |
+          Did Asha direct this taking?
+                    /     \
+          YES                      NO
+           |                       |
+  Asha answers for it   Check implied authority
+```
+
+### 4. Application and limits
+
+1. **Express authority.** Asha identified the crate and ordered its removal. The clerk carried out her instruction.
+2. **Implied authority.** A person may also have authority to do what the assigned task ordinarily requires. A written instruction for each step is unnecessary.
+3. **Private acts.** If the clerk takes the crate home for a personal purpose unrelated to the work, the maxim alone cannot make Asha liable.
+4. **Modern limit.** An employer may also answer for a careless way of doing assigned work without authorising the carelessness itself.
+
+### 5. Case law
+
+**Pushpabai Purshottam Udeshi v Ranjit Ginning & Pressing Co. (Supreme Court, 1977)**
+
+1. **Facts:** A company manager drove on company business. His negligent driving killed a passenger he had given a lift.
+2. **Held:** The company was liable. Giving the lift fell within the manager’s authority.
+3. **Principle:** Authority may follow from the employee’s position and duties.
+
+### 6. Conclusion
+
+The important question is whose work the agent carried out and what authority the agent had.
+
+**Quick revision:** Through another does not mean for every act of another.
+
+<a id="lesson-7-3"></a>
+
+## 7.3 · Vicarious liability · short note
+
+**Chapter 7 · Vicarious Liability | Sony Notes p. 28**
+
+**Nov 2022, scheme unknown · Q1(c) · 5 marks inferred**
+
+### 1. Introduction
+
+A servant who injures someone at work may not be the only person responsible. The injured person may also have a claim against the master.
+
+### 2. Definition
+
+Vicarious liability is liability imposed on one person for the tort of another. Under Sitaram, a master generally answers for a servant’s tort committed in the course of employment.
+
+### 3. Illustration
+
+A bakery employs Zoya to deliver bread. She reverses without looking and breaks a shop window during delivery. The bakery may be liable even though the owner was not in the van.
+
+```text
+              Zoya breaks a window
+                       |
+           On the bakery’s delivery?
+                    /     \
+          YES                      NO
+           |                       |
+   Bakery may answer       Check trip purpose
+```
+
+### 4. Requirements
+
+1. **Employment.** Zoya works under the bakery’s direction. A person who merely hires an independent contractor is generally not liable on this basis.
+2. **Wrong.** Zoya failed to take reasonable care and caused property damage. Employment without a tort is insufficient.
+3. **Connection.** Reversing was part of delivery. Doing it carelessly was an improper way of performing authorised work.
+4. **Limit.** If Zoya took the van solely for an unrelated holiday, the bakery would normally escape liability for that trip.
+
+### 5. Case law
+
+**Sitaram Motilal Kalal v Santanuprasad (Supreme Court, 1966)**
+
+1. **Facts:** A taxi driver let another man take the taxi for a driving test. The man injured the claimant while the driver was absent.
+2. **Held:** The majority allowed the owner’s appeal. Authority to entrust the taxi for that test was not proved.
+3. **Principle:** Ownership and permission from the driver did not establish the owner’s liability.
+
+### 6. Conclusion
+
+The bakery bears risks connected with its business. Zoya remains liable for her own negligence.
+
+**Quick revision:** An employer need not personally commit the wrong.
+
+## Rapid revision
+
+Pushpabai: a manager on company business could give a lift. Sitaram: the driver could not bind the owner merely by letting someone take a test. **Cue: whose work, whose authority?**
+
+### Sources
+
+- [Sitaram](https://indiankanoon.org/doc/1631077/)
+- [Pushpabai](https://indiankanoon.org/doc/127577)
+- [Question bank](Torts-87-PYQs.md) · [Sony index](Torts-Sony-Index-and-PYQs.md)
