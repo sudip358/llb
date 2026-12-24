@@ -36,20 +36,20 @@ Winter 2025 CBCS NEP · Q5 · 10 marks; Winter 2024 CBCS NEP · Q7 · 10 marks; 
 
 ### 1. Meaning of negligence
 
-Negligence is a breach of a legal duty to take reasonable care which causes legally recognised damage to another person. A careless act alone is insufficient if it causes no actionable harm.
+A person is negligent when they owe someone a duty to take reasonable care, fail to do so and cause harm. A careless act alone does not give the other person a right to compensation.
 
 ### 2. Essential elements
 
-1. **Duty of care:** The defendant must owe the claimant a duty to take reasonable care against the relevant risk.
-2. **Breach:** The defendant falls below the standard of care expected of a reasonable person in similar circumstances.
-3. **Causation** (link between breach and harm): The claimant must connect the breach to the injury. Ordinarily, would the injury have occurred even with reasonable care?
-4. **Damage:** The claimant must prove actual harm of a reasonably foreseeable kind, such as bodily injury or property damage.
+1. **Duty of care:** Did the defendant owe a duty of care to this person? Drivers, for example, must take reasonable care to avoid injuring pedestrians.
+2. **Breach:** Did the defendant take the care that a reasonable person would have taken in the same situation?
+3. **Causation** (link between breach and harm): Would the injury have happened even if the defendant had taken proper care?
+4. **Damage:** The claimant must prove actual harm, such as an injury or damage to property. The type of harm must be reasonably foreseeable (something a reasonable person could expect).
 
 ### 3. Effect of contributory negligence
 
 1. **Claimant’s conduct:** The injured person also failed to take reasonable care for their own safety.
-2. **Causal contribution:** The carelessness must contribute to the accident or the extent of the injury. Unrelated misconduct does not reduce recovery.
-3. **Apportionment** (division of responsibility): The court assesses the full loss and reduces compensation according to the claimant’s share of responsibility. It does not automatically divide blame equally.
+2. **Causal contribution:** The defendant must show that this failure helped cause the accident or made the injury worse. An unrelated mistake does not count.
+3. **Apportionment** (division of responsibility): The court first decides the full amount of compensation. It then deducts the injured person’s share of the blame. The court does not automatically divide the blame equally.
 
 ### 4. Rule of res ipsa loquitur
 
@@ -57,12 +57,12 @@ Negligence is a breach of a legal duty to take reasonable care which causes lega
 - **Ipsa** – Itself.
 - **Loquitur** – Speaks.
 
-**Res ipsa loquitur** (the thing speaks for itself) allows a court to infer negligence from the circumstances where the precise cause is difficult for the claimant to prove.
+**Res ipsa loquitur** (the thing speaks for itself) helps when the injured person cannot show exactly what went wrong. The court may infer negligence from the following facts:
 
-- **Unusual occurrence:** The accident ordinarily would not happen if reasonable care had been taken.
-- **Control:** The probable cause lay within the defendant’s management at the relevant time.
-- **Alternative causes:** The evidence sufficiently rules out other likely explanations, including the claimant’s own conduct as the cause.
-- **Effect:** The defendant may rebut the inference by showing reasonable precautions or an independent cause. The maxim does not impose automatic liability.
+- **Unusual occurrence:** This kind of accident does not normally happen when people take proper care.
+- **Control:** The defendant controlled the thing that caused the injury when the carelessness probably occurred.
+- **Alternative causes:** The evidence reasonably rules out other likely causes, such as the injured person’s own actions.
+- **Effect:** The defendant can challenge this inference by showing what precautions were taken or what else caused the accident. The court then considers all the evidence.
 
 ### 5. Illustration
 
@@ -109,7 +109,7 @@ A heavy sign falls from a shopfront in calm weather and injures a pedestrian. Th
 
 ### 7. Conclusion
 
-Negligence determines liability, contributory negligence affects the amount recoverable, and *res ipsa loquitur* assists in proving negligence. Each answers a different question.
+Negligence explains who is liable. Contributory negligence can reduce compensation. *Res ipsa loquitur* helps the court decide whether someone was negligent.
 
 **Quick revision:** Duty → breach → cause → damage. The maxim helps prove negligence; it does not replace every element.
 
@@ -123,19 +123,19 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### 1. Meaning
 
-A negligence claim may fail because the claimant cannot prove an essential element or because the defendant establishes a defence. These are different reasons for denying relief.
+A negligence claim can fail for two reasons. The injured person may fail to prove the claim, or the defendant may establish a legal defence.
 
 ### 2. Grounds on which the claim may fail
 
-1. **No duty:** The defendant owed no legal duty to protect this claimant against the particular risk.
-2. **No breach:** The defendant took reasonable precautions. The law does not require every conceivable safety measure.
-3. **No causation:** The same harm would have occurred even if the defendant had exercised proper care.
-4. **No recoverable damage:** The claimant proves no actual injury, or the kind of damage was too remote.
-5. **Voluntary acceptance of risk:** A claimant who freely agreed to accept the particular legal risk may be barred. Mere knowledge of danger is insufficient.
+1. **No duty:** The defendant had no legal duty to protect this particular person from the danger in question.
+2. **No breach:** The defendant took reasonable care. The law does not require every possible safety measure.
+3. **No causation:** The injury would have happened even if the defendant had taken proper care.
+4. **No recoverable damage:** The claimant suffered no actual harm, or the type of harm was too remote (not reasonably foreseeable).
+5. **Voluntary acceptance of risk:** A person who freely agreed to take the particular risk may lose the right to claim. Simply knowing about the danger is not enough.
 
 ### 3. Illustration
 
-A patient misses an appointment because a taxi arrives late. The clinic had already cancelled it. The delay did not cause the missed consultation.
+A taxi arrives late for a hospital appointment. The clinic had already cancelled the appointment. Even an on-time taxi would not have helped the patient.
 
 #### Visual Explanation
 
@@ -166,7 +166,7 @@ Delay did not cause the missed visit
 
 ### 5. Conclusion
 
-Contributory negligence usually reduces compensation rather than defeating the entire claim.
+If the injured person was also careless, the court usually reduces compensation rather than rejecting the whole claim.
 
 **Quick revision:** No breach, no cause and a true defence are different arguments.
 
@@ -183,18 +183,18 @@ Summer 2024 CBCS NEP · Q1(d) · 5 marks inferred
 
 ### 1. Meaning
 
-**Contributory negligence** occurs when the injured person fails to take reasonable care for their own safety and that failure contributes to the damage suffered.
+**Contributory negligence** means that the injured person’s own carelessness also helped cause the injury or made it worse.
 
 ### 2. Essentials and effect on compensation
 
-1. **Fault of the defendant:** The defendant’s breach must have contributed to the injury. Otherwise there is no liability to apportion.
-2. **Fault of the claimant:** The claimant also failed to exercise the care reasonably expected in the circumstances.
-3. **Connection with the injury:** The defendant must show how the claimant’s conduct contributed to the accident or made the injury worse.
-4. **Reduction of damages:** The court assesses the total loss and deducts the proportion attributable to the claimant. Equal responsibility is not presumed.
+1. **Fault of the defendant:** The defendant must be partly responsible. Otherwise there is no blame to divide.
+2. **Fault of the claimant:** The injured person also failed to take the care a reasonable person would have taken for their own safety.
+3. **Connection with the injury:** The defendant must show how the claimant’s mistake contributed to the injury. A mistake unrelated to the accident is not enough.
+4. **Reduction of damages:** The court calculates full compensation and then deducts the claimant’s share of the blame. If the claimant was one-quarter responsible, the court deducts one-quarter of the award.
 
 ### 3. Illustration
 
-A speeding driver hits a pedestrian who stepped into traffic without looking. The court considers whether each could reasonably have avoided the collision.
+A speeding driver hits a pedestrian who crosses without looking. The court asks whether the driver could have stopped and whether the pedestrian could have avoided the collision.
 
 #### Visual Explanation
 
@@ -228,7 +228,7 @@ A speeding driver hits a pedestrian who stepped into traffic without looking. Th
 
 ### 5. Conclusion
 
-Sharing fault normally reduces the award. It does not automatically defeat the claim.
+The claimant’s share of responsibility determines the deduction.
 
 **Quick revision:** The victim shares fault, so the award falls.
 
@@ -242,7 +242,7 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### 1. Meaning
 
-**Composite negligence** occurs when the negligence of two or more persons causes a single, indivisible injury to a claimant who did not contribute to it.
+**Composite negligence** occurs when two or more people cause the same injury through their carelessness. The injured person is not at fault, and the injury cannot be divided into separate parts.
 
 ### 2. Distinction from contributory negligence
 
@@ -255,13 +255,13 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### 3. Effect of joint and several liability
 
-1. **Choice of defendant:** The innocent claimant may recover the full award from any liable wrongdoer.
-2. **No double recovery:** Once the claimant receives full payment, the same loss cannot be recovered again.
-3. **Contribution:** A wrongdoer who pays more than their share may seek an appropriate contribution from the other wrongdoer.
+1. **Choice of defendant:** The injured person may claim the whole amount from any one of the people responsible, or sue them together.
+2. **No double recovery:** The injured person cannot collect twice for the same loss.
+3. **Contribution:** A defendant who pays more than their fair share may ask the other wrongdoer to pay their part.
 
 ### 4. Illustration
 
-Two careless drivers collide. An innocent passenger and one driver suffer injuries. The same collision raises different questions for their claims.
+Two careless drivers collide. A passenger who did nothing wrong can claim full compensation. An injured driver’s own share of fault will reduce that driver’s compensation.
 
 #### Visual Explanation
 
@@ -292,7 +292,7 @@ Two careless drivers collide. An innocent passenger and one driver suffer injuri
 
 ### 6. Conclusion
 
-Identify whose claim is being decided before apportioning fault.
+Was the claimant also at fault?
 
 **Quick revision:** Victim at fault: contributory. Innocent victim, several wrongdoers: composite.
 
@@ -315,21 +315,21 @@ Summer 2025 CBCS NEP · Q1(d) · 5 marks inferred
 - **Ipsa** – Itself.
 - **Loquitur** – Speaks.
 
-The maxim permits a court to infer negligence from the nature of an accident even when the claimant cannot identify the precise act of carelessness.
+The court may infer negligence from the accident even if the injured person cannot explain exactly what went wrong.
 
 ### 2. Conditions for application
 
-1. **Nature of the accident:** In the ordinary course of events, such an accident would rarely happen without negligence.
-2. **Control:** The thing causing the injury was under the defendant’s management when the probable negligence occurred.
-3. **Other explanations:** The circumstances reasonably exclude other likely causes, such as interference by a stranger.
+1. **Nature of the accident:** This kind of accident would not normally happen if proper care were taken.
+2. **Control:** The defendant was in charge of the thing that caused the injury when the carelessness probably occurred.
+3. **Other explanations:** The facts reasonably rule out other likely causes, such as an outsider interfering with the equipment.
 
 ### 3. Effect of the maxim
 
-The defendant may explain the accident by producing inspection records or evidence of an unavoidable cause. The court considers all the evidence before deciding liability.
+The defendant gets a chance to explain what happened. For example, inspection records may show that the equipment was properly maintained. The court weighs this explanation against the circumstances of the accident.
 
 ### 4. Illustration
 
-A sealed crate falls from a warehouse hoist onto a pedestrian. Only warehouse staff operated the hoist. The precise fastening that failed remains unknown.
+A sealed crate falls from a warehouse hoist and injures a pedestrian. Only warehouse staff operated the hoist. The pedestrian cannot tell which fastening failed.
 
 #### Visual Explanation
 
@@ -360,7 +360,7 @@ Is there a credible alternative cause?
 
 ### 6. Conclusion
 
-The maxim assists proof of negligence. It does not make every accident actionable.
+The maxim suggests negligence; it does not guarantee compensation.
 
 **Quick revision:** Unusual event + control + no better explanation.
 
@@ -377,7 +377,7 @@ Nov 2023 (scheme unconfirmed) · Q3 · 10 marks
 
 ### 1. Facts and issues
 
-An old, dilapidated clock tower maintained by the Municipal Corporation collapses in a busy market. Several people die and others suffer injuries.
+An old clock tower in poor condition collapses in a busy market. The Municipal Corporation looks after it. Several people die and others are injured.
 
 1. Did the Corporation commit the tort of negligence?
 2. Can the victims establish negligence without identifying the exact structural defect?
@@ -385,11 +385,11 @@ An old, dilapidated clock tower maintained by the Municipal Corporation collapse
 
 ### 2. Nature of the wrong – negligence
 
-**Negligence** is a breach of the duty to exercise reasonable care resulting in damage. Here, the alleged wrong is a failure to inspect, repair or secure a structure under municipal control.
+**Negligence** means failing to take reasonable care and causing harm as a result. Here, the question is whether the Corporation failed to inspect the tower, repair it or protect the public from danger.
 
-- **Duty:** The Corporation could reasonably foresee that a collapse would endanger people using the market.
-- **Breach:** An ageing tower showing signs of deterioration calls for periodic structural inspection. A casual external examination may not reveal weakened internal supports.
-- **Causation and damage:** Falling masonry caused the deaths and injuries. These are precisely the dangers that timely maintenance should prevent.
+- **Duty:** The Corporation knew that people used the market every day. It could reasonably expect that falling bricks or stones would injure them.
+- **Breach:** An old tower showing signs of damage needs regular checks by someone who understands the structure. Looking at it from the street may not reveal weak supports inside.
+- **Causation and damage:** Parts of the tower fell on people in the market. Timely inspection and repairs were meant to prevent this very danger.
 
 ### 3. Applicable maxim – res ipsa loquitur
 
@@ -397,13 +397,13 @@ An old, dilapidated clock tower maintained by the Municipal Corporation collapse
 - **Ipsa** – Itself.
 - **Loquitur** – Speaks.
 
-**Res ipsa loquitur** (the thing speaks for itself) applies here. The circumstances of an accident may provide evidence of negligence even if the victims cannot prove exactly how the structure failed.
+**Res ipsa loquitur** (the thing speaks for itself) helps the victims here. They may rely on the circumstances of the collapse even if they cannot identify the exact crack or weak support.
 
 ### 4. Application to the given facts
 
-1. **Unusual event:** A reasonably maintained clock tower does not ordinarily collapse in normal conditions.
-2. **Control and evidence:** The Corporation maintained the tower and had access to inspection reports, repair records and expert advice. Passers-by had no comparable access.
-3. **Possible rebuttal:** The Corporation could show that competent inspections revealed no discoverable danger or that an exceptional event caused the collapse despite reasonable precautions. The question supplies no such explanation. Showing that staff occasionally looked at the outside would not necessarily establish that they checked the weakened supports.
+1. **Unusual event:** A properly maintained tower does not normally collapse in ordinary conditions.
+2. **Control and evidence:** The Corporation was responsible for the tower. It could show when experts inspected the building, what defects they found and what repairs followed. Passers-by had no access to these records.
+3. **Possible rebuttal:** The Corporation could show that careful inspections could not have revealed the danger. It could also show that an exceptional event caused the collapse despite reasonable precautions. The question mentions no such explanation.
 
 #### Visual Explanation
 
@@ -436,10 +436,10 @@ An old, dilapidated clock tower maintained by the Municipal Corporation collapse
 
 ### 6. Remedies and decision
 
-- **Injured survivors:** They may sue for reasonable medical expenses, loss of earnings and compensation for pain and suffering.
-- **Fatalities:** The deceased cannot sue personally. The appropriate legal representative may bring a claim for the financial loss suffered by eligible dependants, including loss of expected support.
+- **Injured survivors:** They may claim medical expenses, lost earnings and compensation for pain and suffering.
+- **Fatalities:** A person who has died cannot sue. The proper legal representative may claim compensation for eligible dependants who lost financial support because of the death.
 
-The Corporation is likely liable unless it rebuts the inference. Each claimant must establish the loss for which compensation is sought.
+The Corporation is likely to be liable unless it gives convincing evidence against the inference of negligence. Each claimant must prove the loss for which they seek compensation.
 
 **Quick revision:** Control → duty to inspect → unexplained collapse → inference → separate claims.
 

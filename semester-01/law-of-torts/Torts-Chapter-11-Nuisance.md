@@ -34,20 +34,20 @@ Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred; Nov 2022 (scheme unconfirmed)
 
 ### 1. Meaning and kinds
 
-- **Private nuisance:** Substantial and unreasonable interference with the use or enjoyment of land or a right connected with it.
-- **Public nuisance:** Material interference with a right common to the public or a substantial section of it.
+- **Private nuisance:** Someone seriously and unreasonably interferes with another person’s use or enjoyment of land or a right connected with it.
+- **Public nuisance:** Someone seriously interferes with a right shared by the public or a large section of it.
 
 ### 2. When is interference actionable?
 
-1. **Nature:** Smoke, vibration, noise or offensive smells may disturb ordinary use without anyone physically entering the property.
-2. **Degree:** Courts consider intensity, duration, frequency and time. A passing inconvenience ordinarily falls short of nuisance. The test is its effect on an ordinary person in that setting.
-3. **Locality:** Noise acceptable in an industrial district may unreasonably disturb ordinary comfort in a residential street.
-4. **Effect:** Physical damage or serious discomfort may suffice. Exceptional sensitivity alone generally cannot turn ordinary activity into a nuisance.
-5. **Remedies:** Damages compensate past harm. An injunction may prevent repetition.
+1. **Nature:** Smoke, vibrations, noise or bad smells can disturb normal use without anyone entering the property.
+2. **Degree:** Courts consider how severe, long and frequent the disturbance is and when it occurs. They judge its effect on an ordinary person there. Brief inconvenience rarely qualifies.
+3. **Locality:** Normal factory noise may be unreasonable in a residential street.
+4. **Effect:** Property damage or serious discomfort may be enough. Unusual sensitivity alone generally cannot make an ordinary activity a nuisance.
+5. **Remedies:** Damages pay for past harm. An injunction may stop it from happening again.
 
 ### 3. Illustration
 
-A bakery runs a noisy generator beneath bedroom windows every night. Ordinary residents repeatedly lose sleep.
+A bakery runs a noisy generator below bedroom windows every night. Ordinary residents keep losing sleep.
 
 #### Visual Explanation
 
@@ -80,7 +80,7 @@ Less likely a nuisance    Nuisance more likely
 
 ### 5. Conclusion
 
-The law protects ordinary enjoyment, not complete silence.
+The law protects normal enjoyment, not total silence.
 
 **Quick revision:** Ask how much, how often, where and when.
 
@@ -97,7 +97,7 @@ Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred
 
 ### 1. Meaning
 
-**Nuisance** may interfere with a public right or with private enjoyment of land. The nature of the right determines the claim.
+**Nuisance** may affect a public right or someone’s enjoyment of land. The right affected decides the claim.
 
 ### 2. Differences
 
@@ -108,11 +108,11 @@ Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred
 | **Claimant** | Public authorities or eligible individuals | Ordinarily a person with a proprietary or possessory interest |
 | **Individual claim** | Generally requires special damage different in kind from public inconvenience | Requires substantial and unreasonable interference with the claimant’s land rights |
 
-**Section 91 CPC:** The Advocate-General, or two or more persons with the court’s leave, may sue for public nuisance without proving special damage.
+**Section 91 CPC:** The Advocate-General can sue for public nuisance without proving special damage. Two or more people can also do so if the court gives permission.
 
 ### 3. Illustration
 
-A builder blocks a public road with bricks. Travellers face delays, but Meera loses the only entrance to her shop. Loss of access differs in kind from delay and may support her individual claim.
+A builder leaves bricks across a public road. Travellers face a delay, but the bricks block the only entrance to Meera’s shop. She may sue individually because losing access is a different kind of harm from delay.
 
 #### Visual Explanation
 
@@ -148,7 +148,7 @@ A builder blocks a public road with bricks. Travellers face delays, but Meera lo
 
 ### 5. Conclusion
 
-The same conduct may infringe both public and private rights.
+One act can interfere with both a public right and a private right.
 
 **Quick revision:** Road: public right. Home: private enjoyment.
 
@@ -162,19 +162,19 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### 1. Meaning
 
-**Private nuisance** substantially and unreasonably interferes with the use or enjoyment of land. Relief may compensate past harm or prevent its continuation.
+**Private nuisance** means serious, unreasonable interference with someone’s use or enjoyment of land. Remedies may cover past harm or prevent further harm.
 
 ### 2. Remedies
 
-1. **Damages:** Compensation may cover reasonable repair costs and loss of ordinary enjoyment. Bills and photographs help establish the extent of physical damage.
-2. **Prohibitory injunction** (order to stop an act): The court may restrain a continuing or recurring nuisance, for example by restricting noisy operations at night.
-3. **Mandatory injunction** (order to take action): Where necessary, the court may require a positive step, such as removing an obstruction. Both forms of injunction are discretionary.
-4. **Abatement** (lawful removal of a nuisance): The affected person should do only what is necessary, give notice where required and avoid needless damage. There is no general licence to enter neighbouring land.
-5. **Public remedy:** *Ratlam* concerned enforcement of municipal sanitation duties, not compensation for private loss.
+1. **Damages:** Compensation may cover reasonable repair costs and loss of normal enjoyment. Bills and photos help show the damage.
+2. **Prohibitory injunction** (order to stop an act): A court may stop a continuing or repeated nuisance, for example by limiting noisy work at night.
+3. **Mandatory injunction** (order to take action): A court may order someone to remove an obstruction if necessary. Neither type of injunction is automatic.
+4. **Abatement** (lawful removal of a nuisance): Do only what is necessary, give notice when required and avoid needless damage. There is no general right to enter neighbouring land.
+5. **Public remedy:** *Ratlam* dealt with enforcing municipal sanitation duties, not paying for private loss.
 
 ### 3. Illustration
 
-Water from a defective factory drain repeatedly floods Tara’s kitchen. She needs repairs and protection against further flooding.
+A faulty factory drain keeps flooding Tara’s kitchen. She needs repairs and protection against more flooding.
 
 #### Visual Explanation
 
@@ -207,7 +207,7 @@ Factory drain repeatedly floods Tara’s kitchen
 
 ### 5. Conclusion
 
-Past damage and continuing harm may require different remedies.
+Tara may need damages for repairs and an injunction to prevent more flooding.
 
 **Quick revision:** Past loss: damages. Future risk: injunction. Limited removal: abatement.
 

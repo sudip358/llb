@@ -39,19 +39,19 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### 1. Meaning
 
-**Discharge of tortious liability** means that an existing claim comes to an end. Some modes extinguish the right itself. Others prevent a fresh suit or bar the remedy without wiping out the underlying right.
+**Discharge of tortious liability** means that a tort claim ends. Sometimes the right itself ends. Sometimes only a fresh suit or the remedy is barred.
 
 ### 2. Modes of discharge
 
-1. **Waiver or election** (giving up a right or choosing between alternatives): A person may knowingly give up a right or finally choose one of two inconsistent remedies. Compatible remedies need not be abandoned.
-2. **Release:** A valid release frees the wrongdoer within its terms. Check which injuries and parties it covers.
-3. **Accord and satisfaction** (settlement agreement and its performance): Accord is the agreement to settle. Satisfaction is the accepted performance, such as completing a repair in full settlement.
-4. **Final judgment:** A successful claim merges in the decree. The claimant must enforce it instead of suing again. Section 11 CPC prevents the same parties from reopening an issue finally decided, if its conditions are met.
-5. **Limitation:** Section 3 of the Limitation Act generally bars a late suit, subject to statutory exceptions. Under Section 27, expiry of the time to sue for possession can also end the right to that property.
+1. **Waiver or election** (giving up a right or choosing between alternatives): A person may knowingly give up a right or finally choose between two remedies that cannot go together. If both fit, the person need not give up either.
+2. **Release:** A valid release frees the wrongdoer only within its terms. Check which people and injuries it covers.
+3. **Accord and satisfaction** (settlement agreement and its performance): Accord means agreeing on a settlement. Satisfaction means doing what the claimant agreed to accept, such as completing a repair in full settlement.
+4. **Final judgment:** Once the claimant wins, the claim becomes part of the decree. The claimant must enforce it, not sue again. If Section 11 CPC applies, the same parties cannot reopen a finally decided issue.
+5. **Limitation:** Under Section 3 of the Limitation Act, courts generally reject late suits unless a legal exception applies. Under Section 27, missing the deadline to sue for possession can also end the property right itself.
 
 ### 3. Death and the common-law maxim
 
-*Actio personalis moritur cum persona* (a personal action dies with the person) states the traditional rule. The rule is limited in India.
+The old rule was *Actio personalis moritur cum persona* (a personal action dies with the person). India limits this rule.
 
 - **Actio:** Action.
 - **Personalis:** Personal.
@@ -61,15 +61,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### 4. Indian law on survival of claims
 
-1. **General rule:** Under Section 306 of the Indian Succession Act, 1925, existing demands and rights of action generally survive for or against executors or administrators. Damage to property normally affects the estate.
-2. **Personal exceptions:** Defamation, assault and other personal injuries not causing death are excluded. The same applies where relief could no longer be enjoyed or would serve no purpose after death.
-3. **Stage of proceedings:** A pending personal claim differs from an existing money decree. If the defendant appeals against an award, the claimant’s representatives may defend that asset.
-4. **Procedure:** Under Order XXII CPC, where the right survives, the necessary legal representatives must ordinarily be brought on record within the prescribed time.
-5. **Wrongful death:** The Fatal Accidents Act, 1855 permits a distinct action for the benefit of specified relatives who suffer loss through the death.
+1. **General rule:** Under Section 306 of the Indian Succession Act, 1925, most existing claims continue after death. Executors or administrators can bring or face such claims. Property damage normally affects the estate.
+2. **Personal exceptions:** Claims for defamation, assault and other personal injuries not causing death are exceptions. A claim also ends if no one can enjoy the relief or it would be useless after death.
+3. **Stage of proceedings:** A pending personal claim differs from a money decree already won. The decree belongs to the estate. If the defendant appeals, the claimant’s representatives may defend it.
+4. **Procedure:** If the right continues, Order XXII CPC usually requires the necessary legal representatives to be added to the case within the time allowed.
+5. **Wrongful death:** The Fatal Accidents Act, 1855 allows a separate claim for relatives named by law who suffer loss because of the death.
 
 ### 5. Illustration
 
-Dev damages Tara’s shop window. Tara accepts installation of a new pane in full settlement, not merely Dev’s promise. She dies before the repair.
+Dev breaks Tara’s shop window. Tara agrees to settle only when Dev fits a new pane. His promise alone is not enough. Tara dies before the repair.
 
 #### Visual Explanation
 
@@ -100,7 +100,7 @@ Has Dev completed the agreed repair?
 
 ### 7. Conclusion
 
-Identify the later event. Decide whether it ends liability, prevents another suit or merely bars the remedy.
+Did the later event end liability, prevent another suit or only block the remedy?
 
 **Quick revision:** Election · release · settlement · judgment · time · death.
 
@@ -133,15 +133,15 @@ Identify the later event. Decide whether it ends liability, prevents another sui
 
 ### 2. Indian rule and exceptions
 
-1. **Survival:** Under Section 306 of the Indian Succession Act, 1925, most claims survive for or against executors or administrators.
-2. **Personal claims:** Defamation, assault and other personal injuries not causing death are exceptions. Relief also lapses if it can no longer be enjoyed or would be useless.
-3. **Decree:** Representatives may defend a subsisting money decree on appeal because it belongs to the estate.
-4. **Procedure:** Where the right survives, Order XXII CPC generally requires timely substitution of legal representatives.
-5. **Fatal injury:** A statutory claim for family loss from wrongful death is distinct from inheriting a personal claim.
+1. **Survival:** Under Section 306 of the Indian Succession Act, 1925, executors or administrators can bring or face most claims after death.
+2. **Personal claims:** Claims for defamation, assault and other personal injuries not causing death are exceptions. A claim also ends if the relief becomes useless or no one can enjoy it.
+3. **Decree:** Representatives may defend an existing money decree on appeal. It belongs to the estate.
+4. **Procedure:** If the right continues, Order XXII CPC usually requires legal representatives to join the case within the time allowed.
+5. **Fatal injury:** A family’s legal claim for loss from wrongful death is separate from any inherited claim.
 
 ### 3. Illustration
 
-A neighbour assaults Ravi and smashes his watch. Ravi later dies from an unrelated illness.
+A neighbour assaults Ravi and breaks his watch. Ravi dies of an unrelated illness. The watch claim normally continues.
 
 #### Visual Explanation
 
@@ -175,7 +175,7 @@ A neighbour assaults Ravi and smashes his watch. Ravi later dies from an unrelat
 
 ### 5. Conclusion
 
-Death ends certain personal actions, not every claim.
+Death ends some personal claims, not all claims.
 
 **Quick revision:** Reputation dies with the bare claim. A standing decree has value for the estate.
 
@@ -192,7 +192,7 @@ Death ends certain personal actions, not every claim.
 
 ### 1. Meaning
 
-**Accord and satisfaction** discharges a disputed claim through an agreed settlement. Its terms determine when the original liability ends.
+**Accord and satisfaction** means settling a disputed claim by agreement. The terms tell us when the original liability ends.
 
 ### 2. Distinction
 
@@ -203,14 +203,14 @@ Death ends certain personal actions, not every claim.
 
 ### 3. Requirements and effect
 
-1. **Free agreement:** Both parties must identify the claim and freely accept the terms. A receipt obtained by coercion may be challenged.
-2. **Substitute:** Payment, repair or replacement may suffice. Check whether the claimant accepts a fresh promise itself or insists on actual performance.
-3. **Part payment:** Money accepted only on account does not release the balance. A smaller amount expressly accepted in full settlement may suffice.
-4. **Scope:** Satisfaction prevents double recovery only for the loss covered by the settlement.
+1. **Free agreement:** Both sides must know which claim they are settling and agree freely. A person forced to sign a receipt may challenge it.
+2. **Substitute:** The parties may agree on payment, repair or replacement. Is a new promise enough, or must the person first carry it out?
+3. **Part payment:** A part payment leaves the balance due. Clearly accepting a smaller sum in full settlement may end the claim.
+4. **Scope:** The claimant cannot recover twice for the same loss. The settlement covers only the agreed loss.
 
 ### 4. Illustration
 
-A courier damages Pia’s bicycle. Pia agrees to accept a new wheel in full settlement once fitted. A promise alone does not meet that condition.
+A courier damages Pia’s bicycle. Pia agrees to settle only after the courier fits a new wheel. A promise is not enough.
 
 #### Visual Explanation
 
@@ -246,7 +246,7 @@ Pia agrees to settle when a new wheel is fitted
 
 ### 6. Conclusion
 
-Pia cannot recover twice once she accepts the agreed repair in full settlement.
+Once Pia accepts the repair in full settlement, she cannot claim again for that damage.
 
 **Quick revision:** Agree → perform → discharge within the agreed scope.
 

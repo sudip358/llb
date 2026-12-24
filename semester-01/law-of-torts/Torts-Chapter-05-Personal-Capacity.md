@@ -27,27 +27,27 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### 1. Meaning
 
-**Capacity** means legal ability to sue or be sued. Representation determines who conducts the proceedings. Immunity protects a defendant against specified proceedings.
+**Capacity** means the legal ability to sue or be sued. Representation tells us who handles the case. Immunity protects someone from certain cases.
 
 ### 2. Who can sue in tort?
 
-1. **Individuals:** A competent adult may sue for infringement of a personal or property right. Marriage or conviction does not by itself take away that right.
-2. **Companies:** Section 9 of the Companies Act, 2013 allows a registered company to sue in its own name for injury to its property or business.
-3. **Minors:** Under Order XXXII CPC, a *next friend* (a minor’s representative in bringing a suit) sues in the child’s name. The claim belongs to the child.
-4. **Mental incapacity:** Rule 15 covers persons adjudged of unsound mind. It also extends safeguards where the court finds on inquiry that mental infirmity prevents someone from protecting their interests.
-5. **Insolvency:** A receiver may control claims concerning property vested in the receiver. Purely personal injury claims normally remain with the individual.
-6. **Foreigners:** Under Section 83 CPC, alien friends may sue. Enemy aliens may sue if resident in India with Central Government permission, not if abroad or resident here without permission.
+1. **Individuals:** A competent adult may sue if someone violates a personal or property right. Marriage or conviction alone does not remove this right.
+2. **Companies:** Under Section 9 of the Companies Act, 2013, a registered company can sue in its own name for harm to its property or business.
+3. **Minors:** Under Order XXXII CPC, a *next friend* (a minor’s representative in bringing a suit) files the case in the child’s name. The claim is the child’s.
+4. **Mental incapacity:** Rule 15 protects people declared to be of unsound mind. It also applies if the court finds after inquiry that a mental condition prevents someone from protecting their interests.
+5. **Insolvency:** A receiver may handle claims about property legally transferred to the receiver. The individual normally keeps claims for purely personal injuries.
+6. **Foreigners:** Under Section 83 CPC, alien friends may sue. Enemy aliens may sue only if they live in India with Central Government permission. Those abroad cannot sue.
 
 ### 3. Who may not be sued in the ordinary way?
 
-1. **President and Governors:** Article 361 protects them for official functions. For a personal civil suit during their term, give the required written notice and wait two months.
-2. **Foreign States:** Section 86 CPC usually requires the Central Government’s consent, certified in writing. A tenant suing the foreign State as landlord over the tenancy is an exception.
-3. **Diplomatic agents:** Under Article 31 of the Vienna Convention, civil immunity has exceptions for specified private property, personal succession and commercial or professional activities outside official duties.
-4. **Judges:** Section 3, Judges (Protection) Act 1985 protects acts done or purportedly done on official or judicial duty, not private driving.
+1. **President and Governors:** Article 361 protects their official acts. To bring a personal civil suit during their term, give the required written notice and wait two months.
+2. **Foreign States:** Section 86 CPC usually requires Central Government consent certified in writing. A tenant may sue a foreign State as landlord about that tenancy without this consent.
+3. **Diplomatic agents:** Article 31 of the Vienna Convention gives civil immunity. Exceptions cover certain private property, personal inheritance matters and business or professional work outside official duties.
+4. **Judges:** Section 3, Judges (Protection) Act 1985 covers acts done or claimed to be done on official or judicial duty. It excludes private driving.
 
 ### 4. Illustration
 
-A delivery van hits twelve-year-old Manu. His mother has no conflicting interest and brings his claim as next friend. If Manu were the defendant, the court would appoint a guardian for the suit.
+A delivery van hits twelve-year-old Manu. His mother has no conflicting interest. She sues for him as next friend. If someone sued Manu, the court would appoint a guardian for the suit.
 
 #### Visual Explanation
 
@@ -88,7 +88,7 @@ A delivery van hits twelve-year-old Manu. His mother has no conflicting interest
 
 ### 6. Conclusion
 
-Manu needs representation, not special permission to own a claim. For a protected defendant, check the act, forum and statutory exception.
+Manu owns the claim but needs someone to represent him. For immunity, check the act, the forum and any legal exception.
 
 **Quick revision:** Right → representative → immunity → exception.
 
@@ -105,18 +105,18 @@ Manu needs representation, not special permission to own a claim. For a protecte
 
 ### 1. Meaning
 
-**Immunity** protects specified defendants or acts. A notice or consent requirement may instead postpone proceedings.
+**Immunity** protects certain people or acts. A rule requiring notice or consent may only delay a suit.
 
 ### 2. Protected defendants
 
-1. **President and Governors:** Article 361 protects official functions. A personal civil suit during office requires prescribed written notice followed by a wait of two months.
-2. **Foreign States:** Section 86 CPC generally requires Central Government consent certified in writing. A tenant suing the foreign State as landlord over that tenancy is an exception.
-3. **Diplomatic agents:** Article 31 of the Vienna Convention generally grants civil immunity, subject to exceptions for specified private land, personal succession and business outside official duties. The sending State may expressly waive immunity.
-4. **Judges:** Section 3 of the Judges (Protection) Act, 1985 protects acts done or purportedly done in discharge of judicial or official duties.
+1. **President and Governors:** Article 361 protects official acts. For a personal civil suit during their term, give the required written notice and wait two months.
+2. **Foreign States:** Section 86 CPC usually requires Central Government consent certified in writing. A tenant may sue a foreign State as landlord about that tenancy without consent.
+3. **Diplomatic agents:** Article 31 of the Vienna Convention usually gives civil immunity. Exceptions cover certain private land, personal inheritance matters and business outside official duties. The sending State may expressly give up this protection.
+4. **Judges:** Section 3 of the Judges (Protection) Act, 1985 covers acts done or claimed to be done as part of judicial or official duties.
 
 ### 3. Illustration
 
-A judge negligently damages a parked scooter on a private trip. Judicial protection does not cover the collision.
+On a private trip, a judge carelessly hits a parked scooter. Judicial protection does not cover the damage.
 
 #### Visual Explanation
 
@@ -149,7 +149,7 @@ Check judicial immunity   Ordinary duty of care
 
 ### 5. Conclusion
 
-Check the particular act and exception before treating a defendant as immune.
+Immunity depends on the act and any exceptions.
 
 **Quick revision:** Protection may depend on office, act, notice or consent.
 
@@ -166,7 +166,7 @@ Check the particular act and exception before treating a defendant as immune.
 
 ### 1. Meaning
 
-**Capacity to sue** concerns enforcing a right. **Capacity to be sued** concerns answering a claim. The person conducting the proceedings may be different from the person whose rights are involved.
+**Capacity to sue** means the legal right to bring a claim. **Capacity to be sued** means the law allows a claim against that person. Someone else may handle the case for them.
 
 ### 2. Right to sue and liability in each category
 
@@ -179,15 +179,15 @@ Check the particular act and exception before treating a defendant as immune.
 
 ### 3. Rules governing each category
 
-1. **Convict:** Imprisonment lawfully restricts movement but does not destroy every civil right. A prisoner may seek relief against unlawful treatment. Conviction does not exempt the prisoner from responsibility for a fresh wrong.
-2. **Corporation:** Section 9 of the Companies Act, 2013 gives a registered company a legal identity distinct from its shareholders. Under Order XXIX CPC, a director or other qualifying officer able to speak to the facts may sign and verify pleadings.
-3. **Minor:** Order XXXII CPC requires a suitable adult without an adverse interest. Minority does not excuse an independent tort, but a lender cannot enforce a void loan agreement simply by describing nonpayment as a tort.
-4. **Insolvent:** Where Section 28 of the Provincial Insolvency Act, 1920 applies, estate property vests in the court or receiver. A creditor generally needs leave to sue during insolvency over a provable debt.
-5. **Unliquidated damages:** Under Section 34, claims for damages not yet fixed in amount are not provable if they arise otherwise than from contract or breach of trust. Thus not every tort suit requires leave.
+1. **Convict:** Prison lawfully limits a person’s freedom of movement. It does not take away all civil rights. A prisoner may sue for unlawful treatment and may be sued for a new wrong.
+2. **Corporation:** Under Section 9 of the Companies Act, 2013, a registered company is legally separate from its shareholders. Under Order XXIX CPC, a director or other eligible officer who knows the facts may sign and verify the court papers.
+3. **Minor:** Order XXXII CPC requires a suitable adult whose interests do not clash with the child’s. A child may be liable for a separate tort. But a lender cannot enforce a void loan agreement by calling nonpayment a tort.
+4. **Insolvent:** Where Section 28 of the Provincial Insolvency Act, 1920 applies, the court or receiver takes legal ownership of the estate property. During insolvency, a creditor usually needs the court’s permission to sue for a debt that can be claimed in insolvency.
+5. **Unliquidated damages:** Under Section 34, if the amount of damages is still undecided, the claim cannot be proved in insolvency unless it arises from a contract or breach of trust. So not every tort suit needs permission.
 
 ### 4. Illustration
 
-A truck damages the delivery van of Mira Foods Ltd. Mira is its largest shareholder. The company owns the van, so the company claims repair costs. Mira may separately claim for her broken wrist.
+A truck hits a van owned by Mira Foods Ltd. The company claims the repair costs, not Mira, its largest shareholder. Mira can make her own claim for her broken wrist.
 
 #### Visual Explanation
 
@@ -228,7 +228,7 @@ Company claims repairs   Mira claims personally
 
 ### 6. Conclusion
 
-Identify whose right was harmed and who may act for that person. Mira cannot recover the company’s loss as her own.
+Ask whose right was violated and who can act for that person. Mira cannot claim the company’s loss as her own.
 
 **Quick revision:** Prison: rights. Company: identity. Child: representation. Insolvency: estate.
 
@@ -245,22 +245,22 @@ Identify whose right was harmed and who may act for that person. Mira cannot rec
 
 ### 1. Direct answer
 
-**Yes.** In India a married woman can generally sue in her own name and be sued for her own torts. Marriage does not merge her legal identity into her husband’s.
+**Yes.** In India, a married woman keeps her own legal identity. She can generally sue in her own name and be sued for her own torts.
 
 ### 2. Doctrine of unity of spouses
 
-1. **Meaning:** Under the old English doctrine of **coverture** (historical legal unity of spouses), husband and wife were treated as one legal person represented by the husband.
-2. **Effect on litigation:** The husband generally had to join proceedings involving his wife. The fiction also restricted tort claims between spouses because one legal person could not ordinarily sue itself.
-3. **Change:** English legislation later removed these general disabilities. The historical fiction is not the general rule governing Indian civil suits.
+1. **Meaning:** Under the old English rule of **coverture** (historical legal unity of spouses), the law treated husband and wife as one legal person. The husband represented both.
+2. **Effect on litigation:** The husband usually had to join a case involving his wife. It was also difficult for one spouse to sue the other in tort. In law, this was like a person suing himself.
+3. **Change:** Later English laws removed these general restrictions. Indian civil courts do not generally treat husband and wife as one legal person.
 
 ### 3. Position in India
 
-1. **Right to sue:** A woman injured by negligent driving can claim compensation herself. Her husband need not sue merely because they are married.
-2. **Liability:** If she drives carelessly and injures someone, the injured person may sue her. Liability of her husband requires a separate ground, such as his participation in the wrong.
-3. **Pending proceedings:** Under Order XXII Rule 7 CPC, marriage of a female plaintiff or defendant does not end the suit. Proceedings may continue to judgment. A decree against her may be executed against her alone. Execution against her husband under this rule requires independent legal liability and the court’s permission.
-4. **Separate property:** Where Section 7 of the Married Women’s Property Act, 1874 applies, she may sue independently to recover or protect qualifying separate property and may be sued concerning it.
-5. **Statutory limit:** Section 2 generally excludes a woman if either spouse at marriage professed the Hindu, Muhammadan, Buddhist, Sikh or Jaina religion. Section 7 is therefore not the universal basis of capacity.
-6. **Between spouses:** Identify the independent right infringed and the remedy available. Marriage alone does not give either spouse ownership of the other’s property.
+1. **Right to sue:** If a careless driver injures a married woman, she may claim compensation herself. Her husband need not bring the case for her.
+2. **Liability:** If she drives carelessly and injures someone, that person may sue her. Her husband is liable only for a separate legal reason, for example, if he helped cause the injury.
+3. **Pending proceedings:** Under Order XXII Rule 7 CPC, a woman’s marriage does not end her case, whether she sues or is sued. The court may give judgment. A decree against her can be enforced against her alone. To enforce it against her husband under this rule, he must be independently liable and the court must give permission.
+4. **Separate property:** Where Section 7 of the Married Women’s Property Act, 1874 applies, she may sue on her own to recover or protect separate property covered by the Act. Others may sue her about it.
+5. **Statutory limit:** Section 2 generally excludes a woman if either spouse followed the Hindu, Muhammadan, Buddhist, Sikh or Jaina religion at marriage. So not every woman’s right to sue comes from Section 7.
+6. **Between spouses:** Ask which separate right one spouse violated and what remedy the law gives. Marriage alone does not make either spouse the owner of the other’s property.
 
 ### 4. Comparison
 
@@ -271,7 +271,7 @@ Identify whose right was harmed and who may act for that person. Mira cannot rec
 
 ### 5. Illustration
 
-A neighbour carelessly damages Meera’s sewing machine. Meera sues and later marries Ravi. Her suit continues. If Meera deliberately damages the neighbour’s machine, the neighbour may sue her.
+A neighbour carelessly damages Meera’s sewing machine. Meera files a suit and then marries Ravi. Her case continues. If she deliberately breaks the neighbour’s machine, the neighbour may sue her.
 
 #### Visual Explanation
 
@@ -305,7 +305,7 @@ A neighbour carelessly damages Meera’s sewing machine. Meera sues and later ma
 
 ### 7. Conclusion
 
-Meera continues her own case. Ravi may answer for joining the damage, not simply for being her husband.
+Meera can continue her case. Ravi may be liable if he helped cause the damage, not simply because he married her.
 
 **Quick revision:** Separate person · separate property · personal responsibility.
 
@@ -322,14 +322,14 @@ Meera continues her own case. Ravi may answer for joining the damage, not simply
 
 ### 1. Meaning
 
-A **minor** is a person below legal majority, ordinarily eighteen in India. Under Order XXXII of the Code of Civil Procedure, the child remains the party, while an adult conducts the proceedings.
+A **minor** is a person below the age of majority, usually eighteen in India. Under Order XXXII of the Code of Civil Procedure, the child is the party to the case. An adult handles it for the child.
 
 ### 2. Right to sue and be sued
 
-1. **As plaintiff:** Rule 1 requires an adult called a *next friend* to bring the case in the child’s name. Compensation belongs to the child.
-2. **As defendant:** Under rule 3, once satisfied of minority the court appoints a suitable guardian for the suit. Merely naming a parent does not complete that step.
-3. **Fitness:** Under rule 4, the representative must be an adult of sound mind without an adverse interest. A defendant cannot act as next friend in that suit.
-4. **Conflicting interests:** If the driver who injured the child is also the child’s father, he cannot bring the claim against himself. Another suitable adult must act.
+1. **As plaintiff:** Under Rule 1, an adult called a *next friend* files the suit in the child’s name. Any compensation belongs to the child.
+2. **As defendant:** Under rule 3, the court first makes sure the defendant is a minor. It then appoints a suitable guardian for the suit. Simply naming a parent is not enough.
+3. **Fitness:** Under rule 4, the adult must be of sound mind and have no interest against the child. A defendant cannot be the next friend in the same suit.
+4. **Conflicting interests:** Suppose a father drives the car that injures his child. He cannot sue himself on the child’s behalf. Another suitable adult must bring the claim.
 
 | Basis | Child claims | Child defends |
 | --- | --- | --- |
@@ -338,19 +338,19 @@ A **minor** is a person below legal majority, ordinarily eighteen in India. Unde
 
 ### 3. Liability for a tort
 
-1. **Independent wrong:** A minor may be liable for an intentional wrong such as deliberately damaging property. The claimant must prove the necessary intention.
-2. **Negligence:** Consider the care reasonably expected of a child of comparable age in those circumstances. An accident alone does not prove fault.
-3. **Contract:** Failure to repay a loan cannot by itself become a tort merely because the lender cannot enforce the minor’s agreement.
-4. **Parents:** Parenthood alone creates no automatic liability. A parent may answer for a separate proven breach of duty.
+1. **Independent wrong:** A child may be liable for deliberately damaging property. The claimant must prove that the child intended to do the wrongful act.
+2. **Negligence:** How careful would a child of similar age reasonably be in the same situation? An accident alone does not prove negligence.
+3. **Contract:** A minor’s failure to repay a loan is not itself a tort. A lender cannot use tort law to enforce an invalid loan agreement.
+4. **Parents:** Parents are not automatically liable for a child’s tort. They may be liable if someone proves that they broke a duty of their own.
 
 ### 4. Settlement and majority
 
-1. **Compromise:** Rule 7 requires express leave of the court recorded in the proceedings. Without leave the compromise is voidable at the minor’s instance, not automatically void.
-2. **Attaining majority:** Under Rule 12 the former minor plaintiff elects whether to proceed. To continue personally, the plaintiff applies to discharge the next friend and obtain permission to proceed in their own name.
+1. **Compromise:** Rule 7 requires the court’s express permission, recorded in the case. Without it, the settlement is voidable. The minor can have it set aside. It is not automatically void.
+2. **Attaining majority:** Under Rule 12, the plaintiff decides on reaching adulthood whether to continue. To proceed personally, the plaintiff asks the court to release the next friend and allow the suit to continue in the plaintiff’s own name.
 
 ### 5. Illustration
 
-Fourteen-year-old Tara deliberately smashes a shop window. The owner may sue Tara through a guardian for the suit. If falling glass instead injured her because the owner carelessly fitted it, she could claim through a next friend.
+Tara, aged fourteen, deliberately breaks a shop window. The owner may sue her. A guardian defends her in court. Suppose instead the owner fitted the glass carelessly and it fell on Tara. She could sue through a next friend.
 
 #### Visual Explanation
 
@@ -385,7 +385,7 @@ Fourteen-year-old Tara deliberately smashes a shop window. The owner may sue Tar
 
 ### 7. Conclusion
 
-Tara can recover for proven negligence and answer for independent intentional damage. Representation protects her without cancelling liability.
+Tara can claim for proven negligence and be liable for deliberate damage. An adult protects her interests but does not remove her liability.
 
 **Quick revision:** Rules 1, 3, 4, 7, 12: sue, defend, qualify, settle, continue.
 

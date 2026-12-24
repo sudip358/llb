@@ -28,44 +28,46 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 ### 1. Introduction
 
-A person may deliberately perform an act without intending to cause harm. In deciding liability, courts distinguish **what the person intended**, **why the person acted** and **whether the purpose was improper**.
+A may push B to save him from a car or to hurt him. The act is the same, but the motive differs.
 
 ### 2. Place of intention
 
-**Intention** means a conscious decision to do an act or bring about a particular result.
+**Intention** means what a person deliberately decides to do or bring about.
 
-1. **Intentional torts:** In battery, the defendant intentionally applies force to another person without consent or lawful justification. A deliberate push may be enough even if no injury was intended.
-2. **Mistake:** A person who deliberately enters another’s land may commit trespass despite honestly believing it to be their own.
-3. **Negligence:** Intention to injure is unnecessary. Liability may arise when a breach of the duty to take reasonable care causes damage.
+1. **Battery (unlawful physical contact):** If A deliberately pushes B without lawful reason, A may be liable even if A never meant to injure B.
+2. **Trespass to land (unauthorised entry):** An honest mistake about ownership does not necessarily excuse deliberate entry.
+3. **Negligence (failure to take reasonable care):** A careless driver may owe compensation without intending injury.
 
 ### 3. Place of malice
 
-The word **malice** has two distinct meanings:
+Malice has two meanings in law:
 
-- **Malice in law** (wrong without lawful excuse): Deliberately doing a wrongful act without lawful justification. Personal hostility need not be proved.
-- **Malice in fact** (improper purpose): Revenge is one example. The court may infer purpose from threats, correspondence or conduct.
+- **Malice in law (wrong without lawful excuse):** A person deliberately violates another’s right without legal justification. There is no need to prove personal hatred.
+- **Malice in fact (improper purpose):** A person acts for a wrong purpose, such as taking revenge. Threats, messages or conduct may reveal that purpose.
 
-**When does actual malice matter?**
+**When does malice in fact matter?**
 
-1. **Malicious prosecution:** The claimant must prove that the defendant instituted the prosecution maliciously and without reasonable and probable cause. The proceedings must have ended in the claimant’s favour and caused damage.
-2. **Defamation:** A communication made on an occasion of qualified privilege (conditional protection) may lose that protection if the claimant proves actual malice.
+1. **Malicious prosecution:** A starts criminal proceedings against B for revenge. B must also prove that A had no reasonable and probable cause, that the case ended in B’s favour and that B suffered damage.
+2. **Defamation:** A person who makes a statement on a protected occasion may lose **qualified privilege** (conditional legal protection) if actual malice is proved.
 
 ### 4. Place of motive
 
-**Motive** is the reason that prompts a person to act.
+**Motive** means the reason behind an act. As a general rule, motive alone does not decide liability.
 
-- **Bad motive:** Personal dislike does not by itself make lawful competition a tort.
-- **Good motive:** A desire to help does not by itself justify interference with another person’s rights.
+- **Bad motive:** Opening a rival shop out of spite does not make lawful competition a tort.
+- **Good motive:** Wanting to help someone does not, by itself, give a person the right to enter another’s property.
 
 ### 5. Illustration
 
-Rani enters Dev’s private garden without permission or lawful authority to photograph flowers for a surprise gift.
+Rani enters Dev’s garden without permission or any legal right to enter. She wants to photograph the flowers and give Dev a framed picture.
 
 | Question | Answer |
 |---|---|
-| What did Rani intend? | To enter the garden. |
-| What was her motive? | To make a gift. |
-| Was there malice in fact? | Nothing suggests an improper purpose. |
+| What did Rani intend to do? | Enter the garden. |
+| Why did she enter? | To make a gift. |
+| Did she act out of spite? | There is no evidence of spite. |
+
+Her kind motive does not give her permission to enter.
 
 #### Visual Explanation
 
@@ -107,7 +109,7 @@ Rani enters Dev’s private garden without permission or lawful authority to pho
 
 ### 7. Conclusion
 
-Intention concerns the act, motive explains the reason, and actual malice concerns improper purpose. Their legal importance depends on the tort alleged.
+Intention tells us **what** a person meant to do. Motive tells us **why**. Malice in fact tells us whether that purpose was improper.
 
 **Quick revision:** Act → reason → improper purpose → test the particular tort.
 
@@ -191,25 +193,25 @@ Motive matters when it helps prove a particular wrong or defeats a defence.
 
 ### 1. Meaning
 
-In tort law, **malice** does not always mean personal hatred. It may refer to a wrongful act without justification or to the defendant’s actual purpose.
+**Malice** may refer to a deliberate wrong or an improper purpose.
 
 ### 2. Distinction between the two forms of malice
 
 | Basis | Malice in law | Malice in fact |
 |---|---|---|
-| Meaning | A deliberate wrong without lawful excuse | An improper purpose behind the act |
-| Main question | Was the act legally justified? | Why did the defendant act? |
-| Personal hostility | Need not be proved | Revenge is one example of an improper purpose |
-| Evidence | The right infringed and absence of lawful authority | Threats, messages or conduct revealing the real purpose |
+| Meaning | Deliberately doing a wrong without lawful excuse | Acting for an improper purpose |
+| Main question | Was there a legal excuse? | Why did the person act? |
+| Personal hatred | Need not be proved | Revenge is one example, but other improper purposes also count |
+| Proof | Show the deliberate act and lack of justification | Show the real purpose through words, threats or conduct |
 
 ### 3. Legal effect
 
-- **Malice in law** (wrong without lawful excuse): A person cannot justify a deliberate infringement merely by denying ill will.
-- **Malice in fact** (improper purpose): In malicious prosecution, the claimant must establish an improper purpose. Failure of the prosecution alone is insufficient.
+1. **Malice in law:** A person cannot excuse a deliberate wrong simply by saying, “I had no ill will.”
+2. **Malice in fact:** In malicious prosecution, losing the case alone does not prove that the person who started it acted for revenge.
 
 ### 4. Illustration
 
-Uma deliberately blocks Raj’s lawful right of way without justification. A message threatening revenge would provide additional evidence of her purpose.
+Raj has a legal right to use a path. Uma deliberately blocks it without lawful excuse. If she writes, “I’ll get even with Raj,” the message also suggests revenge.
 
 #### Visual Explanation
 
@@ -244,7 +246,7 @@ Deliberate obstruction     A threat points to
 
 ### 6. Conclusion
 
-An unjustified act and an improper purpose may coexist, but proving one does not automatically prove the other.
+The same act may show both kinds of malice, but proving one does not automatically prove the other.
 
 **Quick revision:** Law: no excuse. Fact: improper purpose.
 
@@ -267,25 +269,29 @@ The duty arises by law. The usual remedy is **unliquidated damages**, meaning co
 
 ### 2. Meaning of mental elements
 
-Mental elements concern what the defendant intended, knew or believed when acting. A guilty mind is not a universal requirement in tort. The claimant must prove the elements of the particular wrong.
+**Mental elements** refer to what a person intended, knew or believed while acting. The proof required depends on the tort.
 
 ### 3. When the defendant’s state of mind matters
 
-1. **Intention:** In battery, a deliberate push without consent or lawful justification may be actionable. The defendant need not intend the full extent of the resulting injury.
-2. **Knowledge and recklessness:** In deceit, the defendant makes a false representation knowing it is false, without believing it, or recklessly indifferent to its truth. An honest mistake alone is insufficient.
-3. **Intention to induce reliance:** In deceit, the defendant must also intend the claimant to act on the statement. The claimant must rely on it and suffer loss.
-4. **Motive:** The reason for acting is generally irrelevant. For example, a spiteful motive does not make lawful competition actionable.
-5. **Malice:** Malice in fact means an improper purpose. It is essential in malicious prosecution. Malice in law refers to deliberate wrongdoing without lawful excuse.
+1. **Intention:** A person who deliberately pushes someone without lawful justification may commit battery (unlawful physical contact). It is not necessary to prove that the person also intended the resulting injury.
+
+2. **Knowledge and recklessness:** In deceit (fraudulent misrepresentation), a person makes a false statement knowing it is false, without believing it, or without caring whether it is true. An honest mistake alone is not fraud.
+
+3. **Intention to make someone act on a lie:** In deceit, a seller might lie about mileage to persuade someone to buy a car. The buyer must rely on that lie and suffer loss.
+
+4. **Motive:** This means the reason for acting. A shopkeeper may reduce prices to take customers away from a rival. A bad motive alone does not make fair competition unlawful.
+
+5. **Malice:** In malicious prosecution, the person bringing the claim must prove an improper purpose, such as revenge. This is **malice in fact**. **Malice in law** means deliberately doing a wrong without lawful excuse.
 
 ### 4. When intention to cause harm is unnecessary
 
-- **Negligence:** The court compares the defendant’s conduct with the care expected of a reasonable person. The claimant must prove duty, breach, causation and damage.
-- **Strict liability:** Under *Rylands v. Fletcher*, a person who brings a dangerous thing onto land for a non-natural use may be liable if it escapes and causes foreseeable damage, even without negligence. Recognised defences remain available.
-- **Absolute liability:** In India, an enterprise is liable for harm resulting from its hazardous activity without the exceptions recognised under *Rylands v. Fletcher*.
+- **Negligence:** Did the person take reasonable care? The injured person must prove a duty of care, a breach of that duty and damage caused by the breach.
+- **Strict liability:** Under *Rylands v. Fletcher*, a person may be liable when a dangerous thing stored on land for an unusual use escapes and causes foreseeable damage. Negligence need not be proved, but certain defences are available.
+- **Absolute liability:** In India, an enterprise must compensate people harmed by its hazardous activity. It cannot rely on the usual exceptions to strict liability.
 
 ### 5. Illustration
 
-Neha reads a message while driving and injures a cyclist. Her lack of intention to cause injury does not excuse a failure to take reasonable care.
+Neha reads a message while driving and hits a cyclist. Did her carelessness cause the injury?
 
 #### Visual Explanation
 
@@ -328,7 +334,7 @@ Neha reads a message while driving and injures a cyclist. Her lack of intention 
 
 ### 7. Conclusion
 
-Some torts require a particular state of mind, negligence concerns the standard of conduct, and liability without fault requires neither intention nor negligence.
+Some torts require proof of intention. Others depend on a failure to take care. In certain cases, liability arises even without fault.
 
 **Quick revision:** Purpose, knowledge, carelessness or no fault required.
 
@@ -348,23 +354,25 @@ Some torts require a particular state of mind, negligence concerns the standard 
 
 ### 1. Introduction
 
-These terms describe three ways of breaking a legal duty.
+Legal duties can be broken in three ways.
 
 ### 2. Three forms of wrongful conduct
 
-1. **Malfeasance** (wrongful act): The wrong lies in doing the prohibited act at all, regardless of how carefully it was performed.
-2. **Misfeasance** (improper performance): The person may have authority to act but fails to exercise the required care.
-3. **Nonfeasance** (failure to act despite a duty): The law must require the person to act. A moral duty to help is insufficient.
+1. **Malfeasance (doing a wrongful act):** The act is prohibited by law. Even if the work is done carefully, the act itself is wrong.
+
+2. **Misfeasance (doing a lawful act improperly):** The person is allowed to do the work but does it carelessly. The fault lies in how the work is done.
+
+3. **Nonfeasance (failure to act):** The person does nothing when the law requires action. A moral duty to help is not enough.
 
 ### 3. Illustration and distinction
 
 A contractor digs a trench near a footpath.
 
-| Conduct | Example | Nature of wrong |
+| Conduct | Example | What went wrong? |
 |---|---|---|
-| Malfeasance | Digs on private land without authority | Forbidden act |
-| Misfeasance | Installs a required barrier carelessly | Defective performance |
-| Nonfeasance | Omits the required barrier entirely | Failure to act |
+| Malfeasance | Digs on private land without permission or authority | The act itself |
+| Misfeasance | Puts up a loose barrier | The way it was done |
+| Nonfeasance | Fails to put up a required barrier | Nothing was done |
 
 #### Visual Explanation
 
@@ -389,8 +397,8 @@ A contractor digs a trench near a footpath.
 
 ### 4. Importance of legal duty
 
-- **Contractor:** A duty to guard the trench may arise because the contractor created the danger.
-- **Passer-by:** Merely noticing the trench does not ordinarily impose the same duty.
+- **Contractor:** Creating the danger may give the contractor a duty to guard the trench.
+- **Passer-by:** Seeing the trench does not ordinarily create the same duty.
 
 ### 5. Case law – Regional Transport Officer v. P.S. Rajendran (2009)
 
@@ -402,7 +410,7 @@ A contractor digs a trench near a footpath.
 
 ### 6. Conclusion
 
-In negligence, the breach must cause damage.
+For negligence, the breach must also cause damage.
 
 **Quick revision:** Wrong act · bad performance · failure to act.
 

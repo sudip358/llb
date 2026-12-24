@@ -54,19 +54,19 @@ Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define to
 
 ### 1. Meaning and definition
 
-A tort is a civil wrong arising from the breach of a duty imposed by law. The injured person may claim compensation or another appropriate remedy from a civil court.
+A tort is a civil wrong. It occurs when a person breaks a duty laid down by law. The injured person can ask a civil court for compensation or other suitable relief.
 
 Under **Section 2(m) of the Limitation Act, 1963**, a tort is a civil wrong which is not exclusively a breach of contract or a breach of trust.
 
 ### 2. Essential characteristics
 
-1. **Legal duty:** The law requires a person to respect the rights of others. For example, a motorist owes a duty of reasonable care to other road users.
-2. **Wrongful act or omission:** A person may break this duty by doing something unlawful or by failing to take a precaution required by law.
-3. **Legal injury:** The conduct must infringe a protected interest. A mere financial loss caused by lawful competition is insufficient.
-4. **Right in rem** (enforceable against everyone): The law protects a person’s lawful possession of land against unauthorised entry by anyone.
+1. **Legal duty:** A person must respect the rights of others. For example, a driver must take reasonable care to avoid hurting other road users.
+2. **Wrongful act or omission:** A person may do something the law forbids. A person may also fail to take a safety step the law requires.
+3. **Legal injury:** The act must violate a legal right. Losing money because another shop competes fairly is not enough.
+4. **Right in rem** (enforceable against everyone): A person in lawful possession of land can stop anyone from entering without permission or legal authority.
 
-   **Right in personam** (enforceable against a particular person): A buyer can enforce the delivery promise against the seller.
-5. **Remedy:** A court may award unliquidated damages, meaning compensation assessed by the court, or grant an injunction to prevent a continuing wrong.
+   **Right in personam** (enforceable against a particular person): A buyer can enforce the promise to deliver goods against the seller alone.
+5. **Remedy:** The court may award unliquidated damages. This means the court decides the amount of compensation. An injunction is a court order that can stop a continuing wrong.
 
 ### 3. Distinction between tort, crime and breach of contract
 
@@ -80,11 +80,11 @@ Under **Section 2(m) of the Limitation Act, 1963**, a tort is a civil wrong whic
 
 ### 4. Illustration
 
-A taxi driver may face different claims depending on what happened:
+Consider a taxi driver in three situations:
 
-- **Contract:** The driver accepts a booking but fails to arrive.
-- **Tort:** The driver negligently injures a pedestrian who has no contract with the driver.
-- **Crime:** The State may prosecute if the driving also amounts to an offence.
+- **Contract:** The driver accepts a booking but does not turn up.
+- **Tort:** The driver carelessly injures a pedestrian. The pedestrian can sue even without a contract with the driver.
+- **Crime:** If the driving also breaks a criminal law, the State may prosecute the driver.
 
 #### Visual Explanation
 
@@ -129,7 +129,7 @@ A taxi driver may face different claims depending on what happened:
 
 ### 6. Conclusion
 
-A tort is a civil wrong because the injured person seeks relief for breach of a legal duty. The same conduct may also attract contractual or criminal liability on separate grounds.
+A tort is a civil wrong because a person can seek relief for breach of a legal duty. The same act may separately amount to a crime or a breach of contract.
 
 **Revision cue:** Tort → What if the wrong had not happened? Contract → What if the promise had been kept?
 
@@ -144,19 +144,19 @@ A tort is a civil wrong because the injured person seeks relief for breach of a 
 
 ### 1. Meaning
 
-The main object of the law of torts is to provide a civil remedy when one person violates another’s legal right. It protects interests such as personal safety, property and reputation.
+Tort law gives a person a way to seek relief when someone violates a legal right. It protects a person’s safety, property and reputation.
 
 ### 2. Principal objects
 
-1. **Protection of rights:** An action for trespass protects possession of land even when no physical damage occurs.
-2. **Compensation:** Damages aim to place the injured person, as far as money can, in the position they would have occupied without the wrong.
-3. **Prevention:** An injunction may restrain a factory from continuing a nuisance affecting nearby residents.
-4. **Deterrence:** The prospect of liability encourages individuals and businesses to take reasonable precautions.
+1. **Protection of rights:** A person in lawful possession of land can sue for trespass even if the person who entered damaged nothing.
+2. **Compensation:** The court asks what the injured person would have had if the wrong had not happened. Damages try to make up that difference as far as money can.
+3. **Prevention:** A court may issue an injunction ordering a factory to stop a nuisance that affects its neighbours.
+4. **Deterrence:** The risk of paying compensation encourages people and businesses to take reasonable care.
 
 **Illustration:** Fumes from a factory damage a neighbour’s crops.
 
-- **Damages** may compensate for the harvest already lost.
-- **An injunction** may prevent further damage to the next crop.
+- **Damages** may pay for the harvest the neighbour has already lost.
+- **An injunction** may stop the fumes from damaging the next crop.
 
 #### Visual Explanation
 
@@ -187,7 +187,7 @@ The main object of the law of torts is to provide a civil remedy when one person
 
 ### 4. Conclusion
 
-Tort law protects rights by compensating those already injured and, where possible, preventing further harm.
+Tort law helps people recover their losses. Where possible, it also stops the harm from continuing.
 
 **Memory cue:** Protect, compensate, prevent, deter.
 
@@ -202,20 +202,20 @@ Tort law protects rights by compensating those already injured and, where possib
 
 ### 1. Meaning of tort
 
-A tort is a civil wrong independent of contract for which the usual remedy is an action for unliquidated damages. This definition explains the nature of the wrong, the source of the duty and the manner in which compensation is determined.
+A tort is a civil wrong independent of contract. The usual remedy is to sue for unliquidated damages. To understand this definition, ask three questions. What makes the wrong civil? Where does the duty come from? Who decides the amount of compensation?
 
 ### 2. Tort is a civil wrong
 
-A civil wrong infringes a right that the injured person can enforce in a civil court. The main purpose of the action is to obtain relief rather than to punish the wrongdoer.
+A civil wrong violates a right that a person can enforce in a civil court. The injured person goes to court mainly to get relief, not to punish the wrongdoer.
 
-For example, a person who is assaulted may sue for compensation. The State may also prosecute the offender. The civil claim and the criminal prosecution serve different purposes even though they arise from the same act.
+For example, a person who suffers an assault may sue for compensation. The State may also prosecute the attacker. Both cases arise from the same assault. One aims to help the injured person. The other aims to punish the offender.
 
 ### 3. The duty is independent of contract
 
-- **Contractual duty:** The parties create the obligation by agreement.
-- **Duty in tort:** The law imposes the obligation independently of the agreement.
+- **Contractual duty:** The parties agree to do something. Their agreement creates the duty.
+- **Duty in tort:** The law itself creates the duty. No promise is needed.
 
-**Test:** Would the defendant owe the same duty without the promise?
+**Test:** Would the defendant still have this duty if there had been no promise?
 
 **Donoghue v. Stevenson (1932)**
 
@@ -225,18 +225,18 @@ For example, a person who is assaulted may sue for compensation. The State may a
 
 **Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
 
-The distinction does not mean that a contract excludes liability in tort. A surgeon who agrees to treat a patient may also owe an independent duty to exercise reasonable professional care.
+A contract does not rule out a claim in tort. A surgeon may agree to treat a patient. Apart from this promise, the law may also require the surgeon to use reasonable professional care.
 
 ### 4. Damages are unliquidated
 
-Unliquidated damages are compensation whose amount has not been fixed in advance. The court decides the amount after considering the evidence.
+With unliquidated damages, no one has fixed the amount of compensation in advance. The court looks at the evidence and decides how much the injured person should receive.
 
-**Illustration:** A negligent driver injures a cyclist. The court considers:
+**Illustration:** A careless driver injures a cyclist. The court looks at two kinds of loss:
 
-- **Financial loss:** Medical expenses and lost earnings proved by the cyclist.
-- **Non-financial loss:** Pain and suffering caused by the injury.
+- **Financial loss:** The cyclist can show medical bills and prove how much income the injury cost.
+- **Non-financial loss:** The court also considers the pain and suffering the injury caused.
 
-No prior agreement fixes the amount of compensation.
+The driver and cyclist did not agree on a sum before the accident.
 
 #### Visual Explanation
 
@@ -262,7 +262,7 @@ Contract damages may also be unliquidated. The source of the duty therefore rema
 
 ### 5. Scope of the definition
 
-Damages are not the only remedy. An injunction may be more useful against a continuing nuisance. Nor must the claimant always prove financial loss.
+Money is not the only remedy. If a nuisance continues, an injunction ordering it to stop may help more. In some torts, a person can sue even without proof of financial loss.
 
 **Ashby v. White (1703)**
 
@@ -274,7 +274,7 @@ Damages are not the only remedy. An injunction may be more useful against a cont
 
 ### 6. Conclusion
 
-The definition identifies the ordinary remedy for a tort. Its most important feature is the breach of a legal duty that exists independently of any contractual promise.
+The usual remedy for a tort is compensation fixed by the court. The key point is that the law creates the duty even without a promise.
 
 **Quick revision:** Civil wrong → independent duty → court-assessed relief.
 
@@ -289,14 +289,14 @@ The definition identifies the ordinary remedy for a tort. Its most important fea
 
 ### 1. Origin
 
-The modern law of torts developed in England through decisions of the common law courts. As new disputes arose, judges gradually recognised remedies for different kinds of civil injury.
+Modern tort law began in England. As common law judges decided new disputes, they found ways to give relief for different civil wrongs.
 
 ### 2. Development in England
 
-Medieval courts used **writs** to begin proceedings. Two important forms of action developed:
+Medieval courts used **writs**, or written orders, to start cases. Two forms of action developed:
 
-1. **Trespass:** Direct injury, such as striking another person.
-2. **Trespass on the case:** Consequential injury, such as a traveller later tripping over an obstruction left on a road.
+1. **Trespass:** The act caused direct harm. For example, A struck B.
+2. **Trespass on the case:** The harm was indirect. A left an object on a road. A traveller later tripped over it.
 
 **Rylands v. Fletcher (1868)**
 
@@ -310,7 +310,7 @@ In **Donoghue v. Stevenson (1932)**, the House of Lords recognised that manufact
 
 ### 3. Development in India
 
-- **Reception of English law:** Indian courts applied suitable English principles through justice, equity and good conscience.
+- **Reception of English law:** Indian courts used justice, equity and good conscience to choose English rules that suited India.
 - **Independent development:** After the Delhi oleum gas leak, the Supreme Court developed **absolute liability** for hazardous enterprises in *M.C. Mehta v. Union of India* (1987).
 
 #### Visual Explanation
@@ -334,7 +334,7 @@ In **Donoghue v. Stevenson (1932)**, the House of Lords recognised that manufact
 
 ### 4. Conclusion
 
-Tort law developed from fixed forms of action into rules capable of addressing new risks.
+Tort law grew from fixed ways of bringing a case into rules that could deal with new dangers.
 
 **Quick revision:** Writs → strict liability → duty of care → absolute liability in India.
 
@@ -349,15 +349,15 @@ Tort law developed from fixed forms of action into rules capable of addressing n
 
 ### 1. Meaning of common law
 
-Common law consists of legal rules developed by courts while deciding cases. Tort law is said to be based in common law because judges developed many of its main principles through decisions rather than through a single legislative code.
+Common law is law that judges develop when they decide cases. Many basic rules of tort came from these decisions. They did not all come from one law passed by the legislature.
 
 ### 2. Role of judicial precedent
 
-1. **Stare decisis** (stand by decided cases): Courts follow binding principles established in earlier decisions.
-2. **Flexibility:** Judges can apply an established principle to a new risk.
-3. **Uncodified nature:** India has no single comprehensive code of torts.
+1. **Stare decisis** (stand by decided cases): Courts must follow legal rules laid down in earlier decisions that bind them.
+2. **Flexibility:** A judge can use an old rule to deal with a new danger.
+3. **Uncodified nature:** India has no single code that covers all torts.
 
-**Illustration:** A court deciding whether a careless drone operator owed pedestrians a duty may draw on earlier cases involving foreseeable injury to bystanders.
+**Illustration:** A person flies a drone carelessly. Did the operator owe a duty of care to pedestrians? The court may look at earlier cases where someone could reasonably have expected harm to people nearby.
 
 #### Visual Explanation
 
@@ -386,12 +386,12 @@ Does the principle fit the drone accident?
 ### 4. Position in India
 
 - **Article 141:** The law declared by the Supreme Court binds all courts in India.
-- **Indian conditions:** Courts adopted suitable English principles.
-- **Legislation:** The Motor Vehicles Act, 1988 also regulates compensation.
+- **Indian conditions:** Indian courts adopted English rules that suited local needs.
+- **Legislation:** Laws such as the Motor Vehicles Act, 1988 also deal with compensation.
 
 ### 5. Conclusion
 
-Common law is a principal source of tort law, but not its only source.
+Many rules of tort come from cases, but some also come from legislation.
 
 **Quick revision:** Evolution asks how law changed; common law asks where the rule comes from.
 
@@ -406,20 +406,20 @@ Common law is a principal source of tort law, but not its only source.
 
 ### 1. Meaning
 
-**Justice, equity and good conscience** is a principle used by Indian courts to decide disputes where no specific law or binding authority supplies the answer. It helped English tort principles enter Indian law without requiring courts to adopt every English rule.
+Indian courts use **Justice, equity and good conscience** when no specific law or binding decision answers a question. This principle helped them borrow suitable English rules of tort without having to accept every English rule.
 
 ### 2. Elements
 
-1. **Justice** requires the court to recognise and protect the lawful interests of both parties.
-2. **Equity** requires fairness in applying legal principles to the circumstances of the case.
-3. **Good conscience** requires an honest and reasonable decision supported by legal reasons.
+1. **Justice** means the court must consider and protect the legal rights of both sides.
+2. **Equity** means the court must apply the law fairly to the facts of the case.
+3. **Good conscience** means the judge must decide honestly and reasonably and give legal reasons for the decision.
 
 ### 3. Illustration
 
-A new industrial process damages neighbouring property.
+A factory uses a new process. It damages a neighbour’s property.
 
-- **Issue:** No specific statute settles liability.
-- **Application:** The court may examine comparable decisions and adopt a principle suited to Indian conditions.
+- **Issue:** No specific law says who must pay for the damage.
+- **Application:** The court may look at similar cases and use a rule that suits Indian conditions.
 
 #### Visual Explanation
 
@@ -452,7 +452,7 @@ A new industrial process damages neighbouring property.
 
 ### 5. Conclusion
 
-The principle fills gaps in the law. A court must still follow an applicable statute or binding precedent, even if another outcome seems fairer.
+This principle helps when the law leaves a gap. If a statute or a binding decision applies, the court must follow it even if another result seems fairer.
 
 **Quick revision:** Fill a gap; do not override a rule.
 
@@ -467,27 +467,27 @@ The principle fills gaps in the law. A court must still follow an applicable sta
 
 ### 1. Introduction
 
-The principle of **justice, equity and good conscience** guides courts when no specific rule of law directly settles a dispute. It played an important part in the development of Indian tort law because India did not have a comprehensive code of civil wrongs.
+Courts use **justice, equity and good conscience** when no specific rule of law answers a question. This principle helped Indian courts develop the law of torts. India had no single code covering all civil wrongs.
 
 ### 2. Meaning of the three principles
 
-1. **Justice** means giving each person what the law entitles them to receive. A court must consider the rights of the injured person as well as any lawful defence available to the defendant.
-2. **Equity** means fairness in the application of legal principles. For instance, where a nuisance continues every day, an injunction may protect the affected person more effectively than repeated awards of damages.
-3. **Good conscience** requires the court to reach an honest and reasonable decision. The judge must explain the decision by reference to legal principles rather than personal preference.
+1. **Justice** means giving each person what the law says is due to them. The court must protect the injured person’s rights. It must also consider any legal defence the other side has.
+2. **Equity** means applying the law fairly. Suppose a nuisance continues every day. An injunction ordering it to stop may help the neighbour more than going to court again and again for compensation.
+3. **Good conscience** means the judge must decide honestly and reasonably. The judge must explain which legal principles support the decision. Personal views alone are not enough.
 
 ### 3. Role in the development of Indian tort law
 
-During British rule, courts deciding civil disputes sometimes found that no applicable enactment or established local rule answered the question before them. They drew upon English common law as a source of guidance.
+During British rule, Indian courts sometimes faced a civil dispute that no written law or accepted local rule could settle. In such cases, judges looked to English common law for guidance.
 
-An English rule did not become binding in India merely because an English court had applied it. Indian courts examined the reasons for the rule and considered whether it suited local circumstances.
+Indian courts did not have to follow a rule just because an English court had used it. They asked why the rule existed and whether it would work in India.
 
-**Illustration:** Fumes from a new manufacturing process interfere with the ordinary use of nearby houses. If no enactment settles the dispute, the court may apply the law of nuisance.
+**Illustration:** A factory starts using a new process. Fumes make it hard for neighbours to use their homes normally. If no statute settles the issue, the court may apply the law of nuisance.
 
-The court considers:
+The court asks:
 
-- **Locality:** Where does the interference occur?
-- **Duration:** How often and for how long do the fumes persist?
-- **Severity:** How seriously do they affect residents?
+- **Locality:** What kind of area is it?
+- **Duration:** How often do the fumes reach the houses? How long do they last?
+- **Severity:** How badly do the fumes affect the people who live there?
 
 #### Visual Explanation
 
@@ -526,12 +526,12 @@ Does binding law settle the dispute?
 
 ### 5. Limitations
 
-- **Statutes:** A court cannot disregard a clear provision because another result seems fairer.
-- **Precedent:** A court must follow binding decisions.
+- **Statutes:** A judge cannot ignore a clear law just because a different result seems fairer.
+- **Precedent:** A court must follow earlier decisions that bind it.
 
 ### 6. Conclusion
 
-Justice, equity and good conscience help courts fill genuine gaps in the law while giving reasons that can guide future decisions.
+These principles help judges fill gaps in the law. The reasons they give can guide courts in later cases.
 
 **Quick revision:** Rights → suitable remedy → defensible reasons. Cite Air Carrying for reception and M.C. Mehta for adaptation.
 
@@ -546,21 +546,21 @@ Justice, equity and good conscience help courts fill genuine gaps in the law whi
 
 ### 1. Meaning
 
-A tort is a civil wrong arising from the breach of a duty imposed by law.
+A tort is a civil wrong. It occurs when a person breaks a duty that the law creates.
 
 ### 2. Essential elements
 
-1. **Wrongful act or omission:** The defendant must do something prohibited by law or fail to perform a legal duty. A mere breach of a social obligation is insufficient.
-2. **Legal injury:** The conduct must infringe a legal right. *Damnum sine injuria* (loss without legal injury) is insufficient. Negligence also requires actual damage caused by the breach.
-3. **Legal remedy:** Under *ubi jus ibi remedium* (where there is a right, there is a remedy), a court may award damages or grant an injunction.
+1. **Wrongful act or omission:** A person does something the law forbids or fails to do what the law requires. Breaking a social promise alone is not enough.
+2. **Legal injury:** The act must violate a legal right. *Damnum sine injuria* (loss without legal injury) is not enough. In negligence, the breach must also cause actual harm.
+3. **Legal remedy:** Under *ubi jus ibi remedium* (where there is a right, there is a remedy), a court may award compensation or issue an injunction.
 
 ### 3. Illustration
 
-A shopkeeper discovers oil on the floor of the shop.
+A shopkeeper sees oil on the shop floor.
 
-- **Breach:** The shopkeeper neither cleans the spill nor warns customers.
-- **Injury:** A customer slips on the oil and fractures her wrist.
-- **Remedy:** She may claim compensation for the injury caused by the breach.
+- **Breach:** The shopkeeper leaves the oil there and gives no warning.
+- **Injury:** A customer slips on the oil and breaks her wrist.
+- **Remedy:** She may claim compensation because the shopkeeper’s failure to act caused her injury.
 
 #### Visual Explanation
 
@@ -593,7 +593,7 @@ What was omitted?   What resulted?      What can she
 
 ### 5. Conclusion
 
-This illustrates *injuria sine damno* (legal injury without actual loss): a right actionable by itself can be enforced without proof of financial loss.
+The voting case shows *injuria sine damno* (legal injury without actual loss). For such a wrong, a person can sue without proving financial loss.
 
 **Quick revision:** Wrongful conduct + legal injury + available remedy.
 
@@ -617,13 +617,13 @@ This illustrates *injuria sine damno* (legal injury without actual loss): a righ
 - **Ibi** – There.
 - **Remedium** – Remedy.
 
-The law generally provides relief for a violation of a legal right.
+When someone violates a legal right, the law generally provides a remedy.
 
 ### 3. Illustration
 
-B is in lawful possession of a field. A enters without permission or lawful authority. B can sue for trespass even though A damages nothing.
+B is in lawful possession of a field. A enters without permission or any legal right to enter. B can sue for trespass even if A damages nothing.
 
-This illustrates **Injuria Sine Damno** (legal injury without actual damage).
+This is **Injuria Sine Damno** (legal injury without actual damage).
 
 #### Visual Explanation
 
@@ -656,22 +656,22 @@ Protected by law    No loss needed     Nominal damages
 
 ### 5. Remedies Available
 
-The principal remedies under the Law of Torts are:
+The main remedies in tort are:
 
-1. **Damages:** Monetary compensation awarded to the injured person.
-2. **Injunction:** A court order directing or prohibiting a particular act.
-3. **Specific Restitution:** Restoration of property wrongfully taken or detained.
+1. **Damages:** Money the court awards to the injured person.
+2. **Injunction:** A court order to do something or to stop doing it.
+3. **Specific Restitution:** The return of property someone wrongly took or kept.
 
 ### 6. Limitations
 
-The maxim does not apply to:
+The maxim does not cover:
 
-- Mere moral or social wrongs.
-- Actual loss without violation of a legal right (*Damnum Sine Injuria*).
+- A wrong that breaks only a moral or social duty.
+- Loss without a violation of a legal right (*Damnum Sine Injuria*).
 
 ### 7. Conclusion
 
-The maxim protects existing rights; it neither creates a right nor guarantees a particular remedy.
+The maxim protects rights that already exist. It creates no new right and promises no particular remedy.
 
 **Quick revision:** First establish the right, then ask for the remedy.
 
@@ -686,19 +686,19 @@ The maxim protects existing rights; it neither creates a right nor guarantees a 
 
 ### 1. Introduction and Meaning
 
-**Damnum Sine Injuria** (damage without legal injury) is a Latin maxim.
+**Damnum Sine Injuria** (damage without legal injury) is a Latin maxim about loss and legal rights.
 
 - **Damnum** – Actual damage or loss.
 - **Sine** – Without.
 - **Injuria** – Violation of a legal right.
 
-According to this maxim, a person who suffers actual loss without any violation of a legal right cannot claim compensation merely on the basis of that loss.
+A person may lose money because of something another person does. But loss alone is not enough to claim compensation. The other person must also have violated a legal right.
 
 ### 2. Illustration
 
-A opens a grocery shop near B’s existing shop and sells goods at lower prices. Consequently, B loses customers and suffers financial loss.
+B runs a grocery shop. A opens another grocery shop nearby and sells the same goods at lower prices. Some of B’s customers now buy from A. B earns less money.
 
-However, B cannot successfully claim damages from A because lawful competition does not violate B’s legal rights.
+B cannot get damages from A for this loss. A competed fairly. B has no legal right to make customers keep buying from B.
 
 #### Visual Explanation
 
@@ -729,7 +729,7 @@ However, B cannot successfully claim damages from A because lawful competition d
 
 ### 4. Conclusion
 
-Mere damage is not sufficient to constitute a tort. The plaintiff must show that the defendant violated a legally protected right.
+To claim damages in tort, the plaintiff must show which legal right the defendant violated. Proof of loss alone is not enough.
 
 **Quick revision:** Actual loss + No violation of a legal right = No actionable tort.
 
@@ -749,17 +749,17 @@ Mere damage is not sufficient to constitute a tort. The plaintiff must show that
 
 ### 1. Meaning
 
-**Injuria Sine Damno** (legal injury without actual damage) is also written as *injuria sine damnum*.
+**Injuria Sine Damno** (legal injury without actual damage) is a Latin maxim. Another way to write it is *injuria sine damnum*.
 
 - **Injuria** – Violation of a legal right.
 - **Sine** – Without.
 - **Damno** – Actual loss or damage.
 
-Certain wrongs are **actionable per se** (actionable without proof of actual loss).
+Some wrongs are **actionable per se** (actionable without proof of actual loss). For these wrongs, a person can sue as soon as someone violates the right.
 
 ### 2. Illustration
 
-A walks across B’s private garden without permission or lawful authority. B loses no income, no plants are damaged, and the garden needs no repairs. B may nevertheless sue for trespass because the unauthorised entry interferes with B’s possession of the land.
+A walks across B’s private garden. A has neither B’s permission nor any legal right to enter. A damages no plants. B loses no income and spends nothing on repairs. B can still sue for trespass. The entry itself interferes with B’s possession of the garden.
 
 #### Visual Explanation
 
@@ -792,12 +792,12 @@ Trespass is actionable       Nominal damages
 
 ### 4. Remedy and limitation
 
-- **Nominal damages:** A small award may recognise the infringement of a right even when the claimant cannot show financial loss.
-- **Limitation:** In negligence, the claimant must still prove damage caused by the breach.
+- **Nominal damages:** The court may award a small sum to show that someone violated B’s right, even though B lost no money.
+- **Limitation:** In negligence, the person who sues must prove that the breach of duty caused actual harm.
 
 ### 5. Conclusion
 
-Where the wrong is actionable *per se* (by itself), the infringement itself is enough to sue.
+If a wrong is actionable *per se* (by itself), proof that someone violated the right is enough to sue.
 
 **Quick revision:** Right infringed, no measurable loss.
 
@@ -812,8 +812,8 @@ Where the wrong is actionable *per se* (by itself), the infringement itself is e
 
 ### 1. Meaning
 
-- **Damnum sine injuria** (loss without legal injury): Lawful competition can reduce a trader’s income without violating a right.
-- **Injuria sine damno** (legal injury without actual loss): Trespass can violate possession without damaging the land.
+- **Damnum sine injuria** (loss without legal injury): A trader may lose customers through fair competition. No legal right is violated.
+- **Injuria sine damno** (legal injury without actual loss): A person may trespass on another’s land without damaging it.
 
 ### 2. Points of distinction
 
@@ -866,7 +866,7 @@ No claim on loss alone     Trespass claim lies
 
 ### 4. Conclusion
 
-A person may lose money without suffering a legal wrong, or suffer a legal wrong without losing money.
+Loss of money alone may give no claim. A violation of a right may be enough.
 
 **Quick revision:** The word before sine is what exists; the word after it is what is absent.
 
@@ -881,21 +881,21 @@ A person may lose money without suffering a legal wrong, or suffer a legal wrong
 
 ### 1. Meaning of the statement
 
-- **Injuria:** Infringement of a legal right.
-- **Damnum:** Actual loss or harm suffered by a person.
-- **Damages:** Monetary compensation awarded by a court for an actionable wrong.
+- **Injuria:** A violation of a legal right.
+- **Damnum:** The actual harm or loss a person suffers.
+- **Damages:** Money a court awards as compensation for a legal wrong.
 
-A person may suffer a legal injury and financial loss together, either of them separately, or neither. The following three situations explain when an action lies.
+Legal injury and actual loss may occur together, separately or not at all. Consider three situations in which a person might try to sue.
 
 ### 2. Legal injury accompanied by actual damage
 
-Where a person breaches a legal duty and causes the kind of harm the law protects against, the injured person may claim compensation.
+If someone breaks a legal duty, the injured person may claim compensation for the kind of harm that duty was meant to prevent.
 
-**Illustration:** A driver negligently ignores a red light and strikes a pedestrian.
+**Illustration:** A careless driver goes through a red light and hits a pedestrian.
 
-1. **Physical injury:** The pedestrian fractures a leg.
-2. **Financial loss:** The pedestrian incurs medical expenses and loses wages.
-3. **Claim:** The pedestrian may recover damages by proving the driver’s breach of duty, causation and resulting loss.
+1. **Physical injury:** The pedestrian breaks a leg.
+2. **Financial loss:** The pedestrian has to pay medical bills and loses wages while away from work.
+3. **Claim:** The pedestrian must show that the driver failed to take reasonable care. The pedestrian must also prove that this failure caused the injury and loss.
 
 #### Visual Explanation
 
@@ -920,7 +920,7 @@ Negligent driving  Wrongful refusal   Fair competition
 
 ### 3. Injuria sine damno (legal injury without actual loss)
 
-Some rights are protected against interference even when the claimant cannot prove measurable loss. These wrongs are called **actionable per se** (actionable in themselves). For example, an unauthorised entry upon another person’s land may constitute trespass even if nothing is damaged.
+For some wrongs, a person can sue even if there is no loss to measure. These wrongs are **actionable per se** (actionable in themselves). For example, a person walks onto someone else’s land without permission or legal authority. The entry itself may be trespass even if the person damages nothing.
 
 **Ashby v. White (1703)**
 
@@ -932,7 +932,7 @@ Some rights are protected against interference even when the claimant cannot pro
 
 ### 4. Damnum sine injuria (actual loss without legal injury)
 
-A person who suffers loss through another’s lawful conduct cannot recover damages merely by proving the amount lost. For instance, a trader has no exclusive right to the continued custom of the public.
+If a competitor acts lawfully, a trader cannot claim damages simply by proving lost sales. The trader has no legal right to keep those customers. They are free to buy elsewhere.
 
 **Mogul Steamship Co. v. McGregor, Gow & Co. (1892)**
 
@@ -950,14 +950,14 @@ A person who suffers loss through another’s lawful conduct cannot recover dama
 
 ### 5. Qualification
 
-The need to prove damage depends on the particular tort:
+Must the person who sues prove actual harm? It depends on the tort:
 
-- **Negligence:** The claimant must prove actual damage caused by the breach of duty.
-- **Trespass to land:** Unauthorised entry can itself be actionable without proof of financial loss.
+- **Negligence:** The person must prove that the breach of duty caused actual harm.
+- **Trespass to land:** Entry without permission or legal authority may be enough to sue. There need not be any financial loss.
 
 ### 6. Conclusion
 
-The court must identify the legal right infringed before deciding whether the claimant must also prove actual damage.
+The court first asks which legal right was violated. It then asks whether that particular tort also requires proof of actual harm.
 
 **Quick revision:** Write all three situations, then cite one case for each maxim.
 
@@ -978,10 +978,10 @@ The court must identify the legal right infringed before deciding whether the cl
 
 ### 1. Meaning
 
-- **Tort:** A civil wrong for which the injured person may seek relief.
-- **Crime:** An act or omission punishable under criminal law.
+- **Tort:** A civil wrong. The injured person may ask a court for compensation or other relief.
+- **Crime:** An act or a failure to act that the criminal law punishes.
 
-The same act can give rise to both kinds of proceedings.
+One act can lead to both a civil case and a criminal case.
 
 ### 2. Distinction
 
@@ -996,7 +996,7 @@ The same act can give rise to both kinds of proceedings.
 
 ### 3. Illustration
 
-A deliberately strikes B without justification. B may sue for compensation for the injury. A may also face prosecution under criminal law.
+A deliberately hits B without a lawful reason. B may sue A for compensation for the injury. The State may also prosecute A for the same act.
 
 #### Visual Explanation
 
@@ -1030,7 +1030,7 @@ A deliberately strikes B without justification
 
 ### 5. Conclusion
 
-Civil and criminal proceedings may arise from the same facts, but their purposes and standards of proof differ.
+The civil court decides whether B should get relief. The criminal court decides whether A is guilty. The two courts use different standards of proof.
 
 **Quick revision:** Civil relief versus criminal punishment; compare proof too.
 
@@ -1054,8 +1054,8 @@ Civil and criminal proceedings may arise from the same facts, but their purposes
 
 ### 1. Meaning
 
-- **Tort:** A breach of a duty imposed by law.
-- **Breach of contract:** Failure to perform an enforceable promise without lawful excuse.
+- **Tort:** A person breaks a duty that the law imposes even without an agreement.
+- **Breach of contract:** A person fails to keep a promise that the law can enforce and has no legal excuse.
 
 ### 2. Distinction
 
@@ -1068,7 +1068,7 @@ Civil and criminal proceedings may arise from the same facts, but their purposes
 
 ### 3. Illustration
 
-A courier who fails to deliver a parcel as promised may break a contract. If the courier negligently injures a pedestrian, the pedestrian may sue in tort without any agreement.
+A courier promises to deliver a parcel but fails to do so. This may be a breach of contract. Suppose the courier also carelessly injures a pedestrian. The pedestrian can sue in tort even without a contract with the courier.
 
 #### Visual Explanation
 
@@ -1100,7 +1100,7 @@ A courier who fails to deliver a parcel as promised may break a contract. If the
 
 ### 5. Conclusion
 
-Both claims can involve **unliquidated damages** (compensation assessed by the court). The source of the duty distinguishes them.
+Both claims may involve **unliquidated damages** (compensation assessed by the court). The difference is where the duty comes from: the law or a promise.
 
 **Quick revision:** Would the duty still exist without the promise?
 
@@ -1112,24 +1112,24 @@ Both claims can involve **unliquidated damages** (compensation assessed by the c
 
 ### 1. Meaning
 
-- **Tort:** A civil wrong arising from the breach of a legal duty.
-- **Quasi-contract:** An obligation imposed by law without an agreement to prevent **unjust enrichment**.
+- **Tort:** A civil wrong that occurs when a person breaks a legal duty.
+- **Quasi-contract:** To prevent **unjust enrichment**, the law creates a duty even without an agreement.
 
-**Unjust enrichment** means unfairly retaining a benefit at another person’s expense.
+**Unjust enrichment** means keeping a benefit unfairly at someone else’s expense.
 
 ### 2. Section 70 of the Indian Contract Act, 1872
 
-Three conditions must be satisfied:
+Section 70 applies when all three conditions are met:
 
 1. A lawfully does something for B or delivers something to B.
-2. A does not intend to act free of charge.
-3. B enjoys the benefit.
+2. A does not mean to do this for free.
+3. B enjoys the benefit of what A did.
 
-B must then compensate A or restore the thing received.
+B must then compensate A or return what B received.
 
 ### 3. Illustration and distinction
 
-A carelessly damages B’s wall. Compare this with B knowingly using goods that A delivered by mistake.
+A carelessly damages B’s wall. B may claim the cost of repairs. Now suppose A delivers goods to B by mistake. B knows about the mistake but uses the goods.
 
 | Basis | Tort | Quasi-contract under Section 70 |
 |---|---|---|
@@ -1171,7 +1171,7 @@ What harm did B suffer?    What benefit did B
 
 ### 5. Conclusion
 
-Tort law generally compensates for wrongful harm. Quasi-contract requires a person to account for a benefit unjustly retained.
+Tort law usually compensates for harm. Quasi-contract requires payment for a benefit unfairly kept or the return of that benefit.
 
 **Quick revision:** Tort repairs harm. Section 70 accounts for benefit.
 

@@ -31,11 +31,11 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 ### 1. Meaning and constitutional basis
 
-**Sovereign immunity** (limited protection from civil liability) allows the State to resist a civil claim for damages arising from the exercise of certain powers peculiar to government.
+**Sovereign immunity** (limited protection from civil liability) means that the State may defend a claim for damages by showing that the act involved certain powers that only the government can use.
 
-1. **Origin:** The English maxim “the King can do no wrong” did not give the East India Company complete protection for its commercial activities.
-2. **Article 300:** The Union of India and the States may sue and be sued in their respective names. The provision continues earlier rules of liability subject to legislation. It does not itself establish negligence.
-3. **General rule:** Like a private employer, the State may answer for a tort committed by its servant in the course of employment.
+1. **Origin:** The old English rule said “the King can do no wrong”. But the East India Company did not have full protection when it carried on business.
+2. **Article 300:** The Union of India and each State can sue and be sued in their own names. Earlier rules on liability continue unless a law changes them. This article alone does not prove negligence.
+3. **General rule:** Like a private employer, the State may be liable if its employee commits a tort while carrying out the employer’s work.
 
 ### 2. Development through decided cases
 
@@ -88,7 +88,7 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 ### 4. Illustration
 
-A State hospital employee carelessly leaves a wet corridor unmarked. A visitor slips and fractures her arm. Keeping the floor safe requires no special governmental power.
+An employee of a State hospital leaves a wet floor in the corridor without a warning sign. A visitor slips and breaks her arm. Keeping a floor safe does not require any special government power.
 
 #### Visual Explanation
 
@@ -112,7 +112,7 @@ A State hospital employee carelessly leaves a wet corridor unmarked. A visitor s
 
 ### 5. Conclusion
 
-The State can be liable in tort. *Kasturi Lal* has a narrow reach; the duty breached and the remedy sought matter.
+The State can be liable in tort. *Kasturi Lal* applies only in limited cases. Ask which duty the State broke and what remedy the person wants.
 
 **Quick revision:** Identify the function, then the remedy.
 

@@ -33,19 +33,19 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ### 1. Meaning
 
-**Trespass to land** is a direct, unjustified interference with land in another’s possession. Deliberate unauthorised entry is actionable without proof of actual damage.
+**Trespass to land** means directly interfering with land in another’s possession without lawful reason. For deliberate, unauthorised entry, the occupier can sue even without damage.
 
 ### 2. Essentials and forms
 
-1. **Possession:** A tenant in exclusive possession can sue a stranger. Even the landlord must show a right to enter under the lease or law.
-2. **Direct interference:** Walking onto land or placing goods on it without permission may suffice. The defendant need not enter personally.
-3. **Remaining:** A lawful visitor may become a trespasser by staying after permission ends and a reasonable time to leave has passed.
-4. **Intention:** The act of entry must be voluntary. An honest mistake about the boundary does not excuse deliberate entry.
-5. **Relief:** Nominal damages recognise the infringement. Repeated entries may justify an injunction.
+1. **Possession:** A tenant in exclusive possession can sue a stranger. Even the landlord needs a right to enter under the lease or the law.
+2. **Direct interference:** Walking onto the land without permission may be enough. Even placing goods there without stepping onto the land may be trespass.
+3. **Remaining:** A visitor may become a trespasser by staying after permission ends despite having reasonable time to leave.
+4. **Intention:** The person must choose to enter. An honest mistake about the boundary does not excuse deliberate entry.
+5. **Relief:** The court may award nominal damages for the wrong or stop repeated entry by an injunction.
 
 ### 3. Illustration
 
-Ajay knowingly takes a shortcut across Rita’s rented garden without permission or a right of way. He damages no plants.
+Ajay knowingly crosses Rita’s rented garden as a shortcut. He has no permission or right of way. He damages no plants.
 
 #### Visual Explanation
 
@@ -78,7 +78,7 @@ Rita occupies it    No right of way   Plants undamaged
 
 ### 5. Conclusion
 
-The law protects possession itself, even where the land remains unharmed.
+Rita can sue even though Ajay damaged nothing.
 
 **Quick revision:** Possession + direct entry − lawful justification.
 
@@ -95,23 +95,23 @@ The law protects possession itself, even where the land remains unharmed.
 
 ### 1. Meaning
 
-**Trespass** is direct and unlawful interference with a person, goods or land. It protects bodily security, freedom of movement and possession of property. Intentional trespass generally requires no proof of actual loss.
+**Trespass** means direct, unlawful interference with someone’s body, freedom of movement or possession of goods or land. Intentional trespass generally needs no proof of actual loss.
 
 ### 2. Kinds of trespass
 
-1. **Trespass to the person:** It takes three principal forms:
-   - **Assault:** Causing reasonable apprehension of immediate unlawful force, as by raising a fist within striking distance. Contact is unnecessary.
-   - **Battery:** Intentionally applying unlawful force to another person. Even a push without physical injury may suffice.
-   - **False imprisonment:** Completely restraining someone’s freedom of movement without lawful justification. Blocking just one of several reasonable exits is insufficient.
-2. **Trespass to goods:** Directly taking, moving or damaging goods in another’s possession without justification. Returning the goods later does not erase the original interference.
-3. **Trespass to land:** Entering another’s land, depositing material there or remaining beyond permission without lawful excuse. A tenant in possession can sue even without ownership.
+1. **Trespass to the person:** There are three main forms:
+   - **Assault:** A raises a fist close enough to hit B. If B reasonably expects immediate unlawful force, this may be assault even if A never touches B.
+   - **Battery:** A deliberately uses unlawful force against B. Even a push that causes no injury may be battery.
+   - **False imprisonment:** A unlawfully stops B from leaving altogether. Blocking one exit is not enough if B has another reasonable way out.
+2. **Trespass to goods:** A takes, moves or damages goods in B’s possession without a lawful reason. Returning the goods later does not undo the wrong.
+3. **Trespass to land:** A enters land in B’s possession, leaves material there or stays after permission ends without a lawful excuse. B can sue as a tenant without owning the land.
 
 ### 3. Remedies · Sony p. 32
 
-1. **Damages:** Nominal damages recognise a violation without measurable loss. Compensatory damages cover proved injury, repair expenses and loss of use.
-2. **Injunction:** Under Sections 38 and 39 of the Specific Relief Act, 1963, a court may prohibit repeated entries or require removal of an encroachment where appropriate.
-3. **Return of goods:** Section 7 allows a person entitled to possession of specific movable property to recover it.
-4. **Recovery of land:** The Act provides two distinct routes:
+1. **Damages:** A court may award nominal damages even if there is no measurable loss. Compensatory damages cover proven injury, repair costs and loss of use.
+2. **Injunction:** Under Sections 38 and 39 of the Specific Relief Act, 1963, a court may stop repeated entry or order someone to remove an encroachment where needed.
+3. **Return of goods:** Under Section 7, a person with a right to possess a particular movable item can ask for it back.
+4. **Recovery of land:** The Act gives two ways to recover possession:
 
 | Basis | Section 5 | Section 6 |
 |---|---|---|
@@ -119,13 +119,13 @@ The law protects possession itself, even where the land remains unharmed.
 | **Inquiry** | Entitlement, including title where relevant | Prior possession and unlawful dispossession, irrespective of title |
 | **Limits** | Ordinary limitation rules apply | Sue within six months of dispossession; unavailable against Government |
 
-- **Title suit:** A Section 6 decision does not bar a separate suit to establish title and recover possession.
-- **Mesne profits** (profits from wrongful possession): A dispossessed claimant may seek profits the wrongful occupier received or could have obtained with ordinary diligence.
-- **Self-help:** Reasonable force may resist a fresh intrusion, not displace a settled occupier.
+- **Title suit:** Even after a decision under Section 6, a person can file a separate suit to prove ownership and recover possession.
+- **Mesne profits** (profits from wrongful possession): A person who lost possession may claim profits the wrongful occupier made or could have made with ordinary care.
+- **Self-help:** A person may use reasonable force to stop a fresh intrusion, but not to remove someone in settled possession.
 
 ### 4. Illustration
 
-Kiran enters Leela’s rented yard without permission, takes her bicycle and pushes her when she objects. Leela retains the yard.
+Kiran enters Leela’s rented yard without permission and takes her bicycle. When Leela objects, Kiran pushes her. Leela still has possession of the yard.
 
 #### Visual Explanation
 
@@ -161,7 +161,7 @@ Trespass to land   Interference with       Battery
 
 ### 6. Conclusion
 
-Leela can seek damages and return of the bicycle. She need not sue to recover land she still possesses.
+Leela can ask for damages and her bicycle back. She still has the yard, so she need not sue to recover it.
 
 **Quick revision:** Identify the interest, the interference and the matching relief.
 
@@ -175,19 +175,19 @@ Leela can seek damages and return of the bicycle. She need not sue to recover la
 
 ### 1. Meaning
 
-**Justification** means a lawful reason for entering or remaining on land in another’s possession. The defence must cover the particular act complained of.
+**Justification** means a lawful reason to enter or stay on land in another’s possession. It must cover the particular act.
 
 ### 2. Grounds of justification
 
-1. **Consent or licence:** Permission may be express or implied. An invitation to deliver a parcel at the door does not authorise searching a bedroom.
-2. **Easement** (a limited right over another’s land): A right of way permits crossing along the recognised route, not storing building materials there.
-3. **Legal authority:** An officer executing a valid warrant must respect its terms and follow the prescribed procedure.
-4. **Necessity:** Entry may be justified to prevent imminent serious harm. The interference must be reasonably necessary and proportionate to the danger.
-5. **Defence of possession:** An occupier may reasonably resist a fresh intrusion but cannot forcibly evict someone in settled possession.
+1. **Consent or licence:** Permission may be spoken, written or shown by conduct. Permission to deliver a parcel at the door does not allow a bedroom search.
+2. **Easement** (a limited right over another’s land): A right of way allows crossing by the recognised path, not storing building materials there.
+3. **Legal authority:** An officer must follow the legal procedure and stay within the limits of a valid warrant.
+4. **Necessity:** Entry may be justified to prevent immediate serious harm. It must be reasonably necessary and match the danger.
+5. **Defence of possession:** An occupier may use reasonable force to stop a fresh intrusion but cannot force out someone in settled possession.
 
 ### 3. Illustration
 
-Nina hears a child crying inside a burning house. She crosses the fenced yard through an open gate to rescue him.
+Nina hears a child crying in a burning house. She crosses the fenced yard through an open gate to help.
 
 #### Visual Explanation
 
@@ -218,7 +218,7 @@ Is entry reasonably necessary?
 
 ### 5. Conclusion
 
-A lawful purpose does not justify excessive interference.
+Even a lawful purpose does not excuse going too far.
 
 **Quick revision:** Source of right → limits → conduct.
 
@@ -238,18 +238,18 @@ A lawful purpose does not justify excessive interference.
 - **Ab:** From.
 - **Initio:** The beginning.
 
-**Trespass ab initio** (trespass from the beginning) is a historical English doctrine under which abuse of a lawful power of entry may make the entrant a trespasser from the outset.
+**Trespass ab initio** (trespass from the beginning) is an old English rule. If someone abuses a legal power to enter, the law may treat the entry as wrongful from the start.
 
 ### 2. Conditions and limits
 
-1. **Source of authority:** The law itself must confer the right of entry. An invitation from a private occupier does not satisfy this condition.
-2. **Misfeasance** (wrongful exercise of authority): The entrant must commit a positive wrongful act amounting to abuse of the very authority under which entry was obtained.
-3. **Nonfeasance** (failure to perform a duty): A mere failure to perform a duty does not make the earlier entry wrongful, even if another remedy exists.
-4. **Private permission:** A guest who damages furniture may answer for the damage without becoming a trespasser from the moment of arrival.
+1. **Source of authority:** The law itself must allow entry. A private occupier’s invitation is not enough.
+2. **Misfeasance** (wrongful exercise of authority): The person must do a wrongful act that abuses the very power used to enter.
+3. **Nonfeasance** (failure to perform a duty): Simply failing to do a duty does not make entry wrongful. Another remedy may still exist.
+4. **Private permission:** A guest may have to pay for broken furniture without becoming a trespasser from the start.
 
 ### 3. Illustration
 
-An officer lawfully enters a warehouse to inspect stock but deliberately smashes it to punish the trader.
+An officer lawfully enters a warehouse to inspect goods but deliberately smashes them to punish the trader.
 
 #### Visual Explanation
 
@@ -285,7 +285,7 @@ An officer lawfully enters a warehouse to inspect stock but deliberately smashes
 
 ### 5. Conclusion
 
-In India, examine the governing statute. Not every official irregularity invalidates entry retrospectively.
+In India, check the relevant statute. Not every official mistake makes entry unlawful from the start.
 
 **Quick revision:** Lawful power + positive abuse, not mere omission.
 

@@ -31,17 +31,17 @@ Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP
 
 ### 1. Meaning
 
-**Remoteness of damage** limits the consequences for which a defendant is legally responsible. Even when a breach causes harm, the court must decide whether that harm falls within the defendant’s liability.
+**Remoteness of damage** limits the losses a defendant must pay for. Even a loss caused by the defendant may be too remote.
 
 ### 2. Tests of remoteness
 
-1. **Direct consequence:** The older test in *Re Polemis* covered direct consequences of a negligent act even if the kind of damage was unexpected.
-2. **Reasonable foreseeability:** Modern negligence law asks whether a reasonable person could have foreseen the kind of harm when the breach occurred. The precise sequence need not be predicted.
-3. **Thin skull rule** (take the victim as found): Once bodily injury of the relevant kind is foreseeable, the defendant may be liable for the full injury even if the victim was unusually vulnerable.
+1. **Direct consequence:** Under the older rule in *Re Polemis*, the defendant answered for direct consequences, even if the kind of harm was unexpected.
+2. **Reasonable foreseeability:** In negligence, could a reasonable person have expected this type of harm? The exact way it happened need not have been predictable.
+3. **Thin skull rule** (take the victim as found): If a bodily injury was reasonably foreseeable, the defendant cannot escape responsibility just because the victim was unusually vulnerable.
 
 ### 3. Illustration
 
-A careless collision fractures a pedestrian’s fragile bones. An unexpectedly serious fracture is not automatically too remote.
+A driver hits a pedestrian with fragile bones. The driver may be liable for a severe fracture even if most people would suffer less harm.
 
 #### Visual Explanation
 
@@ -79,7 +79,7 @@ Was bodily injury reasonably foreseeable?
 
 ### 5. Conclusion
 
-Distinguish an unexpected kind of harm from its unexpected extent.
+Ask what kind of harm was foreseeable, not how serious it would be.
 
 **Quick revision:** Foresee the kind, not the exact extent.
 
@@ -96,18 +96,18 @@ Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
 ### 1. Meaning
 
-**Causation** is the connection between the defendant’s wrongful conduct and the claimant’s injury. A breach of duty does not by itself establish a right to damages for every subsequent loss.
+**Causation** means the link between a wrongful act and the harm suffered. A person who breaks a legal duty is not responsible for everything that happens afterwards.
 
 ### 2. How causation is established
 
-1. **Factual causation** (the “but for” test): Would the claimant have suffered the same harm even if the defendant had taken reasonable care?
-2. **Effect of the answer:** If the harm would have occurred anyway, the breach is ordinarily not its factual cause. If proper care would have prevented it, factual causation is established.
-3. **Intervening events:** An independent later event may break the chain of responsibility. A normal response to the original danger ordinarily does not.
-4. **Remoteness:** Even where the breach caused the loss, the court considers whether the kind of damage was reasonably foreseeable.
+1. **Factual causation** (the “but for” test): Imagine that the defendant had taken proper care. Would the same injury still have happened?
+2. **Effect of the answer:** If yes, the breach usually did not cause the injury. If proper care would have prevented it, the breach was a cause of the injury.
+3. **Intervening events:** A new and independent event may break the chain of causation. An ordinary attempt to escape danger usually does not.
+4. **Remoteness:** The court also asks whether a reasonable person could have expected this kind of harm, even if the exact result was unexpected.
 
 ### 3. Illustration
 
-A shop fails to repair a loose step. A customer trips on it and fractures her wrist. A secure step would have prevented the fall.
+A shopkeeper leaves a loose step unrepaired. A customer trips on it and breaks her wrist. She would not have fallen if the step had been secure.
 
 #### Visual Explanation
 
@@ -135,7 +135,7 @@ Would a secure step have prevented the fall?
 
 ### 5. Conclusion
 
-The claimant must connect the particular injury to the breach.
+The claimant must show how the defendant’s failure caused the injury.
 
 **Quick revision:** Would the result change without the breach?
 
@@ -158,18 +158,18 @@ Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred
 - **Actus** – Act.
 - **Interveniens** – Intervening.
 
-A later event may break the chain of causation and relieve the original defendant of responsibility for further damage.
+Sometimes a new event causes further harm. The original wrongdoer may not have to pay for that later harm.
 
 ### 2. When does the chain break?
 
-1. **Independence:** The later event must be sufficiently independent of the original wrong. Merely occurring afterwards is not enough.
-2. **Foreseeability:** An ordinary response to the danger, such as a reasonable rescue attempt, generally leaves the chain intact.
-3. **Claimant’s conduct:** A highly unreasonable decision exposing the claimant to a fresh danger may become the effective cause of further injury.
-4. **Extent of liability:** The original defendant remains responsible for the harm already caused before the chain broke.
+1. **Independence:** Did the later event create a new cause of injury? The fact that it happened later is not enough.
+2. **Foreseeability:** A normal response to danger, such as trying to rescue someone, usually does not break the chain.
+3. **Claimant’s conduct:** If the injured person takes a fresh and highly unreasonable risk, that decision may become the real cause of the later injury.
+4. **Extent of liability:** Even if the chain breaks, the original wrongdoer remains responsible for the injury already caused.
 
 ### 3. Illustration
 
-A careless driver forces a pedestrian to jump aside. A sprained ankle sustained during that reasonable escape normally remains attributable to the driver.
+A pedestrian jumps aside to avoid a careless driver and sprains an ankle. Jumping to safety was a reasonable reaction, so the driver may still be liable.
 
 #### Visual Explanation
 
@@ -204,7 +204,7 @@ Pedestrian jumps aside    Fresh risk displaces
 
 ### 5. Conclusion
 
-The question is whether the later event displaced the original wrong as the effective cause.
+Ask whether the new event took the place of the original wrong as the cause of further harm.
 
 **Quick revision:** New cause, not merely a later event.
 

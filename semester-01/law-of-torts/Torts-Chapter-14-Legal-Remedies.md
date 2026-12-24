@@ -38,27 +38,27 @@ Winter 2025 CBCS NEP · Q6 · 10 marks; Winter 2024 CBCS NEP · Q6 · 10 marks; 
 
 ### 1. Meaning and classification
 
-A remedy is the means by which the law protects a right or redresses its violation. A person injured by a tort may seek a court order or, in limited circumstances, take lawful steps without first approaching a court.
+A **remedy** is the relief available to a person whose legal right has been violated. A **judicial remedy** comes from a court. An **extra-judicial remedy** allows a person to take limited lawful steps without first going to court.
 
 ### 2. Judicial remedies
 
-1. **Damages:** The court awards money for the wrong. Compensatory damages cover proven harm, while nominal damages recognise an infringement actionable without proof of loss.
-2. **Injunction:** The court orders a person to stop a wrongful act or take a necessary step. Sections 36–41 of the Specific Relief Act, 1963 govern preventive relief and its limits.
-3. **Specific restitution** (return of the actual property): The claimant seeks the item rather than its price. Sections 5–8 of the Act address recovery of possession of immovable and movable property.
+1. **Damages:** The court orders the wrongdoer to pay money. It may compensate the injured person for actual loss or award a small sum to recognise a right where proof of loss is unnecessary.
+2. **Injunction:** The court may order someone to stop a wrongful act or take a particular step. Sections 36–41 of the Specific Relief Act, 1963 explain when such relief is available.
+3. **Specific restitution** (return of the actual property): The person asks for the property itself, not its price. Sections 5–8 of the Act deal with recovery of land and movable property.
 
 **Kinds of injunction**
 
-- **Temporary:** Operates for a specified period or until further orders.
-- **Perpetual:** Granted by final decree after deciding the merits.
-- **Mandatory:** Requires a positive act, such as removal of an unlawful obstruction.
+- **Temporary:** The order lasts for a fixed time or until the court changes it.
+- **Perpetual:** The court grants lasting relief in its final decision.
+- **Mandatory:** The person must take a positive step, such as removing a barrier blocking a path.
 
 ### 3. Extra-judicial remedies
 
-1. **Private defence:** Reasonable and necessary force may be used against an immediate unlawful threat. Retaliation after the danger ends is not defence.
-2. **Removal of a trespasser:** A lawful occupier may require a trespasser to leave. A person in settled possession must not be forcibly evicted outside legal process.
-3. **Re-entry and recapture:** Peaceful recovery of land or goods is subject to law. Ownership alone does not authorise threats or breaking locks.
-4. **Abatement of nuisance:** A person may remove an interference where lawful, giving notice when required and avoiding unnecessary damage.
-5. **Distress damage feasant** (detaining an animal causing damage): This historical remedy allowed temporary detention, not acquisition of ownership. Applicable cattle laws and local procedures govern modern cases.
+1. **Private defence:** A person may use reasonable force to prevent immediate unlawful harm. Once the danger ends, there is no right to take revenge.
+2. **Removal of a trespasser:** An occupier may ask a trespasser to leave. If a person is already in settled possession, the owner must follow legal procedure rather than use force.
+3. **Re-entry and recapture:** Peaceful recovery may be lawful. Ownership alone does not allow a person to break locks or threaten others.
+4. **Abatement of nuisance:** Remove only what the law allows. Give notice if required and avoid unnecessary damage.
+5. **Distress damage feasant** (detaining an animal causing damage): Traditionally, a person could temporarily hold an animal found damaging their land. Today, the applicable cattle laws and local procedures must be followed.
 
 ### 4. Distinction
 
@@ -70,7 +70,7 @@ A remedy is the means by which the law protects a right or redresses its violati
 
 ### 5. Illustration
 
-Water from a neighbour’s pipe repeatedly floods a shop. The shopkeeper may seek compensation for damaged stock and an injunction against further flooding.
+A neighbour’s leaking pipe repeatedly floods a shop. The shopkeeper may claim money for damaged goods and ask the court to stop further flooding.
 
 #### Visual Explanation
 
@@ -112,7 +112,7 @@ Water from a neighbour’s pipe repeatedly floods a shop. The shopkeeper may see
 
 ### 7. Conclusion
 
-Courts can compensate, restrain or restore. Self-help is lawful only within narrow limits.
+A court can award money, prevent harm or restore property. Self-help is allowed only within legal limits.
 
 **Quick revision:** Court: pay, stop or return. Self-help: lawful, necessary and limited.
 
@@ -129,7 +129,7 @@ Summer 2025 CBCS NEP · Q7 · 10 marks
 
 ### 1. Meaning
 
-**Damage** is the harm suffered by a person. **Damages** are the monetary sum awarded by a court as a remedy for a legal wrong.
+**Damage** means the harm a person suffers. **Damages** mean the money a court awards for a legal wrong.
 
 ### 2. Distinction between damage and damages
 
@@ -142,22 +142,22 @@ Summer 2025 CBCS NEP · Q7 · 10 marks
 
 ### 3. Kinds of damages
 
-1. **Nominal damages:** A small sum recognises an infringement where proof of actual loss is unnecessary. Unauthorised entry onto land without physical damage is an example.
-2. **Compensatory or substantial damages:** These aim to place the claimant, as far as money can, in the position they would have occupied had the tort not occurred.
-3. **Special damages:** Specific financial losses, such as past hospital bills and wages already lost, must be particularised and proved.
-4. **General damages:** The court assesses losses that cannot be calculated precisely from receipts, such as pain, suffering and loss of enjoyment of life.
-5. **Aggravated damages** (compensation for added injury): The manner of committing the wrong may cause additional humiliation or distress. The award compensates the claimant for that extra injury.
-6. **Exemplary or punitive damages** (an exceptional award to punish and deter): In exceptional cases recognised by law, the court may punish and deter wrongful conduct. These damages serve a different purpose from aggravated damages.
-7. **Contemptuous damages:** A token sum may express the court’s disapproval of a technically successful claim. Nominal damages, by contrast, simply affirm the right.
+1. **Nominal damages:** The court awards a small amount to recognise a legal right. For example, a person may sue for trespass even if the intruder caused no physical damage to the land.
+2. **Compensatory or substantial damages:** The aim is to put the injured person, as far as money can, in the position they would have been in if the wrong had not happened.
+3. **Special damages:** The claimant must give details and proof of specific financial losses. Medical bills and records of wages already lost are common examples.
+4. **General damages:** Some losses have no fixed price. The court estimates a fair amount for pain, suffering or the loss of enjoyment of life.
+5. **Aggravated damages** (compensation for added injury): The way a person commits a wrong can cause extra humiliation or distress. The court may award additional money to compensate for that suffering.
+6. **Exemplary or punitive damages** (an exceptional award to punish and deter): In exceptional cases, the law allows the court to punish the wrongdoer and discourage others from acting in the same way. Bad behaviour alone is not enough.
+7. **Contemptuous damages:** The claimant wins but receives a token amount because the court disapproves of the claim. Nominal damages, in contrast, recognise a right without expressing disapproval.
 
 ### 4. Illustration
 
-A negligent driver injures a tailor’s wrist. The tailor incurs treatment expenses, misses work and experiences continuing pain.
+A careless driver injures a tailor’s wrist. The tailor pays medical bills, misses work and continues to feel pain.
 
-- **Financial losses:** Bills and wage records support special damages.
-- **Personal suffering:** The court assesses general damages for pain and loss of enjoyment.
+- **Financial losses:** Bills and wage records help prove special damages.
+- **Personal suffering:** The court assesses general damages for the pain and the effect on everyday life.
 
-Both compensate the tailor. The court must avoid counting the same loss twice.
+Both amounts compensate the tailor. The court cannot award money twice for the same loss.
 
 #### Visual Explanation
 
@@ -201,7 +201,7 @@ Both compensate the tailor. The court must avoid counting the same loss twice.
 
 ### 6. Conclusion
 
-Damage describes what happened to the claimant. Damages describe the monetary remedy and must reflect the purpose of the award.
+Damage is what the person suffers. Damages are what the court awards. The purpose of the award determines the kind of damages.
 
 **Quick revision:** Damage = harm. Damages = money. Aggravated compensates; exemplary punishes.
 

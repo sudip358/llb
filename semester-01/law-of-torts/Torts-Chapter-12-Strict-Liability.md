@@ -31,19 +31,19 @@ Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
 ### 1. Meaning
 
-**Absolute liability** is the Indian rule that an enterprise engaged in a hazardous or inherently dangerous activity must compensate those harmed by that activity, even without proof of negligence.
+**Absolute liability** means that an enterprise carrying on a hazardous activity must compensate people harmed by it. The injured person need not prove that the enterprise was careless.
 
 ### 2. Essential principles
 
-1. **Hazardous activity:** The operation must create exceptional risks to workers or neighbours.
-2. **Non-delegable duty** (responsibility that cannot be transferred): Hiring an independent maintenance contractor does not relieve the enterprise of its safety obligations.
-3. **Causal connection:** The claimant must show that the hazardous activity caused the injury. The location of the accident alone is insufficient.
-4. **No ordinary exceptions:** The traditional exceptions to *Rylands v. Fletcher* do not excuse the enterprise.
-5. **Compensation:** The award should reflect the harm and the enterprise’s resources to deter future harm.
+1. **Hazardous activity:** Handling toxic gas creates serious risks for workers and neighbours.
+2. **Non-delegable duty** (responsibility that cannot be transferred): Hiring a contractor to maintain equipment does not transfer this responsibility.
+3. **Causal connection:** The hazardous activity must cause the injury. An accident at the factory alone is not enough.
+4. **No ordinary exceptions:** The enterprise cannot use the usual defences available under *Rylands v. Fletcher*.
+5. **Compensation:** The amount should reflect the harm and the enterprise’s financial strength. It should discourage future harm.
 
 ### 3. Illustration
 
-Toxic fumes injure workers inside a chemical plant. Hiring a tank maintenance specialist does not discharge the enterprise’s duty.
+A contractor maintains the tanks at a chemical plant. Toxic fumes injure workers. The enterprise cannot escape liability by blaming the contractor.
 
 #### Visual Explanation
 
@@ -76,7 +76,7 @@ Hazardous process  Fumes caused harm   Cannot delegate
 
 ### 5. Conclusion
 
-The enterprise that creates the exceptional risk bears the cost of resulting harm.
+The enterprise must bear the cost of harm caused by its hazardous work.
 
 **Quick revision:** Absolute duty = cannot pass it on.
 
@@ -93,18 +93,18 @@ Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
 ### 1. Meaning
 
-**Strict liability** under *Rylands v. Fletcher* allows recovery for certain escapes from land without requiring the claimant to prove negligence.
+**Strict liability** may require compensation for damage caused by an escape from land even without proof of carelessness.
 
 ### 2. Essential conditions
 
-1. **Accumulation:** The defendant brought or collected something likely to cause mischief if it escaped.
-2. **Non-natural use** (exceptional use of land): The use created an exceptional risk in the circumstances. Ordinary domestic water storage generally differs from a large industrial reservoir.
-3. **Escape:** The substance moved from an area under the defendant’s control to a place outside it.
-4. **Damage:** The escape caused harm of a reasonably foreseeable kind under the modern rule.
+1. **Accumulation:** The defendant collected or stored something that could cause harm if it escaped.
+2. **Non-natural use** (exceptional use of land): The use must create an unusual risk. A large industrial reservoir differs from an ordinary household water tank.
+3. **Escape:** The substance must escape beyond the area the defendant controls.
+4. **Damage:** The escape caused damage of a kind a reasonable person could foresee under the modern rule.
 
 ### 3. Illustration
 
-A factory stores a large quantity of corrosive liquid. It escapes into a neighbouring field and destroys crops.
+A factory stores corrosive liquid in large tanks. The liquid leaks into a nearby field and destroys crops.
 
 #### Visual Explanation
 
@@ -137,7 +137,7 @@ Check strict liability and any defences
 
 ### 5. Conclusion
 
-Reasonable care alone is no defence, but a recognised exception may defeat the claim.
+Taking care alone is no defence. A recognised exception may still apply.
 
 **Quick revision:** Collect → unusual use → escape → damage.
 
@@ -154,19 +154,19 @@ Winter 2024 CBCS NEP · Q1(e) · 5 marks inferred
 
 ### 1. Meaning
 
-Strict liability under **Rylands v. Fletcher** does not require proof of negligence. It is nevertheless subject to recognised exceptions.
+Under *Rylands v. Fletcher*, the injured person need not prove negligence. However, the defendant may avoid liability in the following situations.
 
 ### 2. Five exceptions
 
-1. **Plaintiff’s own default:** The claimant cannot recover under this rule where their own conduct alone caused the escape and resulting loss.
-2. **Act of God:** An extraordinary natural event which reasonable foresight and precautions could not guard against may excuse the defendant. Ordinary seasonal rain is insufficient.
-3. **Act of a stranger:** An independent outsider causes the escape through an act the defendant could not reasonably anticipate or prevent.
-4. **Consent:** The claimant freely accepted the particular accumulation and risk. A common benefit may support an inference of consent but does not establish it automatically.
-5. **Statutory authority** (power granted by legislation): A statute may protect unavoidable consequences of authorised work. It does not ordinarily protect negligent execution.
+1. **Plaintiff’s own default:** The claimant’s own act alone caused the escape and the damage. For example, the claimant opened the tank and released the liquid.
+2. **Act of God:** An extraordinary natural event caused the escape. Reasonable care could neither predict nor prevent it. Ordinary seasonal rain is not enough.
+3. **Act of a stranger:** An outsider caused the escape. The defendant could not reasonably have expected or prevented the interference.
+4. **Consent:** The claimant freely accepted the particular risk. Sharing the benefit of the arrangement may suggest consent, but does not prove it by itself.
+5. **Statutory authority** (power granted by legislation): A law may protect a person against the unavoidable effects of authorised work. It does not usually excuse careless work.
 
 ### 3. Illustration
 
-A stranger unexpectedly sabotages a properly secured tank. The defence depends on whether the interference could reasonably have been anticipated and prevented.
+A stranger breaks into a secured site and damages a tank. Could the operator reasonably have prevented this?
 
 #### Visual Explanation
 
@@ -195,7 +195,7 @@ or prevent the interference?
 
 ### 5. Conclusion
 
-These exceptions do not apply to Indian absolute liability.
+These exceptions do not apply to India’s rule of absolute liability.
 
 **Quick revision:** Claimant, nature, stranger, consent, statute.
 
@@ -218,7 +218,7 @@ Nov 2023 (scheme unconfirmed) · Q7 · 10 marks; Nov 2022 (scheme unconfirmed) �
 
 ### 1. Meaning of strict liability
 
-A person who creates an exceptional risk by accumulating a dangerous thing on land may have to compensate others for harm caused by its escape. The claimant need not identify a careless act by the defendant.
+If a substance escapes from land and damages a neighbour’s property, the neighbour may claim compensation without proving carelessness. The following conditions must still be met.
 
 ### 2. Origin and rule
 
@@ -232,18 +232,18 @@ A person who creates an exceptional risk by accumulating a dangerous thing on la
 
 ### 3. Essential conditions
 
-1. **Accumulation:** The defendant brings or collects something on the land. Even an ordinary substance like water can be dangerous in large quantities.
-2. **Non-natural use** (exceptional use of land): The court considers the quantity, location and purpose of storage. The use must create an unusual risk beyond ordinary use of the land.
-3. **Escape:** The thing must move beyond the area under the defendant’s control. Injury wholly within the premises does not satisfy this particular requirement.
-4. **Causation and damage:** The escape must cause the loss claimed. Under the modern English rule, the kind of damage must also be reasonably foreseeable.
+1. **Accumulation:** The defendant brought or collected something on the land. Water is harmless in ordinary quantities, but a large reservoir can flood nearby property if it bursts.
+2. **Non-natural use** (exceptional use of land): The court looks at what was stored, how much was stored and where. A household water tank does not normally create the same risk as a large industrial reservoir.
+3. **Escape:** The substance must move outside the area the defendant controls. If a worker is injured inside the same premises, this condition is not met.
+4. **Causation and damage:** The claimant must show that the escape caused the damage. Under the modern English rule, the kind of damage must also be reasonably foreseeable.
 
 ### 4. Exceptions
 
-The defendant may rely on the claimant’s own default, an extraordinary Act of God, an unforeseeable act of an independent stranger, consent or statutory authority. Hiring a contractor does not automatically establish the stranger defence.
+The main exceptions are the claimant’s own fault, an Act of God, an independent stranger’s unforeseeable act, consent and statutory authority. A contractor hired to build a reservoir is not automatically a stranger.
 
 ### 5. Application in India
 
-Indian courts recognise strict liability. For hazardous enterprises, however, the Supreme Court developed a more demanding rule suited to industrial risks.
+Indian courts recognise strict liability. The Supreme Court went further for enterprises carrying on hazardous activities. It held that people exposed to such dangers need stronger protection.
 
 **M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
 
@@ -265,7 +265,7 @@ Indian courts recognise strict liability. For hazardous enterprises, however, th
 
 ### 7. Illustration
 
-A reservoir floods a neighbouring orchard. Compare this with workers injured by toxic gas inside a hazardous chemical plant. Only the first claim necessarily turns on escape under the traditional rule.
+Water escapes from a reservoir and floods a nearby orchard. In a different case, gas injures workers inside a chemical plant. The workers need not prove that the gas crossed the boundary if absolute liability applies.
 
 #### Visual Explanation
 
@@ -290,7 +290,7 @@ A reservoir floods a neighbouring orchard. Compare this with workers injured by 
 
 ### 8. Conclusion
 
-Neither rule requires proof of negligence. The claimant must still establish that the qualifying risk caused the harm. The nature of the activity determines which rule applies.
+Neither rule requires proof of carelessness. In both cases, the injured person must prove what caused the harm.
 
 **Quick revision:** For the comparison question give both cases. For the Indian application question state why the type of activity matters.
 
@@ -307,7 +307,7 @@ Summer 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
 ### 1. Meaning
 
-**No-fault liability** permits compensation without proving negligence or another wrongful act where a specific legal rule so provides. The claimant must still establish the facts required by that rule.
+**No-fault liability** means that the injured person need not prove who was careless. They must still show that the accident falls within the rule under which they claim.
 
 ### 2. Fault and no-fault liability distinguished
 
@@ -319,15 +319,15 @@ Summer 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
 ### 3. Section 164 of the Motor Vehicles Act, 1988
 
-For an accident arising out of the use of a motor vehicle, the owner or authorised insurer is liable under this provision for:
+If the use of a motor vehicle causes an accident, the owner or authorised insurer must pay the following amounts under Section 164:
 
-- **Death:** ₹5 lakh payable to the legal heirs.
-- **Grievous hurt:** ₹2.5 lakh payable to the victim.
-- **Adjustment:** Compensation already paid under another law for the same death or grievous hurt must be deducted.
+- **Death:** The legal heirs receive ₹5 lakh.
+- **Grievous hurt:** The injured person receives ₹2.5 lakh.
+- **Adjustment:** Deduct any compensation already paid under another law for the same death or grievous hurt.
 
 ### 4. Illustration
 
-A passenger suffers grievous hurt in a bus collision. The passenger need not establish which driver was negligent.
+A bus passenger suffers grievous hurt in a collision. The passenger can claim under Section 164 without proving which driver was careless.
 
 #### Visual Explanation
 

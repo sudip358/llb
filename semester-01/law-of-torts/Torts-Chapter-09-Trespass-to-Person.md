@@ -29,19 +29,19 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 ### 1. Meaning
 
-**Assault** is an intentional act that causes another person reasonably to expect immediate unlawful force. Physical contact is unnecessary.
+**Assault** occurs when a person deliberately makes another person reasonably expect immediate unlawful force. There need not be any physical contact.
 
 ### 2. Essentials
 
-1. **Intention:** The defendant means to create the expectation of force but need not intend to carry out the threat.
-2. **Awareness:** The claimant must notice the threat. An unseen gesture cannot cause apprehension.
-3. **Reasonable apprehension:** The defendant must appear able to act. A brave person may expect a blow without feeling afraid.
-4. **Immediacy:** Read words and gestures together. A threat to strike next month ordinarily fails this test. Words may also cancel a threatening gesture by making it clear that no blow will follow.
-5. **Unlawful force:** A threat of reasonable force in lawful self-defence may be justified.
+1. **Intention:** The person must mean to make the other person expect force. There is no need to intend to carry out the threat.
+2. **Awareness:** The person must notice the threat. An unseen gesture cannot make someone expect a blow.
+3. **Reasonable apprehension:** The attacker must seem able to strike. A brave person can expect a blow without being afraid.
+4. **Immediacy:** Consider words and actions together. A threat to hit someone next month is usually not immediate. Words can also make it clear that a person raising a fist will not strike.
+5. **Unlawful force:** A person may be justified in threatening reasonable force in lawful self-defence.
 
 ### 3. Illustration
 
-Ravi swings a stick at Ali during an argument. Ali ducks in time.
+During an argument, Ravi swings a stick at Ali. Ali ducks and avoids the blow.
 
 #### Visual Explanation
 
@@ -75,7 +75,7 @@ Ravi swings a stick at Ali during an argument. Ali ducks in time.
 
 ### 5. Conclusion
 
-Ali can sue for assault without proving physical injury or financial loss.
+Ali can sue for assault without proving injury or loss of money.
 
 **Quick revision:** Assault = expecting immediate force. Battery = force applied.
 
@@ -90,17 +90,17 @@ Ali can sue for assault without proving physical injury or financial loss.
 
 ### 1. Meaning of trespass to the person
 
-**Trespass to the person** protects bodily security and personal liberty against direct, unjustified interference. Its principal forms are assault, battery and false imprisonment.
+**Trespass to the person** means directly interfering with another person’s body or freedom without lawful reason. Its three main forms are assault, battery and false imprisonment.
 
-**Battery** means intentionally applying unlawful force to another person. The three acts in the question are batteries if done deliberately without consent or other lawful justification.
+**Battery** means deliberately using unlawful force against someone. Each act in the question is battery if done on purpose without consent or any other lawful reason.
 
 ### 2. Why each act amounts to battery
 
-1. **Spitting in the face:** Saliva strikes the victim. The offensive contact itself violates bodily security even if it leaves no mark and causes no pain.
-2. **Throwing water:** Force may be applied through a substance set in motion by the defendant. Clean water deliberately thrown over another is sufficient. An accidental spill alone does not establish intentional battery.
-3. **Taking the collar:** Gripping a collar while it is worn interferes directly with the wearer. The defendant need not touch bare skin, tear the shirt or cause bruising.
-4. **Intention:** The relevant intention concerns the contact. A person who deliberately drenches another as a joke cannot rely merely on the absence of an intention to injure.
-5. **Justification:** Ordinary jostling in a crowd generally falls within accepted social contact. A deliberate collar grab normally exceeds that limit. Reasonable force in lawful self-defence may be justified.
+1. **Spitting in the face:** When the spit hits the face, the offensive contact itself is enough. It need not cause pain or leave a mark.
+2. **Throwing water:** The person need not touch the victim by hand. Even throwing clean water over someone on purpose can be battery. An accidental spill alone does not prove intentional battery.
+3. **Taking the collar:** Grabbing the collar of a shirt someone is wearing is direct contact with that person. There is no need to touch bare skin, tear the shirt or cause a bruise.
+4. **Intention:** What matters is whether the person meant the contact. Someone who deliberately soaks another person as a joke cannot simply say, “I never meant to hurt anyone.”
+5. **Justification:** People generally accept slight pushing in a crowd as part of daily life. Deliberately grabbing a collar usually goes beyond this. Reasonable force in lawful self-defence may be justified.
 
 ### 3. Distinction from related wrongs
 
@@ -111,19 +111,19 @@ Ali can sue for assault without proving physical injury or financial loss.
 
 ### 4. Remedies
 
-Battery is **actionable per se** (without proof of actual damage), meaning that the interference itself supports an action.
+Battery is **actionable per se** (without proof of actual damage). A person can sue for the unlawful contact itself.
 
 - **Per:** by.
 - **Se:** itself.
 
-1. **Nominal damages:** A small award recognises the violation even without proof of actual loss.
-2. **Compensatory damages:** The claimant may recover for pain, injury, reasonable treatment expenses and earnings lost because of the battery.
-3. **Aggravated damages:** Deliberate public humiliation may increase compensation for injured feelings.
-4. **Injunction:** A court may restrain repetition where a continuing or renewed attack is genuinely threatened.
+1. **Nominal damages:** A court may award a small sum to recognise the wrong even without proof of loss.
+2. **Compensatory damages:** The injured person may claim compensation for pain, injury, reasonable medical bills and earnings lost because of the battery.
+3. **Aggravated damages:** If the defendant deliberately humiliates the person in public, the court may award more for hurt feelings.
+4. **Injunction:** A court may order the attacker to stop if there is a real threat of further attacks.
 
 ### 5. Illustration
 
-During an argument, Dev deliberately throws a wet towel at Mira. The result depends on what she notices and whether it hits her.
+During an argument, Dev deliberately throws a wet towel at Mira. Does she see it coming? Does it hit her? Both answers matter.
 
 #### Visual Explanation
 
@@ -158,7 +158,7 @@ During an argument, Dev deliberately throws a wet towel at Mira. The result depe
 
 ### 7. Conclusion
 
-All three acts are batteries on the stated assumptions. Compensation depends on the consequences proved; none of the acts alone establishes mayhem.
+Under these conditions, all three acts are batteries. Compensation depends on the harm proved. None of these acts by itself proves mayhem.
 
 **Quick revision:** Contact first; justification next; remedy last.
 
@@ -170,22 +170,22 @@ All three acts are batteries on the stated assumptions. Compensation depends on 
 
 ### 1. Meaning
 
-**False imprisonment** is the total restraint of a person’s freedom to leave a place without lawful justification.
+**False imprisonment** means completely stopping someone from leaving a place without a lawful reason.
 
 ### 2. Essentials and remedies
 
-1. **Complete restraint:** Blocking one route is insufficient if a safe, reasonable alternative is available. No one need risk injury to escape.
-2. **Means:** A locked door, physical force or a credible threat of immediate force may prevent departure. Prison walls are unnecessary.
-3. **Duration:** Even brief confinement can suffice. Its length affects the amount of compensation.
-4. **Authority:** A lawful arrest justifies detention only within the limits of the power exercised.
-5. **Relief:** Civil damages do not require proof of lost wages. During detention, a court may examine its legality and order release through **habeas corpus** (produce the detained person before the court).
+1. **Complete restraint:** One blocked exit is not enough if another safe, reasonable route exists. Nobody has to risk injury to escape.
+2. **Means:** A locked door, force or a believable threat of immediate force can prevent escape even outside prison.
+3. **Duration:** Even a short time may be enough. The length of detention affects compensation.
+4. **Authority:** A lawful arrest allows detention only within legal limits.
+5. **Relief:** A person can claim civil damages without proving lost wages. During detention, a court may check whether it is lawful and order release through **habeas corpus** (produce the detained person before the court).
 
 - **Habeas:** you may have or produce.
 - **Corpus:** the body of the detained person.
 
 ### 3. Illustration
 
-A shopkeeper locks Neha inside until she buys something. The only window overlooks a steep drop.
+A shopkeeper locks Neha in until she buys something. The only window opens over a steep drop.
 
 #### Visual Explanation
 
@@ -216,7 +216,7 @@ Is there a safe, reasonable exit?
 
 ### 5. Conclusion
 
-Neha need not attempt a dangerous escape before suing.
+Neha can sue without risking a jump from the window.
 
 **Quick revision:** Complete restraint + no lawful authority.
 
@@ -231,30 +231,30 @@ Neha need not attempt a dangerous escape before suing.
 
 ### 1. Meaning
 
-**Civil defamation** is the publication of a statement concerning another person which tends to lower that person in the estimation of reasonable members of society. It protects reputation, meaning what others think of a person, rather than personal feelings alone.
+**Civil defamation** occurs when someone shares a statement about another person that tends to make reasonable people think less of that person. The law protects reputation, not just personal feelings.
 
 ### 2. Essentials of defamation
 
-1. **Defamatory meaning:** The statement must tend to expose the claimant to hatred, contempt or ridicule, cause others to avoid the claimant or damage professional or business standing. Accusing a doctor of falsifying reports attacks professional honesty.
-2. **Reference to the claimant:** A reasonable recipient must understand that the statement concerns the claimant. A name is unnecessary if a photograph, job title or description identifies the person. A vague attack on a large class may identify no individual member.
-3. **Publication:** At least one person other than the claimant must receive and understand the statement. A private accusation read only by the claimant is insufficient. Sending it to a single customer who understands it may complete publication.
+1. **Defamatory meaning:** The statement must tend to make people hate, look down on, laugh at or avoid the person. It may also harm a business or profession. For example, accusing a doctor of writing false reports questions the doctor’s honesty.
+2. **Reference to the claimant:** A reasonable reader or listener must be able to identify the person. A photo, job title or description may replace a name. A general attack on a large group may identify nobody in particular.
+3. **Publication:** At least one person besides the claimant must receive and understand the statement. A private message read only by the claimant is not enough. Even one customer who reads and understands it can satisfy this requirement.
 
 ### 3. How the court determines meaning
 
-1. **Context:** Read the whole communication, including any headline, picture and explanation. A rude expression in a quarrel may be mere abuse rather than a charge of misconduct.
-2. **Innuendo** (indirect meaning): Apparently innocent words may convey a damaging meaning to readers who know special facts. The claimant must plead and prove those facts and the relevant readers’ knowledge.
-3. **Intention:** A deliberate wish to injure is generally unnecessary in civil defamation. The question is what reasonable recipients understood, not simply what the writer meant.
+1. **Context:** Read the whole message, including the headline, picture and explanation. Rude words during a quarrel may be insults rather than accusations of wrongdoing.
+2. **Innuendo** (indirect meaning): Words that seem harmless may damage a reputation if readers know certain facts. The claimant must state and prove those facts and show that the readers knew them.
+3. **Intention:** The claimant generally need not prove that the writer meant to cause harm. What matters is how reasonable readers understood the words.
 
 ### 4. Forms, defences and relief
 
-- **Libel** (defamation in lasting form): Examples include a defamatory newspaper notice or written online post.
-- **Slander** (defamation in temporary form): An example is a defamatory remark spoken to a third person.
-- **Defences:** Substantial truth, fair comment on true facts concerning a matter of public interest and privilege may defeat liability. Calling a factual accusation an opinion does not make it fair comment.
-- **Relief:** General damages may compensate injury to reputation. A particular financial loss must be specifically claimed and proved. An injunction may prevent threatened repetition.
+- **Libel** (defamation in lasting form): A harmful statement in a newspaper or written online post may be libel.
+- **Slander** (defamation in temporary form): A harmful remark spoken to a third person may be slander.
+- **Defences:** Substantial truth, fair comment on true facts of public interest or privilege may defeat the claim. Calling an accusation an opinion does not make it fair comment.
+- **Relief:** General damages may cover harm to reputation. The claimant must separately claim and prove any specific financial loss. An injunction may stop a threatened repeat publication.
 
 ### 5. Illustration
 
-A trader falsely writes in a residents’ group that the only pharmacist in Lotus Market sells counterfeit medicines. A customer reads it and recognises Mohan as that pharmacist.
+A trader falsely writes in a residents’ group that the only pharmacist in Lotus Market sells fake medicines. A customer reads it and knows that Mohan is the pharmacist.
 
 #### Visual Explanation
 
@@ -294,7 +294,7 @@ Reputation harmed  Mohan identified   Third party knows
 
 ### 7. Conclusion
 
-Mohan can establish meaning, identification and publication without showing that a particular customer stopped buying from him.
+Mohan can prove the harmful meaning, identification and publication without showing that he lost a customer.
 
 **Quick revision:** Meaning → person → publication → defence → relief.
 
@@ -309,9 +309,9 @@ Mohan can establish meaning, identification and publication without showing that
 
 ### 1. Meaning
 
-**Defamation** is communicating an imputation about a person which tends to lower that person’s reputation in the eyes of others. An **imputation** is an allegation conveyed directly or by implication.
+**Defamation** means sharing an allegation about someone that tends to make others think less of that person. The allegation is called an **imputation**. It may be stated directly or suggested indirectly.
 
-The same accusation may create a civil right to compensation and also constitute a criminal offence. Each proceeding has its own requirements.
+The same accusation may give someone the right to claim compensation and may also be a crime. The legal tests are different.
 
 ### 2. Kinds of defamation
 
@@ -323,16 +323,16 @@ The same accusation may create a civil right to compensation and also constitute
 
 ### 3. Defamation as a tort
 
-1. **Meaning:** The statement must tend to discredit the claimant personally or professionally. Mere hurt feelings do not establish reputational injury.
-2. **Identification:** A name, photograph or description must enable reasonable recipients to connect the statement with the claimant.
-3. **Publication:** Someone other than the claimant must receive and understand the defamatory statement.
-4. **Defences:** Substantial truth, fair comment on true facts of public interest or privilege may defeat the claim.
+1. **Meaning:** The statement must tend to harm the person’s reputation in private or working life. Hurt feelings alone are not enough.
+2. **Identification:** A reasonable reader or listener must be able to identify the person from a name, photo or description.
+3. **Publication:** At least one other person besides the claimant must receive and understand the statement.
+4. **Defences:** The claim may fail if the defendant shows substantial truth, fair comment on true facts of public interest or privilege.
 
 ### 4. Defamation as a crime in India
 
-1. **Provision:** Section 356(1) of the Bharatiya Nyaya Sanhita, 2023 covers making or publishing imputations through spoken words, words intended to be read, signs or visible representations. Older papers refer to IPC sections 499–500.
-2. **Mental element:** The accused must intend reputational harm, know it will follow or have reason to believe it will follow.
-3. **Exceptions:** The section contains ten exceptions. For example, Exception 8 protects a good-faith accusation to someone with lawful authority over the person complained against on that subject. Good faith requires due care and attention.
+1. **Provision:** Section 356(1) of the Bharatiya Nyaya Sanhita, 2023 covers making or publishing an allegation through speech, words meant to be read, signs or pictures and other visible forms. Older papers refer to IPC sections 499–500.
+2. **Mental element:** The accused must intend to harm someone’s reputation, know that harm will follow or have reason to believe it will follow.
+3. **Exceptions:** There are ten exceptions. Under Exception 8, a person may make an accusation in good faith to someone who has legal authority over the person accused in that matter. Good faith requires due care and attention.
 
 ### 5. Differences in proceedings
 
@@ -347,7 +347,7 @@ The same accusation may create a civil right to compensation and also constitute
 
 ### 6. Illustration
 
-A rival knowingly posts a false charge that a baker uses spoiled flour. Customers read it. The post attacks the baker’s trade and may also meet the criminal test.
+A rival posts that a baker uses spoiled flour, knowing this is false. Customers read it. This attacks the baker’s trade and may also be a crime.
 
 #### Visual Explanation
 
@@ -383,7 +383,7 @@ Claim for reputational       Section 356 BNS
 
 ### 8. Conclusion
 
-Both libel and slander can attract either proceeding. Civil liability does not itself prove guilt.
+Both libel and slander may lead to civil or criminal proceedings. Civil liability alone does not prove guilt.
 
 **Quick revision:** Form tells the kind. The remedy and proof distinguish the proceedings.
 
@@ -398,19 +398,19 @@ Both libel and slander can attract either proceeding. Civil liability does not i
 
 ### 1. Meaning
 
-**Slander** is defamation in a temporary form, usually speech. Libel takes a lasting form, such as a printed notice.
+**Slander** means defamation in a temporary form, usually speech. Libel takes a lasting form, like print.
 
 ### 2. Essentials and proof
 
-1. **Meaning:** The words in context must tend to lower the claimant’s reputation. Mere anger or hurt feelings will not suffice.
-2. **Reference:** Listeners must reasonably identify the claimant by name, description or surrounding circumstances.
-3. **Publication:** At least one other person must hear and understand the accusation.
-4. **Special damage:** This means a specific material loss caused by the words. Traditional English law generally required it but excepted attacks on professional fitness.
-5. **Indian position:** Indian courts have allowed recovery without such loss. Criminal liability separately depends on BNS section 356 and its exceptions.
+1. **Meaning:** Taken in context, the words must tend to harm the person’s reputation. Anger or hurt feelings alone are not enough.
+2. **Reference:** Listeners must reasonably recognise the person from a name, description or the circumstances.
+3. **Publication:** At least one person besides the claimant must hear and understand the words.
+4. **Special damage:** This is a specific material loss caused by the words. Traditional English law usually required it, but not for attacks on professional ability.
+5. **Indian position:** Indian courts have awarded damages without such loss. For criminal liability, BNS section 356 and its exceptions apply separately.
 
 ### 3. Illustration
 
-Anil falsely tells parents that their tutor Leela sells examination answers. One parent cancels lessons for that reason.
+Anil falsely tells parents that Leela, their tutor, sells exam answers. One parent therefore cancels lessons.
 
 #### Visual Explanation
 
@@ -443,7 +443,7 @@ Anil falsely tells parents that their tutor Leela sells examination answers. One
 
 ### 5. Conclusion
 
-Leela can show both an attack on her calling and a specific loss.
+Leela can show harm to her professional reputation and the loss of lessons.
 
 **Quick revision:** Speech + identifiable person + damaging meaning heard by others.
 
@@ -455,7 +455,7 @@ Leela can show both an attack on her calling and a specific loss.
 
 ### 1. Meaning
 
-**Privilege** protects certain communications from civil liability for defamation because the occasion calls for freedom of speech.
+**Privilege** protects certain statements from civil defamation claims because people need to speak freely on those occasions.
 
 ### 2. Kinds of privilege
 
@@ -465,12 +465,12 @@ Leela can show both an attack on her calling and a specific loss.
 | **Example** | A member speaking in Parliament under Article 105(2) | An employee reporting suspected theft to the manager |
 | **Malice** | Does not defeat protection | Claimant can defeat protection by proving a dominant improper motive |
 
-1. **Limits:** The defendant must establish the protected occasion. Repetition to outsiders needs separate justification. A knowingly false report to settle a score may show malice. Mere mistake does not.
-2. **Criminal law:** BNS section 356, Exception 8 protects good-faith accusations to lawful authority on the subject. Good faith requires due care and attention.
+1. **Limits:** The speaker must prove the occasion was protected. Repeating the words to outsiders needs separate justification. A deliberate lie for revenge may show malice. A mistake alone does not.
+2. **Criminal law:** BNS section 356, Exception 8 protects good-faith accusations to someone with legal authority in that matter. Good faith requires due care and attention.
 
 ### 3. Illustration
 
-A coach honestly reports suspected cheating to the referee, then repeats it to spectators.
+A coach honestly reports suspected cheating to the referee, then tells spectators too.
 
 #### Visual Explanation
 
@@ -504,7 +504,7 @@ A coach honestly reports suspected cheating to the referee, then repeats it to s
 
 ### 5. Conclusion
 
-Test each publication separately for occasion, audience and purpose.
+Check the occasion, audience and purpose of each statement separately.
 
 **Quick revision:** Who spoke, to whom, for what purpose, and with what motive?
 
@@ -519,10 +519,10 @@ Test each publication separately for occasion, audience and purpose.
 
 ### 1. Definitions
 
-- **Libel** is defamation in a lasting form, such as writing, print or a picture.
-- **Slander** is defamation in a temporary form, usually spoken words.
+- **Libel** means defamation in a lasting form, such as writing, print or a picture.
+- **Slander** means defamation in a temporary form, usually speech.
 
-Both require a defamatory meaning concerning an identifiable claimant communicated to someone else. A private insult heard only by the claimant lacks publication.
+In both, someone besides the claimant must understand the harmful statement and be able to identify the claimant. A private insult heard only by the claimant is not publication.
 
 ### 2. Distinction between libel and slander
 
@@ -537,24 +537,24 @@ Both require a defamatory meaning concerning an identifiable claimant communicat
 - **Per:** by.
 - **Se:** itself.
 
-- **Effect:** The words themselves support an action without proof of a particular material loss. The claimant must still establish the other ingredients of defamation.
-- **Special damage:** A specific loss caused by the statement, such as loss of employment or cancellation of a profitable order. Embarrassment alone is not such loss.
+- **Effect:** The claimant can sue without proving a particular material loss. All the other requirements of defamation must still be proved.
+- **Special damage:** This means a specific loss caused by the words, such as losing a job or a profitable order. Embarrassment alone is not enough.
 
 ### 4. Four traditional English exceptions
 
-1. **Imputation of crime:** Falsely charging the claimant with an offence punishable by imprisonment, such as theft. A vague criticism of bad manners is insufficient.
-2. **Imputation of disease:** Attributing a contagious or infectious disease likely to result in social exclusion. Historical examples included leprosy and plague.
-3. **Injury to a calling:** Discrediting a person’s fitness, skill or honesty in an office, profession, trade or business. The accusation must affect the person in that capacity.
-4. **Imputation of unchastity:** The Slander of Women Act 1891 dispensed with special damage for words imputing unchastity or adultery to a woman or girl.
+1. **Imputation of crime:** Someone falsely accuses a person of a crime punishable by imprisonment, such as theft. Simply saying that someone has bad manners is not enough.
+2. **Imputation of disease:** Someone says a person has an infectious or contagious disease likely to make others avoid that person. Old examples included leprosy and plague.
+3. **Injury to a calling:** The words question a person’s ability, skill or honesty in an office, profession, trade or business. The charge must relate to that work.
+4. **Imputation of unchastity:** Under the Slander of Women Act 1891, a woman or girl accused of unchastity or adultery did not have to prove special damage.
 
 ### 5. Present legal position
 
-- **England and Wales:** Section 14 of the Defamation Act 2013 repealed the 1891 Act and removed the disease exception. Section 1 separately requires actual or likely serious reputational harm. This differs from proving a specific financial loss.
-- **India:** Civil decisions have varied. Many courts permit claims for spoken defamation without special damage. The historical English exceptions are not an exhaustive Indian code. BNS section 356 separately covers spoken imputations without requiring proof of financial loss.
+- **England and Wales:** Section 14 of the Defamation Act 2013 repealed the 1891 Act and removed the disease exception. Section 1 now requires serious harm to reputation or a likelihood of such harm. This is different from proving a specific financial loss.
+- **India:** Civil courts have differed. Many allow a person to sue for spoken defamation without proving special damage. The old English exceptions are not a complete list of Indian rules. BNS section 356 also covers spoken allegations without proof of financial loss.
 
 ### 6. Illustration
 
-A rival falsely tells buyers that a jeweller uses false weights. The charge attacks honesty in the very trade on which the jeweller depends.
+A rival falsely tells buyers that a jeweller uses false weights. This directly questions the jeweller’s honesty at work.
 
 #### Visual Explanation
 
@@ -590,7 +590,7 @@ A rival falsely tells buyers that a jeweller uses false weights. The charge atta
 
 ### 8. Conclusion
 
-The jeweller falls within the traditional trade exception. In India, the court must apply the relevant Indian authorities.
+The traditional trade exception covers the jeweller. In India, courts must follow the relevant Indian decisions.
 
 **Quick revision:** Historical list: crime, disease, calling, chastity. State the jurisdiction.
 
@@ -605,7 +605,7 @@ The jeweller falls within the traditional trade exception. In India, the court m
 
 ### 1. Meaning
 
-**Innuendo** (an implied meaning) can convey a defamatory allegation indirectly. Apparently innocent words can harm a person’s reputation when read with facts known to particular readers.
+**Innuendo** (an implied meaning) can harm someone’s reputation without making a direct accusation. Words may seem harmless until a reader connects them with other facts.
 
 ### 2. Kinds
 
@@ -616,14 +616,14 @@ The jeweller falls within the traditional trade exception. In India, the court m
 
 ### 3. Proof of legal innuendo
 
-1. **Publication:** Identify the words or picture communicated to someone other than the claimant.
-2. **Knowledge:** Plead and prove the special facts and show that a recipient knew them at publication.
-3. **Reference:** Explain how that recipient could identify the claimant.
-4. **Meaning:** State the damaging inference a reasonable informed reader could draw. Personal suspicion is insufficient.
+1. **Publication:** Show which words or picture reached someone other than the claimant.
+2. **Knowledge:** State and prove the special facts. Show that a reader knew them when the statement reached that reader.
+3. **Reference:** Show how that reader could recognise the claimant.
+4. **Meaning:** Explain the harmful meaning a reasonable reader who knew those facts could find. Suspicion alone is not enough.
 
 ### 4. Illustration
 
-A bulletin wrongly places Rita at a concert. Her colleagues know she claimed to be in hospital that evening.
+A bulletin wrongly says Rita attended a concert. Her colleagues know she said she was in hospital that evening.
 
 #### Visual Explanation
 
@@ -657,7 +657,7 @@ A bulletin wrongly places Rita at a concert. Her colleagues know she claimed to 
 
 ### 6. Conclusion
 
-The wife’s claim depended on what informed readers reasonably understood.
+What mattered was how readers who knew the wife’s situation could reasonably understand the report.
 
 **Quick revision:** Words + outside fact known to a reader = possible legal innuendo.
 
@@ -672,29 +672,29 @@ The wife’s claim depended on what informed readers reasonably understood.
 
 ### 1. Decision and issue
 
-**Mr AB’s wife is likely to succeed in libel by innuendo** if she proves that informed readers reasonably understood the announcement as discrediting her. The issue is whether a photograph naming only Mr AB and Miss X can injure the reputation of an unnamed third person.
+**Mr AB’s wife is likely to succeed in libel by innuendo** if she proves that readers who knew the facts could reasonably think less of her because of the announcement. Can a photograph naming only Mr AB and Miss X harm his wife’s reputation even though it does not name her?
 
 ### 2. Nature and ingredients of the tort
 
-**Libel** is defamation in a lasting form. The printed photograph and caption must be read together.
+**Libel** means defamation in a lasting form. Read the printed photograph and its caption together.
 
-1. **Defamatory meaning:** The publication must tend to lower the claimant in the estimation of reasonable people. Personal distress at the news is not enough.
-2. **Reference:** The statement must reasonably identify the claimant. Identification may depend on surrounding facts rather than an express name.
-3. **Publication:** At least one person other than the claimant must receive and understand the defamatory matter.
-4. **Legal innuendo:** When the damaging implication depends on special facts, the claimant must plead and prove those facts, the recipient’s knowledge and the meaning conveyed.
+1. **Defamatory meaning:** The report must tend to make reasonable people think less of the wife. Her own distress at the news is not enough.
+2. **Reference:** Readers must reasonably be able to identify her. They may do so from facts they already know, even without her name.
+3. **Publication:** At least one person besides the wife must read and understand the harmful statement.
+4. **Legal innuendo:** If the harmful meaning depends on special facts, the wife must state and prove those facts. She must also prove that a reader knew them and understood the harmful meaning.
 
 ### 3. Application to Mr AB’s wife
 
-1. **Ordinary reader:** A stranger may see only an engagement announcement. Without knowledge of the wife, that reader cannot connect the report with her.
-2. **Informed reader:** Friends who know that the claimant has introduced Mr AB as her husband may understand the engagement to mean that he is free to marry Miss X.
-3. **Harm to the wife:** Those friends may infer that she falsely represented herself as Mr AB’s lawful wife. This calls her honesty into question and may lower their opinion of her.
-4. **Alternative inference:** Readers might instead think Mr AB has deceived his wife. If they blame only him, the publication does not necessarily discredit her.
-5. **Evidence:** The question does not say who read the report. A friend could testify to knowing the couple, reading the report and doubting the wife’s account as a result.
-6. **Publisher’s intention:** Lack of an intention to refer to the wife does not by itself defeat civil liability.
+1. **Ordinary reader:** A stranger may see only an engagement notice. Someone who knows nothing about the wife cannot connect the report with her.
+2. **Informed reader:** Friends know that she introduced Mr AB as her husband. They may take the engagement notice to mean that he is free to marry Miss X.
+3. **Harm to the wife:** Those friends may think she lied when she said she was Mr AB’s lawful wife. They may doubt her honesty and think less of her.
+4. **Alternative inference:** Readers may instead think Mr AB deceived his wife. If they blame only him, the report may not harm her reputation.
+5. **Evidence:** The question does not say who read the report. A friend could tell the court that they knew the couple and began to doubt the wife’s story after reading the report.
+6. **Publisher’s intention:** The newspaper cannot escape civil liability simply by saying it did not mean to refer to the wife.
 
 ### 4. Separate illustration
 
-A college newsletter wrongly announces that a scholarship went unclaimed. Classmates know that Tara claimed to have received it.
+A college newsletter wrongly says nobody claimed a scholarship. Tara’s classmates know that she said she had received it.
 
 #### Visual Explanation
 
@@ -729,7 +729,7 @@ A college newsletter wrongly announces that a scholarship went unclaimed. Classm
 
 ### 6. Conclusion
 
-Following *Cassidy*, the wife may recover general damages without proving financial loss if she establishes the harmful link and no defence applies. Without that link, her claim fails.
+Under *Cassidy*, the wife may get general damages without proving financial loss if she proves the harmful link and no defence applies. Without that link, her claim fails.
 
 **Quick revision:** Ask what readers reasonably thought of the wife, not just of Mr AB.
 

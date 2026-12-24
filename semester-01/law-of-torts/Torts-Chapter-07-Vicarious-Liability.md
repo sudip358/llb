@@ -29,14 +29,14 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ### 1. Meaning
 
-**Vicarious liability** means legal responsibility for another person’s tort because of the relationship between them. A master may answer for a servant’s wrong even without personal fault in selecting or supervising the servant.
+**Vicarious liability** means that the law holds one person responsible for another’s tort because of their relationship. A master may be liable for a servant’s tort even if the master took care in choosing and supervising the servant.
 
 ### 2. Essential conditions
 
-1. **Master and servant** (employer and employee): The wrongdoer must be an employee. Courts consider who directs the work, supplies equipment, pays wages and can dismiss the worker. No single label settles the issue.
-2. **Independent contractor:** A contractor generally runs a separate business and decides how to achieve the agreed result. The person engaging the contractor is not ordinarily liable on this basis.
-3. **Commission of a tort:** Prove the underlying wrong. In negligence, the servant must owe a duty of care, breach it and thereby cause legally recognised damage.
-4. **Course of employment:** The wrong must arise in carrying out the master’s business. It may be an authorised wrongful act or an unauthorised way of doing authorised work. Being on duty is not enough.
+1. **Master and servant** (employer and employee): The person who committed the tort must be an employee. Courts ask who directs the work, provides equipment, pays wages and can dismiss the worker. The job title alone does not decide this.
+2. **Independent contractor:** A contractor usually runs a separate business and decides how to do the work. The person who hires the contractor is generally not liable for the contractor’s tort on this ground.
+3. **Commission of a tort:** The claimant must first prove the servant’s tort. For negligence, the servant must owe a duty of care, break that duty and cause damage that the law recognises.
+4. **Course of employment:** The servant must be carrying out the master’s work. The master may have ordered the wrongful act. Or the servant may have done an assigned job in a forbidden way. Being on duty alone is not enough.
 
 ### 3. Effect of disobeying instructions
 
@@ -45,17 +45,17 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 | **Purpose** | Performs the assigned task improperly | Abandons the task for a private purpose |
 | **Liability** | Employer may still answer | Employer ordinarily escapes liability |
 
-**Detour:** A slight deviation need not take the servant outside the course of employment. Consider its purpose, distance and duration.
+**Detour:** A short detour may still be part of the job. Check its purpose, distance and duration.
 
 ### 4. Modern legal basis
 
-1. **Enterprise risk:** The employer organises and benefits from the work and should bear the risks it creates. Actual authority to commit the tort is unnecessary.
-2. **Prevention:** Employers can reduce accidents through safer equipment, training and supervision.
-3. **Compensation:** Insurance can spread the cost of injuries across the business. Greater ability to pay alone cannot establish liability.
+1. **Enterprise risk:** The employer arranges the work and benefits from it. So the employer should bear the risks it creates, even without giving permission to commit the tort.
+2. **Prevention:** Employers can prevent accidents by providing safer equipment, training workers and supervising them.
+3. **Compensation:** Insurance spreads the cost of injuries. Ability to pay alone does not make the employer liable.
 
 ### 5. Illustration
 
-Mira forbids Dev to speed while delivering medicines. He speeds to finish her delivery and injures a cyclist. The ban concerns his method, not the delivery itself.
+Mira tells Dev not to speed while delivering medicines. He speeds to finish her delivery and injures a cyclist. Mira had forbidden speeding, not the delivery. Dev was still doing her work.
 
 #### Visual Explanation
 
@@ -96,7 +96,7 @@ Employer may be liable   Generally no liability
 
 ### 7. Conclusion
 
-Dev remains personally liable. The cyclist may also recover from Mira, but cannot recover twice for the same injury.
+Dev is personally liable. The cyclist may also claim compensation from Mira but cannot collect twice for the same injury.
 
 **Quick revision:** Relationship → tort → course of employment.
 
@@ -121,18 +121,18 @@ Dev remains personally liable. The cyclist may also recover from Mira, but canno
 - **Per:** By
 - **Se:** Himself
 
-**Qui facit per alium facit per se** (one who acts through another acts personally). The law treats an authorised act of an agent as the act of the principal.
+**Qui facit per alium facit per se** (one who acts through another acts personally). When an agent acts within authority, the law treats it as the principal’s act.
 
 ### 2. Application and limits
 
-1. **Express authority** (permission given directly): The principal gives a specific instruction. If carrying it out infringes another person’s rights, the principal cannot escape responsibility by pointing to the agent.
-2. **Implied authority** (permission inferred from circumstances): An agent may take steps ordinarily necessary to perform the assigned task without separate instructions for each step.
-3. **Personal acts:** The maxim alone does not cover an independent act done solely for the agent’s private benefit.
-4. **Employment:** An employer may also answer for an improper method of doing assigned work without ordering it.
+1. **Express authority** (permission given directly): The principal gives an order. If following it violates someone’s rights, the principal cannot simply blame the agent.
+2. **Implied authority** (permission inferred from circumstances): The agent may take the usual steps needed for the job without asking permission each time.
+3. **Personal acts:** The maxim alone does not cover acts done only for the agent’s own benefit.
+4. **Employment:** An employer may be liable for a worker’s wrong method of doing assigned work, even without ordering it.
 
 ### 3. Illustration
 
-Asha orders her clerk to remove Neha’s crate without permission. Asha may be liable even though she never touched it.
+Asha tells her clerk to remove Neha’s crate without permission. Asha may be liable without touching it herself.
 
 #### Visual Explanation
 
@@ -167,7 +167,7 @@ May answer for the act   May answer for own tort
 
 ### 5. Conclusion
 
-Liability depends on the scope of authority.
+Ask what the principal authorised the agent to do.
 
 **Quick revision:** Through another does not mean for every act of another.
 
@@ -184,18 +184,18 @@ Liability depends on the scope of authority.
 
 ### 1. Meaning
 
-**Vicarious liability** means responsibility for another person’s tort. An employer may be liable for an employee’s wrong without personally committing, ordering or approving it.
+**Vicarious liability** means being legally responsible for someone else’s tort. An employer may be liable even without doing, ordering or approving the employee’s wrongful act.
 
 ### 2. Essential conditions
 
-1. **Employment:** Control over the work and the power to dismiss help establish employment. Merely engaging an independent contractor ordinarily does not suffice.
-2. **Tort:** The claimant must prove an actionable wrong. For negligence, a breach of the duty of care must cause damage.
-3. **Course of employment:** A careless or forbidden method of performing assigned work may still fall within employment. A wholly unrelated private venture ordinarily falls outside it.
-4. **Basis:** The employer benefits from the business and can insure against risks arising from its activities.
+1. **Employment:** Courts ask who controls the work and can dismiss the worker. Hiring an independent contractor is usually not enough.
+2. **Tort:** The claimant must prove a tort. In negligence, a breach of the duty of care must cause damage.
+3. **Course of employment:** An employee may do assigned work carelessly or in a forbidden way. The employer may still be liable. A purely private trip usually falls outside employment.
+4. **Basis:** The employer benefits from the business and can insure against the risks it creates.
 
 ### 3. Illustration
 
-Zoya reverses carelessly while delivering bread and breaks a shop window. The bakery may also answer for the damage.
+While delivering bread, Zoya reverses carelessly and breaks a shop window. The bakery may also be liable for the damage.
 
 #### Visual Explanation
 
@@ -229,7 +229,7 @@ Zoya reverses carelessly while delivering bread and breaks a shop window. The ba
 
 ### 5. Conclusion
 
-Both may be sued, but the claimant cannot recover twice for one loss.
+The owner may sue both but cannot recover twice for the window.
 
 **Quick revision:** An employer need not personally commit the wrong.
 
