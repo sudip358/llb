@@ -28,7 +28,9 @@ The law protects the person who possesses land. A tenant can therefore object to
 
 ### 2. Definition
 
-Trespass to land is a direct and unjustified interference with land in another’s possession. A deliberate unauthorised entry is actionable per se, meaning that actual loss need not be proved. Rame Gowda explains why possession matters.
+**Trespass to land** means directly interfering with land in another person’s possession without legal justification. Deliberate unauthorised entry is *actionable per se*: the person in possession need not prove actual damage.
+
+**Case cue:** *Rame Gowda* explains why possession matters.
 
 ### 3. Illustration
 
@@ -103,7 +105,7 @@ Kiran enters Leela’s rented yard without permission, takes her bicycle and pus
 | Act | Push Leela | Take her bicycle | Enter her yard |
 | Relief | Damages for injury | Return or compensation | Injunction or recovery if dispossessed |
 
-1. **Person.** Assault creates reasonable apprehension of immediate unlawful force. Battery is unlawful physical contact. False imprisonment is total restraint without lawful authority.
+1. **Person.** Assault makes someone reasonably expect immediate unlawful force; battery involves unlawful physical contact. False imprisonment means completely restricting someone’s movement without lawful authority.
 2. **Goods.** Taking or damaging goods directly can be trespass even if the wrongdoer later returns them.
 3. **Land.** Entering, unlawfully remaining or depositing material on land can interfere with possession. Permission to enter does not authorise the push or taking.
 
@@ -111,8 +113,8 @@ Kiran enters Leela’s rented yard without permission, takes her bicycle and pus
 
 1. **Damages.** Nominal damages recognise a right infringed without measurable loss. Compensatory damages cover proved injury, repair costs or loss of use.
 2. **Injunction.** A court may prohibit repeated entry or order removal of an obstruction where appropriate.
-3. **Possession.** Section 5 of the Specific Relief Act, 1963 allows recovery by the person entitled to possession. Section 6 offers a quicker route after dispossession without consent and outside lawful process.
-4. **Limits.** Bring the section 6 suit within six months, never against the Government. Title does not decide that suit; a separate title action remains open.
+3. **Recovering possession.** Section 5 of the Specific Relief Act, 1963 allows a person entitled to possession to recover the property. Section 6 offers a quicker remedy if someone took possession without consent or lawful process.
+4. **Section 6 limits.** File within six months of losing possession; this procedure cannot be used against the Government. The court does not decide ownership in this suit, but a separate case can settle ownership.
 5. **Other relief.** Claim profits wrongfully earned during exclusion where proved. Only reasonable force may be used to resist a fresh intrusion, not to evict a settled occupier.
 
 ### 5. Case law

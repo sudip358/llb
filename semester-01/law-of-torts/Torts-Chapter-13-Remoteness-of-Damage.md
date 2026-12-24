@@ -29,7 +29,7 @@ An accident may set off many events. The person at fault is not necessarily resp
 
 ### 2. Definition
 
-In negligence, damage is generally **too remote** if a reasonable person could not have foreseen that kind of harm. Proximate damage is sufficiently connected in law. It need not happen immediately.
+In negligence, a loss is generally **too remote** if a reasonable person could not have foreseen that type of harm. **Proximate damage** is closely enough connected to the wrong in law, even when it appears later.
 
 ### 3. Illustration
 
@@ -151,7 +151,7 @@ Sometimes a later event changes who is responsible for further damage.
 
 ### 2. Definition
 
-**Novus actus interveniens** means a new intervening act. It breaks the legal chain when it is sufficiently independent and significant to replace the original wrong as the legal cause of later harm.
+**Novus actus interveniens** means a new intervening act. A later event alone does not break the chain. It must be independent and significant enough to replace the original wrong as the legal cause of the later harm.
 
 ### 3. Illustration
 

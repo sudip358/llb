@@ -52,13 +52,15 @@ Dev breaks Tara’s shop window. Tara accepts replacement glass in full settleme
 1. **Waiver or election.** A person may knowingly give up a right or finally choose one of two inconsistent remedies. Compatible remedies need not be abandoned.
 2. **Release.** A valid release frees the wrongdoer within its terms. Check which injuries and parties it covers.
 3. **Accord and satisfaction.** Accord is the agreement to settle. Satisfaction is the accepted performance, such as replacing Tara’s glass.
-4. **Judgment.** A successful claim merges in the decree. Enforce it rather than sue again. Section 11, CPC bars retrial of matters finally decided between the same parties under its conditions.
-5. **Limitation.** Section 3, Limitation Act bars a late suit subject to statutory exceptions. Section 27 exceptionally extinguishes the property right when time for a possession suit expires.
+4. **Judgment.** After winning a claim, enforce the court’s decree instead of suing again. Section 11 CPC prevents the same parties from reopening an issue finally decided, if its conditions are met.
+5. **Limitation.** Section 3 of the Limitation Act generally bars a late suit, subject to statutory exceptions. Under Section 27, expiry of the time to sue for possession can also end the right to that property.
 
 #### Special ground: death
 
 1. **Old maxim.** *Actio personalis moritur cum persona* means a personal action dies with the person. It is not a universal Indian rule.
-2. **Section 306, Indian Succession Act 1925.** Claims generally survive for or against executors or administrators. Exceptions include defamation, assault, other personal injuries not causing death and relief made useless by death.
+2. **Section 306, Indian Succession Act, 1925.** Most claims continue after death. The executor or administrator (the person who legally handles the estate) can bring or face the claim.
+
+   **Exceptions:** These include defamation, assault and other personal injuries that did not cause death. A claim also ends if the relief can no longer be enjoyed or would serve no purpose.
 3. **Application.** The unpaid window claim ordinarily survives. Where a wrong causes death, qualifying relatives may have a separate claim under the Fatal Accidents Act 1855.
 
 ### 5. Case law · Melepurath Sankunni Ezhuthassan v Thekittil Gopalankutty Nair (Supreme Court)
@@ -178,8 +180,8 @@ Once Pia freely accepts the completed repair as full settlement, she cannot reco
 ## Rapid revision
 
 1. **Sony p. 21:** Section 306 — survival first, exceptions next. Melepurath: losing claimant’s appeal ends, but a decree still in force can be defended.
-2. **CPC:** Section 11 prevents retrial under its conditions. Order XXII deals with death during proceedings. Limitation Act ss. 3 and 27 distinguish remedy from right.
-3. **Cue:** Promise or performance? In Pia’s example only fitting the wheel settles the loss. S.K. Sharma illustrates disputed consent.
+2. **Procedure:** CPC Section 11 concerns issues already decided; Order XXII deals with death during a case. Limitation Act Sections 3 and 27 distinguish loss of the remedy from loss of the right.
+3. **Cue:** In Pia’s example, fitting the wheel settles the claim, not merely promising to fit it. *S.K. Sharma* illustrates a dispute about free consent.
 
 ### Sources
 

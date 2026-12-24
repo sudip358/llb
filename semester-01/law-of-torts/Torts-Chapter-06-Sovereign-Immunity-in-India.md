@@ -26,7 +26,7 @@ A government employee may injure someone while working for the State. The first 
 
 ### 2. Definition
 
-Sovereign immunity is a limited defence to a civil claim for acts closely tied to powers only the State can exercise. In N. Nagendra Rao the Supreme Court rejected a general shield for government work.
+**Sovereign immunity** is a limited defence the State may raise for certain acts linked to powers only a government can exercise. In *N. Nagendra Rao*, the Supreme Court rejected the idea that all government work is protected.
 
 ### 3. Illustration
 
@@ -45,8 +45,8 @@ A government driver returning a jeep from repairs carelessly hits Ravi. An ordin
 ### 4. Development of the rule
 
 1. **English background.** The old maxim that the King could do no wrong did not give the East India Company complete immunity in India.
-2. **Constitution.** Article 300 allows suits against the Union of India or the State. It carries forward the earlier basis of liability, subject to legislation. It does not itself prove negligence.
-3. **Present test.** Identify the duty breached. National defence is a core State function. Looking after goods is different, even when officials seized them under a statute.
+2. **Article 300.** A person can sue the Union of India or a State. The earlier rules on government liability continue unless legislation changes them, and the claimant must still prove the wrong.
+3. **Which duty was broken?** National defence is a core government function. Keeping seized goods safe is a different task, even if only the State could lawfully seize them.
 
 | Basis | Civil suit | Constitutional claim |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ A government driver returning a jeep from repairs carelessly hits Ravi. An ordin
 
 **Kasturi Lal v State of U.P. (1965)**
 
-1. **Facts:** A police employee absconded with seized gold.
+1. **Facts:** A police employee ran away with gold the police had seized.
 2. **Held:** The civil claim against the State failed.
 3. **Principle:** The Court treated custody here as connected with sovereign police powers.
 

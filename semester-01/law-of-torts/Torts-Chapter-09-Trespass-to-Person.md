@@ -50,7 +50,7 @@ Ravi raises his fist within striking distance of Ali. Ali sees the movement and 
 
 1. **Act or words.** Read the gesture and the words together. Words may create a threat or show that no immediate blow is intended.
 2. **Intention.** Ravi deliberately makes Ali expect a punch. He need not intend to carry it out.
-3. **Reasonable expectation.** Ravi appears able to strike. Ali may be brave and still expect the blow. Fear is not essential.
+3. **Reasonable expectation.** Ravi appears able to strike immediately. Ali can expect the blow even if he is not afraid.
 4. **Immediacy.** A threat to hit Ali next month, without more, is insufficient.
 5. **Awareness.** If Ali never notices the raised fist, that gesture does not cause him to expect force.
 
@@ -111,7 +111,9 @@ At a quarrel, Dev deliberately throws water over Mira without her consent. Compa
 | Example | A threatened blow | Grabbing a collar | Cutting off a fighting hand |
 | Injury needed? | No | No wound needed | Actual disabling injury |
 
-**Remedies:** The victim may claim nominal damages for the violation alone, compensation for proved injury and expenses, and possibly aggravated damages for deliberate humiliation. A court may restrain a real threat of repetition by injunction.
+**Remedies:** A small award (nominal damages) can recognise the violation itself. The victim may also claim compensation for proven injuries and expenses.
+
+**Additional relief:** Deliberate humiliation may justify aggravated damages. An injunction may stop a real threat of repetition.
 
 ### 5. Case law · Collins v Wilcock (England, 1984)
 
@@ -189,7 +191,9 @@ Reputation means what other people think of a person. A private insult may hurt 
 
 ### 2. Definition
 
-Civil defamation is publication to another person of a defamatory statement referring to the claimant. It tends to lower the claimant in the eyes of reasonable members of society. *Bala Ram* illustrates harm to business reputation.
+**Civil defamation** means sharing a statement about someone that tends to lower their reputation in the eyes of reasonable people. At least one other person must receive and understand it.
+
+**Case cue:** *Bala Ram* illustrates harm to business reputation.
 
 ### 3. Illustration
 
@@ -207,11 +211,11 @@ Rina falsely writes that Mohan steals money from customers. She sends the messag
 
 ### 4. Essentials and application
 
-1. **Defamatory meaning.** Read the whole statement in context. An accusation of theft suggests dishonesty. It may cause customers to avoid Mohan. Mere bad manners are not necessarily defamatory.
+1. **Defamatory meaning.** Read the whole statement in context: accusing Mohan of theft suggests dishonesty and may drive customers away. A rude remark alone is not necessarily defamatory.
 2. **Reference to the claimant.** Readers must reasonably understand that the words concern Mohan. His photograph or a description identifying his shop may be enough without his name.
-3. **Publication.** At least one person other than Mohan must receive and understand the statement. One customer is sufficient. A message seen only by Mohan fails this test.
+3. **Publication.** One customer who reads and understands the accusation is enough. A message seen only by Mohan does not meet this test.
 4. **Meaning by implication.** Even apparently innocent words may carry a harmful meaning to people who know special facts. This is legal innuendo.
-5. **Loss.** Distinguish damage to standing from a specific money loss. Mohan need not identify a lost sale merely to sue over this written charge. If he claims the value of a particular cancelled order, he should prove it.
+5. **Loss.** Mohan does not need to show a lost sale just to sue over the written charge. If he claims money for a particular cancelled order, he should prove that loss.
 
 **Defences:** Substantial truth, fair comment on true facts of public interest and privilege may defeat liability. Calling an unsupported factual charge an opinion does not protect it.
 
@@ -271,7 +275,11 @@ Kavita knowingly publishes a false poster saying that a named doctor sells fake 
 | Truth | Substantial truth generally suffices | First exception requires truth **and** public good |
 | Result | Damages; injunction where appropriate | Section 356(2): simple imprisonment up to two years, fine, both, or community service |
 
-**Section 356(1), paraphrased:** Making or publishing a harmful imputation by spoken or readable words, signs or visible representations with the required mental state is covered, subject to ten exceptions. A good-faith accusation to a lawful authority is one example. Former IPC sections 499–500 are the older references.
+**BNS Section 356(1), in simple words:** An *imputation* is an allegation about someone. It may be made or shared through speech, writing, signs or pictures.
+
+**What must the person know or intend?** They must intend to harm the person’s reputation, know it will cause harm or have reason to believe it will.
+
+**Exceptions:** The section lists ten exceptions, including a good-faith accusation to someone with lawful authority over the person on that matter. Older papers may refer to IPC Sections 499–500.
 
 ### 5. Case law · Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)
 
@@ -283,7 +291,7 @@ Kavita knowingly publishes a false poster saying that a named doctor sells fake 
 
 ### 6. Conclusion
 
-The poster may support both proceedings. A civil award does not itself establish criminal guilt. The criminal court must separately test the mental element and exceptions.
+The same poster may lead to both cases. A civil award does not prove criminal guilt; the criminal court must also check the required state of mind and any applicable exception.
 
 **Quick revision:** Form tells the kind. The remedy and proof distinguish the proceedings.
 
@@ -321,7 +329,7 @@ At a parents’ meeting, Anil falsely says that teacher Leela sells examination 
 2. **Identification.** Anil names her. A description that reasonably identifies her to the listeners would also suffice.
 3. **Publication.** Others hear the accusation. An angry remark addressed privately to Leela alone would not satisfy this requirement.
 4. **Special damage.** This means a particular material loss, such as a cancelled tuition contract. Under traditional English law an attack on fitness for one’s profession fell within an exception to the usual need to prove such loss.
-5. **India.** Indian courts have allowed oral claims without special loss. Do not apply the old English restriction mechanically. Section 356 BNS separately covers spoken imputations with the required mental element, subject to its exceptions.
+5. **India.** Indian courts have allowed civil claims over spoken words without proof of a specific financial loss. For a criminal case, check BNS Section 356, including the speaker’s state of mind and the exceptions.
 
 ### 5. Case law · V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)
 
@@ -488,7 +496,7 @@ Implication possible   No such inference
 2. **Special facts.** State the facts that give the words their second meaning. Here the neighbours know how Meena described Arun.
 3. **Knowledge.** Show that at least one recipient knew those facts when reading the statement. Meena’s own knowledge is insufficient.
 4. **Reference.** Explain why that reader would connect the announcement with Meena although it does not name her.
-5. **Meaning.** State the precise harmful inference. It must be reasonable, not a strained suspicion. An implication apparent from the words alone belongs to their ordinary meaning and needs no outside facts.
+5. **Meaning.** Explain the harmful meaning a reasonable reader would draw from the extra facts. If the words alone convey that meaning, no extra facts are needed.
 
 ### 5. Case law · Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)
 
@@ -550,7 +558,7 @@ Test harmful meaning    Her claim fails
 
 1. **Publication.** The photograph and caption appeared together in a newspaper. Show that someone other than the wife read them.
 2. **Identification.** Readers who know that she presents Mr AB as her husband may connect the news with her. The question does not expressly establish that such readers saw the report.
-3. **Defamatory inference.** An engagement suggests that Mr AB is free to marry. Those readers may conclude that she falsely claimed to be his lawful wife. This attacks her honesty.
+3. **Effect on the wife.** The announcement suggests Mr AB is free to marry. Readers who know the wife may think she lied about being married to him, which harms her reputation.
 4. **Alternative reading.** If readers merely blame Mr AB for his conduct, their opinion of his wife may not fall. A publisher’s lack of intention to refer to her is not by itself a defence.
 
 ### 7. Decision and conclusion

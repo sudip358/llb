@@ -48,21 +48,27 @@ Otherwise seek a court order
 
 ### 4. Key points
 
-1. **Damages:** Money awarded for a wrong. Proven loss may justify compensation. In a wrong actionable by itself, a small sum may recognise the right even without financial loss.
+1. **Damages:** The court awards money to compensate for a wrong. Where the violation itself is enough to sue, a small award can recognise the right even without financial loss.
 
-2. **Injunction:** A court can order a person to stop a continuing wrong. A temporary order lasts for a limited period or until further orders. A perpetual injunction follows a final decree. A mandatory injunction requires a positive step, such as removing an unlawful obstruction. See Specific Relief Act, Sections 36–40.
+2. **Injunction:** A court order can stop a wrong or require someone to take action. Sections 36–40 of the Specific Relief Act cover these remedies.
+
+   - **Temporary:** Lasts for a stated time or until the court orders otherwise.
+
+   - **Perpetual:** Granted by a final decree after the court decides the case.
+
+   - **Mandatory:** Requires a specific step, such as removing an unlawful obstruction.
 
 3. **Specific restitution:** The claimant seeks the actual property rather than its price. Sections 5–8 deal with recovery of possession of immovable and movable property in specified circumstances.
 
 4. **Private defence:** Use only necessary and reasonable force against an immediate threat. Once the threat ends, the right to defend ends.
 
-5. **Removal of a trespasser:** The traditional rule permits only lawful, reasonable steps. Ask the person to leave where appropriate. Do not forcibly evict someone in settled possession. Use legal process.
+5. **Removal of a trespasser:** Ask the person to leave where appropriate and use only lawful, reasonable steps. Do not forcibly evict a person in settled possession; follow legal procedure.
 
-6. **Re-entry and recovery of goods:** Textbooks discuss peaceful re-entry and recapture. They are not a general licence to break locks, threaten people or bypass possession laws. Seek court assistance where possession is disputed.
+6. **Re-entry and recovery of goods:** Peaceful recovery does not mean a right to break locks or threaten people. If possession is disputed, seek a court order.
 
-7. **Abatement:** Remove only the part causing the nuisance, where lawful. Give notice when required. Avoid unnecessary damage.
+7. **Abatement:** Where lawful, remove only what is causing the nuisance and give notice if required. Avoid unnecessary damage.
 
-8. **Distress damage feasant:** Historically a person could temporarily detain an animal found causing damage on land. Modern cattle laws and local procedures govern. It is not permission to keep or sell another’s animal at will.
+8. **Distress damage feasant:** Historically, this meant temporarily holding an animal found damaging land. Today, follow the applicable cattle laws and local procedures rather than keeping or selling the animal yourself.
 
 | Basis | Judicial remedy | Extra-judicial remedy |
 | --- | --- | --- |
@@ -131,11 +137,11 @@ Illustrative total ₹25,000
 
 3. **Special damages:** Specific financial losses, such as past wages and medical bills, should be stated and proved. In the example these amount to ₹20,000.
 
-4. **General damages:** The court assesses losses such as pain and loss of normal enjoyment of life. There is no precise bill for these losses. Do not count any item twice.
+4. **General damages:** The court estimates losses such as pain or loss of enjoyment of life because there is no exact bill for them. Do not count the same loss twice.
 
 5. **Aggravated damages:** Where the manner of the wrong increases humiliation or distress, additional compensation may be justified. The focus is the extra injury to the claimant.
 
-6. **Exemplary or punitive damages:** In exceptional cases the aim is to punish and deter. They are not automatically available whenever the defendant acted badly. Check the applicable law.
+6. **Exemplary or punitive damages:** These awards punish and deter in exceptional cases where the law allows them. Bad behaviour alone does not automatically justify them.
 
 7. **Contemptuous damages:** A very small award may express the court’s low opinion of a technically successful claim. Unlike nominal damages, the emphasis is disapproval rather than simply recognising the right.
 

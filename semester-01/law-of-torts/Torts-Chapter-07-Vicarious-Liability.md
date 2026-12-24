@@ -27,7 +27,7 @@ A customer injured by a delivery driver may sue the driver. The employer may als
 
 ### 2. Definition
 
-Vicarious liability means legal responsibility for another person’s wrong because of their relationship and the connection between the wrong and the work. Sitaram requires a tort committed in the course of employment.
+**Vicarious liability** means that one person can be held legally responsible for another person’s wrong. For an employer, *Sitaram* asks whether the employee committed the tort in the course of employment.
 
 ### 3. Illustration
 
@@ -45,9 +45,9 @@ Mira employs Dev to deliver medicines. Dev ignores her speed limit and injures a
 
 ### 4. Essential conditions
 
-1. **Relationship.** Establish that the wrongdoer was a servant (employee). Ask who directed the work, supplied the vehicle and could dismiss the worker. No one label settles the question.
+1. **Relationship.** Was the person an employee? Look at who directed the work, provided the vehicle and could dismiss the worker, not just the job title.
 2. **Tort.** Prove the underlying wrong. Here Dev owed road users care, drove too fast and caused the injury.
-3. **Course of employment.** The employer answers for a wrongful act authorised by the employer or an improper way of doing authorised work. Working hours alone are insufficient.
+3. **Course of employment.** An employer may be liable for a wrong they authorised or for an employee doing an assigned task improperly. The time of the accident alone does not decide this.
 
 | Basis | Improper way of working | Independent personal trip |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ A servant who injures someone at work may not be the only person responsible. Th
 
 ### 2. Definition
 
-Vicarious liability is liability imposed on one person for the tort of another. Under Sitaram, a master generally answers for a servant’s tort committed in the course of employment.
+**Vicarious liability** means legal responsibility for another person’s tort. Under *Sitaram*, an employer generally answers for an employee’s tort committed in the course of employment.
 
 ### 3. Illustration
 

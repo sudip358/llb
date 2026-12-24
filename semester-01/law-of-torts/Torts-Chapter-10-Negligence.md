@@ -59,11 +59,13 @@ A shop keeps a heavy sign above a public footpath. It falls on B in calm weather
 
 4. **Damage:** B must prove actual harm of a reasonably foreseeable kind, such as a head injury from the falling sign.
 
-5. **Use of the maxim:** B must establish the surrounding facts. The event should be one that ordinarily does not happen with proper care. Control should point towards the defendant. Other likely causes must be considered.
+5. **When the maxim applies:** B must show that the shop controlled the sign and that such a fall is unusual with proper care. The court also considers other likely causes.
 
-6. **Effect on proof:** B need not identify the exact loose screw. The court may infer carelessness unless a convincing explanation emerges. The inference is not automatic liability.
+6. **Effect on proof:** B need not identify the exact loose screw. The court may infer carelessness, but the shop can give evidence to explain the fall.
 
-7. **Contributory negligence:** If B also failed to take reasonable care and that failure helped cause the injury, the court may reduce compensation in proportion to B’s share. Mere presence on the footpath is not fault.
+7. **Contributory negligence:** Did B’s own lack of care help cause the injury? If so, the court may reduce compensation according to B’s share of fault.
+
+   **Example:** Walking along the footpath is not, by itself, careless.
 
 ### 5. Case law
 
@@ -352,13 +354,15 @@ Old structure in busy market
 
 1. **Issue:** Did the corporation fail to keep the tower reasonably safe? Can the injured and eligible claimants for those who died seek relief?
 
-2. **Duty before collapse:** The corporation controlled the tower. It could foresee serious harm to market users if the tower fell. Age and visible decay called for careful inspection.
+2. **Duty to inspect:** The corporation controlled an old, visibly decaying tower above a busy market. The danger to people below called for careful inspection.
 
 3. **Rule:** The collapse of a properly maintained structure in ordinary conditions is unusual. The corporation is better placed than a passer-by to explain its maintenance.
 
-4. **Application:** Control, decay and collapse together support an inference of negligence. Victims need not identify the particular internal crack. The authority may produce inspection records or evidence of an exceptional outside cause. Neither is supplied in the question.
+4. **Application:** The collapse and visible decay suggest negligence even if the victims cannot identify the exact crack. The corporation could offer inspection records or evidence of an exceptional event, but the question gives neither.
 
-5. **Effect:** The collapse directly caused the stated deaths and injuries. Injured survivors may claim proven medical costs, lost earnings and compensation for suffering. In a fatal case, the proper representative can bring the applicable claim for eligible dependants’ loss. The amounts must be proved.
+5. **Injured survivors:** The collapse caused their injuries. They may claim proven treatment costs, lost earnings and compensation for pain.
+
+6. **Families of those who died:** The proper legal representative can claim for the loss suffered by eligible dependants. The claim must show the loss, such as financial support the family would have received.
 
 ### 5. Case law
 

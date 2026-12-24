@@ -49,7 +49,9 @@ Rani deliberately enters Dev’s locked garden to photograph flowers. She wants 
 
 1. **Intention.** For trespass to land, the entry must be voluntary. Rani need not intend damage or know that Dev owns the garden.
 2. **Motive.** A spiteful reason alone does not normally make a lawful act wrongful. A good reason alone does not excuse a wrong.
-3. **Malice in fact.** Revenge may show an improper purpose. In malicious prosecution the claimant must also show prosecution by the defendant, favourable termination, absence of reasonable and probable cause, and damage.
+3. **Malice in fact.** Revenge can show an improper purpose, but revenge alone does not prove malicious prosecution.
+
+   **What else must be proved?** The defendant brought the prosecution without reasonable and probable cause. It ended in the claimant’s favour, and the claimant suffered damage.
 4. **Malice in law.** Deliberately violating a right without lawful excuse need not involve hatred. The label cannot replace proof of the tort.
 5. **Other wrongs.** A careless driver may be negligent without intending injury. In an appropriate defamation claim, proof of actual malice can defeat qualified privilege.
 
@@ -206,7 +208,9 @@ Neha reads a message while driving and hits a cyclist. She meant no harm. If kee
 ### 4. When the state of mind matters
 
 1. **Intention.** Deliberately pushing a stranger without justification may be battery. There need be no plan to break a bone.
-2. **Knowledge.** In deceit, the maker of a false statement knows it is false, has no belief in its truth or is reckless about truth. The claimant must also prove intended reliance, actual reliance and loss.
+2. **Knowledge in deceit.** The speaker knows the statement is false, does not believe it, or is reckless about whether it is true.
+
+   **Reliance:** The speaker must intend the claimant to act on the statement. The claimant must then act on it and suffer loss.
 3. **Motive.** The reason for acting is generally immaterial. A useful aim does not itself justify an unlawful act.
 4. **Malice.** An improper purpose is essential to malicious prosecution. Legal malice instead describes deliberate wrongdoing without lawful excuse.
 5. **Negligence.** Apply the care expected of a reasonable person. Prove duty, breach, causation and legally recoverable damage.
@@ -278,8 +282,10 @@ The contractor’s careless work and complete omission differ in form. Either ma
 
 ## Rapid revision
 
-1. **p. 14:** Section 2(m) defines tort for limitation. Dilip Kumar Ray requires evidence of improper purpose. Samira Kohli separates benefit from permission. M.C. Mehta explains absolute liability.
-2. **p. 15:** Rajendran — check the duty. A loose guard is bad performance. No guard despite a duty is omission.
+1. **p. 14:** Section 2(m) defines tort for the Limitation Act.
+
+**Case cues:** *Dilip Kumar Ray* — improper purpose; *Samira Kohli* — benefit is not permission; *M.C. Mehta* — absolute liability.
+2. **p. 15:** In *Rajendran*, check the duty first. A loose guard means poor performance; no guard despite a duty means failure to act.
 3. **Cue:** What? Why? What duty?
 
 ### Sources

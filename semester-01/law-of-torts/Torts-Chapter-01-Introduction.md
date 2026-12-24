@@ -39,7 +39,7 @@ Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define to
 
 ### 1. Introduction
 
-Tortious liability arises when a person violates the legal rights of another person. The injured person can approach a civil court and claim compensation from the wrongdoer.
+A tort is a civil wrong. The injured person can ask a civil court for relief, usually compensation.
 
 ### 2. Definition
 
@@ -84,7 +84,9 @@ A owed B a duty of care even without a contract. The medical bill proves one exp
 | Aim | Make good the harm or prevent it | Punish and discourage crime | Give the injured party the benefit of the promise |
 | Relief or penalty | Damages or injunction | Fine or imprisonment, for example | Damages or specific performance where available |
 
-**November 2022 Q2:** A *right in rem* is a right against people generally. For example, everyone must respect your right to keep trespassers off your land. A *right in personam* is a right against a particular person. Only the courier who promised delivery owes you that contractual duty.
+**November 2022 Q2:** A *right in rem* is a right against people generally. For example, others must respect your lawful possession of land.
+
+A *right in personam* is a right against a particular person. If a courier promises to deliver your parcel, you can demand delivery from that courier, not from everyone.
 
 ### 6. Case law · Donoghue v Stevenson [1932] AC 562
 
@@ -240,7 +242,7 @@ A friend buys B a sealed drink. B falls ill after drinking it. Can the maker owe
 
 ### 4. Stages of development
 
-1. **Early English law:** The type of harm decided which claim a person could bring. *Trespass* generally covered direct interference. An *action on the case* helped people claim for indirect harm.
+1. **Early English law:** *Trespass* generally covered direct interference. An *action on the case* helped people claim for harm caused indirectly.
 
 2. **Later development:** Courts developed wider principles such as the duty to take reasonable care. Negligence became a separate tort.
 
@@ -727,9 +729,9 @@ Consider the same shop in three situations. A rival offers lower prices. A stran
 
 ### 4. Apply the rule to all three situations
 
-1. **Loss without injury:** The shop loses customers through fair competition. It has no legal right to keep those customers. This is *damnum sine injuria*.
+1. **Loss without legal injury:** Customers may choose a cheaper shop. Losing their business through fair competition is *damnum sine injuria*.
 
-2. **Injury without loss:** The stranger had no right to enter the private storeroom. The shopkeeper can sue for trespass even if nothing was broken. The court may award **nominal damages** (a small sum to recognise the violation).
+2. **Legal injury without loss:** A stranger enters the private storeroom without permission or legal justification. The shopkeeper can sue for trespass even if nothing breaks and may receive a small sum called **nominal damages**.
 
 3. **Injury with loss:** The stranger also broke a shelf. The shopkeeper can use the repair bill to show how much compensation to claim.
 
@@ -915,7 +917,7 @@ A trader leaves rice at B’s house by mistake. B knows it was meant for sale an
 
 2. **Not a gift:** He did not intend to give it away free of charge. This is called a non-gratuitous act.
 
-3. **Benefit enjoyed:** B used the rice. Section 70 requires compensation or restoration of the benefit. Since B has used the rice, payment is appropriate.
+3. **Benefit enjoyed:** Section 70 requires the person to return the benefit or pay reasonable compensation. Since B has used the rice, B should pay for it.
 
 4. **Change one fact:** If B refuses the bag and keeps it ready for collection, delivery alone does not force B to buy it.
 

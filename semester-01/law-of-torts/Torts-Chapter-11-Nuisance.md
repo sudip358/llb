@@ -105,7 +105,7 @@ A blocks a public road with building material. B also loses the only access to h
 
 1. **Individual claim:** A person suing independently for a public nuisance normally shows special damage beyond that suffered by the public generally.
 
-2. **Civil procedure:** Under Section 91 CPC, the Advocate-General or two or more persons with the court’s permission may bring the specified civil action even without special damage.
+2. **Section 91 CPC:** The Advocate-General can bring a civil action for public nuisance. Alternatively, two or more people may sue with the court’s permission, even without special damage.
 
 | Basis | Public nuisance | Private nuisance |
 | --- | --- | --- |
@@ -166,7 +166,7 @@ Branches hang over B’s garden. B wants to remove the obstruction without damag
 
 2. **Injunction:** Ask the court to restrain a continuing disturbance or order a necessary corrective step. Relief is discretionary.
 
-3. **Abatement:** Use only reasonable measures. Do not enter another property, destroy the whole tree or ignore local permissions. Give notice where required.
+3. **Abatement:** Remove only what is necessary and give notice where required. Do not assume a right to enter someone else’s land, destroy a tree or ignore local permission rules.
 
 4. **Public contrast:** In Ratlam, the Supreme Court required the municipality to address sanitation problems. This was public enforcement, not an award for private loss.
 

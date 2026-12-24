@@ -32,7 +32,7 @@ A hazardous industry creates risks that nearby residents cannot control.
 
 ### 2. Definition
 
-Under **M.C. Mehta**, an enterprise carrying on a hazardous or inherently dangerous activity has an absolute duty to ensure that the activity does not harm others. It cannot shift that duty to a contractor.
+In *M.C. Mehta*, the Supreme Court said that a business carrying on a hazardous activity has an absolute duty to prevent harm from it. Hiring a contractor does not transfer this duty.
 
 ### 3. Illustration
 
@@ -122,7 +122,7 @@ A stores a large amount of water in an unusual industrial reservoir. It escapes 
 
 **Held:** The owners were liable despite the absence of proof of personal negligence.
 
-**Principle:** A person who makes an unusual use of land by collecting something likely to cause harm on escape may have to answer for the escape.
+**Principle:** The owners made an unusual use of their land by collecting large amounts of water. They could be liable when the water escaped and flooded the mine, even without proof of negligence.
 
 ### 6. Conclusion
 
@@ -202,7 +202,7 @@ Can the owner of a reservoir be liable even when the owner personally took care?
 
 ### 2. Definition
 
-A person who brings onto land and keeps there, for their own purposes, something likely to cause harm if it escapes may be responsible for the damage caused by its escape. The use must be unusual in the circumstances.
+**Strict liability** can arise when someone makes an unusual use of land by storing something likely to cause harm if it escapes. If it escapes and causes foreseeable harm, the injured person need not prove negligence.
 
 ### 3. Illustration
 
@@ -222,7 +222,7 @@ A builds a large reservoir above old mine workings. A contractor overlooks an un
 
 ### 4. Key points
 
-1. **Collection:** The defendant introduced or accumulated something on the land. It need not be dangerous in every quantity. A huge volume of water creates a special risk.
+1. **Collection:** The defendant brought or collected something on the land. Water is ordinary, but storing a huge amount can create a special risk.
 
 2. **Unusual use:** Consider the place, purpose and quantity. A large industrial reservoir is different from ordinary domestic use.
 
@@ -230,9 +230,13 @@ A builds a large reservoir above old mine workings. A contractor overlooks an un
 
 4. **Causation:** The claimant must connect the escape with the loss. Flooding is the kind of harm that makes the stored water dangerous.
 
-5. **Exceptions:** Check the claimant’s own fault, extraordinary natural forces, an independent stranger, consent and statutory authority. In Nichols exceptional rainfall succeeded on its particular facts. Simply appointing a contractor does not remove liability.
+5. **Exceptions:** Check the claimant’s fault, an Act of God, an independent stranger’s act, consent and statutory authority. In *Nichols*, extraordinary rainfall justified the defence.
 
-6. **India:** Indian law recognises strict liability, but the Supreme Court developed a stronger rule for hazardous enterprises. Where M.C. Mehta applies, reasonable care and the usual Rylands exceptions do not answer the claim. Ordinary land disputes do not automatically become cases of absolute liability.
+   **Contractor example:** Hiring someone to build the reservoir does not automatically make that person an independent stranger.
+
+6. **India:** Indian law recognises strict liability, but a stronger rule applies to hazardous enterprises under *M.C. Mehta*. Once that rule applies, proof of care and the usual *Rylands* exceptions do not excuse the enterprise.
+
+   **Limit:** An ordinary dispute over land does not automatically fall under absolute liability.
 
 | Basis | Traditional strict liability | Indian absolute liability |
 | --- | --- | --- |
@@ -251,7 +255,7 @@ A builds a large reservoir above old mine workings. A contractor overlooks an un
 
 **Held:** The owners were liable despite the absence of proof of personal negligence.
 
-**Principle:** A person who makes an unusual use of land by collecting something likely to cause harm on escape may have to answer for the escape.
+**Principle:** The owners made an unusual use of their land by collecting large amounts of water. They could be liable when it escaped and flooded the mine, even without proof of negligence.
 
 **M.C. Mehta v Union of India (Oleum Gas Leak, 1987) · Supreme Court of India**
 
@@ -299,7 +303,7 @@ No need to prove fault under s. 164
 
 ### 4. Key points
 
-1. **Statutory example:** Section 164 of the Motor Vehicles Act, 1988 provides ₹5 lakh for death and ₹2.5 lakh for grievous hurt under this route, subject to its conditions and adjustment for compensation paid under other law.
+1. **Section 164, Motor Vehicles Act, 1988:** This no-fault route provides ₹5 lakh for death and ₹2.5 lakh for grievous hurt. Compensation already paid under another law for the same death or grievous hurt must be deducted.
 
 2. **Limit:** These are not universal values for all injury claims. A minor scratch is not automatically grievous hurt.
 

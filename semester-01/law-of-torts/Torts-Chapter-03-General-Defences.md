@@ -56,12 +56,12 @@ A sees a child trapped in a burning house. The only way to reach the child in ti
 ### 4. Main defences
 
 1. **Consent — volenti non fit injuria.** A person who freely accepts a known risk generally cannot complain when that very risk occurs. A boxer accepts blows within the rules, not a deliberate attack after the match.
-2. **Plaintiff’s own unlawful act.** A court may refuse a claim that depends on the claimant’s own illegal conduct. Merely breaking a rule does not remove every legal right. A trespasser is not fair game for a hidden gun.
+2. **Plaintiff’s own unlawful act.** A claim may fail if it depends on the claimant’s illegal conduct. But even a trespasser may sue if a landowner injures them with a hidden trap.
 3. **Inevitable accident.** The harm could not reasonably have been avoided even with proper care. Saying “I did not mean to do it” is not enough.
-4. **Act of God.** An extraordinary natural event alone causes the harm. Reasonable care could not have prevented it. Ordinary monsoon rain is not enough.
-5. **Private defence.** A person may use reasonable force to protect a person or property against an immediate threat. The right ends when the danger ends. Revenge is not a defence.
+4. **Act of God.** An extraordinary natural event alone causes harm that reasonable care could not prevent. Ordinary monsoon rain is not enough.
+5. **Private defence.** A person may use reasonable force to protect people or property from an immediate threat. Once the danger ends, revenge is not a defence.
 6. **Necessity.** A person may act to prevent greater and immediate harm. The interference must be reasonable, as in the broken-window example.
-7. **Statutory authority.** A law may authorise an activity. If the harm is an unavoidable result of doing the authorised work with proper care, the law may protect the defendant. It does not normally excuse careless work.
+7. **Statutory authority.** If a law authorises work, it may protect the defendant against harm that proper care could not prevent. It does not normally excuse careless work.
 
 **Two common mistakes:** An honest mistake is not a general excuse. Entering the wrong plot may still be trespass. Also, **contributory negligence** means the claimant’s own carelessness helped cause the injury. It generally reduces compensation rather than defeating the whole claim.
 
@@ -175,7 +175,7 @@ B agrees to have a painful tooth removed. The dentist explains the ordinary risk
 
 1. **Understand the risk.** The person must know what may happen and appreciate the seriousness of the risk. A vague warning may not be enough.
 2. **Choose freely.** Consent obtained through pressure or deception about the nature of the act is not genuine consent. A person must also be capable of understanding the choice.
-3. **Look for words or conduct.** Saying “yes” is express consent. Taking part in a match can show implied consent to ordinary play. Silence alone does not settle the issue.
+3. **Words or conduct.** Saying “yes” can show express consent, while joining a match may show implied consent to normal play. Silence alone does not prove consent.
 4. **Identify the exact risk.** A patient who accepts the normal risks of an operation does not thereby agree to careless surgery. In the example, the second extraction was outside the permission given.
 5. **Consider an emergency separately.** If a patient cannot decide and waiting would unreasonably endanger life or health, urgent treatment may be justified by necessity. That is not the same as saying the patient consented.
 6. **Check the surrounding circumstances.** A worker may continue despite a danger without accepting legal responsibility for it. A person who reasonably rescues someone from danger is not usually giving up a right to claim.
@@ -332,7 +332,7 @@ A maintains a water tank. An extraordinary storm overwhelms every reasonable saf
 
 **Relationship:** An Act of God is a special kind of unavoidable accident. Not every unavoidable accident is an Act of God.
 
-**Indian qualification:** Do not treat absence of negligence as a defence to every tort. Under the rule in *M.C. Mehta v Union of India*, an enterprise subject to absolute liability for harm from hazardous activity cannot rely on the usual exceptions to the English rule of strict liability.
+**Indian rule:** In *M.C. Mehta*, the Supreme Court laid down absolute liability for harm caused by hazardous industrial activity. When this rule applies, the usual exceptions to *Rylands v Fletcher* do not protect the enterprise.
 
 ### 5. Case law
 

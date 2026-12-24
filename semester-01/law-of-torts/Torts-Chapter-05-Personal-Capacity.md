@@ -47,14 +47,16 @@ A delivery van hits twelve-year-old Manu. His mother has no conflicting interest
 ### 4. Who is competent to sue?
 
 1. **Ordinary rule.** A competent adult, including a married woman or convict, may sue for injury to their own right. A company may sue for its own loss under Companies Act 2013, section 9.
-2. **Representation.** Order XXXII, CPC protects minors. Rule 15 also covers persons adjudged of unsound mind and those found on inquiry unable to protect their interests through mental infirmity.
-3. **Insolvency.** A receiver may control vested property claims. A purely personal injury claim normally stays with the injured person.
+2. **Representation.** Order XXXII of the Code of Civil Procedure (CPC) protects minors. Rule 15 also covers people legally declared of unsound mind.
+
+   **Court inquiry:** The court can also extend safeguards if a mental condition prevents someone from protecting their interests in the case.
+3. **Insolvency.** A receiver (a person appointed to manage property) may control claims involving that property. A claim for personal injury normally stays with the injured person.
 4. **Foreigners.** Under CPC section 83, alien friends and enemy aliens living in India with Central Government permission may sue. Enemy aliens abroad or here without permission may not.
 
 #### Who may not be sued in the ordinary way?
 
-1. **President and Governors.** Article 361 protects official functions. Personal civil proceedings during office require two months after prescribed written notice.
-2. **Foreign States.** CPC section 86 generally requires certified Central Government consent. A tenant suing the foreign landlord State as tenant falls within the proviso.
+1. **President and Governors.** Article 361 protects them for official functions. For a personal civil suit during their term, give the required written notice and wait two months.
+2. **Foreign States.** Section 86 CPC usually requires the Central Government’s consent, certified in writing. A tenant suing the foreign State as landlord over the tenancy is an exception.
 3. **Diplomatic agents.** Civil immunity has exceptions for specified private land, succession and outside professional or commercial activities.
 4. **Judges.** Section 3, Judges (Protection) Act 1985 protects acts done or purportedly done on official or judicial duty, not private driving.
 
@@ -102,10 +104,12 @@ Personal suit barred   Ordinary rules
 
 ### 4. Protected defendants
 
-1. **Judges.** Section 3, Judges (Protection) Act 1985 covers actual or purported official or judicial functions. Powers of competent authorities under law remain.
+1. **Judges.** Section 3 of the Judges (Protection) Act, 1985 protects judges acting or claiming to act in their official or judicial role. It preserves the lawful powers of the authorities listed in the Act.
 2. **President and Governors.** Article 361 protects official acts. For personal civil suits during office, give prescribed written notice and wait two months.
 3. **Foreign States.** Section 86 CPC generally requires certified Central Government consent. A tenant suing as tenant of that State is an exception.
-4. **Diplomatic agents.** Article 31 of the scheduled Vienna Convention protects them subject to specified exceptions for private immovable property, private succession and outside professional or business activity. The sending State may expressly waive immunity.
+4. **Diplomats.** Article 31 of the Vienna Convention generally protects diplomatic agents from civil suits. The sending State can expressly give up that protection.
+
+   **Exceptions:** Certain disputes over private land, inheritance in a personal capacity, or business outside official duties may still proceed.
 
 ### 5. Case law · Ethiopian Airlines v Ganesh Narain Saboo (Supreme Court)
 
@@ -153,9 +157,11 @@ A truck damages the delivery van of Mira Foods Ltd. Mira owns all its shares. Th
 
 1. **Convict.** Do not import historical English civil disabilities into Indian law. Lawful confinement restricts movement, not every civil right.
 2. **Corporation.** Section 9, Companies Act 2013 gives a registered company separate legal identity. An authorised officer can sign pleadings under Order XXIX, CPC.
-3. **Minor.** Order XXXII requires representation. The child remains the party. A void contractual promise cannot be enforced by calling non-payment a tort.
-4. **Insolvent.** Identify the governing insolvency law. Where the Provincial Insolvency Act 1920 applies, section 28 vests estate property in the court or receiver and restricts proceedings for provable debts without leave.
-5. **Important qualification.** Section 34 excludes claims for unassessed damages not arising from contract or breach of trust from provable debts. Do not assume every tort suit needs leave.
+3. **Minor.** An adult represents the child under Order XXXII, but the child remains the party to the case. A lender cannot enforce a void promise by calling the unpaid loan a tort.
+4. **Insolvent person.** Where the Provincial Insolvency Act, 1920 applies, Section 28 places estate property under the court or a receiver. During insolvency, a creditor generally needs court permission to sue over a debt covered by those proceedings.
+5. **Exception under Section 34.** A claim for damages not yet fixed in amount is generally not a debt that can be proved in insolvency. This exclusion does not cover claims arising from contract or breach of trust.
+
+   **Exam point:** Do not assume every tort suit needs the court’s permission.
 
 | Person | May sue | May be sued |
 | --- | --- | --- |
@@ -208,9 +214,9 @@ A neighbour damages Meera’s sewing machine. Meera sues and later marries Ravi.
 
 ### 4. Historical rule and present position
 
-1. **Old rule.** The husband ordinarily had to join proceedings involving his wife. The fiction also obstructed tort suits between spouses. English legislation later removed these general disabilities.
-2. **Indian procedure.** Order XXII rule 7 CPC says marriage of a female plaintiff or defendant does not end the suit. A decree against her may be executed against her alone.
-3. **Separate property.** Where applicable, section 7 of the Married Women’s Property Act 1874 permits suit in her own name to recover and protect separate property and corresponding proceedings against her.
+1. **Old English rule.** A husband usually had to join cases involving his wife, and the rule restricted tort claims between spouses. English legislation later removed these general restrictions.
+2. **Indian procedure.** Under Order XXII Rule 7 CPC, marriage does not end a woman’s pending civil suit. A court order against her can be enforced against her alone.
+3. **Separate property (Married Women’s Property Act, 1874, Section 7).** Where this section applies, a woman may sue in her own name to protect or recover her separate property. She may also be sued over that property.
 4. **Limit.** Section 2 excludes, among others, marriages where either spouse at marriage professed Hindu, Muhammadan, Buddhist, Sikh or Jaina religion. Section 7 is not a universal tort code.
 5. **Between spouses.** Identify the independent right, wrong and proper forum. Marriage alone neither transfers ownership nor excuses a wrongful taking.
 
@@ -263,12 +269,12 @@ Fourteen-year-old Tara deliberately smashes a shop window. The owner may sue Tar
 
 ### 4. Procedure and liability
 
-1. **As plaintiff.** Rule 1 requires suit in the minor’s own name through a next friend. The child owns any compensation.
+1. **As plaintiff.** Rule 1 requires an adult called a *next friend* to bring the case in the child’s name. Compensation belongs to the child.
 2. **As defendant.** Under rule 3, once satisfied of minority the court appoints a suitable guardian for the suit. Merely naming a parent does not complete that step.
 3. **Fitness.** Under rule 4, the representative must be an adult of sound mind without an adverse interest. A defendant cannot act as next friend in that suit.
-4. **Settlement.** Rule 7 requires express court leave recorded in the proceedings. Without leave, the compromise is voidable against the other parties at the minor’s instance.
-5. **Majority.** Under rule 12 a minor plaintiff attaining majority decides whether to continue. If continuing, the plaintiff seeks discharge of the next friend and proceeds personally.
-6. **Independent tort.** Prove the necessary intention or assess reasonable care with regard to age. The broken window is independent of contract. Mere failure to repay a contractual loan cannot be converted into tort.
+4. **Settlement.** Rule 7 requires the court’s express permission, recorded in the case. Without it, the child can challenge the settlement; it is not automatically void.
+5. **Turning 18.** Under Rule 12, a child who sued through a next friend decides on reaching adulthood whether to continue. To continue personally, the plaintiff asks the court to end the next friend’s role.
+6. **Independent tort.** For a broken window, check the intention required or the care reasonably expected at the child’s age. Failure to repay a contractual loan alone is not a tort.
 7. **Parents.** Parenthood alone creates no automatic liability. A parent may be liable for a separate proven breach of duty.
 
 | Basis | Child claims | Child defends |
@@ -290,9 +296,9 @@ Tara can recover for proven negligence and answer for independent intentional da
 
 ## Rapid revision
 
-1. **Sony p. 23:** CPC s. 83 concerns who can sue. Section 86 concerns suing foreign States. Ethiopian Airlines: check the forum. Article 361 protects specified constitutional functions.
-2. **Change sides:** Tara claims through a next friend but defends through a court-appointed guardian (Order XXXII, Nagaiah). Marriage does not end a suit (Order XXII r. 7). Pratibha Rani: stridhan remains hers.
-3. **Cue:** Sunil Batra — retained rights. Companies Act s. 9 — separate person. Provincial Insolvency Act ss. 28, 34 — check the estate and type of debt.
+1. **Sony p. 23:** CPC Section 83 concerns who can sue; Section 86 concerns suing a foreign State. *Ethiopian Airlines* — check the forum; Article 361 — check the official role.
+2. **Change sides:** Tara sues through a next friend but defends through a court-appointed guardian (Order XXXII, *Nagaiah*). Marriage does not end a case (Order XXII Rule 7), and a woman keeps her *stridhan* (*Pratibha Rani*).
+3. **Cue:** *Sunil Batra* — prisoners retain rights; Companies Act Section 9 — a company is a separate legal person. For insolvency, check the property and type of debt under Sections 28 and 34.
 
 ### Sources
 
