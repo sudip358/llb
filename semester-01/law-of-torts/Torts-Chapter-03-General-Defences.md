@@ -175,7 +175,11 @@ The defendant must meet all the conditions of the defence and stay within its li
 
 If someone knows about a risk and agrees to take it, can they later claim compensation? Explain what counts as **free consent to that particular risk**.
 
-### 1. Meaning
+### 1. Introduction
+
+Volenti Non Fit Injuria is one of the general defences available to a defendant under the Law of Torts. It is based on the principle of voluntary consent.
+
+### 2. Meaning
 
 **Volenti non fit injuria** (no legal wrong to one who freely consents).
 
@@ -184,14 +188,14 @@ If someone knows about a risk and agrees to take it, can they later claim compen
 - **Fit:** Is done.
 - **Injuria:** A legal wrong.
 
-### 2. Conditions and effect
+### 3. Conditions and effect
 
 1. **Knowledge:** The claimant must know what the danger is and how serious it is. A general warning may not explain this.
 2. **Free choice:** The claimant must be able to decide freely. No one should force or trick the claimant into agreeing.
 3. **Proof:** The defendant may prove agreement by the claimant’s words or actions. Silence alone is not enough.
 4. **Scope:** The defence defeats the claim only for the risk accepted. It does not excuse a separate attack.
 
-### 3. Illustration
+### 4. Illustration
 
 A boxer agrees to take ordinary blows during a round. This does not mean the opponent may deliberately hit the boxer after the match.
 
@@ -209,12 +213,7 @@ A boxer agrees to take ordinary blows during a round. This does not mean the opp
   Consent may protect    Consent does not cover
 ```
 
-#### Memory Trick
-
-- **Ring mein haan, match ke baad nahin.** (Consent has limits.)
-- **Kis baat ki razaamandi thi?** (Identify the agreed risk.)
-
-### 4. Leading case
+### 5. Leading case
 
 **Smith v Baker & Sons (1891)**
 
@@ -224,9 +223,38 @@ A boxer agrees to take ordinary blows during a round. This does not mean the opp
 
 **Principle:** Knowing about a risk is not the same as agreeing to accept it.
 
-### 5. Conclusion
+### 6. Conclusion
 
-Knowing about the danger is not enough. The claimant must freely accept it.
+Volenti Non Fit Injuria protects the defendant when the plaintiff knowingly and voluntarily accepts a particular risk. Mere knowledge of danger is not sufficient to establish this defence.
+
+---
+
+#### Memory Trick
+
+**Volenti = Voluntary**
+
+*Jab koi vyakti apni marzi se khatra sweekar karta hai, toh usi khatre se hui chot ke liye aam taur par muawza nahi maang sakta.*
+
+##### Remember the Four Elements — **K F C S**
+
+| Letter | Element | Hindi Meaning |
+|---|---|---|
+| **K** | Knowledge | Khatre ki jaankari thi. |
+| **F** | Free consent | Apni marzi se sweekar kiya. |
+| **C** | Consent expressed or implied | Bolkar ya vyavahar se sahmati di. |
+| **S** | Scope of consent | Jitna risk sweekar kiya, utna hi. |
+
+##### Most Important Concept for Examination
+
+| Scienti Non Fit Injuria | Volenti Non Fit Injuria |
+|---|---|
+| Mere knowledge of risk | Voluntary acceptance of risk |
+| Mujhe khatre ki jaankari thi. | Maine khatra apni marzi se sweekar kiya. |
+| Not a defence by itself | Valid defence when conditions are satisfied |
+
+**Golden line to remember:**
+
+> **Knowledge of risk is not equivalent to consent to risk.**
 
 **Quick revision:** Know it + freely accept it + stay within its limits.
 
