@@ -136,7 +136,7 @@ If a person dies, a claim for damage to property does not usually end. Their leg
 
 #### 3. Death Caused by a Wrongful Act
 
-Under the **Fatal Accidents Act, 1855**, a separate claim for compensation may be brought for the benefit of specified family members who suffer loss due to the death.
+Under the **Fatal Accidents Act, 1855**, if a person dies due to another person's wrongful act or negligence, certain family members of the deceased (such as the spouse, parents or children) can claim compensation for the financial loss caused by the death.
 
 #### 4. Compensation Already Awarded
 
