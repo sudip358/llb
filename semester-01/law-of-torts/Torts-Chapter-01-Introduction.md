@@ -52,6 +52,10 @@ Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define to
 **Sony Notes pp. 1, 9, 11 | Summer 2024 CBCS NEP Q2 · 10 marks | November 2022, scheme unconfirmed, Q2 · 10 marks**<br>
 **Related: Sony Notes pp. 1, 7, 11 | Winter 2024 CBCS NEP Q4 · 10 marks** — focus on duty independent of contract and unliquidated damages.
 
+### What does this question mean?
+
+What makes a civil wrong a **tort**? Define it, explain its main features and show how it differs from a crime and a broken contractual promise.
+
 ### 1. Meaning and definition
 
 A tort is a civil wrong. It occurs when a person breaks a duty laid down by law. The injured person can ask a civil court for compensation or other suitable relief.
@@ -142,6 +146,10 @@ A tort is a civil wrong because a person can seek relief for breach of a legal d
 
 **Sony Notes p. 1 | Summer 2024 CBCS NEP Q1(a) · 5 marks inferred**
 
+### What does this question mean?
+
+**Objects** means purposes. Why does the law allow an injured person to claim compensation or ask a court to stop a wrongful act?
+
 ### 1. Meaning
 
 Tort law gives a person a way to seek relief when someone violates a legal right. It protects a person’s safety, property and reputation.
@@ -199,6 +207,10 @@ Tort law helps people recover their losses. Where possible, it also stops the ha
 > "A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages". Explain.
 
 **Sony Notes pp. 1, 7, 11 | Winter 2024 CBCS NEP Q4 · 10 marks**
+
+### What does this question mean?
+
+Break down the definition of a tort. What makes a tort a **civil wrong**, why can a duty exist without a contract, and who decides the amount of compensation?
 
 ### 1. Meaning of tort
 
@@ -287,6 +299,10 @@ The usual remedy for a tort is compensation fixed by the court. The key point is
 
 **Sony Notes p. 2 | Summer 2025 CBCS NEP Q1(a) · 5 marks inferred**
 
+### What does this question mean?
+
+**Evolution** means how the law developed over time. Trace the main changes in England and explain how Indian courts adapted the rules to Indian conditions.
+
 ### 1. Origin
 
 Modern tort law began in England. As common law judges decided new disputes, they found ways to give relief for different civil wrongs.
@@ -347,6 +363,10 @@ Tort law grew from fixed ways of bringing a case into rules that could deal with
 
 **Sony Notes p. 2 (Evolution, related heading) | November 2023, scheme unconfirmed, Q1(d) · 5 marks inferred**
 
+### What does this question mean?
+
+**Common law** means law developed through court decisions. Use an example to explain how judges helped create the rules of tort and why legislation also matters.
+
 ### 1. Meaning of common law
 
 Common law is law that judges develop when they decide cases. Many basic rules of tort came from these decisions. They did not all come from one law passed by the legislature.
@@ -403,6 +423,10 @@ Many rules of tort come from cases, but some also come from legislation.
 > Write short notes on any four of the following : (a) Principles of Justice, Equity and Good Conscience
 
 **Sony Notes p. 4 | Winter 2024 CBCS NEP Q1(a) · 5 marks inferred**
+
+### What does this question mean?
+
+What can a judge do when no specific law settles a dispute? Explain how **justice, equity and good conscience** help the judge reach a fair decision.
 
 ### 1. Meaning
 
@@ -464,6 +488,10 @@ This principle helps when the law leaves a gap. If a statute or a binding decisi
 > Discuss the principles of justice, equity and good conscience.
 
 **Sony Notes p. 4 | Winter 2025 CBCS NEP Q8 · 10 marks**
+
+### What does this question mean?
+
+Explain each of the three principles. Then use cases to show how Indian courts decide whether an English rule suits India and what limits a judge must respect.
 
 ### 1. Introduction
 
@@ -544,6 +572,10 @@ These principles help judges fill gaps in the law. The reasons they give can gui
 
 **Sony Notes p. 7 | Winter 2024 CBCS NEP Q1(c) · 5 marks inferred**
 
+### What does this question mean?
+
+What must a person show before a court can hold someone liable in tort? Explain the wrongful act or failure to act, the legal injury and the remedy available.
+
 ### 1. Meaning
 
 A tort is a civil wrong. It occurs when a person breaks a duty that the law creates.
@@ -605,6 +637,10 @@ The voting case shows *injuria sine damno* (legal injury without actual loss). F
 > Write short notes on : (b) Ubi-Jus-Ibi-Remedium.
 
 **Sony Notes p. 7 (related: essential elements) | Summer 2024 CBCS NEP Q9(b) · 10 marks shared with Q9(a), no individual split printed**
+
+### What does this question mean?
+
+If someone violates your legal right, **what can a court do about it?** Explain the maxim with an example and show why a moral complaint alone is not enough.
 
 ### 1. Introduction
 
@@ -684,6 +720,10 @@ The maxim protects rights that already exist. It creates no new right and promis
 
 **Sony Notes p. 8 | Winter 2025 CBCS NEP Q1(a) · 5 marks inferred**
 
+### What does this question mean?
+
+Can a person lose money and still have **no right to compensation**? Use lawful competition to explain the difference between financial loss and a legal wrong.
+
 ### 1. Introduction and Meaning
 
 **Damnum Sine Injuria** (damage without legal injury) is a Latin maxim about loss and legal rights.
@@ -747,6 +787,10 @@ To claim damages in tort, the plaintiff must show which legal right the defendan
 
 **Sony Notes p. 9 | No standalone PYQ in the six-paper set · 5 marks suggested; paired in November 2023 Q1(b) and Summer 2025 Q2**
 
+### What does this question mean?
+
+Can someone violate your right **without causing any measurable loss**? Explain when the violation itself is enough to bring a claim.
+
 ### 1. Meaning
 
 **Injuria Sine Damno** (legal injury without actual damage) is a Latin maxim. Another way to write it is *injuria sine damnum*.
@@ -809,6 +853,10 @@ If a wrong is actionable *per se* (by itself), proof that someone violated the r
 > Write short notes on (any four) : (b) Injuria sine damnum and Damnum sine injuria- the difference.
 
 **Sony Notes pp. 8, 9 | November 2023, scheme unconfirmed, Q1(b) · 5 marks inferred**
+
+### What does this question mean?
+
+Compare two situations: a person loses money without anyone violating their legal rights, and a person’s right is violated without financial loss. **Which person can sue, and why?**
 
 ### 1. Meaning
 
@@ -878,6 +926,10 @@ Loss of money alone may give no claim. A violation of a right may be enough.
 > "Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable." Explain the statement with the help of decided cases.
 
 **Sony Notes pp. 8, 9 | Summer 2025 CBCS NEP Q2 · 10 marks**
+
+### What does this question mean?
+
+Use decided cases to explain three situations: **legal injury with loss, legal injury without loss, and loss without legal injury**. When must the claimant prove actual damage?
 
 ### 1. Meaning of the statement
 
@@ -976,6 +1028,10 @@ The court first asks which legal right was violated. It then asks whether that p
 
 **Sony Notes p. 9 | Winter 2025 CBCS NEP Q2, Summer 2024 CBCS NEP Q2 and November 2022 (scheme unconfirmed) Q2 · each 10 marks for the whole question, not this part alone**
 
+### What does this question mean?
+
+How can the same act lead to a civil claim and a criminal case? Compare **who brings the case, what must be proved and what the court can order**.
+
 ### 1. Meaning
 
 - **Tort:** A civil wrong. The injured person may ask a court for compensation or other relief.
@@ -1052,6 +1108,10 @@ The civil court decides whether B should get relief. The criminal court decides 
 
 **Sony Notes p. 11 | Winter 2024 CBCS NEP Q1(b) · 5 marks inferred | Also part of Winter 2025 and Summer 2024 NEP Q2 and November 2022 Q2 (scheme unconfirmed), 10 marks each overall**
 
+### What does this question mean?
+
+Did the duty come from **the law or an agreement**? Explain how the source of the duty and the purpose of compensation differ in tort and contract.
+
 ### 1. Meaning
 
 - **Tort:** A person breaks a duty that the law imposes even without an agreement.
@@ -1109,6 +1169,10 @@ Both claims may involve **unliquidated damages** (compensation assessed by the c
 ## 1.9 · Tort and quasi-contract
 
 **Sony Notes p. 12 | No standalone PYQ in the six papers · 5 marks suggested for revision**
+
+### What does this question mean?
+
+In one case a person causes harm. In another, a person keeps a benefit without paying for it. Explain why the law may require payment in each case, even without a contract.
 
 ### 1. Meaning
 

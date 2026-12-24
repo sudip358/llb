@@ -29,6 +29,10 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP · Q1(e) · 5 marks inferred
 
+### What does this question mean?
+
+Even if someone caused a loss, must they pay for every consequence? Explain the difference between an unexpected **kind of harm** and an unexpectedly **serious injury**.
+
 ### 1. Meaning
 
 **Remoteness of damage** limits the losses a defendant must pay for. Even a loss caused by the defendant may be too remote.
@@ -94,6 +98,10 @@ Ask what kind of harm was foreseeable, not how serious it would be.
 
 Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
+### What does this question mean?
+
+How do you show that the defendant’s mistake actually caused the injury? Start by asking: **Would the same harm have happened if the defendant had taken proper care?**
+
 ### 1. Meaning
 
 **Causation** means the link between a wrongful act and the harm suffered. A person who breaks a legal duty is not responsible for everything that happens afterwards.
@@ -149,6 +157,10 @@ The claimant must show how the defendant’s failure caused the injury.
 **Ch. 13 · Remoteness of Damage | Sony Notes p. 72 (related heading)**
 
 Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred
+
+### What does this question mean?
+
+When does a later event break the link between the original wrong and a further injury? Explain which harm the first wrongdoer may still have to pay for.
 
 ### 1. Meaning
 

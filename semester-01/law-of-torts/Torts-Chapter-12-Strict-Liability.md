@@ -29,6 +29,10 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
+### What does this question mean?
+
+If a hazardous industry causes harm, can it avoid liability by showing that it took every precaution? Explain India’s rule of **absolute liability** using the Oleum Gas Leak case.
+
 ### 1. Meaning
 
 **Absolute liability** means that an enterprise carrying on a hazardous activity must compensate people harmed by it. The injured person need not prove that the enterprise was careless.
@@ -91,6 +95,10 @@ The enterprise must bear the cost of harm caused by its hazardous work.
 
 Winter 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
+### What does this question mean?
+
+When must someone pay for harm caused by something escaping from their land, even without proof of carelessness? Use the facts of **Rylands v. Fletcher** to explain the rule.
+
 ### 1. Meaning
 
 **Strict liability** may require compensation for damage caused by an escape from land even without proof of carelessness.
@@ -151,6 +159,10 @@ Taking care alone is no defence. A recognised exception may still apply.
 **Ch. 12 · Strict Liability | Sony Notes p. 67**
 
 Winter 2024 CBCS NEP · Q1(e) · 5 marks inferred
+
+### What does this question mean?
+
+**Strict liability has exceptions.** Identify five situations in which the defendant may avoid liability and explain what must be shown for each one.
 
 ### 1. Meaning
 
@@ -215,6 +227,10 @@ These exceptions do not apply to India’s rule of absolute liability.
 **Ch. 12 · Strict Liability | Sony Notes pp. 65, 67 (absolute liability and Rylands exceptions)**
 
 Nov 2023 (scheme unconfirmed) · Q7 · 10 marks; Nov 2022 (scheme unconfirmed) · Q6 · 10 marks; Summer 2024 CBCS NEP · Q5 · 10 marks
+
+### What does this question mean?
+
+Explain what happened in **Rylands v. Fletcher** and the rule the court laid down. Then explain its use in India and how it differs from absolute liability for hazardous industries.
 
 ### 1. Meaning of strict liability
 
@@ -304,6 +320,10 @@ Neither rule requires proof of carelessness. In both cases, the injured person m
 **Ch. 12 · Strict Liability | Sony Notes p. 70**
 
 Summer 2025 CBCS NEP · Q1(b) · 5 marks inferred
+
+### What does this question mean?
+
+Can an injured person receive compensation without proving who was at fault? Explain **what still needs to be proved**, using a motor vehicle accident as an example.
 
 ### 1. Meaning
 

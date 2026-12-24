@@ -29,6 +29,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 **Winter 2024 CBCS NEP · Q8 · 10 marks | Nov 2023, scheme unknown · Q5 · 10 marks | Nov 2022, scheme unknown · Q7 · 10 marks**
 
+### What does this question mean?
+
+When can someone claim compensation from the government for a wrong committed by its employee? Trace how Indian courts have dealt with **sovereign immunity** and its limits.
+
 ### 1. Meaning and constitutional basis
 
 **Sovereign immunity** (limited protection from civil liability) means that the State may defend a claim for damages by showing that the act involved certain powers that only the government can use.

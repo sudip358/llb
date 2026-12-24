@@ -26,6 +26,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 **Winter 2025 CBCS NEP Q4 · 10 marks**
 
+### What does this question mean?
+
+What did the person mean to do, why did they do it, and did they have an improper purpose? Explain **intention, motive and malice** separately and show when each affects liability.
+
 ### 1. Introduction
 
 A may push B to save him from a car or to hurt him. The act is the same, but the motive differs.
@@ -124,6 +128,8 @@ Intention tells us **what** a person meant to do. Motive tells us **why**. Malic
 
 **Winter 2024 CBCS NEP Q9(a) · 10 marks shared with Q9(b), split unknown**
 
+### What does this question mean?
+
 Here, **“Place of Motive” means the importance or role of motive in deciding tortious liability.** Does the reason behind an act matter in deciding whether a person is liable?
 
 ### 1. Introduction
@@ -216,6 +222,10 @@ Motive matters when it helps prove a particular wrong or defeats a defence.
 
 **Nov 2023, scheme unknown, Q1(a) · 5 marks inferred**
 
+### What does this question mean?
+
+Does **malice** always mean personal hatred? Compare deliberately doing a wrong without lawful excuse with acting for an improper purpose, and explain how each can be proved.
+
 ### 1. Meaning
 
 **Malice** may refer to a deliberate wrong or an improper purpose.
@@ -286,7 +296,7 @@ The same act may show both kinds of malice, but proving one does not automatical
 
 **Summer 2025 CBCS NEP Q3 · 10 marks**
 
-**What does this question mean?**
+### What does this question mean?
 
 The examiner wants to know whether a person's intention, motive, knowledge or state of mind is necessary to hold them liable under the Law of Torts.
 

@@ -34,6 +34,10 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q5 · 10 marks; Winter 2024 CBCS NEP · Q7 · 10 marks; Nov 2022 (scheme unconfirmed) · Q4 · 10 marks
 
+### What does this question mean?
+
+When does carelessness become a tort? Explain how the injured person’s own fault affects compensation and how an accident can itself provide evidence of negligence.
+
 ### 1. Meaning of negligence
 
 A person is negligent when they owe someone a duty to take reasonable care, fail to do so and cause harm. A careless act alone does not give the other person a right to compensation.
@@ -121,6 +125,10 @@ Negligence explains who is liable. Contributory negligence can reduce compensati
 
 No standalone PYQ found · 5 marks suggested for revision
 
+### What does this question mean?
+
+Why might a court reject a negligence claim even after someone suffers harm? Distinguish **a missing part of the claim** from a legal defence.
+
 ### 1. Meaning
 
 A negligence claim can fail for two reasons. The injured person may fail to prove the claim, or the defendant may establish a legal defence.
@@ -181,6 +189,10 @@ If the injured person was also careless, the court usually reduces compensation 
 
 Summer 2024 CBCS NEP · Q1(d) · 5 marks inferred
 
+### What does this question mean?
+
+What happens if the injured person’s own carelessness contributed to the accident or made the injury worse? Explain how the court decides **how much compensation to deduct**.
+
 ### 1. Meaning
 
 **Contributory negligence** means that the injured person’s own carelessness also helped cause the injury or made it worse.
@@ -239,6 +251,10 @@ The claimant’s share of responsibility determines the deduction.
 **Ch. 10 · Negligence | Sony Notes p. 57**
 
 No standalone PYQ found · 5 marks suggested for revision
+
+### What does this question mean?
+
+Two drivers cause one accident. How does the claim of an **innocent passenger** differ from the claim of a driver who was partly at fault?
 
 ### 1. Meaning
 
@@ -307,6 +323,10 @@ Was the claimant also at fault?
 
 Summer 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
+### What does this question mean?
+
+What does **“the thing speaks for itself”** mean? Explain when a court may infer negligence from an accident and how the defendant can challenge that inference.
+
 ### 1. Meaning
 
 **Res ipsa loquitur** (the thing speaks for itself).
@@ -374,6 +394,10 @@ The maxim suggests negligence; it does not guarantee compensation.
 **Ch. 10 · Negligence | Sony Notes pp. 51, 60**
 
 Nov 2023 (scheme unconfirmed) · Q3 · 10 marks
+
+### What does this question mean?
+
+Decide whether the Municipal Corporation is liable for the clock tower collapse. Can the victims rely on the accident itself as evidence, and who can claim compensation for injuries and deaths?
 
 ### 1. Facts and issues
 

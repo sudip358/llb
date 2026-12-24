@@ -36,6 +36,10 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q6 · 10 marks; Winter 2024 CBCS NEP · Q6 · 10 marks; Nov 2023 (scheme unconfirmed) · Q9 · 10 marks; Summer 2024 CBCS NEP · Q6 · 10 marks
 
+### What does this question mean?
+
+What relief can an injured person obtain **through a court**, and what can they lawfully do **without going to court first**? Explain the main remedies in both groups with examples.
+
 ### 1. Meaning and classification
 
 A **remedy** is the relief available to a person whose legal right has been violated. A **judicial remedy** comes from a court. An **extra-judicial remedy** allows a person to take limited lawful steps without first going to court.
@@ -126,6 +130,10 @@ A court can award money, prevent harm or restore property. Self-help is allowed 
 **Ch. 14 · Legal Remedies | Sony Notes p. 76 (related: judicial remedies)**
 
 Summer 2025 CBCS NEP · Q7 · 10 marks
+
+### What does this question mean?
+
+What is the difference between **the harm suffered** and **the money awarded by the court**? Explain the main kinds of damages and the purpose of each award.
 
 ### 1. Meaning
 

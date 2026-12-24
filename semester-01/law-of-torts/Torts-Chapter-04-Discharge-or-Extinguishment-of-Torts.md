@@ -37,6 +37,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 **Winter 2025 CBCS NEP Q7 · 10 marks | Nov 2023, scheme unknown, Q8 · 10 marks | Nov 2022, scheme unknown, Q5 · 10 marks | Summer 2024 CBCS NEP Q4 · 10 marks**
 
+### What does this question mean?
+
+**Discharge** means that liability or the right to pursue a claim comes to an end. Explain the different ways this can happen, especially what happens when either party dies.
+
 ### 1. Meaning
 
 **Discharge of tortious liability** means that a tort claim ends. Sometimes the right itself ends. Sometimes only a fresh suit or the remedy is barred.
@@ -121,6 +125,10 @@ Did the later event end liability, prevent another suit or only block the remedy
 
 **Winter 2025 CBCS NEP Q1(c) · 5 marks inferred | Winter 2024 CBCS NEP Q1(d) · 5 marks inferred | Summer 2024 CBCS NEP Q1(c) · 5 marks inferred**
 
+### What does this question mean?
+
+Does a tort claim always end when the injured person or the wrongdoer dies? Explain the old rule and identify which claims can still continue under Indian law.
+
 ### 1. Meaning
 
 **Actio personalis moritur cum persona** (a personal action dies with the person).
@@ -189,6 +197,10 @@ Death ends some personal claims, not all claims.
 **Chapter 4 · Discharge or Extinguishment of Torts | Sony Notes p. 21 (related heading)**
 
 **Summer 2025 CBCS NEP Q1(c) · 5 marks inferred**
+
+### What does this question mean?
+
+If both sides agree to settle a claim, **is the promise enough, or must it be carried out**? Distinguish the agreement from its performance.
 
 ### 1. Meaning
 

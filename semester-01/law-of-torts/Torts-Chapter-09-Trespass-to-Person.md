@@ -27,6 +27,10 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 36 | Summer 2025 (CBCS NEP) · Q9(a) · 10 marks shared with Q9(b); split unspecified**
 
+### What does this question mean?
+
+Can someone commit assault without touching another person? Explain why the other person must reasonably expect **immediate unlawful force**.
+
 ### 1. Meaning
 
 **Assault** occurs when a person deliberately makes another person reasonably expect immediate unlawful force. There need not be any physical contact.
@@ -87,6 +91,10 @@ Ali can sue for assault without proving injury or loss of money.
 > "Spitting in the face, throwing water over a person, taking a person by the collar are all instances of trespass to a person". Explain. What can be the remedy for such a wrong?
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 36, 37 · remedies: Ch. 14, p. 76 | Nov 2023 (scheme unknown) · Q2 · 10 marks**
+
+### What does this question mean?
+
+Why can spitting, throwing water or grabbing a collar be a tort even if no wound is caused? Identify the wrong in each example and explain the remedies available.
 
 ### 1. Meaning of trespass to the person
 
@@ -168,6 +176,10 @@ Under these conditions, all three acts are batteries. Compensation depends on th
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | No standalone PYQ found | 5 marks suggested for practice**
 
+### What does this question mean?
+
+Can someone be unlawfully detained without being put in jail? Explain when a person is **completely prevented from leaving** and why a safe way out matters.
+
 ### 1. Meaning
 
 **False imprisonment** means completely stopping someone from leaving a place without a lawful reason.
@@ -228,6 +240,10 @@ Neha can sue without risking a jump from the window.
 > What is defamation ? What are the essentials of defamation ?
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | Summer 2025 (CBCS NEP) · Q5 · 10 marks**
+
+### What does this question mean?
+
+When does a statement harm someone’s reputation in the eyes of others? Explain **what the words meant, whom they referred to and who else received them**.
 
 ### 1. Meaning
 
@@ -306,6 +322,10 @@ Mohan can prove the harmful meaning, identification and publication without show
 > How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ?
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41 | Winter 2024 (CBCS NEP) · Q2 · 10 marks**
+
+### What does this question mean?
+
+How can a defamatory statement lead to both a claim for compensation and a criminal case? Explain the forms of defamation and the difference between the two proceedings.
 
 ### 1. Meaning
 
@@ -396,6 +416,10 @@ Both libel and slander may lead to civil or criminal proceedings. Civil liabilit
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 41 | No standalone PYQ found | 5 marks suggested for practice**
 
+### What does this question mean?
+
+When can spoken words damage someone’s reputation? Explain **slander**, what the injured person must prove and when proof of a specific loss may be unnecessary.
+
 ### 1. Meaning
 
 **Slander** means defamation in a temporary form, usually speech. Libel takes a lasting form, like print.
@@ -452,6 +476,10 @@ Leela can show harm to her professional reputation and the loss of lessons.
 ## 9.7 · Privilege and its kinds · absolute and qualified privilege
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 42, 44, 46 | No standalone PYQ found | 5 marks suggested for practice**
+
+### What does this question mean?
+
+When does the law protect someone who makes a statement that harms another person’s reputation? Compare **absolute and qualified privilege**, especially the effect of malice.
 
 ### 1. Meaning
 
@@ -516,6 +544,10 @@ Check the occasion, audience and purpose of each statement separately.
 > Define Libel and Slander. Discuss under what circumstance slander became "actionable per se".
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41, 48 | Summer 2024 (CBCS NEP) · Q7 · 10 marks**
+
+### What does this question mean?
+
+Distinguish **libel** from **slander**. Then explain when a person can sue over spoken words without proving a specific financial or material loss.
 
 ### 1. Definitions
 
@@ -603,6 +635,10 @@ The traditional trade exception covers the jeweller. In India, courts must follo
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 49 | Summer 2025 (CBCS NEP) · Q9(b) · 10 marks shared with Q9(a); split unspecified**
 
+### What does this question mean?
+
+Can words that appear harmless carry a damaging hidden meaning? Explain how **what the reader already knows** can change the meaning of a statement.
+
 ### 1. Meaning
 
 **Innuendo** (an implied meaning) can harm someone’s reputation without making a direct accusation. Words may seem harmless until a reader connects them with other facts.
@@ -669,6 +705,10 @@ What mattered was how readers who knew the wife’s situation could reasonably u
 > The defendant published in a newspaper a photograph of one Mr. AB and Miss X together with the words "Mr. AB the racehorse owner and Miss X whose engagement has been announced". The wife of Mr. AB sued the defendant. Will she succeed? Name the tort committed by the defendant along with its ingredients. Support your answer with relevant case law.
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 49 | Nov 2022 (scheme unknown) · Q9 · 10 marks**
+
+### What does this question mean?
+
+Can Mr AB’s wife sue even though the newspaper did not name her? Explain what readers who knew her might infer from the photograph and caption, then support your decision with a case.
 
 ### 1. Decision and issue
 

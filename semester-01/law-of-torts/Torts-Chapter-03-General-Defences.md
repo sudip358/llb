@@ -171,6 +171,10 @@ The defendant must meet all the conditions of the defence and stay within its li
 
 **November 2022, scheme unconfirmed, Q1(b) · 5 marks inferred**
 
+### What does this question mean?
+
+If someone knows about a risk and agrees to take it, can they later claim compensation? Explain what counts as **free consent to that particular risk**.
+
 ### 1. Meaning
 
 **Volenti non fit injuria** (no legal wrong to one who freely consents).
@@ -236,6 +240,10 @@ Knowing about the danger is not enough. The claimant must freely accept it.
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
 **November 2023, scheme unconfirmed, Q6 · 10 marks**
+
+### What does this question mean?
+
+Explain the meaning of **voluntary acceptance of risk**, the conditions for using it as a defence and the situations where the defence fails.
 
 ### 1. Meaning
 
@@ -320,6 +328,10 @@ The defence covers only the risk the claimant freely accepted. It does not cover
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
 **Summer 2025 CBCS NEP Q4 · 10 marks**
+
+### What does this question mean?
+
+What is the difference between **“I knew about the danger”** and **“I freely agreed to take that risk”**? Use cases to show why the first statement alone is not a defence.
 
 ### 1. Meaning of the statement
 
@@ -410,6 +422,10 @@ The statement is correct. A person must know the risk to accept it, but knowledg
 
 **Summer 2024 CBCS NEP Q3 · 10 marks**
 
+### What does this question mean?
+
+Could reasonable care have prevented the accident? Was it caused entirely by extraordinary natural forces? Use cases to explain why these two questions lead to different defences.
+
 ### 1. Meaning
 
 1. **Act of God:** An extraordinary natural event alone causes the damage. A person using reasonable foresight and care could not prevent it. The Latin term is *vis major* (superior force).
@@ -495,6 +511,10 @@ Neither defence succeeds merely because the harm was unintentional. For an Act o
 **Chapter 3 · General Defences and Justifications | Sony Notes p. 17 (chapter start)**
 
 **Summer 2024 CBCS NEP Q1(f) · 5 marks inferred**
+
+### What does this question mean?
+
+When may someone cause a smaller harm to prevent a greater danger? Explain why the danger must be urgent and the action must be reasonable.
 
 ### 1. Meaning
 

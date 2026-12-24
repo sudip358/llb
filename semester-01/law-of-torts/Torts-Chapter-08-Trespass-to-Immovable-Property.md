@@ -31,6 +31,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 **Winter 2025 CBCS NEP · Q1(f) · 5 marks inferred | Winter 2024 CBCS NEP · Q9(b) · 10 marks shared with the other part; split unspecified | Summer 2024 CBCS NEP · Q1(e) · 5 marks inferred**
 
+### What does this question mean?
+
+Can entering someone’s land without permission be a tort even if nothing is damaged? Explain who can sue and why **possession** matters.
+
 ### 1. Meaning
 
 **Trespass to land** means directly interfering with land in another’s possession without lawful reason. For deliberate, unauthorised entry, the occupier can sue even without damage.
@@ -92,6 +96,10 @@ Rita can sue even though Ajay damaged nothing.
 **Chapter 8 · Trespass to Immovable Property | Sony Notes pp. 30, 32; related Ch. 9 pp. 36, 37, 39**
 
 **Nov 2022, scheme unknown · Q3 · 10 marks**
+
+### What does this question mean?
+
+Explain how trespass can affect **a person, their goods or their land**. Give an example of each and identify the remedy the injured person can seek.
 
 ### 1. Meaning
 
@@ -173,6 +181,10 @@ Leela can ask for damages and her bicycle back. She still has the yard, so she n
 
 **No standalone PYQ found | 5 marks suggested for practice**
 
+### What does this question mean?
+
+When can someone lawfully enter land occupied by another person? Explain what may justify entry and what happens if the person goes beyond that permission or power.
+
 ### 1. Meaning
 
 **Justification** means a lawful reason to enter or stay on land in another’s possession. It must cover the particular act.
@@ -232,6 +244,10 @@ Even a lawful purpose does not excuse going too far.
 **Chapter 8 · Trespass to Immovable Property | Sony Notes p. 34**
 
 **Summer 2024 CBCS NEP · Q9(a) · 10 marks shared with the other part; split unspecified**
+
+### What does this question mean?
+
+Can an entry that began lawfully be treated as wrongful **from the beginning**? Explain what kind of misuse of a legal power can produce that result.
 
 ### 1. Meaning
 

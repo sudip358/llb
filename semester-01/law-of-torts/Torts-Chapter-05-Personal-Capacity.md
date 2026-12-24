@@ -25,6 +25,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 **Winter 2024 CBCS NEP Q5 · 10 marks**
 
+### What does this question mean?
+
+Who can bring a civil claim, who needs someone to represent them, and who has special protection against being sued? Explain the limits of each protection.
+
 ### 1. Meaning
 
 **Capacity** means the legal ability to sue or be sued. Representation tells us who handles the case. Immunity protects someone from certain cases.
@@ -103,6 +107,10 @@ Manu owns the claim but needs someone to represent him. For immunity, check the 
 
 **Nov 2022, scheme unknown, Q1(f) · 5 marks inferred**
 
+### What does this question mean?
+
+Which people or authorities have **legal protection against certain suits**? Explain when that protection applies and when an ordinary claim can still be brought.
+
 ### 1. Meaning
 
 **Immunity** protects certain people or acts. A rule requiring notice or consent may only delay a suit.
@@ -163,6 +171,10 @@ Immunity depends on the act and any exceptions.
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 
 **Nov 2023, scheme unknown, Q4 · 10 marks**
+
+### What does this question mean?
+
+For a convict, a company, a minor and an insolvent person, answer two questions separately: **Can they bring a claim? Can someone bring a claim against them?**
 
 ### 1. Meaning
 
@@ -243,6 +255,10 @@ Ask whose right was violated and who can act for that person. Mira cannot claim 
 
 **Summer 2024 CBCS NEP Q8 · 10 marks**
 
+### What does this question mean?
+
+Did marriage once affect a woman’s separate legal identity? Explain the old rule and whether a married woman today can sue or be sued in her own name.
+
 ### 1. Direct answer
 
 **Yes.** In India, a married woman keeps her own legal identity. She can generally sue in her own name and be sued for her own torts.
@@ -319,6 +335,10 @@ Meera can continue her case. Ravi may be liable if he helped cause the damage, n
 **Chapter 5 · Personal Capacity | Sony Notes p. 23 (related heading)**
 
 **Summer 2025 CBCS NEP Q8 · 10 marks**
+
+### What does this question mean?
+
+Can a child claim compensation or be held responsible for a tort? Explain **who represents the child in court** in each situation and whether the parents are automatically liable.
 
 ### 1. Meaning
 

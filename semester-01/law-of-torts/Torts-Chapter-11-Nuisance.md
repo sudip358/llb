@@ -32,6 +32,10 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 
 Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred; Nov 2022 (scheme unconfirmed) · Q1(d) · 5 marks inferred; Summer 2025 CBCS NEP · Q1(f) · 5 marks inferred
 
+### What does this question mean?
+
+When does ordinary inconvenience become a **legal nuisance**? Use an example to show how the location, seriousness and duration of the disturbance affect the answer.
+
 ### 1. Meaning and kinds
 
 - **Private nuisance:** Someone seriously and unreasonably interferes with another person’s use or enjoyment of land or a right connected with it.
@@ -94,6 +98,10 @@ The law protects normal enjoyment, not total silence.
 **Ch. 11 · Nuisance / Disturbance | Sony Notes p. 63**
 
 Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred
+
+### What does this question mean?
+
+Is the interference with a public right or with someone’s use of their land? Explain **who can sue** and when an individual can bring a claim for public nuisance.
 
 ### 1. Meaning
 
@@ -159,6 +167,10 @@ One act can interfere with both a public right and a private right.
 **Ch. 11 · Nuisance / Disturbance | Sony Notes p. 64**
 
 No standalone PYQ found · 5 marks suggested for revision
+
+### What does this question mean?
+
+What can a person do if a neighbour keeps interfering with the use of their property? Distinguish compensation for past harm, a court order to prevent further harm and lawful self-help.
 
 ### 1. Meaning
 

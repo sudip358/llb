@@ -27,6 +27,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 **Winter 2025 CBCS NEP · Q9 · 10 marks | Summer 2025 CBCS NEP · Q6 · 10 marks**
 
+### What does this question mean?
+
+When must an employer answer for an employee’s wrong? Explain the employment relationship, whether the employee was doing the employer’s work and why the law places responsibility on the employer.
+
 ### 1. Meaning
 
 **Vicarious liability** means that the law holds one person responsible for another’s tort because of their relationship. A master may be liable for a servant’s tort even if the master took care in choosing and supervising the servant.
@@ -111,6 +115,10 @@ Dev is personally liable. The cyclist may also claim compensation from Mira but 
 
 **Nov 2023, scheme unknown · Q1(c) · 5 marks inferred**
 
+### What does this question mean?
+
+If someone acts on your instructions, when can the law treat their act as yours? Explain why **the authority you gave them** matters.
+
 ### 1. Meaning of the maxim
 
 - **Qui:** He who
@@ -181,6 +189,10 @@ Ask what the principal authorised the agent to do.
 **Chapter 7 · Vicarious Liability | Sony Notes p. 28**
 
 **Nov 2022, scheme unknown · Q1(c) · 5 marks inferred**
+
+### What does this question mean?
+
+How can one person be legally responsible for another person’s wrong? Use an employer and employee to explain the two main conditions for **vicarious liability**.
 
 ### 1. Meaning
 
