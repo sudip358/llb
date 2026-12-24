@@ -224,57 +224,213 @@ C’s claim rests on A’s duty of care, not on B’s contract. The court decide
 
 **Sony Notes p. 2 | Summer 2025 CBCS NEP Q1(a) · 5 marks inferred**
 
+**RTMNU (Nagpur University) | LL.B. 3 Years | Semester I**  
+**Subject: Law of Torts | Unit I | 10 Marks**
+
+**Q. Explain the origin and evolution of the Law of Torts in England and India.**
+
+**OR**
+
+**Q. Discuss the historical development of the Law of Torts with special reference to English Common Law and its development in India.**
+
+---
+
 ### 1. Introduction
 
-Tort law developed as courts dealt with new kinds of harm.
+The Law of Torts is an important branch of civil law that deals with civil wrongs and provides remedies to persons whose legal rights have been violated.
 
-### 2. Definition
+The word *Tort* is derived from the Latin word *Tortum*, which means twisted, crooked or wrongful. It entered the English language through the French word *Tort*, meaning a wrong.
 
-Common law develops through court decisions. An earlier decision that guides a later case is called a **precedent**.
+The Law of Torts has developed gradually through customs, judicial decisions and legislation. Its main objective is to protect individual rights, provide compensation to injured persons and prevent wrongful conduct.
 
-### 3. Illustration
+### 2. Definition of Tort
 
-A friend buys B a sealed drink. B falls ill after drinking it. Can the maker owe B a duty even though B did not buy it?
+According to **Salmond**:
 
-```text
-       Manufacturer makes drink
-                  |
-         Friend buys drink
-                  |
-        Consumer suffers harm
-                  |
-       Court examines duty of care
-```
+> “A tort is a civil wrong for which the remedy is a common law action for unliquidated damages, and which is not exclusively the breach of a contract or the breach of a trust or other merely equitable obligation.”
 
-### 4. Stages of development
+In simple words, a tort is a civil wrong for which the injured person can claim compensation, the amount of which is generally determined by the court.
 
-1. **English common law.** Judges decided disputes about injury to people, property and land. Later courts used those decisions as guides, so rules developed case by case.
+### 3. Evolution of the Law of Torts in England
 
-2. **The writ system.** A writ was a formal order used to start a claim in a royal court. If the complaint did not fit an available form of action, getting a remedy was difficult.
+The modern Law of Torts originated in English Common Law. Its historical development can be divided into the following stages:
 
-3. **Trespass.** This action protected against direct interference with a person, goods or land. For example, a person could sue someone who deliberately entered their field without permission or legal authority.
+#### A. Primitive Stage
 
-4. **Action on the case.** Not every injury was direct. If someone left an obstacle on a road and a traveller later tripped over it, the harm came later. This more flexible action allowed courts to examine how the defendant’s conduct caused the injury.
+In ancient times, there was no clear distinction between civil and criminal wrongs. Whenever a person suffered an injury, he or his family was allowed to take revenge against the wrongdoer.
 
-5. **Negligence.** Courts gradually recognised a separate wrong based on failure to take reasonable care. In *Donoghue v Stevenson* (1932), the court accepted that a manufacturer could owe a duty to the final consumer without a contract. This explains why B in the drink example could bring a claim.
+Gradually, the system of personal revenge was replaced by monetary compensation. The wrongdoer was required to compensate the injured person instead of facing personal retaliation.
 
-6. **Development in India.** Where no specific law settled a dispute, courts applied principles of justice, equity and good conscience. They used English rules when those rules suited Indian conditions.
+This marked the beginning of the concept of civil liability.
 
-7. **Modern Indian law.** Industrial accidents raised risks that older rules did not fully address. In *M.C. Mehta*, the Supreme Court developed absolute liability for harm caused by hazardous enterprises. The usual English strict liability exceptions did not apply.
+#### B. Development of the Writ System
 
-### 5. Case law · M.C. Mehta v Union of India (Oleum Gas Leak), (1987) 1 SCC 395
+During the medieval period in England, a person seeking justice from the King's Court had to obtain a writ.
 
-**Facts:** Oleum gas escaped from a factory in Delhi.
+A **writ** was a formal written order issued by royal authority to initiate legal proceedings.
 
-**Held:** The enterprise had an absolute duty to ensure safety. It could not transfer that duty to a contractor. The Court directed compensation claims to the appropriate court.
+Two important forms of action developed during this period:
 
-**Principle:** Indian courts can develop new rules to meet new dangers.
+**i. Writ of Trespass**
+
+It provided a remedy for direct and immediate injuries caused to a person or property.
+
+*Example:* A person directly strikes another person with a stick.
+
+**ii. Writ of Trespass on the Case**
+
+It provided a remedy for indirect or consequential injuries resulting from a wrongful act or omission.
+
+*Example:* A person negligently leaves a wooden log on a public road, causing a pedestrian to fall and suffer injuries.
+
+The development of trespass on the case laid the foundation for modern torts such as negligence, nuisance and defamation.
+
+#### C. Industrial Revolution
+
+During the 18th and 19th centuries, the Industrial Revolution brought significant changes in society. The establishment of factories, railways and industries increased the number of accidents, personal injuries and environmental problems.
+
+Consequently, courts developed new principles of liability to protect individuals from industrial hazards.
+
+**Landmark Case: Rylands v. Fletcher (1868)**
+
+- **Facts:** The defendant constructed a reservoir on his land. Water escaped through old mine shafts and flooded the plaintiff's coal mines.
+- **Judgment:** The House of Lords held the defendant liable for the damage despite the absence of personal negligence.
+- **Principle:** The rule of **Strict Liability** was established. A person who brings and keeps a dangerous thing on his land for a non-natural use may be held liable for damage caused by its escape, subject to certain exceptions.
+
+#### D. Modern Development of Negligence
+
+During the 20th century, the Law of Torts developed considerably through judicial decisions. Courts recognized that individuals owe a duty of care towards others who may reasonably be affected by their actions.
+
+**Landmark Case: Donoghue v. Stevenson (1932)**
+
+- **Facts:** Mrs Donoghue consumed ginger beer purchased by her friend. She alleged that the bottle contained a decomposed snail, which caused her illness.
+- **Judgment:** The House of Lords held that the manufacturer owed a duty of care to the ultimate consumer, even though there was no direct contractual relationship between them.
+- **Principle:** Lord Atkin formulated the **Neighbour Principle**, which became the foundation of the modern law of negligence.
+
+According to this principle, a person must take reasonable care to avoid acts or omissions that may foreseeably cause injury to others closely and directly affected by his conduct.
+
+### 4. Evolution of the Law of Torts in India
+
+The development of the Law of Torts in India can be divided into three stages.
+
+#### A. Ancient Period
+
+In ancient India, the Law of Torts did not exist as a separate branch of law. However, principles relating to civil wrongs and compensation were found in ancient legal texts such as the *Manusmriti* and Kautilya's *Arthashastra*.
+
+These texts contained provisions relating to:
+
+- Personal injuries.
+- Damage to property.
+- Defamation.
+- Compensation for wrongful acts.
+
+However, there was no clear distinction between civil and criminal liability in the modern sense.
+
+#### B. British Period
+
+The modern Law of Torts was introduced in India during British rule.
+
+The establishment of Mayor's Courts in Bombay, Madras and Calcutta under the Charter of 1726 contributed to the introduction of English legal principles in India.
+
+In the absence of specific statutory provisions, Indian courts applied the principles of **Justice, Equity and Good Conscience.**
+
+These principles mean:
+
+1. **Justice:** Providing a fair and lawful remedy to an injured person.
+2. **Equity:** Deciding matters according to fairness and impartiality.
+3. **Good Conscience:** Applying principles of honesty, reasonableness and moral fairness.
+
+English Common Law was applied only to the extent that it was suitable to Indian social, economic and legal conditions.
+
+#### C. Post-Independence Period
+
+After independence in 1947, Indian courts continued to apply the principles of English tort law while developing independent legal principles according to Indian circumstances.
+
+**Article 372 of the Indian Constitution** provided for the continuation of existing laws, subject to the provisions of the Constitution, until amended or repealed by a competent authority.
+
+The Indian judiciary expanded the scope of tortious liability in areas such as environmental protection, medical negligence, consumer protection and violation of fundamental rights.
+
+**Landmark Case: M.C. Mehta v. Union of India (1987)**  
+*Also known as the Oleum Gas Leak Case.*
+
+- **Facts:** Oleum gas leaked from Shriram Foods and Fertiliser Industries in Delhi, resulting in death and injuries.
+- **Judgment:** The Supreme Court of India held that an enterprise engaged in hazardous or inherently dangerous activities owes an absolute and non-delegable duty to the community.
+- **Principle:** The Court established the principle of **Absolute Liability**, under which such enterprises are liable for harm resulting from their hazardous activities without the exceptions available under the rule of strict liability.
+
+This judgment marked an important stage in the independent development of Indian tort law.
+
+### 5. Legislative Development of the Law of Torts in India
+
+Although the general Law of Torts in India remains largely uncodified, several statutes have been enacted to deal with specific civil wrongs.
+
+| Legislation | Purpose |
+|---|---|
+| Fatal Accidents Act, 1855 | Compensation to dependants for wrongful death |
+| Motor Vehicles Act, 1988 | Compensation for motor vehicle accidents |
+| Public Liability Insurance Act, 1991 | Immediate relief to victims of accidents involving hazardous substances |
+| National Green Tribunal Act, 2010 | Environmental protection and compensation |
+| Consumer Protection Act, 2019 | Protection against defective products and deficient services |
 
 ### 6. Conclusion
 
-Tort law grew from fixed forms of action into wider duties that protect people against new risks.
+The Law of Torts has evolved from the primitive system of personal revenge into a modern system of compensation and civil liability. It originated in English Common Law and developed in India through judicial decisions, legislation and the principles of justice, equity and good conscience.
 
-**Quick revision:** Judges → writs → trespass → case → negligence → India → absolute liability.
+The development of the principle of absolute liability demonstrates the independent contribution of the Indian judiciary to tort law. Today, the Law of Torts is a dynamic and developing branch of law that protects individual rights and adapts to changing social needs.
+
+---
+
+### Quick Revision Notes
+
+#### Important Case Laws
+
+| Case | Year | Principle |
+|---|---|---|
+| Rylands v. Fletcher | 1868 | Strict Liability |
+| Donoghue v. Stevenson | 1932 | Neighbour Principle and Duty of Care |
+| M.C. Mehta v. Union of India | 1987 | Absolute Liability |
+
+#### Important Keywords to Underline
+
+- Tortum
+- English Common Law
+- Writ of Trespass and Trespass on the Case
+- Justice, Equity and Good Conscience
+- Article 372 of the Indian Constitution
+
+#### Easy Memory Flowchart
+
+```text
+Personal Revenge
+       ↓
+Monetary Compensation
+       ↓
+Writ System
+       ↓
+Industrial Revolution
+       ↓
+Strict Liability (1868)
+       ↓
+Modern Negligence (1932)
+       ↓
+Absolute Liability in India (1987)
+       ↓
+Modern Tort Law
+```
+
+#### Suggested Answer-Writing Structure
+
+| Particulars | Suggested marks allocation |
+|---|---:|
+| Introduction and definition | 1 |
+| Evolution in England with case laws | 4 |
+| Evolution in India with case law | 3 |
+| Legislative development | 1 |
+| Conclusion | 1 |
+| **Total** | **10** |
+
+*This is a suggested answer-writing strategy, not an official RTMNU marking scheme.*
+
+**Examination tip:** Remember the three landmark cases — **Rylands (1868), Donoghue (1932) and M.C. Mehta (1987)**. Explain each through facts, judgment and principle rather than simply mentioning the case name.
 
 <a id="lesson-1-2a"></a>
 
