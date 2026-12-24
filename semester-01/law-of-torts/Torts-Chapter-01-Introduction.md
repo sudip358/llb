@@ -63,7 +63,7 @@ Under **Section 2(m) of the Limitation Act, 1963**, a tort is a civil wrong whic
 1. **Legal duty:** The law requires a person to respect the rights of others. For example, a motorist owes a duty of reasonable care to other road users.
 2. **Wrongful act or omission:** A person may break this duty by doing something unlawful or by failing to take a precaution required by law.
 3. **Legal injury:** The conduct must infringe a protected interest. A mere financial loss caused by lawful competition is insufficient.
-4. **Right in rem:** Many torts protect a right enforceable against people generally. For instance, everyone must respect another person’s lawful possession of land. A contractual right, by contrast, generally binds a particular person.
+4. **Right in rem:** Many torts protect a right enforceable against people generally. For instance, everyone must respect another person’s lawful possession of land. A contractual right is generally a **right in personam**, enforceable against a specific person.
 5. **Remedy:** A court may award unliquidated damages, meaning compensation assessed by the court, or grant an injunction to prevent a continuing wrong.
 
 ### 3. Distinction between tort, crime and breach of contract
@@ -80,11 +80,32 @@ Under **Section 2(m) of the Limitation Act, 1963**, a tort is a civil wrong whic
 
 A taxi driver accepts a booking but fails to arrive. This may be a breach of contract. If the driver negligently injures a pedestrian, the pedestrian can sue in tort despite having no contract with the driver. The same driving may also constitute an offence if all the criminal requirements are proved.
 
+**Visual illustration**
+
+```text
+Taxi driver: which duty was broken?
+├─ Missed booking → contract claim
+├─ Negligent injury → possible tort
+└─ Offence proved → criminal liability
+```
+
 ### 5. Leading cases
 
-**Donoghue v. Stevenson (1932):** A friend bought a sealed drink for the plaintiff. The House of Lords held that the manufacturer could owe her a duty of care even though she had not purchased it.
+**Donoghue v. Stevenson (1932)**
 
-**Jacob Mathew v. State of Punjab (2005):** In a prosecution arising from a patient’s death, the Supreme Court held that ordinary civil negligence was insufficient to establish criminal negligence. A much higher degree of negligence was necessary.
+**Facts:** A friend bought Mrs Donoghue a sealed drink which she alleged made her ill.
+
+**Judgment:** The House of Lords allowed her negligence claim against the manufacturer to proceed.
+
+**Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
+
+**Jacob Mathew v. State of Punjab (2005)**
+
+**Facts:** A doctor faced prosecution after a patient died during treatment.
+
+**Judgment:** The Supreme Court quashed the prosecution against the doctor.
+
+**Principle:** Criminal negligence requires a much higher degree of negligence than civil liability.
 
 ### 6. Conclusion
 
@@ -112,11 +133,25 @@ The main object of the law of torts is to provide a civil remedy when one person
 3. **Prevention:** An injunction may restrain a factory from continuing a nuisance affecting nearby residents.
 4. **Deterrence:** The prospect of liability encourages individuals and businesses to take reasonable precautions.
 
+**Illustration:** If fumes from a factory damage a neighbour’s crops, damages may compensate for the harvest lost. An injunction may prevent the next crop from being damaged.
+
+**Visual illustration**
+
+```text
+Factory fumes damage crops
+├─ Protect → use of land
+├─ Compensate → past crop loss
+├─ Prevent → restrain further fumes
+└─ Deter → encourage precautions
+```
+
 ### 3. Case law – Donoghue v. Stevenson (1932)
 
-**Facts:** A consumer alleged that she became ill after drinking contaminated ginger beer bought by her friend.
+**Facts:** A friend bought Mrs Donoghue a sealed drink which she alleged made her ill.
 
-**Held:** The House of Lords recognised that the manufacturer could owe a duty of care directly to the consumer without a contract.
+**Judgment:** The House of Lords allowed her negligence claim against the manufacturer to proceed.
+
+**Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
 
 ### 4. Conclusion
 
@@ -147,7 +182,13 @@ For example, a person who is assaulted may sue for compensation. The State may a
 
 A contractual duty arises from an agreement. A duty in tort arises by operation of law. The question is whether the defendant would owe the duty even without the promise.
 
-**Donoghue v. Stevenson (1932):** A friend purchased a bottle of ginger beer for Mrs Donoghue. She alleged that a decomposed snail in the bottle caused her illness. The House of Lords held that her lack of a contract with the manufacturer did not prevent a negligence claim.
+**Donoghue v. Stevenson (1932)**
+
+**Facts:** A friend bought Mrs Donoghue a sealed drink which she alleged made her ill.
+
+**Judgment:** The House of Lords allowed her negligence claim against the manufacturer to proceed.
+
+**Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
 
 The distinction does not mean that a contract excludes liability in tort. A surgeon who agrees to treat a patient may also owe an independent duty to exercise reasonable professional care.
 
@@ -157,13 +198,31 @@ Unliquidated damages are compensation whose amount has not been fixed in advance
 
 **Illustration:** A cyclist injured by a negligent driver may prove medical expenses and lost earnings. The court must also assess reasonable compensation for pain and suffering. No prior agreement between them fixes the amount.
 
+**Visual illustration**
+
+```text
+Motorist owes cyclist a duty
+              ↓
+Careless turn causes injury
+              ↓
+     No contract needed
+              ↓
+   Court assesses damages
+```
+
 Contract damages may also be unliquidated. The source of the duty therefore remains important when distinguishing the two actions.
 
 ### 5. Scope of the definition
 
 Damages are not the only remedy. An injunction may be more useful against a continuing nuisance. Nor must the claimant always prove financial loss.
 
-In **Ashby v. White (1703)**, a qualified voter was wrongfully prevented from voting. His chosen candidate won, but the House of Lords upheld his right to sue because the denial of his vote was itself actionable.
+**Ashby v. White (1703)**
+
+**Facts:** An officer wrongfully prevented a qualified voter from voting. His chosen candidate won.
+
+**Judgment:** The House of Lords upheld his right to sue.
+
+**Principle:** Denial of the vote itself infringed a legal right.
 
 ### 6. Conclusion
 
@@ -186,15 +245,33 @@ The modern law of torts developed in England through decisions of the common law
 
 ### 2. Development in England
 
-Under the medieval writ system, a claimant had to select a recognised form of action. **Trespass** generally covered direct injury, such as striking another person. **Trespass on the case** could cover consequential injury, such as a traveller later tripping over an obstruction left on a road.
+Medieval courts used **writs** to begin proceedings. Trespass generally covered direct injury, such as striking someone. An action on the case covered indirect harm, such as a traveller later tripping over an obstruction left on a road.
 
-Industrialisation brought new risks. In **Rylands v. Fletcher (1868)**, water escaped from a reservoir and flooded a mine. The decision established strict liability for certain escapes arising from a non-natural use of land, subject to exceptions.
+**Rylands v. Fletcher (1868)**
 
-In **Donoghue v. Stevenson (1932)**, the House of Lords recognised a manufacturer’s duty of care towards the ultimate consumer, helping shape modern negligence law.
+**Facts:** Water escaped from a reservoir and flooded a neighbouring mine.
+
+**Judgment:** The House of Lords held the defendants liable despite the absence of personal negligence.
+
+**Principle:** Certain escapes arising from a non-natural use of land attract strict liability, subject to exceptions.
+
+In **Donoghue v. Stevenson (1932)**, the House of Lords recognised that manufacturers could owe consumers a duty of care without a contract.
 
 ### 3. Development in India
 
 Indian courts applied suitable English principles through **justice, equity and good conscience**. After the Delhi oleum gas leak, the Supreme Court developed **absolute liability** for hazardous enterprises in **M.C. Mehta v. Union of India (1987)**.
+
+**Timeline**
+
+```text
+         Medieval writs: trespass and case
+                          ↓
+          1868 · Rylands: strict liability
+                          ↓
+           1932 · Donoghue: duty of care
+                          ↓
+India · M.C. Mehta: absolute liability (1987 report)
+```
 
 ### 4. Conclusion
 
@@ -217,15 +294,29 @@ Common law consists of legal rules developed by courts while deciding cases. Tor
 
 ### 2. Role of judicial precedent
 
-Under **stare decisis**, courts follow the binding legal principles laid down in earlier decisions. A rule developed in one dispute can therefore govern later disputes involving similar facts.
+Under **stare decisis**, courts follow the binding legal principles laid down in earlier decisions. This makes tort law flexible: judges can apply an established principle to a new risk. In India, tort law remains largely uncodified.
 
-**Illustration:** A consumer injured by a defective sealed product may sue its manufacturer for negligence even if someone else bought it.
+**Illustration:** A court deciding whether a careless drone operator owed pedestrians a duty may draw on earlier cases involving foreseeable injury to bystanders.
+
+**Visual illustration**
+
+```text
+    Earlier case: risk to bystanders
+                   ↓
+       Identify the binding rule
+                   ↓
+  Compare the drone operator’s conduct
+                   ↓
+Apply the rule or distinguish the facts
+```
 
 ### 3. Case law – Donoghue v. Stevenson (1932)
 
-**Facts:** Mrs Donoghue alleged that contaminated ginger beer bought by a friend caused her illness.
+**Facts:** A friend bought Mrs Donoghue a sealed drink which she alleged made her ill.
 
-**Held:** The House of Lords recognised a duty of care towards the ultimate consumer. This decision helped establish the modern law of negligence.
+**Judgment:** The House of Lords allowed her negligence claim against the manufacturer to proceed.
+
+**Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
 
 ### 4. Position in India and conclusion
 
@@ -256,13 +347,26 @@ Under Article 141, the law declared by the Supreme Court binds all courts in Ind
 
 Suppose a new industrial process damages neighbouring property. If no specific statute settles liability, a court may consider similar decisions and adopt a rule suited to Indian conditions.
 
+**Visual illustration**
+
+```text
+New industrial harm: a gap in the law
+├─ Justice → whose rights are affected?
+├─ Equity → what relief is fair?
+└─ Good conscience → why is it justified?
+```
+
 ### 4. Case law – Air Carrying Corporation v. Shibendra Nath Bhattacharya (1964)
 
-A dispute arose over tea lost during carriage by air. The Calcutta High Court explained that English common law principles could guide Indian courts where appropriate to local conditions.
+**Facts:** A consignment of tea was lost during a domestic flight. The carrier relied on a contractual exemption.
+
+**Judgment:** The Calcutta High Court allowed the carrier’s appeal and dismissed the claim under the law then applicable.
+
+**Principle:** Courts may adopt English rules only where they suit Indian conditions.
 
 ### 5. Conclusion
 
-The principle fills gaps in the law. It does not authorise judges to disregard a statute or binding precedent.
+The principle fills gaps in the law. A court must still follow an applicable statute or binding precedent, even if another outcome seems fairer.
 
 **Quick revision:** Fill a gap; do not override a rule.
 
@@ -293,11 +397,35 @@ An English rule did not become binding in India merely because an English court 
 
 **Illustration:** Suppose fumes from a new manufacturing process interfere with the ordinary use of nearby houses. If no enactment directly settles the dispute, the court may apply established principles of nuisance. It can consider the locality, duration and seriousness of the interference before deciding whether relief is justified.
 
+**Visual illustration**
+
+```text
+Does a binding rule settle the dispute?
+├─ Yes → Apply it
+└─ No  → Consider analogous cases
+         ↓
+         Does the rule fit local conditions?
+         ├─ Yes → Adopt it with reasons
+         └─ No  → Develop a suitable rule
+```
+
 ### 4. Leading decisions
 
-**Air Carrying Corporation v. Shibendra Nath Bhattacharya (1964):** A consignment of tea was lost during a domestic flight. In considering the carrier’s liability, the Calcutta High Court explained the importance of examining whether English legal principles were suitable for Indian conditions.
+**Air Carrying Corporation v. Shibendra Nath Bhattacharya (1964)**
 
-**M.C. Mehta v. Union of India (1987):** After oleum gas escaped from a factory in Delhi, the Supreme Court considered the responsibility of hazardous enterprises. It developed the rule of absolute liability without the exceptions to English strict liability. The decision illustrates how Indian courts can develop an independent rule when existing principles are inadequate.
+**Facts:** A consignment of tea was lost during a domestic flight.
+
+**Judgment:** The Calcutta High Court allowed the carrier’s appeal and dismissed the claim under the law then applicable.
+
+**Principle:** Courts may adopt English rules only where they suit Indian conditions.
+
+**M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+
+**Facts:** Oleum gas escaped from a factory in Delhi, endangering workers and nearby residents.
+
+**Judgment:** The Supreme Court recognised an absolute and non-delegable duty of safety. It directed that compensation claims be brought before the appropriate court.
+
+**Principle:** An enterprise is absolutely liable for harm resulting from its hazardous activity. The exceptions to English strict liability do not apply. Indian courts can develop an independent rule where an older one is inadequate.
 
 ### 5. Limitations and conclusion
 
@@ -316,21 +444,43 @@ Courts must follow applicable legislation and binding precedents. A judge cannot
 
 ### 1. Meaning
 
-A tort is a civil wrong arising from the breach of a duty imposed by law. The three essential elements are a wrongful act or omission, legal injury and a legal remedy.
+A tort is a civil wrong arising from the breach of a duty imposed by law.
 
 ### 2. Essential elements
 
 1. **Wrongful act or omission:** The defendant must do something prohibited by law or fail to perform a legal duty. A mere breach of a social obligation is insufficient.
-2. **Legal injury:** The conduct must violate a legally protected interest. Some torts, such as negligence, also require proof of actual damage caused by the breach.
+2. **Legal injury:** The conduct must infringe a legal right. *Damnum sine injuria* (loss without legal injury) is insufficient. Negligence also requires actual damage caused by the breach.
 3. **Legal remedy:** Under *ubi jus ibi remedium* (where there is a right, there is a remedy), a court may award damages or grant an injunction.
 
 ### 3. Illustration
 
 A shopkeeper knows that oil has spilled on the floor but neither cleans it nor warns customers. A customer slips and fractures her wrist. She may claim compensation for the injury caused by the shopkeeper’s negligence.
 
-### 4. Case law and conclusion
+**Visual illustration**
 
-In **Ashby v. White (1703)**, a qualified voter was wrongfully denied his vote. He could sue even though his candidate won. Thus, legal injury need not always involve financial loss.
+```text
+Duty to keep customers reasonably safe
+                   ↓
+   Known spill left without warning
+                   ↓
+  Customer slips and fractures wrist
+                   ↓
+         Breach caused injury
+                   ↓
+   Claim for damages in negligence
+```
+
+### 4. Case law – Ashby v. White (1703)
+
+**Facts:** An officer wrongfully prevented a qualified voter from voting. His chosen candidate won.
+
+**Judgment:** The House of Lords upheld his right to sue.
+
+**Principle:** Denial of the vote itself infringed a legal right.
+
+### 5. Conclusion
+
+This illustrates *injuria sine damno*: a right actionable by itself can be enforced without proof of financial loss.
 
 **Quick revision:** Wrongful conduct + legal injury + available remedy.
 
@@ -351,15 +501,29 @@ According to this maxim, whenever a legal right is violated, the law generally p
 
 ### 2. Illustration
 
-A enters B's land without permission but causes no damage. B can still sue A for trespass because his legal right has been violated.
+B is in lawful possession of a field. A enters without permission or lawful authority. B can sue for trespass even though A damages nothing.
 
 This illustrates **Injuria Sine Damno**, meaning legal injury without actual damage.
+
+**Visual illustration**
+
+```text
+      B has lawful possession
+                 ↓
+ A enters without consent or authority
+                 ↓
+Trespass even if nothing is damaged
+                 ↓
+    B may claim nominal damages
+```
 
 ### 3. Case Law – Ashby v. White (1703)
 
 **Facts:** The plaintiff was wrongfully prevented from voting, although his preferred candidate won the election.
 
 **Judgment:** The House of Lords held that the plaintiff was entitled to damages because his legal right to vote had been violated.
+
+**Principle:** Where a right is actionable *per se*, the infringement itself is sufficient.
 
 ### 4. Remedies and Limitations
 
@@ -369,7 +533,7 @@ However, mere financial loss without violation of a legal right does not ordinar
 
 ### 5. Conclusion
 
-Thus, the maxim ensures the protection and enforcement of legal rights and forms an important foundation of the Law of Torts.
+The maxim protects existing rights; it neither creates a right nor guarantees a particular remedy.
 
 **Quick revision:** First establish the right, then ask for the remedy.
 
@@ -390,15 +554,31 @@ Thus, the maxim ensures the protection and enforcement of legal rights and forms
 
 A opens a grocery shop near B’s shop and sells goods at lower prices. Some of B’s regular customers start buying from A. Although B loses income, B has no legal right to prevent honest competition.
 
-### 3. Case law – Mogul Steamship Co. v. McGregor, Gow & Co. (1892)
+**Visual illustration**
 
-**Facts:** A group of shipping companies offered favourable freight terms to attract customers, causing a rival company to lose business.
+```text
+   Rival offers lower prices
+               ↓
+     Customers change shops
+               ↓
+         B loses income
+               ↓
+  No right to retain customers
+               ↓
+No claim for lawful competition
+```
 
-**Held:** The House of Lords rejected the rival’s claim. The defendants had pursued their commercial interests by lawful means.
+### 3. Case law – Gloucester Grammar School Case (1410)
+
+**Facts:** A rival school attracted pupils, forcing the existing schoolmasters to reduce their fees.
+
+**Judgment:** The court rejected the claim for lost income.
+
+**Principle:** The schoolmasters had no exclusive right to retain pupils. Loss through lawful competition alone is not actionable.
 
 ### 4. Conclusion
 
-The decisive question is whether the defendant infringed a legal right. Loss caused by lawful competition is not actionable merely because it is substantial. The position may differ if the competitor uses unlawful means, such as defamation.
+The decisive question is whether the defendant infringed a legal right. Loss caused by lawful competition is not actionable merely because it is substantial. The position may differ if the competitor uses unlawful means, such as defamation. A false allegation about the safety of B’s goods raises a different issue from a fair price cut.
 
 **Quick revision:** Money lost, no right infringed.
 
@@ -422,17 +602,31 @@ Certain wrongs are **actionable per se**, meaning that infringement of the right
 
 ### 2. Illustration
 
-A walks across B’s private garden without permission or lawful authority. No plants are damaged. B may nevertheless sue for trespass because the unauthorised entry interferes with B’s possession of the land.
+A walks across B’s private garden without permission or lawful authority. B loses no income, no plants are damaged, and the garden needs no repairs. B may nevertheless sue for trespass because the unauthorised entry interferes with B’s possession of the land.
+
+**Visual illustration**
+
+```text
+ B has possession of the garden
+               ↓
+  A crosses without consent or authority
+               ↓
+Right infringed, no loss proved
+               ↓
+ Trespass is actionable per se
+```
 
 ### 3. Case law – Ashby v. White (1703)
 
-**Facts:** A returning officer wrongfully refused to allow a qualified voter to vote. The candidate whom the voter supported won the election.
+**Facts:** An officer wrongfully prevented a qualified voter from voting. His chosen candidate won.
 
-**Held:** The House of Lords upheld the voter’s claim. The wrong consisted in denying him the exercise of his right, irrespective of the election result.
+**Judgment:** The House of Lords upheld his right to sue.
+
+**Principle:** Denial of the vote itself infringed a legal right.
 
 ### 4. Conclusion
 
-A court may award nominal damages to recognise a right even when no financial loss is proved. This principle does not dispense with proof of actual damage in negligence.
+A court may award nominal damages to recognise a right even when no financial loss is proved. Nominal damages acknowledge the violation of a right rather than compensate for measurable loss. In negligence, however, the claimant must still prove that the breach actually caused damage.
 
 **Quick revision:** Right infringed, no measurable loss.
 
@@ -458,11 +652,36 @@ The two maxims distinguish the violation of a legal right from the actual loss s
 | Remedy | Loss alone gives no claim | A claim lies if the wrong is actionable per se |
 | Illustration | A trader loses customers through lawful competition | A stranger enters private land without authority but causes no damage |
 
+**Illustration: two legal outcomes**
+
+```text
+              What happened?
+             /              \
+    Lawful rivalry       Trespass
+     Loss alone        Injury alone
+          ↓                  ↓
+ Damnum sine injuria  Injuria sine damno
+          ↓                  ↓
+       No claim         Claim lies
+```
+
 ### 3. Leading cases
 
-**Mogul Steamship Co. v. McGregor (1892):** A shipping company lost business because competitors offered attractive freight terms. The House of Lords held that lawful competition gave no right to damages.
+**Gloucester Grammar School Case (1410)**
 
-**Ashby v. White (1703):** A qualified voter was wrongly prevented from voting. Although his chosen candidate won, he could sue for denial of his right to vote.
+**Facts:** A rival school attracted pupils, forcing the existing schoolmasters to reduce their fees.
+
+**Judgment:** The court rejected the claim for lost income.
+
+**Principle:** The law protects no monopoly over pupils. Loss through lawful competition alone is not actionable.
+
+**Ashby v. White (1703)**
+
+**Facts:** An officer wrongfully prevented a qualified voter from voting. His chosen candidate won.
+
+**Judgment:** The House of Lords upheld his right to sue.
+
+**Principle:** Denial of the vote itself infringed a legal right.
 
 ### 4. Conclusion
 
@@ -491,6 +710,16 @@ Where a person breaches a legal duty and causes the kind of harm the law protect
 
 **Illustration:** A driver negligently ignores a red light and strikes a pedestrian. The pedestrian fractures a leg, incurs medical expenses and loses wages. Here, the breach of duty caused both physical injury and financial loss. The pedestrian may claim damages by proving negligence, causation and loss.
 
+**Decision tree**
+
+```text
+Was a legal right infringed?
+├─ No  → Loss alone is insufficient
+└─ Yes → Is actual damage required?
+         ├─ No  → Infringement may suffice
+         └─ Yes → Prove damage and causation
+```
+
 ### 3. Injuria sine damno – legal injury without actual loss
 
 Some rights are protected against interference even when the claimant cannot prove measurable loss. These wrongs are called **actionable per se**. For example, an unauthorised entry upon another person’s land may constitute trespass even if nothing is damaged.
@@ -499,7 +728,9 @@ Some rights are protected against interference even when the claimant cannot pro
 
 **Facts:** A returning officer wrongfully prevented a qualified voter from voting. The candidate whom the voter wished to support won the election.
 
-**Held:** The House of Lords upheld the voter’s claim. The denial of his right to vote was itself a legal injury. He did not have to prove that his vote would have altered the result.
+**Judgment:** The House of Lords upheld the voter’s claim.
+
+**Principle:** The denial of his right to vote was itself a legal injury. He did not have to prove that his vote would have altered the result.
 
 ### 4. Damnum sine injuria – actual loss without legal injury
 
@@ -509,7 +740,15 @@ A person who suffers loss through another’s lawful conduct cannot recover dama
 
 **Facts:** Shipping companies offered reduced freight rates and rebates to attract business. A rival company lost trade as a result.
 
-**Held:** The House of Lords rejected the claim because the defendants had competed by lawful means. The rival’s commercial loss did not establish a legal wrong.
+**Judgment:** The House of Lords rejected the claim because the defendants had competed by lawful means.
+
+**Principle:** The rival’s commercial loss did not establish a legal wrong.
+
+| Situation | Example | Result |
+|---|---|---|
+| Injury and loss | Pedestrian injured | Damages if negligence proved |
+| Injury alone | Wrongful refusal of vote | Action lies |
+| Loss alone | Lawful price competition | No claim on loss alone |
 
 ### 5. Qualification and conclusion
 
@@ -544,14 +783,30 @@ A **tort** is a civil wrong for which the injured person may seek relief. A **cr
 | Proceedings | Injured person brings a civil claim | State generally prosecutes the accused |
 | Proof | Balance of probabilities | Beyond reasonable doubt |
 | Result | Damages or injunction | On conviction, a fine, imprisonment or other lawful punishment |
+| Decision | Civil liability or dismissal of the claim | Conviction or acquittal |
+| Parties | Claimant and defendant | Prosecution and accused |
 
 ### 3. Illustration
 
 A deliberately strikes B without justification. B may sue for compensation for the injury. A may also face prosecution under criminal law.
 
+**Visual illustration**
+
+```text
+A strikes B without justification
+├─ Civil claim → balance of probabilities
+│  └─ Damages if proved
+└─ Prosecution → beyond reasonable doubt
+   └─ Punishment on conviction
+```
+
 ### 4. Case law – Jacob Mathew v. State of Punjab (2005)
 
-In a prosecution following a patient’s death, the Supreme Court held that negligence sufficient for civil liability need not amount to criminal negligence. Criminal liability required a much higher degree of negligence.
+**Facts:** A doctor faced prosecution after a patient died during treatment.
+
+**Judgment:** The Supreme Court quashed the prosecution against the doctor.
+
+**Principle:** Criminal negligence requires a much higher degree of negligence than civil liability.
 
 ### 5. Conclusion
 
@@ -586,7 +841,7 @@ A tort arises from the breach of a duty imposed by law. A breach of contract occ
 | Basis | Tort | Breach of contract |
 |---|---|---|
 | Source of duty | Imposed by law | Undertaken by agreement |
-| Persons protected | Those to whom the legal duty is owed | Generally the parties to the contract |
+| Persons protected | Often people generally (*in rem*) | Usually specific parties (*in personam*) |
 | Aim of damages | Restore the position the claimant would have occupied without the wrong | Give the benefit of promised performance |
 | Other remedies | Injunction against a nuisance | Specific performance in appropriate cases |
 
@@ -594,13 +849,27 @@ A tort arises from the breach of a duty imposed by law. A breach of contract occ
 
 A courier who fails to deliver a parcel as promised may break a contract. If the courier negligently injures a pedestrian, the pedestrian may sue in tort without any agreement.
 
+**Visual illustration**
+
+```text
+Courier: where does the duty come from?
+├─ Delivery promise → contract
+│  └─ Customer claims for non-delivery
+└─ Duty of care → tort
+   └─ Injured pedestrian claims damages
+```
+
 ### 4. Case law – Donoghue v. Stevenson (1932)
 
-A consumer alleged illness from a drink bought by her friend. The House of Lords recognised that the manufacturer could owe her a duty of care despite the absence of a contract.
+**Facts:** A friend bought Mrs Donoghue a sealed drink which she alleged made her ill.
+
+**Judgment:** The House of Lords allowed her negligence claim against the manufacturer to proceed.
+
+**Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
 
 ### 5. Conclusion
 
-The key question is whether the duty would exist without the promise. Both liabilities can sometimes arise together.
+Both claims can involve **unliquidated damages** (compensation assessed by the court). The source of the duty distinguishes them.
 
 **Quick revision:** Would the duty still exist without the promise?
 
@@ -612,23 +881,45 @@ The key question is whether the duty would exist without the promise. Both liabi
 
 ### 1. Meaning
 
-A **tort** is a civil wrong arising from breach of a legal duty. A **quasi-contract** is an obligation imposed by law without an agreement, generally to prevent one person from retaining an unjust benefit at another’s expense.
+A tort is a civil wrong arising from a breach of a legal duty. A quasi-contract is a legal obligation imposed without agreement to prevent **unjust enrichment**, or unfair retention of another’s benefit.
 
 ### 2. Section 70 of the Indian Contract Act, 1872
 
-A person must compensate another or restore the thing received when three conditions are satisfied:
+Three conditions must be satisfied:
 
-1. The other person lawfully does something for them or delivers something to them.
-2. The act is not intended to be free of charge.
-3. The recipient enjoys the benefit.
+1. A lawfully does something for B or delivers something to B.
+2. A does not intend to act free of charge.
+3. B enjoys the benefit.
+
+B must then compensate A or restore the thing received.
 
 ### 3. Illustration and distinction
 
-If A carelessly damages B’s wall, B’s tort claim concerns the harm suffered. If A mistakenly delivers goods to B and B knowingly uses them as his own, B may have to pay for the benefit received.
+A carelessly damages B’s wall. Compare this with B knowingly using goods that A delivered by mistake.
 
-### 4. Case law – State of West Bengal v. B.K. Mondal & Sons (1962)
+| Basis | Tort | Quasi-contract under Section 70 |
+|---|---|---|
+| Basis of claim | Breach of duty | Non-gratuitous benefit enjoyed |
+| Measure | Harm suffered | Value of benefit enjoyed |
+| Example | Repair cost of wall | Value of goods used |
 
-The government used structures built by a contractor despite the absence of an enforceable contract. The Supreme Court upheld compensation under Section 70.
+**Visual illustration**
+
+```text
+What is the claim about?
+├─ Wall damaged → harm caused by A
+│  └─ Tort → compensation for damage
+└─ Goods used → B accepts goods not given as a gift
+   └─ If s. 70 applies → pay or restore
+```
+
+### 4. Case law – State of West Bengal v. B.K. Mondal & Sons, AIR 1962 SC 779
+
+**Facts:** The government used buildings erected by a contractor without an enforceable contract.
+
+**Judgment:** The Supreme Court upheld compensation under Section 70.
+
+**Principle:** An accepted, non-gratuitous benefit can create liability without a valid agreement.
 
 ### 5. Conclusion
 
