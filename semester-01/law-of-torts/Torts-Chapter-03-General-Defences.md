@@ -627,7 +627,15 @@ Although A has damaged B's property, he can take the defence of necessity becaus
 
 **Principle:** A person may be justified in interfering with another person's property to prevent a greater and immediate danger.
 
-### 6. Conclusion
+### 6. Limitations of Necessity
+
+1. **Duration of Emergency:** The defence is available only as long as the emergency continues.
+
+2. **Reasonable Action:** The defendant must not cause more harm than is reasonably necessary.
+
+3. **Compensation:** In certain circumstances, the defendant may still be required to compensate for the damage caused, even if the act was justified.
+
+### 7. Conclusion
 
 The defence of necessity protects a person who reasonably causes smaller harm to prevent greater harm. However, the act must be necessary, reasonable and proportionate to the danger involved.
 
