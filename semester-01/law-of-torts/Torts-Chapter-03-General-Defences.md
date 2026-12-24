@@ -542,53 +542,125 @@ Neither defence succeeds merely because the harm was unintentional. For an Act o
 
 ### What does this question mean?
 
-When may someone cause a smaller harm to prevent a greater danger? Explain why the danger must be urgent and the action must be reasonable.
+The examiner wants to know **whether a person can escape legal liability when he intentionally causes a smaller harm to prevent a greater harm.**
 
-### 1. Meaning
+For example, if a person breaks the window of someone's house to save a child trapped inside during a fire, will he be liable for the damage caused?
 
-**Necessity** may excuse an act that normally violates another’s rights if it prevents greater harm that is about to happen.
+---
 
-### 2. Conditions and limits
+### 1. Introduction
 
-1. **Real danger:** The danger to life, safety or property must be immediate. A distant possibility or personal convenience is not enough.
-2. **Practical need:** The defendant must explain why a less harmful method would not work in the time available.
-3. **Proportion:** Compare the harm likely to happen with the harm caused. Saving a life may justify some damage to property.
-4. **Duration:** Once the emergency ends, further action needs a separate legal reason.
-5. **Compensation:** Even if the law allows entry, the person may still have to pay for some damage.
+Necessity is one of the general defences available to a defendant under the Law of Torts. It is based on the principle that sometimes it becomes necessary to cause a smaller harm to prevent a greater harm.
 
-### 3. Illustration
+### 2. Meaning
 
-A toddler suddenly runs into the road. A cyclist turns onto a private lawn to avoid hitting the child and leaves as soon as it is safe.
+Necessity means doing an act which would ordinarily be considered unlawful but becomes justified because it is reasonably necessary to prevent a greater and immediate danger.
+
+It is based on the Latin maxim **“Necessitas Non Habet Legem.”**
+
+- **Necessitas:** Necessity.
+- **Non:** Not.
+- **Habet:** Has.
+- **Legem:** Law.
+
+It means **“Necessity knows no law.”**
+
+However, this does not mean that every unlawful act committed during an emergency is justified.
+
+### 3. Essential Elements of Necessity
+
+#### 1. Existence of Immediate Danger
+
+There must be a real and immediate danger to life or property.
+
+#### 2. Prevention of Greater Harm
+
+The act must be performed to prevent a greater injury or damage.
+
+#### 3. No Reasonable Alternative
+
+There must be no other reasonable and less harmful way of preventing the danger.
+
+#### 4. Proportionate Action
+
+The harm caused must be reasonable and proportionate to the danger being prevented.
+
+### 4. Illustration
+
+A notices a child trapped inside B's burning house. The door is locked, and there is no other safe way to enter.
+
+A breaks the window and rescues the child.
+
+Although A has damaged B's property, he can take the defence of necessity because he acted to save the child's life.
 
 #### Visual Explanation
 
 ```text
-Toddler runs into the cyclist’s path
-                ↓
-Can the cyclist stop safely?
-├─ Yes → Avoid entering the lawn
-└─ No  → Is a brief detour proportionate?
-         ├─ Yes → Necessity may justify it
-         └─ No  → Defence may fail
+        Child trapped in a burning house
+                       │
+              Immediate danger
+                       │
+             No safer alternative
+                       │
+               A breaks window
+                       │
+           ┌───────────┴───────────┐
+           │                       │
+      Smaller Harm            Greater Harm
+           │                       │
+      Broken window          Death of child
+           │                       │
+       Harm caused           Harm prevented
+           │                       │
+           └───────────┬───────────┘
+                       │
+             Defence of Necessity
 ```
 
-#### Memory Trick
+### 5. Landmark Case Law
 
-- **Bada khatra, chhota nuksan, aur koi raasta nahin?** (Urgent danger, proportionate harm, no reasonable alternative.)
+#### Cope v. Sharpe (No. 2) (1912)
 
-### 4. Leading case
+**Facts:** The defendant entered the plaintiff's land without permission to prevent the spread of a fire and protect the interests entrusted to him.
 
-**Cope v Sharpe (No. 2) (1912)**
+**Judgment:** The court held that the defendant's entry was justified under the defence of necessity.
 
-**Facts:** A gamekeeper entered another person’s land to prevent a fire from spreading and threatening interests he was protecting.
+**Principle:** A person may be justified in interfering with another person's property to prevent a greater and immediate danger.
 
-**Judgment:** The entry was justified by the danger and the reasonable steps taken to deal with it.
+### 6. Conclusion
 
-**Principle:** An immediate danger can justify limited interference with another person’s property.
+The defence of necessity protects a person who reasonably causes smaller harm to prevent greater harm. However, the act must be necessary, reasonable and proportionate to the danger involved.
 
-### 5. Conclusion
+---
 
-Necessity may excuse reasonable action in an emergency, not damage that could have been avoided.
+### Memory Trick
+
+**Necessity = Majboori mein kiya gaya zaroori kaam.**
+
+*Bade nuksan ko rokne ke liye chhota nuksan karna, jab koi doosra uchit raasta na ho.*
+
+#### Remember — **D G A P**
+
+| Letter | Essential element | Hindi memory trick |
+|---|---|---|
+| **D** | Danger | Khatra turant tha. |
+| **G** | Greater harm | Bada nuksan rokna tha. |
+| **A** | Alternative | Koi doosra uchit raasta nahi tha. |
+| **P** | Proportionate action | Zaroorat se zyada nuksan nahi kiya. |
+
+#### Important Difference: Necessity vs. Private Defence
+
+| Basis | Necessity | Private Defence |
+|---|---|---|
+| Purpose | Prevent greater harm | Prevent an unlawful attack |
+| Source of danger | Emergency or dangerous circumstances | Unlawful attack |
+| Harm caused to | May affect an innocent person's property | Generally directed against the attacker |
+| Example | Breaking a window to save a child | Pushing an attacker away |
+| Hindi | Bada nuksan rokna | Hamle se bachna |
+
+**Golden line for examination:**
+
+> The law may justify a lesser harm when it is reasonably necessary to prevent a greater harm.
 
 **Quick revision:** Immediate danger + no safer choice + reasonable action.
 
