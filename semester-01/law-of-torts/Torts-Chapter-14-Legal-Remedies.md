@@ -77,6 +77,10 @@ Otherwise seek a court order
 | Example | Injunction against noise | Limited trimming on one’s own land |
 | Risk | Must prove entitlement | Excess may itself be a tort |
 
+**How the remedies work together:** Suppose a neighbour builds a wall across a lawful right of way. Damages may cover loss already caused by the blockage. A prohibitory injunction can stop further construction. A mandatory injunction can require removal of the wall. The court chooses relief that addresses the actual interference.
+
+**Why not remove the wall personally?** A dispute over the route or width of the path may need evidence. Knocking the wall down could damage property beyond the disputed area. A right of way is not unlimited permission to destroy another person’s property.
+
 ### 5. Case law
 
 **Lemmon v Webb (1895) · UK**
@@ -151,6 +155,10 @@ Illustrative total ₹25,000
 | Who experiences or decides it? | Claimant suffers it | Court assesses it |
 | Example | Broken wrist and missed work | Compensation for pain and lost wages |
 | Relationship | Loss alone may be lawful | Nominal relief may exist without actual loss |
+
+**How a court avoids double counting:** The ₹12,000 hospital bill and ₹8,000 lost wages are examples of special damages. The ₹5,000 for pain is general damages. Together they make up the compensatory award. The court does not add another amount simply because the heading “compensatory damages” appears separately.
+
+**Why the defendant’s conduct matters:** Public humiliation may increase the injury and justify aggravated damages. Exemplary damages serve a different purpose: punishing exceptional misconduct where the law permits it. A larger injury and a need to punish are different questions.
 
 ### 5. Case law
 

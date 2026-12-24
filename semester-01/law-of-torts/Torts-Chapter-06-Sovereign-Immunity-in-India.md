@@ -53,6 +53,12 @@ A government driver returning a jeep from repairs carelessly hits Ravi. An ordin
 | Wrong | Proved tort connected with employment | Established fundamental-rights violation by the State |
 | Remedy | Damages; narrow immunity may arise | Appropriate compensation under Article 32 or 226; no sovereign immunity |
 
+**How the courts changed the rule:** In *P. & O.*, the court asked whether a private person could do the same work. In *Vidhyawati*, maintaining and driving a government jeep was ordinary work. In *Kasturi Lal*, the Court treated police seizure and custody as part of sovereign power. This made the nature of the work decisive.
+
+**Why the later cases matter:** *Nagendra Rao* drew a narrower boundary. A special power to seize goods does not automatically excuse careless storage afterwards. Separate the power to take the goods from the duty to look after them.
+
+**A different remedy:** In *Nilabati Behera*, the Court dealt with a violation of a fundamental right. Sovereign immunity did not defeat constitutional compensation. That public-law remedy is different from an ordinary civil suit for damages.
+
 ### 5. Case law
 
 **P. & O. Steam Navigation Co. v Secretary of State (1861)**

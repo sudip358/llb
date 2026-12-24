@@ -54,6 +54,8 @@ Ravi raises his fist within striking distance of Ali. Ali sees the movement and 
 4. **Immediacy.** A threat to hit Ali next month, without more, is insufficient.
 5. **Awareness.** If Ali never notices the raised fist, that gesture does not cause him to expect force.
 
+**Why timing matters:** A raised fist within reach can suggest that a blow is about to land. A threat to hit someone next month normally lacks that immediacy. The question is whether the person reasonably expected unlawful force then and there.
+
 ### 5. Case law · Collins v Wilcock (England, 1984)
 
 **Facts:** A police officer took a woman by the arm to stop her walking away during questioning. The woman scratched the officer.
@@ -115,6 +117,8 @@ At a quarrel, Dev deliberately throws water over Mira without her consent. Compa
 
 **Additional relief:** Deliberate humiliation may justify aggravated damages. An injunction may stop a real threat of repetition.
 
+**What if the water misses?:** If Mira sees the throw and reasonably expects immediate contact, there may be assault without battery. If the water strikes her from behind without warning, there may be battery without prior assault. If she sees it coming and is struck, both may occur. This is why the court examines expectation and contact separately.
+
 ### 5. Case law · Collins v Wilcock (England, 1984)
 
 **Facts:** A police officer took a woman by the arm to stop her walking away during questioning. The woman scratched the officer.
@@ -164,6 +168,8 @@ Not total restraint     Total restraint
 3. **Duration.** Even a short detention may suffice. Its length affects compensation.
 4. **Authority.** A valid arrest within legal limits can justify detention. A demand to buy something gives the guard no such power.
 5. **Relief.** Neha can claim civil damages without proving lost wages. If detention continues, habeas corpus allows a court to examine its legality and order release if unlawful.
+
+**What counts as a way out?:** A clearly marked, safe exit that Neha can use may mean she is not completely confined. A high window that she could reach only by risking injury is different. The law does not require a dangerous escape attempt.
 
 ### 5. Case law · Bhim Singh v State of J&K (Supreme Court, 1985)
 
@@ -218,6 +224,8 @@ Rina falsely writes that Mohan steals money from customers. She sends the messag
 5. **Loss.** Mohan does not need to show a lost sale just to sue over the written charge. If he claims money for a particular cancelled order, he should prove that loss.
 
 **Defences:** Substantial truth, fair comment on true facts of public interest and privilege may defeat liability. Calling an unsupported factual charge an opinion does not protect it.
+
+**Apply the three essentials separately:** Calling the owner of a particular shop a thief can harm a reputation. If readers cannot tell whose shop it is, the claim may fail on identification. If the writer sends the accusation only to Mohan, it may fail on publication. The same words can therefore lead to different results depending on who understands them and how.
 
 ### 5. Case law · Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)
 
@@ -281,6 +289,8 @@ Kavita knowingly publishes a false poster saying that a named doctor sells fake 
 
 **Exceptions:** The section lists ten exceptions, including a good-faith accusation to someone with lawful authority over the person on that matter. Older papers may refer to IPC Sections 499–500.
 
+**Why truth works differently in the two cases:** In a civil action, proving the substance of the allegation true generally answers the claim. Under the first exception to BNS Section 356, truth alone is insufficient. Publication must also be for the public good. Warning customers about a proven fraud raises a different question from circulating private facts merely to embarrass someone.
+
 ### 5. Case law · Bala Ram v Sukh Sampat Lal (Rajasthan High Court, 1974)
 
 **Facts:** A newspaper notice attacked the character of an estate agent in his business. He claimed damages for libel.
@@ -330,6 +340,8 @@ At a parents’ meeting, Anil falsely says that teacher Leela sells examination 
 3. **Publication.** Others hear the accusation. An angry remark addressed privately to Leela alone would not satisfy this requirement.
 4. **Special damage.** This means a particular material loss, such as a cancelled tuition contract. Under traditional English law an attack on fitness for one’s profession fell within an exception to the usual need to prove such loss.
 5. **India.** Indian courts have allowed civil claims over spoken words without proof of a specific financial loss. For a criminal case, check BNS Section 356, including the speaker’s state of mind and the exceptions.
+
+**What special damage looks like:** Suppose a parent hears a false accusation and cancels a paid tuition contract because of it. The lost fees are a specific loss. A teacher who relies on that loss must connect the cancellation to the words, not just show that it happened later.
 
 ### 5. Case law · V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)
 
@@ -386,6 +398,8 @@ A cashier reports a suspected false refund privately to the manager responsible 
 2. **Check the scope.** Publishing the allegation to neighbours serves no apparent audit purpose.
 3. **Test malice.** Once qualified privilege is established, the claimant may defeat it by proving misuse, such as a knowingly false report to settle a score. Mere mistake is not enough.
 4. **Separate criminal law.** BNS section 356, Exception 8, concerns a good-faith accusation to a person with lawful authority over the accused on that subject. Good faith requires due care and attention.
+
+**Why the audience matters:** An employee may have a duty to report suspected theft to a manager who must investigate it. Sending the accusation to every customer is a separate publication. Those customers may have no matching duty or interest, so the same protection may not apply.
 
 ### 5. Case law · Pandey Surendra Nath Sinha v Bageshwari Pd. (Patna High Court, 1960)
 
@@ -448,6 +462,8 @@ A trader falsely tells customers that a jeweller deliberately uses false weights
 
 **India:** Civil decisions have not been uniform. Many courts allow oral defamation without special damage. The English list is not an exhaustive Indian code. BNS section 356 does not require proof of financial loss for spoken defamation.
 
+**Apply the professional exception:** Accusing a jeweller of using false weights attacks honesty in the very work customers pay for. Under the traditional English rule, this may be actionable without proof of a lost sale. A personal insult unrelated to the trade does not automatically fall within that exception. The signed notice is different again because it is in a lasting form.
+
 ### 5. Case law · V.J. Prakash v Niranjan Nath Paneri (Rajasthan High Court, 1982)
 
 **Facts:** An officer called an employee an idiot in front of colleagues and chased him in the staff hall.
@@ -497,6 +513,8 @@ Implication possible   No such inference
 3. **Knowledge.** Show that at least one recipient knew those facts when reading the statement. Meena’s own knowledge is insufficient.
 4. **Reference.** Explain why that reader would connect the announcement with Meena although it does not name her.
 5. **Meaning.** Explain the harmful meaning a reasonable reader would draw from the extra facts. If the words alone convey that meaning, no extra facts are needed.
+
+**What the claimant must connect:** Identify the extra fact, the reader who knew it and the meaning that reader drew. If nobody who saw the words knew the extra fact, the proposed hidden meaning has no audience. The claimant’s own interpretation is not enough.
 
 ### 5. Case law · Cassidy v Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)
 
@@ -560,6 +578,8 @@ Test harmful meaning    Her claim fails
 2. **Identification.** Readers who know that she presents Mr AB as her husband may connect the news with her. The question does not expressly establish that such readers saw the report.
 3. **Effect on the wife.** The announcement suggests Mr AB is free to marry. Readers who know the wife may think she lied about being married to him, which harms her reputation.
 4. **Alternative reading.** If readers merely blame Mr AB for his conduct, their opinion of his wife may not fall. A publisher’s lack of intention to refer to her is not by itself a defence.
+
+**What would strengthen the wife’s case?:** A reader who knew her as Mr AB’s wife could explain what the announcement suggested about her. A stranger who knew nothing about the marriage could not make that same connection. The key is damage to her reputation in the eyes of other people, not her distress at seeing the photograph.
 
 ### 7. Decision and conclusion
 

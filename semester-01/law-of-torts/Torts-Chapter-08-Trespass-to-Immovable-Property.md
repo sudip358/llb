@@ -53,6 +53,8 @@ Rita rents a fenced garden. Ajay deliberately crosses it as a shortcut without p
 3. **Intention.** Ajay chose to walk there. An honest mistake about the boundary does not by itself excuse him.
 4. **Relief.** Rita may seek nominal damages without proven loss. Repeated crossings may justify an injunction.
 
+**Why possession matters more than ownership:** A tenant in possession normally decides who can enter, subject to the lease and the law. A landlord cannot justify every entry by showing title. The court asks whether the landlord had a right to enter on that occasion.
+
 ### 5. Case law
 
 **Rame Gowda v M. Varadappa Naidu (Supreme Court, 2003)**
@@ -117,6 +119,8 @@ Kiran enters Leela’s rented yard without permission, takes her bicycle and pus
 4. **Section 6 limits.** File within six months of losing possession; this procedure cannot be used against the Government. The court does not decide ownership in this suit, but a separate case can settle ownership.
 5. **Other relief.** Claim profits wrongfully earned during exclusion where proved. Only reasonable force may be used to resist a fresh intrusion, not to evict a settled occupier.
 
+**Match each wrong to the remedy:** Leela can seek compensation for the push and ask for the bicycle back. If Kiran threatens to return, she can seek an injunction against repeated entry. A claim to recover the yard itself is different: it matters if Kiran has actually put her out of possession.
+
 ### 5. Case law
 
 **Rame Gowda v M. Varadappa Naidu (Supreme Court, 2003)**
@@ -169,6 +173,8 @@ Nina sees smoke and hears a child calling inside a fenced house. She enters the 
 4. **Necessity.** The danger must justify the interference. Nina should use a safe open gate rather than needlessly break a wall.
 5. **Protection of possession.** Reasonable resistance to a fresh invasion differs from forcibly removing an established occupier.
 
+**When permission runs out:** Permission to deliver a parcel at the front door does not normally include permission to search the house. Entry can be lawful at first and become trespass when the visitor goes beyond the agreed purpose.
+
 ### 5. Case law
 
 **Rame Gowda v M. Varadappa Naidu (Supreme Court, 2003)**
@@ -219,6 +225,8 @@ Suppose the law authorises an officer to enter a warehouse to inspect stock. Ins
 2. **Positive act.** Misfeasance means doing a wrongful act. The deliberate destruction may show abuse of the very power used to enter.
 3. **Omission.** Nonfeasance means failing to do something. A mere omission does not make the original entry unlawful.
 4. **Effect.** With private permission, the visitor may still answer for later damage. Liability does not go back to the original entry merely because of that damage.
+
+**Why the source of authority matters:** Compare an officer entering under a legal power with a guest entering by invitation. Under the old doctrine, a positive abuse of the legal power may make the officer a trespasser from the start. A guest’s later misconduct does not normally cancel the original invitation retrospectively.
 
 ### 5. Case law
 

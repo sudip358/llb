@@ -60,6 +60,8 @@ Rani deliberately enters Dev’s locked garden to photograph flowers. She wants 
 | Question | What did she mean to do? | Why? | Was the purpose improper? |
 | Rani | Enter | Give a present | No spite shown |
 
+**Which fact changes the answer?:** Rani’s wish to give a present explains her motive. Her decision to enter proves the entry was deliberate. A different motive would not give her permission. If Dev had invited her in, the same deliberate entry would normally be lawful within the invitation.
+
 ### 5. Case law · Samira Kohli v Dr Prabha Manchanda (Supreme Court)
 
 1. **Facts:** A doctor removed an adult patient’s uterus and ovaries during a diagnostic procedure. Her mother agreed while the patient was under anaesthesia.
@@ -109,6 +111,8 @@ Asha lowers her tea price to attract customers away from Bala. Assume ordinary l
 3. **Malicious prosecution.** Using proceedings for revenge may prove improper purpose. Absence of reasonable cause and the other elements still require proof.
 4. **Qualified privilege.** A report made to someone with a corresponding duty or interest may be protected. Proof of actual malice can defeat that protection.
 5. **Nuisance.** Noise made solely to disturb a neighbour may help show unreasonable use of land.
+
+**When motive makes a difference:** Compare two reports to an employer. An honest report made to someone responsible for investigating it may be protected by qualified privilege. A knowingly false report made to settle a grudge can lose that protection. Here motive matters because it helps show abuse of the occasion.
 
 ### 5. Case law · West Bengal State Electricity Board v Dilip Kumar Ray (Supreme Court)
 
@@ -163,6 +167,8 @@ Uma deliberately blocks a path over which Raj has a right of way. She has no law
 | Personal hatred | Unnecessary | Possible, not essential |
 | Example | Blocking the right of way | Blocking it for revenge |
 
+**How to prove the difference:** For malice in fact, look for evidence of an improper purpose, such as a threat of revenge. For malice in law, identify the deliberate wrongful act and ask whether there was lawful justification. Personal hatred need not be proved in the second inquiry.
+
 ### 5. Case law · West Bengal State Electricity Board v Dilip Kumar Ray (Supreme Court)
 
 1. **Facts:** An engineer claimed damages after disciplinary proceedings and a police report.
@@ -216,6 +222,8 @@ Neha reads a message while driving and hits a cyclist. She meant no harm. If kee
 5. **Negligence.** Apply the care expected of a reasonable person. Prove duty, breach, causation and legally recoverable damage.
 6. **Liability without fault.** The rule in Rylands v Fletcher for exceptional land use and escape admits defences. India’s absolute liability rule for hazardous enterprises does not admit those exceptions.
 
+**One act, different mental states:** A driver may hit a cyclist while looking at a phone. The issue is failure to take care, not a wish to injure. If the driver deliberately steers into the cyclist, the contact may amount to battery. The same injury calls for a different legal test.
+
 ### 5. Case law · M.C. Mehta v Union of India (Supreme Court)
 
 1. **Facts:** Oleum gas escaped from Shriram’s plant in Delhi.
@@ -267,6 +275,8 @@ A contractor must guard a trench. He puts up a loose barrier which falls onto a 
 | --- | --- | --- | --- |
 | Meaning | Act itself wrongful | Lawful work done badly | Required act omitted |
 | Example | Dig without authority on private land | Fit loose barrier | Omit required barrier |
+
+**Why a duty is important:** A passer-by who merely notices the trench does not automatically owe the contractor’s duty to guard it. Before blaming someone for doing nothing, identify the duty that required that person to act.
 
 ### 5. Case law · Regional Transport Officer v P.S. Rajendran (Madras High Court)
 

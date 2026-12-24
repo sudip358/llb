@@ -58,6 +58,8 @@ Hazardous industrial activity
 
 4. **Compensation:** The Court linked compensation to the scale of the enterprise and its capacity so that the award can deter harm.
 
+**Why the duty stays with the enterprise:** The enterprise chooses the hazardous process, benefits from it and can organise safety across the site. Residents cannot supervise the plant. They must connect their injury to the activity, but they need not trace the leak to one careless employee.
+
 ### 5. Case law
 
 **M.C. Mehta v Union of India (Oleum Gas Leak, 1987) · Supreme Court of India**
@@ -113,6 +115,8 @@ A stores a large amount of water in an unusual industrial reservoir. It escapes 
 3. **Escape:** The thing moves beyond the area under the defendant’s control.
 
 4. **Harm:** The escape causes damage of the relevant foreseeable kind.
+
+**Why escape matters:** Compare water flooding a neighbour’s mine with water injuring a visitor entirely inside the reservoir site. The first involves escape beyond the occupier’s control. The second does not meet that particular requirement, though another claim such as negligence may still be possible.
 
 ### 5. Case law
 
@@ -171,6 +175,8 @@ A reservoir overflows. Was the cause an extraordinary storm or an ordinary showe
 4. **Consent or common benefit:** The claimant agreed to the accumulation. A genuinely shared benefit may support an inference of consent.
 
 5. **Statutory authority:** The law authorises the activity and the harm cannot be avoided despite due care. Permission alone is not enough.
+
+**How to test an exception:** Ask what actually caused the escape. An exceptional storm may support an Act of God defence if it alone caused the damage. If an ordinary maintenance check would have revealed a blocked outlet that contributed to the flood, the storm alone does not explain the loss.
 
 ### 5. Case law
 
@@ -247,6 +253,10 @@ A builds a large reservoir above old mine workings. A contractor overlooks an un
 | Exceptions | Recognised exceptions possible | No ordinary Rylands exceptions |
 | Common requirement | Link escape to harm | Link hazardous activity to harm |
 
+**Why the reservoir owner was liable:** The owner chose to store water on a large scale for a private purpose. The mine owner did not create that risk. Once the water escaped through old shafts and flooded the mine, the claim did not depend on proving that the owner knew where the shafts were.
+
+**Why India developed a stronger rule:** A hazardous plant can injure workers inside the site as well as residents outside it. Under *M.C. Mehta*, the issue is whether the hazardous activity caused the harm. An injured worker need not first show that the gas crossed the factory boundary.
+
 ### 5. Case law
 
 **Rylands v Fletcher (1868) · UK**
@@ -314,6 +324,8 @@ No need to prove fault under s. 164
 | Proof | Breach of a duty of care in negligence | Qualifying facts under the rule |
 | Causation | Required | Still required |
 | Example | Careless driving claim | Motor Vehicles Act s. 164 |
+
+**Which fact no longer needs proof?:** Under Section 164, uncertainty about which driver made a mistake does not itself defeat a qualifying claim. Uncertainty about whether the accident caused the grievous hurt is different. No-fault liability removes the need to prove fault, not the need to prove the cause of injury.
 
 ### 5. Case law
 

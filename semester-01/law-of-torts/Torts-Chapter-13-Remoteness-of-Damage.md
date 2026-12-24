@@ -59,6 +59,8 @@ Not too remote for that alone
 | Time | May occur later | May follow quickly |
 | Result | Recoverable if otherwise proved | Not recoverable from this defendant |
 
+**Kind of harm versus amount of harm:** A driver may reasonably foresee a broken bone without predicting months of treatment. The extra treatment concerns the extent of a foreseeable injury. In *The Wagon Mound (No. 1)*, the problem was different: the fire itself was not a foreseeable kind of damage on the facts found.
+
 ### 5. Case law
 
 **The Wagon Mound (No. 1) (1961) · Privy Council**
@@ -121,6 +123,8 @@ A hospital fails to examine B. Reliable evidence shows that by the time B arrive
 
 3. **Proof:** The claimant generally has to show that the link is more likely than not. A sequence of events alone is not enough.
 
+**What would change the result?:** Compare two medical reports. One says the patient would have died even with prompt treatment. The other says prompt treatment would probably have saved the patient. Only the second supports the usual causal link between delay and death. Both still require separate proof of a breach of duty.
+
 ### 5. Case law
 
 **Barnett v Chelsea and Kensington Hospital (1969) · England**
@@ -174,6 +178,8 @@ A driver injures B’s leg. B later ignores clear warnings and attempts a danger
 2. **Examine the later act:** Was it an ordinary response to the injury or a new unreasonable risk? A reasonable rescue does not normally break the chain.
 
 3. **Separate the losses:** A new cause may cut off liability for the ankle, not erase the earlier leg injury.
+
+**Why the later act must be assessed separately:** An injured person may stumble while walking carefully because the leg is weak. That can be a consequence of the original injury. Taking an independent, unreasonable risk may instead explain the later accident. The court asks which cause best explains the second injury, not simply which happened last.
 
 ### 5. Case law
 

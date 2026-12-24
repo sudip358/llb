@@ -65,6 +65,10 @@ A sees a child trapped in a burning house. The only way to reach the child in ti
 
 **Two common mistakes:** An honest mistake is not a general excuse. Entering the wrong plot may still be trespass. Also, **contributory negligence** means the claimant’s own carelessness helped cause the injury. It generally reduces compensation rather than defeating the whole claim.
 
+**Which defence fits the facts?:** A rescuer breaks a window to save a child. The danger comes from the fire, not an attack by the owner, so necessity fits better than private defence. If an unlocked door offered an equally quick, safe route, breaking the glass would be harder to justify.
+
+**Who must prove what?** The claimant first establishes the wrong. A defendant relying on a defence must usually prove the facts supporting it. Merely naming a defence does not excuse the conduct.
+
 ### 5. Case law
 
 **Smith v Baker & Sons (1891)**
@@ -125,6 +129,8 @@ A agrees to a boxing match. B lands a permitted punch during a round. Change one
 2. **Free choice:** A accepted it without force or deception.
 3. **Scope:** The injury arose from the particular risk accepted. Consent to a match is not consent to every possible blow.
 
+**What exactly was accepted?:** A player agrees to the ordinary risks of a lawful tackle, not a deliberate punch after play stops. The punch falls outside the risk accepted, so consent to play is not enough.
+
 ### 5. Case law
 
 **Smith v Baker & Sons (1891)**
@@ -180,6 +186,8 @@ B agrees to have a painful tooth removed. The dentist explains the ordinary risk
 5. **Consider an emergency separately.** If a patient cannot decide and waiting would unreasonably endanger life or health, urgent treatment may be justified by necessity. That is not the same as saying the patient consented.
 6. **Check the surrounding circumstances.** A worker may continue despite a danger without accepting legal responsibility for it. A person who reasonably rescues someone from danger is not usually giving up a right to claim.
 7. **Respect legal limits.** Consent cannot defeat a statutory protection that the law does not allow a person to give up. The defendant relying on consent must establish it.
+
+**Why a signature may not settle the issue:** A patient signs a form for one procedure. The doctor must still show that consent covered what was actually done. A different procedure normally needs fresh consent unless a recognised exception, such as urgent necessity, applies.
 
 ### 5. Case law
 
@@ -252,6 +260,8 @@ A worker sees a crane carrying stones overhead. He complains about the danger bu
 **When conduct matters:** The court may infer acceptance where the danger is obvious and the person freely helps create or take part in the risky activity. The person must still be capable of appreciating the danger.
 
 **Do not confuse this with carelessness:** A claimant may fail to take reasonable care without agreeing to bear the risk. That is a question of contributory negligence and may reduce damages. It is not automatically volenti.
+
+**Why knowledge alone is insufficient:** A worker who objects to danger but continues under orders may be choosing between work and wages, not freely giving up a claim. The court asks what real choice the worker had and whether the conduct showed acceptance of that particular risk.
 
 ### 5. Case law
 
@@ -334,6 +344,8 @@ A maintains a water tank. An extraordinary storm overwhelms every reasonable saf
 
 **Indian rule:** In *M.C. Mehta*, the Supreme Court laid down absolute liability for harm caused by hazardous industrial activity. When this rule applies, the usual exceptions to *Rylands v Fletcher* do not protect the enterprise.
 
+**How to classify the accident:** If normal rainfall causes a tank to overflow because its drain was blocked, proper maintenance might have prevented the harm. Neither defence follows merely because it rained. An extraordinary natural event that defeats all reasonable precautions may support both arguments. An unavoidable accident caused by human action is not an Act of God.
+
 ### 5. Case law
 
 **Nichols v Marsland (1876)**
@@ -395,6 +407,8 @@ A fire is spreading towards nearby houses. B crosses A’s fenced land without p
 2. **Need:** No practical, less harmful step would work in time.
 3. **Proportion:** The harm caused should be reasonable in relation to the greater harm avoided.
 4. **Limit:** Once the danger ends, so does the justification. Convenience is not necessity.
+
+**How much damage is justified?:** Breaking one window may be necessary to reach a trapped child. Smashing every window after the child is safe serves no rescue purpose. The defence covers what the emergency reasonably required, not every act during it.
 
 ### 5. Case law
 

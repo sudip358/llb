@@ -55,6 +55,8 @@ A runs a machine beside B’s house every night. The vibration keeps an ordinary
 
 4. **Remedy:** Compensation may cover past harm. An injunction may prevent repetition.
 
+**Why the same sound can lead to different results:** A short daytime repair may interfere very little with normal use of a home. The same noise every night can prevent sleep. The court considers the effect on ordinary residents, not simply whether a machine makes noise.
+
 ### 5. Case law
 
 **Sturges v Bridgman (1879) · England**
@@ -114,6 +116,8 @@ A blocks a public road with building material. B also loses the only access to h
 | Who acts? | Public authority or eligible claimants | Normally a person with a sufficient right in the affected land |
 | Relief | Orders to stop or remove it; damages where available | Damages or injunction |
 
+**What makes B’s loss special?:** Everyone using the road may face a delay. B alone may lose access to the shop. Losing the only entrance is different in kind from waiting longer in traffic. This can support an individual claim distinct from proceedings on behalf of the public.
+
 ### 5. Case law
 
 **Attorney General v PYA Quarries (1957) · England**
@@ -169,6 +173,8 @@ Branches hang over B’s garden. B wants to remove the obstruction without damag
 3. **Abatement:** Remove only what is necessary and give notice where required. Do not assume a right to enter someone else’s land, destroy a tree or ignore local permission rules.
 
 4. **Public contrast:** In Ratlam, the Supreme Court required the municipality to address sanitation problems. This was public enforcement, not an award for private loss.
+
+**How to choose the remedy:** If branches have already damaged a roof, the repair bill can support a claim for damages. If the danger continues, a court order may be needed as well. Removing an obstruction today does not pay for yesterday’s damage.
 
 ### 5. Case law
 

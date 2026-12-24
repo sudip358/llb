@@ -61,6 +61,10 @@ Mira employs Dev to deliver medicines. Dev ignores her speed limit and injures a
 2. **Enterprise risk.** Mira organises and benefits from deliveries. The business should bear the ordinary risks its work creates.
 3. **Compensation and prevention.** Employers can insure against losses and improve safety through training and supervision. Ability to pay alone cannot establish liability.
 
+**What exactly did the employer forbid?:** Mira told Dev to deliver medicines but not to speed. Speeding changes how he makes the delivery, not whose work he is doing. Mira may therefore be liable even though she expressly banned speeding.
+
+**Compare a personal trip:** If Dev abandons the delivery to use the vehicle solely for his own business, the connection may end. A small detour is not automatically a complete departure. Ask why he was travelling when the collision occurred.
+
 ### 5. Case law
 
 **Sitaram Motilal Kalal v Santanuprasad (Supreme Court, 1966)**
@@ -118,6 +122,8 @@ Asha tells her clerk to remove a particular crate from a warehouse. The crate be
 3. **Private acts.** If the clerk takes the crate home for a personal purpose unrelated to the work, the maxim alone cannot make Asha liable.
 4. **Modern limit.** An employer may also answer for a careless way of doing assigned work without authorising the carelessness itself.
 
+**Why acting through another matters:** If a person could avoid liability by asking a clerk to take someone else’s goods, the owner would lose a remedy against the person who ordered the act. The maxim prevents that result. It does not turn every private act of the clerk into the employer’s act.
+
 ### 5. Case law
 
 **Pushpabai Purshottam Udeshi v Ranjit Ginning & Pressing Co. (Supreme Court, 1977)**
@@ -168,6 +174,8 @@ A bakery employs Zoya to deliver bread. She reverses without looking and breaks 
 2. **Wrong.** Zoya failed to take reasonable care and caused property damage. Employment without a tort is insufficient.
 3. **Connection.** Reversing was part of delivery. Doing it carelessly was an improper way of performing authorised work.
 4. **Limit.** If Zoya took the van solely for an unrelated holiday, the bakery would normally escape liability for that trip.
+
+**Two possible defendants:** The careless employee is responsible for the employee’s own conduct. The employer may also be liable because the wrong happened in the course of employment. The injured person cannot recover twice for the same harm.
 
 ### 5. Case law
 

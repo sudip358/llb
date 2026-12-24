@@ -88,6 +88,8 @@ A owed B a duty of care even without a contract. The medical bill proves one exp
 
 A *right in personam* is a right against a particular person. If a courier promises to deliver your parcel, you can demand delivery from that courier, not from everyone.
 
+**How one accident can give rise to different claims:** Suppose a paid driver injures a passenger by speeding. The passenger can point to the driver’s duty of care even without proving a promise. A contractual claim needs proof of a promise that was broken. A criminal charge requires separate proof of every element of the offence. The passenger cannot collect twice for the same loss.
+
 ### 6. Case law · Donoghue v Stevenson [1932] AC 562
 
 **Facts:** A friend bought Mrs Donoghue ginger beer. She said a snail in the bottle made her ill.
@@ -139,6 +141,8 @@ Smoke from a factory regularly makes B’s home difficult to live in. If B prove
 3. **Prevention:** An injunction is a court order that can stop a continuing wrong.
 
 4. **Deterrence:** The risk of liability encourages people to take care.
+
+**Why the remedy matters:** If smoke has already ruined clothes, money can cover that loss. But a payment today will not stop tomorrow’s smoke. A court order to control the smoke may protect the neighbour more effectively.
 
 ### 5. Case law · Donoghue v Stevenson
 
@@ -196,6 +200,8 @@ B hires A to repair the brakes of a car. A repairs them carelessly. The brakes f
 
 6. **Why the duty matters:** Courts can calculate compensation in both tort and contract cases. To tell them apart, ask where the duty came from.
 
+**What “not exclusively” means:** A repairer who delivers a car late may simply have broken a promise. If the repairer leaves the brakes unsafe and a pedestrian is hurt, the pedestrian can rely on a separate duty of care. No agreement with the repairer is needed.
+
 ### 5. Case law
 
 **Donoghue v Stevenson [1932] AC 562**
@@ -242,27 +248,33 @@ A friend buys B a sealed drink. B falls ill after drinking it. Can the maker owe
 
 ### 4. Stages of development
 
-1. **Early English law:** *Trespass* generally covered direct interference. An *action on the case* helped people claim for harm caused indirectly.
+1. **English common law.** Judges decided disputes about injury to people, property and land. Later courts used those decisions as guides, so rules developed case by case.
 
-2. **Later development:** Courts developed wider principles such as the duty to take reasonable care. Negligence became a separate tort.
+2. **The writ system.** A writ was a formal order used to start a claim in a royal court. If the complaint did not fit an available form of action, getting a remedy was difficult.
 
-3. **India:** Indian courts adapted suitable common-law rules. Indian judgments and statutes also developed the law.
+3. **Trespass.** This action protected against direct interference with a person, goods or land. For example, a person could sue someone who deliberately entered their field without permission or legal authority.
 
-### 5. Case law
+4. **Action on the case.** Not every injury was direct. If someone left an obstacle on a road and a traveller later tripped over it, the harm came later. This more flexible action allowed courts to examine how the defendant’s conduct caused the injury.
 
-**M.C. Mehta v Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+5. **Negligence.** Courts gradually recognised a separate wrong based on failure to take reasonable care. In *Donoghue v Stevenson* (1932), the court accepted that a manufacturer could owe a duty to the final consumer without a contract. This explains why B in the drink example could bring a claim.
 
-**Facts:** Oleum gas leaked from a factory in Delhi. The court had to decide how far a business is responsible for harm caused by a dangerous activity.
+6. **Development in India.** Where no specific law settled a dispute, courts applied principles of justice, equity and good conscience. They used English rules when those rules suited Indian conditions.
 
-**Held:** The Supreme Court said that a business carrying on a dangerous activity has an **absolute duty** to ensure safety. It cannot pass this duty to someone else. This is called a **non-delegable duty**. The Court directed those seeking compensation to bring their claims before the appropriate court.
+7. **Modern Indian law.** Industrial accidents raised risks that older rules did not fully address. In *M.C. Mehta*, the Supreme Court developed absolute liability for harm caused by hazardous enterprises. The usual English strict liability exceptions did not apply.
 
-**Principle:** Indian courts can develop a rule to meet India’s needs. They need not copy an old English rule when it does not fit the problem.
+### 5. Case law · M.C. Mehta v Union of India (Oleum Gas Leak), (1987) 1 SCC 395
+
+**Facts:** Oleum gas escaped from a factory in Delhi.
+
+**Held:** The enterprise had an absolute duty to ensure safety. It could not transfer that duty to a contractor. The Court directed compensation claims to the appropriate court.
+
+**Principle:** Indian courts can develop new rules to meet new dangers.
 
 ### 6. Conclusion
 
-Tort law grew from specific forms of claim into wider rules that address new risks.
+Tort law grew from fixed forms of action into wider duties that protect people against new risks.
 
-**Quick revision:** Forms of action → general duties → Indian development.
+**Quick revision:** Judges → writs → trespass → case → negligence → India → absolute liability.
 
 <a id="lesson-1-2a"></a>
 
@@ -299,6 +311,8 @@ An earlier case involved a sealed drink. A later case involves sealed food. The 
 2. **Distinguish:** If an important fact changes the result, explain why the earlier rule does not apply.
 
 3. **Indian position:** English judgments can guide Indian judges. If an English rule conflicts with an Indian law that applies to the case, the Indian law prevails.
+
+**How a precedent grows into a rule:** A judge first identifies why an earlier court decided the case as it did. That legal reason is called the *ratio decidendi*. If the important facts are alike, a binding rule must be followed. If a key fact differs, the judge can explain why the rule does not apply. This is called *distinguishing* the case.
 
 ### 5. Case law
 
@@ -349,6 +363,8 @@ An airline loses goods. Before applying a foreign rule, the judge must check whe
 2. **Consider similar cases:** If a gap remains, ask whether the earlier rule suits Indian conditions.
 
 3. **Give reasons:** Explain why the rule is fair. A judge cannot ignore a clear law simply because another result seems kinder.
+
+**What if the law is silent?:** The court first looks for a statute or binding decision. If neither settles the issue, it can use principles of fairness suited to the facts. It cannot ignore a clear law simply because another result seems fairer.
 
 ### 5. Case law
 
@@ -409,6 +425,8 @@ A factory starts a new process that puts nearby families at risk. The owner cite
 5. **Limits:** A judge cannot ignore a binding law or judgment. The person bringing the claim must still prove the facts.
 
 6. **Apply to the factory:** Compare the two dangers. If the old rule does not address the new risk, the court must explain why it is unsuitable rather than copy it blindly.
+
+**How the three ideas work together:** Suppose a workshop can stop harmful fumes by fitting a filter. Justice requires the court to recognise the neighbour’s injury. Equity helps it decide whether an order controlling the fumes would work better than closing the workshop. Good conscience requires an honest assessment of the harm to both sides, not sympathy for one party.
 
 ### 5. Case law
 
@@ -472,6 +490,8 @@ A shopkeeper knows that oil has spilled on the floor. He neither cleans it nor w
 
 4. **Remember:** Negligence requires actual harm. Trespass to land can be actionable even without physical damage.
 
+**Why each element matters:** A driver ignores a red light. If a pedestrian is injured because of that breach, the driver may be liable in negligence. If nobody suffers harm, the traffic offence may remain, but the breach alone does not complete a negligence claim.
+
 ### 5. Case law
 
 **Donoghue v Stevenson [1932] AC 562**
@@ -527,6 +547,8 @@ An election officer wrongly stops a qualified voter from voting. The voter’s c
 
 4. **Limit:** The maxim cannot create a right, override a legal restriction or guarantee a particular remedy.
 
+**Why the right comes first:** A shopkeeper has no right to keep every customer. Losing customers to honest competition therefore gives no remedy. But a right to vote is protected even if the rejected vote would not have changed the result.
+
 ### 5. Case law
 
 **Ashby v White (1703–04)**
@@ -581,6 +603,8 @@ B opens a tea stall opposite A’s shop and competes fairly. A’s daily profit 
 
 3. **Change one fact:** If B blocks A’s entrance, A may have a claim for interference with access. That is different from fair competition.
 
+**When the result changes:** A trader can attract customers by charging less. If the trader instead uses a rival’s name to make buyers believe both shops are the same, the rival may have a claim for passing off. The difference is the deception, not the amount lost.
+
 ### 5. Case law
 
 **Mogul Steamship Co v McGregor, Gow & Co [1892] AC 25**
@@ -633,6 +657,8 @@ A walks through B’s private garden without permission or legal justification. 
 
 3. **Limit:** In negligence, B would still have to prove actual harm.
 
+**Why the court can award a small sum:** The court is recognising that the defendant crossed a legal boundary. A small award can confirm the claimant’s right even when there is no bill to repay. This is different from negligence, where damage is essential.
+
 ### 5. Case law
 
 **Ashby v White (1703–04)**
@@ -684,6 +710,8 @@ A shop loses customers to a fair competitor. Separately, a stranger enters its p
 | Claim | Loss alone is not enough to sue | The violation itself is enough if the wrong is actionable per se |
 | Example | Lawful competition reduces profit | Unauthorised entry leaves the land undamaged |
 | Case | Mogul Steamship | Ashby v White |
+
+**The deciding question:** Ask first whether the act violated a legal right. A lost sale does not answer that question; an unauthorised entry can, even if the owner lost nothing.
 
 ### 5. Case law
 
@@ -744,6 +772,8 @@ Consider the same shop in three situations. A rival offers lower prices. A stran
 | Claim | Loss alone is not enough to sue | The violation itself is enough if the wrong is actionable per se |
 | Example | Lawful competition reduces profit | Unauthorised entry leaves the land undamaged |
 | Case | Mogul Steamship | Ashby v White |
+
+**How the cases support the statement:** In *Ashby v White*, the claimant could identify the right denied to him: the right to vote. In *Mogul Steamship*, the claimant could show lost business but no right to be free from lawful competition. These opposite results explain why financial loss is neither always necessary nor enough on its own.
 
 ### 5. Case law
 
@@ -812,6 +842,8 @@ A driver carelessly hits B. B claims medical expenses. The State may also prosec
 | Result | Damages or other civil relief | Sentence on conviction |
 | Fault | Depends on the tort | Elements of the particular offence must be proved |
 
+**Why the outcomes can differ:** A civil court may find the driver’s carelessness more likely than not. A criminal court may still have a reasonable doubt about an essential part of the offence. An acquittal does not, by itself, decide the compensation claim.
+
 ### 5. Case law
 
 **Jacob Mathew v State of Punjab (2005) 6 SCC 1**
@@ -867,6 +899,8 @@ A courier promises delivery by noon but arrives late. He also carelessly hits a 
 **Example:** If a courier injures a pedestrian, ask what the pedestrian lost because of the accident. If the courier breaks a delivery promise, ask what the customer lost because the parcel arrived late.
 
 **Specific performance** means a court order to carry out a promise. A **stipulated sum** is an amount written into the contract.
+
+**What the court is trying to restore:** For a broken delivery promise, compare the customer’s actual position with timely delivery. For an injured pedestrian, compare life after the collision with life without it. That difference explains why the two claims can involve different losses.
 
 ### 5. Case law
 
@@ -927,6 +961,8 @@ A trader leaves rice at B’s house by mistake. B knows it was meant for sale an
 | Must the defendant benefit? | No | Yes |
 | Aim | Make good the harm caused | Return the benefit or pay for it |
 | Example | Driver destroys rice | Recipient takes and uses delivered rice |
+
+**Why accepting the benefit matters:** A stranger cannot force you to pay by doing unwanted work you could not refuse. Under Section 70, the act must be lawful, the person must not intend it as a gift, and you must enjoy its benefit. The obligation is to return the benefit or pay for it, not to compensate for a wrong.
 
 ### 5. Case law
 

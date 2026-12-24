@@ -67,6 +67,10 @@ A shop keeps a heavy sign above a public footpath. It falls on B in calm weather
 
    **Example:** Walking along the footpath is not, by itself, careless.
 
+**Why the court can draw an inference:** B can prove the sign fell in calm weather, but the shop holds the inspection records. Requiring B to identify the exact defective screw could defeat a genuine claim. The court can infer negligence from the circumstances, then weigh any explanation. Evidence that someone secretly cut the supports just before the fall could change the result.
+
+**How fault affects the award:** If B did nothing careless, the shop cannot reduce the award merely because B walked below the sign. If B ignored a clear barrier and that increased the harm, the court can assess B’s share separately.
+
 ### 5. Case law
 
 **Donoghue v Stevenson (1932) · UK**
@@ -133,6 +137,8 @@ Breach less likely    Possible breach
 
 5. **Partial fault:** Contributory negligence normally reduces damages rather than cancelling them.
 
+**Why timing matters:** A shopkeeper who has no reasonable opportunity to discover a new spill is in a different position from one who ignores repeated warnings. Ask when the danger appeared, when the shop should have known and what could reasonably have been done before the fall.
+
 ### 5. Case law
 
 **Latimer v AEC (1953) · UK**
@@ -186,6 +192,8 @@ B suddenly steps into traffic without looking. A is speeding. Assume the court a
 3. **Reduction:** Deduct only the share proved. There is no automatic half-and-half split.
 
 4. **Consent:** B may have acted carelessly without agreeing to be injured.
+
+**What the percentage represents:** The court compares how far each person departed from reasonable care and how much that conduct contributed to the harm. It does not count the number of mistakes. A pedestrian and a driver can each make one mistake without being equally responsible.
 
 ### 5. Case law
 
@@ -246,6 +254,8 @@ Two buses collide. An innocent passenger suffers ₹60,000 loss. If both drivers
 | Example | A careless rider is hit by a speeding driver | An innocent passenger is hurt by two careless drivers |
 | Authority | T.O. Anthony | Khenyei |
 
+**Who bears the unpaid balance?:** If one liable driver pays ₹40,000 of the ₹60,000 award, the passenger may still recover the remaining ₹20,000 from another liable driver. Once the whole award is paid, the drivers’ dispute about their shares is separate.
+
 ### 5. Case law
 
 **Khenyei v New India Assurance (2015) · Supreme Court of India**
@@ -301,6 +311,8 @@ Identify who controlled the sign
 3. **Other causes:** Consider interference by others or the claimant’s own conduct.
 
 4. **Rebuttal:** The defendant can give an explanation. The judge decides whether negligence is more likely than not.
+
+**What can the defendant show?:** A recent inspection report matters only if it addresses the danger that caused the fall. A bill for repainting a sign does not prove that anyone checked its bolts. The explanation must meet the reason the accident suggests negligence.
 
 ### 5. Case law
 
@@ -363,6 +375,8 @@ Old structure in busy market
 5. **Injured survivors:** The collapse caused their injuries. They may claim proven treatment costs, lost earnings and compensation for pain.
 
 6. **Families of those who died:** The proper legal representative can claim for the loss suffered by eligible dependants. The claim must show the loss, such as financial support the family would have received.
+
+**Why the corporation’s explanation matters:** A passer-by cannot inspect the inside of the tower. The corporation can show when it checked the structure, what defects it found and whether it repaired them. An occasional look at the outside may be inadequate for a visibly decaying tower. The real issue is whether reasonable inspection and repair could have prevented the collapse.
 
 ### 5. Case law
 

@@ -60,6 +60,10 @@ A delivery van hits twelve-year-old Manu. His mother has no conflicting interest
 3. **Diplomatic agents.** Civil immunity has exceptions for specified private land, succession and outside professional or commercial activities.
 4. **Judges.** Section 3, Judges (Protection) Act 1985 protects acts done or purportedly done on official or judicial duty, not private driving.
 
+**Three different legal questions:** First ask whose right was harmed. Next ask who can conduct the case. Finally ask whether the defendant has special protection. Manu owns the injury claim, his next friend conducts it, and the driver cannot claim immunity merely because the claimant is a child.
+
+**Permission is not immunity:** Where the law requires notice or consent, the claim may proceed once that condition is met. Where immunity protects a particular act, filing more paperwork does not remove that protection.
+
 ### 5. Case law · Ethiopian Airlines v Ganesh Narain Saboo (Supreme Court)
 
 1. **Facts:** A customer alleged delay damaged dyes carried by a foreign state airline.
@@ -110,6 +114,8 @@ Personal suit barred   Ordinary rules
 4. **Diplomats.** Article 31 of the Vienna Convention generally protects diplomatic agents from civil suits. The sending State can expressly give up that protection.
 
    **Exceptions:** Certain disputes over private land, inheritance in a personal capacity, or business outside official duties may still proceed.
+
+**Why “cannot be sued” needs a qualification:** A judge deciding a case and the same judge driving a private car are doing different things. Judicial protection concerns the official function. It does not normally protect the judge from a claim for careless private driving.
 
 ### 5. Case law · Ethiopian Airlines v Ganesh Narain Saboo (Supreme Court)
 
@@ -170,6 +176,10 @@ A truck damages the delivery van of Mira Foods Ltd. Mira owns all its shares. Th
 | Minor | Through next friend | Through court-appointed guardian |
 | Insolvent | Personally for purely personal injury, through receiver for vested assets | For independent torts, subject to applicable restrictions |
 
+**Who brings the claim and who answers it?:** If a company’s van is damaged, the company sues because it owns the van. If its employee causes a collision while making deliveries, the company may itself face a claim. Shareholders do not automatically become claimants or defendants.
+
+**Compare the other categories:** A conviction alone does not erase the right to claim for an injury or liability for a later wrong. A child needs representation on either side. For an insolvent person, identify who controls the property and whether the debt belongs in the insolvency proceedings.
+
 ### 5. Case law · Sunil Batra v Delhi Administration (Supreme Court)
 
 1. **Facts:** A death-row prisoner challenged isolation.
@@ -224,6 +234,10 @@ A neighbour damages Meera’s sewing machine. Meera sues and later marries Ravi.
 | --- | --- | --- |
 | Wife’s claim | Husband generally joined | She may sue independently |
 | Wife’s tort | Husband could answer by status | His liability needs a separate legal basis |
+
+**Why marriage does not change the result:** The old doctrine treated the spouses as one legal unit. That made it difficult for a wife to act independently in court. Indian procedure does not require Ravi to take over Meera’s existing claim merely because they marry.
+
+**Reverse the facts:** If Meera damages the neighbour’s machine, the neighbour may sue her for her own tort. Ravi is not automatically liable just because he is her husband. A claim against him would need its own legal basis.
 
 ### 5. Case law · Pratibha Rani v Suraj Kumar (Supreme Court)
 
@@ -281,6 +295,10 @@ Fourteen-year-old Tara deliberately smashes a shop window. The owner may sue Tar
 | --- | --- | --- |
 | Representative | Next friend | Guardian for suit |
 | Appointment | Usually no prior order | Court appointment required |
+
+**Why the child and the representative are different:** The adult handles the case but does not become the injured party or the wrongdoer. A parent is not automatically liable for a child’s tort. A separate claim against the parent would need proof of the parent’s own fault or another legal ground.
+
+**When interests conflict:** Suppose the driver who injured a child is also the child’s father. He cannot fairly bring the child’s claim against himself. Another suitable adult must represent the child.
 
 ### 5. Case law · Nagaiah v Chowdamma (Supreme Court)
 

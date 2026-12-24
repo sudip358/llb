@@ -63,6 +63,10 @@ Dev breaks Tara’s shop window. Tara accepts replacement glass in full settleme
    **Exceptions:** These include defamation, assault and other personal injuries that did not cause death. A claim also ends if the relief can no longer be enjoyed or would serve no purpose.
 3. **Application.** The unpaid window claim ordinarily survives. Where a wrong causes death, qualifying relatives may have a separate claim under the Fatal Accidents Act 1855.
 
+**What exactly has ended?:** A release may end the claim immediately if that is what the parties agreed. A promise to replace the window may instead leave the claim open until the work is done. A judgment gives Tara a court order to enforce. Expiry of the limitation period usually bars the suit without erasing the underlying right.
+
+**Why the stage of the case matters:** A pending personal defamation claim and a money decree already won are not the same. The decree can be an asset of the estate. The representatives may therefore defend it if the other party appeals.
+
 ### 5. Case law · Melepurath Sankunni Ezhuthassan v Thekittil Gopalankutty Nair (Supreme Court)
 
 1. **Facts:** The High Court reversed a defamation award. The claimant died while appealing against that dismissal.
@@ -111,6 +115,8 @@ A newspaper defames Leela. She dies during her suit. Change one fact: she alread
 2. **Exceptions.** Defamation, assault and other personal injuries not causing death are exceptions. So is relief that can no longer be enjoyed or would serve no purpose.
 3. **Fatal injury.** A statutory claim for family loss from wrongful death is distinct from inheriting a personal action.
 4. **Procedure.** Under Order XXII, CPC, where the right survives, bring the required representative on record within the applicable time.
+
+**Whose appeal is pending?:** If the claimant lost and is appealing to establish a personal defamation claim, death may end that appeal. If the claimant won and the defendant appeals, the estate may defend the award already made. The difference is whether a money decree exists in the claimant’s favour.
 
 ### 5. Case law · Melepurath Sankunni Ezhuthassan v Thekittil Gopalankutty Nair (Supreme Court)
 
@@ -164,6 +170,8 @@ A courier damages Pia’s bicycle. Pia agrees to accept a new wheel in full sett
 | --- | --- | --- |
 | Function | Fixes settlement terms | Fulfils them |
 | Pia’s bicycle | Agree to replace wheel | Fit agreed wheel |
+
+**What if only part is paid?:** Suppose the parties agree that payment of ₹8,000 will settle a disputed claim. If only ₹5,000 is paid, the agreed condition has not been met. The debtor cannot treat the balance as forgiven merely because the creditor accepted part payment.
 
 ### 5. Case law · S.K. Sharma v Union of India (Delhi High Court, contract analogy)
 
