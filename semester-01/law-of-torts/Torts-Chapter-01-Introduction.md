@@ -493,13 +493,15 @@ This illustrates *injuria sine damno*: a right actionable by itself can be enfor
 
 **Sony Notes p. 7 (related: essential elements) | Summer 2024 CBCS NEP Q9(b) · 10 marks shared with Q9(a), no individual split printed**
 
-### 1. Introduction and Meaning
+### 1. Introduction
 
 Ubi Jus Ibi Remedium is a fundamental maxim of the Law of Torts which means **“Where there is a right, there is a remedy.”**
 
+### 2. Meaning
+
 According to this maxim, whenever a legal right is violated, the law generally provides an appropriate remedy. It applies to legal rights and not merely to moral or social obligations.
 
-### 2. Illustration
+### 3. Illustration
 
 B is in lawful possession of a field. A enters without permission or lawful authority. B can sue for trespass even though A damages nothing.
 
@@ -517,7 +519,7 @@ Trespass even if nothing is damaged
     B may claim nominal damages
 ```
 
-### 3. Case Law – Ashby v. White (1703)
+### 4. Case Law – Ashby v. White (1703)
 
 **Facts:** The plaintiff was wrongfully prevented from voting, although his preferred candidate won the election.
 
@@ -525,13 +527,22 @@ Trespass even if nothing is damaged
 
 **Principle:** Where a right is actionable *per se*, the infringement itself is sufficient.
 
-### 4. Remedies and Limitations
+### 5. Remedies Available
 
-Remedies include damages, injunction and restitution.
+The principal remedies under the Law of Torts are:
 
-However, mere financial loss without violation of a legal right does not ordinarily provide a remedy. This is known as **Damnum Sine Injuria**.
+1. **Damages:** Monetary compensation awarded to the injured person.
+2. **Injunction:** A court order directing or prohibiting a particular act.
+3. **Specific Restitution:** Restoration of property wrongfully taken or detained.
 
-### 5. Conclusion
+### 6. Limitations
+
+The maxim does not apply to:
+
+- Mere moral or social wrongs.
+- Actual loss without violation of a legal right (*Damnum Sine Injuria*).
+
+### 7. Conclusion
 
 The maxim protects existing rights; it neither creates a right nor guarantees a particular remedy.
 
