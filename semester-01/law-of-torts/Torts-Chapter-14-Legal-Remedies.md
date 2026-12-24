@@ -38,16 +38,23 @@ Winter 2025 CBCS NEP · Q6 · 10 marks; Winter 2024 CBCS NEP · Q6 · 10 marks; 
 
 ### What does this question mean?
 
-What relief can an injured person obtain **through a court**, and what can they lawfully do **without going to court first**? Explain the main remedies in both groups with examples.
+1. What can an injured person ask a court to order?
+2. When can that person act without a court order, and what limits apply?
 
-### 1. Meaning and classification
+### 1. Introduction
 
-A **remedy** is the relief available to a person whose legal right has been violated. A **judicial remedy** comes from a court. An **extra-judicial remedy** allows a person to take limited lawful steps without first going to court.
+Once a legal right is violated, the next question is how to put matters right.
 
-### 2. Judicial remedies
+### 2. Meaning
+
+A **remedy** is legal relief. A **judicial remedy** requires a court order. An **extra-judicial remedy** is a limited step the law permits without first going to court.
+
+### 3. Judicial remedies
 
 1. **Damages:** The court orders the wrongdoer to pay money. It may compensate the injured person for actual loss or award a small sum to recognise a right where proof of loss is unnecessary.
+
 2. **Injunction:** The court may order someone to stop a wrongful act or take a particular step. Sections 36–41 of the Specific Relief Act, 1963 explain when such relief is available.
+
 3. **Specific restitution** (return of the actual property): The person asks for the property itself, not its price. Sections 5–8 of the Act deal with recovery of land and movable property.
 
 **Kinds of injunction**
@@ -56,15 +63,19 @@ A **remedy** is the relief available to a person whose legal right has been viol
 - **Perpetual:** The court grants lasting relief in its final decision.
 - **Mandatory:** The person must take a positive step, such as removing a barrier blocking a path.
 
-### 3. Extra-judicial remedies
+### 4. Extra-judicial remedies
 
 1. **Private defence:** A person may use reasonable force to prevent immediate unlawful harm. Once the danger ends, there is no right to take revenge.
+
 2. **Removal of a trespasser:** An occupier may ask a trespasser to leave. If a person is already in settled possession, the owner must follow legal procedure rather than use force.
+
 3. **Re-entry and recapture:** Peaceful recovery may be lawful. Ownership alone does not allow a person to break locks or threaten others.
-4. **Abatement of nuisance:** Remove only what the law allows. Give notice if required and avoid unnecessary damage.
+
+4. **Abatement of nuisance** (removing the interference yourself): Cut overhanging branches only up to the boundary. Give notice if required and avoid unnecessary damage.
+
 5. **Distress damage feasant** (detaining an animal causing damage): Traditionally, a person could temporarily hold an animal found damaging their land. Today, the applicable cattle laws and local procedures must be followed.
 
-### 4. Distinction
+### 5. Distinction
 
 | Basis | Judicial remedy | Extra-judicial remedy |
 |---|---|---|
@@ -72,7 +83,7 @@ A **remedy** is the relief available to a person whose legal right has been viol
 | Example | Injunction | Lawful abatement |
 | Main limit | Conditions for granting relief | Necessity and proportionality |
 
-### 5. Illustration
+### 6. Illustration
 
 A neighbour’s leaking pipe repeatedly floods a shop. The shopkeeper may claim money for damaged goods and ask the court to stop further flooding.
 
@@ -91,12 +102,7 @@ A neighbour’s leaking pipe repeatedly floods a shop. The shopkeeper may claim 
                                         and necessary
 ```
 
-#### Memory Trick
-
-- **Paisa, rok, vaapsi.** (Damages, injunction, restitution.)
-- **Khud kadam uthao toh kanooni seema mein.** (Self-help must stay within legal limits.)
-
-### 6. Leading cases
+### 7. Leading cases
 
 **Lemmon v. Webb (1895)**
 
@@ -114,9 +120,24 @@ A neighbour’s leaking pipe repeatedly floods a shop. The shopkeeper may claim 
 
 **Principle:** Long use alone did not establish a right to continue the nuisance.
 
-### 7. Conclusion
+### 8. Conclusion
 
-A court can award money, prevent harm or restore property. Self-help is allowed only within legal limits.
+The shopkeeper can claim for damaged goods and seek an order to stop the leak. Self-help must remain within legal limits.
+
+---
+
+### Memory Trick
+
+| Remember | Hindi cue | What it means |
+|---|---|---|
+| Damages | Paisa chahiye? | Compensate for loss. |
+| Injunction | Kaam rokna hai? | Order someone to stop or act. |
+| Restitution | Cheez wapas chahiye? | Restore the specific property. |
+| Self-help | Khud kya kar sakte hain? | Use only lawful and necessary measures. |
+
+**Golden line for examination:** A right to relief does not give the injured person an unrestricted right to use force.
+
+**Exam tip:** Give examples from both groups. For each form of self-help, state the limit that prevents it from becoming a fresh wrong.
 
 **Quick revision:** Court: pay, stop or return. Self-help: lawful, necessary and limited.
 
@@ -133,13 +154,18 @@ Summer 2025 CBCS NEP · Q7 · 10 marks
 
 ### What does this question mean?
 
-What is the difference between **the harm suffered** and **the money awarded by the court**? Explain the main kinds of damages and the purpose of each award.
+1. How does the harm suffered differ from the money a court awards?
+2. What are the main kinds of damages, and what is each award meant to achieve?
 
-### 1. Meaning
+### 1. Introduction
 
-**Damage** means the harm a person suffers. **Damages** mean the money a court awards for a legal wrong.
+A person may suffer a financial loss yet have no right to compensation. The two words in this question describe different things.
 
-### 2. Distinction between damage and damages
+### 2. Meaning
+
+**Damage** means the harm suffered. **Damages** are money awarded by a court for a legal wrong.
+
+### 3. Distinction between damage and damages
 
 | Basis | Damage | Damages |
 |---|---|---|
@@ -148,17 +174,23 @@ What is the difference between **the harm suffered** and **the money awarded by 
 | Example | A fractured wrist | Compensation for treatment and pain |
 | Legal effect | Loss alone does not establish a tort | Nominal damages may be awarded without measurable loss |
 
-### 3. Kinds of damages
+### 4. Kinds of damages
 
 1. **Nominal damages:** The court awards a small amount to recognise a legal right. For example, a person may sue for trespass even if the intruder caused no physical damage to the land.
+
 2. **Compensatory or substantial damages:** The aim is to put the injured person, as far as money can, in the position they would have been in if the wrong had not happened.
+
 3. **Special damages:** The claimant must give details and proof of specific financial losses. Medical bills and records of wages already lost are common examples.
+
 4. **General damages:** Some losses have no fixed price. The court estimates a fair amount for pain, suffering or the loss of enjoyment of life.
+
 5. **Aggravated damages** (compensation for added injury): The way a person commits a wrong can cause extra humiliation or distress. The court may award additional money to compensate for that suffering.
+
 6. **Exemplary or punitive damages** (an exceptional award to punish and deter): In exceptional cases, the law allows the court to punish the wrongdoer and discourage others from acting in the same way. Bad behaviour alone is not enough.
+
 7. **Contemptuous damages:** The claimant wins but receives a token amount because the court disapproves of the claim. Nominal damages, in contrast, recognise a right without expressing disapproval.
 
-### 4. Illustration
+### 5. Illustration
 
 A careless driver injures a tailor’s wrist. The tailor pays medical bills, misses work and continues to feel pain.
 
@@ -183,13 +215,7 @@ Both amounts compensate the tailor. The court cannot award money twice for the s
                       wages lost          suffering
 ```
 
-#### Memory Trick
-
-- **Damage = Kya nuksan hua?** (Harm suffered.)
-- **Damages = Adalat ne kitni rakam di?** (Money awarded.)
-- **Aggravated = Zyada chot ki bharpai. Exemplary = Saza.** (Compensation versus punishment.)
-
-### 5. Leading cases
+### 6. Leading cases
 
 **Ashby v. White (1703)**
 
@@ -207,9 +233,24 @@ Both amounts compensate the tailor. The court cannot award money twice for the s
 
 **Principle:** English law distinguishes compensation for aggravated injury from exceptional punishment through exemplary damages.
 
-### 6. Conclusion
+### 7. Conclusion
 
-Damage is what the person suffers. Damages are what the court awards. The purpose of the award determines the kind of damages.
+The injured wrist is the damage. The court awards damages for treatment, lost earnings and pain.
+
+---
+
+### Memory Trick
+
+| Remember | Hindi cue | What it means |
+|---|---|---|
+| Damage | Kya nuksan hua? | Identify the harm. |
+| Damages | Kitna muawza mila? | Identify the money awarded. |
+| Aggravated | Apmaan se dukh badha? | Compensate for added distress. |
+| Exemplary | Saza dena maksad hai? | Punish in exceptional cases. |
+
+**Golden line for examination:** A small award can recognise a violated right even when the claimant proves no financial loss.
+
+**Exam tip:** Use the tailor’s medical bills for special damages and pain for general damages. Do not count the same loss twice.
 
 **Quick revision:** Damage = harm. Damages = money. Aggravated compensates; exemplary punishes.
 

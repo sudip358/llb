@@ -409,27 +409,35 @@ The maxim Actio Personalis Moritur Cum Persona means that a personal action dies
 
 ### What does this question mean?
 
-If both sides agree to settle a claim, **is the promise enough, or must it be carried out**? Distinguish the agreement from its performance.
+1. What did the parties agree to accept in settlement?
+2. When does their agreement actually end the claim?
 
-### 1. Meaning
+### 1. Introduction
 
-**Accord and satisfaction** means settling a disputed claim by agreement. The terms tell us when the original liability ends.
+Parties can settle a tort claim without waiting for a judgment.
 
-### 2. Distinction
+### 2. Meaning
+
+**Accord** is the settlement agreement. **Satisfaction** is receiving what was agreed in settlement.
+
+### 3. Distinction
 
 | Basis | Accord | Satisfaction |
 |---|---|---|
-| Meaning | Agreement to settle | Acceptance of the agreed substitute |
-| Function | Defines what will suffice | Fulfils the settlement condition |
+| Meaning | Agreement to settle | Receiving the agreed substitute |
+| Function | States what is promised | Completes the settlement |
 
-### 3. Requirements and effect
+### 4. Requirements and effect
 
-1. **Free agreement:** Both sides must know which claim they are settling and agree freely. A person forced to sign a receipt may challenge it.
-2. **Substitute:** The parties may agree on payment, repair or replacement. Is a new promise enough, or must the person first carry it out?
+1. **Free agreement:** Both sides must agree freely. A forced settlement can be challenged.
+
+2. **Substitute:** The parties decide whether a promise alone or actual payment, repair or replacement settles the claim.
+
 3. **Part payment:** A part payment leaves the balance due. Clearly accepting a smaller sum in full settlement may end the claim.
+
 4. **Scope:** The claimant cannot recover twice for the same loss. The settlement covers only the agreed loss.
 
-### 4. Illustration
+### 5. Illustration
 
 A courier damages Pia’s bicycle. Pia agrees to settle only after the courier fits a new wheel. A promise is not enough.
 
@@ -450,24 +458,33 @@ Pia agrees to settle when a new wheel is fitted
         enough
 ```
 
-#### Memory Trick
-
-- **Accord = Kya tay hua?** (Agreed settlement.)
-- **Satisfaction = Jo tay hua, woh mila?** (Agreed performance.)
-
-### 5. Leading case
+### 6. Leading case
 
 **S.K. Sharma v Union of India (Delhi High Court, contract analogy)**
 
 **Facts:** A railway contractor challenged a settlement alleging pressure.
 
-**Judgment:** The court directed arbitration without finally deciding coercion.
+**Judgment:** The court referred the dispute to arbitration (private adjudication) without deciding whether pressure was used.
 
-**Principle:** A signed discharge may require investigation if voluntary consent is disputed.
+**Principle:** A signature alone may not prove free consent.
 
-### 6. Conclusion
+### 7. Conclusion
 
-Once Pia accepts the repair in full settlement, she cannot claim again for that damage.
+The claim ends when the agreed condition is met. Pia required the repair, not just a promise.
+
+---
+
+### Memory Trick
+
+| Remember | Hindi cue | What it means |
+|---|---|---|
+| Accord | Kya tay hua? | What was agreed? |
+| Satisfaction | Woh mila kya? | Was the agreed substitute received? |
+| Scope | Kis nuksan ke liye? | Which loss was settled? |
+
+**Golden line for examination:** The terms of the settlement decide when the original claim ends.
+
+**Exam tip:** Contrast a receipt for part payment with acceptance of the same amount in full settlement.
 
 **Quick revision:** Agree → perform → discharge within the agreed scope.
 

@@ -29,78 +29,96 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ### What does this question mean?
 
-When must an employer answer for an employee’s wrong? Explain the employment relationship, whether the employee was doing the employer’s work and why the law places responsibility on the employer.
+1. **Definition:** Why might an employer have to pay for an employee’s mistake?
+2. **Conditions:** What must the injured person prove about the relationship, the wrong and the work?
+3. **Modern basis:** Why does the law place this risk on the employer even without personal fault?
 
-### 1. Meaning
+---
 
-**Vicarious liability** means that the law holds one person responsible for another’s tort because of their relationship. A master may be liable for a servant’s tort even if the master took care in choosing and supervising the servant.
+### 1. Introduction
 
-### 2. Essential conditions
+A customer injured by a delivery driver may have a claim against both the driver and the business. The business need not have ordered the driver to act carelessly.
 
-1. **Master and servant** (employer and employee): The person who committed the tort must be an employee. Courts ask who directs the work, provides equipment, pays wages and can dismiss the worker. The job title alone does not decide this.
-2. **Independent contractor:** A contractor usually runs a separate business and decides how to do the work. The person who hires the contractor is generally not liable for the contractor’s tort on this ground.
-3. **Commission of a tort:** The claimant must first prove the servant’s tort. For negligence, the servant must owe a duty of care, break that duty and cause damage that the law recognises.
-4. **Course of employment:** The servant must be carrying out the master’s work. The master may have ordered the wrongful act. Or the servant may have done an assigned job in a forbidden way. Being on duty alone is not enough.
+### 2. Meaning of Vicarious Liability
 
-### 3. Effect of disobeying instructions
+**Vicarious liability** means legal responsibility for another person’s tort because of a recognised relationship. A master (employer) may answer for the wrong of a servant (employee) despite taking care in selection and supervision.
 
-| Basis | Forbidden method | Independent act |
+### 3. Essential Conditions
+
+1. **Employment relationship:** Courts examine who directs the work, supplies equipment, pays wages and can dismiss the worker. The job title alone does not decide whether the worker is an employee.
+2. **Independent contractor** (person running a separate business): A contractor generally decides how to complete the work. Hiring one does not ordinarily make the customer liable for the contractor’s tort.
+3. **Proof of a tort:** The injured person must establish the employee’s wrong. For negligence, show that the employee owed a duty of care, broke it and thereby caused legally recognised damage.
+4. **Course of employment** (connection with assigned work): The employer may have authorised the wrongful act itself. Alternatively, the employee may have performed an authorised task in an improper or forbidden way.
+
+### 4. Limits When the Employee Disobeys
+
+| Basis | Forbidden method | Private venture |
 |---|---|---|
-| **Purpose** | Performs the assigned task improperly | Abandons the task for a private purpose |
-| **Liability** | Employer may still answer | Employer ordinarily escapes liability |
+| Purpose | Still doing assigned work | Abandons work for personal reasons |
+| Result | Employer may remain liable | Employer generally escapes liability |
 
-**Detour:** A short detour may still be part of the job. Check its purpose, distance and duration.
+**Detour** (departure from the route): Consider its purpose, distance and duration. A brief diversion need not end employment duties. Being on duty alone is insufficient.
 
-### 4. Modern legal basis
+### 5. Modern Basis of Liability
 
-1. **Enterprise risk:** The employer arranges the work and benefits from it. So the employer should bear the risks it creates, even without giving permission to commit the tort.
-2. **Prevention:** Employers can prevent accidents by providing safer equipment, training workers and supervising them.
-3. **Compensation:** Insurance spreads the cost of injuries. Ability to pay alone does not make the employer liable.
+1. **Business risk:** The employer organises the work and receives its benefits. The business should also bear losses arising from risks that work creates.
+2. **Prevention:** The employer can reduce accidents through safe equipment, training and supervision.
+3. **Compensation:** Insurance allows the business to spread the cost of injuries. Wealth alone does not establish liability.
 
-### 5. Illustration
+### 6. Illustration
 
-Mira tells Dev not to speed while delivering medicines. He speeds to finish her delivery and injures a cyclist. Mira had forbidden speeding, not the delivery. Dev was still doing her work.
+Mira forbids her employee Dev to speed. He speeds to deliver her medicines and injures a cyclist. Mira prohibited speeding, not the delivery. Dev was still doing her work.
 
 #### Visual Explanation
 
 ```text
-      Dev disobeys a driving instruction
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-Wrong way to do the job      Outside the job
-           │                        │
- Speeds on a delivery       Takes a personal
-                                 holiday
-           │                        │
-Employer may be liable   Generally no liability
+      Delivery authorised
+               │
+       Speeding forbidden
+               │
+     Cyclist hurt on delivery
+               │
+     Wrong method, same job
+               │
+       Mira may be liable
 ```
 
-#### Memory Trick
+### 7. Leading Cases
 
-- **Kaam galat tareeke se kiya ya apna kaam kar raha tha?** (Improper method or personal venture?)
+#### Sitaram Motilal Kalal v. Santanuprasad Jaishankar Bhatt (1966)
 
-### 6. Leading cases
-
-**Sitaram Motilal Kalal v Santanuprasad (1966)**
-
-**Facts:** A taxi driver let another man take a driving test in the taxi. The man injured the claimant while the driver was absent.
+**Facts:** A taxi driver let another man use the taxi for a driving test. The man injured the claimant while the driver was absent.
 
 **Judgment:** The Supreme Court majority allowed the owner’s appeal.
 
-**Principle:** The driver’s authority to entrust the taxi for that purpose was not proved. Ownership alone was insufficient.
+**Principle:** No one proved that the driver had authority to lend the taxi for that purpose. Ownership alone was insufficient.
 
-**Pushpabai Purshottam Udeshi v Ranjit Ginning & Pressing Co. (1977)**
+#### Pushpabai Purshottam Udeshi v. Ranjit Ginning & Pressing Co. (1977)
 
-**Facts:** A manager driving on company business negligently caused the death of a passenger he had given a lift.
+**Facts:** A manager driving on company business gave a passenger a lift. His careless driving killed the passenger.
 
 **Judgment:** The Supreme Court held the company liable.
 
-**Principle:** Giving the lift fell within the manager’s ostensible authority in the circumstances.
+**Principle:** In these circumstances, giving a lift fell within the manager’s ostensible authority (authority he appeared to have).
 
-### 7. Conclusion
+### 8. Conclusion
 
-Dev is personally liable. The cyclist may also claim compensation from Mira but cannot collect twice for the same injury.
+Dev remains personally liable. The cyclist may also claim against Mira but cannot collect compensation twice for the same injury.
+
+---
+
+### Memory Trick
+
+| Roman Hindi | English meaning |
+|---|---|
+| Rishta | Establish employment |
+| Galti | Prove the employee’s tort |
+| Kiska kaam? | Check course of employment |
+| Fayda aur jokhim | Business benefits and bears work risks |
+
+**Golden line for examination:** An employer may forbid the method without taking the task outside employment.
+
+**Exam tip:** Contrast the driving test in Sitaram with the manager’s lift in Pushpabai. Give business risk, prevention and insurance separately for the modern basis.
 
 **Quick revision:** Relationship → tort → course of employment.
 
@@ -117,65 +135,82 @@ Dev is personally liable. The cyclist may also claim compensation from Mira but 
 
 ### What does this question mean?
 
-If someone acts on your instructions, when can the law treat their act as yours? Explain why **the authority you gave them** matters.
+1. **Translation:** What does each word of the Latin rule mean?
+2. **Application:** When does a person answer for someone acting on their behalf?
 
-### 1. Meaning of the maxim
+---
+
+### 1. Introduction
+
+A principal (person giving authority) may act through an agent (person acting on another’s behalf).
+
+### 2. Meaning of the Maxim
+
+The Latin maxim (legal principle) **Qui facit per alium facit per se** has seven words:
 
 - **Qui:** He who
-- **Facit:** Does an act
+- **Facit:** Acts
 - **Per:** Through
 - **Alium:** Another
-- **Facit:** Does it
+- **Facit:** Acts
 - **Per:** By
 - **Se:** Himself
 
-**Qui facit per alium facit per se** (one who acts through another acts personally). When an agent acts within authority, the law treats it as the principal’s act.
+Thus, one who acts through another acts personally.
 
-### 2. Application and limits
+### 3. Application
 
-1. **Express authority** (permission given directly): The principal gives an order. If following it violates someone’s rights, the principal cannot simply blame the agent.
-2. **Implied authority** (permission inferred from circumstances): The agent may take the usual steps needed for the job without asking permission each time.
-3. **Personal acts:** The maxim alone does not cover acts done only for the agent’s own benefit.
-4. **Employment:** An employer may be liable for a worker’s wrong method of doing assigned work, even without ordering it.
+1. **Express authority** (direct permission): A principal who orders a wrongful act cannot escape responsibility by blaming the agent.
+2. **Implied authority** (permission inferred from circumstances): An agent may take usual steps needed for the assigned task without fresh instructions.
+3. **Employment:** An employer may answer for an employee’s improper method of doing authorised work even without ordering that method.
 
-### 3. Illustration
+### 4. Limitation
 
-Asha tells her clerk to remove Neha’s crate without permission. Asha may be liable without touching it herself.
+The maxim alone does not cover a purely private act outside the agent’s authority.
+
+### 5. Illustration
+
+Asha orders her clerk to take Neha’s crate without permission. Both may be liable although Asha never touched it.
 
 #### Visual Explanation
 
 ```text
-      Asha orders removal of Neha’s crate
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-       Principal                  Agent
-           │                        │
-  Who authorised it?       Who carried it out?
-           │                        │
-  Asha gave the order     Clerk took the crate
-           │                        │
-May answer for the act   May answer for own tort
+    Asha gives the order
+             │
+    Clerk takes the crate
+             │
+    No permission from Neha
+             │
+    Both may be liable
 ```
 
-#### Memory Trick
+### 6. Leading Case
 
-- **Kisne kaha? Kisne kiya?** (Who authorised and who acted?)
-- **Adhikaar ke andar kaam hua?** (Check the scope of authority.)
+#### Pushpabai Purshottam Udeshi v. Ranjit Ginning & Pressing Co. (1977)
 
-### 4. Leading case
-
-**Pushpabai Purshottam Udeshi v Ranjit Ginning & Pressing Co. (1977)**
-
-**Facts:** A manager driving on company business negligently caused the death of a passenger he had given a lift.
+**Facts:** A manager driving on company business gave a passenger a lift. His careless driving killed the passenger.
 
 **Judgment:** The Supreme Court held the company liable.
 
-**Principle:** Giving the lift fell within the manager’s ostensible authority in the circumstances.
+**Principle:** In these circumstances, giving a lift fell within the manager’s ostensible authority (authority he appeared to have).
 
-### 5. Conclusion
+### 7. Conclusion
 
-Ask what the principal authorised the agent to do.
+Check the scope of the agent’s authority before treating the act as the principal’s.
+
+---
+
+### Memory Trick
+
+| Roman Hindi | English meaning |
+|---|---|
+| Kisne kaha? | Identify the principal |
+| Kisne kiya? | Identify the agent |
+| Kitna adhikaar? | Check the scope of authority |
+
+**Golden line for examination:** A person cannot avoid responsibility for a wrongful order by getting another to carry it out.
+
+**Exam tip:** Begin with Qui, not the printed Quit. Translate both occurrences of facit and per, then explain authority.
 
 **Quick revision:** Through another does not mean for every act of another.
 
@@ -192,56 +227,74 @@ Ask what the principal authorised the agent to do.
 
 ### What does this question mean?
 
-How can one person be legally responsible for another person’s wrong? Use an employer and employee to explain the two main conditions for **vicarious liability**.
+1. **Meaning:** How can a person be liable without committing the wrong personally?
+2. **Conditions:** What connects the employee’s tort to the employer’s work?
 
-### 1. Meaning
+---
 
-**Vicarious liability** means being legally responsible for someone else’s tort. An employer may be liable even without doing, ordering or approving the employee’s wrongful act.
+### 1. Introduction
 
-### 2. Essential conditions
+An injured person may sometimes sue both worker and employer.
 
-1. **Employment:** Courts ask who controls the work and can dismiss the worker. Hiring an independent contractor is usually not enough.
-2. **Tort:** The claimant must prove a tort. In negligence, a breach of the duty of care must cause damage.
-3. **Course of employment:** An employee may do assigned work carelessly or in a forbidden way. The employer may still be liable. A purely private trip usually falls outside employment.
-4. **Basis:** The employer benefits from the business and can insure against the risks it creates.
+### 2. Meaning
 
-### 3. Illustration
+**Vicarious liability** means legal responsibility for another person’s tort because of their relationship. An employer need not have ordered or approved the wrong.
 
-While delivering bread, Zoya reverses carelessly and breaks a shop window. The bakery may also be liable for the damage.
+### 3. Essential Conditions
+
+1. **Employment:** Courts consider who controls the work and can dismiss the worker. Hiring an independent contractor (someone running a separate business) generally does not suffice.
+2. **Tort:** The injured person must prove a wrong. For negligence, a breach of the duty of care must cause damage.
+3. **Course of employment** (doing assigned work): Even a forbidden method of performing the job may make the employer liable.
+
+### 4. Basis and Limit
+
+The employer benefits from the business and can insure against work risks. A purely private trip normally falls outside employment.
+
+### 5. Illustration
+
+During a bread delivery, Zoya reverses carelessly into a shop window. The bakery employing her may also be liable.
 
 #### Visual Explanation
 
 ```text
-     Zoya breaks a window delivering bread
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-    Employee’s act         Employer’s business
-           │                        │
-  Careless reversing         Bakery delivery
-           │                        │
-  Personal liability       Vicarious liability
-                                possible
+     Bakery employs Zoya
+              │
+       Bread delivery
+              │
+    Careless reversing
+              │
+       Broken window
+              │
+    Bakery may be liable
 ```
 
-#### Memory Trick
+### 6. Leading Case
 
-- **Naukri ka rishta aur naukri ka kaam.** (Employment and course of employment.)
-- **Sirf naukar hona kaafi nahin.** (Employment alone is insufficient.)
+#### Sitaram Motilal Kalal v. Santanuprasad Jaishankar Bhatt (1966)
 
-### 4. Leading case
-
-**Sitaram Motilal Kalal v Santanuprasad (1966)**
-
-**Facts:** A taxi driver let another man take a driving test in the taxi. The man injured the claimant while the driver was absent.
+**Facts:** A taxi driver let another man use the taxi for a driving test. The man injured the claimant while the driver was absent.
 
 **Judgment:** The Supreme Court majority allowed the owner’s appeal.
 
-**Principle:** The driver’s authority to entrust the taxi for that purpose was not proved. Ownership alone was insufficient.
+**Principle:** The driver’s authority to lend the taxi for that purpose was not proved. Ownership alone was insufficient.
 
-### 5. Conclusion
+### 7. Conclusion
 
-The owner may sue both but cannot recover twice for the window.
+The shopkeeper may sue both but cannot recover twice for the same loss.
+
+---
+
+### Memory Trick
+
+| Roman Hindi | English meaning |
+|---|---|
+| Naukri | Employment relationship |
+| Nuksan kaise hua? | Prove a tort |
+| Kaam kiska tha? | Link the act to the job |
+
+**Golden line for examination:** A forbidden way of doing the job differs from abandoning the job altogether.
+
+**Exam tip:** Use Sitaram to show why owning the vehicle alone is insufficient. Contrast it with Zoya’s assigned delivery.
 
 **Quick revision:** An employer need not personally commit the wrong.
 

@@ -36,84 +36,96 @@ Winter 2025 CBCS NEP · Q5 · 10 marks; Winter 2024 CBCS NEP · Q7 · 10 marks; 
 
 ### What does this question mean?
 
-When does carelessness become a tort? Explain how the injured person’s own fault affects compensation and how an accident can itself provide evidence of negligence.
+1. When does carelessness become a civil wrong?
+2. For Winter 2024, how does the injured person’s own fault affect compensation?
+3. When can the accident itself suggest negligence? Explain with decided cases.
 
-### 1. Meaning of negligence
+---
 
-A person is negligent when they owe someone a duty to take reasonable care, fail to do so and cause harm. A careless act alone does not give the other person a right to compensation.
+### 1. Introduction
 
-### 2. Essential elements
+A driver who ignores a red light takes a risk. If the driver hits a pedestrian, the pedestrian may sue for negligence without proving that the driver intended harm.
 
-1. **Duty of care:** Did the defendant owe a duty of care to this person? Drivers, for example, must take reasonable care to avoid injuring pedestrians.
-2. **Breach:** Did the defendant take the care that a reasonable person would have taken in the same situation?
-3. **Causation** (link between breach and harm): Would the injury have happened even if the defendant had taken proper care?
-4. **Damage:** The claimant must prove actual harm, such as an injury or damage to property. The type of harm must be reasonably foreseeable (something a reasonable person could expect).
+### 2. Meaning and essentials of negligence
+
+**Negligence** is a tort (civil wrong) in which a person breaks a legal duty to take reasonable care and thereby causes damage.
+
+1. **Duty of care:** The defendant (person sued) must owe a duty to the claimant (person seeking compensation). A driver owes this duty to pedestrians using the road.
+2. **Breach** (failure to perform the duty): The court asks what a reasonably careful person would have done in the same circumstances.
+3. **Causation** (link between breach and injury): Would the injury have occurred even if the defendant had taken proper care?
+4. **Damage:** The claimant must suffer actual harm, such as a fracture. The kind of harm must be reasonably foreseeable (something a reasonable person could expect).
 
 ### 3. Effect of contributory negligence
 
-1. **Claimant’s conduct:** The injured person also failed to take reasonable care for their own safety.
-2. **Causal contribution:** The defendant must show that this failure helped cause the accident or made the injury worse. An unrelated mistake does not count.
-3. **Apportionment** (division of responsibility): The court first decides the full amount of compensation. It then deducts the injured person’s share of the blame. The court does not automatically divide the blame equally.
+1. **Shared fault:** The claimant also failed to take reasonable care for personal safety. The defendant must show that this failure helped cause the accident or increased the injury.
+2. **Reduction:** The court fixes full compensation, then deducts the claimant’s share of responsibility. It does not automatically divide blame equally.
 
 ### 4. Rule of res ipsa loquitur
 
-- **Res** – Thing.
-- **Ipsa** – Itself.
-- **Loquitur** – Speaks.
+- **Res:** Thing.
+- **Ipsa:** Itself.
+- **Loquitur:** Speaks.
 
-**Res ipsa loquitur** (the thing speaks for itself) helps when the injured person cannot show exactly what went wrong. The court may infer negligence from the following facts:
+**Res ipsa loquitur** means “the thing speaks for itself”. This maxim (legal principle) helps a claimant who cannot identify the precise mistake. The court may infer negligence (conclude from the circumstances that someone was careless) when:
 
-- **Unusual occurrence:** This kind of accident does not normally happen when people take proper care.
-- **Control:** The defendant controlled the thing that caused the injury when the carelessness probably occurred.
-- **Alternative causes:** The evidence reasonably rules out other likely causes, such as the injured person’s own actions.
-- **Effect:** The defendant can challenge this inference by showing what precautions were taken or what else caused the accident. The court then considers all the evidence.
+1. **Unusual accident:** Such an event ordinarily does not happen with proper care.
+2. **Control:** The defendant controlled the source of danger when the likely mistake occurred.
+3. **Other causes:** The facts reasonably exclude other likely explanations, such as interference by an outsider.
 
 ### 5. Illustration
 
-A heavy sign falls from a shopfront in calm weather and injures a pedestrian. The pedestrian cannot examine the concealed fittings. The shopkeeper can produce maintenance records to explain the accident.
+A shopkeeper alone maintains a sign above the pavement. It falls in calm weather and injures a passer-by who cannot see which fitting failed.
 
 #### Visual Explanation
 
 ```text
-           Shop sign falls onto a pedestrian
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-      Event             Control           Inference
-        │                  │                  │
-  Calm weather       Shop fittings    No obvious other
-                                            cause
-        │                  │                  │
-  Unusual fall     Shop can explain   Negligence may be
-                                          inferred
+Shopkeeper controls sign
+          ↓
+Sign falls without a storm
+          ↓
+Passer-by hurt → Court may infer neglect
 ```
-
-#### Memory Trick
-
-- **Farz, chook, kaaran, nuksan.** (Duty, breach, causation, damage.)
-- **Ghatna kya kehti hai?** (Does the event support an inference of negligence?)
 
 ### 6. Leading cases
 
-**Donoghue v. Stevenson (1932) – duty of care**
+#### Donoghue v. Stevenson (1932)
 
-**Facts:** A friend bought Mrs Donoghue a sealed drink which she alleged made her ill.
+**Facts:** A woman alleged that a snail in bottled ginger beer bought by her friend made her ill.
 
-**Judgment:** The House of Lords allowed her negligence claim against the manufacturer to proceed.
+**Judgment:** The House of Lords allowed her claim against the manufacturer to proceed.
 
-**Principle:** A manufacturer may owe the ultimate consumer a duty of care without a contract.
+**Principle:** A manufacturer may owe the consumer a duty without a contract.
 
-**Municipal Corporation of Delhi v. Subhagwanti (1966)**
+#### Municipal Corporation of Delhi v. Subhagwanti (1966)
 
-**Facts:** An old clock tower in Chandni Chowk collapsed, killing passers-by.
+**Facts:** A municipal clock tower collapsed, killing passers-by.
 
-**Judgment:** The Supreme Court dismissed the Corporation’s appeals and upheld compensation.
+**Judgment:** The Supreme Court upheld compensation.
 
-**Principle:** An unexplained collapse under the authority’s control justified an inference of negligent maintenance.
+**Principle:** The unexplained collapse supported an inference of negligent maintenance.
 
-### 7. Conclusion
+### 7. Limitations
 
-Negligence explains who is liable. Contributory negligence can reduce compensation. *Res ipsa loquitur* helps the court decide whether someone was negligent.
+The defendant may show adequate precautions or another probable cause. The court weighs all the evidence.
+
+### 8. Conclusion
+
+The maxim helps prove negligence. The claimant’s own fault may reduce compensation.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Farz tha, chook hui | Duty and breach |
+| Chook se nuksan? | Causation and damage |
+| Ghatna kya batati hai? | Inference of negligence |
+| Apni galti kitni? | Proportionate deduction |
+
+**Golden line for examination:** The accident may reveal a breach of duty even when the injured person cannot identify the precise mistake.
+
+**Exam tip:** Use Donoghue for duty and Subhagwanti for proof. Include the separate deduction point for Winter 2024.
 
 **Quick revision:** Duty → breach → cause → damage. The maxim helps prove negligence; it does not replace every element.
 
@@ -127,54 +139,75 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### What does this question mean?
 
-Why might a court reject a negligence claim even after someone suffers harm? Distinguish **a missing part of the claim** from a legal defence.
+1. Which missing facts can defeat a negligence claim?
+2. How does a legal defence differ from a failure to prove negligence?
 
-### 1. Meaning
+---
 
-A negligence claim can fail for two reasons. The injured person may fail to prove the claim, or the defendant may establish a legal defence.
+### 1. Introduction
 
-### 2. Grounds on which the claim may fail
+An accident may cause serious injury even when nobody has been careless.
 
-1. **No duty:** The defendant had no legal duty to protect this particular person from the danger in question.
-2. **No breach:** The defendant took reasonable care. The law does not require every possible safety measure.
-3. **No causation:** The injury would have happened even if the defendant had taken proper care.
-4. **No recoverable damage:** The claimant suffered no actual harm, or the type of harm was too remote (not reasonably foreseeable).
-5. **Voluntary acceptance of risk:** A person who freely agreed to take the particular risk may lose the right to claim. Simply knowing about the danger is not enough.
+### 2. Meaning
 
-### 3. Illustration
+**Negligence** means breaking a legal duty to take reasonable care and thereby causing harm. A defence gives a separate legal reason to escape liability (legal responsibility).
 
-A taxi arrives late for a hospital appointment. The clinic had already cancelled the appointment. Even an on-time taxi would not have helped the patient.
+### 3. Why a claim may fail
+
+1. **No duty:** The law did not require the person sued to protect this particular person from that danger.
+2. **No breach** (failure of duty): The person took the precautions a reasonable person would take. The law does not demand protection against every possible accident.
+3. **No causal link:** Proper care would not have prevented the injury.
+4. **No recoverable damage:** No actual harm occurred, or the kind of harm was too remote (not reasonably predictable).
+5. **Free consent:** The injured person freely agreed to accept that particular risk without holding the other person responsible.
+
+### 4. Illustration
+
+A taxi arrives late. The clinic had already cancelled the appointment. Arriving on time would have made no difference.
 
 #### Visual Explanation
 
 ```text
-         Taxi arrives late
-                  ↓
-  Imagine the taxi arrived on time
-                  ↓
-    Clinic had already cancelled
-                  ↓
-      Same outcome either way
-                  ↓
-Delay did not cause the missed visit
+Clinic cancels visit
+        ↓
+Taxi arrives late
+        ↓
+Visit already impossible
+        ↓
+Delay did not cause loss
 ```
 
-#### Memory Trick
+### 5. Case law
 
-- **Galti hatao, nateeja badla?** (Would the result change without the breach?)
-- **Wahi nateeja toh kaaran par sawaal.** (Same outcome casts doubt on causation.)
+#### Latimer v. AEC Ltd. (1953)
 
-### 4. Case law – Latimer v. AEC Ltd. (1953)
+**Facts:** After flooding, a factory used all available sawdust. A worker slipped.
 
-**Facts:** A factory used available sawdust after flooding left its floor slippery. A worker fell.
-
-**Judgment:** The House of Lords found the precautions reasonable.
+**Judgment:** The House of Lords found no breach.
 
 **Principle:** Reasonable care did not require closing the factory.
 
-### 5. Conclusion
+### 6. Limitations
 
-If the injured person was also careless, the court usually reduces compensation rather than rejecting the whole claim.
+Knowing of danger does not prove consent. Shared fault usually reduces compensation.
+
+### 7. Conclusion
+
+Check the missing element before considering a defence.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Farz tha? | Was there a duty? |
+| Savdhani li? | Was care reasonable? |
+| Phir bhi hota? | Would it happen anyway? |
+| Khatra maana ya bas jaana? | Consent versus knowledge |
+
+**Golden line for examination:** Failure to prove negligence and a successful defence are different reasons for rejecting a claim.
+
+**Exam tip:** Use the taxi for lack of causation and Latimer for lack of breach.
 
 **Quick revision:** No breach, no cause and a true defence are different arguments.
 
@@ -191,56 +224,73 @@ Summer 2024 CBCS NEP · Q1(d) · 5 marks inferred
 
 ### What does this question mean?
 
-What happens if the injured person’s own carelessness contributed to the accident or made the injury worse? Explain how the court decides **how much compensation to deduct**.
+1. When does the injured person share responsibility?
+2. How does the court calculate the deduction from compensation?
 
-### 1. Meaning
+---
 
-**Contributory negligence** means that the injured person’s own carelessness also helped cause the injury or made it worse.
+### 1. Introduction
 
-### 2. Essentials and effect on compensation
+When both sides make mistakes, the court must decide how each mistake affected the injury.
 
-1. **Fault of the defendant:** The defendant must be partly responsible. Otherwise there is no blame to divide.
-2. **Fault of the claimant:** The injured person also failed to take the care a reasonable person would have taken for their own safety.
-3. **Connection with the injury:** The defendant must show how the claimant’s mistake contributed to the injury. A mistake unrelated to the accident is not enough.
-4. **Reduction of damages:** The court calculates full compensation and then deducts the claimant’s share of the blame. If the claimant was one-quarter responsible, the court deducts one-quarter of the award.
+### 2. Meaning
 
-### 3. Illustration
+**Contributory negligence** means that the claimant (person seeking compensation) failed to take reasonable care for personal safety and thereby contributed to the harm.
 
-A speeding driver hits a pedestrian who crosses without looking. The court asks whether the driver could have stopped and whether the pedestrian could have avoided the collision.
+### 3. Conditions and effect
+
+1. **Other party’s fault:** The defendant (person sued) must have failed to take reasonable care and caused harm.
+2. **Claimant’s fault:** Compare the claimant’s conduct with what a reasonably careful person would have done in that situation.
+3. **Connection:** The defendant must show that this carelessness helped cause the accident or made the injury worse.
+4. **Apportionment** (division of responsibility): The court assesses full compensation and deducts the claimant’s share of fault.
+
+### 4. Illustration
+
+A speeding driver hits a pedestrian crossing without looking. If looking would have prevented the collision, the pedestrian may share responsibility. Suppose the court puts the pedestrian’s fault at one quarter. The driver must then pay three quarters of the assessed loss.
 
 #### Visual Explanation
 
 ```text
-           Driver hits a pedestrian
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-    Driver’s fault         Pedestrian’s fault
-           │                        │
-       Speeding          Crossed without looking
-           │                        │
- Did speed contribute?        Did crossing
-                               contribute?
-           │                        │
-   Assess full loss      Deduct claimant’s share
+Driver speeds + pedestrian looks away
+                 ↓
+      Both mistakes contribute
+                 ↓
+      Assess pedestrian’s share
+                 ↓
+          Reduce compensation
 ```
 
-#### Memory Trick
+### 5. Case law
 
-- **Apni galti ka kitna hissa?** (What share of fault belongs to the claimant?)
-- **Utna hissa muawze se ghatao.** (Reduce the award proportionately.)
+#### T.O. Anthony v. Karvarnan (2008)
 
-### 4. Case law – T.O. Anthony v. Karvarnan (2008)
+**Facts:** An injured bus driver challenged an equal division of blame after a collision.
 
-**Facts:** An injured bus driver challenged the finding that he was equally responsible for a collision.
+**Judgment:** The Supreme Court reduced his share from 50% to 25%.
 
-**Judgment:** The Supreme Court reduced his share of responsibility from 50% to 25%.
+**Principle:** Evidence determines each person’s share.
 
-**Principle:** The deduction must reflect the claimant’s actual contribution to the accident.
+### 6. Limitations
 
-### 5. Conclusion
+An unrelated mistake justifies no deduction.
 
-The claimant’s share of responsibility determines the deduction.
+### 7. Conclusion
+
+Shared fault generally reduces compensation rather than defeating the claim.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Dono se chook | Fault on both sides |
+| Chot se rishta? | Connection with injury |
+| Jitni galti utni katauti | Deduct the claimant’s share |
+
+**Golden line for examination:** Only carelessness that contributes to the harm can reduce the award.
+
+**Exam tip:** In Anthony, 25% was the deduction, not the amount payable.
 
 **Quick revision:** The victim shares fault, so the award falls.
 
@@ -254,61 +304,79 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### What does this question mean?
 
-Two drivers cause one accident. How does the claim of an **innocent passenger** differ from the claim of a driver who was partly at fault?
+1. When are several people responsible for the same injury?
+2. How does the injured person’s own fault change the claim?
+3. Who must pay, and how much?
 
-### 1. Meaning
+---
 
-**Composite negligence** occurs when two or more people cause the same injury through their carelessness. The injured person is not at fault, and the injury cannot be divided into separate parts.
+### 1. Introduction
 
-### 2. Distinction from contributory negligence
+One road accident may give an innocent passenger and a careless driver different rights to compensation.
+
+### 2. Meaning
+
+**Composite negligence** occurs when two or more people negligently cause one indivisible injury (harm that cannot be separated into distinct parts) to someone without fault.
+
+### 3. Differences
 
 | Basis | Composite negligence | Contributory negligence |
 |---|---|---|
-| Who was careless? | Two or more wrongdoers | The claimant and a defendant |
-| Claimant’s fault | None | Contributed to the injury |
-| Recovery | Full compensation, but only once | Reduced according to the claimant’s share |
-| Apportionment | Concerns contribution between wrongdoers | Directly affects the claimant’s award |
+| Fault | Several wrongdoers | Injured person and another person |
+| Injured person | Did not contribute | Helped cause or worsen the injury |
+| Recovery | Full compensation | Reduced in proportion to the injured person’s share of fault |
+| Division of fault | Settles accounts between wrongdoers | Directly reduces the award |
 
-### 3. Effect of joint and several liability
+### 4. Who pays in composite negligence?
 
-1. **Choice of defendant:** The injured person may claim the whole amount from any one of the people responsible, or sue them together.
-2. **No double recovery:** The injured person cannot collect twice for the same loss.
-3. **Contribution:** A defendant who pays more than their fair share may ask the other wrongdoer to pay their part.
+1. **Joint and several liability** (each answers for the whole loss): The victim may sue any or all responsible persons for full compensation.
+2. **Contribution** (repayment of another’s share): Someone paying more than their share may recover the excess from others responsible.
 
-### 4. Illustration
+### 5. Illustration
 
-Two careless drivers collide. A passenger who did nothing wrong can claim full compensation. An injured driver’s own share of fault will reduce that driver’s compensation.
+Two careless drivers collide. An innocent passenger may recover fully. An injured driver’s own fault reduces that driver’s award.
 
 #### Visual Explanation
 
 ```text
-         Two careless drivers collide
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-  Innocent passenger     Injured careless driver
-           │                        │
- Composite negligence    Contributory negligence
-           │                        │
-  Full recovery once        Deduct own share
+Two careless drivers collide
+             ↓
+Passenger           Driver
+No fault            Shares fault
+Full award          Reduced award
 ```
 
-#### Memory Trick
+### 6. Case law
 
-- **Contributory = Peedit ki bhi galti.** (Claimant shares fault.)
-- **Composite = Kai logon ki galti, peedit nirdosh.** (Multiple wrongdoers, innocent claimant.)
+#### Khenyei v. New India Assurance Co. Ltd. (2015)
 
-### 5. Case law – Khenyei v. New India Assurance Co. Ltd. (2015)
+**Facts:** A bus and a truck collided through both drivers’ negligence.
 
-**Facts:** Negligent driving by two drivers caused an accident.
+**Judgment:** The Supreme Court allowed full recovery from either liable party.
 
-**Judgment:** The Supreme Court allowed recovery of the whole award from any liable joint tortfeasor.
+**Principle:** Dividing responsibility cannot limit the innocent victim’s recovery.
 
-**Principle:** The defendants’ respective shares do not restrict the innocent claimant’s recovery.
+### 7. Limitation
 
-### 6. Conclusion
+Nobody may recover twice for the same loss.
 
-Was the claimant also at fault?
+### 8. Conclusion
+
+The injured person’s role determines the deduction.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Yatri ki galti nahi | Composite: innocent passenger |
+| Driver ki bhi galti | Contributory: careless claimant |
+| Poora ek se, do baar nahi | Full recovery once |
+
+**Golden line for examination:** In composite negligence the wrongdoers share responsibility, but the innocent victim need not split the claim.
+
+**Exam tip:** Compare the passenger and the driver in the same collision. Identify who is claiming before dividing fault.
 
 **Quick revision:** Victim at fault: contributory. Innocent victim, several wrongdoers: composite.
 
@@ -325,62 +393,78 @@ Summer 2025 CBCS NEP · Q1(d) · 5 marks inferred
 
 ### What does this question mean?
 
-What does **“the thing speaks for itself”** mean? Explain when a court may infer negligence from an accident and how the defendant can challenge that inference.
+1. What does the Latin expression mean?
+2. Which facts allow the court to infer negligence?
+3. How can the person sued answer that suspicion?
 
-### 1. Meaning
+---
 
-**Res ipsa loquitur** (the thing speaks for itself).
+### 1. Introduction
 
-- **Res** – Thing.
-- **Ipsa** – Itself.
-- **Loquitur** – Speaks.
+An injured person may know what happened without knowing which precaution someone failed to take.
 
-The court may infer negligence from the accident even if the injured person cannot explain exactly what went wrong.
+### 2. Meaning
 
-### 2. Conditions for application
+- **Res:** Thing.
+- **Ipsa:** Itself.
+- **Loquitur:** Speaks.
 
-1. **Nature of the accident:** This kind of accident would not normally happen if proper care were taken.
-2. **Control:** The defendant was in charge of the thing that caused the injury when the carelessness probably occurred.
-3. **Other explanations:** The facts reasonably rule out other likely causes, such as an outsider interfering with the equipment.
+**Res ipsa loquitur** means “the thing speaks for itself”. This maxim (legal principle) allows a court to infer negligence (draw a conclusion of carelessness from surrounding facts).
 
-### 3. Effect of the maxim
+### 3. Conditions
 
-The defendant gets a chance to explain what happened. For example, inspection records may show that the equipment was properly maintained. The court weighs this explanation against the circumstances of the accident.
+1. **Unusual event:** The accident ordinarily would not happen if reasonable care were taken.
+2. **Control:** The defendant (person sued) controlled the thing causing harm when the probable mistake occurred.
+3. **Other causes:** The circumstances reasonably rule out other likely causes, including interference by the injured person or a stranger.
 
 ### 4. Illustration
 
-A sealed crate falls from a warehouse hoist and injures a pedestrian. Only warehouse staff operated the hoist. The pedestrian cannot tell which fastening failed.
+A hotel alone maintains a ceiling fan. During normal use it falls on a guest. The guest cannot identify which fitting failed. Unless another likely cause appears, the court may ask the hotel to explain its maintenance practices.
 
 #### Visual Explanation
 
 ```text
-Crate falls from a warehouse hoist
-                ↓
-Unusual event + control by staff
-                ↓
-Is there a credible alternative cause?
-├─ Yes → Weigh that explanation
-└─ No  → Negligence may be inferred
+Hotel controls fittings
+         ↓
+Fan falls during normal use
+         ↓
+No sign of interference
+         ↓
+Court may infer negligence
 ```
-
-#### Memory Trick
-
-- **Ghatna khud bolti hai.** (The thing speaks for itself.)
-- **Andaaza hai, aakhri faisla nahin.** (An inference, not automatic liability.)
 
 ### 5. Case law
 
-**Municipal Corporation of Delhi v. Subhagwanti (1966)**
+#### Municipal Corporation of Delhi v. Subhagwanti (1966)
 
-**Facts:** An old clock tower in Chandni Chowk collapsed, killing passers-by.
+**Facts:** An old municipal clock tower collapsed in Chandni Chowk, killing passers-by.
 
-**Judgment:** The Supreme Court dismissed the Corporation’s appeals and upheld compensation.
+**Judgment:** The Supreme Court upheld compensation against the Corporation.
 
-**Principle:** An unexplained collapse under the authority’s control justified an inference of negligent maintenance.
+**Principle:** The unexplained collapse supported an inference of negligent maintenance.
 
-### 6. Conclusion
+### 6. Limitations
 
-The maxim suggests negligence; it does not guarantee compensation.
+The defendant may show proper inspection and repair or establish another probable cause. The court weighs this explanation against all the evidence.
+
+### 7. Conclusion
+
+The maxim helps prove negligence without making liability automatic.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Cheez khud bolti hai | The thing speaks for itself |
+| Kiske haath mein thi? | Control at the relevant time |
+| Koi aur wajah? | Alternative cause |
+| Safai bhi suno | Consider the explanation |
+
+**Golden line for examination:** The accident may point to negligence without revealing the precise act of carelessness.
+
+**Exam tip:** Use “may infer” rather than “must presume”. Show how inspection records might answer the inference.
 
 **Quick revision:** Unusual event + control + no better explanation.
 
@@ -397,73 +481,90 @@ Nov 2023 (scheme unconfirmed) · Q3 · 10 marks
 
 ### What does this question mean?
 
-Decide whether the Municipal Corporation is liable for the clock tower collapse. Can the victims rely on the accident itself as evidence, and who can claim compensation for injuries and deaths?
+1. What civil wrong may the Municipal Corporation have committed?
+2. Which legal principle helps the victims prove it without identifying the exact defect?
+3. Who may claim for injuries and who may sue after a death?
 
-### 1. Facts and issues
+---
 
-An old clock tower in poor condition collapses in a busy market. The Municipal Corporation looks after it. Several people die and others are injured.
+### 1. Introduction
 
-1. Did the Corporation commit the tort of negligence?
-2. Can the victims establish negligence without identifying the exact structural defect?
-3. Who may claim compensation?
+The Municipal Corporation maintained an old, dilapidated clock tower in a busy market. It suddenly collapsed, killing some people and injuring others. The issue is whether reasonable care could have prevented these deaths and injuries.
 
-### 2. Nature of the wrong – negligence
+### 2. Meaning and nature of the wrong
 
-**Negligence** means failing to take reasonable care and causing harm as a result. Here, the question is whether the Corporation failed to inspect the tower, repair it or protect the public from danger.
+The likely wrong is **negligence**, a tort (civil wrong) committed when someone breaks a duty to take reasonable care and thereby causes harm.
 
-- **Duty:** The Corporation knew that people used the market every day. It could reasonably expect that falling bricks or stones would injure them.
-- **Breach:** An old tower showing signs of damage needs regular checks by someone who understands the structure. Looking at it from the street may not reveal weak supports inside.
-- **Causation and damage:** Parts of the tower fell on people in the market. Timely inspection and repairs were meant to prevent this very danger.
+1. **Duty:** The Corporation maintained the tower. It could reasonably expect falling masonry (bricks or stonework) to injure people passing through the crowded market.
+2. **Breach** (failure to perform the duty): The tower’s age and condition called for regular expert inspection. Looking up from the street might not reveal weakness inside the structure. The Corporation should repair dangerous defects or keep people away until the tower is safe.
+3. **Cause and damage:** The collapse caused deaths and injuries. These are precisely the dangers that timely inspection and repair should prevent.
 
-### 3. Applicable maxim – res ipsa loquitur
+### 3. Applicable maxim (legal principle)
 
-- **Res** – Thing.
-- **Ipsa** – Itself.
-- **Loquitur** – Speaks.
+- **Res:** Thing.
+- **Ipsa:** Itself.
+- **Loquitur:** Speaks.
 
-**Res ipsa loquitur** (the thing speaks for itself) helps the victims here. They may rely on the circumstances of the collapse even if they cannot identify the exact crack or weak support.
+**Res ipsa loquitur** means “the thing speaks for itself”. The court may infer negligence (conclude from the circumstances that proper care was missing) even if nobody can identify the exact defect.
 
-### 4. Application to the given facts
+### 4. Illustration: application to the given facts
 
-1. **Unusual event:** A properly maintained tower does not normally collapse in ordinary conditions.
-2. **Control and evidence:** The Corporation was responsible for the tower. It could show when experts inspected the building, what defects they found and what repairs followed. Passers-by had no access to these records.
-3. **Possible rebuttal:** The Corporation could show that careful inspections could not have revealed the danger. It could also show that an exceptional event caused the collapse despite reasonable precautions. The question mentions no such explanation.
+1. **Unusual event:** A properly maintained tower ordinarily does not collapse without some outside cause.
+2. **Control:** The Corporation was responsible for maintenance. It could produce inspection reports and repair records unavailable to passers-by.
+3. **Other causes:** Nothing suggests that the victims interfered with the tower or that an exceptional event brought it down.
+
+#### Visual Explanation
 
 #### Visual Explanation
 
 ```text
-            Municipal clock tower collapses
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-      Duty             Evidence            Remedy
-        │                  │                  │
-   Inspect and     Unexplained fall      Who claims?
-     repair
-        │                  │                  │
-  Public safety    Negligence may be    Survivors or
-                       inferred        representatives
+Corporation maintains old, unsafe tower
+                  ↓
+       Collapse in busy market
+                  ↓
+      Court may infer negligence
+          ↙                 ↘
+     Survivors            Deaths
+     Own claims       Representative sues
 ```
 
-#### Memory Trick
+### 5. Leading case
 
-- **Tower kisne sambhala? Jaanch kab hui?** (Control and inspection.)
-- **Kaun ghayal hua? Kis parivaar ka sahaara gaya?** (Identify injuries and loss of support.)
+#### Municipal Corporation of Delhi v. Subhagwanti (1966)
 
-### 5. Leading case – Municipal Corporation of Delhi v. Subhagwanti (1966)
+**Facts:** An eighty-year-old clock tower collapsed in Chandni Chowk. Its upper storey had outlasted its expected life.
 
-**Facts:** An eighty-year-old clock tower in Chandni Chowk collapsed. Evidence showed that its upper storey had outlasted its expected structural life.
+**Judgment:** The Supreme Court dismissed the Corporation’s appeals and upheld compensation.
 
-**Judgment:** The Supreme Court dismissed the Corporation’s appeals and upheld the compensation awards.
+**Principle:** The Corporation had to arrange careful, periodic inspections. The collapse supported an inference of negligence.
 
-**Principle:** The authority responsible for the structure had a duty to inspect it carefully and periodically. The collapse justified an inference of negligence.
+### 6. Who can claim compensation?
 
-### 6. Remedies and decision
+1. **Injured survivors:** Each may sue for medical expenses, lost earnings and pain and suffering caused by the collapse.
+2. **Deaths:** Under Section 1A of the Fatal Accidents Act, 1855, the deceased’s executor, administrator or representative (person legally acting for the deceased) may sue if the deceased could have recovered compensation had they survived. The claim benefits the spouse, parents and children for proven financial loss, such as lost support.
 
-- **Injured survivors:** They may claim medical expenses, lost earnings and compensation for pain and suffering.
-- **Fatalities:** A person who has died cannot sue. The proper legal representative may claim compensation for eligible dependants who lost financial support because of the death.
+### 7. Limitations
 
-The Corporation is likely to be liable unless it gives convincing evidence against the inference of negligence. Each claimant must prove the loss for which they seek compensation.
+The Corporation may show that proper inspections could not have revealed the danger or that an unavoidable event caused the collapse.
+
+### 8. Conclusion
+
+The Corporation is likely liable on these facts. Each claim requires proof of loss.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Purana tower, jaanch zaroori | Age calls for inspection |
+| Minar giri, wajah kya? | Collapse calls for explanation |
+| Ghayal khud maange | Survivors claim personally |
+| Maut par pratinidhi | Representative sues for family loss |
+
+**Golden line for examination:** The victims need not identify the precise structural defect if the circumstances reasonably point to negligent maintenance.
+
+**Exam tip:** Keep the tower’s exact age in the reported case only. For deaths, distinguish the person filing from the family members benefiting.
 
 **Quick revision:** Control → duty to inspect → unexplained collapse → inference → separate claims.
 

@@ -33,17 +33,23 @@ Nov 2022 (scheme unconfirmed) · Q1(e) · 5 marks inferred; Summer 2025 CBCS NEP
 
 Even if someone caused a loss, must they pay for every consequence? Explain the difference between an unexpected **kind of harm** and an unexpectedly **serious injury**.
 
-### 1. Meaning
+### 1. Introduction
 
-**Remoteness of damage** limits the losses a defendant must pay for. Even a loss caused by the defendant may be too remote.
+A wrongdoer need not pay for every consequence of a wrong.
 
-### 2. Tests of remoteness
+### 2. Meaning
+
+**Remoteness of damage** sets a legal limit on which losses the injured person can recover.
+
+### 3. Tests of remoteness
 
 1. **Direct consequence:** Under the older rule in *Re Polemis*, the defendant answered for direct consequences, even if the kind of harm was unexpected.
+
 2. **Reasonable foreseeability:** In negligence, could a reasonable person have expected this type of harm? The exact way it happened need not have been predictable.
+
 3. **Thin skull rule** (take the victim as found): If a bodily injury was reasonably foreseeable, the defendant cannot escape responsibility just because the victim was unusually vulnerable.
 
-### 3. Illustration
+### 4. Illustration
 
 A driver hits a pedestrian with fragile bones. The driver may be liable for a severe fracture even if most people would suffer less harm.
 
@@ -58,12 +64,7 @@ Was bodily injury reasonably foreseeable?
          └─ Unexpected severity alone is no defence
 ```
 
-#### Memory Trick
-
-- **Nuksan ka prakaar ya uski had?** (Kind of damage or its extent?)
-- **Chot ka andaaza zaroori, poori gambhirta ka nahin.** (Foresee the kind, not the exact severity.)
-
-### 4. Leading cases
+### 5. Leading cases
 
 **The Wagon Mound (No. 1) (1961)**
 
@@ -81,9 +82,23 @@ Was bodily injury reasonably foreseeable?
 
 **Principle:** Unusual severity does not excuse liability.
 
-### 5. Conclusion
+### 6. Conclusion
 
-Ask what kind of harm was foreseeable, not how serious it would be.
+The kind of injury must be foreseeable, not its exact severity.
+
+---
+
+### Memory Trick
+
+| Remember | Hindi cue | What it means |
+|---|---|---|
+| Kind | Kaisi chot? | Was this type of injury foreseeable? |
+| Extent | Kitni gehri? | Unexpected severity alone is no defence. |
+| Victim | Pehle se kamzor? | Take the victim as found. |
+
+**Golden line for examination:** A foreseeable injury does not become too remote merely because the victim suffered more than expected.
+
+**Exam tip:** Use The Wagon Mound for the kind of harm and Smith for the extent of harm.
 
 **Quick revision:** Foresee the kind, not the exact extent.
 
@@ -102,18 +117,25 @@ Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
 How do you show that the defendant’s mistake actually caused the injury? Start by asking: **Would the same harm have happened if the defendant had taken proper care?**
 
-### 1. Meaning
+### 1. Introduction
 
-**Causation** means the link between a wrongful act and the harm suffered. A person who breaks a legal duty is not responsible for everything that happens afterwards.
+A careless act followed by an injury does not automatically establish liability.
 
-### 2. How causation is established
+### 2. Meaning
+
+**Causation** means the link between the defendant’s wrongful conduct and the harm suffered by the claimant.
+
+### 3. How causation is established
 
 1. **Factual causation** (the “but for” test): Imagine that the defendant had taken proper care. Would the same injury still have happened?
+
 2. **Effect of the answer:** If yes, the breach usually did not cause the injury. If proper care would have prevented it, the breach was a cause of the injury.
+
 3. **Intervening events:** A new and independent event may break the chain of causation. An ordinary attempt to escape danger usually does not.
+
 4. **Remoteness:** The court also asks whether a reasonable person could have expected this kind of harm, even if the exact result was unexpected.
 
-### 3. Illustration
+### 4. Illustration
 
 A shopkeeper leaves a loose step unrepaired. A customer trips on it and breaks her wrist. She would not have fallen if the step had been secure.
 
@@ -128,12 +150,7 @@ Would a secure step have prevented the fall?
          └─ Check later events and remoteness
 ```
 
-#### Memory Trick
-
-- **Chook hata kar socho.** (Imagine reasonable care instead.)
-- **Kya tab bhi wahi hota?** (Would the same harm still occur?)
-
-### 4. Case law – Barnett v. Chelsea and Kensington Hospital (1969)
+### 5. Case law – Barnett v. Chelsea and Kensington Hospital (1969)
 
 **Facts:** A hospital sent a poisoned patient home without examination.
 
@@ -141,9 +158,23 @@ Would a secure step have prevented the fall?
 
 **Principle:** Breach and causation require separate proof.
 
-### 5. Conclusion
+### 6. Conclusion
 
-The claimant must show how the defendant’s failure caused the injury.
+In negligence, the claimant must show that the breach made a difference to the outcome.
+
+---
+
+### Memory Trick
+
+| Remember | Hindi cue | What it means |
+|---|---|---|
+| Breach | Kya galti hui? | Identify the failure. |
+| But for | Galti na hoti toh? | Would the injury still have happened? |
+| Later event | Beech mein kya hua? | Check for an independent cause. |
+
+**Golden line for examination:** An event that happened first did not necessarily cause what happened next.
+
+**Exam tip:** In Barnett, separate the hospital’s failure to examine the patient from the evidence about whether treatment could have saved him.
 
 **Quick revision:** Would the result change without the breach?
 
@@ -162,24 +193,29 @@ Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred
 
 When does a later event break the link between the original wrong and a further injury? Explain which harm the first wrongdoer may still have to pay for.
 
-### 1. Meaning
+### 1. Introduction
 
-**Novus actus interveniens** (a new intervening act).
+A later event can change who is responsible for further harm.
 
-- **Novus** – New.
-- **Actus** – Act.
-- **Interveniens** – Intervening.
+### 2. Meaning
 
-Sometimes a new event causes further harm. The original wrongdoer may not have to pay for that later harm.
+**Novus actus interveniens** means a new act that intervenes and breaks the chain of causation.
 
-### 2. When does the chain break?
+- **Novus:** New.
+- **Actus:** Act.
+- **Interveniens:** Intervening.
+
+### 3. When does the chain break?
 
 1. **Independence:** Did the later event create a new cause of injury? The fact that it happened later is not enough.
-2. **Foreseeability:** A normal response to danger, such as trying to rescue someone, usually does not break the chain.
-3. **Claimant’s conduct:** If the injured person takes a fresh and highly unreasonable risk, that decision may become the real cause of the later injury.
-4. **Extent of liability:** Even if the chain breaks, the original wrongdoer remains responsible for the injury already caused.
 
-### 3. Illustration
+2. **Foreseeability:** A normal response to danger, such as trying to rescue someone, usually does not break the chain.
+
+3. **Claimant’s conduct:** If the injured person takes a fresh and highly unreasonable risk, that decision may become the real cause of the later injury.
+
+4. **Extent of liability:** Separate the first injury from the later loss. Only the later loss is in dispute.
+
+### 4. Illustration
 
 A pedestrian jumps aside to avoid a careless driver and sprains an ankle. Jumping to safety was a reasonable reaction, so the driver may still be liable.
 
@@ -201,12 +237,7 @@ Pedestrian jumps aside    Fresh risk displaces
         sprain                 recoverable
 ```
 
-#### Memory Trick
-
-- **Baad mein hua ya naya kaaran bana?** (Later event or independent new cause?)
-- **Kadi tooti toh kis nuksan ke liye?** (Which later harm falls outside liability?)
-
-### 4. Case law – McKew v. Holland, Hannen and Cubitts (1969)
+### 5. Case law – McKew v. Holland, Hannen and Cubitts (1969)
 
 **Facts:** Knowing his injured leg could give way, the claimant attempted steep stairs without a handrail.
 
@@ -214,9 +245,23 @@ Pedestrian jumps aside    Fresh risk displaces
 
 **Principle:** His unreasonable conduct broke the chain on those facts.
 
-### 5. Conclusion
+### 6. Conclusion
 
-Ask whether the new event took the place of the original wrong as the cause of further harm.
+The original wrongdoer remains liable for the first injury even if a new cause produces the second.
+
+---
+
+### Memory Trick
+
+| Remember | Hindi cue | What it means |
+|---|---|---|
+| First injury | Pehle kya hua? | Identify the original harm. |
+| New event | Beech mein kya badla? | Was the later act independent? |
+| Further injury | Doosri chot kis se lagi? | Decide who caused the additional harm. |
+
+**Golden line for examination:** A later act breaks the chain only if it displaces the original wrong as the legal cause of further harm.
+
+**Exam tip:** Compare a reasonable escape from danger with an independent and highly unreasonable choice.
 
 **Quick revision:** New cause, not merely a later event.
 

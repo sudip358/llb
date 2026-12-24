@@ -31,92 +31,108 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 ### What does this question mean?
 
-When can someone claim compensation from the government for a wrong committed by its employee? Trace how Indian courts have dealt with **sovereign immunity** and its limits.
+1. **Meaning:** Can the government avoid paying compensation simply because its employee was on official duty?
+2. **Development:** How did the courts change the rule from the P&O case onwards?
+3. **Present relevance:** Does the same defence apply to an ordinary tort suit and a claim for violation of fundamental rights?
 
-### 1. Meaning and constitutional basis
+---
 
-**Sovereign immunity** (limited protection from civil liability) means that the State may defend a claim for damages by showing that the act involved certain powers that only the government can use.
+### 1. Introduction
 
-1. **Origin:** The old English rule said “the King can do no wrong”. But the East India Company did not have full protection when it carried on business.
-2. **Article 300:** The Union of India and each State can sue and be sued in their own names. Earlier rules on liability continue unless a law changes them. This article alone does not prove negligence.
-3. **General rule:** Like a private employer, the State may be liable if its employee commits a tort while carrying out the employer’s work.
+The State may have to compensate a person injured by a government employee doing government work. The nature of that work matters more than the employee’s designation.
 
-### 2. Development through decided cases
+### 2. Meaning and Legal Basis
 
-**A. Peninsular & Oriental Steam Navigation Co. v Secretary of State (1861)**
+1. **Sovereign immunity** (protection from certain claims against the State): In an ordinary tort suit the State may claim protection for certain functions which only a government can perform.
+2. **Origin:** English law said, “The King can do no wrong.” In India, the East India Company did not enjoy complete protection for its business activities.
+3. **Article 300:** The Union of India and each State may sue and be sued in their own names. Earlier rules of liability continue subject to legislation. This article alone does not establish fault.
+4. **Employer’s liability:** Like a private employer, the State may answer for an employee’s tort committed in the course of employment (while doing assigned work).
 
-**Facts:** Government dockyard workers negligently injured the company’s horse while carrying iron.
+### 3. Development Through Decided Cases
+
+#### 1. Peninsular and Oriental Steam Navigation Co. v. Secretary of State (1861)
+
+**Facts:** Government dockyard workers carelessly injured the company’s horse while carrying iron.
 
 **Judgment:** The court held the Secretary of State liable.
 
-**Principle:** Private persons could undertake such work. It did not require sovereign power.
+**Principle:** Private persons could do this work without special government powers.
 
-**B. State of Rajasthan v Vidhyawati (1962)**
+#### 2. State of Rajasthan v. Vidhyawati (1962)
 
 **Facts:** A driver returning a government jeep from repairs negligently killed a pedestrian.
 
 **Judgment:** The Supreme Court upheld the State’s liability.
 
-**Principle:** Maintaining the Collector’s vehicle was ordinary work, despite its official use.
+**Principle:** Maintaining the Collector’s jeep was ordinary work despite its official use.
 
-**C. Kasturi Lal v State of U.P. (1965)**
+#### 3. Kasturi Lal v. State of U.P. (1965)
 
-**Facts:** Police seized gold. A constable absconded with it after police failed to safeguard it.
+**Facts:** Police failed to safeguard seized gold. A constable fled with it.
 
-**Judgment:** The Supreme Court rejected the damages claim against the State despite police negligence.
+**Judgment:** Despite police negligence, the Supreme Court rejected the compensation claim against the State.
 
-**Principle:** It treated custody as part of the sovereign powers of arrest, search and seizure.
+**Principle:** It treated custody here as part of sovereign powers of arrest, search and seizure.
 
-**D. Nilabati Behera v State of Orissa (1993)**
+#### 4. Nilabati Behera v. State of Orissa (1993)
 
 **Facts:** The petitioner’s son died from injuries inflicted in police custody.
 
-**Judgment:** The Supreme Court awarded his mother compensation for breach of Article 21.
+**Judgment:** The Supreme Court awarded her compensation for violation of Article 21 (protection of life and personal liberty).
 
-**Principle:** Sovereign immunity cannot defeat constitutional compensation for an established violation of fundamental rights.
+**Principle:** Sovereign immunity cannot defeat this constitutional remedy.
 
-**E. N. Nagendra Rao v State of A.P. (1994)**
+#### 5. N. Nagendra Rao & Co. v. State of A.P. (1994)
 
-**Facts:** Officials allowed seized fertiliser to deteriorate instead of dealing with it promptly.
+**Facts:** Officials delayed dealing with seized fertiliser and allowed it to deteriorate.
 
-**Judgment:** The Supreme Court restored the trial court’s damages decree.
+**Judgment:** The Supreme Court restored the trial court’s award of damages (compensation).
 
-**Principle:** Statutory power to seize goods did not excuse negligent care afterwards.
+**Principle:** Lawful seizure did not excuse careless storage afterwards.
 
-### 3. Present relevance
+### 4. Present Relevance and Limits
 
-| Basis | Civil suit | Constitutional remedy |
+| Basis | Ordinary civil suit | Constitutional remedy |
 |---|---|---|
-| **Claim** | Damages for a proved tort | Public law compensation under Article 32 or 226 in appropriate cases |
-| **Immunity** | May survive for core functions such as national defence | No defence to an established fundamental rights violation |
+| Claim | Prove a tort | Establish a fundamental rights violation |
+| Protection | May remain for core functions like national defence | No immunity against appropriate compensation under Articles 32 or 226 |
 
-### 4. Illustration
+### 5. Illustration
 
-An employee of a State hospital leaves a wet floor in the corridor without a warning sign. A visitor slips and breaks her arm. Keeping a floor safe does not require any special government power.
+A State hospital cleaner leaves a wet staircase without warning. A visitor slips and fractures her leg. The State may be liable because cleaning requires no sovereign power.
 
 #### Visual Explanation
 
 ```text
-          State hospital: unmarked wet floor
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
- Nature of work     Breach of duty        Causation
-        │                  │                  │
- Routine upkeep       No warning      Slip and fracture
-        │                  │                  │
-  Not uniquely     Check precautions    State may be
-    sovereign                              liable
+    Hospital stairs left wet
+               │
+          No warning
+               │
+       Visitor fractures leg
+               │
+      Routine maintenance
+               │
+     State may be liable
 ```
 
-#### Memory Trick
+### 6. Conclusion
 
-- **Sarkari kaam ya khaas sarkari shakti?** (Ordinary work or sovereign power?)
-- **Muawza kis aadhaar par maanga?** (Distinguish a tort claim from a constitutional remedy.)
+Kasturi Lal has limited application. The State can be liable for ordinary work. The defence depends on the function and the remedy sought.
 
-### 5. Conclusion
+---
 
-The State can be liable in tort. *Kasturi Lal* applies only in limited cases. Ask which duty the State broke and what remedy the person wants.
+### Memory Trick
+
+| Roman Hindi | English meaning |
+|---|---|
+| Ghoda aur jeep | P&O and Vidhyawati: ordinary work |
+| Sona | Kasturi Lal: sovereign defence accepted |
+| Hirasat mein maut | Nilabati: constitutional compensation |
+| Khaad kharaab | Nagendra Rao: negligent storage |
+
+**Golden line for examination:** The power to seize goods does not itself excuse failure to look after them.
+
+**Exam tip:** Write the cases in time order. Contrast the seized gold with the fertiliser, then distinguish Article 300 from Articles 32 and 226.
 
 **Quick revision:** Identify the function, then the remedy.
 

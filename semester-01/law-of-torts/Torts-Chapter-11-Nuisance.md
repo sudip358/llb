@@ -34,57 +34,75 @@ Winter 2025 CBCS NEP · Q1(e) · 5 marks inferred; Nov 2022 (scheme unconfirmed)
 
 ### What does this question mean?
 
-When does ordinary inconvenience become a **legal nuisance**? Use an example to show how the location, seriousness and duration of the disturbance affect the answer.
+1. What is the difference between public and private nuisance?
+2. When does an everyday disturbance become serious enough for a legal remedy?
 
-### 1. Meaning and kinds
+---
 
-- **Private nuisance:** Someone seriously and unreasonably interferes with another person’s use or enjoyment of land or a right connected with it.
-- **Public nuisance:** Someone seriously interferes with a right shared by the public or a large section of it.
+### 1. Introduction
 
-### 2. When is interference actionable?
+Neighbours must accept ordinary inconvenience, but they need not tolerate serious interference with daily life.
 
-1. **Nature:** Smoke, vibrations, noise or bad smells can disturb normal use without anyone entering the property.
-2. **Degree:** Courts consider how severe, long and frequent the disturbance is and when it occurs. They judge its effect on an ordinary person there. Brief inconvenience rarely qualifies.
-3. **Locality:** Normal factory noise may be unreasonable in a residential street.
-4. **Effect:** Property damage or serious discomfort may be enough. Unusual sensitivity alone generally cannot make an ordinary activity a nuisance.
-5. **Remedies:** Damages pay for past harm. An injunction may stop it from happening again.
+### 2. Meaning and kinds
 
-### 3. Illustration
+1. **Private nuisance:** Substantial and unreasonable interference with another person’s use or enjoyment of land or a right connected with it.
+2. **Public nuisance:** Serious interference with a common right of the public or a substantial section of it.
 
-A bakery runs a noisy generator below bedroom windows every night. Ordinary residents keep losing sleep.
+### 3. How courts assess private nuisance
+
+1. **Degree:** Smoke, noise or vibration may damage property or cause serious discomfort without anyone entering the land.
+2. **Time:** Courts consider intensity, frequency, duration and whether the disturbance occurs at night.
+3. **Locality** (character of the area): Noise acceptable near factories may be unreasonable beside homes.
+4. **Remedies:** Courts may award damages (compensation) or grant an injunction (order to stop the disturbance).
+
+### 4. Illustration
+
+A bakery runs a loud generator below bedroom windows every night. Ordinary residents repeatedly lose sleep.
 
 #### Visual Explanation
 
 ```text
-        Bakery tests a noisy generator
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-  Brief daytime test        Noise every night
-           │                        │
-  Limited disturbance    Repeated loss of sleep
-           │                        │
-Less likely a nuisance    Nuisance more likely
+Residential street
+        ↓
+Generator runs nightly
+        ↓
+Repeated loss of sleep
+        ↓
+Possible private nuisance
 ```
 
-#### Memory Trick
+### 5. Case law
 
-- **Awaaz kitni, kab aur kitni der?** (Intensity, timing and duration.)
-- **Ek baar aur har raat mein farq hai.** (Frequency affects reasonableness.)
+#### Sturges v. Bridgman (1879)
 
-### 4. Leading case
+**Facts:** A confectioner’s machinery disturbed a doctor’s new consulting room.
 
-**Sturges v Bridgman (1879) · England**
+**Judgment:** The Court of Appeal upheld an injunction.
 
-**Facts:** A confectioner’s machinery disturbed a doctor’s newly built consulting room.
+**Principle:** Arriving after the activity began did not defeat the claim. Time for prescription (acquiring a right through long use) began only when the disturbance became serious enough to justify a claim.
 
-**Judgment:** The court upheld an injunction. Earlier use before actionable interference did not count towards prescription.
+### 6. Limitations
 
-**Principle:** Coming to the nuisance is not itself a defence.
+Unusual sensitivity alone generally does not suffice.
 
-### 5. Conclusion
+### 7. Conclusion
 
-The law protects normal enjoyment, not total silence.
+The law protects ordinary enjoyment, not complete silence.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Kiska haq? | Public or private right |
+| Kitna aur kab? | Severity and timing |
+| Kahan aur kitni baar? | Locality and frequency |
+| Neend gayi? | Effect on ordinary residents |
+
+**Golden line for examination:** The court considers how seriously the activity interferes with ordinary life in that locality.
+
+**Exam tip:** Explain why repeated night noise matters. Do not assume that every unpleasant sound is a nuisance.
 
 **Quick revision:** Ask how much, how often, where and when.
 
@@ -101,62 +119,78 @@ Nov 2023 (scheme unconfirmed) · Q1(e) · 5 marks inferred
 
 ### What does this question mean?
 
-Is the interference with a public right or with someone’s use of their land? Explain **who can sue** and when an individual can bring a claim for public nuisance.
+1. Which right does each kind of nuisance affect?
+2. Who may sue, and when must an individual show a different kind of harm?
 
-### 1. Meaning
+---
 
-**Nuisance** may affect a public right or someone’s enjoyment of land. The right affected decides the claim.
+### 1. Introduction
 
-### 2. Differences
+The same obstruction can interfere with public travel and a shopkeeper’s access to land.
+
+### 2. Meaning
+
+**Public nuisance** seriously interferes with a common right. **Private nuisance** substantially and unreasonably interferes with someone’s use or enjoyment of land.
+
+### 3. Differences
 
 | Basis | Public nuisance | Private nuisance |
 |---|---|---|
-| **Right** | A common right, such as passage along a highway | Use or enjoyment of land |
-| **Extent** | Affects a substantial section of the community | Interference with one occupier may suffice |
-| **Claimant** | Public authorities or eligible individuals | Ordinarily a person with a proprietary or possessory interest |
-| **Individual claim** | Generally requires special damage different in kind from public inconvenience | Requires substantial and unreasonable interference with the claimant’s land rights |
+| Right | A common right, such as using a public road | Right connected with land |
+| Extent | A substantial section of the public | One occupier may suffice |
+| Who may sue? | Eligible individuals or public authorities | Usually an owner or lawful occupier |
+| Individual claim | Generally requires special damage (harm different in kind from public inconvenience) | Requires substantial interference with the person’s land rights |
 
-**Section 91 CPC:** The Advocate-General can sue for public nuisance without proving special damage. Two or more people can also do so if the court gives permission.
+### 4. Exception under Section 91
 
-### 3. Illustration
+Under the Code of Civil Procedure, 1908, the Advocate-General or, with court permission, two or more persons may sue for public nuisance without special damage.
 
-A builder leaves bricks across a public road. Travellers face a delay, but the bricks block the only entrance to Meera’s shop. She may sue individually because losing access is a different kind of harm from delay.
+### 5. Illustration
+
+Bricks delay travellers but completely block Meera’s only shop entrance. Losing access may support her individual claim.
 
 #### Visual Explanation
 
 ```text
-         Bricks block the public road
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-      Travellers              Meera’s shop
-           │                        │
-     General delay        Only entrance blocked
-           │                        │
- Public inconvenience    Distinct personal loss
-           │                        │
- Public nuisance issue       Individual suit
-                                possible
+Bricks obstruct public road
+            ↓
+Travellers          Meera
+Delay               Access lost
+Common harm         Special damage
 ```
 
-#### Memory Trick
+### 6. Case law
 
-- **Sabko deri, Meera ka raasta band.** (Public delay versus loss of access.)
-- **Sirf zyada nahin, alag tarah ka nuksan.** (Different in kind, not merely degree.)
+#### Attorney General v. PYA Quarries (1957)
 
-### 4. Leading case
+**Facts:** Quarry dust and vibrations disturbed neighbours.
 
-**Attorney General v PYA Quarries (1957) · England**
+**Judgment:** The Court of Appeal upheld an injunction (order restraining the nuisance).
 
-**Facts:** Quarry operations spread dust and vibration across a neighbourhood.
+**Principle:** Not every resident must suffer.
 
-**Judgment:** The Court of Appeal upheld an injunction against public nuisance.
+### 7. Limitation
 
-**Principle:** A substantial class may be affected without every resident suffering.
+A longer wait than other travellers suffer is generally only a difference in degree. Losing all access is a different kind of harm.
 
-### 5. Conclusion
+### 8. Conclusion
 
-One act can interfere with both a public right and a private right.
+Identify the right affected before counting victims.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Sabka raasta | Common right |
+| Dukaan ka darwaza | Private access |
+| Alag nuksan | Different kind of harm |
+| Do log aur ijazat | Two or more with court permission |
+
+**Golden line for examination:** Public and private nuisance differ chiefly in the right affected, not simply in the number of victims.
+
+**Exam tip:** Separate the Advocate-General’s power from the permission required by two or more persons under Section 91.
 
 **Quick revision:** Road: public right. Home: private enjoyment.
 
@@ -170,56 +204,72 @@ No standalone PYQ found · 5 marks suggested for revision
 
 ### What does this question mean?
 
-What can a person do if a neighbour keeps interfering with the use of their property? Distinguish compensation for past harm, a court order to prevent further harm and lawful self-help.
+1. How can an occupier recover past loss or stop a continuing nuisance?
+2. When can the occupier remove the nuisance without a court order?
 
-### 1. Meaning
+---
 
-**Private nuisance** means serious, unreasonable interference with someone’s use or enjoyment of land. Remedies may cover past harm or prevent further harm.
+### 1. Introduction
 
-### 2. Remedies
+A neighbour’s conduct may cause damage today and threaten further damage tomorrow.
 
-1. **Damages:** Compensation may cover reasonable repair costs and loss of normal enjoyment. Bills and photos help show the damage.
-2. **Prohibitory injunction** (order to stop an act): A court may stop a continuing or repeated nuisance, for example by limiting noisy work at night.
-3. **Mandatory injunction** (order to take action): A court may order someone to remove an obstruction if necessary. Neither type of injunction is automatic.
-4. **Abatement** (lawful removal of a nuisance): Do only what is necessary, give notice when required and avoid needless damage. There is no general right to enter neighbouring land.
-5. **Public remedy:** *Ratlam* dealt with enforcing municipal sanitation duties, not paying for private loss.
+### 2. Meaning
 
-### 3. Illustration
+**Private nuisance** means substantial and unreasonable interference with another person’s use or enjoyment of land.
 
-A faulty factory drain keeps flooding Tara’s kitchen. She needs repairs and protection against more flooding.
+### 3. Remedies
+
+1. **Damages** (money compensation): The court may award reasonable repair costs and compensation for loss of normal enjoyment. Bills and photographs help prove loss.
+2. **Prohibitory injunction** (order to stop an act): The court may restrain repeated interference, such as noisy work at night.
+3. **Mandatory injunction** (order to take action): The court may require the neighbour to remove an obstruction or repair a drain.
+4. **Abatement** (lawful self-help): Remove only what is necessary, give notice when required and avoid needless damage.
+
+### 4. Illustration
+
+A factory drain repeatedly floods Tara’s kitchen. She may seek repair costs and an order requiring the factory to fix the drain.
 
 #### Visual Explanation
 
 ```text
-Factory drain repeatedly floods Tara’s kitchen
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-      Past damage             Ongoing risk
-           │                        │
-     Floor repairs        Prevent another flood
-           │                        │
-     Claim damages           Seek injunction
+Faulty drain floods kitchen
+             ↓
+Past damage       Continued risk
+     ↓                   ↓
+Repair costs      Order to fix drain
 ```
 
-#### Memory Trick
+### 5. Case law
 
-- **Jo toot gaya, uski bharpai.** (Damages for past loss.)
-- **Jo baar-baar ho raha hai, use roko.** (Injunction against continuing harm.)
+#### Lemmon v. Webb (1895)
 
-### 4. Leading case
+**Facts:** A neighbour cut overhanging branches from his own land.
 
-**Lemmon v Webb (1895) · UK**
+**Judgment:** The House of Lords allowed trimming to the boundary without prior notice.
 
-**Facts:** A neighbour cut overhanging branches from his own garden.
+**Principle:** Limited self-help was lawful without entering neighbouring land.
 
-**Judgment:** The House of Lords permitted cutting back to the boundary without prior notice.
+### 6. Limitations
 
-**Principle:** Limited abatement is lawful, subject to applicable local restrictions.
+Injunctions are discretionary (not automatic). Respect local tree laws. Abatement gives no general right of entry.
 
-### 5. Conclusion
+### 7. Conclusion
 
-Tara may need damages for repairs and an injunction to prevent more flooding.
+On these facts, Tara can seek both compensation for the damaged kitchen and protection against the next flood.
+
+---
+
+### Memory Trick
+
+| Roman Hindi cue | English meaning |
+|---|---|
+| Toota toh bharpai | Damages for loss |
+| Kaam roko | Prohibitory order |
+| Naali theek karo | Mandatory order |
+| Seema tak hi | Limited self-help |
+
+**Golden line for examination:** Damages compensate for loss, while an injunction can prevent its repetition.
+
+**Exam tip:** Use Lemmon for limited self-help. Ratlam concerned public sanitation duties, not compensation for private nuisance.
 
 **Quick revision:** Past loss: damages. Future risk: injunction. Limited removal: abatement.
 
