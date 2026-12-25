@@ -10,6 +10,8 @@
 
 ## Frequently used terms
 
+Counts show how many of the 14 chapter files contain each exact word, ignoring capitalisation. They include case summaries and revision cues, but exclude headings, opening question tables, block quotes, diagrams and sections headed Sources or Reading Sources. These are not exam frequencies. The A–Z also includes related vocabulary and less frequent Latin expressions.
+
 | Word | Chapters | Quick meaning |
 |---|---:|---|
 | [Judgment](#letter-j) | 14 | The court’s reasoned decision. In a case summary, “Held” tells you what the court decided. |
@@ -24,24 +26,6 @@
 | [Negligence](#letter-n) | 10 | Breach of a duty of reasonable care causing legally recognised harm. |
 | [Defendant](#letter-d) | 9 | The person against whom a civil claim is brought. Liability still has to be established. |
 | [Consent](#letter-c) | 8 | Free agreement to a particular act or risk, within its limits. |
-| [Remedy](#letter-r) | 8 | What the law provides to protect a right or respond to a wrong. |
-| [Breach](#letter-b) | 7 | Failure to meet a legal duty. |
-| [Escape](#letter-e) | 7 | For Rylands, movement beyond the area the defendant occupies or controls. |
-
-| Word | Chapters | Quick meaning |
-|---|---:|---|
-| [Judgment](#letter-j) | 14 | The court’s reasoned decision. In a case summary, “Held” tells you what the court decided. |
-| [Compensation](#letter-c) | 13 | Money or other relief meant to make up for harm. |
-| [Damage](#letter-d) | 13 | The actual harm or loss suffered. |
-| [Defence](#letter-d) | 11 | A legal answer that defeats or limits a claim. |
-| [Liability](#letter-l) | 11 | Legal responsibility for a wrong or loss. |
-| [Tort](#letter-t) | 11 | A civil wrong involving a duty imposed by law, not merely a broken contract or trust. |
-| [Claimant](#letter-c) | 10 | The person seeking a legal remedy, including before a tribunal. |
-| [Damages](#letter-d) | 10 | Money a court awards for a legal wrong. |
-| [Duty](#letter-d) | 10 | An obligation imposed or recognised by law. |
-| [Negligence](#letter-n) | 10 | Breach of a duty of reasonable care causing legally recognised harm. |
-| [Consent](#letter-c) | 8 | Free agreement to a particular act or risk, within its limits. |
-| [Defendant](#letter-d) | 8 | The person against whom a civil claim is brought. Liability still has to be established. |
 | [Remedy](#letter-r) | 8 | What the law provides to protect a right or respond to a wrong. |
 | [Breach](#letter-b) | 7 | Failure to meet a legal duty. |
 | [Escape](#letter-e) | 7 | For Rylands, movement beyond the area the defendant occupies or controls. |
