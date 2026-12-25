@@ -559,77 +559,249 @@ Nov 2023 (scheme unconfirmed) · Q1(f) · 5 marks inferred
 
 ### What does this question mean?
 
-When does a later event break the link between the original wrong and a further injury? Explain which harm the first wrongdoer may still have to pay for.
+The examiner wants you to explain three things:
+
+1. **Meaning:** What happens when a new and independent event occurs between the original wrongful act and the subsequent injury?
+2. **Liability:** Is the original wrongdoer responsible for the additional injury caused by the new event?
+3. **Conditions:** When does a new event break the chain of causation?
+
+**In simple words:** If A causes an injury to B, and afterwards B suffers another injury because of a new and independent act, will A be responsible for both injuries?
+
+---
 
 ### 1. Introduction
 
-A later event can change who is responsible for further harm.
+Under the Law of Torts, there must be a causal connection (relationship between cause and effect) between the wrongful act of the defendant and the injury suffered by the plaintiff.
 
-### 2. Meaning
+However, sometimes a new and independent event occurs which breaks this connection. This is known as **Novus Actus Interveniens**.
 
-**Novus actus interveniens** means a new act that intervenes and breaks the chain of causation.
+### 2. Meaning of Novus Actus Interveniens
+
+The Latin expression consists of three words:
 
 - **Novus:** New.
 - **Actus:** Act.
-- **Interveniens:** Intervening.
+- **Interveniens:** Intervening (coming in between).
 
-### 3. When does the chain break?
+Thus, it means **“A New Intervening Act.”**
 
-1. **Independence:** Did the later event create a new cause of injury? The fact that it happened later is not enough.
+Novus Actus Interveniens refers to a new and independent act which breaks the chain of causation between the original wrongful act and the subsequent injury.
 
-2. **Foreseeability:** A normal response to danger, such as trying to rescue someone, usually does not break the chain.
+In such circumstances, the original wrongdoer may not be held liable for the additional injury caused by the new act.
 
-3. **Claimant’s conduct:** If the injured person takes a fresh and highly unreasonable risk, that decision may become the real cause of the later injury.
+### 3. Essential Conditions of Novus Actus Interveniens
 
-4. **Extent of liability:** Separate the first injury from the later loss. Only the later loss is in dispute.
+#### A. Original Wrongful Act
 
-### 4. Illustration
+There must be an original wrongful act or negligence committed by the defendant.
 
-A pedestrian jumps aside to avoid a careless driver and sprains an ankle. Jumping to safety was a reasonable reaction, so the driver may still be liable.
+#### B. Occurrence of a New Independent Act
+
+A new and sufficiently independent act or event must occur after the original wrongful act.
+
+#### C. Breaking the Chain of Causation
+
+The new act must be sufficiently independent and significant to become the effective cause of the subsequent injury.
+
+#### D. Unreasonable or Unexpected Intervention
+
+The court considers whether the new act was a normal and reasonably foreseeable consequence of the original wrongful act.
+
+A normal reaction to danger generally does not break the chain of causation.
+
+### 4. Types of Intervening Acts
+
+#### A. Act of the Plaintiff (Injured Person)
+
+When the injured person acts in a highly unreasonable manner and causes further injury to himself, the original wrongdoer may not be liable for the additional injury.
+
+**Example:** A injures B's leg. Despite knowing that his leg is weak, B unnecessarily attempts a dangerous climb and suffers another injury.
+
+#### B. Act of a Third Party (Another Person)
+
+When an independent act of another person becomes the effective cause of further damage, the chain of causation may be broken.
+
+**Example:** A negligently damages B's parked car. Later, C independently and deliberately sets the car on fire for personal revenge.
+
+A may be liable for the original damage but not for the additional damage caused by C's independent act.
+
+#### C. Natural Event
+
+An extraordinary and independent natural event may break the chain of causation if it becomes the effective cause of further damage.
+
+**Example:** A negligently damages the roof of B's house. Later, an extraordinary earthquake independently destroys the entire house.
+
+A may remain liable for the original roof damage but not for the destruction independently caused by the earthquake.
+
+### 5. Illustration
+
+A negligently drives his car and injures B's leg.
+
+The doctor advises B to take complete rest and avoid strenuous physical activity.
+
+However, B ignores the medical advice and deliberately participates in a dangerous jumping competition, resulting in a fresh fracture.
+
+- **First injury:** A is liable because of his negligent driving.
+- **Second injury:** A may not be liable because B's highly unreasonable and independent act caused the additional injury.
+
+B's conduct may constitute **Novus Actus Interveniens**.
 
 #### Visual Explanation
 
 ```text
-            Driver creates a danger
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-  Reasonable reaction     Independent new cause
-           │                        │
-Pedestrian jumps aside    Fresh risk displaces
-                           the original cause
-           │                        │
- Chain usually intact        Chain may break
-           │                        │
- Driver may answer for     Original harm still
-        sprain                 recoverable
+             A negligently drives a car
+                         │
+                   Injures B's Leg
+                         │
+                  ORIGINAL INJURY
+                         │
+                    A is liable
+                         │
+              Doctor advises complete rest
+                         │
+          B participates in dangerous jumping
+                         │
+              NEW INTERVENING ACT
+             (Novus Actus Interveniens)
+                         │
+             Chain of Causation May Break
+                         │
+                 B suffers fracture
+                         │
+                 ADDITIONAL INJURY
+                         │
+                 A may not be liable
 ```
 
-### 5. Case law – McKew v. Holland, Hannen and Cubitts (1969)
+### 6. When Does the Chain of Causation Not Break?
 
-**Facts:** Knowing his injured leg could give way, the claimant attempted steep stairs without a handrail.
+Every new event does not automatically break the chain of causation.
 
-**Judgment:** The House of Lords denied recovery for the further injury.
+The chain generally remains unbroken when the subsequent act is:
 
-**Principle:** His unreasonable conduct broke the chain on those facts.
+1. **A reasonable reaction** to the danger created by the defendant.
+2. **A reasonable rescue attempt** to save another person.
+3. **A natural and foreseeable consequence** of the original wrongful act.
 
-### 6. Conclusion
+**Example:** A negligently drives his car towards B. To save himself, B jumps aside and fractures his leg.
 
-The original wrongdoer remains liable for the first injury even if a new cause produces the second.
+A may still be held liable because B's action was a reasonable attempt to escape danger.
+
+#### Visual Comparison
+
+```text
+              A Creates a Dangerous Situation
+                            │
+             ┌──────────────┴──────────────┐
+             │                             │
+      Reasonable Action            Unreasonable Action
+             │                             │
+     B jumps to safety           B unnecessarily takes
+                                     a fresh risk
+             │                             │
+       B is injured               B suffers new injury
+             │                             │
+      Chain Not Broken              Chain May Break
+             │                             │
+       A may be liable            A may not be liable
+                                  for additional injury
+```
+
+### 7. Landmark Case Law
+
+#### McKew v. Holland, Hannen and Cubitts (1969)
+
+**Facts:** The plaintiff suffered an injury at his workplace due to the negligence of the defendant. As a result, his leg became weak and could suddenly give way.
+
+Despite knowing about his condition, he attempted to descend a steep staircase without a handrail or assistance. His leg gave way, and he suffered a further injury.
+
+**Judgment:** The House of Lords held that the plaintiff's unreasonable conduct broke the chain of causation. The defendant was not liable for the subsequent injury.
+
+**Principle:** A new and sufficiently independent act may break the chain of causation and relieve the original wrongdoer from liability for additional damage.
+
+### 8. Conclusion
+
+The doctrine of Novus Actus Interveniens limits the liability of the original wrongdoer when a new and independent act breaks the chain of causation.
+
+However, the original wrongdoer remains liable for the injury caused by his own wrongful act and is relieved only from liability for the additional damage independently caused by the intervening act.
 
 ---
 
-### Memory Trick
+### Memory Tricks
 
-| Remember | Hindi cue | What it means |
+#### 1. Remember the Latin Expression
+
+| Latin Word | English Meaning | Hindi Meaning |
 |---|---|---|
-| First injury | Pehle kya hua? | Identify the original harm. |
-| New event | Beech mein kya badla? | Was the later act independent? |
-| Further injury | Doosri chot kis se lagi? | Decide who caused the additional harm. |
+| **Novus** | New | Naya |
+| **Actus** | Act | Kaam |
+| **Interveniens** | Coming in between | Beech mein aana |
 
-**Golden line for examination:** A later act breaks the chain only if it displaces the original wrong as the legal cause of further harm.
+**Novus Actus Interveniens = Beech mein hone wali nayi aur swatantra ghatna.**
 
-**Exam tip:** Compare a reasonable escape from danger with an independent and highly unreasonable choice.
+#### 2. Remember the Three Types — **P T N**
+
+| Letter | Type | Hindi Memory Trick |
+|---|---|---|
+| **P** | Plaintiff | Khud ki galti se dobara chot lagi. |
+| **T** | Third Party | Kisi teesre vyakti ne naya nuksan kiya. |
+| **N** | Natural Event | Kisi swatantra prakritik ghatna se nuksan hua. |
+
+#### 3. Easiest Way to Remember the Landmark Case
+
+```text
+                 McKew Case
+                      │
+                  Weak Leg
+                      │
+               Steep Staircase
+                      │
+              Unreasonable Risk
+                      │
+                 Fresh Injury
+                      │
+                Chain Broken
+                      │
+          No Liability for New Injury
+```
+
+**Hindi Memory Trick:** *Pair pehle se kamzor tha, phir bhi bina sahare seedhiyan utarne ka khatra liya.*
+
+#### 4. Difference Between All Three Topics of Chapter 13
+
+This table will help you revise the entire chapter together.
+
+| Basis | Remoteness of Damage | Doctrine of Causation | Novus Actus Interveniens |
+|---|---|---|---|
+| **Section** | 13.1 | 13.2 | 13.3 |
+| **Meaning** | Legal limit of recoverable damage. | Connection between wrongful act and injury. | New act breaking the causal connection. |
+| **Main question** | How far does liability extend? | What caused the injury? | Did another act break the connection? |
+| **Main principle** | Reasonable foreseeability. | But For Test. | Independent intervening act. |
+| **Landmark case** | The Wagon Mound | Barnett v. Chelsea Hospital | McKew v. Holland |
+| **Hindi** | Kitne door tak zimmedari hai? | Nuksan kis wajah se hua? | Beech mein kisne kadi tod di? |
+
+##### Golden Line for Examination
+
+> **An intervening act may break the chain of causation, but it does not remove the liability of the original wrongdoer for the injury already caused by him.**
+
+*Pehli chot ki zimmedari rahegi, lekin nayi aur swatantra ghatna se hui doosri chot ki zimmedari zaroori nahi hai.*
+
+---
+
+### Examination Strategy
+
+Since this question appeared as a **5-mark short note**, the above is an expanded study answer.
+
+For the examination, concentrate on:
+
+1. Introduction and Latin meaning.
+2. Essential conditions.
+3. Three types of intervening acts.
+4. One practical illustration.
+5. *McKew v. Holland* — Facts, Judgment and Principle.
+6. Conclusion.
+
+**You only need to memorise one detailed landmark judgment for this question — McKew v. Holland (1969).**
 
 **Quick revision:** New cause, not merely a later event.
 
