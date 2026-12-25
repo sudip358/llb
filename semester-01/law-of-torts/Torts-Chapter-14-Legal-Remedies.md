@@ -439,52 +439,64 @@ Contemptuous damages are awarded when the plaintiff technically succeeds in the 
 
 ---
 
-### 5. Illustration
+### 5. Illustration — All Seven Kinds of Damages
 
-A negligently drives his car and fractures the wrist of B, who works as a tailor.
+#### A. The injured tailor
 
-As a result:
+A drives carelessly and fractures the wrist of B, a tailor. B spends ₹20,000 on treatment, loses ₹10,000 in earnings and suffers pain while working.
 
-- B suffers physical injury and pain.
-- B spends ₹20,000 on medical treatment.
-- B loses ₹10,000 in earnings because he cannot work.
+The injury and loss are **damage**. The money the court awards B is **damages**.
 
-B approaches the court for compensation.
-
-The court may award:
-
-1. **Special Damages:** ₹30,000 for medical expenses and loss of earnings, subject to proof.
-2. **General Damages:** An additional reasonable amount for physical pain and suffering.
+1. **Compensatory damages:** The court awards B money to make up for the harm caused by the accident. The following two amounts form part of that compensation.
+2. **Special damages:** B can prove ₹20,000 in medical expenses and ₹10,000 in lost earnings. Together, these amount to **₹30,000**.
+3. **General damages:** The court assesses a fair amount for B’s pain and loss of enjoyment of life. These losses cannot be calculated from bills alone.
 
 #### Visual Explanation
 
 ```text
-             A negligently injures B
-                        │
-                 Fractured Wrist
-                        │
-                      DAMAGE
-                        │
-               B approaches Court
-                        │
-                     DAMAGES
-                        │
-               Compensatory Damages
-                        │
-           ┌────────────┴────────────┐
-           │                         │
-     Special Damages           General Damages
-           │                         │
-    Medical Expenses             Physical Pain
-        ₹20,000                  and Suffering
-           │                         │
-    Loss of Earnings           Amount decided
-        ₹10,000                  by the Court
-           │
-      Total ₹30,000
+                Tailor fractures his wrist
+                           │
+                  Damage (harm suffered)
+                           │
+              Compensatory damages (money)
+                           │
+           ┌───────────────┴───────────────┐
+           │                               │
+     Special damages                 General damages
+           │                               │
+  Medical bills   ₹20,000            Pain and loss of
+  Lost earnings   ₹10,000            enjoyment of life
+           │                               │
+  Proven loss     ₹30,000            Assessed by court
 ```
 
-This illustration explains the difference between **damage, damages, compensatory damages, general damages and special damages** through a single example.
+#### B. When the purpose of the award changes
+
+Ordinary careless driving does not, by itself, justify aggravated or exemplary damages. Consider these separate examples:
+
+4. **Aggravated damages:** A security guard unlawfully detains a shopper and deliberately humiliates her in front of other customers. The court may increase compensation for the additional distress caused by the way she was treated.
+5. **Exemplary damages:** A public officer deliberately abuses his authority to punish a citizen for making a complaint. In an exceptional case where the law permits it, the court may award damages to punish the officer and discourage similar conduct.
+
+#### C. Two small awards with different meanings
+
+6. **Nominal damages:** A enters B’s garden without permission but damages nothing. The court may award ₹100 to recognise B’s right to exclude others.
+7. **Contemptuous damages:** A claimant technically wins a trivial defamation case. The court awards only ₹1 to express its disapproval of the claim.
+
+*The amounts are examples, not fixed legal rates.*
+
+#### All Seven Kinds at a Glance
+
+| Kind | What to remember | Purpose |
+|---|---|---|
+| Compensatory | Tailor’s overall loss | Make up for harm suffered |
+| Special | ₹30,000 in bills and lost earnings | Cover specific financial losses |
+| General | Pain and loss of enjoyment | Compensate for harm without an exact price |
+| Aggravated | Shopper publicly humiliated | Compensate for additional distress |
+| Exemplary | Oppressive abuse of public power | Punish and deter in exceptional cases |
+| Nominal | Entry into a garden without damage | Recognise a violated right |
+| Contemptuous | Token award despite technical success | Express the court’s disapproval |
+
+**Exam tip:** Special, general and aggravated damages are compensatory in nature. Do not add a separate amount for “compensatory damages” after counting the same losses. The seven labels do not mean seven separate payments.
 
 ### 6. Landmark Case Laws
 
