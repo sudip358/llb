@@ -2,6 +2,10 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.2
 
+[**Winter 2026 mock paper · 80 marks · 15 model answers**](Torts-Winter-2026-Predicted-Paper-Answers.md)
+
+Choose a question to read the exam answer, then expand the full explanation. This is practice material, not a past paper.
+
 ## Chapter notes · six sittings
 
 **14 chapters · 87 question entries · 72 answer sections.** Repeated questions share answers. Extra revision topics are labelled separately. Printed Sony page references are starting points.
