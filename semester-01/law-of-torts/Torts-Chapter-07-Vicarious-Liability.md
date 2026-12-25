@@ -37,88 +37,88 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 ### 1. Introduction
 
-A customer injured by a delivery driver may have a claim against both the driver and the business. The business need not have ordered the driver to act carelessly.
+Generally, every person is responsible for his own wrongful acts. However, under certain circumstances, one person may be held liable for the wrongful acts of another person because of a special legal relationship.
 
-### 2. Meaning of Vicarious Liability
+This is known as **Vicarious Liability**.
 
-**Vicarious liability** means legal responsibility for another person’s tort because of a recognised relationship. A master (employer) may answer for the wrong of a servant (employee) despite taking care in selection and supervision.
+### 2. Legal Principles
 
-### 3. Essential Conditions
+The doctrine is based on two Latin maxims:
 
-1. **Employment relationship:** Courts examine who directs the work, supplies equipment, pays wages and can dismiss the worker. The job title alone does not decide whether the worker is an employee.
-2. **Independent contractor** (person running a separate business): A contractor generally decides how to complete the work. Hiring one does not ordinarily make the customer liable for the contractor’s tort.
-3. **Proof of a tort:** The injured person must establish the employee’s wrong. For negligence, show that the employee owed a duty of care, broke it and thereby caused legally recognised damage.
-4. **Course of employment** (connection with assigned work): The employer may have authorised the wrongful act itself. Alternatively, the employee may have performed an authorised task in an improper or forbidden way.
+1. **Qui Facit Per Alium Facit Per Se** — He who acts through another acts himself.
+2. **Respondeat Superior** — Let the superior answer.
 
-### 4. Limits When the Employee Disobeys
+### 3. Essential Conditions of Vicarious Liability
 
-| Basis | Forbidden method | Private venture |
-|---|---|---|
-| Purpose | Still doing assigned work | Abandons work for personal reasons |
-| Result | Employer may remain liable | Employer generally escapes liability |
+**A. Relationship of Master and Servant**
 
-**Detour** (departure from the route): Consider its purpose, distance and duration. A brief diversion need not end employment duties. Being on duty alone is insufficient.
+There must be an employer-employee relationship. The court considers factors such as control, supervision, payment of wages and power of dismissal.
 
-### 5. Modern Basis of Liability
+**B. Commission of a Tort**
 
-1. **Business risk:** The employer organises the work and receives its benefits. The business should also bear losses arising from risks that work creates.
-2. **Prevention:** The employer can reduce accidents through safe equipment, training and supervision.
-3. **Compensation:** Insurance allows the business to spread the cost of injuries. Wealth alone does not establish liability.
+The servant must commit a wrongful act such as negligence, trespass or battery. The essential elements of the particular tort must be established.
 
-### 6. Illustration
+**C. Course of Employment**
 
-Mira forbids her employee Dev to speed. He speeds to deliver her medicines and injures a cyclist. Mira prohibited speeding, not the delivery. Dev was still doing her work.
+The wrongful act must be committed during the course of employment.
 
-#### Visual Explanation
+The master may be liable when:
+
+- The servant performs an authorised wrongful act.
+- The servant performs an authorised act in an improper manner.
+
+However, the master is generally not liable when the servant acts entirely for his personal purposes outside employment.
+
+### 4. Modern Legal Basis of Vicarious Liability
+
+1. **Control:** The employer can supervise and regulate employees.
+2. **Benefit and burden:** A person receiving business benefits should also bear employment-related risks.
+3. **Enterprise risk:** Business activities create risks for which the enterprise may be responsible.
+4. **Compensation:** The employer is generally better placed to compensate injured persons.
+5. **Prevention:** Liability encourages proper training and safety precautions.
+6. **Insurance:** Employers can distribute losses through insurance.
+
+### 5. Illustration
+
+A company driver negligently causes an accident while delivering goods.
 
 ```text
-      Delivery authorised
-               │
-       Speeding forbidden
-               │
-     Cyclist hurt on delivery
-               │
-     Wrong method, same job
-               │
-       Mira may be liable
+              Company Driver
+                    │
+        ┌───────────┴───────────┐
+        │                       │
+   Official Delivery      Personal Holiday
+        │                       │
+   Within Employment      Outside Employment
+        │                       │
+   Employer Liable        Generally Not Liable
 ```
 
-### 7. Leading Cases
+### 6. Landmark Case Laws
 
-#### Sitaram Motilal Kalal v. Santanuprasad Jaishankar Bhatt (1966)
+**A. State of Rajasthan v. Vidhyawati (1962)**
 
-**Facts:** A taxi driver let another man use the taxi for a driving test. The man injured the claimant while the driver was absent.
+A government driver negligently killed a pedestrian while returning the Collector's jeep after repairs.
 
-**Judgment:** The Supreme Court majority allowed the owner’s appeal.
+The Supreme Court held the State liable because the driver was acting during the course of employment in a non-sovereign function.
 
-**Principle:** No one proved that the driver had authority to lend the taxi for that purpose. Ownership alone was insufficient.
+**B. Sitaram v. Santanuprasad (1966)**
 
-#### Pushpabai Purshottam Udeshi v. Ranjit Ginning & Pressing Co. (1977)
+A taxi driver allowed another person to use the taxi for a driving test, during which an accident occurred.
 
-**Facts:** A manager driving on company business gave a passenger a lift. His careless driving killed the passenger.
+The Supreme Court held that the owner was not liable because the necessary authority for such use was not established.
 
-**Judgment:** The Supreme Court held the company liable.
+### 7. Conclusion
 
-**Principle:** In these circumstances, giving a lift fell within the manager’s ostensible authority (authority he appeared to have).
-
-### 8. Conclusion
-
-Dev remains personally liable. The cyclist may also claim against Mira but cannot collect compensation twice for the same injury.
+Vicarious liability makes an employer responsible for wrongful acts committed by employees during the course of employment, even when the employer is personally free from fault.
 
 ---
 
-### Memory Trick
+### Quick Revision
 
-| Roman Hindi | English meaning |
-|---|---|
-| Rishta | Establish employment |
-| Galti | Prove the employee’s tort |
-| Kiska kaam? | Check course of employment |
-| Fayda aur jokhim | Business benefits and bears work risks |
-
-**Golden line for examination:** An employer may forbid the method without taking the task outside employment.
-
-**Exam tip:** Contrast the driving test in Sitaram with the manager’s lift in Pushpabai. Give business risk, prevention and insurance separately for the modern basis.
+- **Essential conditions — RTC:** Relationship, Tort, Course of employment.
+- **Vidhyawati:** Official work → Liable.
+- **Sitaram:** Unauthorised driving test → Not liable.
 
 **Quick revision:** Relationship → tort → course of employment.
 
