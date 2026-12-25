@@ -17,6 +17,21 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 | Summer 2024 NEP | Q1(d) | 5* | p. 56 | Write short notes on (any four) : (d) Doctrine of Contributory Negligence | [10.3](#topic-10-3) |
 | Summer 2025 NEP | Q1(d) | 5* | p. 60 | Write short notes on (any four) : (d) Res Ipsa Loquitur | [10.5](#topic-10-5) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for the six negligence PYQs
+
+**Learn the clock tower case first.** Use *Municipal Corporation of Delhi v. Subhagwanti* (1966) in five of the six PYQs: [Winter 2025 Q5, Winter 2024 Q7 and November 2022 Q4](#topic-10-1), [Summer 2025 Q1(d)](#topic-10-5) and [November 2023 Q3](#topic-10-6).
+
+| Case | Memory cue | What to write in the exam |
+|---|---|---|
+| [Municipal Corporation of Delhi v. Subhagwanti (1966)](https://indiankanoon.org/doc/706862/) | Clock tower | The Corporation had a duty to inspect and maintain the tower. Its unexplained collapse supported an inference of negligence. Use the full facts for the clock tower problem. |
+| [T.O. Anthony v. Karvarnan (2008)](https://indiankanoon.org/doc/1387531/) | Shared fault | If the claimant’s own negligence contributed to the injury, reduce compensation according to their share of responsibility. Use for [Summer 2024 Q1(d)](#topic-10-3) and the contributory negligence part of Winter 2024 Q7. |
+| [Donoghue v. Stevenson (1932)](https://www.lawteacher.net/cases/donoghue-v-stevenson.php) | Snail in a bottle | Reuse from Chapter 1: a manufacturer may owe a duty of care to the consumer without a direct contract. |
+| Byrne v. Boadle (1863) | Falling barrel | Pair with *Subhagwanti* when asked for cases on *res ipsa loquitur*. The falling barrel itself supported an inference of negligence. |
+
+**Exam tip:** *Res ipsa loquitur* helps prove negligence. It does not make liability automatic. For Winter 2024 Q7, explain proof of negligence and reduction of compensation separately.
+
 <a id="topic-10-1"></a>
 
 ## 10.1 · Negligence, contributory negligence and res ipsa loquitur
