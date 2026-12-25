@@ -36,96 +36,417 @@ Winter 2025 CBCS NEP · Q5 · 10 marks; Winter 2024 CBCS NEP · Q7 · 10 marks; 
 
 ### What does this question mean?
 
-1. When does carelessness become a civil wrong?
-2. For Winter 2024, how does the injured person’s own fault affect compensation?
-3. When can the accident itself suggest negligence? Explain with decided cases.
+The examiner wants you to explain four things:
+
+1. **Negligence:** When does the carelessness of a person become a legal wrong?
+2. **Essential elements:** What conditions must be satisfied to hold a person liable for negligence?
+3. **Contributory Negligence:** What happens when the injured person is also responsible for the accident or injury?
+4. **Res Ipsa Loquitur:** Can the court presume negligence from the circumstances of an accident even when the injured person cannot prove exactly how the accident occurred?
+
+**In simple words:** If someone suffers an injury due to another person's carelessness, who will be responsible, how will negligence be proved and how much compensation will be awarded?
 
 ---
 
+### Common Answer for All Three Questions
+
 ### 1. Introduction
 
-A driver who ignores a red light takes a risk. If the driver hits a pedestrian, the pedestrian may sue for negligence without proving that the driver intended harm.
+Negligence is one of the most important and common torts under the Law of Torts.
 
-### 2. Meaning and essentials of negligence
+Every person is expected to exercise reasonable care while performing an act that may affect others. When a person fails to exercise such care and causes injury to another person, he may be held liable for negligence.
 
-**Negligence** is a tort (civil wrong) in which a person breaks a legal duty to take reasonable care and thereby causes damage.
+An intention to cause injury is not necessary to establish negligence.
 
-1. **Duty of care:** The defendant (person sued) must owe a duty to the claimant (person seeking compensation). A driver owes this duty to pedestrians using the road.
-2. **Breach** (failure to perform the duty): The court asks what a reasonably careful person would have done in the same circumstances.
-3. **Causation** (link between breach and injury): Would the injury have occurred even if the defendant had taken proper care?
-4. **Damage:** The claimant must suffer actual harm, such as a fracture. The kind of harm must be reasonably foreseeable (something a reasonable person could expect).
+### 2. Meaning and Definition of Negligence
 
-### 3. Effect of contributory negligence
+Negligence means the failure to exercise the degree of care which a reasonable and prudent person (a sensible and careful person) would exercise under similar circumstances.
 
-1. **Shared fault:** The claimant also failed to take reasonable care for personal safety. The defendant must show that this failure helped cause the accident or increased the injury.
-2. **Reduction:** The court fixes full compensation, then deducts the claimant’s share of responsibility. It does not automatically divide blame equally.
+#### Definition by Baron Alderson
 
-### 4. Rule of res ipsa loquitur
+In **Blyth v. Birmingham Waterworks Co. (1856)**, negligence was explained as:
+
+> The omission to do something which a reasonable person would do, or doing something which a reasonable person would not do.
+
+*Simplified wording of the judicial definition.*
+
+Negligence may arise in two ways:
+
+- **Act (Commission):** Doing something which a reasonable person would not do.
+- **Omission:** Failure to do something which a reasonable person would do.
+
+**Example:** Driving a car while using a mobile phone is an act of carelessness, whereas failing to repair defective brakes may amount to a negligent omission.
+
+### 3. Essential Elements of Negligence
+
+The following four essential elements must be established to hold a person liable for negligence.
+
+#### A. Duty of Care (Legal Responsibility to Take Care)
+
+The defendant must owe a legal duty to take reasonable care towards the plaintiff.
+
+**Example:** A driver has a duty to drive carefully to protect pedestrians and other road users.
+
+#### B. Breach of Duty (Failure to Perform Legal Duty)
+
+The defendant must have failed to exercise the reasonable care expected from him.
+
+**Example:** A driver ignores a red traffic signal and continues driving at high speed.
+
+#### C. Causation (Connection Between Negligence and Injury)
+
+There must be a direct causal connection (cause-and-effect relationship) between the defendant's negligence and the injury suffered by the plaintiff.
+
+**Example:** Because the driver ignored the red signal, he collided with a pedestrian.
+
+*Already studied in Section 13.2 — Doctrine of Causation.*
+
+#### D. Actual Damage (Injury or Loss)
+
+The plaintiff must have suffered actual damage as a result of the defendant's negligence. The kind of damage must also be reasonably foreseeable.
+
+**Example:** The pedestrian suffers a fractured leg and incurs medical expenses.
+
+#### Visual Explanation
+
+```text
+                Driver Driving a Car
+                         │
+                   Duty of Care
+                 Drive Carefully
+                         │
+                  Breach of Duty
+                 Jumps Red Signal
+                         │
+                     Causation
+                  Hits Pedestrian
+                         │
+                   Actual Damage
+                   Fractured Leg
+                         │
+                NEGLIGENCE ESTABLISHED
+             (If all conditions are proved)
+```
+
+### 4. Doctrine of Contributory Negligence
+
+#### A. Meaning
+
+Contributory negligence arises when the plaintiff (injured person) himself fails to take reasonable care for his own safety and thereby contributes to the accident or increases the injury suffered by him.
+
+In simple words, **both the plaintiff and the defendant are partly responsible for the damage suffered by the plaintiff.**
+
+#### B. Essential Elements
+
+1. **Negligence of the defendant:** The defendant must have failed to exercise reasonable care.
+2. **Negligence of the plaintiff:** The plaintiff must also have failed to take reasonable care for his own safety.
+3. **Contribution to damage:** The plaintiff's negligence must have contributed to the accident or increased the injury.
+
+#### C. Effect on Liability and Compensation
+
+Under the modern principle of contributory negligence, the plaintiff is not ordinarily denied compensation completely.
+
+Instead, the court determines the degree of fault of both parties and reduces compensation in proportion to the plaintiff's contribution to the damage.
+
+This is known as **Apportionment of Liability** (division of responsibility according to the degree of fault).
+
+#### D. Illustration
+
+A drives his car at an excessive speed. B carelessly crosses the road without checking the traffic.
+
+An accident occurs, and B suffers injuries.
+
+The court determines that A was 75% responsible and B was 25% responsible.
+
+| Particulars | Amount |
+|---|---:|
+| Total damage suffered by B | ₹1,00,000 |
+| A's responsibility | 75% |
+| B's responsibility | 25% |
+| Deduction for B's negligence | ₹25,000 |
+| **Compensation payable to B** | **₹75,000** |
+
+#### Visual Explanation
+
+```text
+                    Road Accident
+                          │
+             ┌────────────┴────────────┐
+             │                         │
+         Driver A                 Pedestrian B
+             │                         │
+        Overspeeding            Careless Crossing
+             │                         │
+          75% Fault                 25% Fault
+             │                         │
+             └────────────┬────────────┘
+                          │
+                Total Loss ₹1,00,000
+                          │
+                Less 25% = ₹25,000
+                          │
+             Compensation = ₹75,000
+```
+
+#### E. Landmark Case — T.O. Anthony v. Karvarnan (2008)
+
+**Facts:** Two buses were involved in a collision, and one of the drivers claimed compensation for his injuries.
+
+**Judgment:** The Supreme Court explained that when the injured person himself contributes to the accident through negligence, his compensation must be reduced according to his share of responsibility.
+
+**Principle:** Contributory negligence generally reduces the amount of compensation instead of completely removing the defendant's liability.
+
+---
+
+### 5. Doctrine of Res Ipsa Loquitur
+
+#### A. Meaning
+
+Res Ipsa Loquitur is a Latin maxim (legal principle) used in cases of negligence.
 
 - **Res:** Thing.
 - **Ipsa:** Itself.
 - **Loquitur:** Speaks.
 
-**Res ipsa loquitur** means “the thing speaks for itself”. This maxim (legal principle) helps a claimant who cannot identify the precise mistake. The court may infer negligence (conclude from the circumstances that someone was careless) when:
+Thus, it means **“The thing speaks for itself.”**
 
-1. **Unusual accident:** Such an event ordinarily does not happen with proper care.
-2. **Control:** The defendant controlled the source of danger when the likely mistake occurred.
-3. **Other causes:** The facts reasonably exclude other likely explanations, such as interference by an outsider.
+Generally, the plaintiff has to prove the negligence of the defendant.
 
-### 5. Illustration
+However, in certain cases, the nature and circumstances of the accident are such that the accident itself provides sufficient evidence to infer negligence, even when the plaintiff cannot establish the exact cause of the accident.
 
-A shopkeeper alone maintains a sign above the pavement. It falls in calm weather and injures a passer-by who cannot see which fitting failed.
+This principle is known as **Res Ipsa Loquitur**.
+
+#### B. Essential Conditions of Res Ipsa Loquitur
+
+##### 1. Accident Which Ordinarily Does Not Occur Without Negligence
+
+The accident must be of such a nature that it would not normally occur if reasonable care had been taken.
+
+**Example:** A properly maintained clock tower does not ordinarily collapse without some failure of care.
+
+##### 2. Control of the Defendant
+
+The thing which caused the accident must have been under the management or control of the defendant at the relevant time.
+
+**Example:** The maintenance of a municipal clock tower is under the control of the municipal corporation.
+
+##### 3. Absence of Other Probable Causes
+
+The circumstances must reasonably exclude other likely explanations for the accident, such as independent interference by another person.
+
+**Example:** A shop's signboard falls without any storm or interference by an outsider.
+
+#### C. Effect of Res Ipsa Loquitur on Burden of Proof
+
+**Burden of proof** means the responsibility of proving a fact before the court.
+
+Normally, the plaintiff must prove that the defendant was negligent.
+
+However, when Res Ipsa Loquitur applies:
+
+1. The plaintiff establishes the circumstances of the accident.
+2. The court may infer negligence from those circumstances.
+3. The defendant is expected to provide a reasonable explanation or evidence showing that negligence did not cause the accident.
+4. If the defendant fails to provide a satisfactory explanation, the court may hold him liable.
+
+It shifts the **evidential burden** (responsibility to produce an explanation or evidence) towards the defendant, without automatically transferring the ultimate legal burden of proof.
+
+### 6. Illustration of Res Ipsa Loquitur
+
+A shopkeeper installs a heavy signboard above the entrance of his shop.
+
+One day, the signboard suddenly falls on a pedestrian and causes serious injury.
+
+The pedestrian does not know which screw was loose or how the signboard was maintained.
+
+However:
+
+- The signboard was under the control of the shopkeeper.
+- There was no storm or extraordinary natural event.
+- A properly maintained signboard would not ordinarily fall.
+
+Therefore, the court may infer negligence on the part of the shopkeeper unless he provides a satisfactory explanation.
 
 #### Visual Explanation
 
 ```text
-Shopkeeper controls sign
-          ↓
-Sign falls without a storm
-          ↓
-Passer-by hurt → Court may infer neglect
+                Shopkeeper's Signboard
+                          │
+               Falls on a Pedestrian
+                          │
+                 Pedestrian Injured
+                          │
+              Exact Negligence Unknown
+                          │
+             Can Court Infer Negligence?
+                          │
+                         YES
+                          │
+                RES IPSA LOQUITUR
+                          │
+             Defendant Gives Explanation
+                          │
+              ┌───────────┴───────────┐
+              │                       │
+          Satisfactory           Unsatisfactory
+          Explanation             Explanation
+              │                       │
+       Inference May Be          Court May Hold
+           Rebutted              Defendant Liable
 ```
 
-### 6. Leading cases
+### 7. Landmark Case Laws on Negligence and Res Ipsa Loquitur
 
-#### Donoghue v. Stevenson (1932)
+#### A. Donoghue v. Stevenson (1932) — Duty of Care
 
-**Facts:** A woman alleged that a snail in bottled ginger beer bought by her friend made her ill.
+*Already studied in Chapter 1.*
 
-**Judgment:** The House of Lords allowed her claim against the manufacturer to proceed.
+**Facts:** A woman consumed ginger beer purchased by her friend. The bottle allegedly contained a decomposed snail, which caused her illness.
 
-**Principle:** A manufacturer may owe the consumer a duty without a contract.
+**Judgment:** The House of Lords recognised that a manufacturer may owe a duty of care to the ultimate consumer even in the absence of a direct contract.
 
-#### Municipal Corporation of Delhi v. Subhagwanti (1966)
+**Principle:** A person must take reasonable care to avoid acts or omissions which may foreseeably injure persons closely and directly affected by his conduct.
 
-**Facts:** A municipal clock tower collapsed, killing passers-by.
+This is known as the **Neighbour Principle**.
 
-**Judgment:** The Supreme Court upheld compensation.
+#### B. Byrne v. Boadle (1863) — Res Ipsa Loquitur
 
-**Principle:** The unexplained collapse supported an inference of negligent maintenance.
+**Facts:** A barrel of flour fell from the window of a warehouse and injured a person walking on the road.
 
-### 7. Limitations
+The injured person could not prove exactly how the barrel had fallen.
 
-The defendant may show adequate precautions or another probable cause. The court weighs all the evidence.
+**Judgment:** The court held that the circumstances of the accident themselves provided sufficient evidence of negligence to support the plaintiff's case.
 
-### 8. Conclusion
+**Principle:** Where an accident ordinarily would not occur without negligence, the court may infer negligence from the accident itself.
 
-The maxim helps prove negligence. The claimant’s own fault may reduce compensation.
+#### C. Municipal Corporation of Delhi v. Subhagwanti (1966) — Res Ipsa Loquitur
+
+**Facts:** An old clock tower maintained by the Municipal Corporation of Delhi suddenly collapsed, causing the death of several persons.
+
+**Judgment:** The Supreme Court held the Municipal Corporation liable for failing to properly inspect and maintain the clock tower.
+
+**Principle:** The collapse of a structure under the control of a public authority may itself provide evidence of negligence when such an incident would not ordinarily occur with reasonable care.
+
+**This is an important common case for Chapter 10.** It can also be reused in the separate short note on Res Ipsa Loquitur and the clock tower problem question.
+
+### 8. Limitations of Res Ipsa Loquitur
+
+1. **Not applicable to every accident:** The mere occurrence of an accident does not automatically establish negligence.
+
+2. **Rebuttable inference:** The defendant can provide evidence to disprove the inference of negligence.
+
+3. **Independent causes:** The rule may not apply where the accident can reasonably be explained by an independent cause.
+
+4. **Not a rule of strict liability:** The defendant is not automatically liable merely because an accident has occurred.
+
+### 9. Conclusion
+
+Negligence arises when a person breaches a legal duty of care and causes damage to another person.
+
+The doctrine of contributory negligence ensures that compensation is distributed according to the responsibility of the parties, whereas Res Ipsa Loquitur helps the injured person establish negligence when direct evidence is not available.
+
+Both doctrines help courts determine liability fairly and provide appropriate compensation.
 
 ---
 
-### Memory Trick
+### Memory Tricks
 
-| Roman Hindi cue | English meaning |
+
+#### 1. Essential Elements of Negligence — **DBCD**
+
+| Letter | Element | Hindi Memory Trick |
+|---|---|---|
+| **D** | Duty of Care | Zimmedari thi. |
+| **B** | Breach of Duty | Zimmedari nahi nibhayi. |
+| **C** | Causation | Usi galti se chot lagi. |
+| **D** | Damage | Nuksan hua. |
+
+**Remember: Zimmedari → Galti → Connection → Nuksan.**
+
+#### 2. Res Ipsa Loquitur — Latin Meaning
+
+| Latin Word | English Meaning | Hindi Meaning |
+|---|---|---|
+| **Res** | Thing | Cheez |
+| **Ipsa** | Itself | Khud |
+| **Loquitur** | Speaks | Bolti hai |
+
+**Res Ipsa Loquitur = Ghatna khud apni kahani bata deti hai.**
+
+#### 3. Essential Conditions of Res Ipsa Loquitur — **UCO**
+
+| Letter | Condition | Hindi Memory Trick |
+|---|---|---|
+| **U** | Unusual Accident | Aisa haadsa aam taur par nahi hota. |
+| **C** | Control | Cheez defendant ke control mein thi. |
+| **O** | Other Causes Excluded | Koi doosra sambhavit kaaran nahi tha. |
+
+#### 4. Difference Between Negligence, Contributory Negligence and Res Ipsa Loquitur
+
+| Basis | Negligence | Contributory Negligence | Res Ipsa Loquitur |
+|---|---|---|---|
+| **Meaning** | Failure to exercise reasonable care causing harm. | Injured person's own carelessness contributes to harm. | Circumstances of an accident suggest negligence. |
+| **Main question** | Was the defendant careless? | Was the plaintiff also careless? | Can negligence be inferred from the accident? |
+| **Effect** | Defendant may be liable. | Compensation may be reduced. | Helps establish negligence. |
+| **Example** | Overspeeding. | Carelessly crossing a road. | Falling clock tower. |
+| **Hindi** | Uski galti thi. | Dono ki galti thi. | Haadsa khud galti bata raha hai. |
+
+#### 5. Important Difference: Res Ipsa Loquitur vs. Strict Liability
+
+Since we have already studied Chapter 12, remember this distinction.
+
+| Basis | Res Ipsa Loquitur | Strict Liability |
+|---|---|---|
+| Nature | Rule of evidence. | Rule of liability. |
+| Negligence | May be inferred from circumstances. | Proof of negligence is unnecessary. |
+| Defendant's protection | Can rebut the inference of negligence. | Can rely on recognised exceptions. |
+| Landmark case | Subhagwanti | Rylands v. Fletcher |
+| Hindi | Galti ka andaaza ghatna se lagaya jaata hai. | Galti saabit karna zaroori nahi hai. |
+
+#### 6. Remember the Landmark Cases
+
+| Case | Memory Trick | Principle | Preparation |
+|---|---|---|---|
+| **Donoghue v. Stevenson** | Ginger beer → Snail → Illness | Duty of care | Already studied |
+| **Byrne v. Boadle** | Flour barrel → Falls → Injury | Res Ipsa Loquitur | Short reference |
+| **Subhagwanti** | Clock tower → Collapse → Death | Res Ipsa Loquitur | Detailed preparation |
+| **T.O. Anthony** | Two buses → Accident → Shared responsibility | Contributory negligence | Short reference |
+
+##### Golden Lines for Examination
+
+**Negligence:**
+
+> Negligence is the breach of a legal duty to take reasonable care which results in damage to another person.
+
+**Contributory Negligence:**
+
+> The compensation payable to the injured person is reduced in proportion to his contribution to the damage.
+
+**Res Ipsa Loquitur:**
+
+> The thing speaks for itself. The circumstances of the accident may themselves provide sufficient evidence of negligence.
+
+---
+
+### Examination Strategy — One Answer for All Three Questions
+
+| Examination | What to prepare |
 |---|---|
-| Farz tha, chook hui | Duty and breach |
-| Chook se nuksan? | Causation and damage |
-| Ghatna kya batati hai? | Inference of negligence |
-| Apni galti kitni? | Proportionate deduction |
+| **Winter 2025 – Q5** | Introduction, definition, essential elements, detailed Res Ipsa Loquitur, illustration, Byrne and Subhagwanti, conclusion. |
+| **Winter 2024 – Q7** | Complete answer, including contributory negligence, its effect on compensation and Res Ipsa Loquitur. |
+| **November 2022 – Q4** | Same answer as Winter 2025. |
 
-**Golden line for examination:** The accident may reveal a breach of duty even when the injured person cannot identify the precise mistake.
+##### What You Actually Need to Memorise
 
-**Exam tip:** Use Donoghue for duty and Subhagwanti for proof. Include the separate deduction point for Winter 2024.
+1. Four essential elements of negligence — **DBCD**.
+2. Meaning and effect of contributory negligence.
+3. The ₹1,00,000 compensation illustration.
+4. Three essential conditions of Res Ipsa Loquitur — **UCO**.
+5. Signboard illustration.
+6. Two important cases — **Byrne v. Boadle and Subhagwanti**.
+
+**My recommendation:** Since all three questions specifically ask about **Res Ipsa Loquitur**, give this section the most attention. Contributory negligence is specifically required for Winter 2024, so you can skip that portion when answering the other two questions.
+
+The above is an expanded study answer. For the 10-mark examination, aim to reproduce approximately 400–450 words by shortening the examples, case descriptions and revision material.
 
 **Quick revision:** Duty → breach → cause → damage. The maxim helps prove negligence; it does not replace every element.
 
