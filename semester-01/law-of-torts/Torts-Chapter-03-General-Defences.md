@@ -4,7 +4,7 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1
 
 **Sony Notes p. 17** is the printed start of “Justification of torts”. The supplied index does not give separate pages for individual defences. The answer numbers below are study labels.
 
-[Fast revision: all eight PYQs](#defences-fast) · [Case laws](#defences-cases) · [30-second recap](#defences-30s)
+[Fast revision: all eight PYQs](#defences-fast) · [Four cases to revise](#defences-cases) · [30-second recap](#defences-30s)
 
 ## All eight previous questions · six papers
 
@@ -1155,18 +1155,18 @@ A breaks the window of B's burning house to rescue a child trapped inside.
 
 <a id="defences-cases"></a>
 
-### Chapter 3 — All Important Case Laws
+### Chapter 3 — Four cases to revise · Sony Notes p. 17
 
-| Case | Facts to Remember | Principle |
+| Case | What happened | What to write in the exam |
 |---|---|---|
-| **Smith v. Baker (1891)** | Crane and falling stones | Knowledge is not consent |
-| **Bird v. Holbrook (1828)** | Hidden spring gun | Excessive private defence |
-| **Haynes v. Harwood (1935)** | Police officer stopping horses | Rescue exception |
-| **Samira Kohli (2008)** | Additional surgery | Scope of consent |
-| **Morris v. Murray (1991)** | Intoxicated pilot | Voluntary acceptance |
-| **Nichols v. Marsland (1876)** | Extraordinary rainfall | Act of God |
-| **Stanley v. Powell (1891)** | Bullet ricochet | Inevitable accident |
-| **Cope v. Sharpe (1912)** | Spreading fire | Necessity |
+| **Smith v Baker & Sons (1891)** | Stones fell on a worker who knew the danger. | Knowledge alone is not consent. The defence failed. |
+| **Morris v Murray (1991)** | A passenger freely flew with an obviously intoxicated pilot. | He understood and accepted the risk. The defence succeeded. |
+| **Nichols v Marsland (1876)** | Extraordinary rainfall caused lakes to overflow. | The flood could not reasonably have been prevented. Act of God succeeded. |
+| **Stanley v Powell (1891)** | A shot ricocheted and injured another person. | No negligence was proved. This was an inevitable accident. |
+
+**Reuse the same cases:** Smith for 3.2; Smith and Morris for 3.3–3.4; Nichols and Stanley for 3.5. For 3.1, use these examples under their respective defences, then explain the remaining defences briefly.
+
+**3.6 · Necessity:** Explain why a reasonable act was needed to prevent greater harm. The short-note question does not demand a named case. Use the fire illustration in 3.6.
 
 <a id="defences-30s"></a>
 
