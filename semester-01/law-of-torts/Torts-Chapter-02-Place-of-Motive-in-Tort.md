@@ -232,12 +232,14 @@ Does **malice** always mean personal hatred? Compare deliberately doing a wrong 
 
 ### 2. Distinction between the two forms of malice
 
-| Basis | Malice in law | Malice in fact |
+| Basis | Malice in Law | Malice in Fact |
 |---|---|---|
-| Meaning | Deliberately doing a wrong without lawful excuse | Acting for an improper purpose |
-| Main question | Was there a legal excuse? | Why did the person act? |
-| Personal hatred | Need not be proved | Revenge is one example, but other improper purposes also count |
-| Proof | Show the deliberate act and lack of justification | Show the real purpose through words, threats or conduct |
+| Meaning | Wrongful act without lawful justification. | Actual ill will or improper purpose. |
+| Also known as | Legal malice | Actual or express malice |
+| Personal hatred | Not necessary | May be present |
+| Focus | Nature and justification of act | State of mind and purpose |
+| Proof | Circumstances of wrongful conduct | Evidence of improper motive |
+| Example | Deliberately entering another's land without authority. | Entering another's land to take revenge. |
 
 ### 3. Legal effect
 
@@ -271,7 +273,25 @@ Deliberate obstruction     A threat points to
 - **Malice in law = Bina kanooni wajah ke galat kaam.** (Unjustified deliberate wrong.)
 - **Malice in fact = Galat maksad.** (Actual improper purpose.)
 
-### 5. Case law – West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
+### 5. Case law
+
+#### A. Malice in Law — [State of Andhra Pradesh v. Goverdhanlal Pitti (2003)](https://indiankanoon.org/doc/392455/)
+
+**Facts:** After the owner obtained an eviction order, the State started proceedings to acquire the property for a government school. The owner argued that the State was using its power to defeat the order.
+
+**Judgment:** The Supreme Court upheld the acquisition. It found a genuine public purpose and rejected the allegation of legal malice.
+
+**Principle:** Malice in law means deliberately doing a wrong without lawful excuse. Personal hatred need not be proved. Here, the State used its power for a lawful purpose, so legal malice was not established.
+
+#### B. Malice in Fact — [Christie v. Davey (1893)](https://londonlawtutor.com/cases/christie-v-davey.html)
+
+**Facts:** Annoyed by music next door, Davey deliberately made loud noises to disturb his neighbours during their music lessons.
+
+**Judgment:** The court found a nuisance and granted an injunction (an order to stop the disturbance).
+
+**Principle:** The timing and purpose of the noise showed a deliberate attempt to annoy the neighbours. This illustrates how actual ill will can make conduct unreasonable in a nuisance case.
+
+#### C. Proof of Malice in Fact — West Bengal State Electricity Board v. Dilip Kumar Ray (2006)
 
 **Facts:** An engineer challenged the purpose behind disciplinary action.
 
