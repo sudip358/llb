@@ -8,9 +8,9 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 
 | Session | Q. | Marks | Sony page | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q8 | 10 | p. 26 | What is sovereign immunity? Trace its development from the Peninsular and Oriental Steam Navigation Co. case to the present. | [6.1](#lesson-6-1) |
-| Nov 2023 | Q5 | 10 | p. 26 | Can the State be held responsible for torts? Discuss the relevance of sovereign immunity in India with decided cases. | [6.1](#lesson-6-1) |
-| Nov 2022 | Q7 | 10 | p. 26 | Is sovereign immunity relevant today? Explain with case law. | [6.1](#lesson-6-1) |
+| Winter 2024 NEP | Q8 | 10 | p. 26 | What is meant by Sovereign immunity ? Trace the development of the doctrine from the case of Peninsular and Steam Navigation Co., till the present times. | [6.1](#lesson-6-1) |
+| Nov 2023 | Q5 | 10 | p. 26 | Can the state be made responsible for the commission of a Tort? Discuss with decided cases the relevance of the doctrine of sovereign immunity in India. | [6.1](#lesson-6-1) |
+| Nov 2022 | Q7 | 10 | p. 26 | Whether the doctrine of sovereign immunity is relevant today? Explain with the help of case laws. | [6.1](#lesson-6-1) |
 
 <a id="lesson-6-1"></a>
 

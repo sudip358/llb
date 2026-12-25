@@ -6,14 +6,14 @@ RTMNU · LL.B. (3 years) · Semester I · Law of Torts
 
 The printed heading is remote and proximate damage, p. 72. Causation and intervening acts are related topics, not separately indexed pages. The answer numbers are study labels.
 
-Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. Wording lightly edited for clarity.
+Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. PYQs follow the paper transcriptions.
 
 | Session | Q. | Marks | Sony | Question | Answer |
 |---|---|---|---|---|---|
-| Winter 2024 NEP | Q1(f) | 5* | p. 72 | Doctrine of causation. | [13.2](#topic-13-2) |
-| Nov 2023 | Q1(f) | 5* | p. 72 | Explain novus actus interveniens. | [13.3](#topic-13-3) |
-| Nov 2022 | Q1(e) | 5* | p. 72 | Remoteness of damages. | [13.1](#topic-13-1) |
-| Summer 2025 NEP | Q1(e) | 5* | p. 72 | Remoteness of damages. | [13.1](#topic-13-1) |
+| Winter 2024 NEP | Q1(f) | 5* | p. 72 | Write short notes on any four of the following : (f) Doctrine of Causation. | [13.2](#topic-13-2) |
+| Nov 2023 | Q1(f) | 5* | p. 72 | Write short notes on (any four) : (f) Novus actus interveniens- Explain. | [13.3](#topic-13-3) |
+| Nov 2022 | Q1(e) | 5* | p. 72 | Write short notes on any FOUR of the following : (e) Remoteness of damages | [13.1](#topic-13-1) |
+| Summer 2025 NEP | Q1(e) | 5* | p. 72 | Write short notes on (any four) : (e) Remoteness of Damages | [13.1](#topic-13-1) |
 
 <a id="topic-13-1"></a>
 

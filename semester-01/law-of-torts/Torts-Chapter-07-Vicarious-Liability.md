@@ -8,10 +8,10 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 | Session | Q. | Marks | Sony page | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q9 | 10 | p. 28 | Define vicarious liability. Explain the essential conditions for a master’s liability for a servant’s wrongful acts, with relevant cases. | [7.1](#lesson-7-1) |
-| Nov 2023 | Q1(c) | 5* | p. 28 | Explain qui facit per alium facit per se. | [7.2](#lesson-7-2) |
-| Nov 2022 | Q1(c) | 5* | p. 28 | Vicarious liability. | [7.3](#lesson-7-3) |
-| Summer 2025 NEP | Q6 | 10 | p. 28 | When can a master be liable for the tortious act of his servant? What is the modern legal basis of this liability? | [7.1](#lesson-7-1) |
+| Winter 2025 NEP | Q9 | 10 | p. 28 | Define the principle of vicarious liability in the law of tort. Explain the essential conditions required to establish the liability of a master for the wrongful acts of his servant, referring to the relevant case laws. | [7.1](#lesson-7-1) |
+| Nov 2023 | Q1(c) | 5* | p. 28 | Write short notes on (any four) : (c) Quit facit per alium facit per se - Explain. | [7.2](#lesson-7-2) |
+| Nov 2022 | Q1(c) | 5* | p. 28 | Write short notes on any FOUR of the following : (c) Vicarious liability | [7.3](#lesson-7-3) |
+| Summer 2025 NEP | Q6 | 10 | p. 28 | Explain under what circumstances a master can be held liable for the tortious act of his servant ? What is the modern legal basis of such liability ? | [7.1](#lesson-7-1) |
 
 <a id="lesson-7-1"></a>
 

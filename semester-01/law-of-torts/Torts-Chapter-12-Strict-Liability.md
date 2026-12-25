@@ -6,17 +6,17 @@ RTMNU · LL.B. (3 years) · Semester I · Law of Torts
 
 Sony lists absolute liability on p. 65 and the five exceptions on p. 67. Treat these as related starts for Rylands, not a claimed separate heading. The answer numbers are study labels.
 
-Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. Wording lightly edited for clarity.
+Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. PYQs follow the paper transcriptions.
 
 | Session | Q. | Marks | Sony | Question | Answer |
 |---|---|---|---|---|---|
-| Winter 2025 NEP | Q1(b) | 5* | pp. 65, 67 | Rule in Rylands v. Fletcher. | [12.2](#topic-12-2) |
-| Winter 2025 NEP | Q1(d) | 5* | p. 65 | Absolute liability. | [12.1](#topic-12-1) |
-| Winter 2024 NEP | Q1(e) | 5* | p. 67 | Exceptions to the doctrine of strict liability. | [12.3](#topic-12-3) |
-| Nov 2023 | Q7 | 10 | pp. 65, 67 | Relate the facts of Rylands v. Fletcher (1868) and explain the principle laid down. How does it differ from absolute liability? | [12.4](#topic-12-4) |
-| Nov 2022 | Q6 | 10 | pp. 65, 67 | Explain the rule of strict liability in detail with relevant case law. | [12.4](#topic-12-4) |
-| Summer 2024 NEP | Q5 | 10 | pp. 65, 67 | Explain strict liability under Rylands v. Fletcher. Is it applied in India? | [12.4](#topic-12-4) |
-| Summer 2025 NEP | Q1(b) | 5* | p. 70 | Principle of no-fault liability. | [12.5](#topic-12-5) |
+| Winter 2025 NEP | Q1(b) | 5* | pp. 65, 67 | Write short notes on any four of the following: (b) Rule in Ryland Vs Fletcher | [12.2](#topic-12-2) |
+| Winter 2025 NEP | Q1(d) | 5* | p. 65 | Write short notes on any four of the following: (d) Absolute Liability | [12.1](#topic-12-1) |
+| Winter 2024 NEP | Q1(e) | 5* | p. 67 | Write short notes on any four of the following : (e) Exceptions of doctrine of strict liability | [12.3](#topic-12-3) |
+| Nov 2023 | Q7 | 10 | pp. 65, 67 | Relating the facts of Rylands vs. Fletcher (1868), explain the principle laid down in this case. How does it differ from the principle of absolute liability? | [12.4](#topic-12-4) |
+| Nov 2022 | Q6 | 10 | pp. 65, 67 | Explain the rule of strict liability with the help of relevant case law in detail. | [12.4](#topic-12-4) |
+| Summer 2024 NEP | Q5 | 10 | pp. 65, 67 | Explain the rule of strict liability laid down in Rylands Vs. Fletcher. Is it applied in India ? | [12.4](#topic-12-4) |
+| Summer 2025 NEP | Q1(b) | 5* | p. 70 | Write short notes on (any four) : (b) Principle of no fault Liability | [12.5](#topic-12-5) |
 
 <a id="topic-12-1"></a>
 

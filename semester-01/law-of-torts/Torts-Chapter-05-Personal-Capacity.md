@@ -8,11 +8,11 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 | Session | Q. | Marks | Sony | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q5 | 10 | p. 23 | Who is competent to sue in tort? Enumerate the persons who may not be sued in tort. | [5.1](#lesson-5-1) |
-| Nov 2023 | Q4 | 10 | p. 23 | Discuss the capacity of a convict, corporation, minor and insolvent person to sue and be sued. | [5.3](#lesson-5-3) |
-| Nov 2022 | Q1(f) | 5* | p. 23 | Who may not be sued in tort? | [5.2](#lesson-5-2) |
-| Summer 2024 NEP | Q8 | 10 | p. 23 | Can a married woman sue and be sued? Explain with reference to the doctrine of unity of spouses. | [5.4](#lesson-5-4) |
-| Summer 2025 NEP | Q8 | 10 | p. 23 | Discuss a minor’s right to sue and be sued. | [5.5](#lesson-5-5) |
+| Winter 2024 NEP | Q5 | 10 | p. 23 | Who is competent to sue in tort ? Enumerate the persons who may not be sued in tort. | [5.1](#lesson-5-1) |
+| Nov 2023 | Q4 | 10 | p. 23 | Discuss the capacity of the following to sue and be sued (a) Convict (b) Corporation (c) Minor (d) Insolvent. | [5.3](#lesson-5-3) |
+| Nov 2022 | Q1(f) | 5* | p. 23 | Write short notes on any FOUR of the following : (f) Who may not be sued in tort ? | [5.2](#lesson-5-2) |
+| Summer 2024 NEP | Q8 | 10 | p. 23 | Can a married woman sue and be sued – Explain with reference to the doctrine of "unity of spouses". | [5.4](#lesson-5-4) |
+| Summer 2025 NEP | Q8 | 10 | p. 23 | Discuss minor's right to sue and be sued. | [5.5](#lesson-5-5) |
 
 <a id="lesson-5-1"></a>
 
@@ -34,16 +34,16 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 **Sony Notes:** Page 23  
 **Marks:** 10 + 5
 
-### Who Is Competent to Sue in Tort? Enumerate the Persons Who May Not Be Sued in Tort.
+### Who is competent to sue in tort ? Enumerate the persons who may not be sued in tort.
 
 #### Previous Year Questions Covered
 
 | Examination | Question | Marks | Coverage |
 |---|---|---:|---|
-| Winter 2024 CBCS NEP – Q5 | Who is competent to sue in tort? Enumerate the persons who may not be sued in tort. | 10 | ✅ Complete |
-| November 2022 – Q1(f) | Who may not be sued in tort? | 5* | ✅ Complete |
-| November 2023 – Q4 | Discuss the capacity of a convict, corporation, minor and insolvent to sue and be sued. | 10 | Partial |
-| Summer 2024 NEP – Q8 | Can a married woman sue and be sued? | 10 | Partial |
+| Winter 2024 CBCS NEP – Q5 | Who is competent to sue in tort ? Enumerate the persons who may not be sued in tort. | 10 | ✅ Complete |
+| November 2022 – Q1(f) | Write short notes on any FOUR of the following : (f) Who may not be sued in tort ? | 5* | ✅ Complete |
+| November 2023 – Q4 | Discuss the capacity of the following to sue and be sued (a) Convict (b) Corporation (c) Minor (d) Insolvent. | 10 | Partial |
+| Summer 2024 NEP – Q8 | Can a married woman sue and be sued – Explain with reference to the doctrine of "unity of spouses". | 10 | Partial |
 | Summer 2025 NEP – Q8 | Discuss minor's right to sue and be sued. | 10 | Partial |
 
 *November 2022 marks are inferred from the examination instructions. The scheme is unconfirmed.*
@@ -1028,7 +1028,7 @@ We will reuse **Nagaiah v. Chowdamma (2018)** and **Sunil Batra v. Delhi Adminis
 |---|---|---:|---|
 | November 2023 – Q4 | Discuss the capacity of the following to sue and be sued (a) Convict (b) Corporation (c) Minor (d) Insolvent. | 10 | ✅ Complete |
 | Summer 2025 CBCS NEP – Q8 | Discuss minor's right to sue and be sued. | 10 | ✅ Complete |
-| Winter 2024 CBCS NEP – Q5 | Who is competent to sue in tort? | Part of 10 | Supporting material |
+| Winter 2024 CBCS NEP – Q5 | Who is competent to sue in tort ? Enumerate the persons who may not be sued in tort. | Part of 10 | Supporting material |
 
 *November 2023 scheme is unconfirmed.*
 

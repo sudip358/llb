@@ -6,14 +6,14 @@ RTMNU · LL.B. (3 years) · Semester I · Law of Torts
 
 Public and private nuisance are compared on p. 63. Remedies for private nuisance start on p. 64. The answer numbers are study labels.
 
-Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. Wording lightly edited for clarity.
+Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. PYQs follow the paper transcriptions.
 
 | Session | Q. | Marks | Sony | Question | Answer |
 |---|---|---|---|---|---|
-| Winter 2025 NEP | Q1(e) | 5* | p. 62 | Nuisance. | [11.1](#topic-11-1) |
-| Nov 2023 | Q1(e) | 5* | p. 63 | Distinguish public nuisance from private nuisance. | [11.2](#topic-11-2) |
-| Nov 2022 | Q1(d) | 5* | p. 62 | Nuisance. | [11.1](#topic-11-1) |
-| Summer 2025 NEP | Q1(f) | 5* | p. 62 | Nuisance. | [11.1](#topic-11-1) |
+| Winter 2025 NEP | Q1(e) | 5* | p. 62 | Write short notes on any four of the following: (e) Nuisance | [11.1](#topic-11-1) |
+| Nov 2023 | Q1(e) | 5* | p. 63 | Write short notes on (any four) : (e) Public and Private nuisance - the difference. | [11.2](#topic-11-2) |
+| Nov 2022 | Q1(d) | 5* | p. 62 | Write short notes on any FOUR of the following : (d) Nuisance | [11.1](#topic-11-1) |
+| Summer 2025 NEP | Q1(f) | 5* | p. 62 | Write short notes on (any four) : (f) Nuisance. | [11.1](#topic-11-1) |
 
 <a id="topic-11-1"></a>
 

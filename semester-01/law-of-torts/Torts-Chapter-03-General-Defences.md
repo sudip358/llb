@@ -6,18 +6,18 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1
 
 ## All eight previous questions · six papers
 
-The six 10-mark questions and two short notes total **70 marks offered across six papers**, not a prediction. **5*** means inferred: Q1 awards 20 marks for any four notes. The November 2022 and 2023 reprints do not state a scheme. CBCS NEP paper codes: Summer 2024 11032, Winter 2024 11537, Summer 2025 11537, Winter 2025 11555. Questions are lightly edited for clarity.
+The six 10-mark questions and two short notes total **70 marks offered across six papers**, not a prediction. **5*** means inferred: Q1 awards 20 marks for any four notes. The November 2022 and 2023 reprints do not state a scheme. CBCS NEP paper codes: Summer 2024 11032, Winter 2024 11537, Summer 2025 11537, Winter 2025 11555. PYQs follow the paper transcriptions, including the original wording.
 
 | Session | Q. | Marks | Sony | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q3 | 10 | p. 17 | What defences are available to a wrongdoer under the law of torts? | [3.1](#defence-1) |
-| Winter 2024 NEP | Q3 | 10 | p. 17 | Enumerate the justifications a defendant can plead to escape tortious liability. | [3.1](#defence-1) |
-| Nov 2023 | Q6 | 10 | p. 17 | Explain the meaning, application and limitations of the maxim volenti non fit injuria. | [3.3](#defence-3) |
-| Nov 2022 | Q1(b) | 5* | p. 17 | Volenti non fit injuria. | [3.2](#defence-2) |
-| Nov 2022 | Q8 | 10 | p. 17 | Briefly discuss the law relating to general defences in tort. | [3.1](#defence-1) |
-| Summer 2024 NEP | Q1(f) | 5* | p. 17 | Necessity. | [3.6](#defence-6) |
-| Summer 2024 NEP | Q3 | 10 | p. 17 | Discuss Act of God and inevitable accident as general defences in tortious actions with case law. | [3.5](#defence-5) |
-| Summer 2025 NEP | Q4 | 10 | p. 17 | “Volenti non fit injuria is a defence, scienti non fit injuria is not a defence.” Discuss with leading cases. | [3.4](#defence-4) |
+| Winter 2025 NEP | Q3 | 10 | p. 17 | What are the defences available to the wrongdoer under law of torts? | [3.1](#defence-1) |
+| Winter 2024 NEP | Q3 | 10 | p. 17 | Enumerate justification that can be pleaded by the defendant to exempt from tortious liability. | [3.1](#defence-1) |
+| Nov 2023 | Q6 | 10 | p. 17 | Explain the meaning, application and limitations involved in the application of the maxim "Volenti non fit injuria". | [3.3](#defence-3) |
+| Nov 2022 | Q1(b) | 5* | p. 17 | Write short notes on any FOUR of the following : (b) Volenti non-fit injuria | [3.2](#defence-2) |
+| Nov 2022 | Q8 | 10 | p. 17 | Discuss in brief the Law relating to general defences under the law of torts. | [3.1](#defence-1) |
+| Summer 2024 NEP | Q1(f) | 5* | p. 17 | Write short notes on (any four) : (f) Necessity. | [3.6](#defence-6) |
+| Summer 2024 NEP | Q3 | 10 | p. 17 | Discuss 'Act of God' and 'Inevitable Accident' as general defences in tortious actions with case laws. | [3.5](#defence-5) |
+| Summer 2025 NEP | Q4 | 10 | p. 17 | "Volenti non fit injuria is a defence, scienti non fit injuria is not a defence"—Discuss with leading case laws. | [3.4](#defence-4) |
 
 **Start with 3.1.** It covers the general question asked in three papers. For consent, use 3.2 for a short note, 3.3 for limitations and 3.4 for knowledge versus consent. Do not write all three in the exam.
 

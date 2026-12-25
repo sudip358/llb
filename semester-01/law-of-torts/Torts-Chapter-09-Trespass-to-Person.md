@@ -6,13 +6,13 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 | Session | Q. | Marks | Sony | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q2 | 10 | pp. 39, 41 | How is defamation both a tort and a crime? Define defamation and explain its kinds. | [9.5](#lesson-9-5) |
-| Nov 2023 | Q2 | 10 | pp. 36, 37 | Explain why spitting in someone’s face, throwing water over a person and taking someone by the collar are instances of trespass to the person. What remedy is available? Also see Chapter 14, Sony p. 76. | [9.2](#lesson-9-2) |
-| Nov 2022 | Q9 | 10 | pp. 39, 49 | A newspaper prints a photograph of Mr AB and Miss X with a caption announcing their engagement. Mr AB’s wife sues the publisher. Will she succeed? Identify the tort and its ingredients. Support your answer with case law. | [9.10](#lesson-9-10) |
-| Summer 2024 NEP | Q7 | 10 | pp. 39, 41, 48 | Define libel and slander. When is slander actionable per se? | [9.8](#lesson-9-8) |
-| Summer 2025 NEP | Q5 | 10 | p. 39 | What is defamation? What are its essentials? | [9.4](#lesson-9-4) |
-| Summer 2025 NEP | Q9(a) | Shared† | p. 36 | Assault. | [9.1](#lesson-9-1) |
-| Summer 2025 NEP | Q9(b) | Shared† | p. 49 | Innuendo. | [9.9](#lesson-9-9) |
+| Winter 2024 NEP | Q2 | 10 | pp. 39, 41 | How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ? | [9.5](#lesson-9-5) |
+| Nov 2023 | Q2 | 10 | pp. 36, 37 | "Spitting in the face, throwing water over a person, taking a person by the collar are all instances of trespass to a person". Explain. What can be the remedy for such a wrong? | [9.2](#lesson-9-2) |
+| Nov 2022 | Q9 | 10 | pp. 39, 49 | The defendant published in a newspaper a photograph of one Mr. AB and Miss X together with the words "Mr. AB the racehorse owner and Miss X whose engagement has been announced". The wife of Mr. AB sued the defendant. Will she succeed? Name the tort committed by the defendant along with its ingredients. Support your answer with relevant case law. | [9.10](#lesson-9-10) |
+| Summer 2024 NEP | Q7 | 10 | pp. 39, 41, 48 | Define Libel and Slander. Discuss under what circumstance slander became "actionable per se". | [9.8](#lesson-9-8) |
+| Summer 2025 NEP | Q5 | 10 | p. 39 | What is defamation ? What are the essentials of defamation ? | [9.4](#lesson-9-4) |
+| Summer 2025 NEP | Q9(a) | Shared† | p. 36 | Write short notes on : (a) Assault | [9.1](#lesson-9-1) |
+| Summer 2025 NEP | Q9(b) | Shared† | p. 49 | Write short notes on : (b) Innuendo. | [9.9](#lesson-9-9) |
 
 **† Summer 2025 Q9:** both parts share 10 marks; no split is printed. Five other questions carry 10 each. Total: **60 marks offered**, not a prediction. NEP = CBCS NEP. Both November schemes are unknown. Wording follows the [87-question bank](Torts-87-PYQs.md); pages are [printed Sony topic starts](Torts-Sony-Index-and-PYQs.md).
 
@@ -117,7 +117,7 @@ We can prepare all three concepts together because they are the three principal 
 | Examination | Question | Marks |
 |---|---|---:|
 | November 2023 – Q2 | "Spitting in the face, throwing water over a person, taking a person by the collar are all instances of trespass to a person". Explain. What can be the remedy for such a wrong? | 10 |
-| Summer 2025 NEP – Q9(a) | Write short notes on: (a) Assault. | 5* |
+| Summer 2025 NEP – Q9(a) | Write short notes on : (a) Assault | 5* |
 | Additional preparation | False Imprisonment | 5 suggested |
 
 *Summer 2025 Q9(a) and Q9(b) carry ten marks collectively. Five marks are inferred for each. The November 2023 scheme is unconfirmed.*
@@ -128,7 +128,7 @@ We can prepare all three concepts together because they are the three principal 
 
 ### Part A — Trespass to Person and Its Remedies (10 Marks)
 
-### Explain Trespass to Person, Its Kinds and Remedies with Relevant Case Laws.
+### Practice prompt (not a quoted PYQ) · Explain Trespass to Person, Its Kinds and Remedies with Relevant Case Laws.
 
 ### What does this question mean?
 
@@ -1055,17 +1055,17 @@ Neha can sue without risking a dangerous jump.
 **Sony Notes:** Pages 39 and 41  
 **Marks:** 10
 
-### Define Defamation. Explain Its Essential Elements and Kinds. How Is Defamation Both a Tort and a Crime?
+### Practice prompt (not a quoted PYQ) · Define Defamation. Explain Its Essential Elements and Kinds. How Is Defamation Both a Tort and a Crime?
 
 #### Previous Year Questions Covered
 
 | Examination | Question | Coverage |
 |---|---|---|
-| Summer 2025 NEP – Q5 | What is defamation? What are the essentials of defamation? | ✅ Complete |
-| Winter 2024 NEP – Q2 | How is defamation both considered a tort and a crime? What do you mean by defamation? What are its kinds? | ✅ Complete |
-| Summer 2024 NEP – Q7 | Define Libel and Slander. Discuss when slander is actionable per se. | Partial |
-| Summer 2025 NEP – Q9(b) | Innuendo. | Partial |
-| November 2022 – Q9 | Mr. AB, Miss X and the newspaper problem. | Relevant principles and case law |
+| Summer 2025 NEP – Q5 | What is defamation ? What are the essentials of defamation ? | ✅ Complete |
+| Winter 2024 NEP – Q2 | How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ? | ✅ Complete |
+| Summer 2024 NEP – Q7 | Define Libel and Slander. Discuss under what circumstance slander became "actionable per se". | Partial |
+| Summer 2025 NEP – Q9(b) | Write short notes on : (b) Innuendo. | Partial |
+| November 2022 – Q9 | The defendant published in a newspaper a photograph of one Mr. AB and Miss X together with the words "Mr. AB the racehorse owner and Miss X whose engagement has been announced". The wife of Mr. AB sued the defendant. Will she succeed? Name the tort committed by the defendant along with its ingredients. Support your answer with relevant case law. | Relevant principles and case law |
 
 ### What does this question mean?
 
@@ -1897,9 +1897,9 @@ We can prepare Libel, Slander and Innuendo together because all three concepts a
 | Examination | Marks | Question | Coverage |
 |---|---:|---|---|
 | Summer 2024 NEP – Q7 | 10 | Define Libel and Slander. Discuss under what circumstance slander became "actionable per se". | ✅ Complete |
-| Summer 2025 NEP – Q9(b) | 5* | Write short notes on Innuendo. | ✅ Complete |
-| Winter 2024 NEP – Q2 | 10 | What is defamation? What are its kinds? | Kinds of defamation |
-| November 2022 – Q9 | 10 | Mr. AB, Miss X and the newspaper problem. | Relevant doctrine and judgment |
+| Summer 2025 NEP – Q9(b) | 5* | Write short notes on : (b) Innuendo. | ✅ Complete |
+| Winter 2024 NEP – Q2 | 10 | How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ? | Kinds of defamation |
+| November 2022 – Q9 | 10 | The defendant published in a newspaper a photograph of one Mr. AB and Miss X together with the words "Mr. AB the racehorse owner and Miss X whose engagement has been announced". The wife of Mr. AB sued the defendant. Will she succeed? Name the tort committed by the defendant along with its ingredients. Support your answer with relevant case law. | Relevant doctrine and judgment |
 
 *Summer 2025 Q9(b) is treated as five marks for preparation. The individual mark allocation was not printed.*
 
@@ -1909,7 +1909,7 @@ We can prepare Libel, Slander and Innuendo together because all three concepts a
 
 ### Part A — Libel and Slander (10 Marks)
 
-### Define Libel and Slander. Discuss the Circumstances Under Which Slander Is Actionable Per Se.
+### Practice prompt (not a quoted PYQ) · Define Libel and Slander. Discuss the Circumstances Under Which Slander Is Actionable Per Se.
 
 ### What does this question mean?
 

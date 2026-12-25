@@ -8,14 +8,14 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 | Session | Q. | Marks | Sony | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(c) | 5* | p. 21 | Actio personalis moritur cum persona. | [4.2](#lesson-4-2) |
-| Winter 2025 NEP | Q7 | 10 | p. 21 | State the grounds for discharge of liability in tort, with special reference to actio personalis moritur cum persona. | [4.1](#lesson-4-1) |
-| Winter 2024 NEP | Q1(d) | 5* | p. 21 | Actio personalis moritur cum persona. | [4.2](#lesson-4-2) |
-| Nov 2023 | Q8 | 10 | p. 21 | What is discharge of liability in tort? Explain in detail the different modes of discharge. | [4.1](#lesson-4-1) |
+| Winter 2025 NEP | Q1(c) | 5* | p. 21 | Write short notes on any four of the following: (c) Actio Personalis Moritur Cum Persona | [4.2](#lesson-4-2) |
+| Winter 2025 NEP | Q7 | 10 | p. 21 | State in brief the grounds of discharge of liability in torts with special reference to the maxim 'Actio Personalis Moritur Cum Persona'. | [4.1](#lesson-4-1) |
+| Winter 2024 NEP | Q1(d) | 5* | p. 21 | Write short notes on any four of the following : (d) Actio Personalis Moritur Cum Persona | [4.2](#lesson-4-2) |
+| Nov 2023 | Q8 | 10 | p. 21 | What is meant by discharge of liability in tort ? Explain in detail the modes available for discharge of liability. | [4.1](#lesson-4-1) |
 | Nov 2022 | Q5 | 10 | p. 21 | Write a detailed note on the extinction of liability in tort. | [4.1](#lesson-4-1) |
-| Summer 2024 NEP | Q1(c) | 5* | p. 21 | Actio personalis moritur cum persona. | [4.2](#lesson-4-2) |
-| Summer 2024 NEP | Q4 | 10 | p. 21 | What are the various modes of discharge of a tort? | [4.1](#lesson-4-1) |
-| Summer 2025 NEP | Q1(c) | 5* | p. 21 | Accord and satisfaction. | [4.3](#lesson-4-3) |
+| Summer 2024 NEP | Q1(c) | 5* | p. 21 | Write short notes on (any four) : (c) Actio Personalis Moritur Cum Persona | [4.2](#lesson-4-2) |
+| Summer 2024 NEP | Q4 | 10 | p. 21 | What are the various modes of discharge of a tort ? | [4.1](#lesson-4-1) |
+| Summer 2025 NEP | Q1(c) | 5* | p. 21 | Write short notes on (any four) : (c) Accord and satisfaction | [4.3](#lesson-4-3) |
 
 <a id="lesson-4-1"></a>
 

@@ -8,11 +8,11 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 
 | Session | Q. | Marks | Sony page | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(f) | 5* | p. 30 | Trespass to land. | [8.1](#lesson-8-1) |
-| Winter 2024 NEP | Q9(b) | Shared† | p. 30 | Trespass to land. | [8.1](#lesson-8-1) |
-| Nov 2022 | Q3 | 10 | pp. 30, 32 | What is trespass? State its kinds and the remedies available. Also see Chapter 9, Sony pp. 36, 37 and 39 for trespass to the person. | [8.2](#lesson-8-2) |
-| Summer 2024 NEP | Q1(e) | 5* | p. 30 | Trespass to land. | [8.1](#lesson-8-1) |
-| Summer 2024 NEP | Q9(a) | Shared† | p. 34 | Trespass ab initio. | [8.4](#lesson-8-4) |
+| Winter 2025 NEP | Q1(f) | 5* | p. 30 | Write short notes on any four of the following: (f) Trespass to Land. | [8.1](#lesson-8-1) |
+| Winter 2024 NEP | Q9(b) | Shared† | p. 30 | Write notes on : (b) Trespass to land. | [8.1](#lesson-8-1) |
+| Nov 2022 | Q3 | 10 | pp. 30, 32 | What is 'Trespass'? State the kinds of trespass. What are various remedies available for the tort of trespass? | [8.2](#lesson-8-2) |
+| Summer 2024 NEP | Q1(e) | 5* | p. 30 | Write short notes on (any four) : (e) Trespass to Land | [8.1](#lesson-8-1) |
+| Summer 2024 NEP | Q9(a) | Shared† | p. 34 | Write short notes on : (a) Trespass-ab-initio | [8.4](#lesson-8-4) |
 
 <a id="lesson-8-1"></a>
 

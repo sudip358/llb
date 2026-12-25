@@ -6,15 +6,15 @@ RTMNU · LL.B. (3 years) · Semester I · Law of Torts
 
 Judicial remedies start on p. 76, extra-judicial remedies on p. 80. Damages are mapped to the judicial remedies heading. The answer numbers are study labels.
 
-Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. Wording lightly edited for clarity.
+Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. PYQs follow the paper transcriptions.
 
 | Session | Q. | Marks | Sony | Question | Answer |
 |---|---|---|---|---|---|
-| Winter 2025 NEP | Q6 | 10 | pp. 76, 80 | Briefly discuss the kinds of remedies for torts, emphasising judicial and extra-judicial remedies. | [14.1](#topic-14-1) |
+| Winter 2025 NEP | Q6 | 10 | pp. 76, 80 | Briefly discuss the kinds of remedies for torts emphasizing judicial and extra-judicial remedies. | [14.1](#topic-14-1) |
 | Winter 2024 NEP | Q6 | 10 | pp. 76, 80 | Briefly discuss the kinds of remedies for torts. | [14.1](#topic-14-1) |
-| Nov 2023 | Q9 | 10 | pp. 76, 80 | What is meant by judicial remedies? How do they differ from extra-judicial remedies? What kinds of remedies are available to the plaintiff? | [14.1](#topic-14-1) |
-| Summer 2024 NEP | Q6 | 10 | pp. 76, 80 | Discuss briefly the various remedies available in the law of torts. | [14.1](#topic-14-1) |
-| Summer 2025 NEP | Q7 | 10 | p. 76 | Distinguish damage from damages. Discuss the various kinds of damages. | [14.2](#topic-14-2) |
+| Nov 2023 | Q9 | 10 | pp. 76, 80 | What is meant by Judicial Remedies'? How does it differ from 'Extra Judicial Remedies'? What are the several kinds of remedies afforded to the 'Plaintiff? | [14.1](#topic-14-1) |
+| Summer 2024 NEP | Q6 | 10 | pp. 76, 80 | Discuss briefly the various remedies available in Law of Torts. | [14.1](#topic-14-1) |
+| Summer 2025 NEP | Q7 | 10 | p. 76 | What is the difference between the terms "Damage" and "Damages"? Discuss various kinds of damages. | [14.2](#topic-14-2) |
 
 <a id="topic-14-1"></a>
 

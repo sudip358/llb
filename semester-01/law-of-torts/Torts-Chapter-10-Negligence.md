@@ -6,16 +6,16 @@ RTMNU · LL.B. (3 years) · Semester I · Law of Torts
 
 Sony p. 55 lists exceptions. Proof of negligence starts on p. 60; the maxim is studied under that heading. The answer numbers are study labels.
 
-Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. Wording lightly edited for clarity.
+Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (11555) are CBCS NEP. The November 2022 and 2023 reprints do not identify the scheme. 5* means inferred: answer four notes for 20 marks. PYQs follow the paper transcriptions.
 
 | Session | Q. | Marks | Sony | Question | Answer |
 |---|---|---|---|---|---|
-| Winter 2025 NEP | Q5 | 10 | pp. 51, 60 | Define negligence as a tort. Discuss res ipsa loquitur with relevant cases. | [10.1](#topic-10-1) |
-| Winter 2024 NEP | Q7 | 10 | pp. 51, 56, 60 | How is negligence a tort? How does contributory negligence affect liability? Elaborate on res ipsa loquitur in negligence cases. | [10.1](#topic-10-1) |
-| Nov 2023 | Q3 | 10 | pp. 51, 60 | An old, dilapidated clock tower maintained by a municipal corporation collapses in a busy market, killing and injuring people. Can the injured or those claiming for the deceased seek a remedy? Identify the wrong and explain the applicable maxim. | [10.6](#topic-10-6) |
-| Nov 2022 | Q4 | 10 | pp. 51, 60 | Define negligence. Discuss res ipsa loquitur with relevant cases. | [10.1](#topic-10-1) |
-| Summer 2024 NEP | Q1(d) | 5* | p. 56 | Doctrine of contributory negligence. | [10.3](#topic-10-3) |
-| Summer 2025 NEP | Q1(d) | 5* | p. 60 | Res ipsa loquitur. | [10.5](#topic-10-5) |
+| Winter 2025 NEP | Q5 | 10 | pp. 51, 60 | Define 'negligence' as a tort. Discuss the rule of Res Ipsa Loquitur, with the help of relevant cases. | [10.1](#topic-10-1) |
+| Winter 2024 NEP | Q7 | 10 | pp. 51, 56, 60 | How is negligence a tort ? How does the Doctrine of Contributory Negligence influence liability determination ? Elaborate on concept of Res Ipsa Loquitur in Negligence cases. | [10.1](#topic-10-1) |
+| Nov 2023 | Q3 | 10 | pp. 51, 60 | "In a busy marker place, an old dilapidated Clock Tower maintained by the Municipal Corporation suddenly collapsed. A number of persons died and several others were injured"- can the dead/injured persons seek a remedy for the harm? What is the nature of the wrong committed? Name and explain the legal maxim which came to be applied in this case. | [10.6](#topic-10-6) |
+| Nov 2022 | Q4 | 10 | pp. 51, 60 | Define negligence. Discuss the rule 'Res Ipsa Loquitur' with the help of relevant cases. | [10.1](#topic-10-1) |
+| Summer 2024 NEP | Q1(d) | 5* | p. 56 | Write short notes on (any four) : (d) Doctrine of Contributory Negligence | [10.3](#topic-10-3) |
+| Summer 2025 NEP | Q1(d) | 5* | p. 60 | Write short notes on (any four) : (d) Res Ipsa Loquitur | [10.5](#topic-10-5) |
 
 <a id="topic-10-1"></a>
 

@@ -8,12 +8,12 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 
 | Session | Q. | Marks | Sony | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q4 | 10 | p. 14 | Explain in detail the place of intention, malice and motive in the law of torts. | [2.1](#lesson-2-1) |
-| Winter 2024 NEP | Q9(a) | Shared† | p. 14 | Place of motive in tort. | [2.2](#lesson-2-2) |
-| Nov 2023 | Q1(a) | 5* | p. 14 | Malice in law and malice in fact. | [2.3](#lesson-2-3) |
-| Nov 2022 | Q1(a) | 5* | p. 15 | Malfeasance, misfeasance and nonfeasance. | [2.5](#lesson-2-5) |
-| Summer 2024 NEP | Q1(b) | 5* | p. 15 | Malfeasance, misfeasance and nonfeasance. | [2.5](#lesson-2-5) |
-| Summer 2025 NEP | Q3 | 10 | p. 14 | Define tort (also Ch. 1, p. 1). Explain the position of mental elements in tort. | [2.4](#lesson-2-4) |
+| Winter 2025 NEP | Q4 | 10 | p. 14 | Write down the place of Intention, Malice, and Motive Under Law of Tort in detail. | [2.1](#lesson-2-1) |
+| Winter 2024 NEP | Q9(a) | Shared† | p. 14 | Write notes on : (a) Place of motive in tort | [2.2](#lesson-2-2) |
+| Nov 2023 | Q1(a) | 5* | p. 14 | Write short notes on (any four) : (a) Malice in law and Malice in fact. | [2.3](#lesson-2-3) |
+| Nov 2022 | Q1(a) | 5* | p. 15 | Write short notes on any FOUR of the following : (a) Malfeasance, Misfeasance, and Nonfeasance | [2.5](#lesson-2-5) |
+| Summer 2024 NEP | Q1(b) | 5* | p. 15 | Write short notes on (any four) : (b) Malfeasance, Misfeasance and Non-feasance | [2.5](#lesson-2-5) |
+| Summer 2025 NEP | Q3 | 10 | p. 14 | Define Tort. Explain the position of mental elements in tort. | [2.4](#lesson-2-4) |
 
 <a id="lesson-2-1"></a>
 

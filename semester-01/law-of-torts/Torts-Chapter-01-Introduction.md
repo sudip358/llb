@@ -10,21 +10,21 @@ Evolution: p. 2. Ubi jus ibi remedium: related heading, essential elements, p. 7
 
 | Session | Q. | Marks | Sony | Question | Answer |
 | --- | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(a) | 5* | p. 8 | Damnum sine injuria. | [1.5](#lesson-1-5) |
-| Winter 2025 NEP | Q2 | 10 | pp. 1, 7, 9, 11 | Define tort. What are its important characteristics? Distinguish it from crime and breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
+| Winter 2025 NEP | Q1(a) | 5* | p. 8 | Write short notes on any four of the following: (a) Damnum Sine Injuria | [1.5](#lesson-1-5) |
+| Winter 2025 NEP | Q2 | 10 | pp. 1, 7, 9, 11 | Define Tort. What are the important characteristics of Tort? Distinguish it from crime & breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
 | Winter 2025 NEP | Q8 | 10 | p. 4 | Discuss the principles of justice, equity and good conscience. | [1.3A](#lesson-1-3a) |
-| Winter 2024 NEP | Q1(a) | 5* | p. 4 | Principles of justice, equity and good conscience. | [1.3](#lesson-1-3) |
-| Winter 2024 NEP | Q1(b) | 5* | p. 11 | Distinction between tort and contract. | [1.8](#lesson-1-8) |
-| Winter 2024 NEP | Q1(c) | 5* | p. 7 | Essential elements of torts. | [1.4](#lesson-1-4) |
-| Winter 2024 NEP | Q4 | 10 | pp. 1, 7, 11 | Explain the statement: “A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages.” | [1.1B](#lesson-1-1b) |
-| Nov 2023 | Q1(b) | 5* | pp. 8, 9 | Distinguish injuria sine damnum from damnum sine injuria. | [1.6A](#lesson-1-6a) |
-| Nov 2023 | Q1(d) | 5* | p. 2 | Explain the statement “Tort is based in common law.” | [1.2A](#lesson-1-2a) |
-| Nov 2022 | Q2 | 10 | pp. 1, 9, 11 | Discuss the statement that a tort infringes an individual’s right in rem and gives the injured party a right to compensation. Distinguish tort from crime and breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
-| Summer 2024 NEP | Q1(a) | 5* | p. 1 | Objects of the law of torts. | [1.1A](#lesson-1-1a) |
-| Summer 2024 NEP | Q2 | 10 | pp. 1, 9, 11 | “Tort is a civil wrong.” Do you agree? How does it differ from crime and breach of contract? | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
-| Summer 2024 NEP | Q9(b) | Shared† | p. 7 | Ubi jus ibi remedium. | [1.4A](#lesson-1-4a) |
-| Summer 2025 NEP | Q1(a) | 5* | p. 2 | Evolution of the law of torts. | [1.2](#lesson-1-2) |
-| Summer 2025 NEP | Q2 | 10 | pp. 8, 9 | “Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable.” Explain with decided cases. | [1.6B](#lesson-1-6b) |
+| Winter 2024 NEP | Q1(a) | 5* | p. 4 | Write short notes on any four of the following : (a) Principles of Justice, Equity and Good Conscience | [1.3](#lesson-1-3) |
+| Winter 2024 NEP | Q1(b) | 5* | p. 11 | Write short notes on any four of the following : (b) Distinction between Tort and Contract | [1.8](#lesson-1-8) |
+| Winter 2024 NEP | Q1(c) | 5* | p. 7 | Write short notes on any four of the following : (c) Essential elements of Torts | [1.4](#lesson-1-4) |
+| Winter 2024 NEP | Q4 | 10 | pp. 1, 7, 11 | "A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages". Explain. | [1.1B](#lesson-1-1b) |
+| Nov 2023 | Q1(b) | 5* | pp. 8, 9 | Write short notes on (any four) : (b) Injuria sine damnum and Damnum sine injuria- the difference. | [1.6A](#lesson-1-6a) |
+| Nov 2023 | Q1(d) | 5* | p. 2 | Write short notes on (any four) : (d) "Tort is based in common law"- Explain. | [1.2A](#lesson-1-2a) |
+| Nov 2022 | Q2 | 10 | pp. 1, 9, 11 | 'A tort is an infringement of a right in rem of an individual, giving right of compensation at the suit of the injured party." Discuss this statement and state how a tort is different from a crime and breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
+| Summer 2024 NEP | Q1(a) | 5* | p. 1 | Write short notes on (any four) : (a) Objects of Law of Torts | [1.1A](#lesson-1-1a) |
+| Summer 2024 NEP | Q2 | 10 | pp. 1, 9, 11 | "Tort is a civil wrong." Do you agree with the statement ? How does it differ from crime and breach of contract. | [1.1](#lesson-1-1), [1.7](#lesson-1-7), [1.8](#lesson-1-8) |
+| Summer 2024 NEP | Q9(b) | Shared† | p. 7 | Write short notes on : (b) Ubi-Jus-Ibi-Remedium. | [1.4A](#lesson-1-4a) |
+| Summer 2025 NEP | Q1(a) | 5* | p. 2 | Write short notes on (any four) : (a) Evolution of Law of Torts | [1.2](#lesson-1-2) |
+| Summer 2025 NEP | Q2 | 10 | pp. 8, 9 | "Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable." Explain the statement with the help of decided cases. | [1.6B](#lesson-1-6b) |
 
 Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define tort (p. 1) and explain mental elements (p. 14).
 

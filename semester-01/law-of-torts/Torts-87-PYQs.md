@@ -6,7 +6,7 @@ Summer 2024 PRS/KS/24/11032 • Winter 2024 SKR/KW/24/11537 • Summer 2025 KRS/
 
 Marks include all options, not scores. The 5* and 10 columns count standalone prompts. Summer 2024 Q9 spans Ch. 8 and 1; Winter 2024 Q9 spans Ch. 2 and 8. Count each once in the total. Summer 2025 Q9 is counted once in Ch. 9. Each paper: answer Q1 plus six of Q2–9 for 80 marks.
 
-Questions are lightly edited for clarity. Only printed Sony Notes topic starting pages are used. Related headings are study pointers, not verified exact locations of every subtopic.
+PYQs follow the paper transcriptions, including the original wording. Only printed Sony Notes topic starting pages are used. Related headings are study pointers, not verified exact locations of every subtopic.
 
 | Ch. | Chapter | Sony p. | PYQs | 5* | 10 | Marks |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -32,32 +32,32 @@ Evolution: p. 2. Ubi jus ibi remedium: related heading, essential elements, p. 7
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(a) | 5* | p. 8 | Damnum sine injuria. |
-| Winter 2025 NEP | Q2 | 10 | pp. 1, 7, 9, 11 | Define tort. What are its important characteristics? Distinguish it from crime and breach of contract. |
+| Winter 2025 NEP | Q1(a) | 5* | p. 8 | Write short notes on any four of the following: (a) Damnum Sine Injuria |
+| Winter 2025 NEP | Q2 | 10 | pp. 1, 7, 9, 11 | Define Tort. What are the important characteristics of Tort? Distinguish it from crime & breach of contract. |
 | Winter 2025 NEP | Q8 | 10 | p. 4 | Discuss the principles of justice, equity and good conscience. |
-| Winter 2024 NEP | Q1(a) | 5* | p. 4 | Principles of justice, equity and good conscience. |
-| Winter 2024 NEP | Q1(b) | 5* | p. 11 | Distinction between tort and contract. |
-| Winter 2024 NEP | Q1(c) | 5* | p. 7 | Essential elements of torts. |
-| Winter 2024 NEP | Q4 | 10 | pp. 1, 7, 11 | Explain the statement: “A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages.” |
-| Nov 2023 | Q1(b) | 5* | pp. 8, 9 | Distinguish injuria sine damnum from damnum sine injuria. |
-| Nov 2023 | Q1(d) | 5* | p. 2 | Explain the statement “Tort is based in common law.” |
-| Nov 2022 | Q2 | 10 | pp. 1, 9, 11 | Discuss the statement that a tort infringes an individual’s right in rem and gives the injured party a right to compensation. Distinguish tort from crime and breach of contract. |
-| Summer 2024 NEP | Q1(a) | 5* | p. 1 | Objects of the law of torts. |
-| Summer 2024 NEP | Q2 | 10 | pp. 1, 9, 11 | “Tort is a civil wrong.” Do you agree? How does it differ from crime and breach of contract? |
-| Summer 2024 NEP | Q9(b) | Shared† | p. 7 | Ubi jus ibi remedium. |
-| Summer 2025 NEP | Q1(a) | 5* | p. 2 | Evolution of the law of torts. |
-| Summer 2025 NEP | Q2 | 10 | pp. 8, 9 | “Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable.” Explain with decided cases. |
+| Winter 2024 NEP | Q1(a) | 5* | p. 4 | Write short notes on any four of the following : (a) Principles of Justice, Equity and Good Conscience |
+| Winter 2024 NEP | Q1(b) | 5* | p. 11 | Write short notes on any four of the following : (b) Distinction between Tort and Contract |
+| Winter 2024 NEP | Q1(c) | 5* | p. 7 | Write short notes on any four of the following : (c) Essential elements of Torts |
+| Winter 2024 NEP | Q4 | 10 | pp. 1, 7, 11 | "A tort may be defined as a civil wrong independent of contract for which the appropriate remedy is an action for unliquidated damages". Explain. |
+| Nov 2023 | Q1(b) | 5* | pp. 8, 9 | Write short notes on (any four) : (b) Injuria sine damnum and Damnum sine injuria- the difference. |
+| Nov 2023 | Q1(d) | 5* | p. 2 | Write short notes on (any four) : (d) "Tort is based in common law"- Explain. |
+| Nov 2022 | Q2 | 10 | pp. 1, 9, 11 | 'A tort is an infringement of a right in rem of an individual, giving right of compensation at the suit of the injured party." Discuss this statement and state how a tort is different from a crime and breach of contract. |
+| Summer 2024 NEP | Q1(a) | 5* | p. 1 | Write short notes on (any four) : (a) Objects of Law of Torts |
+| Summer 2024 NEP | Q2 | 10 | pp. 1, 9, 11 | "Tort is a civil wrong." Do you agree with the statement ? How does it differ from crime and breach of contract. |
+| Summer 2024 NEP | Q9(b) | Shared† | p. 7 | Write short notes on : (b) Ubi-Jus-Ibi-Remedium. |
+| Summer 2025 NEP | Q1(a) | 5* | p. 2 | Write short notes on (any four) : (a) Evolution of Law of Torts |
+| Summer 2025 NEP | Q2 | 10 | pp. 8, 9 | "Legal injury with or without damage is actionable in law of torts but damage without injury is not actionable." Explain the statement with the help of decided cases. |
 
 ## 2. Place of Motive in Tort
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q4 | 10 | p. 14 | Explain in detail the place of intention, malice and motive in the law of torts. |
-| Winter 2024 NEP | Q9(a) | Shared† | p. 14 | Place of motive in tort. |
-| Nov 2023 | Q1(a) | 5* | p. 14 | Malice in law and malice in fact. |
-| Nov 2022 | Q1(a) | 5* | p. 15 | Malfeasance, misfeasance and nonfeasance. |
-| Summer 2024 NEP | Q1(b) | 5* | p. 15 | Malfeasance, misfeasance and nonfeasance. |
-| Summer 2025 NEP | Q3 | 10 | p. 14 | Define tort (also Ch. 1, p. 1). Explain the position of mental elements in tort. |
+| Winter 2025 NEP | Q4 | 10 | p. 14 | Write down the place of Intention, Malice, and Motive Under Law of Tort in detail. |
+| Winter 2024 NEP | Q9(a) | Shared† | p. 14 | Write notes on : (a) Place of motive in tort |
+| Nov 2023 | Q1(a) | 5* | p. 14 | Write short notes on (any four) : (a) Malice in law and Malice in fact. |
+| Nov 2022 | Q1(a) | 5* | p. 15 | Write short notes on any FOUR of the following : (a) Malfeasance, Misfeasance, and Nonfeasance |
+| Summer 2024 NEP | Q1(b) | 5* | p. 15 | Write short notes on (any four) : (b) Malfeasance, Misfeasance and Non-feasance |
+| Summer 2025 NEP | Q3 | 10 | p. 14 | Define Tort. Explain the position of mental elements in tort. |
 
 ## 3. General Defences and Justifications
 
@@ -65,14 +65,14 @@ Use general defences p. 17 for the individual defences.
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q3 | 10 | p. 17 | What defences are available to a wrongdoer under the law of torts? |
-| Winter 2024 NEP | Q3 | 10 | p. 17 | Enumerate the justifications a defendant can plead to escape tortious liability. |
-| Nov 2023 | Q6 | 10 | p. 17 | Explain the meaning, application and limitations of the maxim volenti non fit injuria. |
-| Nov 2022 | Q1(b) | 5* | p. 17 | Volenti non fit injuria. |
-| Nov 2022 | Q8 | 10 | p. 17 | Briefly discuss the law relating to general defences in tort. |
-| Summer 2024 NEP | Q1(f) | 5* | p. 17 | Necessity. |
-| Summer 2024 NEP | Q3 | 10 | p. 17 | Discuss Act of God and inevitable accident as general defences in tortious actions with case law. |
-| Summer 2025 NEP | Q4 | 10 | p. 17 | “Volenti non fit injuria is a defence, scienti non fit injuria is not a defence.” Discuss with leading cases. |
+| Winter 2025 NEP | Q3 | 10 | p. 17 | What are the defences available to the wrongdoer under law of torts? |
+| Winter 2024 NEP | Q3 | 10 | p. 17 | Enumerate justification that can be pleaded by the defendant to exempt from tortious liability. |
+| Nov 2023 | Q6 | 10 | p. 17 | Explain the meaning, application and limitations involved in the application of the maxim "Volenti non fit injuria". |
+| Nov 2022 | Q1(b) | 5* | p. 17 | Write short notes on any FOUR of the following : (b) Volenti non-fit injuria |
+| Nov 2022 | Q8 | 10 | p. 17 | Discuss in brief the Law relating to general defences under the law of torts. |
+| Summer 2024 NEP | Q1(f) | 5* | p. 17 | Write short notes on (any four) : (f) Necessity. |
+| Summer 2024 NEP | Q3 | 10 | p. 17 | Discuss 'Act of God' and 'Inevitable Accident' as general defences in tortious actions with case laws. |
+| Summer 2025 NEP | Q4 | 10 | p. 17 | "Volenti non fit injuria is a defence, scienti non fit injuria is not a defence"—Discuss with leading case laws. |
 
 ## 4. Discharge or Extinguishment of Torts
 
@@ -80,14 +80,14 @@ Discharge p. 21 is the related heading for the maxim and accord and satisfaction
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(c) | 5* | p. 21 | Actio personalis moritur cum persona. |
-| Winter 2025 NEP | Q7 | 10 | p. 21 | State the grounds for discharge of liability in tort, with special reference to actio personalis moritur cum persona. |
-| Winter 2024 NEP | Q1(d) | 5* | p. 21 | Actio personalis moritur cum persona. |
-| Nov 2023 | Q8 | 10 | p. 21 | What is discharge of liability in tort? Explain in detail the different modes of discharge. |
+| Winter 2025 NEP | Q1(c) | 5* | p. 21 | Write short notes on any four of the following: (c) Actio Personalis Moritur Cum Persona |
+| Winter 2025 NEP | Q7 | 10 | p. 21 | State in brief the grounds of discharge of liability in torts with special reference to the maxim 'Actio Personalis Moritur Cum Persona'. |
+| Winter 2024 NEP | Q1(d) | 5* | p. 21 | Write short notes on any four of the following : (d) Actio Personalis Moritur Cum Persona |
+| Nov 2023 | Q8 | 10 | p. 21 | What is meant by discharge of liability in tort ? Explain in detail the modes available for discharge of liability. |
 | Nov 2022 | Q5 | 10 | p. 21 | Write a detailed note on the extinction of liability in tort. |
-| Summer 2024 NEP | Q1(c) | 5* | p. 21 | Actio personalis moritur cum persona. |
-| Summer 2024 NEP | Q4 | 10 | p. 21 | What are the various modes of discharge of a tort? |
-| Summer 2025 NEP | Q1(c) | 5* | p. 21 | Accord and satisfaction. |
+| Summer 2024 NEP | Q1(c) | 5* | p. 21 | Write short notes on (any four) : (c) Actio Personalis Moritur Cum Persona |
+| Summer 2024 NEP | Q4 | 10 | p. 21 | What are the various modes of discharge of a tort ? |
+| Summer 2025 NEP | Q1(c) | 5* | p. 21 | Write short notes on (any four) : (c) Accord and satisfaction |
 
 ## 5. Personal Capacity
 
@@ -95,19 +95,19 @@ Capacity p. 23 is the related heading for the specific categories.
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q5 | 10 | p. 23 | Who is competent to sue in tort? Enumerate the persons who may not be sued in tort. |
-| Nov 2023 | Q4 | 10 | p. 23 | Discuss the capacity of a convict, corporation, minor and insolvent person to sue and be sued. |
-| Nov 2022 | Q1(f) | 5* | p. 23 | Who may not be sued in tort? |
-| Summer 2024 NEP | Q8 | 10 | p. 23 | Can a married woman sue and be sued? Explain with reference to the doctrine of unity of spouses. |
-| Summer 2025 NEP | Q8 | 10 | p. 23 | Discuss a minor’s right to sue and be sued. |
+| Winter 2024 NEP | Q5 | 10 | p. 23 | Who is competent to sue in tort ? Enumerate the persons who may not be sued in tort. |
+| Nov 2023 | Q4 | 10 | p. 23 | Discuss the capacity of the following to sue and be sued (a) Convict (b) Corporation (c) Minor (d) Insolvent. |
+| Nov 2022 | Q1(f) | 5* | p. 23 | Write short notes on any FOUR of the following : (f) Who may not be sued in tort ? |
+| Summer 2024 NEP | Q8 | 10 | p. 23 | Can a married woman sue and be sued – Explain with reference to the doctrine of "unity of spouses". |
+| Summer 2025 NEP | Q8 | 10 | p. 23 | Discuss minor's right to sue and be sued. |
 
 ## 6. Sovereign Immunity in India
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q8 | 10 | p. 26 | What is sovereign immunity? Trace its development from the Peninsular and Oriental Steam Navigation Co. case to the present. |
-| Nov 2023 | Q5 | 10 | p. 26 | Can the State be held responsible for torts? Discuss the relevance of sovereign immunity in India with decided cases. |
-| Nov 2022 | Q7 | 10 | p. 26 | Is sovereign immunity relevant today? Explain with case law. |
+| Winter 2024 NEP | Q8 | 10 | p. 26 | What is meant by Sovereign immunity ? Trace the development of the doctrine from the case of Peninsular and Steam Navigation Co., till the present times. |
+| Nov 2023 | Q5 | 10 | p. 26 | Can the state be made responsible for the commission of a Tort? Discuss with decided cases the relevance of the doctrine of sovereign immunity in India. |
+| Nov 2022 | Q7 | 10 | p. 26 | Whether the doctrine of sovereign immunity is relevant today? Explain with the help of case laws. |
 
 ## 7. Vicarious Liability
 
@@ -115,20 +115,20 @@ The agency maxim is mapped to vicarious liability, p. 28.
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q9 | 10 | p. 28 | Define vicarious liability. Explain the essential conditions for a master’s liability for a servant’s wrongful acts, with relevant cases. |
-| Nov 2023 | Q1(c) | 5* | p. 28 | Explain qui facit per alium facit per se. |
-| Nov 2022 | Q1(c) | 5* | p. 28 | Vicarious liability. |
-| Summer 2025 NEP | Q6 | 10 | p. 28 | When can a master be liable for the tortious act of his servant? What is the modern legal basis of this liability? |
+| Winter 2025 NEP | Q9 | 10 | p. 28 | Define the principle of vicarious liability in the law of tort. Explain the essential conditions required to establish the liability of a master for the wrongful acts of his servant, referring to the relevant case laws. |
+| Nov 2023 | Q1(c) | 5* | p. 28 | Write short notes on (any four) : (c) Quit facit per alium facit per se - Explain. |
+| Nov 2022 | Q1(c) | 5* | p. 28 | Write short notes on any FOUR of the following : (c) Vicarious liability |
+| Summer 2025 NEP | Q6 | 10 | p. 28 | Explain under what circumstances a master can be held liable for the tortious act of his servant ? What is the modern legal basis of such liability ? |
 
 ## 8. Trespass to Immovable Property
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(f) | 5* | p. 30 | Trespass to land. |
-| Winter 2024 NEP | Q9(b) | Shared† | p. 30 | Trespass to land. |
-| Nov 2022 | Q3 | 10 | pp. 30, 32 | What is trespass? State its kinds and the remedies available. Also see Chapter 9, Sony pp. 36, 37 and 39 for trespass to the person. |
-| Summer 2024 NEP | Q1(e) | 5* | p. 30 | Trespass to land. |
-| Summer 2024 NEP | Q9(a) | Shared† | p. 34 | Trespass ab initio. |
+| Winter 2025 NEP | Q1(f) | 5* | p. 30 | Write short notes on any four of the following: (f) Trespass to Land. |
+| Winter 2024 NEP | Q9(b) | Shared† | p. 30 | Write notes on : (b) Trespass to land. |
+| Nov 2022 | Q3 | 10 | pp. 30, 32 | What is 'Trespass'? State the kinds of trespass. What are various remedies available for the tort of trespass? |
+| Summer 2024 NEP | Q1(e) | 5* | p. 30 | Write short notes on (any four) : (e) Trespass to Land |
+| Summer 2024 NEP | Q9(a) | Shared† | p. 34 | Write short notes on : (a) Trespass-ab-initio |
 
 ## 9. Trespass to Person
 
@@ -136,13 +136,13 @@ The newspaper problem is mapped by issue to defamation and innuendo.
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q2 | 10 | pp. 39, 41 | How is defamation both a tort and a crime? Define defamation and explain its kinds. |
-| Nov 2023 | Q2 | 10 | pp. 36, 37 | Explain why spitting in someone’s face, throwing water over a person and taking someone by the collar are instances of trespass to the person. What remedy is available? Also see Chapter 14, Sony p. 76. |
-| Nov 2022 | Q9 | 10 | pp. 39, 49 | A newspaper prints a photograph of Mr AB and Miss X with a caption announcing their engagement. Mr AB’s wife sues the publisher. Will she succeed? Identify the tort and its ingredients. Support your answer with case law. |
-| Summer 2024 NEP | Q7 | 10 | pp. 39, 41, 48 | Define libel and slander. When is slander actionable per se? |
-| Summer 2025 NEP | Q5 | 10 | p. 39 | What is defamation? What are its essentials? |
-| Summer 2025 NEP | Q9(a) | Shared† | p. 36 | Assault. |
-| Summer 2025 NEP | Q9(b) | Shared† | p. 49 | Innuendo. |
+| Winter 2024 NEP | Q2 | 10 | pp. 39, 41 | How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ? |
+| Nov 2023 | Q2 | 10 | pp. 36, 37 | "Spitting in the face, throwing water over a person, taking a person by the collar are all instances of trespass to a person". Explain. What can be the remedy for such a wrong? |
+| Nov 2022 | Q9 | 10 | pp. 39, 49 | The defendant published in a newspaper a photograph of one Mr. AB and Miss X together with the words "Mr. AB the racehorse owner and Miss X whose engagement has been announced". The wife of Mr. AB sued the defendant. Will she succeed? Name the tort committed by the defendant along with its ingredients. Support your answer with relevant case law. |
+| Summer 2024 NEP | Q7 | 10 | pp. 39, 41, 48 | Define Libel and Slander. Discuss under what circumstance slander became "actionable per se". |
+| Summer 2025 NEP | Q5 | 10 | p. 39 | What is defamation ? What are the essentials of defamation ? |
+| Summer 2025 NEP | Q9(a) | Shared† | p. 36 | Write short notes on : (a) Assault |
+| Summer 2025 NEP | Q9(b) | Shared† | p. 49 | Write short notes on : (b) Innuendo. |
 
 ## 10. Negligence
 
@@ -150,21 +150,21 @@ The clock tower is a problem question. Use proof of negligence, p. 60, for res i
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q5 | 10 | pp. 51, 60 | Define negligence as a tort. Discuss res ipsa loquitur with relevant cases. |
-| Winter 2024 NEP | Q7 | 10 | pp. 51, 56, 60 | How is negligence a tort? How does contributory negligence affect liability? Elaborate on res ipsa loquitur in negligence cases. |
-| Nov 2023 | Q3 | 10 | pp. 51, 60 | An old, dilapidated clock tower maintained by a municipal corporation collapses in a busy market, killing and injuring people. Can the injured or those claiming for the deceased seek a remedy? Identify the wrong and explain the applicable maxim. |
-| Nov 2022 | Q4 | 10 | pp. 51, 60 | Define negligence. Discuss res ipsa loquitur with relevant cases. |
-| Summer 2024 NEP | Q1(d) | 5* | p. 56 | Doctrine of contributory negligence. |
-| Summer 2025 NEP | Q1(d) | 5* | p. 60 | Res ipsa loquitur. |
+| Winter 2025 NEP | Q5 | 10 | pp. 51, 60 | Define 'negligence' as a tort. Discuss the rule of Res Ipsa Loquitur, with the help of relevant cases. |
+| Winter 2024 NEP | Q7 | 10 | pp. 51, 56, 60 | How is negligence a tort ? How does the Doctrine of Contributory Negligence influence liability determination ? Elaborate on concept of Res Ipsa Loquitur in Negligence cases. |
+| Nov 2023 | Q3 | 10 | pp. 51, 60 | "In a busy marker place, an old dilapidated Clock Tower maintained by the Municipal Corporation suddenly collapsed. A number of persons died and several others were injured"- can the dead/injured persons seek a remedy for the harm? What is the nature of the wrong committed? Name and explain the legal maxim which came to be applied in this case. |
+| Nov 2022 | Q4 | 10 | pp. 51, 60 | Define negligence. Discuss the rule 'Res Ipsa Loquitur' with the help of relevant cases. |
+| Summer 2024 NEP | Q1(d) | 5* | p. 56 | Write short notes on (any four) : (d) Doctrine of Contributory Negligence |
+| Summer 2025 NEP | Q1(d) | 5* | p. 60 | Write short notes on (any four) : (d) Res Ipsa Loquitur |
 
 ## 11. Nuisance / Disturbance
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(e) | 5* | p. 62 | Nuisance. |
-| Nov 2023 | Q1(e) | 5* | p. 63 | Distinguish public nuisance from private nuisance. |
-| Nov 2022 | Q1(d) | 5* | p. 62 | Nuisance. |
-| Summer 2025 NEP | Q1(f) | 5* | p. 62 | Nuisance. |
+| Winter 2025 NEP | Q1(e) | 5* | p. 62 | Write short notes on any four of the following: (e) Nuisance |
+| Nov 2023 | Q1(e) | 5* | p. 63 | Write short notes on (any four) : (e) Public and Private nuisance - the difference. |
+| Nov 2022 | Q1(d) | 5* | p. 62 | Write short notes on any FOUR of the following : (d) Nuisance |
+| Summer 2025 NEP | Q1(f) | 5* | p. 62 | Write short notes on (any four) : (f) Nuisance. |
 
 ## 12. Strict Liability
 
@@ -172,13 +172,13 @@ The index lists absolute liability on p. 65 and Rylands exceptions on p. 67, not
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q1(b) | 5* | pp. 65, 67 | Rule in Rylands v. Fletcher. |
-| Winter 2025 NEP | Q1(d) | 5* | p. 65 | Absolute liability. |
-| Winter 2024 NEP | Q1(e) | 5* | p. 67 | Exceptions to the doctrine of strict liability. |
-| Nov 2023 | Q7 | 10 | pp. 65, 67 | Relate the facts of Rylands v. Fletcher (1868) and explain the principle laid down. How does it differ from absolute liability? |
-| Nov 2022 | Q6 | 10 | pp. 65, 67 | Explain the rule of strict liability in detail with relevant case law. |
-| Summer 2024 NEP | Q5 | 10 | pp. 65, 67 | Explain strict liability under Rylands v. Fletcher. Is it applied in India? |
-| Summer 2025 NEP | Q1(b) | 5* | p. 70 | Principle of no-fault liability. |
+| Winter 2025 NEP | Q1(b) | 5* | pp. 65, 67 | Write short notes on any four of the following: (b) Rule in Ryland Vs Fletcher |
+| Winter 2025 NEP | Q1(d) | 5* | p. 65 | Write short notes on any four of the following: (d) Absolute Liability |
+| Winter 2024 NEP | Q1(e) | 5* | p. 67 | Write short notes on any four of the following : (e) Exceptions of doctrine of strict liability |
+| Nov 2023 | Q7 | 10 | pp. 65, 67 | Relating the facts of Rylands vs. Fletcher (1868), explain the principle laid down in this case. How does it differ from the principle of absolute liability? |
+| Nov 2022 | Q6 | 10 | pp. 65, 67 | Explain the rule of strict liability with the help of relevant case law in detail. |
+| Summer 2024 NEP | Q5 | 10 | pp. 65, 67 | Explain the rule of strict liability laid down in Rylands Vs. Fletcher. Is it applied in India ? |
+| Summer 2025 NEP | Q1(b) | 5* | p. 70 | Write short notes on (any four) : (b) Principle of no fault Liability |
 
 ## 13. Remoteness of Damage
 
@@ -186,10 +186,10 @@ Causation and intervening acts are related to remote and proximate damage, not s
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2024 NEP | Q1(f) | 5* | p. 72 | Doctrine of causation. |
-| Nov 2023 | Q1(f) | 5* | p. 72 | Explain novus actus interveniens. |
-| Nov 2022 | Q1(e) | 5* | p. 72 | Remoteness of damages. |
-| Summer 2025 NEP | Q1(e) | 5* | p. 72 | Remoteness of damages. |
+| Winter 2024 NEP | Q1(f) | 5* | p. 72 | Write short notes on any four of the following : (f) Doctrine of Causation. |
+| Nov 2023 | Q1(f) | 5* | p. 72 | Write short notes on (any four) : (f) Novus actus interveniens- Explain. |
+| Nov 2022 | Q1(e) | 5* | p. 72 | Write short notes on any FOUR of the following : (e) Remoteness of damages |
+| Summer 2025 NEP | Q1(e) | 5* | p. 72 | Write short notes on (any four) : (e) Remoteness of Damages |
 
 ## 14. Legal Remedies
 
@@ -197,8 +197,8 @@ Damages: related heading, judicial remedies, p. 76.
 
 | Session | Q. | Marks | Sony | Question |
 | --- | --- | --- | --- | --- |
-| Winter 2025 NEP | Q6 | 10 | pp. 76, 80 | Briefly discuss the kinds of remedies for torts, emphasising judicial and extra-judicial remedies. |
+| Winter 2025 NEP | Q6 | 10 | pp. 76, 80 | Briefly discuss the kinds of remedies for torts emphasizing judicial and extra-judicial remedies. |
 | Winter 2024 NEP | Q6 | 10 | pp. 76, 80 | Briefly discuss the kinds of remedies for torts. |
-| Nov 2023 | Q9 | 10 | pp. 76, 80 | What is meant by judicial remedies? How do they differ from extra-judicial remedies? What kinds of remedies are available to the plaintiff? |
-| Summer 2024 NEP | Q6 | 10 | pp. 76, 80 | Discuss briefly the various remedies available in the law of torts. |
-| Summer 2025 NEP | Q7 | 10 | p. 76 | Distinguish damage from damages. Discuss the various kinds of damages. |
+| Nov 2023 | Q9 | 10 | pp. 76, 80 | What is meant by Judicial Remedies'? How does it differ from 'Extra Judicial Remedies'? What are the several kinds of remedies afforded to the 'Plaintiff? |
+| Summer 2024 NEP | Q6 | 10 | pp. 76, 80 | Discuss briefly the various remedies available in Law of Torts. |
+| Summer 2025 NEP | Q7 | 10 | p. 76 | What is the difference between the terms "Damage" and "Damages"? Discuss various kinds of damages. |
