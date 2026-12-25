@@ -998,99 +998,472 @@ The protection available to these persons depends upon the nature of the act and
 
 **Nov 2023, scheme unknown, Q4 · 10 marks**
 
+✅ **Chapter 5 – Master Answer 1 has been published and verified on GitHub.**
+
+| Section | Status |
+|---|---|
+| [5.1 – Who Can Sue and Who May Not Be Sued](https://github.com/sudip358/llb/blob/main/semester-01/law-of-torts/Torts-Chapter-05-Personal-Capacity.md#capacity-master) | ✅ Complete master answer |
+| [5.2 – Who May Not Be Sued](https://github.com/sudip358/llb/blob/main/semester-01/law-of-torts/Torts-Chapter-05-Personal-Capacity.md#lesson-5-2) | ✅ Independent 5-mark answer |
+
+All 11 diagrams, case laws, comparison tables, memory tricks and examination strategies are included. Sections 5.3–5.5 remain unchanged.
+
+[View GitHub commit](https://github.com/sudip358/llb/commit/5916b338a37be028ccc1c87c8cba28a80d7fff8e)
+
+---
+
+### Chapter 5 · Master Answer 2 — Convict, Corporation, Minor and Insolvent
+
+**RTMNU | LL.B. 3 Years | Semester I | Law of Torts**  
+**Sections:** 5.3 and 5.5  
+**Sony Notes:** Page 23  
+**Marks:** 10 + 10
+
+We will prepare this answer in two parts. The first part covers all four categories, while the second part explains the minor's capacity in sufficient detail to answer an independent 10-mark question.
+
+We will reuse **Nagaiah v. Chowdamma (2018)** and **Sunil Batra v. Delhi Administration (1978)** from Master Answer 1.
+
+### Previous Year Questions Covered
+
+| Examination | Question | Marks | Coverage |
+|---|---|---:|---|
+| November 2023 – Q4 | Discuss the capacity of the following to sue and be sued (a) Convict (b) Corporation (c) Minor (d) Insolvent. | 10 | ✅ Complete |
+| Summer 2025 CBCS NEP – Q8 | Discuss minor's right to sue and be sued. | 10 | ✅ Complete |
+| Winter 2024 CBCS NEP – Q5 | Who is competent to sue in tort? | Part of 10 | Supporting material |
+
+*November 2023 scheme is unconfirmed.*
+
+---
+
+[Minor’s independent 10-mark answer](#lesson-5-5) · [Revision tables](#ccmi-memory)
+
+### Part A — Capacity of Convict, Corporation, Minor and Insolvent (10 Marks)
+
 ### What does this question mean?
 
-1. **Right to sue:** Which claims can a convict, corporation, minor or insolvent person bring?
-2. **Liability:** For which wrongs may each be sued?
-3. **Representation:** Who conducts the case when the party cannot act alone?
+The examiner wants you to explain whether the following four categories of persons can file a case against another person and whether a case can be filed against them.
+
+1. **Convict:** Does a person lose all his legal rights after going to prison?
+2. **Corporation:** Can a company file a case or be held responsible for a wrongful act even though it is not a human being?
+3. **Minor:** Can a child below 18 years file a case or be held responsible for a wrongful act?
+4. **Insolvent:** Does a person who has been declared insolvent lose his right to claim compensation?
+
+**In simple words:** Does a person's age, imprisonment, financial condition or artificial legal identity affect his ability to sue or be sued?
 
 ---
 
 ### 1. Introduction
 
-A prisoner may lose freedom of movement without losing the right to complain of an unlawful injury. Different restrictions apply to different parties.
+The Law of Torts protects the legal rights of individuals and legal entities against wrongful acts.
 
-### 2. Meaning of Capacity
+Generally, every person whose legal right has been violated may sue the wrongdoer, and every person who commits a tort may be held liable.
 
-- **To sue:** To bring a claim when someone violates a legal right.
-- **To be sued:** To face a claim for an alleged wrong. A representative may conduct the defence without becoming personally liable.
+However, special rules apply to certain persons because of their legal status, age or financial circumstances.
 
-### 3. Capacity of the Four Categories
+Convicts, corporations, minors and insolvent persons are governed by such special rules.
 
-#### 1. Convict (person found guilty of a crime)
+### 2. Meaning of Personal Capacity
 
-- **To sue:** A prisoner may sue for unlawful violence in prison. Lawful imprisonment itself does not give a claim for loss of freedom.
-- **To be sued:** Another prisoner may sue the convict for an assault committed during imprisonment.
+Personal capacity means the legal ability of a person to sue or to be sued in a court of law.
 
-#### 2. Corporation (body recognised as a separate legal person)
+It consists of two aspects:
 
-- **To sue:** Under Section 9 of the Companies Act, 2013, a registered company may sue for damage to its property or business reputation.
-- **To be sued:** It may answer for its own wrongs and those of employees doing its work. Under Order XXIX of the Code of Civil Procedure (CPC), a director or other qualified officer familiar with the facts may sign and verify court papers.
+1. **Capacity to Sue:** The legal ability to file a case against another person for the violation of a legal right.
+2. **Capacity to Be Sued:** The legal ability to face legal proceedings for a wrongful act committed by oneself.
 
-#### 3. Minor (person below eighteen)
+The mere existence of a legal restriction does not necessarily mean that a person has lost all his legal rights.
 
-- **To sue:** Under Order XXXII CPC, a next friend (suitable adult without conflicting interests) sues in the child’s name.
-- **To be sued:** A court-appointed guardian defends the child. A child may answer for deliberate damage, but a lender cannot enforce a void loan by calling nonpayment a tort.
+---
 
-#### 4. Insolvent (person formally declared unable to pay debts)
+### 3. Capacity of a Convict to Sue and Be Sued
 
-- **To sue:** Where Section 28 of the Provincial Insolvency Act, 1920 applies, property passes to the court or receiver (person managing the assets). The receiver may pursue property claims. Personal injury claims generally stay with the individual.
-- **To be sued:** During insolvency a creditor normally needs court permission to sue for a debt claimable in insolvency.
+#### A. Meaning of Convict
 
-### 4. Limitation
+A convict is a person who has been found guilty of committing a criminal offence by a competent court.
 
-Under Section 34, unliquidated damages (compensation not yet fixed) cannot be claimed in insolvency unless arising from contract or breach of trust. An independent tort suit therefore does not automatically require permission.
+Although a convict may be deprived of his personal liberty through lawful imprisonment, he does not automatically lose all his civil and constitutional rights.
 
-### 5. Illustration
+#### B. Right of a Convict to Sue
 
-A lorry hits a company van and injures its driver, a shareholder. The company claims repairs. The driver claims for injury.
+A convict may bring legal proceedings against another person for the violation of his legal rights.
+
+He may seek appropriate remedies for wrongful acts such as:
+
+- Unlawful physical assault.
+- Illegal treatment by prison authorities.
+- Damage to his property.
+- Defamation.
+- Detention beyond the legally authorised period.
+
+However, a convict cannot ordinarily claim compensation merely because he has been lawfully imprisoned.
+
+#### C. Liability of a Convict to Be Sued
+
+A convict may also be sued for a tort committed by him, whether before or during his imprisonment, subject to applicable legal rules.
+
+Imprisonment does not provide immunity from civil liability.
+
+#### D. Illustration
+
+A is serving a sentence in prison.
+
+**Situation 1:** A prison officer unlawfully beats A without any legal justification.
+
+A may seek appropriate legal remedies against the unlawful conduct.
+
+**Situation 2:** A deliberately assaults another prisoner, B.
+
+B may file a civil suit against A for the injuries suffered.
 
 #### Visual Explanation
 
 ```text
-         Lorry collision
-         /             \
-     Van damage     Driver hurt
-         │               │
-   Company sues     Driver sues
+                      CONVICT
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+     Convict Is Injured       Convict Causes Injury
+            │                         │
+     Officer Unlawfully       Convict Assaults
+       Beats Convict          Another Prisoner
+            │                         │
+         CAN SUE                  CAN BE SUED
+            │                         │
+       May Claim                    May Pay
+      Compensation                Compensation
 ```
 
-### 6. Leading Cases
+#### E. Landmark Case Law
 
-#### Sunil Batra v. Delhi Administration (1978)
+##### Sunil Batra v. Delhi Administration (1978)
 
-**Facts:** A prisoner sentenced to death challenged isolation.
+**Facts:** Sunil Batra, a prisoner sentenced to death, challenged his treatment and conditions of confinement in prison.
 
-**Judgment:** The Supreme Court held that statutory separation did not authorise solitary confinement as punishment.
+**Judgment:** The Supreme Court held that the statutory power to separate a prisoner sentenced to death did not authorise punitive solitary confinement without legal justification.
 
-**Principle:** Prisoners retain rights consistent with detention. This was a constitutional challenge.
+**Principle:** A prisoner does not lose all his fundamental rights merely because of imprisonment. He continues to enjoy rights consistent with lawful detention.
 
-#### Nagaiah v. Chowdamma (2018)
+This is a constitutional judgment supporting the continued legal rights of prisoners.
 
-**Facts:** An elder brother challenged their father’s sale of land for himself and his minor brother.
-
-**Judgment:** The Supreme Court accepted him as next friend and sent the appeal back for decision on its merits.
-
-**Principle:** A suitable next friend generally needs no prior court appointment.
-
-### 7. Conclusion
-
-Each category may sue and be sued, subject to rules about representation and ownership.
+**Remember:** A convict loses certain freedoms, not his entire legal personality.
 
 ---
 
-### Memory Trick
+### 4. Capacity of a Corporation to Sue and Be Sued
 
-| Roman Hindi | English meaning |
+#### A. Meaning of Corporation
+
+A corporation is an artificial legal person created and recognised by law.
+
+It has a separate legal identity distinct from its members, shareholders and directors.
+
+Under **Section 9 of the Companies Act, 2013**, a registered company is capable of suing and being sued in its own name.
+
+#### B. Right of a Corporation to Sue
+
+A corporation may bring legal proceedings for wrongful acts affecting its property, business or reputation.
+
+It may sue for:
+
+1. **Damage to property:** Destruction of company buildings, vehicles or machinery.
+2. **Defamation:** False statements affecting its business reputation.
+3. **Trespass:** Unlawful entry upon its property.
+4. **Nuisance:** Unreasonable interference with the use of its property.
+5. **Business-related wrongs:** Unlawful interference with its legally protected commercial interests.
+
+However, a corporation cannot ordinarily sue for purely personal injuries such as physical pain, assault, battery or false imprisonment because it has no physical body.
+
+#### C. Liability of a Corporation to Be Sued
+
+A corporation may be held liable in two important ways.
+
+##### 1. Direct Liability (Liability for Its Own Wrongful Acts)
+
+A corporation may be liable for negligence or other wrongful conduct attributable directly to the corporation.
+
+**Example:** A company fails to maintain the staircase of its shopping complex despite knowing that it is dangerous. A customer falls and suffers injuries.
+
+The company may be held liable for negligence.
+
+##### 2. Vicarious Liability (Liability for Another Person's Wrongful Act)
+
+A corporation may also be held liable for torts committed by its employees during the course of their employment.
+
+**Example:** A delivery driver employed by XYZ Ltd. negligently drives the company's vehicle while delivering goods and injures a pedestrian.
+
+XYZ Ltd. may be held vicariously liable.
+
+*This concept is connected with Chapter 7 — Vicarious Liability.*
+
+#### D. Representation of a Corporation
+
+Since a corporation is an artificial legal person, it acts through authorised human representatives.
+
+Under **Order XXIX, Rule 1 of CPC**, a secretary, director or other principal officer capable of giving evidence regarding the facts may sign and verify pleadings on behalf of the corporation.
+
+#### E. Illustration
+
+A negligently drives his truck and damages a delivery vehicle belonging to XYZ Ltd.
+
+The accident also injures B, the driver of XYZ Ltd.
+
+Two separate rights arise:
+
+- XYZ Ltd. may sue A for damage to its vehicle.
+- B may sue A for his personal injuries.
+
+#### Visual Explanation
+
+```text
+             A Causes a Road Accident
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+    Company Vehicle Damaged       Driver Injured
+            │                         │
+       Property Damage            Personal Injury
+            │                         │
+       COMPANY SUES                DRIVER SUES
+            │                         │
+       Repair Expenses          Medical Expenses
+```
+
+**Important:** The company's property belongs to the company, not personally to its shareholders.
+
+---
+
+### 5. Capacity of a Minor to Sue and Be Sued
+
+#### A. Meaning of Minor
+
+A minor is a person who has not attained the age of majority.
+
+Under **Section 3 of the Majority Act, 1875**, a person generally attains majority on completing 18 years of age in India.
+
+#### B. Right of a Minor to Sue
+
+A minor has the right to sue for any tort committed against him.
+
+However, under **Order XXXII, Rule 1 of CPC**, the suit must ordinarily be filed in the minor's name through a **Next Friend** (a suitable adult representing the minor).
+
+**Example:** A negligently drives his car and injures B, a 14-year-old boy.
+
+B may claim compensation through his father acting as his next friend.
+
+#### C. Liability of a Minor to Be Sued
+
+A minor may be held liable for an independent tort committed by him.
+
+Under **Order XXXII, Rule 3 of CPC**, the court appoints a **Guardian for the Suit** (a suitable person appointed to defend the minor).
+
+**Example:** A 16-year-old boy deliberately breaks the windows of his neighbour's house.
+
+The neighbour may sue the minor for damage to property.
+
+#### D. Limitations
+
+1. The essential elements of the particular tort must be proved.
+2. The minor's age and understanding may be relevant in determining liability.
+3. A contractual liability cannot be indirectly enforced by describing it as a tort.
+4. Parents are not automatically liable for every tort committed by their children.
+
+#### Visual Explanation
+
+```text
+                        MINOR
+                          │
+             ┌────────────┴────────────┐
+             │                         │
+       Minor Is Injured        Minor Causes Damage
+             │                         │
+          CAN SUE                  CAN BE SUED
+             │                         │
+        Next Friend              Guardian for Suit
+             │                         │
+       Order XXXII                 Order XXXII
+          Rule 1                      Rule 3
+```
+
+*The complete independent 10-mark answer on minors is provided in Part B below.*
+
+---
+
+### 6. Capacity of an Insolvent Person to Sue and Be Sued
+
+#### A. Meaning of Insolvent
+
+An insolvent person is a person who has been legally declared insolvent because of his inability to meet his financial obligations.
+
+After an insolvency order, certain property and property-related rights may vest in the court or an **Official Receiver or Assignee** (a person legally authorised to manage the insolvent person's assets).
+
+However, insolvency does not completely destroy a person's legal rights.
+
+#### B. Right of an Insolvent Person to Sue
+
+The right of an insolvent person to sue depends upon the nature of the claim.
+
+##### 1. Personal Wrongs
+
+An insolvent person may generally sue in his own name for wrongful acts affecting his body, reputation or personal liberty.
+
+**Examples:**
+
+- Assault.
+- Battery.
+- Defamation.
+- False imprisonment.
+- Personal injury caused by negligence.
+
+These rights are personal to the insolvent individual.
+
+##### 2. Property-Related Wrongs
+
+Where the property and related claims have legally vested in the official receiver, the receiver ordinarily has the right to bring legal proceedings concerning that property.
+
+**Examples:**
+
+- Damage to vested business machinery.
+- Unlawful interference with vested property.
+- Destruction of assets belonging to the insolvent estate.
+
+Under **Section 28 of the Provincial Insolvency Act, 1920**, where applicable, property covered by the insolvency order vests in the court or receiver.
+
+#### C. Liability of an Insolvent Person to Be Sued
+
+An insolvent person does not obtain complete immunity from legal proceedings.
+
+He may still be sued for an independent tort committed by him.
+
+However, certain restrictions apply to proceedings for debts covered by insolvency law. A creditor may require permission from the insolvency court.
+
+Under **Section 34 of the Provincial Insolvency Act, 1920**, claims for unliquidated damages (compensation not yet determined) arising independently of contract or breach of trust are not ordinarily provable in insolvency under that Act.
+
+Therefore, an independent tort claim does not automatically require the same permission as an ordinary debt claim.
+
+#### D. Combined Illustration
+
+A has been declared insolvent.
+
+##### Situation 1 — Personal Injury
+
+B deliberately slaps A.
+
+A may personally sue B for battery.
+
+##### Situation 2 — Damage to Property
+
+C damages machinery which has legally vested in the official receiver.
+
+The receiver may institute legal proceedings against C.
+
+##### Situation 3 — Insolvent Commits a Tort
+
+A deliberately damages D's car.
+
+D may bring an independent tort claim against A, subject to the applicable insolvency law.
+
+#### Visual Explanation
+
+```text
+                   INSOLVENT PERSON
+                           │
+          ┌────────────────┼────────────────┐
+          │                │                │
+   Personal Injury   Vested Property   Causes Injury
+          │              Damaged         to Others
+          │                │                │
+      Assault          Machinery         Damages
+    Defamation          Damaged            Car
+          │                │                │
+   Insolvent Sues     Receiver Sues    Insolvent May
+      Personally                         Be Sued
+```
+
+**Remember:** Insolvency affects the management of property and debts. It does not automatically remove the person's legal identity or liability for independent torts.
+
+---
+
+### 7. Difference Between the Capacity of Convict, Corporation, Minor and Insolvent
+
+| Basis | Convict | Corporation | Minor | Insolvent |
+|---|---|---|---|---|
+| **Meaning** | Person convicted of an offence. | Artificial legal person. | Person below 18 years. | Person legally declared insolvent. |
+| **Can sue?** | Yes. | Yes. | Yes. | Yes. |
+| **Can be sued?** | Yes. | Yes. | Yes. | Yes, subject to applicable restrictions. |
+| **Representation** | Generally in his own name. | Through authorised representatives. | Through a next friend or guardian for the suit. | Personally or through a receiver, depending on the claim. |
+| **Main restriction** | Lawful restrictions arising from imprisonment. | Cannot ordinarily claim purely bodily injuries. | Cannot ordinarily conduct proceedings independently. | Certain assets and claims vest in the receiver. |
+| **Example** | Unlawful prison assault. | Damage to company vehicle. | Injury caused to a child. | Damage to vested machinery. |
+
+---
+
+### 8. Combined Practical Illustration
+
+A delivery vehicle belonging to XYZ Ltd. is negligently driven by its employee during the course of employment.
+
+The vehicle:
+
+1. Injures B, a 12-year-old child.
+2. Injures C, a convict who is lawfully outside prison on parole.
+3. Damages machinery belonging to the insolvent estate of D, which has vested in the official receiver.
+
+#### Application of Law
+
+| Person | Legal Position |
 |---|---|
-| Jail mein bhi haq | Prisoners retain civil rights |
-| Company ka nuksan | Company claims its loss |
-| Bachche ki taraf se | Adult represents the minor |
-| Sampatti kiske paas? | Check which assets passed to the receiver |
+| **B — Minor** | May claim compensation through a next friend. |
+| **C — Convict** | May claim compensation for his personal injuries. |
+| **D — Insolvent** | The official receiver may claim compensation for the vested machinery. |
+| **XYZ Ltd. — Corporation** | May be held vicariously liable for the driver's negligence. |
 
-**Golden line for examination:** The person who owns a claim and the person who conducts it may be different.
+#### Visual Explanation
 
-**Exam tip:** For each category write both “to sue” and “to be sued”. Link Section 28 to Section 34 before discussing permission.
+```text
+            XYZ Ltd.'s Delivery Vehicle
+                         │
+               Negligently Driven
+                         │
+                  Road Accident
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+        Minor          Convict       Insolvent's
+       Injured         Injured       Vested Assets
+          │              │              │
+     Next Friend     Convict Sues     Receiver
+        Sues          Personally       Sues
+          │              │              │
+          └──────────────┼──────────────┘
+                         │
+                 XYZ Ltd. May Be
+                Vicariously Liable
+```
+
+This single illustration covers all four categories mentioned in the November 2023 examination question.
+
+---
+
+### 9. Relevant Case Law
+
+#### Nagaiah v. Chowdamma (2018)
+
+*Reused from Master Answer 1.*
+
+**Facts:** An elder brother challenged a sale of family property on behalf of himself and his minor brother.
+
+A question arose regarding his authority to represent the minor without formal appointment by the court.
+
+**Judgment:** The Supreme Court recognised that a suitable person may act as a next friend without requiring prior formal appointment by the court.
+
+**Principle:** A minor may institute proceedings through a competent next friend whose interests are not adverse to those of the minor.
+
+This case, together with *Sunil Batra v. Delhi Administration*, is sufficient to illustrate two important categories in the present answer.
+
+### 10. Conclusion
+
+Convicts, corporations, minors and insolvent persons are not completely deprived of their legal rights or liabilities.
+
+A convict retains his civil rights subject to lawful restrictions. A corporation may sue and be sued in its separate legal identity. A minor requires proper legal representation, while an insolvent person's property-related claims may be managed by an official receiver.
+
+Thus, the legal status of a person determines the manner in which legal proceedings are conducted rather than automatically taking away the right to sue or be sued.
 
 **Quick revision:** Prison: rights. Company: identity. Child: representation. Insolvency: estate.
 
@@ -1197,84 +1570,675 @@ Marriage neither ends her claim nor makes her husband automatically responsible 
 
 **Summer 2025 CBCS NEP Q8 · 10 marks**
 
+### Part B — Minor's Right to Sue and Be Sued (Independent 10-Mark Answer)
+
+[Four-category answer](#lesson-5-3) · [Exam strategy](#ccmi-exam)
+
 ### What does this question mean?
 
-1. **Right to sue:** Who files the case when a child is injured?
-2. **Right to defend:** Who represents a child accused of a tort?
-3. **Liability and safeguards:** When can the child or parents be liable, and who approves settlement?
+The examiner wants you to explain six things:
+
+1. Can a child below 18 years file a case against another person?
+2. Who represents the child in court?
+3. Can a minor be sued if he commits a wrongful act?
+4. Can a minor be held liable for negligence?
+5. Are parents responsible for the wrongful acts committed by their children?
+6. What is the difference between a minor's contractual liability and tortious liability?
+
+**In simple words:** If a child can claim compensation when someone injures him, can another person also claim compensation when the child causes an injury?
 
 ---
 
 ### 1. Introduction
 
-A child may suffer an injury or cause one. In both situations the law protects the child’s interests by requiring suitable adult representation in court.
+A minor may suffer an injury due to the wrongful act of another person. Similarly, a minor may also commit a wrongful act causing injury to another person.
 
-### 2. Meaning of Minor
+The Law of Torts protects the legal rights of minors while also holding them responsible for independently committed torts where the necessary legal conditions are satisfied.
 
-A **minor** is a person below the age of majority (generally eighteen in India). Under Order XXXII of the Code of Civil Procedure, the child remains the party even though an adult handles the case.
+However, special procedural safeguards are provided because of their age and lack of legal capacity to conduct proceedings independently.
 
-### 3. How a Minor May Sue or Be Sued
+### 2. Meaning and Definition of Minor
 
-1. **As plaintiff** (person bringing the claim): Under Rule 1, a next friend (adult acting for the child) files the suit in the minor’s name. Compensation belongs to the child.
-2. **As defendant** (person facing the claim): Under Rule 3, once satisfied that the defendant is a minor, the court appoints a guardian for the suit. Merely naming a parent does not amount to appointment.
-3. **Fitness:** Under Rule 4, the representative must be an adult of sound mind with no interest against the child. A defendant cannot act as next friend, nor can the plaintiff defend the child as guardian.
-4. **Conflicting interests:** If a father carelessly injures his child, he cannot represent the child in a suit against himself. Another suitable adult must act.
+Under **Section 3 of the Majority Act, 1875**, a person generally attains the age of majority on completing 18 years.
 
-### 4. When Is a Minor Liable?
+Therefore, a person who has not completed 18 years of age is a minor.
 
-1. **Independent tort:** A minor may be liable for deliberately destroying property. Where intention matters, the claimant must prove that the child had the required intention.
-2. **Negligence** (failure to take reasonable care): Ask what care a reasonable child of similar age would take in those circumstances. An accident alone proves no fault.
-3. **Contract:** Failure to repay a loan is not itself a tort. A lender cannot enforce a minor’s void agreement (one having no legal effect) by changing the name of the claim.
-4. **Parents:** Parents are not liable merely because of parenthood. They may be liable for breaking their own duty of care.
+The legal proceedings involving minors are principally governed by **Order XXXII of the Code of Civil Procedure, 1908**.
 
-### 5. Settlement and Majority
+### 3. Right of a Minor to Sue
 
-- **Rule 7:** A settlement requires express court permission recorded in the proceedings. Otherwise it is voidable (the minor may have it set aside), not automatically void.
-- **Rule 12:** On reaching majority, the claimant decides whether to continue. To proceed personally, the claimant asks the court to discharge the next friend and continue the suit in the claimant’s own name.
+A minor has a legal right to claim compensation for a tort committed against him.
 
-### 6. Illustration
+However, he cannot ordinarily conduct legal proceedings independently.
 
-Loose shelving injures fourteen-year-old Ravi. He may sue through a next friend. If he deliberately smashes the shop’s display, a court-appointed guardian defends him.
+#### A. Suit Through a Next Friend
+
+Under **Order XXXII, Rule 1 of CPC**, every suit by a minor must be instituted in the name of the minor through a next friend.
+
+A next friend is a suitable adult who represents and protects the interests of the minor during legal proceedings.
+
+#### B. Who Can Act as a Next Friend?
+
+A suitable person may act as a next friend, including:
+
+- Father.
+- Mother.
+- Elder brother or sister.
+- Relative.
+- Another competent adult satisfying the legal requirements.
+
+#### C. Qualifications of a Next Friend
+
+Under **Order XXXII, Rule 4 of CPC**, the next friend must generally:
+
+1. Have attained the age of majority.
+2. Be of sound mind.
+3. Have no interest adverse to the minor.
+4. Not be a defendant in the same suit.
+
+#### D. Compensation Belongs to the Minor
+
+Although the next friend conducts the legal proceedings, the actual legal right belongs to the minor.
+
+Any compensation awarded is for the benefit of the minor, subject to applicable court safeguards.
+
+#### Illustration
+
+A negligently drives his car and injures B, a 10-year-old boy.
+
+B's mother may file a suit in B's name as his next friend and claim compensation for his injuries.
+
+The compensation belongs to B and not personally to his mother.
+
+```text
+           Minor Suffers an Injury
+                      │
+           Legal Right Is Violated
+                      │
+          Mother Acts as Next Friend
+                      │
+           Suit Filed in Minor's Name
+                      │
+             Compensation Awarded
+                      │
+             Benefit Goes to Minor
+```
+
+---
+
+### 4. Liability of a Minor to Be Sued
+
+A minor is not completely exempt from liability under the Law of Torts.
+
+He may be held liable for a wrongful act independently committed by him, provided the essential elements of the tort are established.
+
+#### A. Appointment of Guardian for the Suit
+
+Under **Order XXXII, Rule 3 of CPC**, when the defendant is a minor, the court appoints a suitable person as a guardian for the suit.
+
+The guardian protects the minor's interests and conducts the defence on his behalf.
+
+#### B. Qualifications of Guardian
+
+The guardian must generally:
+
+1. Be an adult.
+2. Be of sound mind.
+3. Have no conflicting interest with the minor.
+4. Not be the plaintiff in the same proceedings.
+
+Merely being the father or mother of the minor does not automatically amount to appointment as guardian for the suit.
+
+#### C. Independent Tortious Liability
+
+A minor may be held liable for independently committed torts such as:
+
+- Assault.
+- Battery.
+- Trespass to property.
+- Deliberate destruction of property.
+- Negligence, where the applicable standard of care is not met.
+
+#### Illustration
+
+A, a 16-year-old boy, deliberately throws a stone and breaks the window of B's house.
+
+B may file a suit against A for the damage caused to his property.
+
+The court appoints a suitable guardian to defend A.
+
+```text
+             Minor Deliberately
+               Breaks a Window
+                      │
+              Damage to Property
+                      │
+            Owner Files a Civil Suit
+                      │
+            Court Appoints Guardian
+                      │
+              Guardian Defends Minor
+                      │
+          Minor May Be Held Liable
+```
+
+---
+
+### 5. Minor's Liability for Negligence
+
+Negligence means failure to exercise reasonable care resulting in injury or damage to another person.
+
+A minor may be held liable for negligence. However, the same standard of care applicable to an ordinary adult is not necessarily applied to a child.
+
+The court generally considers:
+
+1. **Age:** The age of the minor.
+2. **Understanding:** His ability to understand the nature of his conduct.
+3. **Experience:** His experience in dealing with the particular situation.
+4. **Nature of the act:** Whether the danger could reasonably have been understood by a child of similar age.
+
+#### Illustration
+
+A five-year-old child and a seventeen-year-old boy separately ride bicycles and cause accidents.
+
+The court would consider the care reasonably expected from a child of the relevant age in the circumstances.
+
+A five-year-old child cannot automatically be expected to exercise the same judgment as a seventeen-year-old boy or an adult.
+
+**Important:** Every accident caused by a minor does not automatically establish negligence.
+
+*This concept is connected with Chapter 10 — Negligence.*
+
+---
+
+### 6. Minor's Liability in Tort and Contract
+
+This is one of the most important parts of the answer.
+
+Under **Section 11 of the Indian Contract Act, 1872**, a person must have attained the age of majority to be competent to contract.
+
+A minor's agreement is generally **void ab initio** (invalid from the very beginning).
+
+- **Void:** Having no legal effect.
+- **Ab:** From.
+- **Initio:** Beginning.
+
+However, a minor may still be liable for an independent tort.
+
+#### A. Independent Tort
+
+When a minor commits a wrongful act which creates liability independently of a contract, he may be held liable.
+
+**Example:** A minor deliberately damages another person's motorcycle by throwing stones at it.
+
+The liability arises from damage to property and not from any contractual obligation.
+
+Therefore, the minor may be sued in tort.
+
+#### B. Tort Connected with a Contract
+
+A person cannot indirectly enforce a minor's void contractual obligation by describing the breach of contract as a tort.
+
+If the real purpose of the claim is to recover money under an unenforceable agreement, changing the name of the claim does not make it enforceable.
+
+**Example:** A minor borrows ₹10,000 from B and fails to repay it.
+
+B cannot ordinarily enforce the void loan agreement merely by describing non-payment as a tort.
+
+However, separate legal rules concerning restoration of benefits, identifiable property or necessaries may apply where their legal requirements are satisfied.
+
+#### Difference Between Minor's Liability in Tort and Contract
+
+| Basis | Law of Torts | Law of Contract |
+|---|---|---|
+| **Nature of duty** | Duty imposed by law. | Duty arising from an agreement. |
+| **General rule** | Minor may be liable for an independent tort. | Minor is generally incompetent to contract. |
+| **Source of liability** | Wrongful act. | Contractual obligation. |
+| **Example** | Deliberately breaking someone's window. | Failure to repay money under a void loan agreement. |
+| **Legal consequence** | Compensation may be awarded. | Void agreement generally cannot be enforced against the minor. |
 
 #### Visual Explanation
 
 ```text
-               Ravi, aged 14
-              /             \
-     Hurt by shelving    Smashes display
-            │                   │
-       Next friend       Court-appointed
-       brings suit       guardian defends
+                 LIABILITY OF MINOR
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+      Independent Tort         Contractual Obligation
+            │                         │
+      Breaks a Window          Fails to Repay a Loan
+            │                         │
+       Duty Imposed                Duty Arising
+          by Law                 from Agreement
+            │                         │
+       May Be Liable          Agreement Generally Void
+            │                         │
+     Compensation Possible    Cannot Enforce by Merely
+                                Calling It a Tort
 ```
 
-### 7. Leading Case
+#### Landmark Case Law
 
-#### Nagaiah v. Chowdamma (2018)
+##### Mohori Bibee v. Dharmodas Ghose (1903)
 
-**Facts:** An elder brother challenged their father’s sale of land for himself and his minor brother.
+**Facts:** Dharmodas Ghose, a minor, executed a mortgage of his property in favour of a moneylender to secure a loan.
 
-**Judgment:** The Supreme Court accepted him as next friend and sent the appeal back for decision on its merits.
+The moneylender's representative was aware of his minority.
 
-**Principle:** A suitable next friend generally needs no prior court appointment.
+**Judgment:** The Privy Council held that the agreement entered into by the minor was void from the beginning.
 
-### 8. Conclusion
+**Principle:** A minor is not competent to enter into a binding contract under Section 11 of the Indian Contract Act, 1872.
 
-Minority changes how a child conducts a case but does not excuse an independent tort.
+**Relevance to Tort:** This case establishes the contractual rule. It does not grant a minor general immunity from independent tortious liability.
+
+We can also reuse this judgment when studying the Law of Contract.
 
 ---
 
-### Memory Trick
+### 7. Are Parents Liable for the Torts Committed by Their Children?
 
-| Roman Hindi | English meaning |
+Generally, parents are not automatically liable for every wrongful act committed by their minor children merely because of the parent-child relationship.
+
+However, parents may be held liable in the following circumstances.
+
+#### A. Negligence of Parents
+
+When parents fail to exercise reasonable care in circumstances where they owe a duty to prevent foreseeable harm, they may be held liable for their own negligence.
+
+**Example:** A parent knowingly allows a young child to play with a dangerous weapon, and the child injures another person.
+
+The parent may be held liable for failing to take reasonable precautions.
+
+#### B. Authorisation of the Wrongful Act
+
+When parents direct, encourage or authorise their children to commit a wrongful act, they may be held liable for their own participation.
+
+**Example:** A father instructs his minor son to destroy the neighbour's boundary wall.
+
+The father may be held liable for authorising the wrongful act.
+
+#### C. Principle of Agency
+
+When a minor acts as an agent of a parent, the parent may be liable for wrongful acts committed within the scope of the agency.
+
+Mere parenthood is not sufficient to establish such liability.
+
+#### Visual Explanation
+
+```text
+             Minor Commits a Tort
+                       │
+          Are Parents Automatically Liable?
+                       │
+                       NO
+                       │
+          ┌────────────┼────────────┐
+          │            │            │
+       Parent's     Authorised     Agency
+      Negligence     Wrongful Act
+          │            │            │
+          └────────────┼────────────┘
+                       │
+              Parents May Be Liable
+```
+
+**Important:** A parent representing a minor in court does not become personally liable for the minor's tort merely because of that representation.
+
+---
+
+### 8. Protection of Minor's Interests During Legal Proceedings
+
+#### A. Compromise or Settlement
+
+Under **Order XXXII, Rule 7 of CPC**, a next friend or guardian for the suit cannot enter into a compromise or settlement on behalf of the minor without the express permission of the court recorded in the proceedings.
+
+A settlement made without such permission is voidable at the instance of the minor.
+
+**Voidable:** An agreement which the protected person may have set aside.
+
+The purpose of this provision is to prevent an unfair settlement against the interests of a minor.
+
+**Example:** A child suffers serious injuries in an accident. His next friend cannot simply accept an inadequate settlement on his behalf without obtaining the required court permission.
+
+#### B. Attaining Majority During Proceedings
+
+Under **Order XXXII, Rule 12 of CPC**, when a minor plaintiff attains majority during the proceeding, he must decide whether to continue the suit.
+
+If he wishes to continue, he may apply to the court to discharge the next friend and proceed in his own name.
+
+#### Visual Explanation
+
+```text
+              Minor Files a Suit
+                       │
+          Represented by Next Friend
+                       │
+          Attains 18 Years During Suit
+                       │
+              Decides Whether to
+               Continue the Suit
+                       │
+             If Continuing, Applies
+           to Discharge Next Friend
+                       │
+             Proceeds in Own Name
+```
+
+---
+
+### 9. Difference Between Next Friend and Guardian for the Suit
+
+| Basis | Next Friend | Guardian for the Suit |
+|---|---|---|
+| **Meaning** | Person representing a minor plaintiff. | Person representing a minor defendant. |
+| **Purpose** | To institute and conduct proceedings. | To defend proceedings. |
+| **Position of minor** | Plaintiff. | Defendant. |
+| **Legal provision** | Order XXXII, Rule 1. | Order XXXII, Rule 3. |
+| **Appointment** | Generally no prior court appointment required. | Appointed by the court. |
+| **Qualification** | Suitable adult without conflicting interests. | Suitable adult without conflicting interests. |
+| **Settlement** | Requires court permission. | Requires court permission. |
+| **Personal liability** | Not automatically liable for minor's tort. | Not automatically liable for minor's tort. |
+
+---
+
+### 10. Combined Practical Illustration
+
+Ravi is a 14-year-old boy who visits a shopping centre.
+
+#### Situation 1 — Minor's Right to Sue
+
+A poorly maintained shelf falls on Ravi and causes injuries.
+
+Ravi may file a suit against the shopkeeper through his mother acting as his next friend.
+
+#### Situation 2 — Minor's Liability to Be Sued
+
+Ravi subsequently deliberately breaks the shopkeeper's glass display.
+
+The shopkeeper may file a suit against Ravi.
+
+The court appoints a guardian for the suit to represent Ravi.
+
+#### Situation 3 — Liability of Parents
+
+Ravi's mother is not automatically liable for the broken glass merely because she is his parent.
+
+Her personal liability would depend upon whether she independently committed a wrongful act or otherwise incurred legal responsibility.
+
+#### Situation 4 — Settlement
+
+If the shopkeeper offers compensation for Ravi's injuries, the next friend must obtain the required court permission before settling the minor's pending claim.
+
+#### Situation 5 — Attaining Majority
+
+If Ravi turns 18 while his claim is pending, he may follow the prescribed procedure to continue the case in his own name.
+
+#### Visual Explanation
+
+```text
+                   RAVI — AGE 14
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+      Injured by Shelf          Breaks Glass Display
+            │                         │
+         Plaintiff                  Defendant
+            │                         │
+       Next Friend             Guardian for Suit
+            │                         │
+          Rule 1                     Rule 3
+            │                         │
+            └────────────┬────────────┘
+                         │
+             Settlement During Minority
+                         │
+                Court Permission
+                     Rule 7
+                         │
+              Plaintiff Attains Majority
+                         │
+                     Rule 12
+```
+
+---
+
+### 11. Landmark Case Law
+
+#### Nagaiah v. Chowdamma (2018)
+
+**Facts:** An elder brother instituted proceedings on behalf of himself and his minor brother challenging the sale of family property by their father.
+
+An objection was raised regarding his capacity to act as the minor's next friend without prior formal appointment by the court.
+
+**Judgment:** The Supreme Court recognised the elder brother's ability to act as the next friend of the minor and directed that the matter be decided on its merits.
+
+**Principle:** A suitable next friend does not ordinarily require prior court appointment to institute a suit on behalf of a minor.
+
+However, when a minor is a defendant, the appointment of a guardian for the suit is governed by the court.
+
+### 12. Conclusion
+
+A minor has the right to sue and may also be sued under the Law of Torts.
+
+When a minor files a suit, he is represented by a next friend. When a suit is filed against him, he is represented by a guardian appointed by the court.
+
+Although a minor is generally incompetent to enter into a binding contract, he may be held liable for an independently committed tort.
+
+The law therefore balances the protection of minors with the protection of the legal rights of other persons.
+
+---
+
+<a id="ccmi-memory"></a>
+
+### Memory Tricks
+
+### 1. Four Categories of Personal Capacity — **CCMI**
+
+| Letter | Category | Hindi Memory Trick |
+|---|---|---|
+| **C** | Convict | Saza paaya hua vyakti. |
+| **C** | Corporation | Company. |
+| **M** | Minor | Nabalig bachcha. |
+| **I** | Insolvent | Diwaliya vyakti. |
+
+#### Quick Recall
+
+```text
+         CONVICT     → Rights Remain
+
+         CORPORATION → Separate Identity
+
+         MINOR       → Adult Representation
+
+         INSOLVENT   → Receiver for Vested Assets
+```
+
+### 2. Minor's Important Legal Provisions — **1-3-4-7-12**
+
+Remember the rule numbers of **Order XXXII (Order 32) CPC**.
+
+| Rule | Meaning | Hindi Memory Trick |
+|---|---|---|
+| **Rule 1** | Next friend | Bachche ki taraf se case karna. |
+| **Rule 3** | Guardian for suit | Bachche ke khilaf case ka bachav. |
+| **Rule 4** | Qualifications | Kaun represent kar sakta hai? |
+| **Rule 7** | Settlement | Samjhaute ke liye court ki permission. |
+| **Rule 12** | Attaining majority | Bada hone par khud case ladna. |
+| **Rule 15** | Mental incapacity | Kuch mentally incapacitated persons ko bhi protection. |
+
+#### Visual Memory Trick
+
+```text
+          ORDER 32 CPC
+                │
+        Rule 1  → File
+                │
+        Rule 3  → Defend
+                │
+        Rule 4  → Qualify
+                │
+        Rule 7  → Settle
+                │
+        Rule 12 → Continue as Adult
+```
+
+### 3. Minor's Liability — Three Simple Questions
+
+| Question | Answer |
 |---|---|
-| Bachcha daava kare | Rule 1: next friend |
-| Bachche par daava | Rule 3: court appoints guardian |
-| Samjhauta | Rule 7: recorded permission |
-| Baalig hone par | Rule 12: claimant chooses whether to continue |
+| Can a minor sue? | Yes, through a next friend. |
+| Can a minor be sued? | Yes, through a court-appointed guardian. |
+| Can a minor generally enter into a binding contract? | No, a minor's agreement is generally void. |
 
-**Golden line for examination:** An adult conducts the suit, but the child remains the party.
+#### Hindi Memory Trick
 
-**Exam tip:** Distinguish a void loan agreement from a voidable settlement. Explain why the father cannot sue himself for the child.
+> **Bachcha case kar sakta hai, bachche ke khilaf case bhi ho sakta hai, lekin bachche ka agreement generally enforce nahi kiya ja sakta.**
+
+### 4. Are Parents Automatically Liable? — **NAA**
+
+| Letter | Ground | Hindi Memory Trick |
+|---|---|---|
+| **N** | Negligence | Mata-pita ki khud ki laparwahi. |
+| **A** | Authorisation | Galat kaam karne ko kaha. |
+| **A** | Agency | Bachcha parent ke agent ke roop mein kaam kar raha tha. |
+
+*Maa-baap hone se hi liability nahi aati. Legal responsibility ka alag ground hona chahiye.*
+
+### 5. Insolvent — Remember **Personal vs. Property**
+
+| Personal Wrong | Property-Related Wrong |
+|---|---|
+| Assault | Damage to vested machinery |
+| Battery | Damage to vested business assets |
+| Defamation | Interference with vested property |
+| Insolvent personally sues | Receiver ordinarily sues |
+
+**Memory Trick:**
+
+> **Sharir aur izzat ka case khud, receiver ko mili sampatti ka case receiver.**
+
+---
+
+### Common Landmark Cases to Memorise
+
+| Case | Principle | Reuse Across Sections |
+|---|---|---|
+| **Sunil Batra v. Delhi Administration (1978)** | Rights of prisoners | 5.1, 5.3 |
+| **Nagaiah v. Chowdamma (2018)** | Next friend and minor's representation | 5.1, 5.3, 5.5 |
+| **Mohori Bibee v. Dharmodas Ghose (1903)** | Minor's agreement is void from the beginning | 5.5 and Law of Contract |
+
+**You need to memorise only one additional judgment for this master answer — Mohori Bibee v. Dharmodas Ghose.** The other two have already been covered in Master Answer 1.
+
+---
+
+### Connection with Previously Studied Chapters
+
+| Chapter | Previously Studied Concept | Application |
+|---|---|---|
+| Chapter 1 | Tort vs. Contract | Minor's independent tortious liability. |
+| Chapter 2 | Intention | Whether a minor possessed the necessary intention. |
+| Chapter 5 – 5.1 | Personal capacity | Right to sue and be sued. |
+| Chapter 7 | Vicarious liability | Corporation's liability for employees. |
+| Chapter 8 | Trespass to property | Minor deliberately damaging property. |
+| Chapter 9 | Assault and battery | Personal rights of convicts and insolvents. |
+| Chapter 9 | Defamation | Corporation's business reputation. |
+| Chapter 10 | Negligence | Standard of care applicable to children. |
+| Chapter 14 | Damages | Compensation for wrongful injuries. |
+
+---
+
+### Golden Lines for Examination
+
+#### Convict
+
+> **A convict loses certain freedoms through lawful imprisonment but does not lose his entire legal personality.**
+
+#### Corporation
+
+> **A corporation is an artificial legal person having a separate legal identity distinct from its members.**
+
+#### Minor
+
+> **Minority is generally a defence to contractual liability, but it is not a general defence to independent tortious liability.**
+
+#### Insolvent
+
+> **Insolvency affects the management of property and debts, not the complete legal personality of an individual.**
+
+#### Liability of Parents
+
+> **Parents are not automatically liable for the torts committed by their children merely because of the parent-child relationship.**
+
+---
+
+<a id="ccmi-exam"></a>
+
+### Examination Strategy — One Master Answer for Both Questions
+
+| Section | November 2023 – Q4 | Summer 2025 – Q8 |
+|---|:---:|:---:|
+| Introduction | ✅ | ✅ |
+| Meaning of personal capacity | ✅ | Brief |
+| Convict | ✅ Detailed | ❌ |
+| Corporation | ✅ Detailed | ❌ |
+| Minor | ✅ Brief | ✅ Detailed |
+| Insolvent | ✅ Detailed | ❌ |
+| Next friend and guardian | Brief | ✅ Detailed |
+| Minor's negligence | Optional | ✅ |
+| Tort vs. Contract | Brief | ✅ Detailed |
+| Liability of parents | Optional | ✅ |
+| Settlement and majority | Optional | ✅ |
+| Combined illustration | ✅ | ✅ |
+| Landmark judgments | Sunil Batra + Nagaiah | Nagaiah + Mohori Bibee |
+| Conclusion | ✅ | ✅ |
+
+#### What You Actually Need to Memorise
+
+For **November 2023**, remember:
+
+```text
+                  CCMI
+                    │
+          Meaning of Each Person
+                    │
+              Right to Sue
+                    │
+           Liability to Be Sued
+                    │
+                Illustration
+                    │
+               Two Judgments
+```
+
+For **Summer 2025**, remember:
+
+```text
+                  MINOR
+                    │
+            Below 18 Years
+                    │
+       Next Friend and Guardian
+                    │
+         Independent Tort Liability
+                    │
+          Tort vs. Contract
+                    │
+          Liability of Parents
+                    │
+        Settlement and Majority
+                    │
+        Nagaiah + Mohori Bibee
+```
+
+Both questions carry ten marks. The expanded answers above are intended for understanding and revision. In the examination, aim for approximately 400–450 words for each, concentrating on the specific question asked.
+
+#### Legal References
+
+- [Nagaiah v. Chowdamma (2018)](https://indiankanoon.org/doc/65855119/)
+- [Sunil Batra v. Delhi Administration (1978)](https://indiankanoon.org/doc/162242/)
+- [Section 9 — Companies Act, 2013](https://indiankanoon.org/doc/118940463/)
+- [Provincial Insolvency Act, 1920](https://indiankanoon.org/doc/393016/)
+- [Section 34 — Debts Provable in Insolvency](https://indiankanoon.org/doc/960333/)
 
 **Quick revision:** Rules 1, 3, 4, 7, 12: sue, defend, qualify, settle, continue.
 
