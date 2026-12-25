@@ -74,13 +74,16 @@ Under **Section 2(m) of the Limitation Act, 1963**, a tort is a civil wrong whic
 
 ### 3. Distinction between tort, crime and breach of contract
 
-| Basis | Tort | Crime | Breach of contract |
+| Basis | Tort | Crime | Breach of Contract |
 |---|---|---|---|
-| Source of duty | Law imposes the duty | Criminal law prohibits the conduct | Parties undertake a contractual obligation |
-| Proceedings | Injured person sues | State usually prosecutes | Aggrieved party sues |
-| Main purpose | Redress the injury | Punish and deter offences | Protect the benefit of the bargain |
+| Nature | Civil wrong | Criminal wrong | Civil wrong |
+| Duty | Imposed by law | Imposed by criminal law | Created by agreement |
+| Right | Generally in rem | Public interest protected by criminal law | In personam |
+| Proceedings | Injured party | Generally State | Aggrieved party |
+| Objective | Compensation | Punishment | Enforcement of contractual rights |
 | Standard of proof | Balance of probabilities | Beyond reasonable doubt | Balance of probabilities |
-| Usual relief or consequence | Damages or injunction | Fine or imprisonment | Damages or specific performance where appropriate |
+| Remedy | Damages, injunction | Fine, imprisonment | Damages, specific performance |
+| Example | Negligence | Theft | Non-delivery of goods |
 
 ### 4. Illustration
 
