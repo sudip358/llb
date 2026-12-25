@@ -470,15 +470,17 @@ Statutory authority generally does not protect negligent conduct.
 
 ### 6. Application of Strict Liability in India
 
-**Yes, the rule of strict liability is recognised and applied in India.**
+Yes, the rule of strict liability established in *Rylands v. Fletcher (1868)* is recognised and applied in India.
 
-Indian courts have adopted the principle established in *Rylands v. Fletcher* in appropriate cases.
+However, the Supreme Court of India considered the traditional rule of strict liability insufficient to protect people against the dangers of modern hazardous industries.
 
-For example, in **M.P. Electricity Board v. Shail Kumari (2002)**, the Supreme Court applied the principle of strict liability when a person died after coming into contact with a live electric wire lying on a public road.
+**Example: M.C. Mehta v. Union of India (1987)**
 
-However, the Supreme Court considered the traditional English rule insufficient to protect people against the dangers of modern hazardous industries.
+In this case, oleum gas leaked from an industrial plant in Delhi, causing death and injuries to several persons.
 
-Therefore, the Supreme Court developed a stricter principle known as **Absolute Liability** in the case of *M.C. Mehta v. Union of India*.
+The Supreme Court held that an enterprise carrying out hazardous activities cannot escape liability by taking the exceptions available under the rule of strict liability.
+
+Therefore, the Supreme Court developed a stricter principle known as **Absolute Liability**, which provides greater protection to the public.
 
 ### 7. Meaning of Absolute Liability
 
