@@ -27,60 +27,59 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 36 | Summer 2025 (CBCS NEP) · Q9(a) · 10 marks shared with Q9(b); split unspecified**
 
+### Part B — Assault (5 marks inferred)
+
+[Full master answer](#trespass-master) · [Memory tricks](#trespass-memory)
+
 ### What does this question mean?
 
-Can you sue if someone tries to hit you but misses? Explain what you must notice and how soon you must expect the blow.
-
----
+Can a person be held liable merely for threatening to hit another person without actually touching or injuring him?
 
 ### 1. Introduction
 
-The law protects bodily safety even before physical contact.
+The law protects bodily safety even before a person is touched. A person who sees a blow coming need not wait to be hit before the law offers protection.
 
-### 2. Meaning
+### 2. Meaning of Assault
 
-**Assault** means intentionally causing reasonable apprehension (expectation) of immediate unlawful force. **Battery** means actually applying unlawful force.
+Assault means intentionally causing another person to reasonably apprehend (expect) the immediate use of unlawful force.
 
-### 3. Essentials of assault
+### 3. Essential Elements of Assault
 
-1. **Intention:** The person must mean to create that expectation. The attacker need not intend to strike.
-2. **Awareness:** The victim must notice the threat. An unseen gesture is insufficient.
-3. **Apparent ability:** The attacker must seem able to strike immediately. The victim need not feel afraid.
-4. **Immediacy:** Read words and gestures together. A threat for next week is insufficient. Words may also cancel the threat suggested by a raised fist.
+1. **Intention:** The defendant must intend to create that expectation. An intention to carry out the threat is unnecessary.
+
+2. **Awareness:** The plaintiff must notice the threat. A fist raised behind someone's back without their knowledge is insufficient.
+
+3. **Apparent ability:** The defendant must appear able to use force immediately. The plaintiff need not feel frightened.
+
+4. **Immediacy:** A threat to hit someone next week is generally insufficient. Words and gestures must be considered together.
 
 ### 4. Illustration
 
-Ravi swings a stick at Ali during an argument. Ali sees it coming and ducks in time.
+Ravi swings a stick at Ali. Ali sees it coming and ducks. Ravi misses.
 
-#### Visual Explanation
+This may be assault without battery.
 
 ```text
-Ravi swings the stick
-        ↓
-Ali expects an immediate blow
-        ↓
-Ali ducks → No contact
-        ↓
-Assault, but no battery
+        Ravi Swings a Stick
+                 ↓
+        Ali Expects a Blow
+                 ↓
+            Ali Ducks
+                 ↓
+        No Physical Contact
+                 ↓
+               ASSAULT
 ```
 
-### 5. Case law
+### 5. Landmark Case Law
 
-#### Stephens v. Myers (England, 1830)
+#### Stephens v. Myers (1830)
 
-**Facts:** A man advanced towards a meeting chairman with a clenched fist. Another person stopped him.
+**Facts:** A man advanced towards a meeting chairman with a clenched fist. Another person stopped him before he struck.
 
 **Judgment:** The jury found for the chairman.
 
-**Principle:** Stopping the blow did not undo the immediate threat.
-
-#### Collins v. Wilcock (England, 1984)
-
-**Facts:** An officer grabbed a woman’s arm without authority. She scratched the officer.
-
-**Judgment:** The court overturned the woman’s conviction for assaulting an officer on duty.
-
-**Principle:** The unlawful grip was battery.
+**Principle:** Preventing the blow did not undo the immediate threat.
 
 ### 6. Limitations
 
@@ -88,21 +87,7 @@ A threat of reasonable force in lawful self-defence may be justified.
 
 ### 7. Conclusion
 
-Ali can sue for assault without proving physical injury or financial loss.
-
----
-
-### Memory Trick
-
-| Roman Hindi cue | English meaning |
-|---|---|
-| Vaar abhi hoga | Immediate expectation |
-| Darr zaroori nahin | Awareness, not fear |
-| Vaar laga kya? | Check battery separately |
-
-**Golden line for examination:** A person may reasonably expect a blow and still be brave enough to face it.
-
-**Exam tip:** Explain why Ali saw the threat. A missed blow that nobody noticed would give a different answer.
+Assault is actionable per se. No physical contact or proof of actual loss is necessary.
 
 **Quick revision:** Assault = expecting immediate force. Battery = force applied.
 
@@ -115,102 +100,857 @@ Ali can sue for assault without proving physical injury or financial loss.
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 36, 37 · remedies: Ch. 14, p. 76 | Nov 2023 (scheme unknown) · Q2 · 10 marks**
 
+<a id="trespass-master"></a>
+
+### Chapter 9 · Master Answer 3 — Assault, Battery and False Imprisonment
+
+**RTMNU | LL.B. 3 Years | Semester I | Law of Torts**  
+**Sections:** 9.1, 9.2 and 9.3  
+**Sony Notes:** Pages 36, 37 and 39  
+**Remedies:** Chapter 14, Page 76  
+**Marks:** 10 + 5
+
+We can prepare all three concepts together because they are the three principal forms of **Trespass to Person**. We can also reuse remedies already studied in Chapter 14 and general defences from Chapter 3.
+
+### Previous Year Questions Covered
+
+| Examination | Question | Marks |
+|---|---|---:|
+| November 2023 – Q2 | "Spitting in the face, throwing water over a person, taking a person by the collar are all instances of trespass to a person". Explain. What can be the remedy for such a wrong? | 10 |
+| Summer 2025 NEP – Q9(a) | Write short notes on: (a) Assault. | 5* |
+| Additional preparation | False Imprisonment | 5 suggested |
+
+*Summer 2025 Q9(a) and Q9(b) carry ten marks collectively. Five marks are inferred for each. The November 2023 scheme is unconfirmed.*
+
+---
+
+[Assault short note](#lesson-9-1) · [False imprisonment revision](#lesson-9-3) · [Exam strategy](#trespass-exam)
+
+### Part A — Trespass to Person and Its Remedies (10 Marks)
+
+### Explain Trespass to Person, Its Kinds and Remedies with Relevant Case Laws.
+
 ### What does this question mean?
 
-1. Why are spitting in someone’s face, throwing water over them and grabbing their collar all trespasses to the person?
-2. What can the person claim if there is no wound? What additional relief is possible if the conduct causes harm or is likely to continue?
+The examiner wants you to explain five things:
+
+1. **Trespass to Person:** Can a person interfere with another person's body or personal liberty without permission?
+2. **Assault:** Can a person be held liable for threatening to hit someone without actually touching him?
+3. **Battery:** Can a person be held liable for making unlawful physical contact even without causing physical injury?
+4. **False Imprisonment:** Can a person be held liable for unlawfully restricting another person's freedom of movement?
+5. **Remedies:** What legal remedies are available to the injured person?
+
+**In simple words:** If someone spits on me, throws water on me or grabs my collar, can I file a case against that person even if I have not suffered any physical injury?
+
+**Yes.** Such deliberate and unjustified acts may amount to battery, which is actionable per se.
 
 ---
 
 ### 1. Introduction
 
-Everyone has a right to decide who may touch their body. The law protects this right even when the contact leaves no visible injury.
+Every person has a legal right to bodily safety, personal liberty and freedom of movement.
 
-### 2. Meaning and forms of trespass to the person
+The Law of Torts protects these rights against unlawful interference by other persons.
 
-**Trespass to the person** means direct interference with someone’s body or personal freedom without lawful justification.
+Any direct and unlawful interference with another person's body or personal liberty may constitute trespass to person.
 
-| Basis | Assault | Battery | False imprisonment |
-|---|---|---|---|
-| What happens? | The person reasonably expects immediate unlawful force | Someone intentionally applies unlawful force | Someone completely restricts another’s movement without authority |
-| Example | Seeing a punch coming | Being punched | Being locked inside a room |
+### 2. Meaning of Trespass to Person
 
-### 3. Why each act amounts to battery
+Trespass to person means direct and unlawful interference with the body, bodily safety or personal liberty of another person without his consent or lawful justification.
 
-1. **Spitting in the face:** The moment the spit touches the face, there is offensive contact. The person need not prove pain, infection or a visible mark.
-2. **Throwing water:** A person can apply force through a substance. Deliberately soaking someone with clean water can therefore be battery even though the thrower’s hands never touch the person.
-3. **Taking someone by the collar:** Clothing worn on the body counts for this purpose. Gripping the collar interferes with the wearer directly, even if the shirt does not tear.
-4. **Intention:** The person must intend the contact, not necessarily the injury. Calling it a joke does not excuse deliberate contact. An accidental spill alone does not establish intentional battery.
+Generally, trespass to person is **actionable per se** (actionable without proof of actual damage).
 
-### 4. Remedies
-
-Battery is **actionable per se** (a person can sue for the contact itself without proving actual loss).
-
+- **Actionable:** Capable of being the subject of legal proceedings.
 - **Per:** By.
 - **Se:** Itself.
 
-1. **Nominal damages:** The court may award a small sum to recognise the violation where no loss is proved.
-2. **Compensatory damages:** The person may recover money for pain, reasonable medical expenses and earnings lost because of the contact.
-3. **Aggravated damages:** Deliberate public humiliation may justify additional compensation for the distress caused.
-4. **Injunction** (court order to stop an act): The court may prevent repetition where further attacks are genuinely threatened.
+Therefore, the plaintiff (person filing the case) need not prove any actual financial loss or physical injury to establish the violation of his legal right.
 
-### 5. Illustration
+#### Connection with Chapter 1
 
-Dev deliberately throws a wet towel at Mira from behind. It hits her before she notices it. She can complain of battery even though she never expected the blow.
+This principle is closely connected with **Injuria Sine Damno** (violation of a legal right without actual damage).
+
+- **Injuria:** Legal injury.
+- **Sine:** Without.
+- **Damno:** Actual damage.
+
+**Example:** A deliberately slaps B without causing any visible injury. B may still sue A because his legal right to bodily safety has been violated.
+
+### 3. Kinds of Trespass to Person
+
+Trespass to person is mainly classified into three kinds:
+
+1. **Assault** — Threat of immediate unlawful force.
+2. **Battery** — Actual application of unlawful force.
+3. **False Imprisonment** — Unlawful and complete restriction of personal liberty.
+
+#### Visual Classification
+
+```text
+                 TRESPASS TO PERSON
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+       ASSAULT         BATTERY        FALSE
+                                   IMPRISONMENT
+          │              │              │
+       Immediate       Actual       Complete
+         Threat        Contact      Restriction
+          │              │              │
+      Raising a        Slapping      Locking a
+         Fist           Someone        Person
+          │              │              │
+      No Contact       Physical      Freedom of
+       Required        Contact       Movement Lost
+```
+
+### 4. Assault (Threat of Immediate Unlawful Force)
+
+Assault means intentionally creating a reasonable apprehension (expectation) in the mind of another person that immediate unlawful force is about to be used against him.
+
+Actual physical contact is not necessary to constitute assault.
+
+#### Essential Elements of Assault
+
+##### A. Intention
+
+The defendant must intentionally create an expectation of immediate unlawful force in the mind of the plaintiff.
+
+It is not necessary that the defendant should actually intend to carry out the threat.
+
+##### B. Reasonable Apprehension
+
+The plaintiff must reasonably believe that unlawful force is about to be used against him.
+
+Actual fear is not necessary. Even a brave person who expects an immediate attack can be a victim of assault.
+
+##### C. Immediate Threat
+
+The threat must be of an immediate nature.
+
+A threat to cause harm at some future date generally does not constitute assault.
+
+**Example:** A tells B, “I will beat you next month.”
+
+This statement alone generally does not constitute assault because there is no immediate threat of force.
+
+##### D. Apparent Ability
+
+The defendant must appear capable of carrying out the threat immediately.
+
+**Example:** A raises his fist while standing close enough to strike B.
+
+##### E. Knowledge of the Threat
+
+The plaintiff must be aware of the threatening act.
+
+If A raises a stick behind B's back and B is completely unaware of it, there is generally no assault.
+
+#### Illustration
+
+A raises a stick and attempts to hit B. B notices the stick and immediately moves away.
+
+A fails to hit B.
+
+Even though there is no physical contact or injury, A may be held liable for assault.
+
+```text
+          A Raises a Stick
+                  │
+           B Notices the Act
+                  │
+       B Expects an Immediate Blow
+                  │
+           B Moves Away
+                  │
+          No Physical Contact
+                  │
+                ASSAULT
+```
+
+### 5. Battery (Actual Application of Unlawful Force)
+
+Battery means the intentional application of unlawful force to another person without his consent or lawful justification.
+
+Unlike assault, battery requires actual physical contact, either directly or through an object or substance.
+
+Even slight physical contact may amount to battery if it is unlawful and goes beyond ordinary socially accepted contact.
+
+#### Essential Elements of Battery
+
+##### A. Intention
+
+The defendant must intend to make the physical contact.
+
+However, it is not necessary that he should intend to cause physical injury.
+
+**Example:** A deliberately pushes B as a joke. A may still be liable for battery even if he did not intend to injure B.
+
+##### B. Actual Physical Contact
+
+There must be actual application of force to the plaintiff's body.
+
+The contact may be made through:
+
+- Hands or feet.
+- A stick or another object.
+- Water or another substance.
+- Clothing worn by the plaintiff.
+
+##### C. Absence of Consent
+
+The physical contact must be without the valid consent of the plaintiff.
+
+**Example:** A boxer generally consents to receiving blows within the rules of boxing.
+
+This is connected with **Volenti Non Fit Injuria** (no legal injury is done to a willing person), already studied in Chapter 3.
+
+##### D. Absence of Lawful Justification
+
+The application of force must be unlawful.
+
+Reasonable force used in lawful self-defence or during a lawful arrest may be justified.
+
+##### E. Physical Injury Is Not Necessary
+
+It is not necessary that the plaintiff should suffer pain, bleeding, a wound or any permanent injury.
+
+The unlawful physical contact itself may be sufficient.
+
+#### Illustration
+
+A deliberately throws a wet towel at B from behind.
+
+B does not see the towel coming, and it hits him on the back.
+
+A may be held liable for battery even though B was not injured and had no prior knowledge of the attack.
+
+```text
+         A Throws a Wet Towel
+                    │
+         B Does Not See It Coming
+                    │
+             No Prior Expectation
+                    │
+                No Assault
+                    │
+           Towel Makes Contact
+                    │
+                  BATTERY
+```
+
+<a id="trespass-confinement"></a>
+
+### 6. False Imprisonment (Unlawful Restriction of Personal Liberty)
+
+False imprisonment means the unlawful and complete restriction of a person's freedom of movement within a particular area without lawful justification.
+
+It is not necessary that the person should be confined inside a jail or police station.
+
+A person may be falsely imprisoned in a house, shop, office, vehicle or any other place.
+
+#### Essential Elements of False Imprisonment
+
+##### A. Complete Restriction of Movement
+
+The plaintiff's freedom of movement must be completely restricted within a particular area.
+
+Merely preventing a person from proceeding in one direction, while leaving another reasonable route available, is generally insufficient.
+
+##### B. Absence of Lawful Authority
+
+The restriction must be without legal authority or justification.
+
+A lawful arrest made in accordance with the prescribed legal procedure does not ordinarily constitute false imprisonment.
+
+##### C. Physical Force Is Not Necessary
+
+A person may be falsely imprisoned through:
+
+- Locked doors.
+- Physical barriers.
+- Threats of immediate force.
+- Unlawful exercise of authority.
+
+##### D. Duration Is Immaterial
+
+Even a short period of unlawful detention may constitute false imprisonment.
+
+However, the duration of detention may affect the amount of compensation awarded.
+
+##### E. No Reasonable Means of Escape
+
+If a person has a reasonable and safe means of escape, there may be no complete restriction.
+
+However, a person is not expected to risk his life or suffer serious injury to escape.
+
+#### Illustration
+
+A deliberately locks B inside an office without any legal justification.
+
+The only alternative way out is through a window on the third floor.
+
+B is not required to jump from the window to escape.
+
+A may be held liable for false imprisonment.
+
+```text
+          A Locks B Inside an Office
+                       │
+            Main Door Is Locked
+                       │
+         Only Exit Is a Third-Floor Window
+                       │
+             No Reasonable Safe Exit
+                       │
+          Complete Restriction of Liberty
+                       │
+               FALSE IMPRISONMENT
+```
+
+---
+
+### 7. Explanation of the Acts Mentioned in the November 2023 Question
+
+**This is the most important section for the November 2023 examination question.**
+
+The acts mentioned in the question are examples of **Battery**, which is a form of trespass to person, when committed intentionally and without consent or lawful justification.
+
+#### A. Spitting in the Face
+
+When a person deliberately spits on another person's face, it amounts to offensive and unlawful physical contact.
+
+It is immaterial whether the act causes any physical pain, infection or visible injury.
+
+The person's legal right to bodily safety and dignity has been violated.
+
+Therefore, deliberate spitting in another person's face constitutes battery without lawful justification.
+
+#### B. Throwing Water Over a Person
+
+It is not necessary that the defendant should directly touch the plaintiff with his hands to constitute battery.
+
+Physical force may also be applied through an object or substance.
+
+When a person deliberately throws water over another person without consent or lawful justification, it may amount to battery.
+
+Even if the water is clean and causes no physical injury, the injured person may bring an action.
+
+However, accidentally spilling water on someone does not, by itself, establish intentional battery.
+
+#### C. Taking a Person by the Collar
+
+When a person deliberately catches hold of another person's collar without consent or lawful justification, it amounts to unlawful physical interference.
+
+Clothing worn by a person is sufficiently connected with his body for this purpose.
+
+It is not necessary that the shirt should be torn or that the person should suffer any physical injury.
+
+Therefore, taking a person by the collar may constitute battery.
+
+#### Summary Table
+
+| Act | Reason for Liability | Tort Committed |
+|---|---|---|
+| Spitting in the face | Offensive physical contact. | Battery |
+| Throwing water over a person | Application of force through a substance. | Battery |
+| Taking a person by the collar | Unlawful physical interference through clothing. | Battery |
+| Slapping a person | Direct application of unlawful force. | Battery |
+| Deliberately pushing a person | Unlawful physical contact. | Battery |
 
 #### Visual Explanation
 
 ```text
-Dev throws the towel deliberately
-             ↓
-Mira does not see it coming → No assault on these facts
-             ↓
-Towel hits her without consent or justification
-             ↓
-Battery → Claim possible even without a bruise
+       Spitting      Throwing       Grabbing
+       in Face        Water          Collar
+          │             │              │
+          └─────────────┼──────────────┘
+                        │
+            Actual Physical Contact
+                        │
+          Without Consent or Justification
+                        │
+                      BATTERY
+                        │
+              TRESPASS TO PERSON
+                        │
+               ACTIONABLE PER SE
+                        │
+       No Proof of Actual Injury Required
 ```
-
-### 6. Case law
-
-#### Collins v. Wilcock (England, 1984)
-
-**Facts:** A police officer grabbed a woman’s arm to prevent her leaving. The woman scratched the officer.
-
-**Judgment:** The court set aside her conviction for assaulting an officer on duty because the officer lacked authority to restrain her.
-
-**Principle:** Deliberate contact beyond ordinary social contact needs legal justification.
-
-#### Stephens v. Myers (England, 1830)
-
-**Facts:** A man advanced on a chairman with his fist clenched but was stopped before striking.
-
-**Judgment:** The jury found for the chairman.
-
-**Principle:** An immediate threat can establish assault. In contrast, the three examples involve actual contact.
-
-### 7. Limitations
-
-Consent, ordinary jostling in a crowd or reasonable force in self-defence may justify contact.
-
-### 8. Conclusion
-
-All three deliberate acts are batteries unless justified. Proof of injury affects compensation, not the basic right to sue.
 
 ---
 
-### Memory Trick
+### 8. Remedies Available for Trespass to Person
 
-| Roman Hindi cue | English meaning |
+An injured person may seek the following remedies against the wrongdoer.
+
+We can reuse the remedies already studied in **Chapter 14 — Legal Remedies**.
+
+#### A. Nominal Damages (Small Compensation)
+
+Nominal damages are awarded when the plaintiff's legal right has been violated but no actual loss or injury is proved.
+
+The purpose is to recognise the violation of a legal right.
+
+**Example:** A deliberately grabs B's collar without causing any physical injury. The court may award nominal damages.
+
+#### B. Compensatory Damages (Compensation for Actual Harm)
+
+Compensatory damages are awarded to compensate the plaintiff for the harm suffered due to the wrongful act.
+
+The plaintiff may claim compensation for:
+
+- Physical pain and suffering.
+- Medical expenses.
+- Loss of income.
+- Mental suffering resulting from the wrong.
+- Damage to clothing or personal belongings.
+
+**Example:** A deliberately pushes B, causing B to fall and fracture his arm. B may claim compensation for medical expenses, pain and loss of income.
+
+#### C. Aggravated Damages (Additional Compensation for Humiliation)
+
+Aggravated damages may be awarded when the manner in which the wrongful act was committed causes additional humiliation, insult or mental suffering.
+
+**Example:** A deliberately spits on B's face in front of a large gathering to publicly humiliate him.
+
+The court may award aggravated damages considering the additional distress suffered by B.
+
+#### D. Injunction (Court Order)
+
+An injunction is a court order directing a person to perform or refrain from performing a particular act.
+
+In cases of trespass to person, the court may grant a prohibitory injunction to prevent the defendant from repeating an unlawful act where there is a genuine threat of repetition.
+
+**Example:** A repeatedly threatens and attempts to physically attack B. B may approach the court seeking an injunction against further attacks.
+
+#### E. Private Defence (Self-Defence)
+
+A person may use reasonable and necessary force to protect himself or another person against an immediate unlawful attack.
+
+It is an extra-judicial remedy (a remedy exercised without first approaching the court) as well as a general defence.
+
+However, the force used must not be excessive and cannot be used for revenge after the danger has ended.
+
+**Example:** A attempts to slap B. B holds A's hand and pushes him away to prevent the attack.
+
+B may take the defence of private defence.
+
+#### F. Writ of Habeas Corpus (Production of the Detained Person)
+
+In cases of unlawful detention, an application may be made before the High Court or Supreme Court for a writ of Habeas Corpus.
+
+- **Habeas:** You shall have.
+- **Corpus:** The body.
+
+The expression means **“You shall have the body”**, commonly understood as an order to produce the detained person before the court.
+
+The court examines the legality of the detention and may order the person's release if the detention is unlawful.
+
+| Constitutional Provision | Court |
 |---|---|
-| Thook laga | Offensive contact |
-| Paani giraaya | Contact through water |
-| Collar pakda | Clothing counts |
-| Chot nahin lagi | Nominal damages possible |
-| Phir se dhamki | Consider an injunction |
+| Article 32 | Supreme Court of India, for enforcement of fundamental rights |
+| Article 226 | High Courts |
 
-**Golden line for examination:** Battery protects the right against unlawful contact, not merely the right against physical injury.
+**Example:** A person is unlawfully detained by police authorities. His family members may approach the appropriate court seeking his release.
 
-**Exam tip:** Apply the contact test to all three examples before discussing relief. Explain why grabbing clothing counts even when bare skin is untouched.
+This remedy is particularly relevant to **false imprisonment**, not an ordinary completed act of battery.
+
+#### Visual Classification of Remedies
+
+```text
+             REMEDIES FOR TRESPASS
+                    TO PERSON
+                        │
+          ┌─────────────┴─────────────┐
+          │                           │
+    Judicial Remedies          Extra-Judicial Remedy
+          │                           │
+    ┌─────┼───────────┐         Private Defence
+    │     │           │               │
+ Damages Injunction  Habeas       Reasonable
+                     Corpus         Force
+    │                 │
+    │             Unlawful
+    │             Detention
+    │
+  ┌─┴───────────┬────────────┐
+  │             │            │
+Nominal   Compensatory   Aggravated
+```
+
+---
+
+### 9. Difference Between Assault, Battery and False Imprisonment
+
+| Basis | Assault | Battery | False Imprisonment |
+|---|---|---|---|
+| **Meaning** | Expectation of immediate unlawful force. | Actual application of unlawful force. | Complete and unlawful restriction of movement. |
+| **Nature** | Threatening interference. | Physical interference. | Interference with personal liberty. |
+| **Physical contact** | Not necessary. | Necessary, directly or through something else. | Not necessary. |
+| **Awareness** | Necessary at the time of the threat. | Prior awareness is unnecessary. | Awareness during confinement is generally unnecessary. |
+| **Physical injury** | Not necessary. | Not necessary. | Not necessary. |
+| **Right protected** | Bodily safety. | Bodily integrity. | Personal liberty. |
+| **Actionable per se** | Yes. | Yes. | Yes. |
+| **Example** | Raising a fist to hit someone. | Actually hitting someone. | Locking someone inside a room. |
+| **Relevant case** | Stephens v. Myers | Collins v. Wilcock | Bird v. Jones |
+
+---
+
+### 10. Combined Practical Illustration
+
+A and B enter into a heated argument in an office.
+
+During the argument, A commits the following acts:
+
+#### Situation 1 — Assault
+
+A raises his fist and moves towards B to hit him.
+
+B notices the act and reasonably expects an immediate attack.
+
+A is stopped before he can strike B.
+
+**Result:** Assault.
+
+#### Situation 2 — Battery
+
+A subsequently slaps B and grabs him by the collar.
+
+There is actual unlawful physical contact.
+
+**Result:** Battery. If B anticipated the attack before being struck, there may also be an assault.
+
+#### Situation 3 — False Imprisonment
+
+A then locks B inside the office and prevents him from leaving.
+
+B has no reasonable alternative means of escape.
+
+**Result:** False imprisonment.
+
+#### Situation 4 — Remedies
+
+B may:
+
+- Claim compensation for physical injury and humiliation.
+- Seek an injunction against future attacks.
+- Use reasonable force to protect himself during an immediate attack.
+- Seek release from unlawful detention through appropriate legal proceedings.
+
+#### Visual Explanation
+
+```text
+              Argument Between A and B
+                         │
+                A Raises His Fist
+                         │
+                      ASSAULT
+                         │
+               A Slaps B and Grabs
+                    His Collar
+                         │
+                      BATTERY
+                         │
+               A Locks B in a Room
+                         │
+                FALSE IMPRISONMENT
+                         │
+               LEGAL REMEDIES AVAILABLE
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+       Damages       Injunction      Release
+                                      from
+                                    Detention
+```
+
+---
+
+### 11. Landmark Case Laws
+
+#### A. Stephens v. Myers (1830) — Assault
+
+**Facts:** During a meeting, the defendant became angry and advanced towards the chairman with a clenched fist, intending to strike him.
+
+However, another person intervened and stopped the defendant before he could hit the chairman.
+
+**Judgment:** The jury found the defendant liable for assault even though no physical contact had taken place.
+
+**Principle:** Creating a reasonable expectation of immediate unlawful force is sufficient to constitute assault. Actual physical contact is not necessary.
+
+---
+
+#### B. Collins v. Wilcock (1984) — Battery
+
+**Facts:** A police officer attempted to question a woman and caught hold of her arm to prevent her from walking away.
+
+The woman resisted and scratched the officer.
+
+The officer had no lawful authority to restrain her in those circumstances.
+
+**Judgment:** The court held that the officer's unauthorised physical restraint amounted to battery and set aside the woman's conviction for assaulting a police officer in the execution of duty.
+
+**Principle:** Every person has a right to bodily integrity. Deliberate physical contact beyond ordinary socially accepted contact requires consent or lawful justification.
+
+---
+
+#### C. Bird v. Jones (1845) — False Imprisonment
+
+**Facts:** A portion of a public footway on a bridge was enclosed. The plaintiff was prevented from proceeding in a particular direction.
+
+However, he was free to return by the same route through which he had arrived.
+
+**Judgment:** The court held that there was no false imprisonment because the plaintiff's movement was not completely restricted.
+
+**Principle:** Partial restriction of movement is not sufficient to constitute false imprisonment. There must be complete restraint within a defined area.
+
+#### Visual Explanation
+
+```text
+                 Plaintiff on Bridge
+                          │
+              Forward Route Blocked
+                          │
+              Backward Route Available
+                          │
+               Partial Restriction
+                          │
+             NO FALSE IMPRISONMENT
+```
+
+---
+
+#### D. Bhim Singh v. State of Jammu and Kashmir (1985) — Indian Case
+
+**Facts:** Bhim Singh, a Member of the Legislative Assembly, was unlawfully detained by police authorities and was prevented from attending a session of the Legislative Assembly.
+
+He was not produced promptly before a magistrate as required by law.
+
+**Judgment:** The Supreme Court directed the State to pay compensation of ₹50,000 to Bhim Singh for the violation of his constitutional rights.
+
+**Principle:** Unlawful detention by government authorities may result in compensation for the violation of personal liberty and constitutional rights.
+
+**Important:** This was constitutional compensation for unlawful State detention, distinct from ordinary damages awarded in a private civil suit.
+
+---
+
+### 12. Defences Available Against Trespass to Person
+
+The following defences may be available depending upon the facts and circumstances.
+
+#### A. Consent (Volenti Non Fit Injuria)
+
+When a person voluntarily accepts a particular physical contact or risk, he generally cannot complain about contact within the scope of that consent.
+
+**Example:** A boxer receiving lawful blows during a boxing match.
+
+#### B. Private Defence (Self-Defence)
+
+Reasonable and necessary force used to prevent an immediate unlawful attack may be justified.
+
+**Example:** A pushes B away to prevent B from stabbing him.
+
+#### C. Necessity (Prevention of Greater Harm)
+
+Physical interference may be justified when reasonably necessary to prevent greater and immediate harm.
+
+**Example:** A pulls B away from the path of a speeding vehicle without first obtaining his permission.
+
+#### D. Lawful Authority (Authority Given by Law)
+
+An act performed within the limits of lawful authority may be justified.
+
+**Example:** A police officer lawfully arrests a person in accordance with the prescribed legal procedure.
+
+#### E. Ordinary Social Contact
+
+Physical contact which is generally accepted as part of everyday life does not ordinarily amount to battery.
+
+**Example:** Minor and unavoidable physical contact while travelling in a crowded bus.
+
+---
+
+### 13. Conclusion
+
+Trespass to person protects an individual's bodily safety, physical integrity and personal liberty against unlawful interference.
+
+Assault involves the expectation of immediate unlawful force, battery involves actual unlawful physical contact, and false imprisonment involves complete and unlawful restriction of movement.
+
+Spitting in a person's face, throwing water over him and taking him by the collar are instances of battery when committed deliberately without consent or lawful justification.
+
+The injured person may seek appropriate legal remedies even without proving actual physical injury.
+
+---
+
+<a id="trespass-memory"></a>
+
+### Memory Tricks
+### 1. Three Kinds of Trespass — **ABF**
+
+| Letter | Tort | Hindi Memory Trick |
+|---|---|---|
+| **A** | Assault | Maarne ki turant dhamki dena. |
+| **B** | Battery | Sach mein maarna ya galat tareeke se chhoona. |
+| **F** | False Imprisonment | Kisi ko gair-kanooni tareeke se band karna. |
+
+#### Easiest Way to Remember
+
+```text
+        Maarne Wala Hai → ASSAULT
+
+        Maar Diya       → BATTERY
+
+        Band Kar Diya   → FALSE IMPRISONMENT
+```
+
+### 2. Assault vs. Battery — Most Important Difference
+
+| Assault | Battery |
+|---|---|
+| Maarne wala hai. | Maar diya. |
+| Immediate threat. | Actual contact. |
+| Physical contact is unnecessary. | Physical contact is necessary. |
+| Awareness is necessary. | Prior awareness is unnecessary. |
+| Stephens v. Myers | Collins v. Wilcock |
+
+### 3. Can Assault and Battery Exist Independently?
+
+This is an important conceptual question.
+
+| Situation | Assault | Battery |
+|---|:---:|:---:|
+| A raises his fist close to B, and B expects an immediate blow. | ✅ | ❌ |
+| A secretly hits B from behind without warning. | ❌ | ✅ |
+| A threatens B with an immediate blow and then hits him. | ✅ | ✅ |
+| A threatens to hit B next year, without any immediate threatening act. | ❌ | ❌ |
+| A accidentally brushes against B in a crowded bus. | ❌ | ❌ |
+
+**Remember:** Assault and battery may occur together, but neither necessarily requires the other.
+
+### 4. Essential Elements of Assault — **IAAI**
+
+| Letter | Essential Element | Hindi Memory Trick |
+|---|---|---|
+| **I** | Intention | Jaan-boojhkar dhamki dena. |
+| **A** | Awareness | Saamne wale ko pata hona. |
+| **A** | Apparent Ability | Maarne ki kshamata dikhna. |
+| **I** | Immediacy | Turant attack hone ki sambhavna. |
+
+### 5. Remedies — **DIPH**
+
+| Letter | Remedy | Hindi Memory Trick |
+|---|---|---|
+| **D** | Damages | Muawza lena. |
+| **I** | Injunction | Court se rok lagwana. |
+| **P** | Private Defence | Apni raksha karna. |
+| **H** | Habeas Corpus | Gair-kanooni hirasat se rihaai. |
+
+### 6. Remember the Landmark Judgments Through Their Facts
+
+| Case | Memory Trick | Legal Principle |
+|---|---|---|
+| **Stephens v. Myers (1830)** | Meeting → Chairman → Raised fist | Assault |
+| **Collins v. Wilcock (1984)** | Police officer → Grabbed arm | Battery |
+| **Bird v. Jones (1845)** | Bridge → One route blocked | Partial restriction is insufficient |
+| **Bhim Singh v. State of J&K (1985)** | MLA → Illegal detention → ₹50,000 | Constitutional compensation |
+
+#### My Recommendation
+
+Prioritise the following three judgments:
+
+1. **Stephens v. Myers** — Assault.
+2. **Collins v. Wilcock** — Battery.
+3. **Bird v. Jones** — False Imprisonment.
+
+Remember *Bhim Singh* as an additional Indian authority, particularly useful for a question concerning unlawful detention or constitutional remedies.
+
+There is no need to memorise another battery judgment merely to increase the number of cases.
+
+---
+
+### Connection with Previously Studied Chapters
+
+One advantage of this chapter is that several legal concepts have already been covered.
+
+| Chapter | Previously Studied Concept | Application in Chapter 9 |
+|---|---|---|
+| Chapter 1 | Injuria Sine Damno | Unlawful physical contact without actual injury. |
+| Chapter 1 | Ubi Jus Ibi Remedium | Legal remedies for violation of bodily rights. |
+| Chapter 2 | Intention and motive | Intention to make contact is different from intention to injure. |
+| Chapter 3 | Volenti Non Fit Injuria | Consent to physical contact. |
+| Chapter 3 | Private Defence | Reasonable force in self-defence. |
+| Chapter 3 | Necessity | Physical interference to prevent greater harm. |
+| Chapter 3 | Statutory Authority | Lawful exercise of legal powers. |
+| Chapter 14 | Nominal damages | Violation without proven loss. |
+| Chapter 14 | Compensatory damages | Compensation for actual harm. |
+| Chapter 14 | Aggravated damages | Compensation for additional humiliation. |
+| Chapter 14 | Injunction | Prevention of repeated attacks. |
+
+You do not need to learn these concepts again. Simply understand how to apply them to trespass to person.
+
+---
+
+### Golden Lines for Examination
+
+#### Trespass to Person
+
+> **Trespass to person is actionable per se because the law protects the right to bodily safety and personal liberty even in the absence of actual damage.**
+
+#### Assault
+
+> **In assault, the apprehension of immediate unlawful force is sufficient; actual physical contact is not necessary.**
+
+#### Battery
+
+> **In battery, the intention to make unlawful physical contact is sufficient; an intention to cause physical injury is not essential.**
+
+#### False Imprisonment
+
+> **Complete restriction of personal liberty is necessary to constitute false imprisonment, whereas mere partial restriction is insufficient.**
+
+---
+
+<a id="trespass-exam"></a>
+
+### Examination Strategy — One Master Answer for Multiple Questions
+
+| Section | November 2023 – 10 Marks | Summer 2025 – Assault 5 Marks | False Imprisonment – Practice |
+|---|:---:|:---:|:---:|
+| Introduction | ✅ | ✅ | ✅ |
+| Meaning of trespass | ✅ | Brief | Brief |
+| Kinds of trespass | ✅ Brief | Optional | Optional |
+| Assault | Brief | ✅ Detailed | ❌ |
+| Battery | ✅ Detailed | Difference only | ❌ |
+| False imprisonment | Brief | ❌ | ✅ Detailed |
+| Three acts mentioned in PYQ | ✅ Detailed | ❌ | ❌ |
+| Remedies | ✅ Detailed | Brief | Habeas Corpus |
+| Illustration | ✅ | ✅ | ✅ |
+| Case law | Collins + Stephens | Stephens | Bird + Bhim Singh |
+| Defences | Brief | Brief | Brief |
+| Conclusion | ✅ | ✅ | ✅ |
+
+### Suggested 10-Mark Answer Distribution
+
+For the November 2023 question specifically:
+
+| Component | Suggested Marks |
+|---|---:|
+| Introduction and meaning | 1 |
+| Three kinds of trespass | 1 |
+| Meaning and essentials of battery | 2 |
+| Explanation of spitting, throwing water and grabbing the collar | 2 |
+| Remedies | 2 |
+| Case law and illustration | 1.5 |
+| Conclusion | 0.5 |
+| **Total** | **10** |
+
+*This is a suggested writing strategy, not an official university marking scheme.*
+
+**Important examination tip:** The November 2023 question is primarily about **Battery and its Remedies**, not an equal discussion of all three forms of trespass. Give maximum attention to Points 5, 7 and 8.
+
+The complete master answer is expanded for understanding and revision. In the actual examination, aim for approximately 400–450 words for ten marks and 190–200 words for five marks.
 
 **Quick revision:** Contact first; justification next; remedy last.
 
@@ -219,6 +959,8 @@ All three deliberate acts are batteries unless justified. Proof of injury affect
 ## 9.3 · False imprisonment · revision note
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | No standalone PYQ found | 5 marks suggested for practice**
+
+[Full explanation of false imprisonment](#trespass-confinement) · [Exam strategy](#trespass-exam)
 
 ### What does this question mean?
 
