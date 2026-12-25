@@ -362,7 +362,7 @@ When such an act occurs, the original wrongdoer may not be held liable for the a
 
 A may remain liable for the original injury but may not be liable for the subsequent injury.
 
-**Landmark Case:** *McKew v. Holland, Hannen and Cubitts (1969).*
+**Further reading:** See [Section 13.3](#topic-13-3) for the case on intervening acts.
 
 ### 4. Difference Between Factual and Legal Causation
 
@@ -426,21 +426,27 @@ Therefore, the shopkeeper may be held liable for B's injury.
 
 ### 6. Landmark Case Laws
 
-#### A. Barnett v. Chelsea and Kensington Hospital (1969) — But For Test
+#### A. Barnett v. Chelsea and Kensington Hospital (1969) — Factual Causation
 
 **Facts:** A person suffering from vomiting and severe stomach pain approached a hospital. The doctor failed to examine him and advised him to go home. The patient later died due to arsenic poisoning.
 
-**Judgment:** The court held that although the hospital was negligent, it was not liable for the patient's death because medical evidence established that the patient would have died even if proper treatment had been provided in time.
+**Judgment:** The court held that although the hospital was negligent, it was not liable for the patient's death because the patient would have died even if proper treatment had been provided in time.
 
 **Principle:** Mere negligence is not sufficient to establish liability. The negligence must have caused the injury or death.
 
-#### B. McKew v. Holland, Hannen and Cubitts (1969) — Intervening Act
+**Memory Trick:** Poisoned patient → Negligent doctor → Death unavoidable → No liability for death.
 
-**Facts:** The plaintiff suffered an injury at work due to the defendant's negligence, which weakened his leg. Later, he attempted to descend a steep staircase without a handrail or assistance. His leg gave way, and he suffered another injury.
+#### B. The Wagon Mound (1961) — Legal Causation and Remoteness
 
-**Judgment:** The House of Lords held that the plaintiff's unreasonable conduct broke the chain of causation. The defendant was not liable for the subsequent injury.
+*Already studied in Section 13.1.*
 
-**Principle:** A new and sufficiently independent act may break the chain of causation and relieve the original wrongdoer from liability for additional damage.
+**Facts:** The defendants negligently allowed oil to spill into Sydney Harbour. The oil spread over the water and later caught fire, causing damage to a wharf (a structure where ships load and unload goods).
+
+**Judgment:** The Privy Council held that the defendants were not liable for the fire damage because it was not reasonably foreseeable on the facts.
+
+**Principle:** A person is liable in negligence for reasonably foreseeable kinds of damage and not for damage which is too remote.
+
+**Memory Trick:** Oil → Water → Unexpected fire → No liability for fire damage.
 
 ### 7. Conclusion
 
@@ -527,7 +533,6 @@ This distinction is particularly important because both topics are covered under
 |---|---|---|
 | **Barnett v. Chelsea Hospital** | Poisoned patient → Negligent doctor → Death unavoidable | But For Test |
 | **The Wagon Mound** | Oil → Fire → Unexpected damage | Reasonable foreseeability |
-| **McKew v. Holland** | Weak leg → Staircase → Second injury | Intervening act |
 
 ##### Golden Line for Examination
 
@@ -537,7 +542,7 @@ This distinction is particularly important because both topics are covered under
 
 ---
 
-**Exam tip:** Since this question appeared as a 5-mark short note, concentrate on the meaning, But For Test, legal causation, intervening act, one illustration and *Barnett v. Chelsea Hospital*. The expanded explanation and comparison tables are for understanding and revision.
+**Exam tip:** For a 5-mark answer, write Barnett in detail and mention The Wagon Mound in one sentence under legal causation.
 
 **Quick revision:** Would the result change without the breach?
 
