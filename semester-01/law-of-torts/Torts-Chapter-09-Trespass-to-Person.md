@@ -304,92 +304,562 @@ Neha can sue without risking a dangerous jump.
 
 **Chapter 9 · Trespass to Person | Sony Notes p. 39 | Summer 2025 (CBCS NEP) · Q5 · 10 marks**
 
+<a id="defamation-master"></a>
+
+### Master Answer 1 — Defamation (9.4 and 9.5)
+
+**RTMNU | LL.B. 3 Years | Semester I | Law of Torts**  
+**Sections:** 9.4 and 9.5  
+**Sony Notes:** Pages 39 and 41  
+**Marks:** 10
+
+### Define Defamation. Explain Its Essential Elements and Kinds. How Is Defamation Both a Tort and a Crime?
+
+#### Previous Year Questions Covered
+
+| Examination | Question | Coverage |
+|---|---|---|
+| Summer 2025 NEP – Q5 | What is defamation? What are the essentials of defamation? | ✅ Complete |
+| Winter 2024 NEP – Q2 | How is defamation both considered a tort and a crime? What do you mean by defamation? What are its kinds? | ✅ Complete |
+| Summer 2024 NEP – Q7 | Define Libel and Slander. Discuss when slander is actionable per se. | Partial |
+| Summer 2025 NEP – Q9(b) | Innuendo. | Partial |
+| November 2022 – Q9 | Mr. AB, Miss X and the newspaper problem. | Relevant principles and case law |
+
 ### What does this question mean?
 
-1. What does defamation protect: personal feelings or reputation?
-2. What must the person suing show about the statement, the person identified and the audience?
+The examiner wants you to explain five things:
+
+1. **Meaning:** What happens when a person damages another person's reputation by making a false statement?
+2. **Essential elements:** What conditions must be satisfied to establish defamation?
+3. **Kinds of defamation:** What is the difference between written and spoken defamation?
+4. **Civil liability:** Can the injured person claim monetary compensation?
+5. **Criminal liability:** Can the person making the defamatory statement also be punished under criminal law?
+
+**In simple words:** If someone spreads a false allegation about me and damages my reputation in society, can I claim compensation and also initiate criminal proceedings against that person?
 
 ---
 
+### Common Answer for Both 10-Mark Questions
+
 ### 1. Introduction
 
-A rude message may upset someone without changing anyone else’s opinion of them. The law of defamation protects reputation (how others regard a person).
+Every person has a right to protect his reputation and maintain his dignity in society.
 
-### 2. Meaning
+Just as the law protects a person's life, liberty and property, it also protects his reputation against wrongful attacks.
 
-**Civil defamation** means communicating a statement about an identifiable person that tends to lower that person in the estimation of reasonable people.
+Defamation is both a civil wrong (tort) and a criminal offence in India.
 
-1. **Libel** is defamation in lasting form, such as a printed notice or written online post.
-2. **Slander** is defamation in a temporary form, usually speech.
+### 2. Meaning and Definition of Defamation
 
-### 3. Essentials of defamation
+Defamation means communicating a statement concerning another person which tends to lower his reputation in the eyes of reasonable members of society.
 
-1. **Defamatory meaning:** The words must tend to expose someone to hatred, contempt or ridicule, cause others to avoid them or harm their standing at work. Accusing a doctor of issuing false certificates questions professional honesty. Mere abuse during a quarrel may convey no such charge.
-2. **Reference to the claimant** (person suing): A reasonable reader or listener must be able to identify that person. A photograph, job title or address may be enough. A broad criticism of an entire profession does not usually identify any particular member.
-3. **Publication** (communication to another person): At least one person other than the claimant must receive and understand the statement. A letter read only by the claimant is insufficient. One customer who reads and understands the same accusation can satisfy this requirement.
+Such a statement may damage a person's character, honesty, professional reputation or social standing.
 
-### 4. How the court finds the meaning
+#### Definition — Sim v. Stretch (1936)
 
-1. **Context:** Read the headline, photograph, caption and explanation together. A headline may suggest guilt while the full report clears the person.
-2. **Legal innuendo** (meaning supplied by outside facts): The claimant must state and prove those facts and show that a reader knew them. A publisher’s lack of intention to harm generally does not settle the civil claim.
+In this case, Lord Atkin explained the test of defamation by asking:
 
-### 5. Illustration
+> Would the words tend to lower the plaintiff in the estimation of right-thinking members of society generally?
 
-A trader falsely writes in a residents’ group that the only pharmacist in Lotus Market sells fake medicines. A customer reads the post and recognises Mohan as that pharmacist.
+**In simple words:** Would the statement make reasonable people think less of the person concerned?
+
+**Example:** A falsely tells several customers that B, a shopkeeper, sells adulterated food. As a result, customers begin to doubt B's honesty and stop purchasing goods from his shop.
+
+A may be held liable for defamation.
+
+### 3. Essential Elements of Defamation
+
+The following three essential elements must generally be established to constitute defamation.
+
+#### A. The Statement Must Be Defamatory
+
+The statement must be of such a nature that it lowers the reputation of the plaintiff (person filing the case) in the eyes of other members of society.
+
+A statement may be defamatory if it:
+
+- Damages a person's character or honesty.
+- Exposes him to hatred, ridicule or contempt.
+- Damages his professional or business reputation.
+- Causes other people to avoid him or lose confidence in him.
+
+Mere injury to personal feelings is not sufficient unless the statement affects the person's reputation in the eyes of others.
+
+**Example:** A falsely tells people that B, a doctor, sells fake medicines. Such a statement may damage B's professional reputation.
+
+#### B. The Statement Must Refer to the Plaintiff
+
+The defamatory statement must refer to the plaintiff either directly or indirectly.
+
+It is not necessary that the defendant should specifically mention the plaintiff's name. The plaintiff may also be identified through a photograph, description or surrounding circumstances.
+
+The important question is whether reasonable persons receiving the statement could identify the plaintiff.
+
+**Example:** A publishes a false statement that the only doctor in a particular village is involved in illegal activities.
+
+Although the doctor's name is not mentioned, villagers can easily identify him. Therefore, the doctor may sue for defamation.
+
+**Relevant case:** *Hulton & Co. v. Jones (1910).*
+
+#### C. The Statement Must Be Published
+
+Publication means communicating the defamatory statement to at least one person other than the plaintiff.
+
+It is not necessary that the statement should be published in a newspaper or communicated to the general public.
+
+Publication may take place through:
+
+- Newspapers and magazines.
+- Social media posts.
+- WhatsApp messages.
+- Letters and emails.
+- Spoken words.
+- Photographs, cartoons or signs.
+
+**Example:**
+
+- A privately calls B a thief when nobody else is present. Generally, there is no publication.
+- A calls B a thief in the presence of C. Publication is established because a third person has heard and understood the statement.
+
+#### Visual Explanation — Three Essential Elements
+
+```text
+              A Makes a Statement
+                       │
+              Is it Defamatory?
+                       │
+                      YES
+                       │
+            Does it Refer to B?
+                       │
+                      YES
+                       │
+        Is it Communicated to a Third Person?
+                       │
+                      YES
+                       │
+               DEFAMATION MAY BE
+                  ESTABLISHED
+                       │
+              Check Legal Defences
+```
+
+### 4. Kinds of Defamation
+
+Defamation is traditionally classified into two kinds:
+
+1. **Libel** (Defamation in permanent or lasting form).
+2. **Slander** (Defamation in temporary or spoken form).
+
+#### A. Libel (Written Defamation)
+
+Libel means making a defamatory statement in a permanent or lasting form, such as writing, printing, photographs or pictures.
+
+**Examples:**
+
+- Publishing a false allegation in a newspaper.
+- Posting a defamatory statement on social media.
+- Circulating a false and defamatory photograph.
+- Publishing a defamatory cartoon.
+
+**Example:** A publishes a false newspaper report stating that B has stolen money from his employer.
+
+A may be held liable for libel.
+
+#### B. Slander (Spoken Defamation)
+
+Slander means making a defamatory statement in a temporary or non-permanent form, generally through spoken words.
+
+**Examples:**
+
+- Making false allegations during a public meeting.
+- Spreading defamatory rumours verbally.
+- Falsely accusing someone of theft in front of other people.
+
+**Example:** A falsely tells B's customers that B cheats people while conducting business.
+
+A may be held liable for slander.
+
+#### Visual Classification
+
+```text
+                     DEFAMATION
+                          │
+             ┌────────────┴────────────┐
+             │                         │
+           LIBEL                    SLANDER
+             │                         │
+       Permanent Form             Temporary Form
+             │                         │
+     Written or Published          Spoken Words
+             │                         │
+     ┌───────┼───────┐         ┌───────┴────────┐
+     │       │       │         │                │
+ Newspaper  Post   Picture   Speech          Rumours
+```
+
+### 5. Difference Between Libel and Slander
+
+| Basis | Libel | Slander |
+|---|---|---|
+| **Meaning** | Defamation in a lasting form. | Defamation in a temporary form. |
+| **Nature** | Generally written or recorded. | Generally spoken. |
+| **Duration** | Relatively permanent. | Generally temporary. |
+| **Mode** | Newspapers, letters, photographs and social media posts. | Conversations, speeches and verbal rumours. |
+| **Proof** | Documentary or electronic evidence may be available. | Often proved through witnesses or recordings. |
+| **Traditional English rule** | Generally actionable without proof of special damage. | Generally requires proof of special damage, subject to exceptions. |
+| **Indian criminal law** | Covered under Section 356 of BNS. | Also covered under Section 356 of BNS. |
+
+**Important:** Indian law does not uniformly follow the traditional English distinction between libel and slander in civil cases. Under Indian criminal law, both forms are covered.
+
+---
+
+<a id="defamation-civil-criminal"></a>
+
+### 6. Defamation as a Tort (Civil Wrong)
+
+Defamation is considered a tort because it violates a person's legal right to reputation.
+
+When a person's reputation is wrongfully damaged, he may file a civil suit against the wrongdoer and claim appropriate remedies.
+
+#### A. Damages (Monetary Compensation)
+
+The injured person may claim compensation for:
+
+- Loss of reputation.
+- Mental suffering and humiliation resulting from the wrong.
+- Loss of business or income.
+- Damage to professional standing.
+
+#### B. Injunction (Court Order)
+
+The court may grant an injunction to prevent the defendant from repeating or continuing the defamatory publication, where legally justified.
+
+#### C. Intention Is Generally Not Essential
+
+In civil defamation, the plaintiff is not ordinarily required to prove that the defendant specifically intended to harm his reputation.
+
+Even an unintended reference may result in civil liability if reasonable readers identify the plaintiff and the other essential elements are satisfied.
+
+**Example:** A newspaper publishes a false report accusing B of corruption. B may file a civil suit claiming compensation and seek an injunction against further publication.
+
+*These remedies have already been studied in Chapter 14.*
+
+### 7. Defamation as a Crime (Criminal Offence)
+
+Defamation is also a criminal offence under **Section 356 of the Bharatiya Nyaya Sanhita, 2023 (BNS).**
+
+Previously, criminal defamation was dealt with under Sections 499 and 500 of the Indian Penal Code, 1860 (IPC).
+
+#### A. Essential Requirements of Criminal Defamation
+
+A person may commit criminal defamation when:
+
+1. **Making or publishing an imputation:** He makes or publishes an imputation (an allegation concerning another person).
+
+2. **Mode of communication:** The allegation is made through spoken words, words intended to be read, signs or visible representations.
+
+3. **Intention or knowledge:** He intends to harm the reputation of another person, or knows or has reason to believe that the allegation will harm that person's reputation.
+
+4. **Reputational harm:** The allegation is of a nature that lowers the person's reputation in the estimation of others.
+
+The statement must also fall outside the applicable statutory exceptions.
+
+#### B. Punishment for Criminal Defamation
+
+Under **Section 356(2) of the Bharatiya Nyaya Sanhita, 2023**, a person convicted of defamation may be punished with:
+
+- Simple imprisonment for up to **two years**, or
+- Fine, or
+- Both imprisonment and fine, or
+- Community service.
+
+#### C. Exceptions
+
+Section 356 provides ten statutory exceptions to criminal defamation.
+
+Important examples include:
+
+- Publication of truth for the public good.
+- Good-faith opinions regarding the public conduct of public servants.
+- Substantially true reports of court proceedings.
+- Accusations made in good faith to a person having lawful authority.
+- Cautions given in good faith for the benefit of another person or the public.
+
+**Example:** A knowingly spreads a false allegation that B has committed theft, intending to destroy B's reputation. A may face criminal proceedings under Section 356 of BNS.
+
+---
+
+### 8. Difference Between Civil and Criminal Defamation
+
+| Basis | Civil Defamation | Criminal Defamation |
+|---|---|---|
+| **Nature** | Civil wrong (tort). | Criminal offence. |
+| **Objective** | Compensation and protection of reputation. | Punishment and deterrence. |
+| **Governing law** | Law of Torts. | Section 356 of BNS, 2023. |
+| **Proceedings** | Civil suit. | Criminal complaint, ordinarily by the aggrieved person. |
+| **Intention** | Intention to harm is generally not essential. | Required intention, knowledge or reason to believe must be established. |
+| **Standard of proof** | Balance of probabilities (more likely than not). | Beyond reasonable doubt. |
+| **Truth as a defence** | Substantial truth is generally a valid defence. | Under the first statutory exception, truth must also be for the public good. |
+| **Result** | Damages or injunction. | Imprisonment, fine, both or community service. |
+
+**Important:** The same defamatory statement may give rise to both civil and criminal proceedings. However, the requirements of each must be established separately.
+
+### 9. Defences Available in Defamation
+
+The following are important defences generally available in a civil action for defamation.
+
+#### A. Justification (Truth)
+
+If the defendant proves that the defamatory statement is substantially true, he may escape civil liability.
+
+#### B. Fair Comment (Honest Opinion)
+
+An honest opinion based on true facts concerning a matter of public interest may be protected.
+
+**Example:** A film critic honestly criticises the acting and direction of a publicly released movie.
+
+#### C. Privilege (Legal Protection)
+
+Certain statements are protected by law because they are made on occasions where freedom of communication is considered important.
+
+Privilege is broadly classified into two kinds:
+
+- **Absolute Privilege:** Complete protection on certain legally recognised occasions, such as protected statements made during parliamentary proceedings.
+- **Qualified Privilege:** Conditional protection which may be lost if actual malice (improper motive) is established.
+
+*Already introduced in Section 2.2 — Place of Motive in Tort.*
+
+---
+
+### 10. Practical Illustration
+
+A and B are competing shopkeepers.
+
+A knowingly publishes a false statement on social media claiming that B sells fake and expired medicines.
+
+Several customers read the statement, recognise B and stop purchasing medicines from his shop.
+
+#### Application of Essential Elements
+
+| Essential Element | Application |
+|---|---|
+| **Defamatory statement** | B is accused of selling fake medicines. |
+| **Reference to plaintiff** | Customers can identify B. |
+| **Publication** | Several customers read the social media post. |
+| **Kind of defamation** | Libel, because the statement is in written form. |
+| **Reputational harm** | Customers lose confidence in B's business. |
+
+B may take the following legal actions:
+
+1. **Civil action:** Claim compensation for loss of reputation and business and seek an injunction against further publication.
+2. **Criminal action:** Initiate criminal proceedings under Section 356 of BNS if the necessary conditions are satisfied.
 
 #### Visual Explanation
 
 ```text
-Post alleges sale of fake medicines
-             ↓
-Professional honesty questioned
-             ↓
-Only pharmacist → Mohan identified
-             ↓
-Customer understands → Publication
+        A Publishes a False Social Media Post
+                          │
+           B Sells Fake Medicines
+                          │
+           Customers Read the Statement
+                          │
+             B's Reputation Damaged
+                          │
+                  DEFAMATION
+                    (Libel)
+                          │
+             ┌────────────┴────────────┐
+             │                         │
+        Civil Action             Criminal Action
+             │                         │
+        Law of Torts              Section 356 BNS
+             │                         │
+       ┌─────┴─────┐           ┌───────┴────────┐
+       │           │           │                │
+    Damages    Injunction   Imprisonment      Fine or
+                            or Both          Community
+                                              Service
 ```
-
-### 6. Case law
-
-#### Bala Ram v. Sukh Sampat Lal (Rajasthan High Court, 1974)
-
-**Facts:** A newspaper notice attacked an estate agent’s business character.
-
-**Judgment:** The court reduced compensation to ₹750 although the agent proved no particular lost sale.
-
-**Principle:** Libel can justify general damages (compensation for harm to reputation) without proof of specific financial loss.
-
-#### Cassidy v. Daily Mirror Newspapers Ltd (English Court of Appeal, 1929)
-
-**Facts:** An engagement report made acquaintances doubt a woman’s claim to be the man’s wife.
-
-**Judgment:** The court upheld the verdict for her.
-
-**Principle:** Informed readers may recognise an unnamed person.
-
-### 7. Defences and relief
-
-1. **Defences:** Substantial truth, fair comment on true facts of public interest or privilege (protection on certain occasions) may defeat liability.
-2. **Relief:** A claimant must separately claim and prove specific financial losses. An injunction (court order) may prevent repetition.
-
-### 8. Conclusion
-
-Mohan can show harmful meaning, identification and publication without proving that a customer stopped buying from him.
 
 ---
 
-### Memory Trick
+### 11. Landmark Case Laws
 
-| Roman Hindi cue | English meaning |
+#### A. Cassidy v. Daily Mirror Newspapers Ltd. (1929)
+
+**Important common case — also applicable to Sections 9.8, 9.9 and 9.10.**
+
+**Facts:** A newspaper published a photograph of a married man with another woman and announced their engagement.
+
+The man's wife claimed that persons who knew her would believe that she was falsely representing herself as his lawful wife and was living with him without marriage.
+
+**Judgment:** The Court of Appeal upheld the decision in favour of the wife.
+
+**Principle:** A person may be defamed indirectly even when his or her name is not specifically mentioned. A defamatory meaning may arise from additional facts known to the readers.
+
+This is known as **Innuendo** (indirect or hidden defamatory meaning).
+
+#### Visual Explanation
+
+```text
+          Newspaper Publishes Photograph
+                          │
+             Married Man + Another Woman
+                          │
+               Engagement Announced
+                          │
+           People Who Know His Wife
+                          │
+           Doubt Her Marital Status
+                          │
+              Reputation Affected
+                          │
+                Defamation by
+                   Innuendo
+```
+
+#### B. Hulton & Co. v. Jones (1910)
+
+**Facts:** A newspaper published a fictional story using the name Artemus Jones. However, a real person with the same name existed, and people who knew him believed that the article referred to him.
+
+**Judgment:** The House of Lords held the publishers liable despite their lack of intention to refer to the actual person.
+
+**Principle:** It is sufficient if reasonable persons who know the plaintiff understand that the defamatory statement refers to him.
+
+#### C. Subramanian Swamy v. Union of India (2016)
+
+**Facts:** The constitutional validity of Sections 499 and 500 of the Indian Penal Code, dealing with criminal defamation, was challenged before the Supreme Court.
+
+It was argued that criminal defamation restricted freedom of speech and expression.
+
+**Judgment:** The Supreme Court upheld the constitutional validity of the provisions relating to criminal defamation.
+
+**Principle:** Freedom of speech is not absolute. The right to reputation is protected as part of the right to life and personal liberty under Article 21 of the Constitution of India.
+
+The judgment concerned the former IPC provisions, not the subsequently enacted BNS.
+
+### 12. Conclusion
+
+Defamation is a wrongful act which injures the reputation of a person in the eyes of others.
+
+In India, defamation is both a civil wrong and a criminal offence. Civil defamation provides compensation and protection to the injured person, whereas criminal defamation provides punishment to the wrongdoer.
+
+The law of defamation maintains a balance between freedom of speech and expression and the right to reputation.
+
+---
+
+### Memory Tricks
+
+### 1. Essential Elements of Defamation — **DRP**
+
+| Letter | Essential Element | Hindi Memory Trick |
+|---|---|---|
+| **D** | Defamatory Statement | Badnaami karne wali baat kahi. |
+| **R** | Reference to Plaintiff | Baat mere baare mein thi. |
+| **P** | Publication | Kisi teesre vyakti ne suni ya padhi. |
+
+#### Easiest Way to Remember
+
+```text
+          Badnaami Wali Baat
+                   │
+          Mere Baare Mein Thi
+                   │
+          Doosron Ko Batayi
+                   │
+              DEFAMATION
+```
+
+### 2. Libel vs. Slander — **L = Likha, S = Suna**
+
+| Term | Memory Trick | Meaning |
+|---|---|---|
+| **Libel** | **L – Likha hua** | Written or lasting defamation |
+| **Slander** | **S – Suna hua** | Spoken or temporary defamation |
+
+### 3. Civil vs. Criminal Defamation
+
+| Civil Defamation | Criminal Defamation |
 |---|---|
-| Kya kaha? | Harmful meaning |
-| Kiske baare mein? | Identification |
-| Kis aur ne padha? | Publication |
-| Bachaav kya hai? | Possible defence |
+| Muawza chahiye. | Saza chahiye. |
+| Damages and injunction. | Imprisonment, fine or community service. |
+| Law of Torts. | Section 356 BNS. |
 
-**Golden line for examination:** A private insult may hurt feelings, but defamation requires communication to someone else.
+### 4. Defences to Civil Defamation — **TFP**
 
-**Exam tip:** Use the only pharmacist to show identification without a name. Then identify the customer separately as the person who received the accusation.
+| Letter | Defence | Hindi Memory Trick |
+|---|---|---|
+| **T** | Truth | Baat sach thi. |
+| **F** | Fair Comment | Imaandari se apni rai di. |
+| **P** | Privilege | Kanoon ne suraksha di thi. |
+
+### 5. Important Legal Provisions
+
+| Provision | Meaning |
+|---|---|
+| **Article 19(1)(a)** | Freedom of speech and expression |
+| **Article 19(2)** | Reasonable restrictions, including defamation |
+| **Article 21** | Right to life and personal liberty, including reputation |
+| **Section 356(1), BNS** | Definition of criminal defamation |
+| **Section 356(2), BNS** | Punishment for criminal defamation |
+| **Sections 499 and 500, IPC** | Former provisions relating to criminal defamation |
+
+### 6. Remember the Landmark Judgments
+
+| Case | Memory Trick | Principle |
+|---|---|---|
+| **Sim v. Stretch** | Society thinks less of you | Meaning of defamation |
+| **Cassidy v. Daily Mirror** | Photograph → Engagement → Wife | Defamation by implication |
+| **Hulton v. Jones** | Fictional name → Real person | Identification of plaintiff |
+| **Subramanian Swamy v. Union of India** | Freedom of speech vs. reputation | Criminal defamation |
+
+**You do not need to memorise all four judgments in detail.** Prioritise Cassidy and Subramanian Swamy, and remember the other two as short supporting authorities.
+
+### 7. Cases We Can Reuse Across Chapter 9
+
+| Topic | Preferred Common Case |
+|---|---|
+| 9.4 – Essentials of Defamation | Cassidy v. Daily Mirror |
+| 9.5 – Defamation as Tort and Crime | Cassidy + Subramanian Swamy |
+| 9.6 – Slander | Use a relevant spoken-defamation authority |
+| 9.8 – Libel and Slander | Cassidy for Libel |
+| 9.9 – Innuendo | Cassidy v. Daily Mirror |
+| 9.10 – Mr. AB Newspaper Problem | Cassidy v. Daily Mirror |
+
+#### Golden Line for Examination
+
+> **Defamation is an injury to the reputation of a person in the eyes of others, and not merely an injury to his personal feelings.**
+
+*Sirf kisi vyakti ko bura lagna defamation nahi hai. Doosron ki nazron mein uski izzat kam hona zaroori hai.*
+
+---
+
+<a id="defamation-strategy"></a>
+
+### Examination Strategy — One Answer for Both Questions
+
+| Section | Summer 2025 – Essentials of Defamation | Winter 2024 – Tort and Crime |
+|---|:---:|:---:|
+| Introduction | ✅ | ✅ |
+| Meaning and definition | ✅ | ✅ |
+| Essential elements | ✅ Detailed | ✅ Brief |
+| Kinds of defamation | ✅ Brief | ✅ Detailed |
+| Libel vs. Slander | Optional | ✅ |
+| Civil defamation | Brief | ✅ Detailed |
+| Criminal defamation | Brief | ✅ Detailed |
+| Civil vs. Criminal comparison | Optional | ✅ |
+| Defences | Brief | Brief |
+| Illustration | ✅ | ✅ |
+| Landmark judgments | Cassidy + Hulton | Cassidy + Subramanian Swamy |
+| Conclusion | ✅ | ✅ |
+
+**Preparation advice:** The above is a detailed master answer for understanding and revision. In the 10-mark examination, reproduce approximately 400–450 words, concentrating on the parts specifically asked in the question.
+
+#### Legal References
+
+- [Section 356 – Bharatiya Nyaya Sanhita, 2023](https://indiankanoon.org/doc/111105641/)
+- [Subramanian Swamy v. Union of India – Supreme Court judgment](https://indiankanoon.org/doc/80997184/)
+- [Cassidy v. Daily Mirror Newspapers Ltd. – Case summary](https://www.lawteacher.net/cases/cassidy-v-daily-mirror.php)
 
 **Quick revision:** Meaning → person → publication → defence → relief.
 
@@ -401,6 +871,10 @@ Mohan can show harmful meaning, identification and publication without proving t
 > How is defamation both considered a tort and a crime ? What do you mean by defamation ? What are its kinds ?
 
 **Chapter 9 · Trespass to Person | Sony Notes pp. 39, 41 | Winter 2024 (CBCS NEP) · Q2 · 10 marks**
+
+**For Winter 2024 Q2:** [Read the common answer for 9.4 and 9.5](#defamation-master) · [Compare civil and criminal defamation](#defamation-civil-criminal) · [See the exam strategy](#defamation-strategy).
+
+The shorter answer below is for revision.
 
 ### What does this question mean?
 
