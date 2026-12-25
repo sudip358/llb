@@ -4,6 +4,8 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1
 
 **Sony Notes p. 17** is the printed start of “Justification of torts”. The supplied index does not give separate pages for individual defences. The answer numbers below are study labels.
 
+[Fast revision: all eight PYQs](#defences-fast) · [Case laws](#defences-cases) · [30-second recap](#defences-30s)
+
 ## All eight previous questions · six papers
 
 The six 10-mark questions and two short notes total **70 marks offered across six papers**, not a prediction. **5*** means inferred: Q1 awards 20 marks for any four notes. The November 2022 and 2023 reprints do not state a scheme. CBCS NEP paper codes: Summer 2024 11032, Winter 2024 11537, Summer 2025 11537, Winter 2025 11555. PYQs follow the paper transcriptions, including the original wording.
@@ -673,6 +675,525 @@ The defence of necessity protects a person who reasonably causes smaller harm to
 **Quick revision:** Immediate danger + no safer choice + reasonable action.
 
 ## Rapid revision · Sony Notes p. 17
+
+<a id="defences-fast"></a>
+
+**Fast revision · All eight PYQs**
+
+### 3.1 — General Defences Under Law of Torts
+
+**Winter 2025, Winter 2024, November 2022 | 10 Marks**
+
+#### 1. Introduction
+
+Generally, when a person commits a wrongful act and causes injury to another person, he is held liable under the Law of Torts.
+
+However, there are certain circumstances where the law provides protection to the defendant. These are known as general defences.
+
+#### 2. Meaning
+
+General defences are legal justifications available to the defendant (person against whom a case is filed) to escape tortious liability.
+
+The defendant must generally prove the facts supporting his defence.
+
+#### 3. Seven General Defences
+
+##### A. Volenti Non Fit Injuria (Consent)
+
+When a person knowingly and voluntarily accepts a particular risk, he generally cannot claim compensation for injury resulting from that risk.
+
+**Example:** A boxer voluntarily accepts the risk of receiving blows within the rules of boxing.
+
+##### B. Plaintiff Himself the Wrongdoer (Plaintiff's Own Illegal Act)
+
+When the plaintiff's claim is based upon his own illegal act, the court may refuse to grant compensation.
+
+However, merely committing an illegal act does not automatically prevent a person from claiming compensation.
+
+**Example:** A person cannot ordinarily claim a promised share of profits from an illegal robbery.
+
+##### C. Inevitable Accident (Unavoidable Accident)
+
+An accident which could not have been prevented even after taking reasonable care and precautions.
+
+**Example:** A bicycle breaks down due to a hidden manufacturing defect which could not have been discovered through reasonable inspection.
+
+##### D. Act of God (Vis Major)
+
+When damage is caused exclusively by extraordinary natural forces which cannot reasonably be anticipated or prevented, the defendant may escape liability.
+
+**Examples:** Exceptional flood, earthquake or unprecedented storm.
+
+##### E. Private Defence (Self-Defence)
+
+A person has a right to protect himself, another person or property against an immediate unlawful attack.
+
+However, the force used must be reasonable and necessary.
+
+**Example:** A attacks B with a stick. B pushes A away to protect himself.
+
+##### F. Necessity (Prevention of Greater Harm)
+
+When a person causes smaller harm to prevent greater and immediate harm, he may take the defence of necessity.
+
+**Example:** A breaks the window of B's house to rescue a child trapped inside during a fire.
+
+##### G. Statutory Authority (Authority Given by Law)
+
+When an act is authorised by law, the defendant may be protected against unavoidable damage resulting from that act.
+
+However, statutory authority generally does not protect negligent acts.
+
+**Example:** Unavoidable inconvenience caused by legally authorised road construction carried out with reasonable care.
+
+#### 4. Visual Revision
+
+```text
+                GENERAL DEFENCES
+                        │
+       ┌────────────────┼────────────────┐
+       │                │                │
+    Plaintiff's      Accidental      Justified
+     Conduct           Events           Acts
+       │                │                │
+    Consent         Inevitable      Private Defence
+    Illegality       Accident       Necessity
+                    Act of God      Statutory Authority
+```
+
+#### 5. Landmark Cases
+
+| Case | Principle |
+|---|---|
+| Smith v. Baker (1891) | Knowledge of risk is not consent. |
+| Bird v. Holbrook (1828) | Excessive force is not justified in private defence. |
+| Stanley v. Powell (1891) | Inevitable accident. |
+| Nichols v. Marsland (1876) | Act of God. |
+
+##### Memory Trick — **VPIAPNS**
+
+| Letter | Defence | Hindi |
+|---|---|---|
+| **V** | Volenti | Khud risk accept kiya. |
+| **P** | Plaintiff wrongdoer | Khud galat kaam kiya. |
+| **I** | Inevitable accident | Bachna mumkin nahi tha. |
+| **A** | Act of God | Asadharan prakritik ghatna. |
+| **P** | Private defence | Apni raksha. |
+| **N** | Necessity | Bade nuksan se bachana. |
+| **S** | Statutory authority | Kanoon ki permission. |
+
+**Golden Line:** General defences provide legal justification to the defendant in circumstances recognised by law.
+
+---
+
+### 3.2 & 3.3 — Volenti Non Fit Injuria
+
+**November 2022 – 5 Marks | November 2023 – 10 Marks**
+
+#### 1. Meaning
+
+- **Volenti:** To a willing person.
+- **Non:** Not.
+- **Fit:** Is done.
+- **Injuria:** Legal injury.
+
+> **To a willing person, no legal injury is done.**
+
+When a person knowingly and voluntarily accepts a particular risk, he generally cannot claim compensation for injury resulting from that accepted risk.
+
+#### 2. Essential Elements — KFCS
+
+##### A. Knowledge of Risk
+
+The plaintiff must have proper knowledge of the nature and extent of the risk.
+
+##### B. Free Consent
+
+Consent must be given voluntarily without force, fraud or undue influence.
+
+##### C. Consent to the Risk
+
+Mere knowledge is insufficient. The plaintiff must voluntarily agree to accept the particular risk.
+
+##### D. Scope of Consent
+
+The injury must arise from the risk actually accepted by the plaintiff.
+
+#### 3. Application of Volenti
+
+| Application | Example |
+|---|---|
+| Sports | Boxer accepts ordinary blows within the rules. |
+| Medical treatment | Patient consents to authorised surgery and its inherent risks, not negligent treatment. |
+| Adventure activities | Participant accepts ordinary risks of adventure sports. |
+| Spectators | Spectator accepts ordinary inherent risks of watching a sporting event. |
+
+#### 4. Limitations of Volenti
+
+##### A. Mere Knowledge Is Not Consent
+
+Knowing about danger does not necessarily mean accepting it.
+
+##### B. Absence of Free Consent
+
+Consent obtained through fraud, pressure or coercion is invalid.
+
+##### C. Rescue Cases
+
+A person who reasonably risks his safety to rescue another from danger created by the defendant is generally not treated as voluntarily accepting the legal risk.
+
+##### D. Negligence Beyond Consent
+
+Consent to an ordinary risk does not automatically extend to additional risks created by negligence.
+
+##### E. Statutory Duties
+
+Consent cannot ordinarily defeat a statutory duty imposed for protection where the law does not permit such waiver.
+
+#### 5. Illustration
+
+A and B participate in a boxing competition.
+
+```text
+               BOXING COMPETITION
+                        │
+           ┌────────────┴────────────┐
+           │                         │
+     Blow Within Rules       Attack After Match
+           │                         │
+        Consent                Beyond Consent
+           │                         │
+     Volenti Applies        Volenti Does Not Apply
+```
+
+#### 6. Landmark Case Laws
+
+##### A. Smith v. Baker (1891)
+
+- **Facts:** A worker knew that stones were being carried over his head by a crane. A falling stone injured him.
+- **Judgment:** The employer could not escape liability merely because the worker knew of the danger.
+- **Principle:** Knowledge of risk is not consent to risk.
+
+##### B. Haynes v. Harwood (1935)
+
+- **Facts:** Unattended horses ran loose in a busy street. A police officer was injured while stopping them to protect the public.
+- **Judgment:** The defendant was held liable.
+- **Principle:** Volenti generally does not apply to reasonable rescue operations.
+
+##### C. Samira Kohli v. Dr. Prabha Manchanda (2008)
+
+- **Facts:** Additional surgery was performed without valid patient consent and without an immediate emergency.
+- **Judgment:** Compensation was awarded.
+- **Principle:** Consent is limited to the treatment authorised.
+
+##### Memory Trick — KFCS
+
+| Letter | Essential Element |
+|---|---|
+| K | Knowledge |
+| F | Free consent |
+| C | Consent to risk |
+| S | Scope of consent |
+
+##### Limitations — KFRNS
+
+- **K** — Knowledge alone.
+- **F** — Forced consent.
+- **R** — Rescue cases.
+- **N** — Negligence beyond consent.
+- **S** — Statutory duties.
+
+**Golden Line:** Knowledge of risk is not equivalent to consent to risk.
+
+---
+
+### 3.4 — Volenti Non Fit Injuria Is a Defence, Scienti Non Fit Injuria Is Not
+
+**Summer 2025 NEP | Q4 | 10 Marks**
+
+#### 1. Meaning
+
+##### Volenti Non Fit Injuria
+
+The plaintiff knows about the risk and voluntarily accepts it.
+
+It is a valid defence when all its requirements are satisfied.
+
+##### Scienti Non Fit Injuria
+
+- **Scienti:** To a person who knows.
+- **Non:** Not.
+- **Fit:** Is done.
+- **Injuria:** Legal injury.
+
+The expression suggests that no legal injury is done to a person who merely knows about the risk.
+
+However, mere knowledge of danger is not sufficient to establish a defence.
+
+#### 2. Difference Between Volenti and Scienti
+
+| Basis | Volenti | Scienti |
+|---|---|---|
+| Meaning | Voluntary acceptance of risk. | Mere knowledge of risk. |
+| Knowledge | Present | Present |
+| Consent | Present | Not necessarily present |
+| Willingness | Established | Not established |
+| Legal defence | Valid if requirements satisfied | Not sufficient by itself |
+| Example | Boxer participating voluntarily. | Worker aware of dangerous machinery. |
+| Case | Morris v. Murray | Smith v. Baker |
+
+#### 3. Illustration
+
+A worker knows that a crane carries heavy stones over his head. He continues working because he needs his salary.
+
+His knowledge does not automatically mean he has voluntarily accepted the risk of injury.
+
+```text
+                 Knowledge of Risk
+                         │
+             ┌───────────┴───────────┐
+             │                       │
+       Free Acceptance        Mere Awareness
+             │                       │
+          VOLENTI                 SCIENTI
+             │                       │
+        Valid Defence          Not Sufficient
+```
+
+#### 4. Landmark Case Laws
+
+##### A. Smith v. Baker (1891) — Defence Rejected
+
+Worker knew about falling-stone danger but had not necessarily consented to accept the risk.
+
+**Principle:** Mere knowledge is insufficient.
+
+##### B. Morris v. Murray (1991) — Defence Accepted
+
+- **Facts:** A passenger knowingly went flying with a heavily intoxicated pilot after drinking with him and helping prepare the aircraft.
+- **Judgment:** The court accepted the defence of Volenti.
+- **Principle:** Free and informed acceptance of an obvious and extreme risk may establish the defence.
+
+#### 5. Conclusion
+
+The defendant must establish that the plaintiff not only knew about the risk but also freely accepted it.
+
+##### Hindi Memory Trick
+
+- **Scienti:** Mujhe khatra pata tha.
+- **Volenti:** Mujhe khatra pata tha aur maine apni marzi se accept kiya.
+
+**Golden Line:** The maxim is Volenti Non Fit Injuria, not Scienti Non Fit Injuria.
+
+---
+
+### 3.5 — Act of God and Inevitable Accident
+
+**Summer 2024 NEP | Q3 | 10 Marks**
+
+#### 1. Act of God (Vis Major)
+
+- **Vis:** Force.
+- **Major:** Greater or superior.
+
+An Act of God means an extraordinary event caused exclusively by natural forces which could not reasonably have been anticipated or prevented despite reasonable precautions.
+
+##### Essential Elements
+
+1. Exclusively natural causes.
+2. Extraordinary occurrence.
+3. Cannot reasonably be anticipated or guarded against.
+4. Cannot be prevented by reasonable care.
+
+**Examples:** Exceptional floods, earthquakes and unprecedented storms.
+
+##### Case — Nichols v. Marsland (1876)
+
+- **Facts:** Extraordinary rainfall caused artificial pools to overflow and damage neighbouring property.
+- **Judgment:** The defendant was not liable on the facts.
+- **Principle:** Extraordinary natural events beyond reasonable anticipation and prevention may constitute an Act of God.
+
+---
+
+#### 2. Inevitable Accident
+
+An inevitable accident is an accident which cannot be prevented even after exercising reasonable care, caution and skill.
+
+It may arise from natural forces, human activity or other accidental circumstances.
+
+##### Essential Elements
+
+1. Unintentional occurrence.
+2. Exercise of reasonable care.
+3. Absence of negligence.
+4. Unavoidable despite reasonable precautions.
+
+**Example:** A vehicle suffers a sudden hidden mechanical failure that could not have been discovered through reasonable inspection.
+
+##### Case — Stanley v. Powell (1891)
+
+- **Facts:** During a shooting expedition, a shot struck a tree, changed direction and injured another person.
+- **Judgment:** The defendant was not liable because negligence was not established.
+- **Principle:** An unavoidable accidental injury without negligence may provide a defence.
+
+#### 3. Difference Between Act of God and Inevitable Accident
+
+| Basis | Act of God | Inevitable Accident |
+|---|---|---|
+| Meaning | Extraordinary natural occurrence. | Unavoidable accident despite reasonable care. |
+| Cause | Exclusively natural forces. | Natural or human-related circumstances. |
+| Human contribution | No contributing human fault | Human activity may be involved without negligence. |
+| Scope | Narrower | Wider |
+| Nature | Extraordinary natural event | Unavoidable accidental event |
+| Example | Unprecedented flood | Unforeseeable bullet ricochet |
+| Case | Nichols v. Marsland | Stanley v. Powell |
+
+#### 4. Visual Explanation
+
+```text
+                   ACCIDENT
+                       │
+        Could Reasonable Care Prevent It?
+                       │
+            ┌──────────┴──────────┐
+           YES                    NO
+            │                     │
+    Defence Generally      Unavoidable Accident
+       Unavailable                │
+                       ┌──────────┴──────────┐
+                       │                     │
+              Extraordinary Natural   Other Unavoidable
+                     Forces              Circumstances
+                       │                     │
+                  ACT OF GOD         INEVITABLE ACCIDENT
+```
+
+##### Memory Trick
+
+| Act of God | Inevitable Accident |
+|---|---|
+| Nature | Accident |
+| Rainfall | Shooting |
+| Nichols | Stanley |
+| Prakritik ghatna | Anivarya durghatna |
+
+**Golden Line:** Every Act of God is an inevitable accident, but every inevitable accident is not an Act of God.
+
+---
+
+### 3.6 — Necessity
+
+**Summer 2024 NEP | Q1(f) | 5 Marks**
+
+#### 1. Meaning
+
+Necessity is a general defence under which a person may be justified in causing smaller harm to prevent greater and immediate harm.
+
+#### 2. Essential Elements — DGAP
+
+##### A. Danger
+
+There must be a real and immediate danger to life, safety or property.
+
+##### B. Greater Harm
+
+The act must be performed to prevent greater harm.
+
+##### C. Alternative
+
+There must be no reasonably available less harmful alternative.
+
+##### D. Proportionate Action
+
+The harm caused must be reasonable and proportionate to the danger avoided.
+
+#### 3. Illustration
+
+A breaks the window of B's burning house to rescue a child trapped inside.
+
+```text
+           Child Trapped in Fire
+                     │
+             Immediate Danger
+                     │
+             No Safer Alternative
+                     │
+              Window Broken
+                     │
+                Child Saved
+                     │
+                 NECESSITY
+```
+
+#### 4. Landmark Case — Cope v. Sharpe (No. 2) (1912)
+
+- **Facts:** A gamekeeper entered another person's land to take measures against a spreading fire threatening the game under his protection.
+- **Judgment:** The entry was justified by necessity.
+- **Principle:** Interference with another person's property may be justified to prevent greater and immediate harm.
+
+#### 5. Limitations
+
+- Mere convenience is insufficient.
+- Excessive damage is not justified.
+- Protection generally ends when the emergency ends.
+- Compensation may still be payable in certain circumstances.
+
+##### Necessity vs. Private Defence
+
+| Basis | Necessity | Private Defence |
+|---|---|---|
+| Purpose | Prevent greater harm. | Protect against unlawful attack. |
+| Source of danger | Emergency or dangerous circumstances. | Immediate unlawful attack. |
+| Harm caused to | May affect an innocent person. | Generally directed against the attacker. |
+| Example | Breaking a window to rescue a child. | Pushing away an attacker. |
+
+**Memory:** DGAP — Danger, Greater harm, Alternative, Proportion.
+
+**Golden Line:** The law may justify a lesser harm when it is reasonably necessary to prevent a greater harm.
+
+---
+
+<a id="defences-cases"></a>
+
+### Chapter 3 — All Important Case Laws
+
+| Case | Facts to Remember | Principle |
+|---|---|---|
+| **Smith v. Baker (1891)** | Crane and falling stones | Knowledge is not consent |
+| **Bird v. Holbrook (1828)** | Hidden spring gun | Excessive private defence |
+| **Haynes v. Harwood (1935)** | Police officer stopping horses | Rescue exception |
+| **Samira Kohli (2008)** | Additional surgery | Scope of consent |
+| **Morris v. Murray (1991)** | Intoxicated pilot | Voluntary acceptance |
+| **Nichols v. Marsland (1876)** | Extraordinary rainfall | Act of God |
+| **Stanley v. Powell (1891)** | Bullet ricochet | Inevitable accident |
+| **Cope v. Sharpe (1912)** | Spreading fire | Necessity |
+
+<a id="defences-30s"></a>
+
+### Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| General defences | **VPIAPNS** |
+| Volenti essentials | **KFCS** |
+| Volenti limitations | **KFRNS** |
+| Scienti | Mere knowledge |
+| Volenti | Knowledge + free acceptance |
+| Act of God | Extraordinary natural forces |
+| Inevitable accident | Unavoidable despite reasonable care |
+| Private defence | Reasonable force against attack |
+| Necessity | **DGAP** — Lesser harm to prevent greater harm |
+| Statutory authority | Authority given by law |
+| Volenti rejected | Smith v. Baker |
+| Volenti accepted | Morris v. Murray |
+| Rescue | Haynes v. Harwood |
+| Rainfall | Nichols |
+| Shooting | Stanley |
+| Fire | Cope |
+
+**Most important golden line:** Knowledge of risk is not equivalent to consent to risk.
+
+### Case cues for problem questions
 
 | If the question mentions… | Ask this first | Authority or cue |
 |---|---|---|
