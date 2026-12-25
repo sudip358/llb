@@ -283,108 +283,391 @@ Nov 2023 (scheme unconfirmed) · Q7 · 10 marks; Nov 2022 (scheme unconfirmed) �
 
 ### What does this question mean?
 
-1. What happened in **Rylands v. Fletcher**, and why were the defendants liable?
-2. What must the claimant prove, and which exceptions can the defendant raise?
-3. How did Indian courts develop a different rule for hazardous industries?
+The examiner wants you to explain five things:
+
+1. **Strict Liability:** Can a person be held liable even if he was not negligent and took all reasonable precautions?
+2. **Rylands v. Fletcher:** Which judgment established the principle of strict liability?
+3. **Exceptions:** Under what circumstances can a person escape strict liability?
+4. **Application in India:** Does India follow the English rule of strict liability?
+5. **Absolute Liability:** Why did the Supreme Court of India develop a stricter rule, and how does it differ from strict liability?
+
+**In simple words:** If a person carries out a dangerous activity and causes damage to another person despite taking all precautions, can he still be held responsible?
+
+---
 
 ### 1. Introduction
 
-A person may take every precaution and still have to compensate someone for harm.
+Generally, under the Law of Torts, a person claiming compensation for negligence must prove that the wrongdoer failed to take reasonable care.
 
-### 2. Meaning
+However, in certain circumstances, a person may be held liable even without any intention or negligence on his part.
 
-**Strict liability** means liability without proof of negligence, subject to specific conditions and exceptions.
+Two important principles of such liability are:
 
-### 3. Origin and rule
+1. **Strict Liability** — Liability without proof of negligence, subject to certain exceptions.
+2. **Absolute Liability** — Liability of hazardous enterprises without the traditional exceptions available under strict liability.
 
-**Rylands v. Fletcher (1868)**
+### 2. Meaning of Strict Liability
 
-**Facts:** The defendants employed contractors to build a reservoir. The contractors failed to seal disused mine shafts. When the reservoir filled, water escaped through the shafts and flooded the plaintiff’s mine.
+Strict liability is a legal principle under which a person who brings and keeps a dangerous thing on his land for a non-natural use may be held liable if that thing escapes and causes damage to another person.
 
-**Judgment:** The House of Lords held the defendants liable despite the absence of personal negligence.
+The defendant cannot escape liability merely by proving that he took all reasonable precautions.
 
-**Principle:** A person who makes a non-natural use of land by accumulating something likely to cause harm if it escapes must answer for the resulting damage, subject to recognised exceptions.
+This principle was established in the landmark English case of **Rylands v. Fletcher (1868).**
 
-### 4. Essential conditions
+### 3. Landmark Case Law — Rylands v. Fletcher (1868)
 
-1. **Accumulation:** The defendant brought or collected something on the land. Water is harmless in ordinary quantities, but a large reservoir can flood nearby property if it bursts.
+#### Facts
 
-2. **Non-natural use** (exceptional use of land): The court looks at what was stored, how much was stored and where. A household water tank does not normally create the same risk as a large industrial reservoir.
+The defendants employed independent contractors to construct a large water reservoir (a place where water is stored) on their land.
 
-3. **Escape:** The substance must move outside the area the defendant controls. If a worker is injured inside the same premises, this condition is not met.
+There were old and unused underground mine shafts (passages leading to mines) beneath the land. The contractors failed to properly seal these passages.
 
-4. **Causation and damage:** The claimant must show that the escape caused the damage. Under the modern English rule, the kind of damage must also be reasonably foreseeable.
+When the reservoir was filled, water escaped through the underground passages and flooded Fletcher's neighbouring coal mine.
 
-### 5. Exceptions
+Fletcher suffered considerable financial loss and claimed compensation.
 
-The exceptions include:
+#### Judgment
 
-- The claimant’s own default.
-- An Act of God.
-- Unforeseeable interference by an independent stranger.
-- Consent.
-- Statutory authority.
- A contractor hired to build a reservoir is not automatically a stranger.
+The House of Lords held the defendants liable for the damage caused, even though they were not personally negligent.
 
-### 6. Application in India
+#### Principle
 
-Indian courts recognise strict liability. The Supreme Court went further for enterprises carrying on hazardous activities. It held that people exposed to such dangers need stronger protection.
-
-**M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
-
-**Facts:** Oleum gas escaped from Shriram’s industrial plant in Delhi.
-
-**Judgment:** The Supreme Court laid down an absolute duty of safety and directed arrangements for separate compensation claims.
-
-**Principle:** An enterprise cannot escape liability by proving that it took reasonable care.
-
-### 7. Distinction between strict and absolute liability
-
-| Basis | Strict liability | Absolute liability |
-|---|---|---|
-| Leading case | Rylands v. Fletcher | M.C. Mehta v. Union of India |
-| Source of risk | Non-natural accumulation on land | Hazardous or inherently dangerous enterprise |
-| Escape | Essential | No separate requirement of escape beyond the premises |
-| Exceptions | Recognised defences available | Traditional Rylands exceptions unavailable |
-| Duty | Liability for the qualifying escape | Absolute duty that cannot be delegated |
-
-### 8. Illustration
-
-Water escapes from a reservoir and floods a nearby orchard. In a different case, gas injures workers inside a chemical plant. The workers need not prove that the gas crossed the boundary if absolute liability applies.
+A person who brings and keeps something on his land which is likely to cause damage if it escapes must bear responsibility for the resulting damage, provided the essential conditions of strict liability are satisfied.
 
 #### Visual Explanation
 
 ```text
-          Which liability rule fits?
-                       │
-           ┌────────────┴────────────┐
-           │                        │
- Industrial reservoir     Hazardous enterprise
-           │                        │
-  Rylands v. Fletcher          M.C. Mehta
-           │                        │
-    Escape required      No separate escape test
-           │                        │
-   Defences possible      No Rylands exceptions
+             Construction of Water Reservoir
+                           │
+                Water Stored on Land
+                           │
+              Old Underground Mine Shafts
+                           │
+                      Water Escapes
+                           │
+               Fletcher's Mine Flooded
+                           │
+                     Financial Loss
+                           │
+                No Personal Negligence
+                           │
+                     Still Liable
+                           │
+                    STRICT LIABILITY
 ```
 
-### 9. Conclusion
+### 4. Essential Elements of Strict Liability
 
-Neither rule requires proof of negligence. Both require a causal link between the activity and the injury.
+The following conditions must be satisfied to establish strict liability.
+
+#### A. Accumulation of a Dangerous Thing
+
+The defendant must bring or collect something on his land which is likely to cause damage if it escapes.
+
+**Examples:** Large quantities of water, poisonous gas, chemicals, explosives and electricity.
+
+Even an ordinarily harmless substance like water may become dangerous when stored in large quantities.
+
+#### B. Non-Natural Use of Land (Unusual Use of Land)
+
+The defendant must use his land in an extraordinary manner which creates an unusual risk to others.
+
+**Example:** Storing water in a domestic water tank is an ordinary use of land, whereas constructing a large industrial reservoir may amount to non-natural use.
+
+#### C. Escape of the Dangerous Thing
+
+The dangerous thing must escape from the area under the defendant's control to an area outside his control.
+
+**Example:** Chemicals escape from a factory and enter a neighbouring agricultural field.
+
+#### D. Actual Damage
+
+The escape of the dangerous thing must cause actual damage to another person or property.
+
+Under the modern English rule, the kind of damage must also be reasonably foreseeable (capable of being anticipated).
+
+#### Visual Explanation
+
+```text
+              Dangerous Thing Accumulated
+                           │
+                Non-Natural Use of Land
+                           │
+                Escape of Dangerous Thing
+                           │
+                     Actual Damage
+                           │
+               STRICT LIABILITY MAY ARISE
+                           │
+                Check Available Exceptions
+```
+
+### 5. Exceptions to the Rule of Strict Liability
+
+Strict liability is not absolute. The defendant may escape liability if he establishes any of the following recognised exceptions.
+
+#### A. Plaintiff's Own Default (Plaintiff's Own Fault)
+
+When the damage is caused entirely by the wrongful act or fault of the plaintiff himself, the defendant may escape liability.
+
+**Example:** A stores water in a reservoir. B deliberately opens its valve, causing water to flood his own field.
+
+A may not be liable because B himself caused the damage.
+
+#### B. Act of God (Extraordinary Natural Event)
+
+When the escape of a dangerous thing is caused exclusively by extraordinary natural forces which could not reasonably have been anticipated or prevented, the defendant may escape liability.
+
+**Example:** An unprecedented natural flood destroys a properly maintained reservoir and causes damage to neighbouring property.
+
+**Landmark Case:** *Nichols v. Marsland (1876).*
+
+#### C. Act of a Stranger (Act of a Third Party)
+
+When the damage is caused by an independent third party over whom the defendant has no control, the defendant may escape liability if the interference could not reasonably have been anticipated or prevented.
+
+**Example:** An unknown person breaks into a properly secured factory and deliberately opens a chemical tank.
+
+#### D. Consent of the Plaintiff (Volenti Non Fit Injuria)
+
+When the plaintiff knowingly and voluntarily accepts a particular risk, the defendant may take the defence of consent.
+
+This is based on the Latin maxim (legal principle) **Volenti Non Fit Injuria**, meaning *“To a willing person, no legal injury is done.”*
+
+Mere knowledge of danger is not sufficient.
+
+**Common case already studied:** *Smith v. Baker (1891)* — Knowledge of risk is not equivalent to consent.
+
+#### E. Statutory Authority (Authority Given by Law)
+
+When an activity is authorised by law and the resulting damage cannot be avoided even after taking reasonable precautions, the defendant may escape liability, depending on the statute.
+
+**Example:** A statutory authority carries out legally authorised construction work which causes unavoidable damage despite taking reasonable precautions.
+
+Statutory authority generally does not protect negligent conduct.
+
+#### Visual Explanation — Five Exceptions
+
+```text
+              Exceptions to Strict Liability
+                            │
+          ┌─────────────────┼─────────────────┐
+          │                 │                 │
+     Plaintiff's        Act of God        Act of
+      Own Fault                           Stranger
+          │                 │                 │
+    Plaintiff        Extraordinary      Independent
+    responsible       natural event      third party
+
+                  ┌─────────┴─────────┐
+                  │                   │
+               Consent            Statutory
+                                  Authority
+                  │                   │
+            Risk accepted       Act authorised
+                                    by law
+```
+
+### 6. Application of Strict Liability in India
+
+**Yes, the rule of strict liability is recognised and applied in India.**
+
+Indian courts have adopted the principle established in *Rylands v. Fletcher* in appropriate cases.
+
+For example, in **M.P. Electricity Board v. Shail Kumari (2002)**, the Supreme Court applied the principle of strict liability when a person died after coming into contact with a live electric wire lying on a public road.
+
+However, the Supreme Court considered the traditional English rule insufficient to protect people against the dangers of modern hazardous industries.
+
+Therefore, the Supreme Court developed a stricter principle known as **Absolute Liability** in the case of *M.C. Mehta v. Union of India*.
+
+### 7. Meaning of Absolute Liability
+
+Absolute liability is a legal principle under which an enterprise engaged in a hazardous activity (activity involving serious danger) is liable for the damage caused by that activity, even if it has taken all reasonable precautions.
+
+Unlike strict liability, the traditional exceptions recognised under *Rylands v. Fletcher* are not available.
+
+#### Essential Features of Absolute Liability
+
+1. **Hazardous Activity:** The enterprise must be engaged in a hazardous or inherently dangerous activity.
+
+2. **Absolute Duty:** The enterprise has a duty to ensure that its hazardous activity does not cause harm to workers or the public.
+
+3. **Non-Delegable Duty:** The enterprise cannot transfer its responsibility to contractors or other persons.
+
+4. **No Traditional Exceptions:** The exceptions available under strict liability cannot be used to escape absolute liability.
+
+5. **Compensation:** Compensation should take into consideration the magnitude of harm and the financial capacity of the enterprise.
+
+The injured person must still establish that the hazardous activity caused the damage.
+
+### 8. Landmark Case Law — M.C. Mehta v. Union of India (1987)
+
+**Also known as the Oleum Gas Leak Case.**
+
+*Already studied in Chapters 1 and 2.*
+
+#### Facts
+
+In December 1985, oleum gas leaked from Shriram Food and Fertilizer Industries in Delhi.
+
+The gas leakage caused death and injuries to several persons and created serious danger to the surrounding population.
+
+The matter came before the Supreme Court of India.
+
+#### Judgment
+
+The Supreme Court established the principle of **Absolute Liability** for enterprises engaged in hazardous or inherently dangerous activities.
+
+The Court held that such enterprises owe an absolute and non-delegable duty to ensure that their activities do not cause harm.
+
+#### Principle
+
+An enterprise engaged in hazardous activities cannot escape liability for harm caused by those activities merely by proving that it took all reasonable precautions.
+
+The traditional exceptions to strict liability are not available to such enterprises.
+
+#### Visual Explanation
+
+```text
+                 Hazardous Industry
+                         │
+                   Oleum Gas Leak
+                         │
+                Death and Injuries
+                         │
+             Reasonable Care Taken?
+                         │
+                        YES
+                         │
+             Can Liability Be Avoided
+              Merely on This Ground?
+                         │
+                         NO
+                         │
+                 ABSOLUTE LIABILITY
+```
+
+### 9. Difference Between Strict Liability and Absolute Liability
+
+| Basis | Strict Liability | Absolute Liability |
+|---|---|---|
+| **Meaning** | Liability without proof of negligence, subject to exceptions. | Liability for harm caused by hazardous activities without traditional exceptions. |
+| **Origin** | England | India |
+| **Landmark case** | Rylands v. Fletcher (1868) | M.C. Mehta v. Union of India (1987) |
+| **Court** | House of Lords | Supreme Court of India |
+| **Nature of activity** | Non-natural use of land involving a dangerous accumulation. | Hazardous or inherently dangerous industrial activity. |
+| **Escape** | Escape is an essential condition. | Escape outside the premises is not separately required. |
+| **Exceptions** | Five traditional exceptions are generally studied. | Traditional Rylands exceptions are unavailable. |
+| **Negligence** | Proof of negligence is not necessary. | Proof of negligence is not necessary. |
+| **Compensation** | Generally assessed according to legally recoverable damage. | Magnitude of harm and financial capacity of the enterprise are relevant. |
+| **Scope** | Comparatively limited. | Stricter protection against hazardous industrial activities. |
+
+### 10. Illustration
+
+#### Situation A — Strict Liability
+
+A constructs a large water reservoir on his land. Water escapes from the reservoir and damages B's agricultural field.
+
+B can claim compensation even without proving negligence on the part of A, provided the conditions of strict liability are satisfied.
+
+However, A may escape liability if he proves a recognised exception, such as an Act of God.
+
+#### Situation B — Absolute Liability
+
+A hazardous chemical factory leaks poisonous gas, causing injuries to its workers and neighbouring residents.
+
+The factory cannot escape liability merely by proving that it took all precautions or that the traditional exceptions under *Rylands v. Fletcher* apply.
+
+#### Combined Visual Explanation
+
+```text
+                   Liability Without Fault
+                              │
+              ┌───────────────┴───────────────┐
+              │                               │
+       Strict Liability               Absolute Liability
+              │                               │
+       Water Reservoir                 Chemical Factory
+              │                               │
+        Water Escapes                  Poisonous Gas Leak
+              │                               │
+      Agricultural Loss               Death and Injuries
+              │                               │
+    Negligence Not Required          Negligence Not Required
+              │                               │
+     Exceptions Available           No Rylands Exceptions
+              │                               │
+     Rylands v. Fletcher               M.C. Mehta
+            (1868)                       (1987)
+```
+
+### 11. Conclusion
+
+The principles of strict liability and absolute liability protect persons who suffer damage without requiring them to prove negligence.
+
+While strict liability allows certain recognised exceptions, absolute liability imposes a stricter and non-delegable responsibility on hazardous enterprises.
+
+The development of absolute liability in India provides greater protection to society against the dangers of modern industrial activities.
 
 ---
 
-### Memory Trick
+### Memory Tricks
 
-| Remember | Hindi cue | What it means |
+#### 1. Essential Elements of Strict Liability — **ANED**
+
+| Letter | Essential Element | Hindi Memory Trick |
 |---|---|---|
-| Rylands | Cheez bahar nikli? | Escape is required. |
-| Mehta | Khatarnak udyog? | Identify a hazardous enterprise. |
-| Both | Nuksan kis se hua? | Prove the cause of the harm. |
+| **A** | Accumulation | Khatarnak cheez jama ki. |
+| **N** | Non-natural use | Zameen ka asadharan istemal kiya. |
+| **E** | Escape | Khatarnak cheez bahar nikli. |
+| **D** | Damage | Doosre vyakti ko nuksan hua. |
 
-**Golden line for examination:** Strict liability allows recognised exceptions. Indian absolute liability does not import those exceptions.
+```text
+       Accumulation → Non-Natural Use
+                         ↓
+                      Escape
+                         ↓
+                      Damage
+                         ↓
+                  Strict Liability
+              (Subject to Exceptions)
+```
 
-**Exam tip:** Use separate headings for the facts of Rylands, its conditions, its exceptions and the Indian development. Compare escape and defences explicitly.
+#### 2. Five Exceptions to Strict Liability — **PGSCS**
+
+| Letter | Exception | Hindi Memory Trick |
+|---|---|---|
+| **P** | Plaintiff's own default | Khud ki galti. |
+| **G** | God – Act of God | Kudrat ka kehar. |
+| **S** | Stranger | Kisi teesre vyakti ki galti. |
+| **C** | Consent | Khud risk sweekar kiya. |
+| **S** | Statutory authority | Kanoon ne anumati di. |
+
+#### 3. Easiest Way to Remember the Difference
+
+| Strict Liability | Absolute Liability |
+|---|---|
+| Galti saabit karna zaroori nahi hai. | Galti saabit karna zaroori nahi hai. |
+| Bachne ke kuch kanooni raaste hain. | Rylands wale bachav uplabdh nahi hain. |
+| Dangerous cheez ka bahar nikalna zaroori hai. | Factory ke andar hua nuksan bhi cover ho sakta hai. |
+| Water Reservoir | Gas Factory |
+
+#### 4. Remember the Landmark Cases
+
+| Case | Memory Trick | Principle |
+|---|---|---|
+| **Rylands v. Fletcher** | Reservoir → Water escapes → Mine flooded | Strict Liability |
+| **M.C. Mehta** | Delhi → Oleum gas leak → Death and injuries | Absolute Liability |
+| **Nichols v. Marsland** | Extraordinary rainfall → Reservoirs overflow → Bridges destroyed | Act of God |
+| **M.P. Electricity Board v. Shail Kumari** | Live electric wire → Death | Strict liability in India |
+
+**You only need to prepare the first two judgments in detail.** The remaining cases can be remembered as one-line supporting authorities.
+
+##### Golden Line for Examination
+
+> **Strict liability is liability without proof of fault, subject to recognised exceptions, whereas absolute liability is liability without proof of fault and without the traditional exceptions available under strict liability.**
+
+---
 
 **Quick revision:** For the comparison question give both cases. For the Indian application question state why the type of activity matters.
 
@@ -401,83 +684,154 @@ Summer 2025 CBCS NEP · Q1(b) · 5 marks inferred
 
 ### What does this question mean?
 
-1. How does the need to prove carelessness differ under the two rules?
-2. What must the injured person still prove in a motor accident claim?
+The examiner wants to know whether an injured person can claim compensation without proving that the other person was negligent or responsible for causing the accident through fault.
+
+For example, if a passenger is seriously injured in a bus accident, is it compulsory to prove which driver was careless before claiming compensation?
 
 ### 1. Introduction
 
-Not every accident claim requires proof of carelessness.
+Generally, an injured person claiming compensation for negligence must prove that the defendant failed to take reasonable care.
 
-### 2. Meaning
+However, under the principle of no-fault liability, compensation may be claimed without proving negligence.
 
-**No-fault liability** removes the need to prove fault. The claimant must still meet the conditions of the applicable law.
+### 2. Meaning of No-Fault Liability
 
-### 3. Fault and no-fault liability distinguished
+No-fault liability means a legal liability under which an injured person is entitled to claim compensation without proving any wrongful act, neglect or default of the defendant, provided the necessary legal conditions are satisfied.
 
-| Basis | Fault liability in negligence | No-fault liability |
+### 3. Essential Features
+
+1. **No proof of negligence:** The injured person need not prove that the defendant was careless.
+2. **Compensation:** The primary object is to provide financial relief to the injured person or the family of the deceased.
+3. **Causal connection:** The claimant must establish that the injury resulted from the relevant accident or activity.
+4. **Legal conditions:** The conditions prescribed under the applicable law must be satisfied.
+
+### 4. No-Fault Liability Under the Motor Vehicles Act, 1988
+
+Under **Section 164 of the Motor Vehicles Act, 1988**, in cases involving death or grievous hurt (serious injury as defined by law) arising out of the use of a motor vehicle, the owner or authorised insurer is liable to pay the following compensation:
+
+| Nature of injury | Compensation |
+|---|---:|
+| Death | ₹5,00,000 |
+| Grievous hurt | ₹2,50,000 |
+
+The claimant is not required to prove the negligence of the driver.
+
+Compensation already paid under another law for the same death or grievous hurt is subject to statutory deduction.
+
+### 5. Difference Between Fault and No-Fault Liability
+
+| Basis | Fault Liability | No-Fault Liability |
 |---|---|---|
-| Proof | Failure to exercise reasonable care | Conditions of the relevant rule |
-| Causation | Required | Required |
-| Reasonable care | May disprove breach | Does not by itself defeat liability |
+| Meaning | Liability based on proof of fault. | Liability without proof of fault. |
+| Negligence | Must be established in a negligence claim. | Need not be established. |
+| Burden of proof | Claimant must establish negligence and resulting damage. | Claimant must establish the applicable legal conditions and resulting damage. |
+| Example | Ordinary negligence claim against a careless driver. | Compensation under Section 164. |
 
-### 4. Section 164 of the Motor Vehicles Act, 1988
+### 6. Illustration
 
-If the use of a motor vehicle causes an accident, the owner or authorised insurer must pay the following amounts under Section 164:
+A passenger suffers grievous hurt in a collision between two buses.
 
-- **Death:** The legal heirs receive ₹5 lakh.
-- **Grievous hurt:** The injured person receives ₹2.5 lakh.
-- **Adjustment:** Deduct any compensation already paid under another law for the same death or grievous hurt.
+The passenger is unable to establish which driver was negligent.
 
-### 5. Illustration
-
-A bus passenger suffers grievous hurt in a collision. Section 164 can apply without proof of driver negligence.
+However, the passenger may claim compensation of ₹2,50,000 under Section 164 without proving the negligence of either driver, subject to the statutory requirements.
 
 #### Visual Explanation
 
 ```text
-        Passenger suffers grievous hurt
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-   Negligence claim         Section 164 claim
-           │                        │
- Prove driver’s breach    No fault proof needed
-           │                        │
-  Link breach to harm     Link harm to vehicle
-                                   use
-           │                        │
-      Proved loss           Statutory amount
+                   Motor Accident
+                         │
+                   Grievous Hurt
+                         │
+            Can the passenger prove
+              the driver's negligence?
+                         │
+                         NO
+                         │
+             Can compensation still
+                  be claimed?
+                         │
+                        YES
+                         │
+                    Section 164
+                         │
+                    ₹2,50,000
+             (Subject to conditions)
 ```
 
-### 6. Another application – absolute liability
+### 7. Landmark Case Law
 
-**M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395**
+#### M.C. Mehta v. Union of India (1987)
 
-**Facts:** Oleum gas escaped from Shriram’s industrial plant in Delhi.
+*Reusing the judgment already studied in Section 12.4.*
 
-**Judgment:** The Supreme Court laid down an absolute duty of safety and directed arrangements for separate compensation claims.
+**Facts:** Oleum gas leaked from an industrial plant in Delhi, causing death and injuries.
 
-**Principle:** An enterprise cannot escape liability by proving that it took reasonable care.
+**Judgment:** The Supreme Court established the principle of absolute liability for hazardous enterprises.
 
-### 7. Conclusion
+**Principle:** An enterprise can be held liable for harm caused by its hazardous activity without proof of negligence.
 
-The passenger must prove the accident caused grievous hurt, not which driver was careless.
+This case illustrates liability without fault in hazardous industries. It is not a judgment interpreting Section 164 of the Motor Vehicles Act.
+
+### 8. Conclusion
+
+The principle of no-fault liability provides compensation without requiring the injured person to prove negligence.
+
+However, the injured person must still establish that the accident or hazardous activity caused the injury and that the applicable legal conditions are satisfied.
 
 ---
 
 ### Memory Trick
 
-| Remember | Hindi cue | What it means |
-|---|---|---|
-| Fault | Kisne laaparwahi ki? | Prove breach of duty. |
-| No fault | Kya shartein poori hui? | Prove the statutory conditions. |
-| Both | Chot kaise lagi? | Show the causal link. |
+| Principle | Hindi Memory Trick |
+|---|---|
+| **Fault Liability** | Pehle galti saabit karo. |
+| **No-Fault Liability** | Galti saabit karna zaroori nahi hai. |
+| **Causation** | Nuksan kis wajah se hua, yeh saabit karna zaroori hai. |
 
-**Golden line for examination:** No fault does not mean no proof.
+#### Remember Section 164
 
-**Exam tip:** Under Section 164, distinguish death from grievous hurt. Do not apply these figures to every injury or every motor accident claim.
+- **Death = ₹5 lakh**
+- **Grievous Hurt = ₹2.5 lakh**
+
+#### Golden Line for Examination
+
+> **No-fault liability means no proof of fault, not no proof of damage or causation.**
+
+*Galti saabit karna zaroori nahi hai, lekin nuksan aur uska kaaran saabit karna zaroori hai.*
+
+---
 
 **Quick revision:** Identify the route before calculating relief.
+
+## Chapter 12 — Final Examination Strategy
+
+The above answers are expanded study versions for understanding and revision. You do not need to reproduce every section in the examination.
+
+| PYQ | Marks | What to write from the master answer |
+|---|---:|---|
+| Rule in Rylands v. Fletcher | 5 | Sections 1, 2, 3, 4 and brief conclusion |
+| Absolute Liability | 5 | Sections 7, 8 and conclusion |
+| Exceptions to Strict Liability | 5 | Section 5 with five exceptions and examples |
+| Strict Liability and its application in India | 10 | Sections 1–8, illustration and conclusion |
+| Strict Liability vs. Absolute Liability | 10 | Sections 1–9 and conclusion |
+| Strict Liability with relevant case laws | 10 | Complete answer with shorter examples |
+| No-Fault Liability | 5 | Separate Section 12.5 answer |
+
+**For Chapter 12, focus on memorising:**
+
+1. Four essential elements of strict liability — **ANED**.
+2. Five exceptions — **PGSCS**.
+3. Two detailed landmark judgments — **Rylands v. Fletcher and M.C. Mehta**.
+4. One comparison table — Strict vs. Absolute Liability.
+5. Section 164 — No-Fault Liability.
+
+This preparation covers all seven previous-year questions in your collection.
+
+### Legal references
+
+- [M.C. Mehta v. Union of India — Supreme Court judgment](https://indiankanoon.org/doc/1486949/)
+- [M.P. Electricity Board v. Shail Kumari — Judicial reference](https://indiankanoon.org/doc/50693703/)
+- [Section 164, Motor Vehicles Act — Compensation without proof of negligence](https://indiankanoon.org/doc/159885188/)
 
 ## Rapid revision
 
