@@ -439,38 +439,25 @@ Parties can settle a tort claim without waiting for a judgment.
 
 ### 5. Illustration
 
-A courier damages Pia’s bicycle. Pia agrees to settle only after the courier fits a new wheel. A promise is not enough.
+A damages B’s bicycle. They agree that B’s claim for the damage will end when A pays ₹5,000 in full and final settlement.
+
+1. **Accord:** A and B agree on ₹5,000 as the settlement amount.
+2. **Satisfaction:** A pays ₹5,000 and B receives it as agreed.
+3. **Result:** The bicycle damage claim is discharged. B cannot recover again for the same loss.
 
 #### Visual Explanation
 
 ```text
-Pia agrees to settle when a new wheel is fitted
-                       │
-           ┌────────────┴────────────┐
-           │                        │
-        Accord                Satisfaction
-           │                        │
-   What was agreed?         Was it performed?
-           │                        │
-   Replace the wheel        New wheel fitted
-           │                        │
-   Promise alone not        Claim discharged
-        enough
+Agreement to pay ₹5,000 → Accord
+              ↓
+Actual payment of ₹5,000 → Satisfaction
+              ↓
+Bicycle damage claim discharged
 ```
 
-### 6. Leading case
+### 6. Conclusion
 
-**S.K. Sharma v Union of India (Delhi High Court, contract analogy)**
-
-**Facts:** A railway contractor challenged a settlement alleging pressure.
-
-**Judgment:** The court referred the dispute to arbitration (private adjudication) without deciding whether pressure was used.
-
-**Principle:** A signature alone may not prove free consent.
-
-### 7. Conclusion
-
-The claim ends when the agreed condition is met. Pia required the repair, not just a promise.
+The settlement terms decide when the claim ends. Here, B agreed to accept payment, not just a promise to pay.
 
 ---
 
@@ -490,9 +477,18 @@ The claim ends when the agreed condition is met. Pia required the repair, not ju
 
 ## Rapid revision
 
+**One judgment and one illustration for all eight PYQs**
+
+| Section | What to remember |
+|---|---|
+| [4.1 — Modes of discharge](#lesson-4-1) | Explain all six grounds. Cite *Melepurath v. Gopalankutty Nair (1986)* under death only. |
+| [4.2 — Personal actions and death](#lesson-4-2) | Same case: defamation claim dismissed → claimant dies during appeal → appeal ends. A damages decree still in force may survive as part of the estate. |
+| [4.3 — Accord and satisfaction](#lesson-4-3) | Use the ₹5,000 bicycle settlement. No additional judgment is needed for this short note. |
+
+
 1. **Sony p. 21:** Section 306 — survival first, exceptions next. Melepurath: losing claimant’s appeal ends, but a decree still in force can be defended.
 2. **Procedure:** CPC Section 11 concerns issues already decided; Order XXII deals with death during a case. Limitation Act Sections 3 and 27 distinguish loss of the remedy from loss of the right.
-3. **Cue:** In Pia’s example, fitting the wheel settles the claim, not merely promising to fit it. *S.K. Sharma* illustrates a dispute about free consent.
+3. **Cue:** Accord = agreement. Satisfaction = agreed payment. A part payment alone does not necessarily settle the entire claim.
 
 ### Sources
 
@@ -500,4 +496,3 @@ The claim ends when the agreed condition is met. Pia required the repair, not ju
 - [Melepurath](https://indiankanoon.org/doc/930035/)
 - [Code of Civil Procedure](https://indiankanoon.org/doc/161831507/)
 - [Limitation Act](https://indiankanoon.org/doc/1317393/)
-- [S.K. Sharma](https://indiankanoon.org/doc/174516923/)
