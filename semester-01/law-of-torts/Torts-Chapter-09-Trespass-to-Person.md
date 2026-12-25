@@ -18,6 +18,17 @@ RTMNU · Three-year LL.B. · Semester I · Phase 1 · Sony Notes starts on print
 
 **Reading order:** Assault, battery and false imprisonment protect the person directly. Sony also places defamation here. It protects reputation, not bodily security. For the newspaper problem, read [innuendo](#lesson-9-9) before [the decision](#lesson-9-10).
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 9
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Cassidy v. Daily Mirror (1929) | Engagement photograph | [9.4](#lesson-9-4), [9.5](#lesson-9-5), [9.8](#lesson-9-8), [9.9](#lesson-9-9), [9.10](#lesson-9-10) | One publication illustrates identification, libel and innuendo. Apply it to the wife in the newspaper problem. It is not a slander or criminal case. |
+| Stephens v. Myers (1830) and Collins v. Wilcock (1984) | Fist vs. grip | [9.1](#lesson-9-1), [9.2](#lesson-9-2) | Immediate expectation of force versus actual unlawful contact. Use Collins for the three battery examples. |
+| Optional: V.J. Prakash (1982) | Public ridicule | [9.6](#lesson-9-6), [9.8](#lesson-9-8) | The court allowed damages without proof of special damage on those facts. Not every insult is slander. |
+| Optional: Subramanian Swamy v. Union of India (2016) | Speech vs. reputation | [9.5](#lesson-9-5) | The ruling concerned the former IPC. Cite BNS Section 356 separately for the offence today. |
+
 <a id="lesson-9-1"></a>
 
 ## 9.1 · Assault · short note

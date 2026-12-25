@@ -15,6 +15,16 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 | Nov 2022 | Q1(d) | 5* | p. 62 | Write short notes on any FOUR of the following : (d) Nuisance | [11.1](#topic-11-1) |
 | Summer 2025 NEP | Q1(f) | 5* | p. 62 | Write short notes on (any four) : (f) Nuisance. | [11.1](#topic-11-1) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 11
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Sturges v. Bridgman (1879) | Noise near consulting room | [11.1](#topic-11-1), [11.2](#topic-11-2), [11.3](#topic-11-3) | Private nuisance depends on context. Coming to the nuisance was no automatic defence. Reuse for injunction in Ch. 14. |
+| Optional: Attorney General v. PYA Quarries (1957) | Quarry dust and vibration | [11.2](#topic-11-2) | Public nuisance affects a class of people. Contrast interference with an individual’s use of land in Sturges. |
+| Lemmon v. Webb (1895) | Overhanging branches | [11.3](#topic-11-3) | Cutting back to the boundary from one’s own side illustrates limited self-help. Reuse in Ch. 14. |
+
 <a id="topic-11-1"></a>
 
 ## 11.1 · Nuisance — short note

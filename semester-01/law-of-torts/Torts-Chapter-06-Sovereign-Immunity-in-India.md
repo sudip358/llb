@@ -12,6 +12,17 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown.
 | Nov 2023 | Q5 | 10 | p. 26 | Can the state be made responsible for the commission of a Tort? Discuss with decided cases the relevance of the doctrine of sovereign immunity in India. | [6.1](#lesson-6-1) |
 | Nov 2022 | Q7 | 10 | p. 26 | Whether the doctrine of sovereign immunity is relevant today? Explain with the help of case laws. | [6.1](#lesson-6-1) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 6
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| P&O Steam Navigation (1861) → State of Rajasthan v. Vidhyawati (1962) | Horse → jeep | [6.1](#lesson-6-1) | Start the timeline with ordinary dockyard work. Reuse the jeep case in Ch. 7 for negligence during assigned work. |
+| Kasturi Lal v. State of U.P. (1965) | Seized gold | [6.1](#lesson-6-1) | Immunity succeeded in this civil claim. Do not extend it to every police act. |
+| Nilabati Behera v. State of Orissa (1993) | Custodial death | [6.1](#lesson-6-1) | Immunity could not defeat constitutional compensation under Article 21. Use for constitutional relief, not the ordinary civil action. |
+| N. Nagendra Rao (1994) | Fertiliser | [6.1](#lesson-6-1) | Contrast Kasturi Lal: lawful seizure did not excuse negligent storage. Use the full sequence for the development question. |
+
 <a id="lesson-6-1"></a>
 
 ## 6.1 · Can the State be liable in tort? Development and relevance of sovereign immunity

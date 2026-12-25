@@ -15,6 +15,17 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 | Nov 2022 | Q1(e) | 5* | p. 72 | Write short notes on any FOUR of the following : (e) Remoteness of damages | [13.1](#topic-13-1) |
 | Summer 2025 NEP | Q1(e) | 5* | p. 72 | Write short notes on (any four) : (e) Remoteness of Damages | [13.1](#topic-13-1) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 13
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| The Wagon Mound (No. 1) (1961) | Oil fire | [13.1](#topic-13-1), [13.2](#topic-13-2) | Contrast the historical directness test with reasonable foreseeability of the kind of harm. Use Wagon Mound for remoteness, not factual cause. |
+| Optional: Smith v. Leech Brain (1962) | Burn and cancer | [13.1](#topic-13-1) | Thin skull rule: once the kind of injury is foreseeable, unusual severity does not by itself reduce liability. |
+| Barnett v. Chelsea and Kensington Hospital (1969) | Arsenic | [13.2](#topic-13-2) | The patient would have died even with proper care. Reuse in Ch. 10 to show why breach alone is insufficient. |
+| McKew v. Holland, Hannen and Cubitts (1969) | Unsafe descent | [13.2](#topic-13-2), [13.3](#topic-13-3) | An unreasonable later act may break the causal chain. Not every later event does. |
+
 <a id="topic-13-1"></a>
 
 ## 13.1 · Remoteness of damage

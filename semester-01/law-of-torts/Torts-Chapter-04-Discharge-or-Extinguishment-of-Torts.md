@@ -17,6 +17,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 | Summer 2024 NEP | Q4 | 10 | p. 21 | What are the various modes of discharge of a tort ? | [4.1](#lesson-4-1) |
 | Summer 2025 NEP | Q1(c) | 5* | p. 21 | Write short notes on (any four) : (c) Accord and satisfaction | [4.3](#lesson-4-3) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 4
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Melepurath v. Gopalankutty Nair (1986) | Defamation appeal | [4.1](#lesson-4-1), [4.2](#lesson-4-2) | For death only: the unsuccessful claimant’s appeal ended on death. A damages decree still in force may survive. Reuse in Ch. 9 only for survival, not proof of defamation. |
+| Bicycle illustration, not a judgment | ₹5,000 | [4.1](#lesson-4-1), [4.3](#lesson-4-3) | Accord = settlement agreement. Satisfaction = agreed payment. No extra case needed. |
+
 <a id="lesson-4-1"></a>
 
 ## 4.1 · Modes of discharge, with special reference to death · essay

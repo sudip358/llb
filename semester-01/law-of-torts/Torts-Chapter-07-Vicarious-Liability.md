@@ -13,6 +13,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 | Nov 2022 | Q1(c) | 5* | p. 28 | Write short notes on any FOUR of the following : (c) Vicarious liability | [7.3](#lesson-7-3) |
 | Summer 2025 NEP | Q6 | 10 | p. 28 | Explain under what circumstances a master can be held liable for the tortious act of his servant ? What is the modern legal basis of such liability ? | [7.1](#lesson-7-1) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 7
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| State of Rajasthan v. Vidhyawati (1962) | Jeep returning from repairs | [7.1](#lesson-7-1), [7.2](#lesson-7-2), [7.3](#lesson-7-3) | Reuse Ch. 6: ordinary assigned work connected the driver’s negligence to the employer. |
+| Sitaram v. Santanuprasad (1966) | Taxi driving test | [7.1](#lesson-7-1), [7.3](#lesson-7-3) | Contrast Vidhyawati: ownership alone did not prove authority for that use. |
+
 <a id="lesson-7-1"></a>
 
 ## 7.1 · When is a master liable for a servant’s tort? Conditions and modern basis

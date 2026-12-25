@@ -14,6 +14,15 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred: Q1 gives 
 | Summer 2024 NEP | Q1(e) | 5* | p. 30 | Write short notes on (any four) : (e) Trespass to Land | [8.1](#lesson-8-1) |
 | Summer 2024 NEP | Q9(a) | Shared† | p. 34 | Write short notes on : (a) Trespass-ab-initio | [8.4](#lesson-8-4) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 8
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Rame Gowda v. M. Varadappa Naidu (2003) | Disputed land | [8.1](#lesson-8-1), [8.2](#lesson-8-2), [8.3](#lesson-8-3) | Settled possession is protected against force. Reuse in Ch. 14 for limits on re-entry. |
+| Six Carpenters’ Case (1610) | Unpaid bill | [8.4](#lesson-8-4) | Reuse Ch. 2 terminology: non-payment was nonfeasance, not the positive abuse needed for trespass from the beginning. |
+
 <a id="lesson-8-1"></a>
 
 ## 8.1 · Trespass to land · short note

@@ -23,6 +23,17 @@ The six 10-mark questions and two short notes total **70 marks offered across si
 
 **Start with 3.1.** It covers the general question asked in three papers. For consent, use 3.2 for a short note, 3.3 for limitations and 3.4 for knowledge versus consent. Do not write all three in the exam.
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 3
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Smith v. Baker (1891) | Falling stone | [3.1](#defence-1), [3.2](#defence-2), [3.3](#defence-3), [3.4](#defence-4) | Knowledge alone is not consent. Contrast Morris v. Murray (1991): the passenger freely accepted the obvious flying risk. |
+| Samira Kohli (2008) | Surgery | [3.3](#defence-3) | Reuse Ch. 2 for the scope of consent. |
+| Nichols v. Marsland (1876) and Stanley v. Powell (1891) | Rain vs. ricochet | [3.1](#defence-1), [3.5](#defence-5) | Nichols: extraordinary natural forces. Stanley: unavoidable accident without negligence. Only Nichols illustrates the Act of God exception in Ch. 12. |
+| Cope v. Sharpe (No. 2) (1912) | Fire | [3.1](#defence-1), [3.6](#defence-6) | Urgent danger justified entry onto land. Reuse in Ch. 8 to explain lawful justification. |
+
 <a id="defence-1"></a>
 
 ## 3.1 · What general defences can a defendant raise in tort?

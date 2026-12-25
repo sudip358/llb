@@ -14,6 +14,17 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 | Summer 2024 NEP | Q8 | 10 | p. 23 | Can a married woman sue and be sued – Explain with reference to the doctrine of "unity of spouses". | [5.4](#lesson-5-4) |
 | Summer 2025 NEP | Q8 | 10 | p. 23 | Discuss minor's right to sue and be sued. | [5.5](#lesson-5-5) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 5
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Nagaiah v. Chowdamma (2018) | Minor brother | [5.1](#lesson-5-1), [5.3](#lesson-5-3), [5.5](#lesson-5-5) | A suitable next friend generally needs no prior appointment. Contrast a minor defendant’s court-appointed guardian. |
+| Ethiopian Airlines v. Ganesh Narain Saboo (2011) | Damaged cargo | [5.1](#lesson-5-1), [5.2](#lesson-5-2) | Section 86 consent was not needed in those consumer proceedings. This is not the Indian State liability issue in Ch. 6. |
+| Optional: Pratibha Rani v. Suraj Kumar (1985) | Stridhan | [5.4](#lesson-5-4) | Marriage did not transfer ownership. The Court restored a criminal complaint, not a tort award. |
+| Contract Act, Section 11 | Minor’s contract | [5.5](#lesson-5-5) | A minor generally lacks capacity to contract. Minority does not bar liability for an independent tort. |
+
 <a id="lesson-5-1"></a>
 
 ## 5.1 · Who can sue and who may not be sued? · essay

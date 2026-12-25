@@ -16,6 +16,16 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 | Summer 2024 NEP | Q6 | 10 | pp. 76, 80 | Discuss briefly the various remedies available in Law of Torts. | [14.1](#topic-14-1) |
 | Summer 2025 NEP | Q7 | 10 | p. 76 | What is the difference between the terms "Damage" and "Damages"? Discuss various kinds of damages. | [14.2](#topic-14-2) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 14
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Sturges v. Bridgman (1879) and Lemmon v. Webb (1895) | Noise vs. branches | [14.1](#topic-14-1) | Reuse Ch. 11: a court injunction is judicial relief; cutting branches back to the boundary illustrates lawful abatement. |
+| Ashby v. White (1703) | Vote refused | [14.1](#topic-14-1), [14.2](#topic-14-2) | Reuse Ch. 1: nominal damages recognise a violated right without measurable loss. |
+| Optional: Rookes v. Barnard (1964) | Exceptional punishment | [14.2](#topic-14-2) | Use for the narrow English categories of exemplary damages. Aggravated damages instead compensate additional injury. |
+
 <a id="topic-14-1"></a>
 
 ## 14.1 · Judicial and extra-judicial remedies available to a plaintiff

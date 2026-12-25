@@ -18,6 +18,17 @@ Summer 2024 (11032), Winter 2024 (11537), Summer 2025 (11537) and Winter 2025 (1
 | Summer 2024 NEP | Q5 | 10 | pp. 65, 67 | Explain the rule of strict liability laid down in Rylands Vs. Fletcher. Is it applied in India ? | [12.4](#topic-12-4) |
 | Summer 2025 NEP | Q1(b) | 5* | p. 70 | Write short notes on (any four) : (b) Principle of no fault Liability | [12.5](#topic-12-5) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 12
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Rylands v. Fletcher (1868) | Reservoir | [12.2](#topic-12-2), [12.3](#topic-12-3), [12.4](#topic-12-4) | Start with accumulation, non-natural use, escape and damage. Reuse from Ch. 1; explain exceptions separately. |
+| M.C. Mehta v. Union of India (1987) | Oleum gas | [12.1](#topic-12-1), [12.4](#topic-12-4), [12.5](#topic-12-5) | Hazardous enterprises face absolute liability without Rylands exceptions. Reuse in Chs. 1 and 2. Do not confuse this with statutory compensation. |
+| Nichols v. Marsland (1876) | Exceptional rain | [12.3](#topic-12-3), [12.4](#topic-12-4) | Reuse Ch. 3 for the Act of God exception to strict liability, not absolute liability. |
+| Motor Vehicles Act, Section 164 | Statutory no-fault route | [12.5](#topic-12-5) | Use the provision for death or grievous hurt without proving fault. Mehta is not its source. |
+
 <a id="topic-12-1"></a>
 
 ## 12.1 · Absolute liability in India

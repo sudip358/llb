@@ -29,6 +29,18 @@ Evolution: p. 2. Ubi jus ibi remedium: related heading, essential elements, p. 7
 Related, counted in Ch. 2 only: Summer 2025 NEP Q3, 10 marks total — define tort (p. 1) and explain mental elements (p. 14).
 
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 1
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Donoghue v. Stevenson (1932) | Ginger beer | [1.1](#lesson-1-1), [1.1A](#lesson-1-1a), [1.1B](#lesson-1-1b), [1.2](#lesson-1-2), [1.2A](#lesson-1-2a), [1.8](#lesson-1-8) | A manufacturer can owe a consumer a duty without a contract. Reuse for negligence in Ch. 10. |
+| Ashby v. White (1703) | Vote refused | [1.4](#lesson-1-4), [1.4A](#lesson-1-4a), [1.6](#lesson-1-6), [1.6A](#lesson-1-6a), [1.6B](#lesson-1-6b) | Violation of the voting right supported an action without financial loss. Reuse for nominal damages in Ch. 14. |
+| Gloucester Grammar School (1410) | Lower fees | [1.5](#lesson-1-5), [1.6A](#lesson-1-6a), [1.6B](#lesson-1-6b) | Contrast with Ashby: lawful competition caused loss but violated no right. |
+| Rylands v. Fletcher (1868) and M.C. Mehta v. Union of India (1987) | Water vs. gas | [1.2](#lesson-1-2), [1.3A](#lesson-1-3a) | Use both for evolution. Use Mehta for Indian adaptation, not as a mere application of Rylands. Reuse in Chs. 2 and 12. |
+| Optional: Air Carrying Corporation (1964) | Gap in law | [1.3](#lesson-1-3), [1.3A](#lesson-1-3a) | English rules may guide Indian courts where suitable. They cannot override legislation. |
+
 <a id="lesson-1-1"></a>
 
 ## 1.1 · Define tort, explain its characteristics and distinguish it from crime and breach of contract

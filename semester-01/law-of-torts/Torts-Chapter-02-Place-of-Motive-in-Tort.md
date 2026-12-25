@@ -15,6 +15,18 @@ NEP = CBCS NEP. November 2022 and 2023: scheme unknown. 5* = inferred (Q1: any f
 | Summer 2024 NEP | Q1(b) | 5* | p. 15 | Write short notes on (any four) : (b) Malfeasance, Misfeasance and Non-feasance | [2.5](#lesson-2-5) |
 | Summer 2025 NEP | Q3 | 10 | p. 14 | Define Tort. Explain the position of mental elements in tort. | [2.4](#lesson-2-4) |
 
+<a id="reusable-cases"></a>
+
+## Reusable cases for Chapter 2
+
+| Case or provision | Memory cue | Answer | Point to use in the exam |
+|---|---|---|---|
+| Samira Kohli v. Dr. Prabha Manchanda (2008) | Additional surgery | [2.1](#lesson-2-1), [2.2](#lesson-2-2), [2.4](#lesson-2-4) | A helpful motive cannot replace consent to a different, non-emergency operation. Reuse in Ch. 3. |
+| West Bengal State Electricity Board v. Dilip Kumar Ray (2006) | Disciplinary action | [2.1](#lesson-2-1), [2.2](#lesson-2-2), [2.3](#lesson-2-3) | Improper motive needs evidence. For legal malice, explain the absence of lawful excuse. |
+| Optional: Christie v. Davey (1893) | Retaliatory noise | [2.2](#lesson-2-2), [2.3](#lesson-2-3) | Deliberate annoyance can matter in nuisance. Reuse in Ch. 11. |
+| Rylands (1868) and M.C. Mehta (1987) | Water vs. gas | [2.4](#lesson-2-4) | Neither rule requires proof of negligence. Distinguish strict from absolute liability as in Ch. 12. |
+| Trench illustration, not a judgment | Digging and barriers | [2.5](#lesson-2-5) | Illegal digging = malfeasance. Faulty barrier = misfeasance. No required barrier = nonfeasance. |
+
 <a id="lesson-2-1"></a>
 
 ## 2.1 · Intention, malice and motive · essay
