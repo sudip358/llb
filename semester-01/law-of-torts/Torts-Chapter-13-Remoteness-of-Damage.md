@@ -287,66 +287,257 @@ Winter 2024 CBCS NEP · Q1(f) · 5 marks inferred
 
 ### What does this question mean?
 
-How do you show that the defendant’s mistake actually caused the injury? Start by asking: **Would the same harm have happened if the defendant had taken proper care?**
+The examiner wants you to explain three things:
+
+1. **Meaning:** What is the connection between the wrongful act of a person and the injury suffered by another person?
+2. **Tests of causation:** How does the court determine whether the defendant's wrongful act actually caused the injury?
+3. **Intervening acts:** What happens if another independent event occurs between the wrongful act and the injury?
+
+**In simple words:** Just because a person made a mistake and someone suffered an injury afterwards, does it mean that the mistake was responsible for the injury?
+
+The law requires proof of a **cause-and-effect relationship**.
+
+---
 
 ### 1. Introduction
 
-A careless act followed by an injury does not automatically establish liability.
+Under the Law of Torts, particularly in cases of negligence, merely proving that a person committed a wrongful act is not sufficient to establish liability.
 
-### 2. Meaning
+The plaintiff must also prove that the wrongful act of the defendant caused the injury or damage suffered by him.
 
-**Causation** means the link between the defendant’s wrongful conduct and the harm suffered by the claimant.
+### 2. Meaning of Doctrine of Causation
 
-### 3. How causation is established
+The doctrine (legal principle) of causation refers to the connection between the wrongful act or omission (failure to perform a duty) of the defendant and the damage suffered by the plaintiff.
 
-1. **Factual causation** (the “but for” test): Imagine that the defendant had taken proper care. Would the same injury still have happened?
+There must be a **causal connection (relationship between cause and effect)** between the wrongful act and the injury suffered.
 
-2. **Effect of the answer:** If yes, the breach usually did not cause the injury. If proper care would have prevented it, the breach was a cause of the injury.
+- **Cause:** Wrongful act or negligence of the defendant.
+- **Effect:** Injury or damage suffered by the plaintiff.
 
-3. **Intervening events:** A new and independent event may break the chain of causation. An ordinary attempt to escape danger usually does not.
+### 3. Types and Tests of Causation
 
-4. **Remoteness:** The court also asks whether a reasonable person could have expected this kind of harm, even if the exact result was unexpected.
+#### A. Factual Causation (But For Test)
 
-### 4. Illustration
+Factual causation determines whether the defendant's wrongful act actually caused the injury.
 
-A shopkeeper leaves a loose step unrepaired. A customer trips on it and breaks her wrist. She would not have fallen if the step had been secure.
+The court applies the **“But For Test”** by asking the following question:
+
+> Would the injury have occurred if the defendant had not committed the wrongful act?
+
+- **If YES:** The injury would have occurred anyway. Factual causation is generally not established.
+- **If NO:** The injury would not have occurred without the wrongful act. Factual causation is established.
+
+**Example:** A negligently jumps a red traffic signal and hits B. If A had stopped at the signal, the accident would not have occurred. Therefore, A's negligence caused B's injury.
+
+**Landmark Case:** *Barnett v. Chelsea and Kensington Hospital (1969).*
+
+#### B. Legal Causation (Proximate Cause)
+
+Legal causation determines whether the defendant should be held legally responsible for the damage caused by his wrongful act.
+
+Even if factual causation is established, the defendant may not be liable if the damage is too remote or the chain of causation has been broken.
+
+The court considers:
+
+1. **Reasonable Foreseeability:** Whether a reasonable person could have anticipated the kind of damage caused.
+2. **Continuity of Causation:** Whether the connection between the wrongful act and the injury remains unbroken.
+
+**Example:** A negligently hits B's motorcycle. B suffers a fractured leg. Physical injury is a reasonably foreseeable consequence of such an accident. Therefore, A may be held legally liable.
+
+**Landmark Case:** *The Wagon Mound (1961)* — concerning remoteness of damage.
+
+#### C. Novus Actus Interveniens (New Intervening Act)
+
+This is an important principle relating to the chain of causation.
+
+- **Novus:** New.
+- **Actus:** Act.
+- **Interveniens:** Intervening (coming in between).
+
+It means **a new and independent act which breaks the chain of causation between the original wrongful act and the subsequent injury.**
+
+When such an act occurs, the original wrongdoer may not be held liable for the additional damage caused by the new act.
+
+**Example:** A negligently injures B's leg. Despite knowing that his leg is weak, B later takes an unnecessary and highly unreasonable risk while climbing down steep stairs without assistance and suffers a fresh injury.
+
+A may remain liable for the original injury but may not be liable for the subsequent injury.
+
+**Landmark Case:** *McKew v. Holland, Hannen and Cubitts (1969).*
+
+### 4. Difference Between Factual and Legal Causation
+
+| Basis | Factual Causation | Legal Causation |
+|---|---|---|
+| Meaning | Determines whether the wrongful act actually caused the injury. | Determines whether the defendant should be legally responsible for the injury. |
+| Main question | Did the defendant cause the damage? | Should the defendant be held liable for the damage? |
+| Test | But For Test. | Remoteness and intervening causes. |
+| Focus | Actual cause of injury. | Legal extent of responsibility. |
+| Example | Negligent driving caused an accident. | Whether the resulting loss is legally recoverable. |
+
+### 5. Illustration
+
+A shopkeeper notices that a step at the entrance of his shop is broken. Despite knowing about the danger, he fails to repair it or warn customers.
+
+B enters the shop, trips over the broken step and fractures her wrist.
+
+The court will consider the following:
+
+1. **Wrongful omission:** The shopkeeper failed to repair the dangerous step or provide a warning.
+2. **Factual causation:** If the step had been repaired, B would not have fallen.
+3. **Legal causation:** A customer falling and suffering a fracture was reasonably foreseeable.
+4. **Intervening act:** No independent event broke the chain of causation.
+
+Therefore, the shopkeeper may be held liable for B's injury.
 
 #### Visual Explanation
 
 ```text
-Customer falls on a loose step
-              ↓
-Would a secure step have prevented the fall?
-├─ No  → Factual causation usually fails
-└─ Yes → Factual causation supported
-         └─ Check later events and remoteness
+           Shopkeeper fails to repair step
+                          │
+                   Customer falls
+                          │
+                   Fractured wrist
+                          │
+                FACTUAL CAUSATION
+                    (But For Test)
+                          │
+          Would B have fallen if the step
+                 had been repaired?
+                          │
+              ┌───────────┴───────────┐
+              │                       │
+             YES                      NO
+              │                       │
+      Factual causation       Factual causation
+       generally fails           established
+                                      │
+                              LEGAL CAUSATION
+                                      │
+                          Was injury foreseeable?
+                                     YES
+                                      │
+                          Any independent event
+                           breaking the chain?
+                                      NO
+                                      │
+                            Liability established
+                         if other elements are met
 ```
 
-### 5. Case law – Barnett v. Chelsea and Kensington Hospital (1969)
+### 6. Landmark Case Laws
 
-**Facts:** A hospital sent a poisoned patient home without examination.
+#### A. Barnett v. Chelsea and Kensington Hospital (1969) — But For Test
 
-**Judgment:** The claim failed because proper treatment would not have saved him.
+**Facts:** A person suffering from vomiting and severe stomach pain approached a hospital. The doctor failed to examine him and advised him to go home. The patient later died due to arsenic poisoning.
 
-**Principle:** Breach and causation require separate proof.
+**Judgment:** The court held that although the hospital was negligent, it was not liable for the patient's death because medical evidence established that the patient would have died even if proper treatment had been provided in time.
 
-### 6. Conclusion
+**Principle:** Mere negligence is not sufficient to establish liability. The negligence must have caused the injury or death.
 
-In negligence, the claimant must show that the breach made a difference to the outcome.
+#### B. McKew v. Holland, Hannen and Cubitts (1969) — Intervening Act
+
+**Facts:** The plaintiff suffered an injury at work due to the defendant's negligence, which weakened his leg. Later, he attempted to descend a steep staircase without a handrail or assistance. His leg gave way, and he suffered another injury.
+
+**Judgment:** The House of Lords held that the plaintiff's unreasonable conduct broke the chain of causation. The defendant was not liable for the subsequent injury.
+
+**Principle:** A new and sufficiently independent act may break the chain of causation and relieve the original wrongdoer from liability for additional damage.
+
+### 7. Conclusion
+
+The doctrine of causation establishes the relationship between the wrongful act of the defendant and the injury suffered by the plaintiff.
+
+A person cannot generally be held liable for negligence unless his wrongful act actually caused the injury and the damage is not too remote. An independent intervening act may also break the chain of causation.
 
 ---
 
-### Memory Trick
+### Memory Tricks
 
-| Remember | Hindi cue | What it means |
+#### 1. Understand the Legal Terms
+
+| Legal Term | Simple Meaning | Hindi Meaning |
 |---|---|---|
-| Breach | Kya galti hui? | Identify the failure. |
-| But for | Galti na hoti toh? | Would the injury still have happened? |
-| Later event | Beech mein kya hua? | Check for an independent cause. |
+| **Doctrine** | Legal principle | Kanooni siddhant |
+| **Causation** | Relationship between cause and effect | Kaaran aur parinaam ka sambandh |
+| **Omission** | Failure to perform a duty | Jo kaam karna tha, woh nahi kiya |
+| **Factual Causation** | Actual cause of injury | Chot asal mein kis wajah se lagi? |
+| **Legal Causation** | Legal responsibility for injury | Kanooni zimmedari kiski hai? |
+| **Foreseeability** | Ability to anticipate something | Pehle se andaaza laga pana |
+| **Intervening Act** | New independent act coming in between | Beech mein koi nayi ghatna hona |
+| **Chain of Causation** | Connected sequence of causes and effects | Kaaran aur parinaam ki kadi |
 
-**Golden line for examination:** An event that happened first did not necessarily cause what happened next.
+#### 2. Remember the Three Principles — **F L I**
 
-**Exam tip:** In Barnett, separate the hospital’s failure to examine the patient from the evidence about whether treatment could have saved him.
+| Letter | Principle | Hindi Memory Trick |
+|---|---|---|
+| **F** | Factual Causation | Kya chot isi galti se lagi? |
+| **L** | Legal Causation | Kya is galti ke liye kanooni zimmedari banti hai? |
+| **I** | Intervening Act | Kya beech mein koi nayi ghatna hui jisne sambandh tod diya? |
+
+#### 3. Easiest Way to Remember the But For Test
+
+Ask yourself:
+
+**“Agar defendant galti nahi karta, toh bhi kya nuksan hota?”**
+
+| Answer | Meaning | Result |
+|---|---|---|
+| **YES** | Galti nahi karta, phir bhi nuksan hota. | Factual causation generally fails. |
+| **NO** | Galti nahi karta, toh nuksan nahi hota. | Factual causation established. |
+
+#### 4. Difference Between Causation and Remoteness of Damage
+
+This distinction is particularly important because both topics are covered under Chapter 13.
+
+| Basis | Doctrine of Causation | Remoteness of Damage |
+|---|---|---|
+| Section | 13.2 | 13.1 |
+| Meaning | Determines the connection between the wrongful act and injury. | Determines the legal limits of recoverable damage. |
+| Main question | Who or what caused the damage? | How far does liability extend? |
+| Main test | But For Test for factual causation. | Reasonable Foreseeability Test in negligence. |
+| Landmark case | Barnett v. Chelsea Hospital | The Wagon Mound |
+| Hindi | Nuksan kis wajah se hua? | Kitne door tak zimmedari hai? |
+
+##### Visual Connection Between Both Doctrines
+
+```text
+                   Wrongful Act
+                        │
+                   Damage Occurs
+                        │
+                    CAUSATION
+                        │
+             Did the act cause damage?
+                        │
+                       YES
+                        │
+                   REMOTENESS
+                        │
+              Was the kind of damage
+                   foreseeable?
+                        │
+                       YES
+                        │
+              Recoverable Damage
+            (if other requirements met)
+```
+
+#### 5. Remember the Case Laws
+
+| Case | Remember | Principle |
+|---|---|---|
+| **Barnett v. Chelsea Hospital** | Poisoned patient → Negligent doctor → Death unavoidable | But For Test |
+| **The Wagon Mound** | Oil → Fire → Unexpected damage | Reasonable foreseeability |
+| **McKew v. Holland** | Weak leg → Staircase → Second injury | Intervening act |
+
+##### Golden Line for Examination
+
+> **Mere proof of negligence is not sufficient. The plaintiff must establish a causal connection between the defendant's negligence and the damage suffered.**
+
+*Sirf galti saabit karna kaafi nahi hai. Yeh bhi saabit karna zaroori hai ki nuksan usi galti ki wajah se hua hai.*
+
+---
+
+**Exam tip:** Since this question appeared as a 5-mark short note, concentrate on the meaning, But For Test, legal causation, intervening act, one illustration and *Barnett v. Chelsea Hospital*. The expanded explanation and comparison tables are for understanding and revision.
 
 **Quick revision:** Would the result change without the breach?
 
