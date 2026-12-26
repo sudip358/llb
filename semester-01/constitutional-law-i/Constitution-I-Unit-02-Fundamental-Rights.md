@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 25–41
 
-[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
+[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -408,4 +408,393 @@ You do not need three different answers.
 
 ---
 
-**Unit II Progress: 3/11 PYQs covered.**
+**Unit II Progress: 5/11 PYQs covered.**
+
+---
+
+<a id="answer-2-2"></a>
+
+# 2.2 — Article 13: Laws Inconsistent with Fundamental Rights
+
+## Previous Year Questions (PYQs)
+
+| Section | Examination | Question | Marks |
+|---|---|---|---:|
+| 2.2 | November 2023 – Q6 | The Indian Constitution defines Law and also provides when such law can be declared inconsistent. Elaborately discuss the concept under Article 13 of the Constitution. | 10 |
+| 2.2A | Winter 2024 – Q1(f) | Laws in derogation with fundamental rights. | 5* |
+
+**Sony Notes:** Pages 35, 37, 39 and 40  
+**Relevant Article:** Article 13
+
+*Five marks inferred. November 2023 examination scheme unconfirmed.*
+
+## What does this question mean?
+
+Suppose tomorrow Parliament passes a law saying:
+
+> Nobody is allowed to criticise the Government.
+
+But Article 19(1)(a) guarantees freedom of speech and expression.
+
+Which will prevail — the law made by Parliament or the Fundamental Right guaranteed by the Constitution?
+
+**The Constitution will prevail.** A blanket prohibition of this kind would violate freedom of speech, and the court can declare it unconstitutional.
+
+This is the basic purpose of Article 13.
+
+### Difficult Words Made Simple
+
+| Legal Term | Simple Meaning | Hindi |
+|---|---|---|
+| Inconsistent | Conflicting with something | Takraav hona |
+| Derogation | Taking away or reducing a right | Adhikar kam karna |
+| Abridge | Restrict or reduce | Seemit karna |
+| Void | Legally ineffective | Kanooni roop se amaanya |
+| Repeal | Formally cancel a law | Kanoon hata dena |
+| Severability | Separating the invalid part | Galat hissa alag karna |
+| Eclipse | Temporarily overshadowed | Grahan lagna |
+| Judicial Review | Court examining the validity of a law | Kanoon ki jaanch |
+
+---
+
+# 2.2 — Article 13: Meaning of Law and Inconsistency with Fundamental Rights
+
+**November 2023 – Q6 | 10 Marks**
+
+## Actual Examination Answer
+
+### 1. Introduction
+
+Article 13 of the Indian Constitution protects the Fundamental Rights guaranteed under Part III of the Constitution.
+
+It provides that any law which violates Fundamental Rights shall be void (legally ineffective) to the extent of such violation.
+
+Article 13 is an important constitutional basis of Judicial Review (power of courts to examine the validity of laws).
+
+### 2. Meaning of Law — Article 13(3)
+
+The term Law under Article 13 has a wide meaning. It is not restricted to laws passed by Parliament or State Legislatures.
+
+It includes:
+
+| Type | Meaning |
+|---|---|
+| Ordinance | Temporary legislation issued by the President or Governor. |
+| Order | Legally enforceable direction. |
+| Bye-law | Rule made by a local or authorised body. |
+| Rule | Detailed provision for implementing a law. |
+| Regulation | Legally binding provision controlling an activity. |
+| Notification | Official declaration having legal effect. |
+| Custom or Usage | Established practice having the force of law. |
+
+The expression **"laws in force"** also includes laws made by competent authorities before the commencement of the Constitution which had not been repealed, even if they were not operating everywhere at that time.
+
+### 3. Pre-Constitutional Laws — Article 13(1)
+
+Pre-Constitutional laws are laws existing before 26 January 1950.
+
+If any such law is inconsistent with Fundamental Rights, it becomes void to the extent of inconsistency.
+
+However, it does not automatically become invalid for the period before the Constitution came into force.
+
+### 4. Post-Constitutional Laws — Article 13(2)
+
+The State shall not make any law which takes away or abridges (reduces) Fundamental Rights.
+
+Any law made in violation of this provision shall be void from the beginning to the extent of such violation.
+
+However, reasonable restrictions permitted by the Constitution remain valid.
+
+### 5. Constitutional Amendments — Article 13(4)
+
+Article 13(4), inserted by the 24th Constitutional Amendment Act, 1971, provides that Article 13 shall not apply to constitutional amendments made under Article 368.
+
+However, Parliament cannot destroy the basic structure of the Constitution.
+
+### 6. Doctrines Developed Under Article 13
+
+#### A. Doctrine of Severability
+
+When only a particular part of a law violates Fundamental Rights, the court may separate the unconstitutional portion and preserve the remaining law if it can operate independently as intended.
+
+#### B. Doctrine of Eclipse
+
+A pre-Constitutional law inconsistent with Fundamental Rights may become dormant (temporarily ineffective) and may become enforceable again when the inconsistency is removed.
+
+### 7. Landmark Case Laws
+
+#### A. Bhikaji Narain Dhakras v. State of Madhya Pradesh (1955)
+
+**Facts:** A pre-Constitutional transport law permitted the Government to establish a monopoly over road transport, restricting private transport operators.
+
+**Judgment:** The Supreme Court held that the First Constitutional Amendment, 1951 removed the inconsistency with Article 19 and allowed the law to operate again.
+
+**Principle:** An inconsistent pre-Constitutional law may become temporarily ineffective instead of being completely destroyed.
+
+#### B. Shreya Singhal v. Union of India (2015)
+
+**Reuse from Unit IV.**
+
+**Facts:** Section 66A of the Information Technology Act, 2000 provided punishment for certain online messages using vague (unclear) expressions.
+
+**Judgment:** The Supreme Court declared Section 66A unconstitutional for violating freedom of speech under Article 19(1)(a). The entire Act was not invalidated.
+
+**Principle:** An unconstitutional provision may be declared void while the remaining independent provisions continue to operate.
+
+### 8. Conclusion
+
+Article 13 maintains the supremacy of the Constitution and protects Fundamental Rights against unconstitutional laws made by the State.
+
+---
+
+# Visual Explanation — Complete Article 13
+
+```text
+                       ARTICLE 13
+                           │
+        ┌──────────┬───────┴───────┬──────────┐
+        │          │               │          │
+     13(1)       13(2)           13(3)      13(4)
+        │          │               │          │
+    Old Laws    New Laws        Meaning   Constitutional
+                                 of Law     Amendments
+        │          │               │          │
+   Before 1950  From 1950       Wide       Article 368
+                               Meaning
+        │          │
+        └────┬─────┘
+             │
+     Cannot Violate
+    Fundamental Rights
+```
+
+# Most Important Difference — Article 13(1) vs. Article 13(2)
+
+| Basis | Article 13(1) | Article 13(2) |
+|---|---|---|
+| Meaning | Pre-Constitutional laws | Post-Constitutional laws |
+| Time | Before 26 January 1950 | From commencement of Constitution |
+| Original position | May have been valid when enacted | Invalid from inception to the extent of violation |
+| Effect | Becomes unenforceable to the extent of inconsistency | Cannot validly take away Fundamental Rights |
+| Main example | Doctrine of Eclipse | Section 66A of IT Act |
+| Case | Bhikaji | Shreya Singhal |
+
+---
+
+# Practical Illustration — Understand Both Doctrines
+
+## A. Doctrine of Severability
+
+Suppose Parliament passes a law containing five sections.
+
+Out of these, only Section 3 violates Fundamental Rights, and the remaining sections can function independently.
+
+```text
+                  ORIGINAL LAW
+                       │
+       ┌───────┬───────┼───────┬───────┐
+       │       │       │       │       │
+     Sec 1   Sec 2   Sec 3   Sec 4   Sec 5
+       │       │       │       │       │
+     Valid   Valid  Invalid  Valid   Valid
+                       │
+                    Removed
+                       ↓
+             Remaining Law Survives
+```
+
+**Hindi:** Pura kanoon nahi hataenge, sirf galat hissa hataenge.
+
+**Memory:** Severability = Separate.
+
+## B. Doctrine of Eclipse
+
+Suppose a law was valid in 1948 but became inconsistent with Fundamental Rights in 1950.
+
+Later, a constitutional amendment removes the inconsistency.
+
+```text
+                1948 — Valid Law
+                        ↓
+             1950 — Constitution
+                        ↓
+          Conflicts with Fundamental Rights
+                        ↓
+              Law Becomes Dormant
+                        ↓
+            Inconsistency Removed
+                        ↓
+               Law May Operate Again
+```
+
+**Hindi:** Kanoon mara nahi hai, sirf uspar grahan laga hai.
+
+**Memory:** Eclipse = Sleeping law.
+
+---
+
+<a id="answer-2-2a"></a>
+
+# 2.2A — Laws in Derogation of Fundamental Rights (5 Marks)
+
+**Winter 2024 – Q1(f)**
+
+## What does this question mean?
+
+**Derogation** means taking away or reducing a legal right.
+
+The examiner is asking what happens when a law violates Fundamental Rights.
+
+## Actual Examination Answer
+
+### 1. Introduction
+
+Article 13 of the Indian Constitution protects Fundamental Rights against inconsistent laws.
+
+The term derogation means taking away or reducing a legally protected right.
+
+### 2. Pre-Constitutional Laws — Article 13(1)
+
+All laws existing before 26 January 1950 become void to the extent that they are inconsistent with Fundamental Rights.
+
+However, they are not automatically invalid for the period before the Constitution came into force.
+
+### 3. Post-Constitutional Laws — Article 13(2)
+
+The State cannot make any law which takes away or abridges Fundamental Rights in violation of the Constitution.
+
+Such laws are void from the beginning to the extent of the violation.
+
+### 4. Meaning of Law — Article 13(3)
+
+Law includes ordinances, orders, bye-laws, rules, regulations, notifications and customs or usages having the force of law.
+
+### 5. Illustration
+
+If only one independent section of an Act violates Fundamental Rights, the court may declare that section void while allowing the remaining law to continue.
+
+### 6. Landmark Case — Shreya Singhal v. Union of India (2015)
+
+**Facts:** Section 66A of the Information Technology Act punished certain online messages using vague expressions.
+
+**Judgment:** The Supreme Court struck down Section 66A for violating Article 19(1)(a).
+
+**Principle:** An unconstitutional provision may be invalidated without striking down the entire Act.
+
+### 7. Conclusion
+
+Article 13 ensures that ordinary laws remain subject to Fundamental Rights.
+
+---
+
+# Article 13(4) — Reuse Kesavananda Bharati
+
+We have already studied this judgment in Unit I.
+
+### Kesavananda Bharati v. State of Kerala (1973)
+
+**Facts:** The head of a Kerala religious institution challenged land reform laws and constitutional amendments affecting Parliament's amending power.
+
+**Judgment:** The Supreme Court held that Parliament could amend the Constitution but could not destroy its basic structure.
+
+**Principle:** Parliament's power to amend the Constitution is wide but not unlimited.
+
+```text
+              Constitutional Amendment
+                         │
+                     Article 368
+                         ↓
+              Parliament Can Amend
+                         │
+             ┌───────────┴───────────┐
+             │                       │
+      Basic Structure Safe     Basic Structure Destroyed
+             │                       │
+       May Be Valid                Invalid
+```
+
+---
+
+# Reusable Case Law Strategy
+
+| Case | Memory | Application | Already Studied |
+|---|---|---|---|
+| **Bhikaji (1955)** | Transport monopoly | Article 13, Doctrine of Eclipse | New |
+| **Shreya Singhal (2015)** | Section 66A | Article 13, Judicial Review, Severability illustration | Unit IV |
+| **Kesavananda Bharati (1973)** | Basic structure | Article 13(4), Judicial Review | Unit I |
+
+**Only one new judgment to memorise — Bhikaji Narain Dhakras.**
+
+This judgment will also be used in Section 2.4, Doctrine of Eclipse.
+
+---
+
+# Memory Tricks
+
+## 1. Four Clauses of Article 13
+
+| Clause | Meaning | Hindi |
+|---|---|---|
+| **13(1)** | Old laws | Purane kanoon |
+| **13(2)** | New laws | Naye kanoon |
+| **13(3)** | Meaning of law | Kanoon ka matlab |
+| **13(4)** | Constitutional amendments | Samvidhan mein badlav |
+
+```text
+       1 → OLD
+       2 → NEW
+       3 → MEANING
+       4 → AMENDMENT
+```
+
+## 2. Two Doctrines
+
+| Doctrine | English Memory | Hindi Memory |
+|---|---|---|
+| Severability | Separate the invalid part | Galat hissa alag karo |
+| Eclipse | Dormant law | Kanoon par grahan |
+
+---
+
+# Connect Article 12 and Article 13
+
+```text
+                  ARTICLE 12
+                 Who is State?
+                       ↓
+                  ARTICLE 13
+              What law is valid?
+                       ↓
+                  ARTICLE 14
+             Is the law arbitrary?
+                       ↓
+                  ARTICLE 19
+           Does it restrict freedom?
+                       ↓
+                  ARTICLE 21
+          Does it violate life or liberty?
+                       ↓
+               JUDICIAL REVIEW
+```
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 13 | Protection against unconstitutional laws |
+| Article 13(1) | Pre-Constitutional laws |
+| Article 13(2) | Post-Constitutional laws |
+| Article 13(3) | Wide meaning of law |
+| Article 13(4) | Constitutional amendments |
+| Article 368 | Amendment procedure |
+| 24th Amendment | 1971 |
+| First Amendment | 1951 |
+| Eclipse | Temporarily ineffective |
+| Severability | Separate invalid part |
+| Bhikaji | Transport |
+| Shreya | Internet |
+| Kesavananda | Basic structure |
+
+**Golden Line:** Article 13 does not necessarily destroy an entire law; it makes the law void to the extent of its inconsistency with Fundamental Rights.
+
+**Verified sources:** [Article 13](https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/) · [Bhikaji judgment](https://indiankanoon.org/doc/762155/) · [Shreya Singhal judgment](https://indiankanoon.org/doc/110813550/)
