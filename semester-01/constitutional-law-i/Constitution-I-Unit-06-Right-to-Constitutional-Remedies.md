@@ -4,7 +4,7 @@
 **Sony Notes:** Pages 90–98  
 **Relevant Articles:** Articles 32 and 226
 
-[Writ jurisdiction](#answer-6-1) · [Five writs](#five-writs) · [Mandamus](#answer-6-2) · [PIL](#answer-6-3) · [Print PDF](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.pdf)
+[Writ jurisdiction](#answer-6-1) · [Five writs](#five-writs) · [Mandamus](#answer-6-2) · [PIL](#answer-6-3) · [Child labour](#answer-6-4) · [Unit cases](#unit-cases) · [Print PDF](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -587,7 +587,7 @@ The same master answer covers all three 10-mark questions.
 
 **Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [Nilabati Behera judgment](https://indiankanoon.org/doc/1628260/)
 
-**Unit VI Progress: 6/7 PYQs and shared questions covered.**
+**Unit VI Progress: 7/7 PYQs and shared questions covered.**
 
 ---
 
@@ -1255,3 +1255,422 @@ Remember this distinction because we will use it in our next practical question.
 > Public Interest Litigation relaxes the traditional rule of Locus Standi to ensure that poverty, helplessness or social disadvantage does not prevent access to justice.
 
 **Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [M.C. Mehta judgment, 1996](https://indiankanoon.org/doc/212829/)
+
+---
+
+<a id="answer-6-4"></a>
+
+# 6.4 — Practical Problem: Child Labour in Firecracker Factories
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| November 2023 – Q9 | A group of four students pursuing their post graduation in Law decided to carry out an empirical research related to production of firecrackers. According they visited to factories where they found around ten young boys in the age group of approximately 12-15 yrs. working on regular basis. How these students can help these worker boys and what is the remedy available to them? | 10 |
+
+**Sony Notes:** Pages 76, 90 and 98 (related headings).  
+**Relevant Units:** Unit V and Unit VI.  
+**Relevant Articles:** Articles 21, 21A, 24, 32 and 226.  
+*November 2023 examination scheme unconfirmed. Question reproduced from the repository transcription.*
+
+**No new judgment to memorise.** We will reuse **M.C. Mehta v. State of Tamil Nadu (1996)** from Section 6.3.
+
+---
+
+## What does this question mean?
+
+The examiner wants to test whether you can apply constitutional provisions to a real-life situation.
+
+There are four main questions hidden in this problem:
+
+1. Is employing children in firecracker factories legal?
+2. Which Fundamental Rights are being violated?
+3. Can law students approach the court on behalf of these children?
+4. What legal remedies can the court provide?
+
+However, there is an important twist in this question.
+
+## ⚠️ Most Important Point — Age Group 12–15 Years
+
+Article 24 protects children **below the age of 14 years** from employment in factories, mines and hazardous employment.
+
+But the question includes children aged 14 and 15 as well.
+
+Does that mean the factory owner can legally employ them?
+
+**No.** They are separately protected under the Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, as amended in 2016.
+
+| Age | Legal Category | Applicable Provision | Firecracker Factory Employment |
+|---|---|---|---|
+| 12 years | Child | Article 24 and Section 3 | ❌ Prohibited |
+| 13 years | Child | Article 24 and Section 3 | ❌ Prohibited |
+| 14 years | Adolescent | Section 3A | ❌ Prohibited |
+| 15 years | Adolescent | Section 3A | ❌ Prohibited |
+
+```text
+                BOYS AGED 12–15
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+       12–13 Years               14–15 Years
+          │                         │
+        Children                 Adolescents
+          │                         │
+      Article 24                 Section 3A
+       Section 3                     │
+          │                         │
+          └────────────┬────────────┘
+                       ↓
+             Employment Prohibited
+```
+
+This distinction will make your answer legally more accurate than simply writing that Article 24 applies to all children aged 12–15.
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+## 1. Facts of the Problem
+
+Four law students found about ten boys aged approximately 12 to 15 working regularly in firecracker factories.
+
+Since the ages are estimates, the authorities must verify each boy's age.
+
+## 2. Legal Issues
+
+1. Is it lawful to employ these boys in firecracker production?
+2. Can the students approach a court even though they have suffered no personal injury?
+3. What constitutional and legal remedies are available?
+
+## 3. Relevant Constitutional and Legal Provisions
+
+### A. Article 24 — Prohibition of Child Labour
+
+Article 24 prohibits employing children below fourteen in factories, mines or any other hazardous employment.
+
+It therefore protects the boys aged twelve and thirteen.
+
+### B. Section 3 — Prohibition of Employment of Children
+
+Section 3 of the Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 generally prohibits employment of children below fourteen.
+
+The limited exceptions do not permit this hazardous factory work.
+
+### C. Section 3A — Protection of Adolescents
+
+Article 24 does not cover boys who have already turned fourteen.
+
+However, Section 3A prohibits adolescents (persons aged fourteen to below eighteen) from working in scheduled hazardous occupations and processes.
+
+The Schedule expressly includes firecracker production.
+
+Therefore, employing the fourteen and fifteen-year-olds is also unlawful.
+
+### D. Articles 21 and 21A
+
+- **Article 21:** Protects life and human dignity.
+- **Article 21A:** Guarantees free and compulsory education for children aged six to fourteen.
+
+## 4. Application of Law to the Present Problem
+
+The students should immediately report the factories to the police, labour inspector and district authorities.
+
+Under Section 16, any person may file a complaint before a competent court.
+
+They may also file a **Public Interest Litigation (PIL)**.
+
+Courts relax the rule of Locus Standi (the right to approach a court) so that persons acting in good faith can represent children unable to seek relief themselves.
+
+The students may approach:
+
+1. **High Court under Article 226** to enforce constitutional and statutory duties.
+2. **Supreme Court under Article 32** to enforce Fundamental Rights.
+
+## 5. Landmark Case — M.C. Mehta v. State of Tamil Nadu (1996)
+
+**Facts:** M.C. Mehta approached the Supreme Court about child labour in hazardous industries in Sivakasi.
+
+**Judgment:** The Court directed offending employers to contribute ₹20,000 per illegally employed child to a rehabilitation fund.
+
+**Principle:** A public-spirited person may seek protection and rehabilitation of exploited children through PIL.
+
+## 6. Remedies Available
+
+If officials neglect their duties, the students can seek **Mandamus** (an order compelling performance of a public duty).
+
+They can request:
+
+1. Inspection of the factories.
+2. Rescue of the children and adolescents.
+3. Medical care and protection.
+4. Appropriate schooling.
+5. Rehabilitation under Section 14C.
+6. Prosecution of the employers under Section 14.
+
+## 7. Conclusion
+
+All the boys are protected, but the legal basis differs according to age.
+
+The students can act without waiting for the boys or their parents to file a case.
+
+---
+
+# Visual Explanation — Complete Practical Problem
+
+```text
+              Four Law Students
+                      ↓
+           Visit Firecracker Factory
+                      ↓
+          Discover Boys Aged 12–15
+                      ↓
+          ┌───────────┴───────────┐
+          │                       │
+       Below 14               14 to 15
+          │                       │
+      Article 24               Section 3A
+       Section 3                  │
+          └───────────┬───────────┘
+                      ↓
+            Illegal Employment
+                      ↓
+                 File PIL
+                      ↓
+          ┌───────────┴───────────┐
+          │                       │
+      Article 32              Article 226
+     Supreme Court             High Court
+          └───────────┬───────────┘
+                      ↓
+           Appropriate Directions
+                      ↓
+       Rescue + Education + Rehabilitation
+```
+
+### Short Diagram for Examination
+
+If you have limited time, draw this instead.
+
+```text
+        Illegal Child Labour
+                 ↓
+       Law Students File PIL
+                 ↓
+       Article 32 / Article 226
+                 ↓
+       Mandamus if Officials Fail
+                 ↓
+       Rescue and Rehabilitation
+```
+
+---
+
+# Important Legal Provisions — One Table
+
+| Provision | Purpose | Hindi Memory |
+|---|---|---|
+| Article 21 | Life and dignity | Jeevan aur samman |
+| Article 21A | Education for ages 6–14 | Bachchon ki padhai |
+| Article 24 | Prohibition of child labour in factories and hazardous employment | Khatarnak kaam se bachao |
+| Article 32 | Supreme Court remedy | Supreme Court jao |
+| Article 226 | High Court remedy | High Court jao |
+| Article 39(e) | Protection against abuse of children's tender age | Bachchon ka shoshan roko |
+| Article 39(f) | Healthy development and protection of children | Bachchon ka vikas |
+| Section 3 | Employment restriction for children | 14 se kam |
+| Section 3A | Hazardous work prohibited for adolescents | 14 se 18 se kam |
+| Section 14 | Penalties | Saza |
+| Section 14B | Rehabilitation fund | Madad ke liye fund |
+| Section 14C | Rehabilitation | Punarvas |
+| Section 16 | Filing a complaint | Shikayat |
+
+Articles 39(e) and 39(f) are Directive Principles. They support the constitutional objective of child protection but are not independently enforceable like Fundamental Rights.
+
+---
+
+# Understand How Three Previously Studied Concepts Work Together
+
+This practical question combines three topics that we have already prepared.
+
+## 1. Article 24 — What Is the Violation?
+
+Employing children below fourteen in a firecracker factory.
+
+## 2. PIL — Who Can Approach the Court?
+
+The law students can approach the court on behalf of the affected children.
+
+## 3. Mandamus — What Can the Court Order?
+
+The court may direct government authorities to perform their legal duties if they have failed to act.
+
+```text
+                ARTICLE 24
+              Rights Violated
+                    ↓
+                    PIL
+            Who Can Approach?
+                    ↓
+                 MANDAMUS
+           What Can Court Order?
+                    ↓
+             CHILD PROTECTION
+```
+
+| Concept | Function |
+|---|---|
+| Article 24 | Provides constitutional protection |
+| PIL | Provides a method of approaching the court |
+| Mandamus | Provides a possible judicial remedy |
+
+**Hindi Memory:**
+
+> Article 24 batata hai galti kya hai.  
+> PIL batati hai court kaun ja sakta hai.  
+> Mandamus batata hai court kya aadesh de sakti hai.
+
+---
+
+# Important Distinction — Article 23 vs. Article 24
+
+Do not automatically apply Article 23 to every child labour question.
+
+| Basis | Article 23 | Article 24 |
+|---|---|---|
+| Prohibition | Human trafficking, begar and forced labour | Employment of children below 14 in factories, mines or hazardous work |
+| Age | All age groups | Below 14 |
+| Main requirement | Trafficking or forced labour | Prohibited child employment |
+| Applicable against | State and private persons | State and private persons |
+| Example | Person compelled to work without lawful choice | 12-year-old working in a firecracker factory |
+
+In the present question, the facts do not expressly establish forced labour or trafficking.
+
+Therefore, **Article 24 is the primary constitutional provision.** Article 23 may additionally apply if evidence of forced labour or trafficking is discovered.
+
+---
+
+# Case Law — Exact Connection With the Problem
+
+## M.C. Mehta v. State of Tamil Nadu (1996)
+
+| Basis | Landmark Case | Present Problem |
+|---|---|---|
+| Applicant | M.C. Mehta | Four law students |
+| Victims | Children | Boys aged 12–15 |
+| Industry | Hazardous industries in Sivakasi | Firecracker factories |
+| Legal method | PIL | PIL |
+| Fundamental Right | Article 24 | Article 24 for children below 14 |
+| Remedy | Protection and rehabilitation | Rescue and rehabilitation |
+
+```text
+     M.C. MEHTA CASE          PRESENT PROBLEM
+             │                       │
+       Child Labour             Child Labour
+             │                       │
+       M.C. Mehta               Law Students
+             │                       │
+             └───────────┬───────────┘
+                         ↓
+                        PIL
+                         ↓
+               Child Rehabilitation
+```
+
+**Important:** The ₹20,000 contribution was directed in the 1996 judgment. It should not be confused with the penalties prescribed under the amended child labour legislation.
+
+---
+
+# How to Write Any Practical Problem in the Examination
+
+You can reuse this structure for other constitutional law problem-based questions.
+
+| Step | Heading | What to Write |
+|---|---|---|
+| 1 | Facts | What happened? |
+| 2 | Issues | What legal questions arise? |
+| 3 | Provisions | Which Articles or sections apply? |
+| 4 | Application | How do these provisions apply to the facts? |
+| 5 | Case Law | Which judgment supports the answer? |
+| 6 | Remedies | What legal relief is available? |
+| 7 | Conclusion | What is your final legal opinion? |
+
+**Memory Trick — FIPACRC**
+
+```text
+             Facts
+               ↓
+             Issues
+               ↓
+           Provisions
+               ↓
+           Application
+               ↓
+            Case Law
+               ↓
+            Remedies
+               ↓
+           Conclusion
+```
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Applicants | Four law students |
+| Victims | Approximately ten boys |
+| Age | 12–15 years |
+| Factory | Firecrackers |
+| Below 14 | Article 24 + Section 3 |
+| 14–15 | Section 3A |
+| Life and dignity | Article 21 |
+| Education | Article 21A |
+| Method | PIL |
+| Legal standing | Relaxed Locus Standi |
+| Supreme Court | Article 32 |
+| High Court | Article 226 |
+| Possible writ | Mandamus |
+| Case | M.C. Mehta |
+| Year | 1996 |
+| Location | Sivakasi |
+| Case direction | ₹20,000 per illegally employed child |
+| Rehabilitation | Section 14C |
+| New cases required | **Zero** |
+
+**Golden Line for Examination:**
+
+> The students need not be personally affected to seek justice. Through Public Interest Litigation, they can approach the constitutional courts to protect children against exploitation and secure their rehabilitation.
+
+**Verified legal sources:**
+
+1. [Child and Adolescent Labour Act, 1986 — Ministry of Labour](https://www.labour.gov.in/static/uploads/2025/06/e9efdc6dcc622fd5c0e219486914f83e.pdf)
+2. [Schedule of Hazardous Occupations — Firecracker Production](https://www.labour.gov.in/static/uploads/2025/06/ec43a563a084f8675904c99d182d455c.pdf)
+3. [M.C. Mehta v. State of Tamil Nadu (1996)](https://indiankanoon.org/doc/212829/)
+
+---
+
+<a id="unit-cases"></a>
+
+# Unit VI — Minimum Case Law Revision
+
+We have covered the entire unit with three judgments, including one already studied in Torts.
+
+| Case | Year | Memory | Application |
+|---|---:|---|---|
+| **Nilabati Behera** | 1993 | Custodial death | 6.1 — Constitutional remedies |
+| **Andi Mukta** | 1989 | Teachers' unpaid dues | 6.2 — Mandamus |
+| **M.C. Mehta** | 1996 | Firecrackers | 6.3 and 6.4 — PIL and child labour |
+
+```text
+                     UNIT VI
+                        │
+         ┌──────────────┼──────────────┐
+         │              │              │
+        Writs        Mandamus         PIL
+         │              │              │
+      Nilabati      Andi Mukta     M.C. Mehta
+         │              │              │
+       Death          Teachers     Firecrackers
+```
+
+**Only two new judgments for the entire unit.**
