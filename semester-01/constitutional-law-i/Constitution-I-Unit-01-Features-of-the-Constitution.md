@@ -91,7 +91,11 @@ It divides power, protects individual rights and makes the government answerable
 
 **Kesavananda Bharati v State of Kerala (1973)**
 
-**Facts:** A religious head challenged land reforms and constitutional amendments. **Held:** Parliament may amend the Constitution but cannot destroy its basic structure. **Principle:** Even the power to amend has limits.[4]
+**Facts:** A religious head challenged land reforms and constitutional amendments.
+
+**Held:** Parliament may amend the Constitution but cannot destroy its basic structure.
+
+**Principle:** Even the power to amend has limits.[4]
 
 **Conclusion:** India combines national unity with regional government. The Constitution protects people by placing limits on public power.
 
@@ -132,9 +136,21 @@ For example, a public officer may have discretion to admit visitors. The promise
 
 ###  How the Supreme Court’s view changed
 
-**In re Berubari Union (1960).** India proposed to transfer territory to Pakistan. The Court said Article 3 alone was insufficient. An amendment under Article 368 was needed. It treated the Preamble as a guide, not part of the Constitution or a source of power.[5]
+**In re Berubari Union (1960)**
 
-**Kesavananda Bharati (1973).** A challenge to land reforms raised the limits of Parliament’s amending power. The Court recognised the Preamble as part of the Constitution. Parliament may amend it without destroying the basic structure.[4][10]
+**Facts:** India proposed to transfer territory to Pakistan.
+
+**Held:** Article 3 alone was insufficient. An amendment under Article 368 was needed.
+
+**Principle:** The Court then treated the Preamble as a guide, not part of the Constitution or a source of power.[5]
+
+**Kesavananda Bharati v State of Kerala (1973)**
+
+**Facts:** A challenge to land reforms raised the limits of Parliament’s amending power.
+
+**Held:** The Court recognised the Preamble as part of the Constitution.
+
+**Principle:** Parliament may amend it without destroying the basic structure.[4][10]
 
 The 42nd Amendment Act, 1976 added “socialist”, “secular” and “integrity”. This change took effect on 3 January 1977.[1]
 
@@ -164,7 +180,13 @@ The **Preamble** is the opening statement of the Constitution. “WE, THE PEOPLE
 
 **Significance.** The Preamble guides courts when a provision has two possible meanings. It cannot override clear words or create a separate power.[5]
 
-In **Kesavananda Bharati (1973)**, the Supreme Court recognised it as part of the Constitution. Parliament may amend it without destroying the basic structure.[4][10]
+**Kesavananda Bharati v State of Kerala (1973)**
+
+**Facts:** A religious head challenged land reforms and constitutional amendments.
+
+**Held:** The Preamble is part of the Constitution.
+
+**Principle:** Parliament may amend it without destroying the basic structure.[4][10]
 
 The 42nd Amendment Act, 1976 added “socialist”, “secular” and “integrity”.[1]
 
@@ -232,7 +254,13 @@ For example, A was born abroad but had an Indian domicile. A’s mother was born
 
 ###  Later loss of citizenship
 
-**Izhar Ahmad Khan v Union of India (1962).** The petitioners disputed findings that they had taken Pakistani citizenship. The majority upheld the procedure under Section 9(2) and the evidence rule then in force. The prescribed authority decides disputed cases of voluntary foreign citizenship.[7]
+**Izhar Ahmad Khan v Union of India (1962)**
+
+**Facts:** The petitioners disputed findings that they had taken Pakistani citizenship.
+
+**Held:** The majority upheld the procedure under Section 9(2) and the evidence rule then in force.
+
+**Principle:** The prescribed authority decides disputed cases of voluntary foreign citizenship.[7]
 
 **Conclusion:** Birthplace alone cannot settle every claim. Apply the correct rule for the date and check each condition.
 
