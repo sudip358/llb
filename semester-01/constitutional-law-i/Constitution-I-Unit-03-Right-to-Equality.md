@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 42–54
 
-[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Gender discrimination](#answer-3-3) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
+[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Gender discrimination](#answer-3-3) · [Protective discrimination](#answer-3-4) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -387,7 +387,7 @@ You do not need to memorise three separate answers.
 
 ---
 
-**Unit III Progress: 6/10 PYQs and shared subquestions covered.**
+**Unit III Progress: 8/10 PYQs and shared subquestions covered.**
 
 ---
 
@@ -963,3 +963,255 @@ Remember the five prohibited grounds of discrimination.
 **Golden Line:** Special provisions for women are not necessarily a violation of equality; they may be a means of achieving real equality.
 
 **Verified sources:** [Article 15 — Constitutional text](https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/) · [P.B. Vijayakumar — Supreme Court judgment](https://indiankanoon.org/doc/34768/)
+
+---
+
+<a id="answer-3-4"></a>
+
+# 3.4 — Protective Discrimination
+
+## Previous Year Questions (PYQs)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q1(a) | Protective discrimination | 5* |
+| Summer 2025 – Q1(b) | Protective Discrimination | 5* |
+
+**Sony Notes:** Pages 47 and 51 (related topics)  
+**Relevant Articles:** Articles 14, 15 and 16  
+*Five marks inferred.*
+
+**Two identical PYQs → One answer → No new case law.**
+
+We will reuse **P.B. Vijayakumar (1995)** from Section 3.3.
+
+---
+
+## What does this question mean?
+
+If the Constitution guarantees equality to everyone, why does the Government provide special benefits to women, Scheduled Castes, Scheduled Tribes and backward classes?
+
+Isn't that discrimination?
+
+The answer is that treating everyone identically does not always produce equality.
+
+Sometimes, people facing disadvantages require additional support to enjoy equal opportunities.
+
+This is called **Protective Discrimination**.
+
+### Simple Illustration
+
+Suppose two students want to prepare for an examination.
+
+| Student A | Student B |
+|---|---|
+| Financially strong | Financially weak |
+| Can afford coaching | Cannot afford coaching |
+| Can purchase books | Cannot purchase books |
+| No additional assistance needed | Receives government assistance |
+
+Providing financial assistance to Student B helps reduce the existing inequality.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+Protective discrimination means providing special benefits and opportunities to disadvantaged sections of society to achieve actual equality.
+
+It is also known as **Positive Discrimination or Affirmative Action** (special measures to remove existing inequalities).
+
+Its main objective is to promote social justice and equality of opportunity.
+
+## 2. Constitutional Provisions
+
+### A. Article 15(3) — Women and Children
+
+The State may make special provisions for the welfare and advancement of women and children.
+
+### B. Article 15(4) — Backward Classes
+
+The State may make special provisions for the advancement of:
+
+- Socially and educationally backward classes.
+- Scheduled Castes (SC).
+- Scheduled Tribes (ST).
+
+### C. Article 16(4) — Reservation in Public Employment
+
+The State may provide reservation in government employment for backward classes which, in its opinion, are not adequately represented in government services.
+
+### D. Articles 15(6) and 16(6) — Economically Weaker Sections
+
+These provisions permit special measures, including reservation in education and government employment, for eligible Economically Weaker Sections (EWS).
+
+## 3. Illustration
+
+The Government provides special scholarships to girls to encourage education and reduce educational inequality.
+
+Such assistance is an example of protective discrimination.
+
+## 4. Landmark Case — Government of Andhra Pradesh v. P.B. Vijayakumar (1995)
+
+**Facts:** The Andhra Pradesh Government introduced a rule giving preference to women in certain government appointments when other conditions were equal.
+
+**Judgment:** The Supreme Court upheld the rule under Article 15(3), read with Article 16.
+
+**Principle:** Special provisions for women in public employment are constitutionally permissible to promote equality.
+
+## 5. Conclusion
+
+Protective discrimination aims to remove existing inequalities and provide disadvantaged groups with meaningful opportunities for advancement.
+
+---
+
+# Visual Explanation — Most Important
+
+```text
+              PROTECTIVE DISCRIMINATION
+                         │
+         ┌───────────────┼───────────────┐
+         │               │               │
+    Article 15(3)   Article 15(4)   Article 16(4)
+         │               │               │
+     Women and       SC, ST and       Backward
+      Children    Backward Classes     Classes
+         │               │               │
+   Special Welfare    Advancement     Government
+      Measures                          Jobs
+         │               │               │
+         └───────────────┼───────────────┘
+                         │
+                   REAL EQUALITY
+```
+
+### Additional EWS Provision
+
+```text
+            103rd Amendment, 2019
+                      │
+           Economically Weaker Sections
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+     Article 15(6)           Article 16(6)
+          │                       │
+       Education            Public Employment
+```
+
+---
+
+# Formal Equality vs. Substantive Equality
+
+These two terms will make your answer stronger without making it difficult to memorise.
+
+| Basis | Formal Equality | Substantive Equality |
+|---|---|---|
+| Meaning | Same treatment | Meaningful equality in practice |
+| Approach | Same rules for everyone | Additional support where justified |
+| Existing disadvantages | May not address them | Recognises and addresses them |
+| Example | Same college fees for everyone | Scholarships for disadvantaged students |
+| Hindi | Sabko ek jaisa dena | Zaroorat ke hisaab se madad dena |
+
+```text
+                TWO STUDENTS
+                     │
+         ┌───────────┴───────────┐
+         │                       │
+    Formal Equality       Substantive Equality
+         │                       │
+    Same Treatment         Additional Support
+         │                       │
+     Same Fees           Scholarship for Poor
+         │                       │
+   Equal Rules            Equal Opportunity
+```
+
+**Hindi:** Sabko ek jaisa treat karna aur sabko barabari ka mauka dena, dono alag baatein hain.
+
+---
+
+# Negative vs. Protective Discrimination
+
+**Reuse the same comparison from Section 3.3.**
+
+| Basis | Negative Discrimination | Protective Discrimination |
+|---|---|---|
+| Meaning | Unfair treatment | Special assistance |
+| Objective | Exclusion | Upliftment |
+| Effect | Increases inequality | Reduces inequality |
+| Constitutional position | Prohibited | Permitted within constitutional limits |
+| Example | Refusing admission solely because of sex | Special scholarships for girls |
+| Article | 15(1) | 15(3), 15(4), 16(4) |
+
+---
+
+# Reusable Case Law — P.B. Vijayakumar (1995)
+
+```text
+          Preference Given to Women
+             in Government Jobs
+                      ↓
+            Challenged in Court
+                      ↓
+                Supreme Court
+                      ↓
+         Article 15(3) + Article 16
+                      ↓
+                 RULE VALID
+                      ↓
+            Protective Discrimination
+```
+
+### Where Can We Reuse This Judgment?
+
+| Section | Topic | Application |
+|---|---|---|
+| 3.3 | Gender discrimination | Special provisions for women |
+| 3.4 | Protective discrimination | Positive measures for women |
+| 3.5 | Prohibition against discrimination | Article 15(3) |
+| 3.6 | Equality in public employment | Preference for women in government jobs |
+
+**No additional judgment required for this five-mark answer.**
+
+---
+
+# Memory Trick — 3, 4, 4, 6
+
+| Article | Remember | Hindi |
+|---|---|---|
+| **15(3)** | Women and children | Mahila aur bachche |
+| **15(4)** | Backward classes, SC/ST | Pichhde varg |
+| **16(4)** | Public employment | Sarkari naukri |
+| **15(6) and 16(6)** | EWS | Aarthik roop se kamzor |
+
+```text
+       15(3)  → Women
+       15(4)  → Backward Classes
+       16(4)  → Government Jobs
+       (6)    → EWS
+```
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Protective discrimination | Positive discrimination |
+| Also known as | Affirmative action |
+| Objective | Real equality |
+| Article 14 | General equality |
+| Article 15(3) | Women and children |
+| Article 15(4) | SC, ST, backward classes |
+| Article 16(4) | Reservation in government jobs |
+| EWS amendment | 103rd Amendment, 2019 |
+| Case | P.B. Vijayakumar |
+| Memory | Women in government jobs |
+
+**Golden Line for Examination:**
+
+> Protective discrimination is not a denial of equality but a means of achieving real equality.
+
+**Hindi:** Protective discrimination ka maksad barabari khatam karna nahi, balki barabari lana hai.
+
+**Verified sources:** [Article 15](https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/) · [Article 16](https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/) · [P.B. Vijayakumar judgment](https://indiankanoon.org/doc/34768/)
