@@ -7,7 +7,7 @@
 
 [Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6)
 
-[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Self-incrimination](#answer-4-9) · [Preventive detention](#answer-4-10) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Self-incrimination](#answer-4-9) · [Preventive detention](#answer-4-10) · [Education](#answer-4-11) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -52,7 +52,7 @@
 
 *Questions shortened for readability from your [GitHub PYQ bank](https://github.com/sudip358/llb/blob/main/semester-01/constitutional-law-i/Constitution-I-PYQs.md#unit-iv). 5\* = inferred marks; † = five-mark preparation for shared questions. November 2023 scheme unconfirmed.*
 
-**16 standalone PYQs + 2 shared subquestions.**
+**17 standalone PYQs (16 NEP + 1 November 2023) + 2 shared subquestions.**
 
 ---
 
@@ -337,7 +337,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 16/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 19/19 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -2611,3 +2611,224 @@ For this five-mark question, I recommend remembering **Harikisan alone** because
 **Golden Line:** The object of preventive detention is not to punish a person for what he has done but to prevent him from committing a harmful act in the future.
 
 **Verified sources:** [Article 22 — Constitutional text](https://www.constitutionofindia.net/articles/article-22-protection-against-arrest-and-detention-in-certain-cases/) · [Harikisan v. State of Maharashtra — Supreme Court judgment](https://indiankanoon.org/doc/1069342/)
+
+---
+
+<a id="answer-4-11"></a>
+
+# 4.11 — Right to Education (Article 21A)
+
+## Previous Year Questions (PYQs)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q1(e) | Right to Education | 5* |
+| Summer 2024 – Q1(f) | Right to education | 5* |
+| November 2023 – Q1(e) | Right to Education | 5* |
+
+**Sony Notes:** Page 74  
+**Relevant Article:** Article 21A  
+**Frequency:** Three examination papers.
+
+*Five marks inferred. November 2023 scheme unconfirmed.*
+
+**All three PYQs are identical. Only one five-mark answer is required.**
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. Is education a Fundamental Right?
+2. Which age group is entitled to free education?
+3. Who is responsible for providing education?
+4. Which constitutional amendment introduced this right?
+5. Which legislation implements this right?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+The Right to Education is a Fundamental Right guaranteed under Article 21A of the Indian Constitution.
+
+It was inserted by the **86th Constitutional Amendment Act, 2002**.
+
+The main objective is to ensure that every child receives elementary education irrespective of financial or social background.
+
+## 2. Constitutional Provision
+
+Article 21A provides that the State shall provide free and compulsory education to all children between the ages of **6 and 14 years**.
+
+## 3. Essential Features
+
+1. **Free Education:** Children should not be required to pay fees or expenses that prevent them from completing elementary education.
+2. **Compulsory Education:** The Government must ensure admission, attendance and completion of elementary education.
+3. **Age Limit:** The right covers children between 6 and 14 years.
+4. **Elementary Education:** It covers education from Class I to Class VIII.
+
+## 4. Right to Education Act, 2009
+
+The Right of Children to Free and Compulsory Education Act, 2009 came into force on **1 April 2010** to implement Article 21A.
+
+## 5. Landmark Case — Unni Krishnan v. State of Andhra Pradesh (1993)
+
+**Facts:** The case concerned admission and fees charged by private professional educational institutions.
+
+**Judgment:** The Supreme Court recognised the right to free education up to the age of 14 years under Article 21.
+
+**Principle:** Education is essential for living a life with human dignity.
+
+## 6. Conclusion
+
+The Right to Education promotes equality, reduces illiteracy and provides children with opportunities for personal and social development.
+
+---
+
+# Visual Explanation
+
+```text
+             RIGHT TO EDUCATION
+                      │
+                 Article 21A
+                      │
+          86th Amendment, 2002
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+     Free Education        Compulsory Education
+          │                       │
+    No Financial           Government Must
+       Barrier             Ensure Education
+          │                       │
+          └───────────┬───────────┘
+                      │
+               Age 6–14 Years
+                      │
+              Class I to VIII
+```
+
+# Development of Right to Education
+
+This timeline will help you remember the sequence.
+
+```text
+          1993 — Unni Krishnan
+         Education under Article 21
+                      ↓
+          2002 — 86th Amendment
+             Article 21A Added
+                      ↓
+             2009 — RTE Act
+            Legislation Enacted
+                      ↓
+              1 April 2010
+             Came into Force
+```
+
+**Hindi Memory Trick:**
+
+> 1993 mein Court ne maana, 2002 mein Constitution mein daala, 2009 mein kanoon bana, 2010 mein lagu hua.
+
+---
+
+# Three Important Articles Related to Education
+
+This is particularly useful because we can reuse these provisions in **Unit VII — Directive Principles and Fundamental Duties.**
+
+| Article | Meaning | Responsibility |
+|---|---|---|
+| **Article 21A** | Free and compulsory education for children aged 6–14 years. | State |
+| **Article 45** | Early childhood care and education for children below six years. | State — Directive Principle |
+| **Article 51A(k)** | Provide educational opportunities to children aged 6–14 years. | Parent or guardian — Fundamental Duty |
+
+All three provisions were affected by the **86th Constitutional Amendment Act, 2002**.
+
+```text
+             86th Amendment, 2002
+                       │
+       ┌───────────────┼───────────────┐
+       │               │               │
+   Article 21A     Article 45     Article 51A(k)
+       │               │               │
+  Fundamental       Directive      Fundamental
+     Right          Principle          Duty
+       │               │               │
+   6–14 Years       Below 6         6–14 Years
+       │               │               │
+   Government       Government        Parents
+```
+
+# Practical Illustration
+
+Rahul is ten years old. His parents cannot afford his school education.
+
+The Government must ensure that he receives free and compulsory elementary education under Article 21A.
+
+```text
+             Rahul — 10 Years Old
+                       ↓
+          Parents Cannot Afford Fees
+                       ↓
+             Article 21A Applies
+                       ↓
+         Free and Compulsory Education
+                       ↓
+             Government's Duty
+```
+
+---
+
+# Difference Between Article 21 and Article 21A
+
+| Basis | Article 21 | Article 21A |
+|---|---|---|
+| Meaning | Right to life and personal liberty | Right to education |
+| Beneficiaries | Every person | Children aged 6–14 years |
+| Scope | Wider | Specific |
+| Introduction | Original Constitution | 86th Amendment, 2002 |
+| Landmark case | Maneka Gandhi | Unni Krishnan (historical foundation) |
+| Memory | Life with dignity | Education |
+
+---
+
+# Minimum Case Law Strategy
+
+### Unni Krishnan v. State of Andhra Pradesh (1993)
+
+| Particular | Remember |
+|---|---|
+| Facts | Private college fees |
+| Judgment | Free education up to age 14 |
+| Principle | Education is part of dignified life |
+| Original Article | Article 21 |
+| Subsequent development | Article 21A |
+| Reuse | Sections 4.1, 4.11 and Unit VII |
+
+**Only one new judgment to memorise.**
+
+You can also reuse this judgment under the **New Dimensions of Right to Life** in Section 4.1.
+
+**Important:** Do not write that the Supreme Court introduced Article 21A in 1993. The Court recognised education under Article 21. Parliament subsequently introduced Article 21A in 2002.
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Right to Education | Article 21A |
+| Constitutional Amendment | 86th |
+| Amendment year | 2002 |
+| Age group | 6–14 years |
+| Classes | I–VIII |
+| RTE Act | 2009 |
+| Enforcement | 1 April 2010 |
+| Below six years | Article 45 |
+| Parents' duty | Article 51A(k) |
+| Case | Unni Krishnan (1993) |
+| Nature | Free and compulsory |
+
+**Golden Line:** Education is not merely a welfare measure but a constitutionally guaranteed Fundamental Right for children between the ages of six and fourteen years.
+
+**Sources:** [Article 21A — Constitutional text](https://www.constitutionofindia.net/articles/article-21a-right-to-education/) · [Unni Krishnan — Supreme Court judgment](https://indiankanoon.org/doc/1775396/)
