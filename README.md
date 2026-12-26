@@ -4,8 +4,9 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 [Three-year LL.B. syllabus (2019, 83-page PDF)](syllabus/RTMNU-LLB-3-Year-Syllabus-2019.pdf) · Law of Contract I: pp. 9–10. Use this edition as a reference; its units have not been verified against the current CBCS (NEP) scheme.
 
-## Semester III–VI · Syllabuses
+## Semester II–VI · Syllabuses
 
+- **[Semester II](semester-02/README.md)** · [Syllabus PDF](semester-02/RTMNU-LLB-Semester-II-Syllabus.pdf) · 5 core papers and Case Study · [Past papers](semester-02/past-papers/README.md)
 - **[Semester III](semester-03/README.md)** · [Syllabus PDF](semester-03/RTMNU-LLB-Semester-III-Syllabus.pdf) · 3 core papers, one of two electives and one clinical paper.
 - **[Semester IV](semester-04/README.md)** · [Syllabus PDF](semester-04/RTMNU-LLB-Semester-IV-Syllabus.pdf) · 3 core papers, one of two electives and one clinical paper.
 - **[Semester V](semester-05/README.md)** · [Syllabus PDF](semester-05/RTMNU-LLB-Semester-V-Syllabus.pdf) · 4 core papers, one of two electives and one clinical paper.
