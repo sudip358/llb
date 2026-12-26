@@ -7,7 +7,7 @@
 
 [Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6)
 
-[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Self-incrimination](#answer-4-9) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Self-incrimination](#answer-4-9) · [Preventive detention](#answer-4-10) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -337,7 +337,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 15/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 16/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -2385,3 +2385,229 @@ Let's reuse Rahul's mobile theft example for all three clauses.
 **Golden Line:** The prosecution must prove the guilt of the accused; the accused cannot be compelled to prove his own guilt.
 
 **Verified sources:** [Article 20](https://www.constitutionofindia.net/articles/article-20-protection-in-respect-of-conviction-for-offences/) · [Selvi v. State of Karnataka](https://indiankanoon.org/doc/338008/)
+
+---
+
+<a id="answer-4-10"></a>
+
+# 4.10 — Preventive Detention
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2024 – Q1(c) | Preventive Detention | 5* |
+
+**Sony Notes:** Page 64 (related topic — Personal Liberty)  
+**Relevant Article:** Article 22(3)–22(7)  
+*Five marks inferred.*
+
+## What does this question mean?
+
+Suppose the authorities have credible information that a person is planning to cause serious public violence.
+
+Can the Government detain that person **before he commits the offence?**
+
+**Yes**, provided the detention is authorised by a valid preventive detention law and the constitutional safeguards are followed.
+
+The purpose is to prevent future harm rather than punish a past offence.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+- **Preventive:** Stopping something before it happens.
+- **Detention:** Keeping a person in lawful custody.
+
+Preventive detention means detaining a person under the authority of law to prevent him from committing a harmful act in the future.
+
+Its primary objective is prevention and not punishment.
+
+## 2. Constitutional Provisions
+
+Article 22 of the Indian Constitution deals with protection against arrest and detention.
+
+Under Article 22(3), the ordinary protections under Article 22(1) and 22(2), including production before a Magistrate within 24 hours, do not apply to preventive detention.
+
+However, the Constitution provides separate safeguards.
+
+## 3. Constitutional Safeguards
+
+1. **Period of Detention:** Detention beyond three months generally requires a favourable report from an Advisory Board (independent reviewing body), subject to exceptions under Article 22(7).
+2. **Communication of Grounds:** The detained person must be informed of the reasons for detention as soon as possible.
+3. **Right to Representation:** The person must receive the earliest opportunity to submit a representation (objection against detention).
+4. **Public Interest:** The authority may withhold facts whose disclosure would harm public interest.
+
+## 4. Landmark Case — Harikisan v. State of Maharashtra (1962)
+
+**Facts:** The grounds of detention were communicated to Harikisan in English, a language he did not understand.
+
+**Judgment:** The Supreme Court declared his detention illegal.
+
+**Principle:** The grounds of detention must be communicated in a language understood by the detained person so that he can effectively challenge his detention.
+
+## 5. Conclusion
+
+Preventive detention protects society against future harm, but constitutional safeguards must be followed to prevent misuse of governmental powers.
+
+---
+
+# Visual Explanation — Article 22
+
+```text
+                    ARTICLE 22
+                        │
+           ┌────────────┴────────────┐
+           │                         │
+     Ordinary Arrest          Preventive Detention
+           │                         │
+      Article 22(1)             Article 22(3)
+      Article 22(2)                  to
+           │                    Article 22(7)
+           │                         │
+    ├── Grounds of Arrest      ├── Advisory Board
+    ├── Right to Lawyer        ├── Grounds of Detention
+    └── Magistrate in 24 hrs*  └── Representation
+```
+
+*Excluding necessary travelling time.*
+
+# Difference Between Preventive and Punitive Detention
+
+This comparison will help you understand the entire concept without memorising lengthy definitions.
+
+| Basis | Preventive Detention | Punitive Detention |
+|---|---|---|
+| Meaning | Preventing future harm | Punishing an offence |
+| Objective | Prevention | Punishment |
+| Nature | Precautionary | Penal |
+| Time | Before the anticipated harmful act | After conviction |
+| Criminal conviction | Not required beforehand | Required |
+| Example | Lawful detention to prevent planned violence | Imprisonment after conviction for violence |
+| Hindi | Apradh hone se pehle rokna | Apradh ke baad saza dena |
+
+```text
+                  DETENTION
+                      │
+         ┌────────────┴────────────┐
+         │                         │
+     PREVENTIVE                PUNITIVE
+         │                         │
+    Future Danger             Past Offence
+         │                         │
+   Prevent the Act          Punish the Offender
+         │                         │
+      Rokna                    Saza Dena
+```
+
+**Important:** Ordinary arrest during a criminal investigation is not automatically punitive detention. Punishment follows conviction.
+
+---
+
+# Practical Illustration
+
+Suppose Rahul is planning to organise serious violence during a religious procession.
+
+### Situation A — Preventive Detention
+
+Authorities receive credible information and lawfully detain Rahul under an applicable preventive detention law to prevent violence.
+
+### Situation B — Punitive Detention
+
+Rahul commits violence, is prosecuted, found guilty and sentenced to imprisonment.
+
+```text
+               Rahul and Violence
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+    Planning Violence         Commits Violence
+          │                         │
+    Lawful Preventive          Criminal Trial
+        Detention                  ↓
+          │                    Conviction
+          ↓                         ↓
+      Prevention               Punishment
+```
+
+---
+
+# Important Clauses of Article 22
+
+| Article | Protection | Remember |
+|---|---|---|
+| **22(1)** | Grounds of arrest and right to lawyer | Reason + Lawyer |
+| **22(2)** | Production before Magistrate | 24 hours* |
+| **22(3)** | Exceptions to ordinary arrest protections | Enemy alien + Preventive detention |
+| **22(4)** | Advisory Board requirement | Three months |
+| **22(5)** | Grounds of detention and representation | Reason + Objection |
+| **22(6)** | Non-disclosure in public interest | Confidential facts |
+| **22(7)** | Parliament's power to prescribe exceptions, maximum periods and procedure | Parliament |
+
+*Excluding necessary travelling time.*
+
+**Remember:** Three months is not an absolute maximum period of preventive detention.
+
+---
+
+# Can We Reuse Maneka Gandhi?
+
+Yes, but only for the broader principle of fair procedure under Article 21.
+
+| Case | Application |
+|---|---|
+| **Maneka Gandhi (1978)** | Government procedure must be fair, just and reasonable. |
+| **Harikisan (1962)** | Grounds of preventive detention must be effectively communicated. |
+
+For this five-mark question, I recommend remembering **Harikisan alone** because it directly addresses preventive detention.
+
+## Case Law — Visual Memory
+
+```text
+              Harikisan Detained
+                       ↓
+           Reasons Given in English
+                       ↓
+          Did Not Understand English
+                       ↓
+         Could Not Effectively Object
+                       ↓
+                Supreme Court
+                       ↓
+             Detention Illegal
+```
+
+**Hindi:** Harikisan ko English samajh nahi aati thi. Detention ka reason English mein diya. Woh apna bachav nahi kar saka. Court ne detention illegal maana.
+
+---
+
+# Memory Trick — TGR
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **T** | Three-month review rule | Teen mahine |
+| **G** | Grounds of detention | Hirasat ka kaaran |
+| **R** | Representation | Aapatti karne ka adhikar |
+
+> **Teen mahine — Kaaran batao — Aapatti ka mauka do.**
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Preventive detention | Prevent future harm |
+| Punitive detention | Punish past offence |
+| Article | 22 |
+| Relevant clauses | 22(3)–22(7) |
+| Ordinary arrest | 24-hour rule |
+| Preventive detention | Three-month review rule |
+| Advisory Board | Reviews sufficient cause for detention |
+| Representation | Right to object |
+| Case | Harikisan (1962) |
+| Memory | English language |
+
+**Golden Line:** The object of preventive detention is not to punish a person for what he has done but to prevent him from committing a harmful act in the future.
+
+**Verified sources:** [Article 22 — Constitutional text](https://www.constitutionofindia.net/articles/article-22-protection-against-arrest-and-detention-in-certain-cases/) · [Harikisan v. State of Maharashtra — Supreme Court judgment](https://indiankanoon.org/doc/1069342/)
