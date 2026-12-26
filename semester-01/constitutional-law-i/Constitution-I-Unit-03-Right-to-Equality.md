@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 42–54
 
-[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
+[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -387,4 +387,346 @@ You do not need to memorise three separate answers.
 
 ---
 
-**Unit III Progress: 3/10 PYQs and shared subquestions covered.**
+**Unit III Progress: 5/10 PYQs and shared subquestions covered.**
+
+---
+
+<a id="answer-3-2"></a>
+
+# 3.2 — Doctrine of Reasonable Classification and Class Legislation
+
+## Previous Year Questions (PYQs)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q4 | Article 14 permits reasonable classification but prohibits class legislation. Explain the test and grounds of classification with the help of decided case laws. | 10 |
+| November 2023 – Q1(b) | Doctrine of Reasonable Classification. | 5* |
+
+**Sony Notes:** Pages 42, 44  
+**Relevant Article:** Article 14
+
+*Five marks inferred. November 2023 examination scheme unconfirmed.*
+
+## What does this question mean?
+
+Suppose the Government announces two scholarship schemes.
+
+| Scheme A | Scheme B |
+|---|---|
+| Scholarship for economically weaker students. | Scholarship only for students born on Monday. |
+| Financial need is considered. | Day of birth is considered. |
+| Reasonable basis | Unreasonable basis |
+| Generally valid | Arbitrary and invalid |
+
+Both schemes treat students differently. Why is one valid and the other invalid?
+
+Because **Article 14 does not prohibit every difference in treatment. It prohibits unjustified differences in treatment.**
+
+---
+
+# 3.2 — Reasonable Classification and Class Legislation (10 Marks)
+
+**Winter 2025 – Q4**
+
+## Actual Examination Answer
+
+### 1. Introduction
+
+Article 14 of the Indian Constitution guarantees equality before the law and equal protection of the laws to every person within the territory of India.
+
+However, equality does not mean that every person must be treated identically in all circumstances.
+
+Persons placed in similar circumstances should be treated equally, whereas persons placed in different circumstances may be treated differently for valid reasons.
+
+### 2. Meaning of Reasonable Classification
+
+Reasonable classification means dividing persons or things into different groups on a reasonable basis connected with the objective of the law.
+
+It enables the Government to make different provisions for persons having different needs and circumstances.
+
+**Example:** Providing financial assistance to economically weaker students.
+
+### 3. Meaning of Class Legislation
+
+Class legislation means granting special benefits or imposing special burdens upon a particular group without reasonable justification.
+
+Such legislation creates unfair discrimination and is prohibited under Article 14.
+
+**Example:** Providing government scholarships exclusively to relatives of government ministers.
+
+### 4. Tests of Reasonable Classification
+
+The Supreme Court has laid down two essential tests for determining whether a classification is reasonable.
+
+Both conditions must be satisfied.
+
+#### A. Intelligible Differentia (Clear Difference)
+
+- **Intelligible:** Understandable.
+- **Differentia:** Distinguishing feature.
+
+There must be a clear and understandable difference between persons included in a group and persons excluded from that group.
+
+**Example:** Dividing students according to their family income for providing financial assistance.
+
+#### B. Rational Nexus (Logical Connection)
+
+- **Rational:** Reasonable or logical.
+- **Nexus:** Connection or relationship.
+
+There must be a reasonable connection between the basis of classification and the objective of the law.
+
+**Example:** Providing scholarships to low-income students has a logical connection with the objective of helping financially weaker students.
+
+### 5. Grounds of Reasonable Classification
+
+Classification may be made on the following grounds, provided both constitutional tests are satisfied.
+
+| Ground | Example |
+|---|---|
+| **Age** | Prescribing a minimum driving age for road safety. |
+| **Income** | Providing scholarships to economically weaker students. |
+| **Geographical area** | Providing relief to flood-affected areas. |
+| **Occupation** | Special safety regulations for factory workers. |
+| **Educational qualifications** | Requiring medical qualifications for doctors. |
+
+### 6. Illustration
+
+The Government introduces a scholarship scheme to help poor students.
+
+Classification based on family income is reasonable because it has a direct connection with financial need.
+
+However, classification based on the day of birth is unreasonable because it has no connection with financial need.
+
+```text
+              Government Scholarship
+                        │
+             Objective: Help Poor Students
+                        │
+           ┌────────────┴────────────┐
+           │                         │
+      Family Income             Day of Birth
+           │                         │
+      Clear Difference          Clear Difference
+           │                         │
+     Logical Connection       No Logical Connection
+           │                         │
+   Reasonable Classification    Invalid Classification
+           │                         │
+         VALID                     INVALID
+```
+
+### 7. Landmark Case Laws
+
+#### A. Ram Krishna Dalmia v. Justice S.R. Tendolkar (1958)
+
+**Facts:** The Government appointed a commission to investigate the affairs of certain companies. The petitioners challenged their selection as discriminatory.
+
+**Judgment:** The Supreme Court rejected the discrimination claim and explained the two essential tests of reasonable classification.
+
+**Principle:** Classification must be based on intelligible differentia and must have a rational nexus with the objective of the law.
+
+#### B. State of West Bengal v. Anwar Ali Sarkar (1952)
+
+**Facts:** The Government was empowered to select criminal cases for trial before special courts following a different procedure.
+
+**Judgment:** The Supreme Court held that the unguided power to select individual cases violated Article 14.
+
+**Principle:** Arbitrary selection of persons or cases without reasonable classification violates the Right to Equality.
+
+### 8. Conclusion
+
+Article 14 permits reasonable classification but prohibits class legislation. Every classification must be based on a clear difference having a reasonable connection with the object of the law.
+
+---
+
+# Visual Explanation — Most Important Diagram
+
+```text
+                     ARTICLE 14
+                          │
+            ┌─────────────┴─────────────┐
+            │                           │
+       Reasonable                     Class
+     Classification                Legislation
+            │                           │
+      Valid Reason               No Valid Reason
+            │                           │
+        PERMITTED                   PROHIBITED
+            │
+     ┌──────┴────────┐
+     │               │
+ Intelligible     Rational
+ Differentia       Nexus
+     │               │
+ Clear Difference  Logical Connection
+```
+
+# Difference Between Reasonable Classification and Class Legislation
+
+| Basis | Reasonable Classification | Class Legislation |
+|---|---|---|
+| Meaning | Grouping on a reasonable basis. | Unjustified favourable or unfavourable treatment. |
+| Nature | Fair and reasonable | Arbitrary and discriminatory |
+| Objective | Legitimate purpose | Unjustified preference or burden |
+| Logical connection | Present | Absent or inadequate |
+| Article 14 | Permitted | Prohibited |
+| Example | Scholarship based on financial need | Scholarship based on personal favouritism |
+| Case | Ram Krishna Dalmia | Anwar Ali Sarkar |
+
+---
+
+# Understanding the Two Tests — Side-by-Side
+
+This is the most important part of the entire answer.
+
+| Basis | Intelligible Differentia | Rational Nexus |
+|---|---|---|
+| Meaning | Clear difference | Logical connection |
+| Question | How are the groups different? | Why is that difference relevant? |
+| Focus | Basis of classification | Objective of classification |
+| Example | Rich and poor students | Helping poor students financially |
+| Hindi | Farak kya hai? | Farak ka maksad se kya connection hai? |
+
+## Three Practical Situations
+
+Suppose the Government wants to provide scholarships to financially weaker students.
+
+| Classification | Intelligible Differentia | Rational Nexus | Result |
+|---|:---:|:---:|---|
+| Family income | ✅ | ✅ | Valid |
+| Students born on Monday | ✅ | ❌ | Invalid |
+| Students personally liked by the minister | ❌ No objective standard | ❌ | Invalid |
+
+**Important:** A clear difference alone is insufficient. That difference must also have a logical connection with the purpose of the law.
+
+---
+
+<a id="answer-3-2a"></a>
+
+# 3.2A — Doctrine of Reasonable Classification (5 Marks)
+
+**November 2023 – Q1(b)**
+
+## Actual Examination Answer
+
+### 1. Introduction
+
+Article 14 of the Indian Constitution guarantees equality before the law and equal protection of the laws.
+
+However, equality does not mean that every person must be treated identically in all circumstances.
+
+### 2. Meaning
+
+Reasonable classification means dividing persons into different groups on a fair and reasonable basis to achieve a legitimate objective.
+
+Article 14 permits reasonable classification but prohibits class legislation (unjustified discrimination).
+
+### 3. Essential Tests
+
+#### A. Intelligible Differentia
+
+There must be a clear and understandable difference between persons included in a group and persons excluded from it.
+
+#### B. Rational Nexus
+
+There must be a logical connection between the difference and the objective of the law.
+
+### 4. Illustration
+
+Providing scholarships to economically weaker students is reasonable because family income is directly connected with financial need.
+
+However, providing the same scholarship only to students born on Monday would be unreasonable.
+
+### 5. Landmark Case — Ram Krishna Dalmia v. Justice S.R. Tendolkar (1958)
+
+**Facts:** The Government appointed a commission to investigate certain companies. The petitioners challenged their selection as discriminatory.
+
+**Judgment:** The Supreme Court rejected the discrimination claim and explained the two tests of reasonable classification.
+
+**Principle:** Classification must be based on intelligible differentia and rational nexus.
+
+### 6. Conclusion
+
+Article 14 permits justified differences in treatment but prohibits arbitrary discrimination.
+
+---
+
+# Case Law — Visual Memory
+
+```text
+                   ARTICLE 14
+                        │
+          ┌─────────────┴─────────────┐
+          │                           │
+    Ram Krishna Dalmia         Anwar Ali Sarkar
+          1958                       1952
+          │                           │
+   Company Investigation        Special Courts
+          │                           │
+    Classification Upheld      Arbitrary Selection
+          │                           │
+         VALID                      INVALID
+```
+
+# Minimum Case Law Strategy
+
+| Case | Memory | Reuse |
+|---|---|---|
+| **Ram Krishna Dalmia (1958)** | Company investigation | 3.1, 3.2, 3.2A |
+| **Anwar Ali Sarkar (1952)** | Special courts | 3.2 |
+| E.P. Royappa (1974) | Chief Secretary | Arbitrary State action under 3.1 and 3.2 |
+
+### Can we reduce the number of cases?
+
+Yes. Since you already know **E.P. Royappa**, you can use:
+
+1. **Ram Krishna Dalmia** — For the two tests of reasonable classification.
+2. **E.P. Royappa** — For the broader principle prohibiting arbitrary State action.
+
+However, Anwar Ali Sarkar is the stronger direct example of unconstitutional classification.
+
+**Minimum new case to memorise: Ram Krishna Dalmia.** Remember Anwar Ali Sarkar as a one-line supporting authority for the 10-mark question.
+
+---
+
+# Memory Tricks
+
+## 1. Two Tests — IR
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **I** | Intelligible Differentia | Farak saaf hona chahiye |
+| **R** | Rational Nexus | Maksad se connection hona chahiye |
+
+> **Pehle farak dekho, phir farak ka maksad dekho.**
+
+## 2. Five Grounds — AIGOE
+
+| Letter | Ground | Hindi |
+|---|---|---|
+| A | Age | Umar |
+| I | Income | Aamdani |
+| G | Geography | Jagah |
+| O | Occupation | Pesha |
+| E | Education | Shiksha |
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 14 | Equality |
+| Reasonable classification | Permitted |
+| Class legislation | Prohibited |
+| First test | Intelligible differentia |
+| Second test | Rational nexus |
+| Grounds | AIGOE |
+| Dalmia | Company investigation |
+| Anwar Ali | Special courts |
+| Royappa | Arbitrariness |
+| Scholarship based on income | Valid |
+| Scholarship based on birthday | Invalid |
+
+**Golden Line:** Article 14 does not prohibit classification; it prohibits classification without reasonable justification.
+
+**Verified sources:** [Article 14](https://www.constitutionofindia.net/articles/article-14-equality-before-law/) · [Ram Krishna Dalmia judgment](https://indiankanoon.org/doc/685234/) · [Anwar Ali Sarkar judgment](https://indiankanoon.org/doc/184660633/)
