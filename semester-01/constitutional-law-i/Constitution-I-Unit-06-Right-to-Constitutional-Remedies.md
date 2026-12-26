@@ -4,7 +4,7 @@
 **Sony Notes:** Pages 90–98  
 **Relevant Articles:** Articles 32 and 226
 
-[Writ jurisdiction](#answer-6-1) · [Five writs](#five-writs) · [Print PDF](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.pdf)
+[Writ jurisdiction](#answer-6-1) · [Five writs](#five-writs) · [Mandamus](#answer-6-2) · [Print PDF](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -587,4 +587,334 @@ The same master answer covers all three 10-mark questions.
 
 **Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [Nilabati Behera judgment](https://indiankanoon.org/doc/1628260/)
 
-**Unit VI Progress: 3/7 PYQs and shared questions covered.**
+**Unit VI Progress: 4/7 PYQs and shared questions covered.**
+
+---
+
+<a id="answer-6-2"></a>
+
+# 6.2 — Writ of Mandamus
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q9(b) | Write notes on: Writ of Mandamus. | 5* |
+
+**Sony Notes:** Page 93  
+**Relevant Articles:** Articles 32 and 226  
+*Five marks inferred. Part of a combined 10-mark question with Fundamental Duties from Unit VII.*
+
+We have already studied Mandamus briefly in Section 6.1. Now we need to prepare a complete, independent five-mark answer.
+
+**One new case:** Andi Mukta v. V.R. Rudani (1989). This is particularly useful because it also connects with Article 12, which we studied in Unit II.
+
+---
+
+## What does this question mean?
+
+Suppose you apply for a government pension.
+
+1. You fulfil the eligibility requirements.
+2. You submit all necessary documents.
+3. The government officer has a legal duty to consider your application.
+4. Despite repeated requests, the officer refuses to take any decision.
+
+What can you do?
+
+You can approach the High Court under Article 226 and request a **Writ of Mandamus**.
+
+The court can direct the officer to perform his legal duty.
+
+### Meaning of Mandamus
+
+| Term | Meaning |
+|---|---|
+| Mandamus | We command |
+| Writ | Formal court order |
+| Public duty | Legal responsibility towards the public or a person |
+| Discretion | Lawful freedom to make a decision |
+
+**Hindi:** Sarkari adhikari apna kanooni kaam nahi kar raha hai, toh court usse kaam karne ka aadesh deti hai.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction and Meaning
+
+Mandamus is a Latin word meaning **“We command.”**
+
+It is a writ (court order) directing a person or body to perform a public duty which it has failed or refused to perform.
+
+## 2. Constitutional Provisions
+
+- **Article 32:** The Supreme Court may issue Mandamus to enforce Fundamental Rights.
+- **Article 226:** High Courts may issue it to enforce Fundamental Rights and other legal rights.
+
+## 3. Essential Conditions
+
+1. **Legal Right:** The applicant must ordinarily have a legal right to demand performance.
+2. **Public Duty:** The person or body must owe a public duty to the applicant.
+3. **Failure to Perform:** The duty must remain unperformed despite a request, where a request is required.
+
+## 4. Limitations
+
+Mandamus does not enforce a purely private promise.
+
+Where the authority has discretion (lawful freedom to choose), the court generally directs it to decide according to law, not to reach a particular result.
+
+## 5. Illustration
+
+If a pension officer refuses to consider a complete application, the court may order a decision without ordering approval.
+
+```text
+          Pension Application
+                   ↓
+          Officer Fails to Act
+                   ↓
+          High Court — Article 226
+                   ↓
+                Mandamus
+                   ↓
+         Officer Must Decide
+```
+
+## 6. Landmark Case — Andi Mukta v. V.R. Rudani (1989)
+
+**Facts:** Teachers claimed unpaid dues from a trust running an aided college.
+
+**Judgment:** The Supreme Court upheld the order directing payment.
+
+**Principle:** The public nature of the duty matters more than the body's legal form.
+
+## 7. Conclusion
+
+Mandamus prevents public authorities from neglecting legal duties.
+
+---
+
+# Visual Explanation — When Can Mandamus Be Issued?
+
+```text
+              Legal Right Exists
+                       ↓
+               Public Duty Exists
+                       ↓
+          Authority Fails to Perform
+                       ↓
+                 Approach Court
+                       ↓
+                   MANDAMUS
+                       ↓
+             Perform the Legal Duty
+```
+
+**This is the flowchart I recommend drawing in the examination.**
+
+---
+
+# When Can Mandamus Be Issued and When Can It Not?
+
+| Situation | Mandamus | Reason |
+|---|---|---|
+| Government officer refuses to consider a pension application | ✅ Yes | Failure to perform legal duty |
+| Municipal Corporation refuses to perform a statutory duty | ✅ Yes | Public duty |
+| Public university unlawfully refuses to issue an earned certificate | ✅ Yes | Legal obligation |
+| Aided educational institution fails to discharge an enforceable public duty | ✅ Yes | Public nature of duty |
+| Friend refuses to return borrowed money | ❌ No | Private dispute |
+| Shopkeeper refuses to honour a purely private agreement | ❌ Generally no | Contractual dispute |
+| Applicant demands approval despite not satisfying mandatory qualifications | ❌ No | No legal entitlement to approval |
+
+---
+
+# Most Important Concept — Public Duty vs. Private Duty
+
+Suppose Rahul is owed money in two different situations.
+
+| Basis | Situation A | Situation B |
+|---|---|---|
+| Money owed by | Government pension department | Personal friend |
+| Nature of obligation | Statutory pension entitlement | Private loan |
+| Type of duty | Public legal duty | Private contractual duty |
+| Remedy | Mandamus may be available | Civil suit for recovery |
+
+```text
+                Rahul Is Owed Money
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+      Government Pension          Private Loan
+            │                         │
+        Public Duty               Private Duty
+            │                         │
+         Mandamus                  Civil Suit
+```
+
+**Hindi Memory:**
+
+- Public duty nahi nibhayi → Mandamus.
+- Private agreement nahi nibhaya → Generally civil suit.
+
+---
+
+# Can the Court Order Approval of an Application?
+
+This is an important distinction.
+
+Suppose Rahul applies for a government licence.
+
+The officer has the legal authority to approve or reject the application after examining the documents.
+
+| Court Direction | Generally Permissible? |
+|---|---|
+| Consider the application | ✅ Yes |
+| Decide the application within a reasonable time | ✅ Yes |
+| Follow the law while deciding | ✅ Yes |
+| Approve the application regardless of eligibility | ❌ No |
+
+```text
+             Licence Application
+                      │
+             Officer Does Nothing
+                      ↓
+                  Mandamus
+                      ↓
+             Officer Must Decide
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+       Approve                  Reject
+          │                       │
+       If Lawful              If Lawful
+```
+
+**Remember:** Mandamus generally compels the performance of a duty, not a particular decision where lawful discretion exists.
+
+---
+
+# Case Law — Visual Memory
+
+## Andi Mukta v. V.R. Rudani (1989)
+
+**Full case name:** Andi Mukta Sadguru Shree Muktajee Vandas Swami Suvarna Jayanti Mahotsav Smarak Trust v. V.R. Rudani.
+
+For examination purposes, remember the shortened name:
+
+**Andi Mukta v. V.R. Rudani (1989).**
+
+```text
+            Private Educational Trust
+                       ↓
+              Runs an Aided College
+                       ↓
+              Teachers' Dues Unpaid
+                       ↓
+             Teachers Approach Court
+                       ↓
+                    Mandamus
+                       ↓
+              Payment Directed
+```
+
+### Why Is This Judgment Important?
+
+A common misconception is that Mandamus can be issued only against government departments.
+
+However, the Supreme Court clarified that under Article 226, even a non-governmental body may be subject to Mandamus when it performs an enforceable public duty.
+
+The important question is:
+
+> What is the nature of the duty, rather than merely who is performing it?
+
+---
+
+# Connect With Article 12 — Already Studied in Unit II
+
+Remember **Ajay Hasia (1981)** and **Pradeep Kumar Biswas (2002)**?
+
+We studied them to determine whether an organisation falls under the definition of State.
+
+Now understand the difference.
+
+| Basis | Article 12 | Article 226 |
+|---|---|---|
+| Main question | Is the organisation State? | Is there an enforceable public duty? |
+| Main consideration | Governmental domination and control | Nature of the duty |
+| Scope | Definition of State under Part III | High Court writ jurisdiction |
+| Case | Ajay Hasia | Andi Mukta |
+
+```text
+               EDUCATIONAL INSTITUTION
+                          │
+             ┌────────────┴────────────┐
+             │                         │
+     Government Control           Public Duty
+             │                         │
+         Article 12                Article 226
+             │                         │
+         Ajay Hasia                Andi Mukta
+```
+
+An organisation need not always qualify as State under Article 12 for the High Court to issue Mandamus against it under Article 226.
+
+---
+
+# Mandamus vs. Other Writs
+
+| Writ | Court's Direction | Simple Meaning |
+|---|---|---|
+| Habeas Corpus | Justify detention | Pesh karo |
+| **Mandamus** | **Perform your public duty** | **Kaam karo** |
+| Prohibition | Stop unlawful proceedings | Roko |
+| Certiorari | Quash unlawful order | Radd karo |
+| Quo Warranto | Show authority to hold office | Adhikar batao |
+
+---
+
+# Memory Trick — RDF
+
+Remember the three essential conditions of Mandamus.
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **R** | Right exists | Mera kanooni adhikar hai |
+| **D** | Duty exists | Uski kanooni zimmedari hai |
+| **F** | Failure to perform | Usne kaam nahi kiya |
+
+```text
+             RIGHT
+               +
+             DUTY
+               +
+            FAILURE
+               ↓
+          MANDAMUS
+```
+
+**Hindi Story:** Mera adhikar tha, uski duty thi, usne kaam nahi kiya, court ne aadesh diya.
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Mandamus | We command |
+| Origin | Latin |
+| Supreme Court | Article 32 |
+| High Court | Article 226 |
+| Purpose | Performance of public duty |
+| Essential conditions | RDF |
+| Private duty | Generally not enforceable through Mandamus |
+| Public duty of private body | May be enforceable |
+| Example | Pension application |
+| Case | Andi Mukta v. V.R. Rudani |
+| Year | 1989 |
+| Case memory | Teachers' unpaid dues |
+
+**Golden Line for Examination:**
+
+> Mandamus is a constitutional remedy to compel the performance of a public duty which a person or authority has failed to discharge.
+
+**Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [Andi Mukta judgment](https://indiankanoon.org/doc/1728255/)
