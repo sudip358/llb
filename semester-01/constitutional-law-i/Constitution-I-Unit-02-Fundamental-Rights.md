@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 25–41
 
-[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
+[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -408,7 +408,7 @@ You do not need three different answers.
 
 ---
 
-**Unit II Progress: 5/11 PYQs covered.**
+**Unit II Progress: 6/11 PYQs covered.**
 
 ---
 
@@ -798,3 +798,254 @@ This judgment will also be used in Section 2.4, Doctrine of Eclipse.
 **Golden Line:** Article 13 does not necessarily destroy an entire law; it makes the law void to the extent of its inconsistency with Fundamental Rights.
 
 **Verified sources:** [Article 13](https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/) · [Bhikaji judgment](https://indiankanoon.org/doc/762155/) · [Shreya Singhal judgment](https://indiankanoon.org/doc/110813550/)
+
+---
+
+<a id="answer-2-3"></a>
+
+# 2.3 — Judicial Review
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Summer 2024 – Q1(c) | Judicial Review | 5* |
+
+**Sony Notes:** Page 37  
+**Relevant Articles:** Articles 13, 32 and 226  
+*Five marks inferred.*
+
+**No new judgment to memorise.** We will reuse Shreya Singhal from Unit IV and Kesavananda Bharati from Unit I.
+
+## What does this question mean?
+
+Suppose Parliament passes a law prohibiting every citizen from criticising the Government.
+
+But Article 19(1)(a) guarantees freedom of speech and expression.
+
+1. Who will examine whether this law is constitutional?
+2. Can the Supreme Court declare the law invalid?
+3. Can the Government exercise unlimited power?
+
+The answer is **Judicial Review**.
+
+**Hindi:** Government ne jo kanoon banaya hai, woh Samvidhan ke khilaaf toh nahi hai, iski jaanch karne ki court ki shakti ko Judicial Review kehte hain.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+- **Judicial:** Relating to courts.
+- **Review:** Examination or checking.
+
+Judicial Review is the power of the judiciary to examine the constitutional validity of laws and government actions.
+
+If any law or government action violates the Constitution, the court can declare it unconstitutional and invalid to the extent of the violation.
+
+## 2. Constitutional Provisions
+
+### A. Article 13
+
+Laws violating Fundamental Rights are void (legally ineffective) to the extent of their inconsistency.
+
+### B. Article 32
+
+It empowers the Supreme Court to enforce Fundamental Rights.
+
+### C. Article 226
+
+It empowers High Courts to issue writs (legal orders) for the enforcement of Fundamental Rights and other legal rights.
+
+## 3. Importance of Judicial Review
+
+1. Protects Fundamental Rights.
+2. Maintains the supremacy of the Constitution.
+3. Prevents misuse of governmental powers.
+4. Protects the basic structure of the Constitution.
+
+## 4. Illustration
+
+If the Government passes a law completely prohibiting peaceful criticism of its policies, the court may declare it unconstitutional for violating Article 19(1)(a).
+
+## 5. Landmark Case — Shreya Singhal v. Union of India (2015)
+
+**Facts:** Section 66A of the Information Technology Act, 2000 punished certain online messages using vague (unclear) expressions.
+
+**Judgment:** The Supreme Court declared Section 66A unconstitutional for violating Article 19(1)(a).
+
+**Principle:** Courts can declare laws violating Fundamental Rights unconstitutional through judicial review.
+
+## 6. Conclusion
+
+Judicial Review protects constitutional supremacy and ensures that the Government acts within its constitutional limits.
+
+---
+
+# Visual Explanation — Judicial Review
+
+```text
+             Parliament Makes a Law
+                       ↓
+             Challenged Before Court
+                       ↓
+                Judicial Review
+                       ↓
+          Is the Law Constitutional?
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+         YES                        NO
+          │                         │
+      Law Upheld             Law Declared Invalid
+          │                         │
+   Continues to Operate      To the Extent of
+                                 Violation
+```
+
+**This is the diagram I recommend drawing in the examination.**
+
+---
+
+# Three Important Articles — 13, 32 and 226
+
+```text
+                  JUDICIAL REVIEW
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+      Article 13     Article 32     Article 226
+          │              │              │
+    Invalid Laws    Supreme Court     High Court
+          │              │              │
+    Protection of    Fundamental     Fundamental
+    Fundamental         Rights         Rights +
+       Rights                       Other Legal Rights
+```
+
+| Article | Purpose | Hindi |
+|---|---|---|
+| **13** | Invalidates laws violating Fundamental Rights | Galat kanoon amaanya |
+| **32** | Supreme Court remedy | Supreme Court jao |
+| **226** | High Court remedy | High Court jao |
+
+**Memory Trick:** 13 tells you what is invalid; 32 and 226 tell you where you can seek relief.
+
+---
+
+# What Can Be Examined Under Judicial Review?
+
+| Government Action | Meaning | Example |
+|---|---|---|
+| Legislative action | Laws made by the legislature | Section 66A |
+| Executive action | Decisions taken by government authorities | Impounding a passport |
+| Constitutional amendment | Changes made to the Constitution | Amendment damaging basic structure |
+
+```text
+                 JUDICIAL REVIEW
+                        │
+       ┌────────────────┼────────────────┐
+       │                │                │
+   Legislative      Executive      Constitutional
+      Action          Action         Amendment
+       │                │                │
+     Shreya           Maneka        Kesavananda
+     Singhal          Gandhi          Bharati
+       │                │                │
+    Section 66A       Passport     Basic Structure
+```
+
+Notice how we can reuse **three judgments we have already studied**, without learning anything new.
+
+---
+
+# Reusable Case Law Strategy
+
+## A. Shreya Singhal v. Union of India (2015)
+
+**Reuse from Units IV and II.**
+
+```text
+               Section 66A
+                    ↓
+          Restricts Online Speech
+                    ↓
+           Violates Article 19
+                    ↓
+              Supreme Court
+                    ↓
+           Section 66A Invalid
+                    ↓
+             Judicial Review
+```
+
+## B. Kesavananda Bharati v. State of Kerala (1973)
+
+**Reuse from Unit I.**
+
+- **Facts:** The head of a religious institution challenged Kerala land reform laws and constitutional amendments.
+- **Judgment:** Parliament can amend the Constitution but cannot destroy its basic structure.
+- **Principle:** Constitutional amendments are subject to judicial review on basic structure grounds.
+
+## C. Maneka Gandhi v. Union of India (1978)
+
+**Reuse from Unit IV.**
+
+- **Facts:** The Government impounded Maneka Gandhi's passport without giving her a prior opportunity to explain her side.
+- **Judgment:** The procedure restricting personal liberty must be fair, just and reasonable.
+- **Principle:** Government action affecting personal liberty must satisfy constitutional requirements of fairness.
+
+### Which case should you write?
+
+| Question | Recommended Case |
+|---|---|
+| Judicial Review — 5 marks | **Shreya Singhal** |
+| Judicial Review of amendments | Kesavananda Bharati |
+| Judicial Review of administrative action | Maneka Gandhi |
+
+**For this five-mark PYQ, writing Shreya Singhal alone is sufficient as the main illustration.**
+
+---
+
+# Judicial Review vs. Judicial Activism
+
+Do not confuse these two terms.
+
+| Basis | Judicial Review | Judicial Activism |
+|---|---|---|
+| Meaning | Examining constitutional validity | Proactive judicial approach to protecting rights |
+| Purpose | Prevent unconstitutional action | Advance justice and protect rights |
+| Example | Striking down Section 66A | Issuing guidelines to protect rights where legislation is absent |
+| Hindi | Kanoon ki jaanch | Nyay ke liye sakriya bhoomika |
+
+Judicial review does not mean that courts can reject a government policy merely because they prefer a different policy.
+
+---
+
+# Memory Trick — PSMB
+
+Remember the four objectives of judicial review.
+
+| Letter | Purpose | Hindi |
+|---|---|---|
+| **P** | Protect Fundamental Rights | Adhikaron ki raksha |
+| **S** | Supremacy of Constitution | Samvidhan sabse upar |
+| **M** | Misuse of power prevented | Shakti ka durupyog rokna |
+| **B** | Basic structure protected | Samvidhan ki buniyaad bachana |
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Judicial Review | Constitutional validity |
+| Article 13 | Invalid laws |
+| Article 32 | Supreme Court |
+| Article 226 | High Court |
+| Legislative action | Shreya Singhal |
+| Executive action | Maneka Gandhi |
+| Constitutional amendment | Kesavananda Bharati |
+| Objectives | PSMB |
+| New cases required | **Zero** |
+
+**Golden Line:** Judicial Review ensures that the Constitution remains supreme and that no organ of government exceeds its constitutional powers.
