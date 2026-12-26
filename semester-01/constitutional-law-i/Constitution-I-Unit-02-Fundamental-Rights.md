@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 25–41
 
-[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Eclipse](#answer-2-4) · [Severability](#answer-2-5) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
+[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Eclipse](#answer-2-4) · [Severability](#answer-2-5) · [Human rights · 10 marks](#answer-2-6) · [5 marks](#answer-2-6a) · [Unit cases](#unit-cases) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -408,7 +408,7 @@ You do not need three different answers.
 
 ---
 
-**Unit II Progress: 9/11 PYQs covered.**
+**Unit II Progress: 11/11 PYQs covered.**
 
 ---
 
@@ -1576,3 +1576,428 @@ Remember the three conditions of Severability.
 > The Doctrine of Severability saves the constitutional part of a law by separating it from the unconstitutional part, wherever such separation is possible.
 
 **Verified legal sources:** [Article 13](https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/) · [Shreya Singhal judgment](https://indiankanoon.org/doc/110813550/) · [Supreme Court's tests of severability](https://indiankanoon.org/doc/725224/)
+
+---
+
+<a id="answer-2-6"></a>
+
+# 2.6 — Fundamental Rights and Human Rights
+
+## Previous Year Questions (PYQs)
+
+| Section | Examination | Question | Marks |
+|---|---|---|---:|
+| 2.6 | Summer 2024 – Q4 | Explain the significance of Fundamental rights and discuss the relationship between Fundamental rights and Human rights. | 10 |
+| 2.6A | November 2023 – Q1(c) | Concept of Human Rights | 5* |
+
+**Sony Notes:** Page 25 (related heading; exact topic page unconfirmed).  
+**Relevant Articles:** Articles 12–35.  
+*Five marks inferred. November 2023 examination scheme unconfirmed.*
+
+**No new judgment to memorise.** We will reuse **Maneka Gandhi v. Union of India (1978)** from Unit IV.
+
+---
+
+## What does this question mean?
+
+The examiner is asking three things:
+
+1. What are Fundamental Rights?
+2. Why are Fundamental Rights important?
+3. How are Fundamental Rights connected with Human Rights?
+
+First, understand the basic difference.
+
+Suppose a person is born in India, America or Japan.
+
+Does that person have a right to live with dignity simply because they are human?
+
+**Yes. That is a Human Right.**
+
+When the Indian Constitution expressly protects life and personal liberty under Article 21, it becomes a constitutionally guaranteed **Fundamental Right** in India.
+
+| Human Rights | Fundamental Rights |
+|---|---|
+| Rights you have because you are human | Rights guaranteed by the Constitution |
+| Universal in nature | Constitutionally recognised |
+| Example: Right to life | Example: Article 21 |
+
+**Hindi:** Insaan hone ke naate jo adhikar milte hain woh Human Rights hain. Jin adhikaron ko Samvidhan Fundamental Rights ke roop mein guarantee karta hai, woh Fundamental Rights hain.
+
+---
+
+# 2.6 — Significance of Fundamental Rights and Their Relationship with Human Rights
+
+**Summer 2024 – Q4 | 10 Marks**
+
+# Actual Examination Answer
+
+## 1. Introduction
+
+Fundamental Rights are rights guaranteed by Part III of the Indian Constitution (Articles 12–35).
+
+They protect individuals against the misuse of power and allow them to seek relief from courts.
+
+## 2. Meaning of Human Rights
+
+Human Rights belong to every person simply because they are human.
+
+They protect life, liberty, equality and dignity.
+
+The United Nations General Assembly adopted the Universal Declaration of Human Rights (UDHR) on 10 December 1948.
+
+## 3. Significance of Fundamental Rights
+
+### A. Protection of Equality
+
+Article 14 requires the State to treat people equally before the law.
+
+It protects them from arbitrary decisions (decisions without a reasonable basis).
+
+### B. Protection of Democracy
+
+Article 19 allows citizens to express opinions, assemble peacefully without arms and form associations.
+
+These freedoms help citizens question the Government and participate in public life.
+
+### C. Protection of Personal Liberty
+
+Article 21 protects life and personal liberty.
+
+The State must follow a fair legal procedure before depriving a person of either.
+
+### D. Protection Against Exploitation
+
+Article 23 prohibits human trafficking and forced labour.
+
+It protects people even when a private individual exploits them.
+
+### E. Religious and Cultural Freedom
+
+Articles 25–30 protect religious freedom and cultural and educational interests.
+
+For example, minorities can establish and administer educational institutions of their choice.
+
+### F. Constitutional Remedies
+
+Article 32 guarantees the right to approach the Supreme Court to enforce Fundamental Rights.
+
+High Courts can also grant relief under Article 226.
+
+## 4. Relationship Between Fundamental Rights and Human Rights
+
+### A. Common Purpose
+
+Both protect human dignity and freedom.
+
+For example, Article 3 of the UDHR recognises life and liberty, while Article 21 protects them in India.
+
+### B. Scope
+
+Human Rights are universal.
+
+Some Fundamental Rights, such as Articles 14 and 21, protect all persons. Others, such as Article 19, protect citizens only.
+
+### C. Enforcement
+
+Many Human Rights receive constitutional protection in India. Others are protected through ordinary laws.
+
+A right mentioned in the UDHR does not automatically become enforceable under Article 32.
+
+## 5. Illustration
+
+Suppose the police detain a foreign tourist without lawful authority.
+
+The tourist can approach a High Court under Article 226 for Habeas Corpus (an order requiring the authority to justify the detention).
+
+Citizenship is not necessary for protection under Article 21.
+
+```text
+            Foreign Tourist
+                   ↓
+           Unlawful Detention
+                   ↓
+          Article 21 Violated
+                   ↓
+       High Court — Article 226
+                   ↓
+             Habeas Corpus
+                   ↓
+        Release if Detention Illegal
+```
+
+## 6. Landmark Case — Maneka Gandhi v. Union of India (1978)
+
+**Facts:** The Government impounded Maneka Gandhi's passport without giving her a prior hearing.
+
+**Judgment:** The Supreme Court held that the procedure restricting personal liberty must be fair, just and reasonable.
+
+**Principle:** A law cannot justify an arbitrary restriction on personal liberty.
+
+## 7. Conclusion
+
+Fundamental Rights give many universal Human Rights a constitutional remedy in India.
+
+---
+
+# Visual Explanation — Relationship Between Both Rights
+
+```text
+                    HUMAN RIGHTS
+                  Universal Rights
+                         │
+           ┌─────────────┼─────────────┐
+           │             │             │
+          Life        Equality       Liberty
+           │             │             │
+       Article 21    Article 14    Article 21
+           │             │             │
+           └─────────────┼─────────────┘
+                         │
+                 FUNDAMENTAL RIGHTS
+                         │
+                Constitutional Remedy
+                         │
+                Articles 32 and 226
+```
+
+This diagram explains how several universal Human Rights receive constitutional protection in India.
+
+---
+
+# Six Categories of Fundamental Rights
+
+We have already studied most of these articles.
+
+| No. | Fundamental Right | Articles | Hindi |
+|---|---|---|---|
+| 1 | Right to Equality | 14–18 | Samanta ka adhikar |
+| 2 | Right to Freedom | 19–22 | Swatantrata ka adhikar |
+| 3 | Right Against Exploitation | 23–24 | Shoshan ke khilaaf adhikar |
+| 4 | Right to Freedom of Religion | 25–28 | Dharmik swatantrata |
+| 5 | Cultural and Educational Rights | 29–30 | Sanskritik aur shiksha ke adhikar |
+| 6 | Right to Constitutional Remedies | 32 | Samvidhanik upchar |
+
+```text
+              FUNDAMENTAL RIGHTS
+                     │
+          ┌──────────┴──────────┐
+          │                     │
+       INCLUDES              INCLUDES
+          │                     │
+    14–18 Equality       25–28 Religion
+    19–22 Freedom        29–30 Culture
+    23–24 Exploitation      32 Remedies
+```
+
+### Memory Trick — EFERCR
+
+- **E** — Equality.
+- **F** — Freedom.
+- **E** — Exploitation (protection against).
+- **R** — Religion.
+- **C** — Culture.
+- **R** — Remedies.
+
+**Important:** Right to Property was removed from the list of Fundamental Rights by the 44th Constitutional Amendment Act, 1978. It is now a constitutional right under Article 300A.
+
+---
+
+# Fundamental Rights vs. Human Rights
+
+| Basis | Fundamental Rights | Human Rights |
+|---|---|---|
+| Meaning | Rights guaranteed under the Constitution | Rights inherent in every human being |
+| Source | Indian Constitution | Human dignity, international instruments and legal recognition |
+| Nature | Constitutional | Universal |
+| Scope | Specified constitutional rights | Wider range of civil, political, social and economic rights |
+| Applicability | Some apply only to citizens; others to all persons | All human beings |
+| Enforcement | Articles 32 and 226 | Depends on applicable legal mechanisms and domestic recognition |
+| Example | Article 19 — Freedom of speech | Right to adequate food, dignity and education |
+| Indian legal provision | Part III | Protection of Human Rights Act, 1993 |
+
+---
+
+# Practical Illustration — Indian Citizen vs. Foreigner
+
+Suppose Rahul is an Indian citizen and John is a foreign tourist visiting Nagpur.
+
+| Right | Rahul — Indian Citizen | John — Foreigner |
+|---|---|---|
+| Article 14 — Equality | ✅ | ✅ |
+| Article 19 — Freedom of speech under the Constitution | ✅ | ❌ |
+| Article 21 — Life and personal liberty | ✅ | ✅ |
+| Protection against unlawful detention | ✅ | ✅ |
+| Article 16 — Equal opportunity in public employment | ✅ | ❌ |
+| Human dignity | ✅ | ✅ |
+
+```text
+                Two Individuals
+                       │
+           ┌───────────┴───────────┐
+           │                       │
+         Rahul                    John
+      Indian Citizen            Foreigner
+           │                       │
+     Articles 14, 19, 21     Articles 14, 21
+           │                       │
+           └───────────┬───────────┘
+                       │
+                  Human Rights
+```
+
+**Remember:** Not every Fundamental Right is restricted to Indian citizens.
+
+---
+
+<a id="answer-2-6a"></a>
+
+# 2.6A — Concept of Human Rights (5 Marks)
+
+**November 2023 – Q1(c)**
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. What are Human Rights?
+2. What are their main characteristics?
+3. How are Human Rights recognised and protected?
+
+For this question, focus on Human Rights rather than explaining all six categories of Fundamental Rights.
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+Human Rights are basic rights that every person possesses by birth, regardless of nationality, religion, caste or sex.
+
+Their purpose is to protect human dignity (the worth of every person).
+
+## 2. International Recognition
+
+The United Nations General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948.
+
+## 3. Legal Definition
+
+Section 2(1)(d) of the Protection of Human Rights Act, 1993 covers rights relating to life, liberty, equality and dignity guaranteed by the Constitution or embodied in international covenants (agreements) and enforceable by Indian courts.
+
+## 4. Characteristics of Human Rights
+
+1. **Universal:** They belong to everyone, including foreigners.
+2. **Inalienable:** A person does not lose these rights merely because of their status.
+3. **Interdependent:** The enjoyment of one right often depends on another. For example, education helps people understand and exercise their freedoms.
+
+## 5. Illustration
+
+A prisoner loses freedom of movement through lawful imprisonment but retains the right to dignity and protection against torture.
+
+```text
+                Prisoner
+                   │
+        ┌──────────┴──────────┐
+        │                     │
+    Restricted             Protected
+        │                     │
+ Freedom of Movement      Human Dignity
+                          Right to Life
+```
+
+## 6. Landmark Case — Maneka Gandhi v. Union of India (1978)
+
+**Facts:** The Government impounded Maneka Gandhi's passport without a prior hearing.
+
+**Judgment:** The Supreme Court held that restrictions on personal liberty require a fair, just and reasonable procedure.
+
+**Principle:** The State must respect individual liberty when exercising its powers.
+
+## 7. Conclusion
+
+Human Rights protect the dignity of every person.
+
+---
+
+# Memory Trick — LLED
+
+Remember the definition under Section 2(1)(d).
+
+```text
+                 HUMAN RIGHTS
+                       │
+        ┌─────────┬────┴────┬─────────┐
+        │         │         │         │
+       Life    Liberty   Equality   Dignity
+        L         L         E         D
+```
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **L** | Life | Jeevan |
+| **L** | Liberty | Swatantrata |
+| **E** | Equality | Samanta |
+| **D** | Dignity | Samman |
+
+## Characteristics — UII
+
+| Letter | Characteristic | Hindi Memory |
+|---|---|---|
+| **U** | Universal | Sabke liye |
+| **I** | Inalienable | Sirf status ki wajah se nahi cheen sakte |
+| **I** | Interdependent | Ek doosre par nirbhar |
+
+---
+
+# Important Dates and Provisions
+
+| Event | Date / Provision |
+|---|---|
+| Universal Declaration of Human Rights | 10 December 1948 |
+| Human Rights Day | 10 December |
+| Indian Constitution commenced | 26 January 1950 |
+| Protection of Human Rights Act | 1993 |
+| Definition of Human Rights | Section 2(1)(d) |
+| Fundamental Rights | Part III |
+| Constitutional Remedies | Article 32 |
+| High Court writ jurisdiction | Article 226 |
+| Maneka Gandhi | 1978 |
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Fundamental Rights | Guaranteed by Constitution |
+| Human Rights | Inherent in human beings |
+| Part III | Articles 12–35 |
+| Six Fundamental Rights | EFERCR |
+| Human Rights definition | LLED |
+| Characteristics | UII |
+| UDHR | 1948 |
+| Indian Human Rights Act | 1993 |
+| Case | Maneka Gandhi |
+| Case memory | Passport |
+| New cases required | **Zero** |
+
+**Golden Line for Examination:**
+
+> Human Rights arise from human dignity, while Fundamental Rights give constitutional protection to many of these rights.
+
+**Verified legal sources:** [UN Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) · [Section 2(1)(d)](https://indiankanoon.org/doc/1108582/) · [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Maneka Gandhi judgment](https://indiankanoon.org/doc/1766147/)
+
+---
+
+<a id="unit-cases"></a>
+
+# Unit II — Minimum Case Law Revision
+
+We have managed to cover the entire unit with **only three priority new judgments**, while reusing familiar cases from previous units.
+
+| Case | Memory | Sections | Status |
+|---|---|---|---|
+| Ajay Hasia (1981) | Engineering college | 2.1 | New |
+| Pradeep Kumar Biswas (2002) | CSIR | 2.1 | New |
+| Bhikaji Narain Dhakras (1955) | Bus monopoly | 2.2, 2.4 | New |
+| Shreya Singhal (2015) | Internet | 2.2, 2.2A, 2.3, 2.5 | Reused |
+| Kesavananda Bharati (1973) | Basic structure | 2.2, 2.3 | Reused |
+| Maneka Gandhi (1978) | Passport | 2.3, 2.6, 2.6A | Reused |
