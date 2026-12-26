@@ -4,6 +4,15 @@ Three-year LL.B. • Chapter notes, worked examples and past papers.
 
 [Three-year LL.B. syllabus (2019, 83-page PDF)](syllabus/RTMNU-LLB-3-Year-Syllabus-2019.pdf) · Law of Contract I: pp. 9–10. Use this edition as a reference; its units have not been verified against the current CBCS (NEP) scheme.
 
+## Semester III–VI · Syllabuses
+
+- **[Semester III](semester-03/README.md)** · [Syllabus PDF](semester-03/RTMNU-LLB-Semester-III-Syllabus.pdf) · 3 core papers, one of two electives and one clinical paper.
+- **[Semester IV](semester-04/README.md)** · [Syllabus PDF](semester-04/RTMNU-LLB-Semester-IV-Syllabus.pdf) · 3 core papers, one of two electives and one clinical paper.
+- **[Semester V](semester-05/README.md)** · [Syllabus PDF](semester-05/RTMNU-LLB-Semester-V-Syllabus.pdf) · 4 core papers, one of two electives and one clinical paper.
+- **[Semester VI](semester-06/README.md)** · [Syllabus PDF](semester-06/RTMNU-LLB-Semester-VI-Syllabus.pdf) · 4 core papers, one of two electives and one clinical paper.
+
+These folders follow the [consolidated university syllabus](https://nagpuruniversity.ac.in/writereaddata/fckimagefile/LAW-12202022051329_updated.pdf) and [three-year CBCS scheme](https://nagpuruniversity.ac.in/writereaddata/fckimagefile/Direction%204%20of%202024.pdf). The 2019 reference above uses a different semester order. See the edition notes for Semesters IV and V.
+
 ## Semester I · Subject files
 
 **[Open all subject files](semester-01/README.md)** · One guide and one past-paper PDF for each written subject, plus a separate seminar guide.
