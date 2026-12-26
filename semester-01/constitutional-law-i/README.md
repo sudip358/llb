@@ -2,6 +2,12 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.1
 
+## [Unit I · Features of the Constitution](Constitution-I-Unit-01-Features-of-the-Constitution.md)
+
+[Printable answers](Constitution-I-Unit-01-Features-of-the-Constitution.pdf) · [Salient features](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-4) · [Preamble](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-6) · [Citizenship](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-7) · [Constituent Assembly](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-3)
+
+Eight answers cover the nine Unit I questions in the bank. Two additional NCBS prompts are labelled separately. [Extra Sony topics](Constitution-I-Unit-01-Features-of-the-Constitution.md#sony-extras) · [Quick revision](Constitution-I-Unit-01-Features-of-the-Constitution.md#recap)
+
 ## [Previous-year questions by Sony unit](Constitution-I-PYQs.md)
 
 [Printable PDF with scans](Constitution-I-Sony-Index-PYQ-Map.pdf) · [Editable CSV](Constitution-I-Sony-Index-PYQ-Map.csv)

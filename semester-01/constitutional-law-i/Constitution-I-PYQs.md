@@ -58,17 +58,19 @@ The tables retain question wording from the study transcription. For typography 
 
 ## Unit I · Features of the Constitution
 
-| Session and scheme | Q / part | Marks | Sony Notes | Question |
-| --- | --- | --- | --- | --- |
-| [Summer 2024 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=15) | Q3 | 10 | `2~` | Elucidate the importance of Constituent assembly in framing of the Indian Constitution. |
-| [Winter 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=14) | Q2 | 10 | `4` | Explain the salient features of the Indian Constitution. |
-| [Summer 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=16) | Q2 | 10 | `4` | Explain the salient features of the Indian Constitution. |
-| [Summer 2024 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=15) | Q1(a) | 5* | `10` | Preamble |
-| [Summer 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=16) | Q3 | 10 | `10` | 'The Preamble in the Constitution is a key to open the mind of the makers.' — Explain. |
-| [Summer 2024 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=15) | Q1(b) | 5* | `13, 15, 16, 23` | Right of Citizenship under Indian Constitution |
-| [Summer 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=16) | Q1(a) | 5* | `13~, 15~, 16~, 23` | Modes of Acquisition and Termination of Citizenship. |
-| [Nov 2023 · Unconfirmed](Constitution-I-Sony-Index-PYQ-Map.pdf#page=17) | Q1(a) | 5* | `2~` | Role of Constituent Assembly of India |
-| [Nov 2023 · Unconfirmed](Constitution-I-Sony-Index-PYQ-Map.pdf#page=17) | Q2 | 10 | `13, 15, 16, 23` | Who can become a 'citizen' of India? Elaborate |
+| Session and scheme | Q / part | Marks | Sony Notes | Question | Answer |
+| --- | --- | --- | --- | --- | --- |
+| [Summer 2024 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=15) | Q3 | 10 | `2~` | Elucidate the importance of Constituent assembly in framing of the Indian Constitution. | [1.3](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-3) |
+| [Winter 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=14) | Q2 | 10 | `4` | Explain the salient features of the Indian Constitution. | [1.4](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-4) |
+| [Summer 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=16) | Q2 | 10 | `4` | Explain the salient features of the Indian Constitution. | [1.4](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-4) |
+| [Summer 2024 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=15) | Q1(a) | 5* | `10` | Preamble | [1.6A](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-6a) |
+| [Summer 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=16) | Q3 | 10 | `10` | 'The Preamble in the Constitution is a key to open the mind of the makers.' — Explain. | [1.6](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-6) |
+| [Summer 2024 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=15) | Q1(b) | 5* | `13, 15, 16, 23` | Right of Citizenship under Indian Constitution | [1.7A](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-7a) |
+| [Summer 2025 · CBCS NEP](Constitution-I-Sony-Index-PYQ-Map.pdf#page=16) | Q1(a) | 5* | `13~, 15~, 16~, 23` | Modes of Acquisition and Termination of Citizenship. | [1.7B](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-7b) |
+| [Nov 2023 · Unconfirmed](Constitution-I-Sony-Index-PYQ-Map.pdf#page=17) | Q1(a) | 5* | `2~` | Role of Constituent Assembly of India | [1.3A](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-3a) |
+| [Nov 2023 · Unconfirmed](Constitution-I-Sony-Index-PYQ-Map.pdf#page=17) | Q2 | 10 | `13, 15, 16, 23` | Who can become a 'citizen' of India? Elaborate | [1.7](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-7) |
+
+[Read Unit I](Constitution-I-Unit-01-Features-of-the-Constitution.md) · [Download answer PDF](Constitution-I-Unit-01-Features-of-the-Constitution.pdf)
 
 [Back to unit summary](#overview)
 
