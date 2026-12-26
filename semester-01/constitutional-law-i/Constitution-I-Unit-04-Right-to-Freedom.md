@@ -7,7 +7,7 @@
 
 [Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6)
 
-[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -337,7 +337,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 13/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 14/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -2017,3 +2017,168 @@ Only **one new judgment** for both PYQs. You can also reuse T. Barai in the 10-m
 | Memory | Food adulteration |
 
 **Golden Line:** A person must not be punished for an act which was lawful when committed, nor subjected to a punishment greater than that prescribed at that time.
+
+---
+
+<a id="answer-4-8"></a>
+
+# 4.8 — Protection Against Double Jeopardy
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Summer 2024 – Q1(e) | Protection against Double Jeopardy | 5* |
+
+**Sony Notes:** Page 66  
+**Relevant Article:** Article 20(2)  
+*Five marks inferred.*
+
+## What does this question mean?
+
+Suppose Rahul steals a motorcycle. The court finds him guilty and sentences him to two years of imprisonment.
+
+After completing his punishment, can the Government again prosecute and punish him for the same theft?
+
+**No.** Article 20(2) protects him against double jeopardy.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+- **Double:** Twice.
+- **Jeopardy:** Danger or risk of punishment.
+
+Double jeopardy means being prosecuted and punished more than once for the same offence.
+
+Article 20(2) of the Indian Constitution provides that:
+
+> No person shall be prosecuted and punished for the same offence more than once.
+
+## 2. Essential Conditions
+
+The following conditions must be satisfied to claim protection against double jeopardy:
+
+1. **Same Person:** The accused must be the same person.
+2. **Previous Prosecution:** The person must have faced criminal proceedings before a court or judicial tribunal.
+3. **Previous Punishment:** The earlier prosecution must have resulted in punishment.
+4. **Same Offence:** The subsequent prosecution must relate to the same offence.
+
+## 3. Illustration
+
+A is convicted (declared guilty) and punished for stealing B's motorcycle.
+
+The Government cannot again prosecute and punish A for the same theft merely to obtain a greater punishment.
+
+## 4. Landmark Case — Maqbool Hussain v. State of Bombay (1953)
+
+**Facts:** Maqbool Hussain brought gold into India without declaring it. Customs authorities confiscated (legally seized) the gold. Subsequently, criminal proceedings were initiated against him.
+
+**Judgment:** The Supreme Court held that the subsequent criminal prosecution was valid because the customs proceedings did not amount to criminal prosecution before a judicial tribunal.
+
+**Principle:** Mere confiscation of goods by customs authorities does not constitute prosecution and punishment under Article 20(2).
+
+## 5. Conclusion
+
+Article 20(2) protects individuals against repeated criminal prosecution and punishment for the same offence.
+
+---
+
+# Visual Explanation
+
+```text
+               Person Commits Theft
+                        ↓
+              Criminal Prosecution
+                        ↓
+                  Found Guilty
+                        ↓
+                 Punishment Given
+                        ↓
+          Prosecution for Same Offence
+                        ↓
+                 NOT PERMITTED
+                        ↓
+                   Article 20(2)
+```
+
+# Case Law — Visual Memory
+
+### Maqbool Hussain v. State of Bombay (1953)
+
+```text
+             Gold Brought into India
+                        ↓
+                Not Declared
+                        ↓
+             Customs Seized Gold
+                        ↓
+            Criminal Case Initiated
+                        ↓
+           Is It Double Jeopardy?
+                        ↓
+                        NO
+                        ↓
+        Customs Confiscation Was Not
+           Criminal Prosecution
+```
+
+**Hindi:** Customs ne sona zabt kiya tha, criminal court ne saza nahi di thi. Isliye criminal case chal sakta hai.
+
+---
+
+# Understand Through Three Situations
+
+| Situation | Earlier Action | Subsequent Action | Article 20(2) |
+|---|---|---|---|
+| Motorcycle theft | Court convicted and punished | Same theft prosecuted again | ✅ Protection available |
+| Gold smuggling | Customs confiscated gold | Criminal prosecution | ❌ Protection unavailable merely on that basis |
+| Employee misconduct | Departmental suspension | Criminal prosecution | ❌ Protection unavailable merely on that basis |
+
+**Important:** Article 20(2) requires both **prosecution and punishment**. Separate criminal procedure laws also provide protections against retrial following acquittal.
+
+# Memory Trick — S PPS
+
+| Letter | Condition | Hindi |
+|---|---|---|
+| **S** | Same person | Wahi vyakti |
+| **P** | Previous prosecution | Pehle mukadma |
+| **P** | Previous punishment | Pehle saza |
+| **S** | Same offence | Wahi apradh |
+
+> **Ek hi vyakti ko, ek hi apradh ke liye, do baar prosecute aur punish nahi kar sakte.**
+
+---
+
+# Can We Reuse Previous Cases?
+
+| Case | Applicable To | Suitable for Double Jeopardy? |
+|---|---|---|
+| T. Barai | Ex-post facto law | ❌ |
+| Selvi | Self-incrimination | ❌ |
+| Maneka Gandhi | Personal liberty | ❌ |
+| **Maqbool Hussain** | Double jeopardy | ✅ |
+
+Unfortunately, the previous judgments do not directly establish this principle. Therefore, remember **one new case — Maqbool Hussain (1953).**
+
+We can also reuse it in Section 4.6 under Article 20(2).
+
+**Memory:** Maqbool → Gold → Customs → No double jeopardy.
+
+---
+
+# Final 30-Second Revision — Article 20
+
+| Basis | Article 20(1) | Article 20(2) | Article 20(3) |
+|---|---|---|---|
+| Protection | Ex-post facto law | Double jeopardy | Self-incrimination |
+| Meaning | No retrospective criminal punishment | No double prosecution and punishment | No forced testimony |
+| Case | T. Barai | Maqbool Hussain | Selvi |
+| Memory | Food adulteration | Gold | Lie detector |
+| Hindi | Purani galti par nayi saza nahi | Ek apradh ki do baar saza nahi | Khud ke khilaaf zabardasti gawahi nahi |
+
+**Golden Line:** Article 20(2) protects against repeated prosecution and punishment for the same offence, not merely repeated administrative action.
+
+**Verified sources:** [Article 20](https://www.constitutionofindia.net/articles/article-20-protection-in-respect-of-conviction-for-offences/) · [Maqbool Hussain judgment](https://indiankanoon.org/doc/1815080/)
