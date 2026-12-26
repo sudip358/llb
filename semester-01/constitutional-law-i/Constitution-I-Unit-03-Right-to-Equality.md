@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 42–54
 
-[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Gender discrimination](#answer-3-3) · [Protective discrimination](#answer-3-4) · [Article 15](#answer-3-5) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
+[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Gender discrimination](#answer-3-3) · [Protective discrimination](#answer-3-4) · [Article 15](#answer-3-5) · [Public employment](#answer-3-6) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -387,7 +387,7 @@ You do not need to memorise three separate answers.
 
 ---
 
-**Unit III Progress: 9/10 PYQs and shared subquestions covered.**
+**Unit III Progress: 10/10 PYQs and shared subquestions covered.**
 
 ---
 
@@ -1442,3 +1442,288 @@ The same **Facts, Judgment and Principle** can be written in all three answers.
 **Golden Line:** Article 15 prohibits discrimination that creates inequality but permits special provisions that remove inequality.
 
 **Verified sources:** [Article 15 — Constitutional text](https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/) · [P.B. Vijayakumar judgment](https://indiankanoon.org/doc/34768/)
+
+---
+
+<a id="answer-3-6"></a>
+
+# 3.6 — Equality of Opportunity in Public Employment
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| November 2023 – Q5(b) | Equality in Public Employment | 5* |
+
+**Sony Notes:** Page 49  
+**Relevant Article:** Article 16  
+*Shared question treated as five marks. Examination scheme unconfirmed.*
+
+**Last PYQ of Unit III. No new case law to memorise.**
+
+We will reuse **P.B. Vijayakumar (1995)** for the fourth time.
+
+---
+
+## What does this question mean?
+
+Suppose the Government announces recruitment for 100 police officers.
+
+1. Can the Government refuse to employ someone merely because of their religion? **No.**
+2. Can the Government prescribe educational qualifications and physical fitness requirements relevant to the job? **Yes.**
+3. Can the Government provide reservation for backward classes? **Yes, subject to constitutional conditions.**
+4. Does every citizen have a guaranteed right to a government job? **No.**
+
+Article 16 guarantees an **equal opportunity to compete**, not a guaranteed appointment.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+Article 16 of the Indian Constitution guarantees equality of opportunity to all citizens in matters relating to public employment (government jobs).
+
+It is a specific application of the Right to Equality guaranteed under Article 14.
+
+## 2. Constitutional Provisions
+
+### A. Article 16(1) — Equal Opportunity
+
+Every citizen must receive an equal opportunity to apply and compete for employment under the State, subject to valid eligibility requirements.
+
+### B. Article 16(2) — Prohibition of Discrimination
+
+No citizen shall be discriminated against solely on grounds of:
+
+1. Religion.
+2. Race.
+3. Caste.
+4. Sex.
+5. Descent (family origin).
+6. Place of birth.
+7. Residence.
+
+### C. Article 16(3) — Residence Requirement
+
+Parliament may prescribe residence requirements by law for certain government posts.
+
+### D. Article 16(4) — Reservation
+
+The State may reserve government posts for backward classes which, in its opinion, are not adequately represented in government services.
+
+### E. Article 16(6) — EWS Reservation
+
+The State may provide up to 10% additional reservation for eligible Economically Weaker Sections (EWS).
+
+## 3. Illustration
+
+A government hospital may require a medical degree for appointing a doctor. However, it cannot reject a qualified candidate merely because she is a woman.
+
+## 4. Landmark Case — Government of Andhra Pradesh v. P.B. Vijayakumar (1995)
+
+**Facts:** The Government introduced a rule giving preference to women in certain government appointments when other conditions were equal.
+
+**Judgment:** The Supreme Court upheld the rule under Article 15(3), read with Article 16.
+
+**Principle:** Special provisions for women in public employment are constitutionally permissible to promote equality.
+
+## 5. Conclusion
+
+Article 16 ensures fairness in public employment while permitting special measures to improve the representation of disadvantaged groups.
+
+---
+
+# Visual Explanation — Article 16
+
+```text
+                     ARTICLE 16
+                         │
+            Equality in Government Jobs
+                         │
+         ┌───────────────┴───────────────┐
+         │                               │
+     General Rule                 Special Provisions
+         │                               │
+    ┌────┴────┐                ┌─────────┼─────────┐
+    │         │                │         │         │
+  16(1)     16(2)            16(3)     16(4)     16(6)
+    │         │                │         │         │
+  Equal      No            Residence  Backward    EWS
+Opportunity Discrimination Requirement Classes   Reservation
+```
+
+# Practical Illustration — Understand in One Minute
+
+Suppose a government hospital announces vacancies for doctors.
+
+| Recruitment Condition | Legal Position | Reason |
+|---|---|---|
+| Medical degree required | ✅ Valid | Relevant qualification |
+| Medical registration required | ✅ Valid | Professional requirement |
+| Only male candidates without justification | ❌ Invalid | Sex discrimination |
+| Only candidates belonging to a particular caste without constitutional justification | ❌ Invalid | Caste discrimination |
+| Constitutionally permitted reservation | ✅ Valid | Protective discrimination |
+
+```text
+           Government Recruitment
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+    Medical Degree          Particular Religion
+        Required                  Required*
+          │                       │
+   Job Qualification         Discrimination
+          │                       │
+        VALID                   INVALID
+```
+
+*For an ordinary government medical post.*
+
+---
+
+# Article 15 vs. Article 16 — Most Important Difference
+
+You have already memorised five grounds under Article 15. You only need to remember **two additional grounds** under Article 16.
+
+| Basis | Article 15 | Article 16 |
+|---|---|---|
+| Meaning | Prohibition of discrimination | Equality in public employment |
+| Scope | General discrimination on specified grounds | Government employment |
+| Applicable to | Citizens | Citizens |
+| Religion | ✅ | ✅ |
+| Race | ✅ | ✅ |
+| Caste | ✅ | ✅ |
+| Sex | ✅ | ✅ |
+| Place of birth | ✅ | ✅ |
+| Descent | ❌ | ✅ |
+| Residence | ❌ | ✅ |
+| Total specified grounds | **5** | **7** |
+
+*The ticks indicate grounds expressly mentioned in Article 15(1) and Article 16(2).*
+
+## Memory Trick — RRCSP + DR
+
+```text
+                 ARTICLE 15
+                    RRCSP
+                      │
+          Religion, Race, Caste,
+          Sex, Place of Birth
+                      │
+                    ADD
+                      │
+              ┌───────┴───────┐
+              │               │
+           Descent         Residence
+              │               │
+              └───────┬───────┘
+                      │
+                 ARTICLE 16
+                  RRCSP + DR
+```
+
+### Hindi Memory
+
+| Term | Meaning | Hindi |
+|---|---|---|
+| Descent | Family origin | Vansh ya parivaar |
+| Place of birth | Where you were born | Janm sthan |
+| Residence | Where you live | Rehne ki jagah |
+
+> **Article 15 yaad hai toh Article 16 ke liye sirf DR (Doctor) add karo.**
+
+D = Descent  
+R = Residence
+
+---
+
+# Article 16 — Complete Clause Revision
+
+The following table is for understanding. You do not need to write every clause in a five-mark answer.
+
+| Article | Provision | Remember |
+|---|---|---|
+| 16(1) | Equality of opportunity | Equal chance |
+| 16(2) | Prohibition of discrimination | Seven grounds |
+| 16(3) | Parliamentary law prescribing residence requirements | Residence |
+| 16(4) | Reservation for inadequately represented backward classes | Government jobs |
+| 16(4A) | Reservation in promotion for inadequately represented SCs and STs, subject to conditions | Promotion |
+| 16(4B) | Carrying forward unfilled reserved vacancies | Backlog |
+| 16(5) | Religious qualifications for specified religious institutional offices | Religious institutions |
+| 16(6) | EWS reservation | Up to 10% |
+
+---
+
+# One Case — Four Answers
+
+We have successfully reused the same judgment throughout the Article 15 and Article 16 questions.
+
+### Government of Andhra Pradesh v. P.B. Vijayakumar (1995)
+
+```text
+                 P.B. VIJAYAKUMAR
+                         │
+              Preference for Women
+               in Government Jobs
+                         │
+                 Supreme Court
+                         ↓
+                    RULE VALID
+                         │
+        ┌──────────┬─────┴─────┬──────────┐
+        │          │           │          │
+       3.3        3.4         3.5        3.6
+        │          │           │          │
+     Gender    Protective   Prohibition  Public
+ Discrimination Discrimination   of     Employment
+                           Discrimination
+```
+
+| Section | Application |
+|---|---|
+| 3.3 | Gender discrimination |
+| 3.4 | Protective discrimination |
+| 3.5 | Permitted special provisions under Article 15 |
+| 3.6 | Equality in public employment |
+
+**Memorise the Facts, Judgment and Principle once and reuse them in all four answers.**
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 16 | Government employment |
+| Available to | Citizens only |
+| Article 16(1) | Equal opportunity |
+| Article 16(2) | Seven prohibited grounds |
+| Article 16(3) | Residence |
+| Article 16(4) | Backward classes |
+| Article 16(4A) | SC/ST promotion |
+| Article 16(4B) | Backlog vacancies |
+| Article 16(5) | Religious institutions |
+| Article 16(6) | EWS |
+| Memory trick | RRCSP + DR |
+| Case | P.B. Vijayakumar (1995) |
+
+**Golden Line:** Article 16 guarantees equality of opportunity in public employment, not a guaranteed right to government employment.
+
+**Verified sources:** [Article 16 — Constitutional text](https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/) · [P.B. Vijayakumar judgment](https://indiankanoon.org/doc/34768/)
+
+---
+
+# Unit III — Minimum Case Law Revision
+
+For the entire unit, prioritise these judgments:
+
+| Case | Memory | Applicable Sections |
+|---|---|---|
+| **E.P. Royappa (1974)** | Chief Secretary | 3.1, 3.2, 3.6 |
+| **Ram Krishna Dalmia (1958)** | Company investigation | 3.1, 3.2, 3.2A |
+| **P.B. Vijayakumar (1995)** | Women in government jobs | 3.3, 3.4, 3.5, 3.6 |
+| Maneka Gandhi (1978) | Passport | 3.1 — Already studied |
+| Anwar Ali Sarkar (1952) | Special courts | 3.2 — Supporting case |
+
+**Only three priority new judgments for the entire unit.**
