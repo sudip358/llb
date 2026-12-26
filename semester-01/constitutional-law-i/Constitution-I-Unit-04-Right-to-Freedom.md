@@ -5,7 +5,7 @@
 
 [10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Freedom of movement](#answer-4-3) · [Profession and trade](#answer-4-4)
 
-[Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -335,7 +335,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 9/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 10/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -1214,3 +1214,297 @@ However, neither directly establishes freedom of the press. Therefore, prioritis
 **Golden Line:** Freedom of the press is not a separate Fundamental Right but forms an integral part of the freedom of speech and expression guaranteed under Article 19(1)(a).
 
 **Verified legal sources:** [Article 19](https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/) · [Romesh Thappar judgment](https://indiankanoon.org/doc/456839/) · [Shreya Singhal judgment](https://indiankanoon.org/doc/110813550/)
+
+---
+
+<a id="answer-4-6"></a>
+
+# 4.6 — Constitutional Safeguards Available to an Accused Person
+
+## Previous Year Questions (PYQs)
+
+| Section | Examination | Question | Marks |
+|---|---|---|---:|
+| 4.6 | Winter 2025 – Q6 | Explain the constitutional safeguards available to an accused person under the Indian Constitution. | 10 |
+| 4.7 | Winter 2024 – Q1(a) | Ex-post facto laws and rights of accused. | 5* |
+| 4.7 | Summer 2025 – Q1(d) | Protection against ex-post facto law. | 5* |
+| 4.8 | Summer 2024 – Q1(e) | Protection against Double Jeopardy. | 5* |
+| 4.9 | Winter 2025 – Q1(c) | Right against self-incrimination. | 5* |
+| 4.10 | Winter 2024 – Q1(c) | Preventive Detention. | 5* |
+
+**Sony Notes:** Pages 64–66  
+**Relevant Articles:** Articles 20, 21 and 22.
+
+*Five marks inferred from examination instructions.*
+
+These six PYQs are interconnected. Once you understand the 10-mark master answer, the remaining short notes become much easier.
+
+---
+
+# 4.6 — Constitutional Safeguards Available to an Accused Person
+
+**Winter 2025 – Q6 | 10 Marks**
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. Can a person be punished under a law that did not exist when the act was committed?
+2. Can a person be punished twice for the same offence?
+3. Can the police force someone to confess?
+4. Can the police arrest someone without informing them of the reason?
+5. What constitutional protections are available during arrest and trial?
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+## 1. Introduction
+
+An accused person is a person against whom an allegation of a criminal offence has been made.
+
+Merely accusing a person does not establish his guilt.
+
+The Indian Constitution provides several safeguards to protect accused persons against unfair punishment, unlawful detention and misuse of governmental powers.
+
+These safeguards are mainly provided under **Articles 20, 21 and 22**.
+
+## 2. Constitutional Safeguards Under Article 20
+
+Article 20 provides three important protections against conviction for criminal offences.
+
+```text
+                    ARTICLE 20
+                        │
+        ┌───────────────┼───────────────┐
+        │               │               │
+   Article 20(1)   Article 20(2)   Article 20(3)
+        │               │               │
+   Ex-Post Facto      Double          Self-
+       Law           Jeopardy      Incrimination
+        │               │               │
+   No Backdated     No Double       No Forced
+    Punishment      Punishment      Testimony
+```
+
+### A. Protection Against Ex-Post Facto Law — Article 20(1)
+
+Ex-post facto law means a law which operates retrospectively (applies to past acts).
+
+It provides two protections:
+
+1. A person cannot be punished for an act which was not an offence when it was committed.
+2. A person cannot be given a greater punishment than what was legally prescribed at the time of committing the offence.
+
+**Illustration:** A performs an act in January which is legally permitted. In June, the Government declares that act a criminal offence.
+
+A cannot be punished under the new law for his act committed in January.
+
+### B. Protection Against Double Jeopardy — Article 20(2)
+
+Double jeopardy means being prosecuted and punished more than once for the same offence.
+
+Article 20(2) prohibits a person from being prosecuted and punished twice for the same offence.
+
+**Illustration:** A is convicted and punished for stealing B's motorcycle. He cannot again be prosecuted and punished for the same theft.
+
+### C. Protection Against Self-Incrimination — Article 20(3)
+
+Self-incrimination means giving evidence against oneself.
+
+No person accused of an offence can be compelled (forced) to become a witness against himself.
+
+The police cannot force an accused person to confess his guilt.
+
+However, lawful collection of physical evidence, such as fingerprints, is generally permitted.
+
+## 3. Protection of Life and Personal Liberty — Article 21
+
+Article 21 provides that no person shall be deprived of his life or personal liberty except according to procedure established by law.
+
+It protects the following rights:
+
+1. Right to a fair trial.
+2. Right to a speedy trial.
+3. Right to free legal aid where required in the interests of justice.
+4. Protection against torture and inhuman treatment.
+
+## 4. Protection Against Arrest and Detention — Article 22
+
+Under Article 22(1) and Article 22(2), an arrested person has the following rights:
+
+1. **Right to know the grounds of arrest:** The person must be informed of the reasons for arrest as soon as possible.
+2. **Right to a lawyer:** The person can consult and be defended by a lawyer of his choice.
+3. **Right to be produced before a Magistrate:** The arrested person must be produced before the nearest Magistrate within 24 hours, excluding necessary travelling time.
+4. **Protection against further detention:** Detention beyond this period requires the authority of a Magistrate.
+
+These ordinary arrest safeguards do not apply to enemy aliens (persons belonging to an enemy State) and persons detained under preventive detention laws, for which separate safeguards exist.
+
+## 5. Landmark Case Law
+
+### Selvi v. State of Karnataka (2010)
+
+**Facts:** The Supreme Court examined whether investigating authorities could forcibly conduct scientific tests such as:
+
+- Narco-analysis (questioning a person under the influence of drugs).
+- Polygraph test (lie detector test).
+- Brain mapping (examining brain responses).
+
+**Judgment:** The Supreme Court held that no person could be forcibly subjected to these tests.
+
+**Principle:** Compulsory administration of these tests violates personal liberty under Article 21 and, in the case of an accused person, protection against self-incrimination under Article 20(3).
+
+## 6. Conclusion
+
+The constitutional safeguards under Articles 20, 21 and 22 ensure that an accused person is treated fairly and that the State does not misuse its powers while investigating and punishing criminal offences.
+
+---
+
+# Visual Explanation — Entire Answer in One Diagram
+
+```text
+             RIGHTS OF ACCUSED PERSON
+                         │
+        ┌────────────────┼────────────────┐
+        │                │                │
+     Article 20       Article 21       Article 22
+        │                │                │
+    Conviction       Life & Liberty       Arrest
+        │                │                │
+   ├─ Ex-post facto  ├─ Fair trial    ├─ Reason
+   ├─ Double         ├─ Speedy trial  ├─ Lawyer
+   │  jeopardy       ├─ Legal aid     ├─ Magistrate
+   └─ Self-          └─ No torture    └─ 24 hours
+      incrimination
+```
+
+**This is the diagram I recommend drawing in the examination.** It covers all three Articles in one place.
+
+---
+
+# Combined Illustration — One Story to Understand All Three Articles
+
+Suppose Rahul is arrested for stealing a mobile phone.
+
+| Situation | Protection | Article |
+|---|---|---|
+| Government applies a harsher punishment introduced after the theft. | Ex-post facto protection | 20(1) |
+| Rahul is prosecuted and punished again after already being punished for the same theft. | Double jeopardy | 20(2) |
+| Police force Rahul to confess. | Self-incrimination | 20(3) |
+| Police torture Rahul during investigation. | Personal liberty | 21 |
+| Rahul cannot afford a lawyer and justice requires legal assistance. | Free legal aid | 21 |
+| Police refuse to explain why Rahul was arrested. | Grounds of arrest | 22(1) |
+| Police deny access to a lawyer of his choice. | Right to lawyer | 22(1) |
+| Police fail to produce him before a Magistrate within 24 hours, excluding necessary travel time. | Protection against detention | 22(2) |
+
+---
+
+# Article 22 — Arrest Procedure Flowchart
+
+```text
+                Person Arrested
+                       ↓
+          Inform Grounds of Arrest
+                       ↓
+            Right to Consult Lawyer
+                       ↓
+         Produce Before Magistrate
+               Within 24 Hours*
+                       ↓
+          Magistrate's Authorisation
+                       │
+            ┌──────────┴──────────┐
+            │                     │
+           Yes                    No
+            │                     │
+    Further Detention       Cannot Continue
+      May Continue           Such Detention
+```
+
+*Excluding necessary travelling time. This diagram concerns ordinary arrests.*
+
+---
+
+# Minimum Case Law Strategy
+
+Can we reuse **Maneka Gandhi** from the previous answer? Yes.
+
+| Case | Principle | Reuse |
+|---|---|---|
+| **Maneka Gandhi (1978)** | Fair, just and reasonable procedure | 4.1, 4.1A, 4.6 |
+| **Selvi (2010)** | Protection against forced scientific tests | 4.6, 4.9 |
+
+### Reusable Case — Maneka Gandhi v. Union of India (1978)
+
+**Facts:** The Government impounded Maneka Gandhi's passport without giving her a prior opportunity to explain her side.
+
+**Judgment:** The Supreme Court held that the procedure restricting personal liberty must be fair, just and reasonable.
+
+**Principle:** Government action affecting personal liberty cannot be arbitrary or unfair.
+
+You already know this judgment. Use it under Article 21 if you want a second case.
+
+**Only one new judgment to memorise — Selvi v. State of Karnataka.** We will reuse it for the separate five-mark question on self-incrimination.
+
+---
+
+# Memory Tricks
+
+## 1. Article 20 — EDS
+
+| Letter | Protection | Hindi |
+|---|---|---|
+| **E** | Ex-post facto law | Purane kaam par nayi saza nahi. |
+| **D** | Double jeopardy | Ek hi apradh ki do baar saza nahi. |
+| **S** | Self-incrimination | Khud ke khilaaf zabardasti gawahi nahi. |
+
+## 2. Article 21 — FSLT
+
+| Letter | Protection | Hindi |
+|---|---|---|
+| **F** | Fair trial | Nishpaksh sunwai |
+| **S** | Speedy trial | Jaldi sunwai |
+| **L** | Legal aid | Muft kanooni madad |
+| **T** | Protection against torture | Hirasat mein atyachar nahi |
+
+## 3. Article 22 — RLM
+
+| Letter | Protection | Hindi |
+|---|---|---|
+| **R** | Reason for arrest | Arrest kyun kiya? |
+| **L** | Lawyer | Vakil ka adhikar |
+| **M** | Magistrate within 24 hours | Magistrate ke saamne pesh karo |
+
+## Easiest Way to Remember Articles 20, 21 and 22
+
+```text
+       ARTICLE 20 → PUNISHMENT
+       ARTICLE 21 → LIBERTY
+       ARTICLE 22 → ARREST
+```
+
+| Article | Hindi |
+|---|---|
+| 20 | Saza |
+| 21 | Azaadi |
+| 22 | Giraftari |
+
+---
+
+# Final 30-Second Revision
+
+| Provision | Remember |
+|---|---|
+| Article 20(1) | No retrospective criminal punishment |
+| Article 20(2) | No double prosecution and punishment |
+| Article 20(3) | No forced testimony against oneself |
+| Article 21 | Fair procedure |
+| Article 22(1) | Grounds of arrest and lawyer |
+| Article 22(2) | Magistrate within 24 hours |
+| Article 22(3) | Exceptions |
+| Maneka Gandhi | Passport |
+| Selvi | Lie detector test |
+
+**Golden Line:** An accused person does not lose his Fundamental Rights merely because he is accused of committing a crime.
+
+**Verified legal sources:** [Article 20](https://www.constitutionofindia.net/articles/article-20-protection-in-respect-of-conviction-for-offences/) · [Article 22](https://www.constitutionofindia.net/articles/article-22-protection-against-arrest-and-detention-in-certain-cases/) · [Selvi v. State of Karnataka](https://indiankanoon.org/doc/338008/)
