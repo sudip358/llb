@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Page 100 onwards.
 
-[Welfare State](#answer-7-1) · [Case revision](#cases) · [Print PDF](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.pdf)
+[Welfare State](#answer-7-1) · [Case revision](#cases) · [FR and DPSP · 10 marks](#answer-7-2) · [5 marks](#answer-7-2a) · [Print PDF](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -436,4 +436,495 @@ The same master answer covers both questions.
 
 **Verified legal sources:** [Article 37](https://www.constitutionofindia.net/articles/article-37-application-of-the-principles-contained-in-this-part/) · [Article 38](https://www.constitutionofindia.net/articles/article-38-state-to-secure-a-social-order-for-the-promotion-of-welfare-of-the-people/) · [Minerva Mills judgment](https://indiankanoon.org/doc/1939993/)
 
-**Unit VII Progress: 2/7 PYQs and shared subquestions covered.**
+**Unit VII Progress: 4/7 PYQs and shared subquestions covered.**
+
+---
+
+<a id="answer-7-2"></a>
+
+# 7.2 — Interrelationship Between Fundamental Rights and Directive Principles of State Policy
+
+## Previous Year Questions (PYQs)
+
+| Section | Examination | Question | Marks |
+|---|---|---|---:|
+| 7.2 | Winter 2025 – Q8 | Discuss the inter-relationship between Fundamental Rights and Directive Principles of State Policy. | 10 |
+| 7.2A | Summer 2025 – Q1(e) | Fundamental Rights and Directive Principles of State Policy. | 5* |
+
+**Sony Notes:** Pages 105 and 106  
+**Relevant Articles:** Articles 12–35 and 36–51  
+*Five marks inferred.*
+
+**No new judgment to memorise.** We will reuse Minerva Mills (1980) from Section 7.1 and connect it with Kesavananda Bharati (1973) from Unit I.
+
+---
+
+## What does this question mean?
+
+We have already studied:
+
+- **Fundamental Rights** in Units II, III and IV.
+- **Directive Principles** in Section 7.1.
+
+Now the examiner wants to know how these two work together.
+
+Understand through a simple example.
+
+Suppose a poor person and a rich person are involved in a legal dispute.
+
+### Fundamental Rights — Article 14
+
+Both persons are equal before the law.
+
+But the rich person can afford an expensive lawyer, while the poor person cannot afford any lawyer.
+
+Is equality practically achieved?
+
+Not necessarily.
+
+### Directive Principles — Article 39A
+
+The State must work towards providing free legal aid so that financial difficulties do not prevent a person from obtaining justice.
+
+```text
+              Article 14
+           Equality Before Law
+                   +
+              Article 39A
+             Free Legal Aid
+                   ↓
+          Meaningful Access to Justice
+```
+
+**Fundamental Rights provide the protection. Directive Principles help make that protection meaningful.**
+
+**Hindi:** Fundamental Rights adhikar dete hain, aur Directive Principles un adhikaron ko practically istemal karne mein madad karte hain.
+
+---
+
+# 7.2 — Interrelationship Between Fundamental Rights and DPSP
+
+**Winter 2025 – Q8 | 10 Marks**
+
+# Actual Examination Answer
+
+## 1. Introduction
+
+Fundamental Rights and Directive Principles of State Policy (DPSPs) share a common purpose: to help people live with freedom and dignity.
+
+Fundamental Rights protect individuals against injustice, while Directive Principles guide the State in removing the social and economic conditions that cause injustice.
+
+## 2. Meaning of Fundamental Rights
+
+Fundamental Rights are contained in Part III (Articles 12–35).
+
+They are justiciable (enforceable through courts).
+
+A person can approach the Supreme Court under Article 32 or a High Court under Article 226 for their enforcement.
+
+## 3. Meaning of Directive Principles
+
+Directive Principles are contained in Part IV (Articles 36–51).
+
+Under Article 37, courts cannot directly enforce them.
+
+However, they are fundamental to the governance of the country, and the State must apply them when making laws.
+
+## 4. Interrelationship Between Fundamental Rights and DPSP
+
+### A. Political and Social Democracy
+
+Article 19 protects freedoms such as speech and peaceful assembly.
+
+Article 38 directs the State to reduce inequalities.
+
+People can participate more effectively in democracy when poverty does not prevent them from exercising their freedoms.
+
+### B. Equality and Social Justice
+
+Article 14 guarantees equality before the law.
+
+Article 39A directs the State to provide free legal aid.
+
+Together, they help ensure that access to justice does not depend on wealth.
+
+### C. Protection of Education
+
+Article 21A guarantees free and compulsory education for children aged six to fourteen.
+
+Article 45 directs the State to provide early childhood care and education for children below six.
+
+The two provisions support children at different stages.
+
+### D. Judicial Interpretation
+
+Courts may use Directive Principles to understand the scope of Fundamental Rights.
+
+This does not make every Directive Principle independently enforceable.
+
+## 5. Conflict Between Fundamental Rights and DPSP
+
+A welfare objective does not automatically justify violating Fundamental Rights.
+
+Courts try to interpret both Parts together so that each can serve its purpose.
+
+Article 31C gives special protection against challenges under Articles 14 and 19 to laws genuinely implementing Article 39(b) or (c).
+
+These provisions concern:
+
+1. Distribution of material resources for the common good.
+2. Prevention of harmful concentration of wealth.
+
+## 6. Illustration
+
+A poor worker and a wealthy employer have the same right to approach a court.
+
+Free legal aid helps the worker exercise that right in practice.
+
+```text
+          Equality Before Law
+               Article 14
+                   ↓
+        Poor Worker Needs Help
+                   ↓
+              Article 39A
+              Free Lawyer
+                   ↓
+             Social Justice
+```
+
+## 7. Landmark Case — Minerva Mills v. Union of India (1980)
+
+**Facts:** The 42nd Constitutional Amendment extended Article 31C protection to laws implementing any Directive Principle against challenges under Articles 14 and 19.
+
+**Judgment:** The Supreme Court struck down the extension.
+
+**Principle:** Harmony between Parts III and IV forms part of the basic structure (essential foundation) of the Constitution.
+
+## 8. Conclusion
+
+Fundamental Rights protect liberty, while Directive Principles help make that liberty meaningful for everyone.
+
+---
+
+# Visual Explanation — Most Important Diagram
+
+This is similar to the Golden Triangle of Articles 14, 19 and 21 that we studied in Unit IV.
+
+```text
+                 WELFARE STATE
+                      /\
+                     /  \
+                    /    \
+                   /      \
+                  /        \
+       FUNDAMENTAL ─────── DIRECTIVE
+          RIGHTS           PRINCIPLES
+         Part III           Part IV
+             │                 │
+      Individual Liberty   Social Justice
+```
+
+**Minerva Mills (1980):** The balance between both is part of the basic structure of the Constitution.
+
+I recommend drawing this diagram in the examination.
+
+---
+
+# Fundamental Rights vs. Directive Principles
+
+This table can be used for both the 10-mark and 5-mark questions.
+
+| Basis | Fundamental Rights | Directive Principles |
+|---|---|---|
+| Part | Part III | Part IV |
+| Articles | 12–35 | 36–51 |
+| Main objective | Individual liberty and equality | Social and economic welfare |
+| Nature | Justiciable | Non-justiciable |
+| Enforcement | Directly enforceable through courts | Not directly enforceable |
+| Constitutional remedy | Articles 32 and 226 | Article 37 prevents direct enforcement |
+| Democracy | Primarily political democracy | Social and economic democracy |
+| Function | Protects rights and limits arbitrary power | Guides government policies |
+| Example | Article 14 — Equality | Article 39A — Free legal aid |
+| Main focus | Protection of individuals | Welfare of society |
+
+**Important:** Fundamental Rights can also impose positive duties on the State, such as providing education under Article 21A. Therefore, do not write that all Fundamental Rights are purely negative in nature.
+
+---
+
+# Understand Through Three Practical Examples
+
+## Example 1 — Equality and Legal Aid
+
+| Fundamental Right | Directive Principle |
+|---|---|
+| Article 14 | Article 39A |
+| Equality before law | Free legal aid |
+| Protects equal legal treatment | Helps poor persons obtain justice |
+
+```text
+      Article 14 + Article 39A
+       Equality    Free Lawyer
+                  ↓
+           Equal Access to Justice
+```
+
+## Example 2 — Education
+
+| Fundamental Right | Directive Principle |
+|---|---|
+| Article 21A | Article 45 |
+| Children aged 6–14 years | Children below 6 years |
+| Free and compulsory education | Early childhood care and education |
+
+```text
+                  EDUCATION
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+      Below 6 Years           6–14 Years
+          │                       │
+      Article 45              Article 21A
+          │                       │
+         DPSP              Fundamental Right
+```
+
+## Example 3 — Life and Public Health
+
+| Fundamental Right | Directive Principle |
+|---|---|
+| Article 21 | Article 47 |
+| Protection of life and dignity | Improvement of nutrition and public health |
+| Constitutional protection | Government welfare measures |
+
+```text
+         Article 21 — Right to Life
+                      +
+         Article 47 — Public Health
+                      ↓
+             Life With Dignity
+```
+
+### Remember These Three Article Pairs
+
+| Fundamental Right | DPSP | Connection |
+|---|---|---|
+| 14 | 39A | Justice |
+| 21A | 45 | Education |
+| 21 | 47 | Health |
+
+**Memory Trick: Justice → Education → Health.**
+
+---
+
+# Understanding Article 31C
+
+This is the only slightly technical portion of this answer.
+
+## Why Was Article 31C Introduced?
+
+Suppose the Government passes a law to distribute resources for the benefit of society and prevent excessive concentration of wealth.
+
+Such a law may face constitutional challenges.
+
+Article 31C provides limited constitutional protection to qualifying laws.
+
+| Provision | Purpose |
+|---|---|
+| Article 39(b) | Distribution of material resources for the common good |
+| Article 39(c) | Prevention of harmful concentration of wealth |
+| Article 31C | Protection of qualifying laws against challenges under Articles 14 and 19 |
+
+## How Did Article 31C Develop?
+
+```text
+           25th Amendment, 1971
+                     ↓
+            Article 31C Introduced
+                     ↓
+         Protection for 39(b) and 39(c)
+                     ↓
+           42nd Amendment, 1976
+                     ↓
+       Protection Extended to All DPSPs
+                     ↓
+             Minerva Mills, 1980
+                     ↓
+           Extension Struck Down
+                     ↓
+       Limited Protection Continues
+```
+
+**Hindi Explanation:**
+
+Pehle Article 31C sirf Article 39(b) aur 39(c) ko implement karne wale kanoon ko special protection deta tha.
+
+42nd Amendment ne yeh protection sabhi DPSPs tak badha diya.
+
+Supreme Court ne Minerva Mills case mein is extension ko unconstitutional declare kar diya.
+
+**Remember:** Article 31C does not give unlimited protection to every law implementing a Directive Principle.
+
+---
+
+# Two Familiar Case Laws — No New Cases
+
+## 1. Kesavananda Bharati v. State of Kerala (1973)
+
+**Reuse from Unit I.**
+
+- **Facts:** The head of a religious institution challenged land reform laws and constitutional amendments.
+- **Judgment:** Parliament can amend the Constitution but cannot destroy its basic structure.
+- **Principle:** Parliament's constitutional amending power is limited.
+
+## 2. Minerva Mills v. Union of India (1980)
+
+**Reuse from Section 7.1.**
+
+This judgment applies the basic structure doctrine to the relationship between Fundamental Rights and Directive Principles.
+
+```text
+          KESAVANANDA BHARATI
+                  1973
+                    │
+          Basic Structure Protected
+                    ↓
+              MINERVA MILLS
+                  1980
+                    │
+        FR and DPSP Balance Protected
+```
+
+| Case | Remember | Principle |
+|---|---|---|
+| Kesavananda Bharati | Basic structure | Parliament cannot destroy the Constitution's foundation |
+| Minerva Mills | Balance | Neither FR nor DPSP should receive absolute priority |
+
+**For the 10-mark answer:** Prioritise Minerva Mills. You can mention Kesavananda Bharati to explain the origin of the basic structure doctrine.
+
+---
+
+<a id="answer-7-2a"></a>
+
+# 7.2A — Fundamental Rights and Directive Principles of State Policy
+
+**Summer 2025 – Q1(e) | 5 Marks (Inferred)**
+
+## What does this question mean?
+
+The examiner wants a short explanation of:
+
+1. What Fundamental Rights are.
+2. What Directive Principles are.
+3. How they differ.
+4. How they work together.
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+Fundamental Rights and Directive Principles of State Policy (DPSPs) work together to protect individual freedom and promote social justice.
+
+## 2. Fundamental Rights
+
+Fundamental Rights appear in Part III (Articles 12–35).
+
+They are justiciable (enforceable through courts).
+
+A person may approach the Supreme Court under Article 32 or a High Court under Article 226.
+
+## 3. Directive Principles
+
+Directive Principles appear in Part IV (Articles 36–51).
+
+Under Article 37, courts cannot directly enforce them, but the State must apply them when making laws.
+
+## 4. Relationship
+
+Fundamental Rights protect people against arbitrary State action.
+
+Directive Principles guide the State in reducing poverty and inequality. Courts may use these principles to interpret Fundamental Rights.
+
+## 5. Illustration
+
+Article 14 guarantees equality before the law.
+
+Article 39A directs the State to provide free legal aid so that a poor person can also obtain justice.
+
+```text
+        Article 14 + Article 39A
+         Equality    Free Legal Aid
+                    ↓
+              Social Justice
+```
+
+## 6. Landmark Case — Minerva Mills v. Union of India (1980)
+
+**Facts:** The 42nd Amendment extended protection against challenges under Articles 14 and 19 to laws implementing any Directive Principle.
+
+**Judgment:** The Supreme Court struck down this extension.
+
+**Principle:** Balance between Fundamental Rights and Directive Principles is part of the Constitution's basic structure.
+
+## 7. Conclusion
+
+Neither part should receive absolute priority over the other.
+
+---
+
+# Memory Trick — Rights and Responsibilities of the State
+
+| Fundamental Rights | Directive Principles |
+|---|---|
+| What protection do I have? | What should the Government work towards? |
+| Mere adhikar kya hain? | Sarkar ko kya karna chahiye? |
+| Individual freedom | Public welfare |
+| Part III | Part IV |
+| Court remedy | Policy guidance |
+
+## Remember the Three Constitutional Parts
+
+```text
+                INDIAN CONSTITUTION
+                        │
+        ┌───────────────┼───────────────┐
+        │               │               │
+     Part III        Part IV         Part IVA
+        │               │               │
+    Fundamental        DPSP         Fundamental
+       Rights                          Duties
+        │               │               │
+   Individual's      State's         Citizen's
+   Entitlements    Responsibilities Responsibilities
+```
+
+This diagram will also help us in the next question on **Fundamental Duties**.
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Fundamental Rights | Part III |
+| Articles | 12–35 |
+| DPSP | Part IV |
+| Articles | 36–51 |
+| Justiciable | Fundamental Rights |
+| Non-justiciable | DPSP |
+| Article 37 | No direct court enforcement |
+| Article 31C | Limited constitutional protection |
+| Article 39(b) | Distribution of resources |
+| Article 39(c) | Prevention of concentration of wealth |
+| 25th Amendment | 1971 |
+| 42nd Amendment | 1976 |
+| Kesavananda Bharati | 1973 |
+| Minerva Mills | 1980 |
+| Principle | Harmony and balance |
+| New cases required | **Zero** |
+
+**Golden Line for Examination:**
+
+> Fundamental Rights and Directive Principles are complementary, not contradictory. Their harmony and balance form part of the basic structure of the Indian Constitution.
+
+**Verified legal sources:** [Article 37](https://www.constitutionofindia.net/articles/article-37-application-of-the-principles-contained-in-this-part/) · [Minerva Mills judgment](https://indiankanoon.org/doc/1939993/)
