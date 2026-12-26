@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes: Pages 55–75**
 
-[10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Freedom of movement](#answer-4-3) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Freedom of movement](#answer-4-3) · [Profession and trade](#answer-4-4) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -333,7 +333,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 6/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 7/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -627,3 +627,251 @@ An easy way to remember the two grounds of Article 19(5).
 **Golden Line:** Freedom of movement is a Fundamental Right, but its exercise may be reasonably restricted in the interests of the general public or for the protection of Scheduled Tribes.
 
 **Sources:** [Article 19 — Constitutional text](https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/) · [State of U.P. v. Kaushaliya — Supreme Court judgment](https://indiankanoon.org/doc/210785/)
+
+---
+
+<a id="answer-4-4"></a>
+
+# 4.4 — Freedom of Profession, Occupation, Trade or Business
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q7 | "All citizens shall have the right to practice any profession or to carry on any occupation, trade or business." Explain with the help of case laws. | 10 |
+
+**Sony Notes:** Page 55 onwards  
+**Relevant Articles:** Article 19(1)(g) and Article 19(6)
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. Can every citizen choose any profession or business?
+2. Can the Government restrict a person's business?
+3. Can the Government prescribe educational qualifications?
+4. Can the Government reserve a business exclusively for itself?
+5. What have the courts decided in such cases?
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+## 1. Introduction
+
+Article 19(1)(g) of the Indian Constitution guarantees every citizen the Fundamental Right to practise any profession or carry on any occupation, trade or business.
+
+This freedom enables citizens to earn their livelihood (means of earning a living) and achieve economic independence.
+
+However, this right is not absolute. The State may impose reasonable restrictions under Article 19(6).
+
+## 2. Meaning and Scope
+
+Article 19(1)(g) covers four important economic freedoms.
+
+| Term | Meaning | Example |
+|---|---|---|
+| **Profession** | Work requiring specialised knowledge or training. | Doctor, lawyer |
+| **Occupation** | Work through which a person earns a living. | Tailor, carpenter |
+| **Trade** | Buying and selling goods. | Vegetable seller |
+| **Business** | Commercial activities carried on for earning income. | Transport company |
+
+This right protects the freedom to choose and carry on a lawful economic activity.
+
+However, it does not guarantee employment, business success or the right to conduct business at any particular public place.
+
+## 3. Reasonable Restrictions Under Article 19(6)
+
+The Government may regulate this freedom in the following three ways.
+
+### A. Interest of the General Public
+
+The Government may impose reasonable restrictions to protect public health, safety and welfare.
+
+**Examples:**
+
+- Requiring restaurants to maintain hygiene.
+- Regulating the sale of medicines.
+- Imposing safety requirements on factories.
+
+Such restrictions must not be arbitrary (without reasonable justification) or excessive.
+
+### B. Professional or Technical Qualifications
+
+The Government may prescribe necessary educational, professional or technical qualifications for carrying on certain professions.
+
+**Examples:**
+
+- A doctor must possess the required medical qualifications and registration.
+- An advocate must possess the required qualifications and enrolment.
+
+These requirements protect the public from unqualified persons.
+
+### C. State Monopoly
+
+State monopoly means reserving a particular business or service exclusively or partly for the Government or a government-owned or controlled corporation.
+
+The State may completely or partially exclude private individuals from such activities.
+
+**Example:** The Government may reserve specified public transport routes for a State transport undertaking under an authorised scheme.
+
+## 4. Illustration
+
+A fruit seller carries on his business near a hospital entrance.
+
+The Government directs him to move away from the emergency entrance so that ambulances can pass freely.
+
+Such a restriction may be reasonable because it protects public safety.
+
+```text
+              Fruit Seller
+                    │
+          Right to Carry on Trade
+             Article 19(1)(g)
+                    │
+         Blocks Hospital Entrance
+                    ↓
+       Restriction in Public Interest
+              Article 19(6)
+                    ↓
+       Reasonable Regulation Allowed
+```
+
+## 5. Landmark Case Laws
+
+### A. Chintaman Rao v. State of Madhya Pradesh (1950)
+
+**Reuse from Section 4.2.**
+
+**Facts:** The Government prohibited bidi manufacturing in certain villages during the agricultural season to ensure sufficient labour for farming.
+
+**Judgment:** The Supreme Court declared the restriction unconstitutional because it was excessive and also affected persons who could not undertake agricultural work.
+
+**Principle:** Restrictions must maintain a proper balance between individual freedom and public interest.
+
+### B. Sodan Singh v. New Delhi Municipal Committee (1989)
+
+**Facts:** Street vendors in Delhi challenged restrictions imposed on their right to sell goods on public streets.
+
+**Judgment:** The Supreme Court recognised street trading as a protected activity under Article 19(1)(g), subject to reasonable regulation. However, vendors could not claim an absolute right to a particular place.
+
+**Principle:** The right to trade must be balanced with the public's right to use streets freely.
+
+## 6. Conclusion
+
+Article 19(1)(g) protects the economic freedom of citizens, while Article 19(6) permits the State to regulate economic activities in the interest of society.
+
+---
+
+# Visual Explanation — Most Important
+
+```text
+                  ARTICLE 19(1)(g)
+                         │
+         ┌─────────┬─────┴────┬─────────┐
+         │         │          │         │
+     Profession Occupation   Trade   Business
+         │         │          │         │
+       Doctor    Tailor     Seller   Company
+         │         │          │         │
+         └─────────┴─────┬────┴─────────┘
+                         │
+                  ARTICLE 19(6)
+                   Restrictions
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+       Public       Qualifications    State
+      Interest                       Monopoly
+          │              │              │
+       Hygiene       Medical Degree   Reserved
+        Rules                         Bus Routes
+```
+
+# Case Law Comparison
+
+Notice how both cases deal with the same Fundamental Right but demonstrate different results.
+
+| Basis | Chintaman Rao | Sodan Singh |
+|---|---|---|
+| Year | 1950 | 1989 |
+| Facts | Bidi manufacturing | Street vendors |
+| Issue | Excessive prohibition | Regulation of public streets |
+| Judgment | Restriction struck down | Reasonable regulation permitted |
+| Principle | No excessive restriction | No absolute right to a particular spot |
+| Memory | Bidi | Thela |
+
+```text
+           Right to Carry on Business
+                        │
+           ┌────────────┴────────────┐
+           │                         │
+    Chintaman Rao                Sodan Singh
+           │                         │
+     Bidi Manufacturing          Street Vendor
+           │                         │
+    Excessive Prohibition      Reasonable Regulation
+           │                         │
+       Invalid                  Permissible
+```
+
+**Hindi Memory Trick:**
+
+- **Chintaman Rao:** Bidi banane par zaroorat se zyada rok laga di.
+- **Sodan Singh:** Thela laga sakte ho, lekin apni marzi se kisi bhi jagah nahi.
+
+---
+
+# Memory Tricks
+
+## 1. Four Freedoms — POTB
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **P** | Profession | Pesha |
+| **O** | Occupation | Rozgaar |
+| **T** | Trade | Kharidna aur bechna |
+| **B** | Business | Vyapar |
+
+## 2. Three Restrictions — PQM
+
+| Letter | Restriction | Hindi |
+|---|---|---|
+| **P** | Public interest | Janta ka hit |
+| **Q** | Qualifications | Yogyata |
+| **M** | Monopoly | Sarkar ka ekadhikar |
+
+> **POTB is the right. PQM is the restriction.**
+
+---
+
+# Minimum Case Law Strategy
+
+| Case | Reuse |
+|---|---|
+| **Chintaman Rao (1950)** | Sections 4.2 and 4.4 — Reasonable restrictions |
+| **Sodan Singh (1989)** | Section 4.4 — Street trading and regulation |
+
+**Only one new judgment to memorise — Sodan Singh.**
+
+I would retain both because the question specifically asks for case laws, and these two judgments demonstrate contrasting legal principles.
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 19(1)(g) | Economic freedom |
+| Article 19(6) | Restrictions |
+| Available to | Citizens only |
+| Four freedoms | POTB |
+| Three restrictions | PQM |
+| Profession | Doctor |
+| Occupation | Tailor |
+| Trade | Seller |
+| Business | Company |
+| Chintaman Rao | Bidi — Excessive prohibition |
+| Sodan Singh | Thela — Reasonable regulation |
+
+**Golden Line:** The Constitution guarantees the freedom to carry on a lawful business, but not the freedom to carry it on without reasonable regulation.
+
+**Verified legal sources:** [Article 19](https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/) · [Chintaman Rao judgment](https://indiankanoon.org/doc/1256541/) · [Sodan Singh judgment](https://indiankanoon.org/doc/165273/)
