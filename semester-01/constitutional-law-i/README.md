@@ -2,9 +2,15 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.1
 
-**[Open the subject PDF](03-Constitutional-Law-I.pdf)** · Use the PDF bookmarks to switch papers.
+## [Previous-year questions by Sony unit](Constitution-I-PYQs.md)
 
-## Papers in this file
+[Printable PDF with scans](Constitution-I-Sony-Index-PYQ-Map.pdf) · [Editable CSV](Constitution-I-Sony-Index-PYQ-Map.csv)
+
+**56 CBCS NEP options** from Summer and Winter 2024 and 2025, plus **14 additional options** from November 2023 (scheme unconfirmed). The November 2024 reprint matches Winter 2024 and is counted once. The NCBS scan below is separate.
+
+[Equality](Constitution-I-PYQs.md#unit-iii) · [Freedom and liberty](Constitution-I-PYQs.md#unit-iv) · [DPSPs and duties](Constitution-I-PYQs.md#unit-vii)
+
+## [Earlier Winter-only scan bundle](03-Constitutional-Law-I.pdf)
 
 - [Winter 2025 · CBCS NEP · 11554](03-Constitutional-Law-I.pdf#page=1) · p. 1 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2025-NEP.pdf#page=1)
 - [Winter 2024 · CBCS NEP · 11536](03-Constitutional-Law-I.pdf#page=2) · p. 2 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2024-NEP.pdf#page=3)
@@ -16,7 +22,7 @@ NCBS is included as supplementary material. It is not a second NEP sitting for W
 
 **3 hours · 80 marks.** Q1 is compulsory: answer four short notes for 20 marks in total (5 per note inferred). Answer any six from Q2–Q9, 10 marks each. A shared question total does not establish a separate mark for each subpart.
 
-## Selected questions from the two NEP papers
+## Selected questions from the two Winter NEP papers
 
 These are question summaries. Use the scans for the full wording and all choices.
 

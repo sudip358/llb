@@ -8,7 +8,7 @@ The five written subjects are in the order shown in the [Winter 2026 timetable](
 
 2. **[Law of Torts](law-of-torts/README.md)** · [Past papers PDF](law-of-torts/02-Law-of-Torts.pdf) · 2 papers
 
-3. **[Constitutional Law I](constitutional-law-i/README.md)** · [Past papers PDF](constitutional-law-i/03-Constitutional-Law-I.pdf) · 3 papers
+3. **[Constitutional Law I](constitutional-law-i/README.md)** · [70 PYQs](constitutional-law-i/Constitution-I-PYQs.md) · [PDF with scans](constitutional-law-i/Constitution-I-Sony-Index-PYQ-Map.pdf) · [Winter archive](constitutional-law-i/03-Constitutional-Law-I.pdf)
 
 4. **[Family Law I (Hindu Law)](hindu-law/README.md)** · [Past papers PDF](hindu-law/04-Hindu-Law.pdf) · 2 papers
 
