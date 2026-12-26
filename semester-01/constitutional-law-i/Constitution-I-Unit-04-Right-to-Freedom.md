@@ -7,7 +7,7 @@
 
 [Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6)
 
-[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Double jeopardy](#answer-4-8) · [Self-incrimination](#answer-4-9) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -337,7 +337,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 14/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 15/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -2182,3 +2182,206 @@ We can also reuse it in Section 4.6 under Article 20(2).
 **Golden Line:** Article 20(2) protects against repeated prosecution and punishment for the same offence, not merely repeated administrative action.
 
 **Verified sources:** [Article 20](https://www.constitutionofindia.net/articles/article-20-protection-in-respect-of-conviction-for-offences/) · [Maqbool Hussain judgment](https://indiankanoon.org/doc/1815080/)
+
+---
+
+<a id="answer-4-9"></a>
+
+# 4.9 — Right Against Self-Incrimination
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q1(c) | Right against self-incrimination | 5* |
+
+**Sony Notes:** Page 66  
+**Relevant Article:** Article 20(3)  
+*Five marks inferred.*
+
+**No new case law to memorise.** We will reuse *Selvi v. State of Karnataka (2010)* from Section 4.6.
+
+## What does this question mean?
+
+Suppose Rahul is accused of stealing a mobile phone.
+
+1. Can the police force Rahul to confess that he committed the theft? **No.**
+2. Can the police forcibly conduct a lie detector test? **No.**
+3. Can the police lawfully collect his fingerprints for investigation? **Generally, yes.**
+
+Why? Because the Constitution distinguishes between **compulsory testimony and physical evidence**.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+- **Self:** Oneself.
+- **Incrimination:** Giving evidence that may establish involvement in a criminal offence.
+
+Self-incrimination means giving evidence against oneself.
+
+Article 20(3) of the Indian Constitution provides that:
+
+> No person accused of any offence shall be compelled to be a witness against himself.
+
+## 2. Essential Conditions
+
+The following three conditions must be satisfied:
+
+1. **Accused Person:** The person must be accused of a criminal offence.
+2. **Compulsion:** The person must be forced, threatened or pressured to give evidence.
+3. **Self-Incriminating Evidence:** The evidence must be testimonial (based on personal knowledge) and capable of connecting the person with the offence.
+
+## 3. Scope of Protection
+
+This protection applies during police investigation as well as court proceedings.
+
+However, it generally does not prevent the lawful collection of physical evidence, such as fingerprints.
+
+## 4. Illustration
+
+A is accused of theft. The police cannot threaten A to make him confess his guilt.
+
+However, they may lawfully collect his fingerprints for comparison.
+
+## 5. Landmark Case — Selvi v. State of Karnataka (2010)
+
+**Facts:** The Supreme Court examined whether investigating authorities could forcibly conduct narco-analysis, lie detector tests and brain mapping.
+
+**Judgment:** The Supreme Court held that these tests could not be conducted forcibly.
+
+**Principle:** Compulsory scientific tests that extract personal knowledge violate the accused's right against self-incrimination and personal liberty.
+
+## 6. Conclusion
+
+Article 20(3) ensures that the prosecution must establish the guilt of the accused without forcing him to give evidence against himself.
+
+---
+
+# Visual Explanation
+
+```text
+                  ARTICLE 20(3)
+                        │
+             Self-Incrimination
+                        │
+         ┌──────────────┴──────────────┐
+         │                             │
+   Testimonial Evidence          Physical Evidence
+         │                             │
+    ├── Confession                ├── Fingerprints
+    ├── Forced Answers            ├── Blood Sample
+    └── Forced Lie Detector       └── DNA Sample
+         │                             │
+  Cannot Be Compelled          Generally Permitted
+                                When Lawfully Taken
+```
+
+# Important Difference — Testimonial vs. Physical Evidence
+
+| Basis | Testimonial Evidence | Physical Evidence |
+|---|---|---|
+| Meaning | Evidence involving personal knowledge | Evidence obtained from physical characteristics |
+| Source | Mind and memory | Body |
+| Example | Confession | Fingerprints |
+| Compulsion | Protected when self-incriminating | Generally permissible under lawful authority |
+| Article 20(3) | Applicable | Generally not applicable |
+| Hindi | Dimaag ki jaankari | Sharir se milne wala saboot |
+
+**Remember:** Physical evidence must still be collected according to law and with applicable constitutional safeguards.
+
+---
+
+# Case Law — Visual Memory
+
+### Selvi v. State of Karnataka (2010)
+
+```text
+                Scientific Tests
+                       │
+        ┌──────────────┼──────────────┐
+        │              │              │
+    Narco-Analysis  Lie Detector  Brain Mapping
+        │              │              │
+        └──────────────┼──────────────┘
+                       │
+              Without Consent
+                       ↓
+                Supreme Court
+                       ↓
+              Cannot Be Forced
+                       │
+             ┌─────────┴─────────┐
+             │                   │
+       Article 20(3)         Article 21
+             │                   │
+    Self-Incrimination    Personal Liberty
+```
+
+## What Are These Three Tests?
+
+| Test | Simple Meaning |
+|---|---|
+| **Narco-analysis** | Questioning a person under the influence of drugs. |
+| **Polygraph** | Lie detector test that measures bodily responses. |
+| **Brain mapping** | Examining brain responses to particular information. |
+
+**Hindi Memory:** Selvi → Zabardasti sach bulwane ke liye scientific test nahi kar sakte.
+
+---
+
+# Combined Illustration — Article 20
+
+Let's reuse Rahul's mobile theft example for all three clauses.
+
+| Situation | Constitutional Protection | Article |
+|---|---|---|
+| Government increases punishment after Rahul committed theft and applies the higher punishment to him. | Ex-post facto law | 20(1) |
+| Rahul is prosecuted and punished again for the same theft after an earlier conviction and punishment. | Double jeopardy | 20(2) |
+| Police force Rahul to confess the theft. | Self-incrimination | 20(3) |
+
+```text
+                  ARTICLE 20
+                      │
+         ┌────────────┼────────────┐
+         │            │            │
+       20(1)        20(2)        20(3)
+         │            │            │
+     Ex-Post       Double         Self-
+      Facto        Jeopardy    Incrimination
+         │            │            │
+      T. Barai     Maqbool        Selvi
+         │            │            │
+       Food          Gold      Lie Detector
+```
+
+# Memory Trick — ACS
+
+| Letter | Condition | Hindi |
+|---|---|---|
+| **A** | Accused | Aaropi hona chahiye |
+| **C** | Compulsion | Zabardasti honi chahiye |
+| **S** | Self-incriminating testimony | Khud ke khilaaf gawahi |
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article | 20(3) |
+| Meaning | No forced evidence against oneself |
+| Essentials | ACS |
+| Forced confession | Not permitted |
+| Forced narco-analysis | Not permitted |
+| Forced lie detector | Not permitted |
+| Fingerprints | Generally permitted |
+| DNA sample | Subject to lawful authority |
+| Case | Selvi (2010) |
+| Reuse | Sections 4.6 and 4.9 |
+
+**Golden Line:** The prosecution must prove the guilt of the accused; the accused cannot be compelled to prove his own guilt.
+
+**Verified sources:** [Article 20](https://www.constitutionofindia.net/articles/article-20-protection-in-respect-of-conviction-for-offences/) · [Selvi v. State of Karnataka](https://indiankanoon.org/doc/338008/)
