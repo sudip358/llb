@@ -5,7 +5,9 @@
 
 [10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Six Fundamental Freedoms](#answer-4-2) · [Freedom of movement](#answer-4-3) · [Profession and trade](#answer-4-4)
 
-[Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6)
+
+[Ex-post facto law](#answer-4-7) · [Rights of accused · 5 marks](#answer-4-7a) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -335,7 +337,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 10/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 13/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -1790,3 +1792,228 @@ You already know this judgment. Use it under Article 21 if you want a second cas
 **Golden Line:** An accused person does not lose his Fundamental Rights merely because he is accused of committing a crime.
 
 **Verified legal sources:** [Article 20](https://www.constitutionofindia.net/articles/article-20-protection-in-respect-of-conviction-for-offences/) · [Article 22](https://www.constitutionofindia.net/articles/article-22-protection-against-arrest-and-detention-in-certain-cases/) · [Selvi v. State of Karnataka](https://indiankanoon.org/doc/338008/)
+
+---
+
+<a id="answer-4-7"></a>
+
+# 4.7 — Protection Against Ex-Post Facto Law
+
+## Previous Year Questions (PYQs)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Summer 2025 – Q1(d) | Protection against ex-post facto law. | 5* |
+| Winter 2024 – Q1(a) | Ex-post facto laws and rights of accused. | 5* |
+
+**Sony Notes:** Pages 65–66  
+**Relevant Article:** Article 20(1)  
+*Five marks inferred.*
+
+## What does this question mean?
+
+Suppose you performed an act in 2024 which was completely legal. In 2025, the Government introduced a new law declaring that act a crime.
+
+**Can the Government punish you in 2025 for something you legally did in 2024?**
+
+**No.** Article 20(1) protects you against such punishment.
+
+---
+
+# 4.7 — Protection Against Ex-Post Facto Law (5 Marks)
+
+**Summer 2025 – Q1(d)**
+
+## Actual Examination Answer
+
+### 1. Meaning
+
+Ex-post facto is a Latin expression.
+
+- **Ex:** From.
+- **Post:** After.
+- **Facto:** The act or event.
+
+It means a law made after an act which is applied retrospectively (to an earlier act).
+
+Article 20(1) protects every person, including foreigners, against retrospective criminal punishment.
+
+### 2. Constitutional Protection
+
+Article 20(1) provides two important protections.
+
+**A. No Retrospective Criminal Liability**
+
+A person cannot be convicted (declared guilty) for an act which was not an offence when it was committed.
+
+**B. No Greater Punishment**
+
+A person cannot be given a greater punishment than what was legally prescribed at the time of committing the offence.
+
+### 3. Illustration
+
+A commits an offence in January when the maximum punishment is two years of imprisonment.
+
+In June, a new law increases the punishment to five years.
+
+Even if A is tried in July, he cannot be sentenced to more than two years for that offence.
+
+### 4. Landmark Case — T. Barai v. Henry Ah Hoe (1982)
+
+**Facts:** During a pending food adulteration case, a new law reduced the punishment for the same offence.
+
+**Judgment:** The Supreme Court held that the accused was entitled to the benefit of the reduced punishment.
+
+**Principle:** Article 20(1) prohibits retrospective enhancement of punishment but does not prevent the accused from receiving the benefit of a reduced punishment.
+
+### 5. Conclusion
+
+Article 20(1) protects individuals against unfair criminal punishment through retrospective legislation.
+
+---
+
+## Visual Explanation
+
+```text
+                   ARTICLE 20(1)
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+      New Offence              Higher Punishment
+            │                         │
+      Previously Legal          Earlier: 2 Years
+      Now Illegal               Now: 5 Years
+            │                         │
+     Cannot Punish for         Cannot Impose the
+       the Past Act             Higher Sentence
+```
+
+## Three Situations — Understand Once
+
+| Situation | Old Law | New Law | Result for earlier act |
+|---|---|---|---|
+| New offence | Legal | Illegal | Cannot punish |
+| Increased punishment | 2 years | 5 years | Maximum 2 years |
+| Reduced punishment | 5 years | 2 years | Benefit may be available |
+
+```text
+                  Change in Law
+                        │
+          ┌─────────────┴─────────────┐
+          │                           │
+   Punishment Increased       Punishment Reduced
+          │                           │
+      2 → 5 Years                 5 → 2 Years
+          │                           │
+   Cannot Apply Higher          Benefit May Apply
+       Punishment
+```
+
+**Hindi Memory Trick:**
+
+> Purane kaam par naya apradh nahi, purane apradh par zyada saza nahi.
+
+---
+
+<a id="answer-4-7a"></a>
+
+# 4.7A — Ex-Post Facto Laws and Rights of Accused (5 Marks)
+
+**Winter 2024 – Q1(a)**
+
+This question is slightly different because it also asks about the rights of an accused person. We should cover all three protections under Article 20, with additional emphasis on ex-post facto law.
+
+## Actual Examination Answer
+
+### 1. Introduction
+
+Article 20 of the Indian Constitution provides important safeguards to accused persons against unfair criminal prosecution and punishment.
+
+These protections are available to both citizens and foreigners.
+
+### 2. Protection Against Ex-Post Facto Law — Article 20(1)
+
+An ex-post facto law is a law which applies retrospectively (to past acts).
+
+Article 20(1) provides two protections:
+
+1. A person cannot be convicted for an act which was not an offence when committed.
+2. A person cannot receive a greater punishment than what was legally prescribed at the time of the offence.
+
+**Example:** If the maximum punishment was two years when an offence was committed, a subsequent law increasing it to five years cannot impose the higher punishment for that earlier offence.
+
+### 3. Protection Against Double Jeopardy — Article 20(2)
+
+No person shall be prosecuted and punished more than once for the same offence.
+
+### 4. Protection Against Self-Incrimination — Article 20(3)
+
+An accused person cannot be compelled to give evidence against himself.
+
+### 5. Landmark Case — T. Barai v. Henry Ah Hoe (1982)
+
+**Facts:** A subsequent law reduced the punishment for food adulteration during pending proceedings.
+
+**Judgment:** The Supreme Court allowed the accused to receive the reduced punishment.
+
+**Principle:** A beneficial reduction in punishment may apply retrospectively.
+
+### 6. Conclusion
+
+Article 20 protects accused persons against retrospective criminal punishment, double jeopardy and compulsory self-incrimination.
+
+---
+
+# Case Law — Easy Visual Memory
+
+```text
+             T. Barai v. Henry Ah Hoe
+                        1982
+                          │
+                 Food Adulteration
+                          ↓
+                    Case Pending
+                          ↓
+                New Law Introduced
+                          ↓
+                Punishment Reduced
+                          ↓
+                  Supreme Court
+                          ↓
+              Benefit Given to Accused
+```
+
+**Hindi:** Khane mein milawat ka case tha. Naya kanoon aaya, saza kam hui, accused ko fayda mila.
+
+---
+
+# Minimum Case Law Strategy
+
+| Case | Application |
+|---|---|
+| **T. Barai (1982)** | Ex-post facto law, beneficial reduction in punishment |
+| **Selvi (2010)** | Self-incrimination — already studied |
+| **Maneka Gandhi (1978)** | Fair procedure — already studied |
+
+Only **one new judgment** for both PYQs. You can also reuse T. Barai in the 10-mark answer under Article 20(1).
+
+[Supreme Court judgment — T. Barai v. Henry Ah Hoe](https://indiankanoon.org/doc/674147/)
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 20(1) | Ex-post facto law |
+| Retrospective | Applies to past acts |
+| Prospective | Applies to future acts |
+| Act previously legal | Cannot punish retrospectively |
+| Punishment increased | Higher punishment cannot apply |
+| Punishment reduced | Benefit may apply |
+| Available to | Citizens and foreigners |
+| Applicable to | Criminal conviction and punishment |
+| Case | T. Barai |
+| Memory | Food adulteration |
+
+**Golden Line:** A person must not be punished for an act which was lawful when committed, nor subjected to a punishment greater than that prescribed at that time.
