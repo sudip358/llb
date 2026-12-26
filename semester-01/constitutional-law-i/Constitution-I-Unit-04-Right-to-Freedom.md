@@ -169,21 +169,19 @@ Article 21 has developed from a limited protection against unlawful deprivation 
 Suppose the Government takes away A's passport.
 
 ```text
-               Passport Taken Away
-                        │
-               Is there a valid law?
-                        │
-             ┌──────────┴──────────┐
-             │                     │
-             No                   Yes
-             │                     │
-         Violation         Is procedure fair?
-                                   │
-                          ┌────────┴────────┐
-                          │                 │
-                          No               Yes
-                          │                 │
-                      Violation       May Be Valid
+        Government Restricts Liberty
+                     │
+             Is there a law?
+                     │
+           ┌─────────┴─────────┐
+           No                 Yes
+           │                   │
+       Violation       Is procedure fair?
+                               │
+                     ┌─────────┴─────────┐
+                     No                 Yes
+                     │                   │
+                 Violation         May Be Valid
 ```
 
 **Government ko sirf kanoon banana hi nahi, kanoon ka tareeka bhi fair hona chahiye.**
@@ -238,6 +236,21 @@ Personal liberty is not an absolute right. However, it can be restricted only ac
 
 ---
 
+## Maneka Gandhi (1978) — Case flowchart
+
+```text
+          Passport Impounded
+                  ↓
+          No Prior Hearing
+                  ↓
+         Supreme Court
+                  ↓
+     Fair, Just and Reasonable
+             Procedure
+                  ↓
+       Articles 14 + 19 + 21
+```
+
 <a id="cases"></a>
 
 # Minimum Case Law Strategy
@@ -265,14 +278,14 @@ We need only **three judgments for all five Article 21 PYQs**, including the que
 This is particularly important because we can reuse **Maneka Gandhi** in Units III and IV.
 
 ```text
-                  ARTICLE 14
-                   Equality
-                      /\
-                     /  \
-                    /    \
-                   /      \
-          ARTICLE 19 ───── ARTICLE 21
-            Freedom       Life & Liberty
+                 Article 14
+                  Equality
+                     /\
+                    /  \
+                   /    \
+                  /      \
+          Article 19 ─── Article 21
+           Freedom       Life and Liberty
 ```
 
 | Article | Meaning |
@@ -296,3 +309,47 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 ---
 
 **Unit IV Progress: 5/18 PYQs and shared subquestions covered.**
+
+# Visual revision — Unit IV and related remedies
+
+## Article 21 — How the right expanded
+
+```text
+       Maneka Gandhi (1978)
+           Fair Procedure
+                 ↓
+         Olga Tellis (1985)
+          Right to Livelihood
+                 ↓
+        Puttaswamy (2017)
+          Right to Privacy
+```
+
+## Article 19 — Six freedoms (memory groups)
+
+```text
+                  ARTICLE 19
+                       │
+       ┌───────────────┴───────────────┐
+       │                               │
+   Civil Freedoms              Movement & Economic
+       │                               │
+   ├── Speech                     ├── Movement
+   ├── Assembly                   ├── Residence
+   └── Association                └── Profession
+```
+
+## Unit VI connection — Enforcing Article 21
+
+```text
+           Constitutional Remedies
+                      │
+        ┌─────────────┴─────────────┐
+        │                           │
+    Article 32                  Article 226
+        │                           │
+   Supreme Court                High Court
+        │                           │
+  Fundamental Rights        Fundamental Rights
+           Only              + Other Legal Rights
+```
