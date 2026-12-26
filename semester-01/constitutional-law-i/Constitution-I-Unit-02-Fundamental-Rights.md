@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 25–41
 
-[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Eclipse](#answer-2-4) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
+[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Eclipse](#answer-2-4) · [Severability](#answer-2-5) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -408,7 +408,7 @@ You do not need three different answers.
 
 ---
 
-**Unit II Progress: 8/11 PYQs covered; Summer 2024 Q8(a) also covered, Q8(b) pending.**
+**Unit II Progress: 9/11 PYQs covered.**
 
 ---
 
@@ -1301,3 +1301,278 @@ Do not confuse these two terms.
 > An eclipsed law is not dead but merely dormant and may revive when the constitutional inconsistency is removed.
 
 **Verified sources:** [Article 13](https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/) · [Bhikaji Narain Dhakras judgment](https://indiankanoon.org/doc/762155/)
+
+---
+
+<a id="answer-2-5"></a>
+
+# 2.5 — Doctrine of Severability
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Summer 2024 – Q8 | Explain the following in detail: (a) Doctrine of Eclipse (b) Doctrine of Severability. | 10 combined |
+
+**Sony Notes:** Page 39  
+**Relevant Article:** Article 13(1) and 13(2)  
+**Target:** 5 marks (inferred for part b).
+
+**No new case law to memorise.** We will reuse Shreya Singhal (2015), which directly discusses whether the unconstitutional provision could be separated.
+
+---
+
+## What does this question mean?
+
+Suppose Parliament passes a law containing 100 sections.
+
+Out of these 100 sections, only Section 50 violates Fundamental Rights.
+
+Should the Supreme Court declare all 100 sections unconstitutional?
+
+**No, provided the remaining 99 sections can operate independently and fulfil the original legislative intention.**
+
+The court can remove the unconstitutional section and preserve the remaining valid sections.
+
+This is known as the **Doctrine of Severability.**
+
+### Understand the Word
+
+| Word | Meaning | Hindi |
+|---|---|---|
+| Sever | To separate or cut off | Alag karna |
+| Severability | Ability to separate | Alag karne ki kshamata |
+| Legislative intention | Purpose of the law-making body | Kanoon banane ka maksad |
+| Inseparable | Cannot be separated | Alag nahi kiya ja sakta |
+
+**Hindi:** Agar kisi kanoon ka ek hissa galat hai, toh zaroori nahi ki pura kanoon hata diya jaye. Sirf galat hissa hataya ja sakta hai, agar baaki kanoon independently kaam kar sakta hai.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning and Constitutional Provision
+
+To sever means to separate.
+
+Under Article 13, a law that violates Fundamental Rights is void (legally ineffective) only to the extent of the violation.
+
+The Doctrine of Severability allows courts to save the valid part of a law.
+
+## 2. Essential Conditions
+
+The court considers the following questions:
+
+1. **Separation:** Can the court remove the unconstitutional part without rewriting the law?
+2. **Independent operation:** Can the remaining provisions work independently and still serve their original purpose?
+3. **Legislative intention:** Would the legislature (law-making body) have passed the remaining provisions without the invalid part?
+
+If the parts are inseparable, the entire law may fail.
+
+## 3. Illustration
+
+Suppose a law provides scholarships based on merit but excludes students solely because of their religion.
+
+If the merit scheme can work independently as intended, the court may remove the religious restriction and retain the scholarships.
+
+## 4. Landmark Case — Shreya Singhal v. Union of India (2015)
+
+**Facts:** Section 66A of the Information Technology Act punished online messages using vague words such as “annoyance”.
+
+**Judgment:** The Supreme Court found that no part of Section 66A could be saved. It struck down the whole section, not the entire Act.
+
+**Principle:** A court cannot save a provision by rewriting it.
+
+## 5. Conclusion
+
+The court preserves what can lawfully stand on its own.
+
+---
+
+# Visual Explanation — Most Important
+
+```text
+                  ORIGINAL LAW
+                       │
+       ┌───────┬───────┼───────┬───────┐
+       │       │       │       │       │
+     Sec 1   Sec 2   Sec 3   Sec 4   Sec 5
+       │       │       │       │       │
+     Valid   Valid  Invalid  Valid   Valid
+                       │
+                    Removed
+                       ↓
+                REMAINING LAW
+                       │
+          ┌────────┬───┴────┬────────┐
+          │        │        │        │
+        Sec 1    Sec 2    Sec 4    Sec 5
+```
+
+**Condition:** The remaining provisions must be capable of operating independently as intended.
+
+This is the easiest diagram to reproduce in the examination.
+
+---
+
+# When Will the Entire Law Become Invalid?
+
+This is the most important condition to understand.
+
+The court cannot always remove the unconstitutional portion and save the remaining law.
+
+There are two possibilities.
+
+```text
+             Unconstitutional Provision
+                         │
+              Can it be separated?
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+           YES                        NO
+            │                         │
+     Remaining Law Can          Provisions Are
+     Work as Intended            Inseparable
+            │                         │
+     Invalid Part Removed      Entire Law May Fail
+            │
+     Valid Part Continues
+```
+
+## Practical Illustration — Side by Side
+
+| Basis | Situation A | Situation B |
+|---|---|---|
+| Law | Scholarship scheme | Law whose sole purpose is unconstitutional discrimination |
+| Invalid portion | Religious restriction | Main purpose of the law |
+| Can it be separated? | Yes | No |
+| Can remaining law function as intended? | Yes | No |
+| Result | Scholarship scheme survives | Entire law may become invalid |
+
+**Hindi Memory:**
+
+- **Separable:** Ek hissa galat hai, usko hata do.
+- **Inseparable:** Puri buniyaad hi galat hai, toh pura kanoon gir sakta hai.
+
+---
+
+# Case Law — Visual Memory
+
+## Shreya Singhal v. Union of India (2015)
+
+```text
+            Information Technology Act
+                         │
+             ┌───────────┴───────────┐
+             │                       │
+         Section 66A           Other Provisions
+             │                       │
+      Violates Article 19       Continue to Operate
+             │
+      Cannot Save Any Part
+         of Section 66A
+             ↓
+       Section 66A Removed
+```
+
+### Why is this case useful here?
+
+The Supreme Court specifically considered whether any portion of Section 66A could be saved.
+
+It decided that no part of Section 66A was severable. Therefore, the entire section was declared unconstitutional, while the remaining Act was not struck down.
+
+This distinction is important for writing an accurate answer.
+
+---
+
+# One Case — Multiple Questions
+
+We have already used Shreya Singhal in several answers.
+
+| Section | Topic | Application |
+|---|---|---|
+| Unit IV – 4.5 | Freedom of Speech | Protection of online expression |
+| Unit II – 2.2 | Article 13 | Unconstitutional laws |
+| Unit II – 2.2A | Laws in derogation | Violation of Fundamental Rights |
+| Unit II – 2.3 | Judicial Review | Court examining constitutional validity |
+| Unit II – 2.5 | Severability | Invalid Section 66A removed while the Act survives |
+
+**One judgment covering five answer sections.**
+
+---
+
+# Combined Revision — Eclipse vs. Severability
+
+This table is particularly important for **Summer 2024 Q8**, where both doctrines were asked together for 10 marks.
+
+| Basis | Doctrine of Eclipse | Doctrine of Severability |
+|---|---|---|
+| Meaning | Overshadowing | Separation |
+| Article | Primarily 13(1) | 13(1) and 13(2) |
+| Applicability | Primarily pre-Constitutional laws | Pre- and post-Constitutional laws |
+| Effect | Law becomes dormant to the extent of conflict | Invalid part is separated where possible |
+| Remaining law | May become operative again | Valid independent part continues |
+| Revival | Possible when inconsistency is removed | Not its primary purpose |
+| Case | Bhikaji Narain Dhakras | Shreya Singhal |
+| Year | 1955 | 2015 |
+| Memory | Government buses | Internet |
+| Hindi | Grahan lagna | Galat hissa kaatna |
+
+```text
+                    ARTICLE 13
+                        │
+          ┌─────────────┴─────────────┐
+          │                           │
+       ECLIPSE                   SEVERABILITY
+          │                           │
+    Law Overshadowed            Law Separated
+          │                           │
+     Dormant Law              Invalid Part Removed
+          │                           │
+    May Revive Later          Valid Part Continues
+          │                           │
+       BHIKAJI                    SHREYA
+          │                           │
+         BUS                       INTERNET
+```
+
+---
+
+# Memory Trick — SIL
+
+Remember the three conditions of Severability.
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **S** | Separation | Galat hissa alag ho sakta hai? |
+| **I** | Independent operation | Baaki kanoon khud kaam kar sakta hai? |
+| **L** | Legislative intention | Kya legislature baaki kanoon bhi banati? |
+
+```text
+         S — Separate
+         I — Independent
+         L — Legislative intention
+```
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Severability | Separation |
+| Constitutional basis | Article 13 |
+| Important words | To the extent of inconsistency |
+| Conditions | SIL |
+| Invalid portion | Removed if separable |
+| Valid portion | Continues if independently workable as intended |
+| Inseparable provisions | Entire law may fail |
+| Case | Shreya Singhal |
+| Year | 2015 |
+| Section | 66A |
+| New cases required | **Zero** |
+
+**Golden Line for Examination:**
+
+> The Doctrine of Severability saves the constitutional part of a law by separating it from the unconstitutional part, wherever such separation is possible.
+
+**Verified legal sources:** [Article 13](https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/) · [Shreya Singhal judgment](https://indiankanoon.org/doc/110813550/) · [Supreme Court's tests of severability](https://indiankanoon.org/doc/725224/)
