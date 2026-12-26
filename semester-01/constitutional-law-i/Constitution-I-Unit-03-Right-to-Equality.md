@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 42–54
 
-[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Gender discrimination](#answer-3-3) · [Protective discrimination](#answer-3-4) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
+[Article 14 · 10 marks](#answer-3-1) · [Case revision](#cases) · [Classification · 10 marks](#answer-3-2) · [5 marks](#answer-3-2a) · [Gender discrimination](#answer-3-3) · [Protective discrimination](#answer-3-4) · [Article 15](#answer-3-5) · [Print PDF](Constitution-I-Unit-03-Right-to-Equality.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -387,7 +387,7 @@ You do not need to memorise three separate answers.
 
 ---
 
-**Unit III Progress: 8/10 PYQs and shared subquestions covered.**
+**Unit III Progress: 9/10 PYQs and shared subquestions covered.**
 
 ---
 
@@ -1215,3 +1215,230 @@ These two terms will make your answer stronger without making it difficult to me
 **Hindi:** Protective discrimination ka maksad barabari khatam karna nahi, balki barabari lana hai.
 
 **Verified sources:** [Article 15](https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/) · [Article 16](https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/) · [P.B. Vijayakumar judgment](https://indiankanoon.org/doc/34768/)
+
+---
+
+<a id="answer-3-5"></a>
+
+# 3.5 — Prohibition Against Discrimination
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| November 2023 – Q8(b) | Prohibition against Discrimination | 5* |
+
+**Sony Notes:** Page 47  
+**Relevant Article:** Article 15  
+*Shared question treated as five marks. Examination scheme unconfirmed.*
+
+**No new judgment or major concept to memorise.** We can combine what we already studied in Sections 3.3 and 3.4.
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. On what grounds is discrimination prohibited?
+2. Can a private shop or restaurant discriminate against customers?
+3. Can the Government provide special benefits to disadvantaged groups?
+
+The difference between this question and our previous questions is:
+
+| Section | Main Focus |
+|---|---|
+| 3.3 | Discrimination based on gender |
+| 3.4 | Special benefits for disadvantaged groups |
+| **3.5** | All prohibited grounds and permitted special provisions |
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+Article 15 of the Indian Constitution protects citizens against discrimination (unfair treatment) on certain grounds.
+
+It gives practical effect to the Right to Equality guaranteed under Article 14.
+
+## 2. Prohibition of Discrimination — Article 15(1)
+
+The State shall not discriminate against any citizen on grounds only of:
+
+1. **Religion**
+2. **Race**
+3. **Caste**
+4. **Sex**
+5. **Place of birth**
+
+## 3. Equal Access to Public Places — Article 15(2)
+
+No citizen can be denied access on these grounds to:
+
+- Shops, public restaurants and hotels.
+- Places of public entertainment.
+- Wells, roads and bathing ghats maintained with public funds or dedicated to public use.
+
+This protection also applies against private individuals in the specified circumstances.
+
+## 4. Permitted Special Provisions
+
+The Constitution allows special provisions for:
+
+- **Article 15(3):** Women and children.
+- **Article 15(4):** Socially and educationally backward classes, SCs and STs.
+- **Article 15(5):** Educational admissions for specified disadvantaged groups, subject to constitutional exceptions.
+- **Article 15(6):** Eligible Economically Weaker Sections (EWS).
+
+## 5. Illustration
+
+A restaurant cannot refuse service to a customer merely because of his caste. However, the Government may provide scholarships to girls to encourage education.
+
+## 6. Landmark Case — Government of Andhra Pradesh v. P.B. Vijayakumar (1995)
+
+**Facts:** The Government introduced a rule giving preference to women in certain government appointments when other conditions were equal.
+
+**Judgment:** The Supreme Court upheld the rule under Article 15(3), read with Article 16.
+
+**Principle:** Special provisions for women are constitutionally permissible to promote equality.
+
+## 7. Conclusion
+
+Article 15 prohibits unfair discrimination while permitting special measures to achieve real equality.
+
+---
+
+# Visual Explanation — Complete Article 15
+
+```text
+                      ARTICLE 15
+                          │
+           ┌──────────────┴──────────────┐
+           │                             │
+       PROHIBITION               SPECIAL PROVISIONS
+           │                             │
+     ┌─────┴─────┐               ┌───────┴────────┐
+     │           │               │                │
+   15(1)       15(2)           15(3)            15(4)
+     │           │               │                │
+   State       Public        Women and        SC, ST and
+Discrimination  Places        Children      Backward Classes
+                                         
+                                15(5)            15(6)
+                                  │                │
+                              Educational         EWS
+                               Admissions
+```
+
+## All Six Clauses — One Table
+
+| Article | Provision | Hindi Memory |
+|---|---|---|
+| **15(1)** | No discrimination by State | Sarkar bhedbhaav nahi karegi |
+| **15(2)** | Equal access to public places | Sabko pravesh |
+| **15(3)** | Women and children | Mahila aur bachche |
+| **15(4)** | Backward classes, SC and ST | Pichhde varg |
+| **15(5)** | Educational admissions | College admission |
+| **15(6)** | Economically weaker sections | Aarthik roop se kamzor |
+
+**Important:** Article 15(5) also extends to private educational institutions, whether aided or unaided, but excludes minority educational institutions protected under Article 30(1).
+
+---
+
+# Article 15(1) vs. Article 15(2)
+
+This distinction is useful because students often assume that Article 15 applies only against the Government.
+
+| Basis | Article 15(1) | Article 15(2) |
+|---|---|---|
+| Applies against | State | State and private individuals |
+| Protection | General prohibition on specified grounds | Access to specified public places and facilities |
+| Example | Government denies admission solely because of caste | Private restaurant refuses entry because of caste |
+| Grounds | RRCSP | RRCSP |
+
+```text
+                Caste Discrimination
+                         │
+           ┌─────────────┴─────────────┐
+           │                           │
+    Government College          Private Restaurant
+           │                           │
+     Denies Admission              Denies Entry
+           │                           │
+       Article 15(1)              Article 15(2)
+           │                           │
+        VIOLATION                   VIOLATION
+```
+
+---
+
+# Memory Trick — RRCSP
+
+We already memorised this in Section 3.3.
+
+| Letter | Ground | Hindi |
+|---|---|---|
+| **R** | Religion | Dharm |
+| **R** | Race | Nasl |
+| **C** | Caste | Jaati |
+| **S** | Sex | Ling |
+| **P** | Place of birth | Janm sthan |
+
+### Remember What Is Not Included
+
+**Place of birth and place of residence are different.**
+
+| Place of Birth | Place of Residence |
+|---|---|
+| Where you were born | Where you currently live |
+| Born in Nagpur | Living in Mumbai |
+| Mentioned in Article 15(1) | Not expressly mentioned in Article 15(1) |
+| Janm sthan | Rehne ki jagah |
+
+This distinction will help us in the next question on **Article 16**, which expressly includes residence among its prohibited grounds.
+
+---
+
+# One Case for Three Questions
+
+### Government of Andhra Pradesh v. P.B. Vijayakumar (1995)
+
+```text
+              P.B. VIJAYAKUMAR
+                      │
+         Preference Given to Women
+                      ↓
+             Supreme Court Upholds
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+       3.3           3.4           3.5
+        │             │             │
+      Gender       Protective    Prohibition of
+  Discrimination  Discrimination  Discrimination
+```
+
+The same **Facts, Judgment and Principle** can be written in all three answers.
+
+**Additional cases to memorise: Zero.**
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 14 | General equality |
+| Article 15 | Prohibition of discrimination |
+| Available to | Citizens only |
+| Five grounds | RRCSP |
+| Article 15(1) | State |
+| Article 15(2) | Public places |
+| Article 15(3) | Women and children |
+| Article 15(4) | SC, ST and backward classes |
+| Article 15(5) | Educational admissions |
+| Article 15(6) | EWS |
+| Case | P.B. Vijayakumar (1995) |
+
+**Golden Line:** Article 15 prohibits discrimination that creates inequality but permits special provisions that remove inequality.
+
+**Verified sources:** [Article 15 — Constitutional text](https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/) · [P.B. Vijayakumar judgment](https://indiankanoon.org/doc/34768/)
