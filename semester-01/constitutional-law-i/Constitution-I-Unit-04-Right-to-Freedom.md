@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes: Pages 55–75**
 
-[10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
+[10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Freedom of movement](#answer-4-3) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -333,7 +333,7 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
 
 ---
 
-**Unit IV Progress: 5/18 PYQs and shared subquestions covered.**
+**Unit IV Progress: 6/18 PYQs and shared subquestions covered.**
 
 # Visual revision — Unit IV and related remedies
 
@@ -378,3 +378,252 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
   Fundamental Rights        Fundamental Rights
            Only              + Other Legal Rights
 ```
+
+<a id="answer-4-3"></a>
+
+# 4.3 — Importance of Fundamental Freedoms and Freedom of Movement
+
+## Previous Year Question (PYQ)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Summer 2024 – Q7 | Highlight the importance of fundamental freedoms enshrined in the Indian Constitution and discuss the reasonable restrictions imposed on Freedom of movement. | 10 |
+
+**Sony Notes:** Page 55 onwards  
+**Relevant Articles:** Article 19(1)(d) and Article 19(5)
+
+## What does this question mean?
+
+The examiner is asking two things:
+
+1. Why are the six Fundamental Freedoms important?
+2. Under what circumstances can the Government restrict a citizen's freedom of movement?
+
+**Good news:** We can reuse the six freedoms from Section 4.2. You only need to prepare the importance of each freedom and the restrictions on movement in detail.
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+## 1. Introduction
+
+Article 19 of the Indian Constitution guarantees six Fundamental Freedoms to Indian citizens.
+
+These freedoms are essential for the development of individual personality, protection of democracy and social progress.
+
+However, these freedoms are not absolute (unlimited). The State may impose reasonable restrictions under the Constitution.
+
+## 2. Importance of Fundamental Freedoms
+
+### A. Freedom of Speech and Expression — Article 19(1)(a)
+
+It enables citizens to express their opinions, criticise government policies and raise their voices against injustice.
+
+It is essential for the successful functioning of democracy.
+
+### B. Freedom of Assembly — Article 19(1)(b)
+
+It allows citizens to assemble peacefully and without weapons.
+
+It enables people to organise peaceful demonstrations and protest against injustice.
+
+### C. Freedom of Association — Article 19(1)(c)
+
+It allows citizens to form associations, trade unions and co-operative societies to protect their common interests.
+
+### D. Freedom of Movement — Article 19(1)(d)
+
+It enables citizens to travel freely throughout India for education, employment, business and personal purposes.
+
+### E. Freedom of Residence — Article 19(1)(e)
+
+It allows citizens to reside and settle in any part of India and promotes national unity and integration.
+
+### F. Freedom of Profession — Article 19(1)(g)
+
+It enables citizens to choose their profession, occupation, trade or business and achieve economic independence.
+
+## 3. Meaning of Freedom of Movement
+
+Article 19(1)(d) provides that every citizen shall have the right:
+
+> To move freely throughout the territory of India.
+
+It means that every Indian citizen has the right to travel from one place to another within India, subject to reasonable restrictions.
+
+**Example:** A person living in Maharashtra may travel to Karnataka for employment or education.
+
+## 4. Reasonable Restrictions on Freedom of Movement
+
+Under **Article 19(5)**, the State may impose reasonable restrictions on freedom of movement on the following two grounds.
+
+### A. In the Interest of the General Public
+
+The Government may restrict movement to protect public health, safety and welfare.
+
+**Examples:**
+
+1. Restricting entry into an area affected by a dangerous infectious disease.
+2. Temporarily closing roads affected by landslides.
+3. Restricting movement in dangerous areas during natural disasters.
+
+### B. Protection of the Interests of Scheduled Tribes
+
+The Government may regulate entry into certain tribal areas to:
+
+1. Protect tribal land and resources.
+2. Prevent economic exploitation.
+3. Preserve tribal culture and traditions.
+4. Protect the traditional way of life of tribal communities.
+
+## 5. Conditions of Reasonable Restrictions
+
+1. The restriction must be authorised by law.
+2. It must serve a valid constitutional purpose.
+3. It must not be arbitrary (without reasonable justification).
+4. It must not be excessive or unnecessary.
+
+## 6. Illustration
+
+A landslide damages a road. The Government temporarily prohibits movement on that road until repairs are completed.
+
+Such a restriction may be reasonable because it protects public safety.
+
+However, prohibiting movement throughout the entire State merely because one road is damaged would ordinarily be excessive.
+
+```text
+                  Landslide
+                      │
+         ┌────────────┴────────────┐
+         │                         │
+    Close Damaged Road       Close Entire State
+         │                         │
+     Public Safety           Excessive Restriction
+         │                         │
+      Reasonable               Unreasonable
+```
+
+## 7. Landmark Case Law
+
+### State of Uttar Pradesh v. Kaushaliya (1963)
+
+**Facts:** A Magistrate issued notices to certain women involved in prostitution, asking why they should not be required to leave a particular locality in the public interest.
+
+**Judgment:** The Supreme Court upheld the legal provision permitting such restrictions after a proper inquiry and an opportunity to be heard.
+
+**Principle:** Reasonable restrictions on freedom of movement and residence may be imposed in the interest of the general public under Article 19(5).
+
+## 8. Conclusion
+
+Freedom of movement is essential for individual development, economic opportunities and national unity. However, it may be reasonably restricted to protect the general public and the interests of Scheduled Tribes.
+
+---
+
+# Visual Explanation — Most Important
+
+```text
+               FREEDOM OF MOVEMENT
+                  Article 19(1)(d)
+                         │
+               Reasonable Restrictions
+                    Article 19(5)
+                         │
+           ┌─────────────┴─────────────┐
+           │                           │
+     General Public              Scheduled Tribes
+           │                           │
+     ├── Public Health           ├── Tribal Land
+     ├── Public Safety           ├── Tribal Culture
+     └── Public Welfare          └── Exploitation
+```
+
+# Important Difference — Article 19 vs. Article 21
+
+This is where we can reuse **Maneka Gandhi** from the previous answer.
+
+| Basis | Article 19(1)(d) | Article 21 |
+|---|---|---|
+| Meaning | Freedom of movement | Life and personal liberty |
+| Available to | Indian citizens only | Citizens and foreigners |
+| Movement | Within India | Includes travelling abroad |
+| Restrictions | Article 19(5) | Fair, just and reasonable legal procedure |
+| Case | Kaushaliya | Maneka Gandhi |
+| Example | Nagpur to Mumbai | Nagpur to London |
+
+```text
+                   TRAVELLING
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+      Within India              Outside India
+          │                         │
+    Article 19(1)(d)             Article 21
+          │                         │
+    Nagpur → Mumbai           Nagpur → London
+          │                         │
+      Kaushaliya             Maneka Gandhi
+```
+
+---
+
+# Can We Reuse Previous Case Laws?
+
+| Case | Application |
+|---|---|
+| **Chintaman Rao** | General principle that restrictions must not be excessive. |
+| **Maneka Gandhi** | Distinction between domestic movement and foreign travel. |
+| **Kaushaliya** | Direct authority on restrictions under Article 19(5). |
+
+**My recommendation:** If minimising memorisation, remember Chintaman Rao for the general principle and Kaushaliya for the specific restriction on movement. You do not need to write all three judgments.
+
+---
+
+# Memory Tricks
+
+## 1. Six Freedoms — SAAMRP
+
+| Letter | Freedom | Importance |
+|---|---|---|
+| S | Speech | Democracy |
+| A | Assembly | Peaceful protest |
+| A | Association | Collective interests |
+| M | Movement | Travel |
+| R | Residence | National unity |
+| P | Profession | Economic independence |
+
+## 2. Restrictions — GST
+
+An easy way to remember the two grounds of Article 19(5).
+
+- **G** — General Public.
+- **ST** — Scheduled Tribes.
+
+**Hindi:** Public ki suraksha aur Adivasiyon ke hiton ki raksha.
+
+## 3. Conditions — LPAE
+
+- **L** — Lawful.
+- **P** — Proper purpose.
+- **A** — Not arbitrary.
+- **E** — Not excessive.
+
+---
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Six freedoms | SAAMRP |
+| Freedom of movement | Article 19(1)(d) |
+| Freedom of residence | Article 19(1)(e) |
+| Restrictions on both | Article 19(5) |
+| Two grounds | GST |
+| Within India | Article 19 |
+| Outside India | Article 21 |
+| Excessive restriction | Chintaman Rao |
+| Movement restriction | Kaushaliya |
+| Passport | Maneka Gandhi |
+
+**Golden Line:** Freedom of movement is a Fundamental Right, but its exercise may be reasonably restricted in the interests of the general public or for the protection of Scheduled Tribes.
+
+**Sources:** [Article 19 — Constitutional text](https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/) · [State of U.P. v. Kaushaliya — Supreme Court judgment](https://indiankanoon.org/doc/210785/)
