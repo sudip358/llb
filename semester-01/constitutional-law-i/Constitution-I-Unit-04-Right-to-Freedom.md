@@ -218,7 +218,7 @@ It includes:
 
 1. **Right to Privacy:** Protection of personal information and private life.
 2. **Right to Travel Abroad:** Freedom to travel outside India, subject to lawful restrictions.
-3. **Protection against Unlawful Detention:** A person cannot be detained without legal authority.
+3. **Protection against Unlawful Detention:** A person unlawfully detained (kept in custody without legal authority) may seek a writ of **Habeas Corpus (Produce the person before the court)**. The court asks the authority to explain the legal reason for detention. If the detention is unlawful, the court may order immediate release.
 4. **Right to Speedy Trial:** Criminal proceedings should not be unnecessarily delayed.
 5. **Right to Human Dignity:** Every person has the right to live with respect.
 
@@ -235,6 +235,31 @@ It includes:
 Personal liberty is not an absolute right. However, it can be restricted only according to a valid law and a fair, just and reasonable procedure.
 
 ---
+
+## Personal Liberty — Two examples
+
+**Habeas Corpus** challenges unlawful detention. **Maneka Gandhi** concerned a passport restriction, not detention. It explains why the procedure limiting personal liberty must be fair.
+
+### Illustration — Habeas Corpus
+
+```text
+       Police Detain a Person
+                  ↓
+       Habeas Corpus Petition
+                  ↓
+       Court Examines Detention
+                  ↓
+        Is Detention Lawful?
+                  │
+        ┌─────────┴─────────┐
+        │                   │
+       Yes                  No
+        │                   │
+ Detention May        Immediate Release
+    Continue          Ordered by Court
+```
+
+**Hindi:** Kisi ko bina kanooni wajah ke hirasat mein rakha gaya hai, toh court use riha karne ka aadesh de sakti hai.
 
 ## Maneka Gandhi (1978) — Case flowchart
 
