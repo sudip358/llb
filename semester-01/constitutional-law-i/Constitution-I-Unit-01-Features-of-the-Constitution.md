@@ -192,7 +192,7 @@ The statement is correct. The Preamble shows the makers' aims and helps explain 
 ### Introduction
 Citizenship is the legal bond between an individual and the State. It gives a person rights and imposes duties. India follows single citizenship. Articles 5-11 and the Citizenship Act, 1955 govern the subject.
 
-### A. Citizenship at the commencement of the Constitution
+### A. Citizenship at the commencement of the Constitution (the day it started: 26 January 1950)
 1. **Article 5, domicile:** A person domiciled in India was a citizen if born in India, if either parent was born in India, or if ordinarily resident in India for at least five years before commencement.
 2. **Article 6:** Certain migrants from Pakistan to India.
 3. **Article 7:** Persons who migrated to Pakistan were generally not citizens, except those who returned under a permit for resettlement.
@@ -254,7 +254,7 @@ India follows **single citizenship**. There is no separate State citizenship. Ar
         previous five years or more
 ```
 
-**Article 6.** For migrants from Pakistan, the person, a parent or a grandparent needed a birth link to India as defined in the original Government of India Act, 1935. Before 19 July 1948, ordinary residence since migration was required. On or after that date, registration was required. The person had to apply before commencement. They needed at least six months of residence immediately before applying.[1]
+**Article 6.** For migrants from Pakistan, the person, a parent or a grandparent needed a birth link to India as defined in the original Government of India Act, 1935. Before 19 July 1948, ordinary residence since migration was required. On or after that date, registration was required. The person had to apply before commencement (26 January 1950, when the Constitution started). They needed at least six months of residence immediately before applying.[1]
 
 **Article 7.** Migration to Pakistan after 1 March 1947 generally barred a claim. A permit for permanent return or resettlement could allow registration under Article 6.[1]
 
@@ -277,7 +277,7 @@ India follows **single citizenship**. There is no separate State citizenship. Ar
 
 **Unit I · Features of the Constitution** | Sony Notes 13~, 15~, 16~, 23
 
-**Introduction:** Citizenship is the legal bond between a person and the State. Articles 5-11 deal with citizenship at commencement and Parliament's power. The Citizenship Act, 1955 governs acquisition and loss.
+**Introduction:** Citizenship is the legal bond between a person and the State. Articles 5-11 deal with citizenship at commencement (when the Constitution started, 26 January 1950) and Parliament's power. The Citizenship Act, 1955 governs acquisition and loss.
 
 **Acquisition**
 1. **Birth (S. 3):** Birth in India, subject to conditions about the parents for later births.
