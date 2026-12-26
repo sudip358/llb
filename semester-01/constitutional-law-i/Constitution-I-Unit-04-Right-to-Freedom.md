@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes: Pages 55–75**
 
-[10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Freedom of movement](#answer-4-3) · [Profession and trade](#answer-4-4)
+[10 marks · Article 21](#answer-4-1) · [5 marks · Personal liberty](#answer-4-1a) · [Case revision](#cases) · [Six Fundamental Freedoms](#answer-4-2) · [Freedom of movement](#answer-4-3) · [Profession and trade](#answer-4-4)
 
 [Speech and media · 10 marks](#answer-4-5) · [Speech · 5 marks](#answer-4-5a) · [Rights of accused](#answer-4-6) · [Print PDF](Constitution-I-Unit-04-Right-to-Freedom.pdf)
 
@@ -380,6 +380,288 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
   Fundamental Rights        Fundamental Rights
            Only              + Other Legal Rights
 ```
+
+<a id="answer-4-2"></a>
+
+# 4.2 — Article 19: Six Fundamental Freedoms and Reasonable Restrictions
+
+## Previous Year Questions (PYQs) — study wording
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2024 – Q5 | Explain the fundamental freedoms enshrined under Article 19 of the Indian Constitution and state the grounds on which the State can impose reasonable restrictions on individual freedom. | 10 |
+| Summer 2024 – Q7 | Highlight the importance of fundamental freedoms enshrined in the Indian Constitution and discuss the reasonable restrictions imposed on freedom of movement. | 10 |
+| Winter 2025 – Q7 | All citizens shall have the right to practice any profession or to carry on any occupation, trade or business. Explain with the help of case laws. | 10 |
+| Summer 2025 – Q6 | Explain the nature and scope of freedom of speech and expression with special reference to press and media. | 10 |
+| November 2023 – Q8(a) | Freedom of speech and expression. | 5* |
+
+[Winter 2024 Q5 · PYQ index](Constitution-I-PYQs.md) · **Sony Notes:** Page 55 onwards  
+*Five marks inferred from the shared question. November 2023 scheme unconfirmed.*
+
+## Preparation Strategy
+
+| Section | Topic | PYQs covered |
+|---|---|---|
+| **4.2** | Six freedoms and reasonable restrictions | Winter 2024 |
+| **4.3** | Freedom of movement and importance of freedoms | Summer 2024 |
+| **4.4** | Freedom of profession, trade and business | Winter 2025 |
+| **4.5** | Freedom of speech, press and media | Summer 2025, November 2023 |
+
+---
+
+# 4.2 — Six Fundamental Freedoms Under Article 19
+
+**Winter 2024 – Q5 | 10 Marks**
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. What freedoms are guaranteed to Indian citizens?
+2. Can citizens exercise these freedoms without any limitations?
+3. On what grounds can the Government restrict these freedoms?
+4. What makes a restriction reasonable?
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+## 1. Introduction
+
+Article 19 of the Indian Constitution guarantees six Fundamental Freedoms to Indian citizens.
+
+These freedoms are essential for the development of individual personality and the proper functioning of democracy.
+
+However, these freedoms are not absolute (unlimited). The State may impose reasonable restrictions under Article 19(2) to Article 19(6).
+
+## 2. Six Fundamental Freedoms
+
+```text
+                     ARTICLE 19(1)
+                           │
+         ┌─────────────────┴─────────────────┐
+         │                                   │
+    Civil Freedoms                  Movement & Economic
+         │                                   │
+    ├── (a) Speech                      ├── (d) Movement
+    ├── (b) Assembly                    ├── (e) Residence
+    └── (c) Association                 └── (g) Profession
+```
+
+### A. Freedom of Speech and Expression — Article 19(1)(a)
+
+Every citizen has the right to express opinions through speech, writing, pictures, newspapers and other forms of communication.
+
+It enables citizens to express their views and criticise government policies.
+
+**Reasonable restrictions under Article 19(2):**
+
+1. Sovereignty and integrity of India (independence and unity).
+2. Security of the State.
+3. Friendly relations with foreign States.
+4. Public order.
+5. Decency or morality.
+6. Contempt of court.
+7. Defamation.
+8. Incitement to an offence (encouraging someone to commit a crime).
+
+### B. Freedom of Assembly — Article 19(1)(b)
+
+Every citizen has the right to assemble peacefully and without weapons.
+
+It includes peaceful meetings, demonstrations and protests.
+
+**Restrictions under Article 19(3):**
+
+- Sovereignty and integrity of India.
+- Public order.
+
+### C. Freedom of Association — Article 19(1)(c)
+
+Citizens have the right to form associations, unions and co-operative societies to protect their common interests.
+
+**Restrictions under Article 19(4):**
+
+- Sovereignty and integrity of India.
+- Public order.
+- Morality.
+
+### D. Freedom of Movement — Article 19(1)(d)
+
+Every citizen has the right to move freely throughout the territory of India.
+
+This freedom relates to movement within India, not foreign travel.
+
+### E. Freedom of Residence — Article 19(1)(e)
+
+Every citizen has the right to reside and settle in any part of India.
+
+**Restrictions on movement and residence under Article 19(5):**
+
+- Interests of the general public.
+- Protection of the interests of Scheduled Tribes.
+
+### F. Freedom of Profession — Article 19(1)(g)
+
+Every citizen has the right to practise any profession or carry on any occupation, trade or business.
+
+**Restrictions under Article 19(6):**
+
+1. Protection of general public interest.
+2. Prescribing professional or technical qualifications.
+3. Creating a State monopoly (reserving certain businesses for the Government or a State-controlled corporation).
+
+## 3. Meaning of Reasonable Restrictions
+
+A restriction must:
+
+1. Be authorised by law.
+2. Have a valid constitutional ground.
+3. Not be arbitrary (without reasonable justification).
+4. Not be excessive in comparison with its purpose.
+
+Courts can examine whether a restriction is reasonable.
+
+## 4. Illustration
+
+The Government temporarily closes a damaged bridge to protect public safety.
+
+Such a restriction may be reasonable. However, completely prohibiting movement throughout the district merely because one bridge is damaged would ordinarily be excessive.
+
+```text
+               Damaged Bridge
+                     │
+         ┌───────────┴───────────┐
+         │                       │
+    Close Bridge           Close Entire District
+         │                       │
+    Public Safety          Excessive Restriction
+         │                       │
+     Reasonable             Unreasonable
+```
+
+## 5. Landmark Case Law
+
+### Chintaman Rao v. State of Madhya Pradesh (1950)
+
+**Facts:** The Government prohibited bidi manufacturing in certain villages during the agricultural season to ensure sufficient labour for farming.
+
+**Judgment:** The Supreme Court held the restriction unconstitutional because it was excessive and also affected persons who were not required for agricultural work.
+
+**Principle:** A reasonable restriction must maintain a proper balance between individual freedom and public interest.
+
+## 6. Conclusion
+
+Article 19 protects individual freedom while permitting reasonable restrictions to protect society. It maintains a balance between personal liberty and public interest.
+
+---
+
+# Most Important Table — Learn This
+
+Instead of memorising every restriction separately, understand the following pattern.
+
+| Freedom | Right under | Restriction under | Grounds |
+|---|---|---|---|
+| Speech | 19(1)(a) | 19(2) | Eight grounds |
+| Assembly | 19(1)(b) | 19(3) | Sovereignty, public order |
+| Association | 19(1)(c) | 19(4) | Sovereignty, public order, morality |
+| Movement | 19(1)(d) | 19(5) | General public, Scheduled Tribes |
+| Residence | 19(1)(e) | 19(5) | General public, Scheduled Tribes |
+| Profession | 19(1)(g) | 19(6) | Public interest, qualifications, State monopoly |
+
+## Visual Shortcut
+
+```text
+             FUNDAMENTAL FREEDOMS
+                       │
+     Article 19(1)          Restrictions
+           │                     │
+     (a) Speech ─────────────── (2)
+     (b) Assembly ───────────── (3)
+     (c) Association ────────── (4)
+     (d) Movement ─────┐
+                       ├─────── (5)
+     (e) Residence ────┘
+     (g) Profession ─────────── (6)
+```
+
+**Notice:** Movement and residence share the same restriction clause.
+
+---
+
+# Why Is Article 19(1)(f) Missing?
+
+Originally, Article 19 guaranteed seven freedoms.
+
+Article 19(1)(f) provided the right to acquire, hold and dispose of property.
+
+It was removed by the **44th Constitutional Amendment Act, 1978**.
+
+| Before | Present position |
+|---|---|
+| Article 19(1)(f) | Article 300A |
+| Fundamental Right | Constitutional right, not a Fundamental Right |
+| Seven freedoms | Six freedoms |
+
+---
+
+# Memory Trick — SAAMRP
+
+| Letter | Freedom | Hindi |
+|---|---|---|
+| **S** | Speech | Bolna |
+| **A** | Assembly | Ikattha hona |
+| **A** | Association | Sangathan banana |
+| **M** | Movement | Ghoomna |
+| **R** | Residence | Rehna |
+| **P** | Profession | Kaam karna |
+
+**Hindi sentence:**
+
+> Bolna, ikattha hona, sangathan banana, ghoomna, rehna aur kaam karna.
+
+## Article 19 vs. Article 21
+
+| Basis | Article 19 | Article 21 |
+|---|---|---|
+| Available to | Citizens only | Every person |
+| Protection | Six specific freedoms | Life and personal liberty |
+| Movement | Within India | Includes travelling abroad |
+| Restriction | Reasonable restrictions | Fair, just and reasonable procedure |
+| Case | Chintaman Rao | Maneka Gandhi |
+
+---
+
+# Minimum Case Law Strategy
+
+| Case | Memory | Reuse |
+|---|---|---|
+| **Chintaman Rao (1950)** | Bidi manufacturing ban | Reasonable restrictions and freedom of profession |
+| **Maneka Gandhi (1978)** | Passport | Relationship between Articles 14, 19 and 21 |
+
+**Only one new judgment to memorise.** Chintaman Rao will be reused in Section 4.4.
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Article 19 | Citizens only |
+| Six freedoms | SAAMRP |
+| Speech restrictions | 19(2) |
+| Assembly restrictions | 19(3) |
+| Association restrictions | 19(4) |
+| Movement and residence | 19(5) |
+| Profession restrictions | 19(6) |
+| Right to property removed | 44th Amendment, 1978 |
+| Right to property today | Article 300A |
+| Chintaman Rao | Excessive restriction |
+| Maneka Gandhi | Golden Triangle |
+
+**Golden Line:** Freedom is not absolute, but the power of the State to restrict freedom is also not unlimited.
+
+[Article 19 – Constitutional text](https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/) · [Chintaman Rao case](https://www.casemine.com/judgement/in/5609aae9e4b014971140b32c)
+
+---
 
 <a id="answer-4-3"></a>
 
