@@ -4,7 +4,7 @@
 **Sony Notes:** Pages 90–98  
 **Relevant Articles:** Articles 32 and 226
 
-[Writ jurisdiction](#answer-6-1) · [Five writs](#five-writs) · [Mandamus](#answer-6-2) · [Print PDF](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.pdf)
+[Writ jurisdiction](#answer-6-1) · [Five writs](#five-writs) · [Mandamus](#answer-6-2) · [PIL](#answer-6-3) · [Print PDF](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -587,7 +587,7 @@ The same master answer covers all three 10-mark questions.
 
 **Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [Nilabati Behera judgment](https://indiankanoon.org/doc/1628260/)
 
-**Unit VI Progress: 4/7 PYQs and shared questions covered.**
+**Unit VI Progress: 6/7 PYQs and shared questions covered.**
 
 ---
 
@@ -918,3 +918,340 @@ Remember the three essential conditions of Mandamus.
 > Mandamus is a constitutional remedy to compel the performance of a public duty which a person or authority has failed to discharge.
 
 **Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [Andi Mukta judgment](https://indiankanoon.org/doc/1728255/)
+
+---
+
+<a id="answer-6-3"></a>
+
+# 6.3 — Public Interest Litigation (PIL)
+
+## Previous Year Questions (PYQs)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2024 – Q1(d) | Public Interest Litigation | 5* |
+| November 2023 – Q1(d) | Public Interest Litigation | 5* |
+
+**Sony Notes:** Page 98  
+**Relevant Articles:** Articles 32 and 226  
+*Five marks inferred. November 2023 examination scheme unconfirmed.*
+
+**Two PYQs → One answer → One judgment that also covers our next practical problem.**
+
+We will use **M.C. Mehta v. State of Tamil Nadu (1996)** because it directly concerns child labour in hazardous industries.
+
+---
+
+## What does this question mean?
+
+Suppose you visit a firecracker factory and discover that several young children are working under dangerous conditions.
+
+You are not:
+
+- Their parent.
+- Their relative.
+- An employee of the factory.
+- Personally affected by the incident.
+
+Can you still approach the court to protect those children?
+
+**Yes, through Public Interest Litigation (PIL).**
+
+Normally, a person whose legal rights have been violated approaches the court. However, PIL allows a genuinely concerned person to approach the court in the public interest, even without personal injury.
+
+### Meaning of Each Word
+
+| Word | Meaning | Hindi |
+|---|---|---|
+| Public | People or society | Janta |
+| Interest | Welfare or benefit | Hit |
+| Litigation | Legal proceedings | Mukadma |
+
+**Public Interest Litigation = Janhit Yachika.**
+
+**Hindi:** Jab koi vyakti apne fayde ke liye nahi, balki samaj ya doosre logon ke adhikaron ki raksha ke liye court jaata hai, toh use PIL kehte hain.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+Public Interest Litigation (PIL) is a legal proceeding brought to protect a public interest or the rights of people who cannot easily approach the court themselves.
+
+## 2. Relaxation of Locus Standi
+
+Normally, the affected person files a case.
+
+In PIL, courts relax the rule of **Locus Standi** (the right to approach a court).
+
+A public-spirited person or organisation acting in good faith may file a petition without suffering personal injury.
+
+## 3. Constitutional Provisions
+
+- **Article 32:** A petition may be filed before the Supreme Court to enforce Fundamental Rights.
+- **Article 226:** A petition may be filed before a High Court to enforce Fundamental Rights and other legal rights.
+
+## 4. Importance and Limitations
+
+PIL improves access to justice, protects vulnerable groups and holds public authorities accountable.
+
+It cannot be used for personal gain or private disputes.
+
+## 5. Illustration
+
+Residents may approach the High Court if authorities ignore the discharge of toxic waste into a public water supply.
+
+```text
+          Factory Pollutes Water
+                    ↓
+            Public Health at Risk
+                    ↓
+              Residents File PIL
+                    ↓
+             High Court Intervenes
+                    ↓
+          Protective Orders Possible
+```
+
+## 6. Landmark Case — M.C. Mehta v. State of Tamil Nadu (1996)
+
+**Facts:** M.C. Mehta approached the Supreme Court under Article 32 over child labour in Sivakasi's hazardous industries.
+
+**Judgment:** The Court directed offending employers to contribute ₹20,000 per illegally employed child to a rehabilitation fund.
+
+**Principle:** A public-spirited person can seek protection of children's Fundamental Rights.
+
+## 7. Conclusion
+
+PIL makes justice accessible to those who might otherwise go unheard.
+
+---
+
+# Most Important Concept — Locus Standi
+
+This is the most important legal term to remember for PIL.
+
+### Meaning of Latin Words
+
+- **Locus** — Place.
+- **Standi** — Of standing.
+
+**Locus Standi = Legal standing or the right to approach a court.**
+
+Normally, the person whose rights are affected approaches the court. In PIL, this traditional requirement is relaxed.
+
+## Ordinary Litigation vs. Public Interest Litigation
+
+Suppose Rahul is unlawfully denied his salary, while several children are being exploited in a factory.
+
+| Ordinary Litigation | Public Interest Litigation |
+|---|---|
+| Rahul's salary is withheld. | Children are being exploited. |
+| Rahul is personally affected. | A law student discovers the exploitation. |
+| Rahul approaches the court. | The law student approaches the court for the children. |
+| Personal legal interest | Public interest |
+| Ordinary rule of Locus Standi | Relaxed rule of Locus Standi |
+
+```text
+                    LITIGATION
+                        │
+           ┌────────────┴────────────┐
+           │                         │
+     Ordinary Litigation            PIL
+           │                         │
+    Personally Affected       Public-Spirited
+         Person                   Person
+           │                         │
+      Own Rights               Others' Rights
+           │                         │
+           └────────────┬────────────┘
+                        ↓
+                      COURT
+```
+
+**Hindi Memory:**
+
+- Ordinary Litigation → Mere adhikar ke liye main court jaata hoon.
+- PIL → Doosron ke adhikar ya janhit ke liye bhi main court ja sakta hoon.
+
+---
+
+# When Can PIL Be Filed?
+
+| Situation | PIL Generally Maintainable? | Reason |
+|---|---|---|
+| Children working in hazardous factories | ✅ Yes | Child exploitation |
+| Industrial pollution affecting a village | ✅ Yes | Public health |
+| Bonded labour | ✅ Yes | Human rights violation |
+| Serious mistreatment of prisoners | ✅ Yes | Protection of human dignity |
+| Illegal destruction of forests | ✅ Yes | Environmental protection |
+| Personal property dispute | ❌ No | Private interest |
+| Friend refuses to return borrowed money | ❌ No | Personal dispute |
+| Personal dispute over promotion | ❌ Generally no | Individual service matter |
+| Petition filed merely for publicity | ❌ No | Misuse of judicial process |
+
+---
+
+# Case Law — Visual Memory
+
+## M.C. Mehta v. State of Tamil Nadu (1996)
+
+This judgment will help us answer both the PIL question and the next child labour practical problem.
+
+### What Happened?
+
+1. Children were employed in hazardous industries in Sivakasi, Tamil Nadu.
+2. M.C. Mehta, a public-spirited lawyer, approached the Supreme Court.
+3. He invoked Article 32 to protect the Fundamental Rights of children.
+4. The Supreme Court issued directions concerning child labour, education and rehabilitation.
+5. Offending employers were directed to contribute ₹20,000 for each child illegally employed to a rehabilitation fund.
+
+```text
+                SIVAKASI
+                    │
+          Child Labour in Factories
+                    ↓
+             M.C. Mehta Files PIL
+                    ↓
+         Supreme Court — Article 32
+                    ↓
+          Protection of Children
+                    ↓
+        ₹20,000 Per Child From Employer
+                    ↓
+          Rehabilitation and Welfare
+```
+
+### Important Constitutional Connection
+
+```text
+                CHILD LABOUR
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+    Article 24    Article 32    Article 39(e)
+        │             │             │
+    Protection      Supreme       Protection
+    of Children      Court       Against Abuse
+        │             │             │
+        └─────────────┼─────────────┘
+                      ↓
+                 CHILD WELFARE
+```
+
+The ₹20,000 figure is the direction in this particular Supreme Court judgment. Do not confuse it with the present statutory penalties for child labour.
+
+---
+
+# Don't Confuse the Two M.C. Mehta Cases
+
+We already studied M.C. Mehta in Law of Torts, but these are **two different judgments**.
+
+| Basis | M.C. Mehta v. Union of India | M.C. Mehta v. State of Tamil Nadu |
+|---|---|---|
+| Year | 1987 | 1996 |
+| Subject | Law of Torts | Constitutional Law |
+| Incident | Oleum gas leak | Child labour |
+| Location | Delhi | Sivakasi |
+| Principle | Absolute Liability | Child protection through PIL |
+| Memory | Gas leakage | Firecrackers |
+
+```text
+                    M.C. MEHTA
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+          1987                      1996
+            │                         │
+         Gas Leak                Firecrackers
+            │                         │
+    Absolute Liability            Child Labour
+            │                         │
+          TORTS                CONSTITUTION
+```
+
+**Same petitioner, different judgments.**
+
+---
+
+# One Judgment — Multiple Applications
+
+| Section | Application |
+|---|---|
+| 6.3 — Public Interest Litigation | Filing a petition for disadvantaged children |
+| 6.4 — Child Labour Practical Problem | Rescue, protection and rehabilitation |
+| Unit V — Article 24 | Prohibition of child employment in factories, mines and hazardous work |
+| Unit VII — Article 39(e) and (f) | Protection and development of children |
+
+This is why I selected this judgment instead of introducing a separate PIL case.
+
+---
+
+# PIL vs. Mandamus
+
+These two concepts are connected but are not the same.
+
+| Basis | PIL | Mandamus |
+|---|---|---|
+| Meaning | Public Interest Litigation | We command |
+| Nature | Method of approaching the court for public interest | Specific judicial remedy |
+| Purpose | Protection of public interest | Performance of public duty |
+| Who approaches? | Public-spirited person or organisation | Ordinarily a person having a legal right, or an appropriate public-interest petitioner |
+| Example | Students challenge child labour | Court directs labour authorities to perform statutory duties |
+
+### Can Both Be Used Together?
+
+**Yes.**
+
+```text
+       Children Working in Factories
+                       ↓
+            Law Students File PIL
+                       ↓
+                High Court
+                       ↓
+              Writ of Mandamus
+                       ↓
+       Labour Authorities Directed
+          to Perform Legal Duties
+```
+
+**PIL is the method of approaching the court. Mandamus is one of the remedies the court may grant.**
+
+Remember this distinction because we will use it in our next practical question.
+
+---
+
+# Memory Trick — PIL
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **P** | Public welfare | Janata ka kalyan |
+| **I** | Interest of others | Doosron ka hit |
+| **L** | Locus Standi relaxed | Court jaane ka niyam aasaan |
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| PIL | Public Interest Litigation |
+| Hindi | Janhit Yachika |
+| Supreme Court | Article 32 |
+| High Court | Article 226 |
+| Legal term | Locus Standi |
+| Locus Standi | Right to approach court |
+| Main feature | Relaxation of legal standing |
+| Applicant | Public-spirited person |
+| Personal benefit | Not permitted |
+| Case | M.C. Mehta v. State of Tamil Nadu |
+| Year | 1996 |
+| Location | Sivakasi |
+| Incident | Child labour |
+| Amount directed | ₹20,000 per illegally employed child |
+
+**Golden Line for Examination:**
+
+> Public Interest Litigation relaxes the traditional rule of Locus Standi to ensure that poverty, helplessness or social disadvantage does not prevent access to justice.
+
+**Verified legal sources:** [Article 32](https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/) · [Article 226](https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/) · [M.C. Mehta judgment, 1996](https://indiankanoon.org/doc/212829/)
