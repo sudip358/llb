@@ -4,7 +4,7 @@ RTMNU · Three-year LL.B. · Semester I · Sony Notes starts on p. 1
 
 [PDF](Constitution-I-Unit-01-Features-of-the-Constitution.pdf) · [PYQ bank](Constitution-I-PYQs.md#unit-i) · [Extra Sony topics](#sony-extras) · [Revision](#recap)
 
-**Study order:** 1.4 Salient features → 1.6 Preamble → 1.7 Citizenship → 1.3 Constituent Assembly. For Q1 use the short notes. The 15 features are a study list, not a prescribed count.
+**Study order:** 1.4 Salient features → 1.6 Preamble → 1.7 Citizenship → 1.3 Constituent Assembly. For Q1 use the short notes. The 10 features are a study list, not a prescribed count.
 
 The five-paper bank contains seven NEP options and two November 2023 options. That paper does not state its scheme. The two Winter 2025 NCBS questions below are extra practice. They do not count as NEP repeats.
 
@@ -47,57 +47,30 @@ The five-paper bank contains seven NEP options and two November 2023 options. Th
 
 **Unit I · Features of the Constitution** | Sony Notes 4
 
-The Constitution is the supreme law of India. The Constituent Assembly adopted it on **26 November 1949**. Most provisions came into force on **26 January 1950** under Article 394.[1]
+### Introduction
+The Constitution is the highest law of India. It was adopted on 26 November 1949 and came into force on 26 January 1950. It creates the government, limits its power and protects people's rights.
 
-It divides power, protects individual rights and makes the government answerable to the people. It also seeks social and economic justice.
+### Salient features
+1. **Lengthy written Constitution:** It is one of the longest in the world. It covers the Union, States, rights, elections and emergencies.
+2. **Sovereign, socialist, secular, democratic republic:** India is free from outside control. The people choose the government, and the head of State is elected.
+3. **Parliamentary government:** The President is the constitutional head, but the Council of Ministers runs the government. Under Article 75, all ministers together answer to the Lok Sabha. This is **collective responsibility**.
+4. **Federal system with a strong Centre:** Power is divided between the Centre and States through the Union, State and Concurrent Lists. The Centre is stronger, especially in an emergency.
+5. **Fundamental Rights (Part III):** These protect equality, freedom, life and religion. If they are violated, a person can go directly to the Supreme Court under Article 32.
+6. **Directive Principles (Part IV):** These guide the State to work for people's welfare. Courts cannot enforce them (Article 37).
+7. **Fundamental Duties (Article 51A):** These were added by the 42nd Amendment, 1976. Example: respecting the National Flag.
+8. **Independent judiciary and judicial review:** Courts can check laws and cancel those that violate the Constitution. This is **judicial review**.
+9. **Partly rigid, partly flexible:** Some provisions change by simple majority. Others need a special majority under Article 368. Some also need the agreement of at least half of the States, called **ratification**.
+10. **Single citizenship and adult voting:** We are citizens of India, not of a State. Citizens aged 18 or above can vote, subject to disqualifications (Article 326).
 
-**1. Written Constitution.** The Constitution sets out the main rules of government in writing. Its Schedules give details. For example, the Seventh Schedule lists the subjects on which each legislature can make laws.[1]
+### Case: *Kesavananda Bharati v. State of Kerala* (1973)
+- **Facts:** Kesavananda Bharati was the head of a religious mutt in Kerala. He challenged Kerala's land reform laws, which affected the mutt's land. He also challenged constitutional amendments that widened Parliament's power.
+- **Judgment:** By a 7:6 majority, the Supreme Court held that Parliament can amend any part of the Constitution, but cannot destroy its **basic structure**.
+- **Principle:** Parliament's power to amend is wide, but not unlimited.
 
-**2. Constitutional supremacy.** Even Parliament must obey the Constitution. Under Article 13, an ordinary law that violates a Fundamental Right is void to the extent of the conflict.[1]
+### Conclusion
+The Constitution gives India a strong government, but also protects rights, welfare and judicial control.
 
-**3. Nature of the State.** The Preamble today describes India as a **sovereign, socialist, secular, democratic republic**. India governs itself, seeks social justice and has no official religion. People elect their representatives. The President is elected, not hereditary. The 42nd Amendment Act, 1976 added “socialist” and “secular” to this description.[1][10]
-
-**4. Federal system with a strong Centre.** Article 1 calls India a “Union of States”. Article 246 and the Seventh Schedule divide law-making powers.[1]
-
-**Union List:** Parliament makes laws on defence and currency. Defending India is the Centre’s responsibility.
-
-**State List:** States normally make laws on police and public health. Maharashtra is responsible for policing within the State.
-
-**Concurrent List:** Both levels can make laws on subjects such as education and marriage.
-
-**Why is the Centre stronger?** Parliament can legislate on unlisted subjects under Article 248, subject to Article 246A on GST. These are its **residuary powers**. During a national emergency, Article 250 also lets Parliament legislate on State List subjects.[1]
-
-**5. Parliamentary government.** The President is the constitutional head. The Prime Minister leads the Council of Ministers. Under Articles 74–75, the Council advises the President and answers collectively to the Lok Sabha. A no-confidence vote affects the whole ministry.[1]
-
-**6. Fundamental Rights.** Part III protects individual freedom and equality. Article 14 protects every person. Article 19 protects citizens. A restriction on speech must be reasonable and fall within Article 19(2).[1]
-
-**7. Directive Principles.** Part IV guides welfare policy. Article 39A promotes free legal aid. Under Article 37, courts cannot directly enforce these principles. Governments must still apply them when making laws.[1]
-
-**8. Fundamental Duties.** Article 51A lists eleven duties. They include protecting public property and the environment. The 42nd Amendment introduced ten duties. The 86th added a duty for parents or guardians concerning education for children aged six to fourteen.[1]
-
-**9. Independent judiciary.** A minister cannot dismiss a judge for ruling against the government. Article 124(4) permits removal for proved misbehaviour or incapacity. Both Houses must support removal by special majorities before the President issues the order.[1]
-
-**10. Judicial review.** Courts check whether a law exceeds the legislature’s powers or violates rights. Article 32 lets the Supreme Court enforce Fundamental Rights. Under Article 226, High Courts can also enforce other legal rights.[1]
-
-**11. Single citizenship.** A person moving from Maharashtra to Karnataka remains an Indian citizen. No separate State citizenship is needed.[13]
-
-**12. Universal adult suffrage.** Under Article 326, eligible Indian citizens aged 18 or above may register to vote in Lok Sabha and State Assembly elections. Wealth and education are not voting qualifications.[1]
-
-**13. Flexible and rigid amendment procedures.** Some changes fall outside Article 368. Article 368 requires a majority of each House’s total membership and at least two-thirds of those present and voting. Certain federal changes also need approval by at least half the States. Once these steps are complete, the President must give assent.[1]
-
-**14. Emergency provisions.** Article 352 covers threats from war, external aggression or armed rebellion. Article 356 covers failure of constitutional government in a State. Article 360 deals with threats to financial stability or credit. Even in a national emergency, Article 359 cannot suspend access to courts for Articles 20 and 21.[1]
-
-**15. Local self-government.** States can give local powers to rural Panchayats and urban Municipalities. A Panchayat may manage village water supplies. See Articles 243G and 243W.[1]
-
-**Kesavananda Bharati v State of Kerala (1973)**
-
-**Facts:** A religious head challenged land reforms and constitutional amendments.
-
-**Held:** Parliament may amend the Constitution but cannot destroy its basic structure.
-
-**Principle:** Even the power to amend has limits.[4]
-
-**Conclusion:** India combines national unity with regional government. The Constitution protects people by placing limits on public power.
+---
 
 **Memory trick:** Satta kiski? Kaam kiska? Haq kaun bachayega? Badlav kaise hoga?
 
@@ -112,49 +85,58 @@ It divides power, protects individual rights and makes the government answerable
 
 **Unit I · Features of the Constitution** | Sony Notes 10
 
-The Preamble is the Constitution’s opening statement. It is a **key** because it explains why the makers chose particular rules. In the Berubari reference, the Supreme Court used Justice Story’s words to explain this role.[5]
+### Introduction
+The Preamble is the introduction to the Constitution. It tells us where the Constitution gets its authority, what kind of State India is, and what goals it wants to achieve.
 
-###  What did the makers want?
+### Meaning of the statement
+A key opens a lock. In the same way, the Preamble helps us understand what the makers were thinking. When the meaning of an Article is unclear, courts may use the Preamble to find its purpose.
 
-Nehru moved the Objectives Resolution on 13 December 1946. The Assembly adopted it on 22 January 1947. Its aims helped shape the Preamble.[3]
+### What does the Preamble show?
+**A. Source of authority:** "We, the people of India" means power comes from the people.
 
-**Source of power.** “WE, THE PEOPLE OF INDIA” tells us that government draws its authority from the people.[1]
+**B. Nature of the State**
+1. **Sovereign:** Free from outside control.
+2. **Socialist:** Works to reduce inequality.
+3. **Secular:** Treats all religions equally.
+4. **Democratic:** People elect the government.
+5. **Republic:** The head of State is elected, not a king or queen.
 
-**Nature of the State.** India is a sovereign, socialist, secular, democratic republic. It governs itself, seeks social justice and has no official religion. People elect representatives. The office of President is not hereditary.[1]
+**C. Goals**
+1. **Justice:** Social, economic and political.
+2. **Liberty:** Of thought, expression, belief, faith and worship.
+3. **Equality:** Of status and opportunity.
+4. **Fraternity:** Brotherhood, individual dignity, and national unity and integrity.
 
-**Justice** means fairness in social, economic and political life. **Liberty** protects thought, expression, belief, faith and worship.[1]
+### Background and amendment
+The Preamble is based on Nehru's **Objectives Resolution**, moved in December 1946. The 42nd Amendment, 1976 added **Socialist, Secular and Integrity**.
 
-**Equality** promises equal status and opportunity. **Fraternity** means a sense of brotherhood. It promotes individual dignity and national unity and integrity.[1]
+### Cases
+**A. *In re Berubari Union* (1960)**
+- **Facts:** India agreed to give part of the Berubari area in West Bengal to Pakistan. The President asked the Supreme Court whether this could be done without amending the Constitution.
+- **Judgment:** The Court said a constitutional amendment was necessary. It also said the Preamble is a key to the makers' minds, but **not part** of the Constitution.
+- **Principle:** The Preamble helps interpretation, but gives no separate power.
 
-###  How does the Preamble help a court?
+**B. *Kesavananda Bharati v. State of Kerala* (1973)**
+- **Facts:** The head of a Kerala mutt challenged land reform laws and constitutional amendments that widened Parliament's power.
+- **Judgment:** The Supreme Court held that the Preamble **is part** of the Constitution. It also laid down the basic structure doctrine.
+- **Principle:** The Preamble helps identify the Constitution's basic values. Parliament cannot destroy the basic structure.
 
-A court starts with the words of the Article. If two meanings are possible, the Preamble helps it choose the one that fits the Constitution’s purpose.[5]
+### Limits
+1. It gives no power by itself.
+2. It cannot override the clear words of an Article.
+3. It cannot be enforced in court by itself.
 
-For example, a public officer may have discretion to admit visitors. The promise of equality favours fair rules over personal preference. The legal protection comes from Article 14. Similarly, the goal of justice helps explain why Article 39A promotes free legal aid.[1]
+### Conclusion
+The statement is correct. The Preamble shows the makers' aims and helps explain the Constitution, but it does not replace its Articles.
 
-**Limit:** The Preamble cannot override clear words or grant a separate power. Its promise of liberty cannot cancel the restrictions permitted by Article 19(2).[1][5]
+---
 
-###  How the Supreme Court’s view changed
+**Case memory table**
 
-**In re Berubari Union (1960)**
-
-**Facts:** India proposed to transfer territory to Pakistan.
-
-**Held:** Article 3 alone was insufficient. An amendment under Article 368 was needed.
-
-**Principle:** The Court then treated the Preamble as a guide, not part of the Constitution or a source of power.[5]
-
-**Kesavananda Bharati v State of Kerala (1973)**
-
-**Facts:** A challenge to land reforms raised the limits of Parliament’s amending power.
-
-**Held:** The Court recognised the Preamble as part of the Constitution.
-
-**Principle:** Parliament may amend it without destroying the basic structure.[4][10]
-
-The 42nd Amendment Act, 1976 added “socialist”, “secular” and “integrity”. This change took effect on 3 January 1977.[1]
-
-**Conclusion:** The Preamble explains the aim. The Articles provide the actual rights, powers and limits.
+| Case | Facts | Judgment | Hindi |
+|---|---|---|---|
+| **Berubari** | Land to Pakistan | Preamble **not** part | Zameen dene ka mamla |
+| **Kesavananda** | Mutt's land | Preamble **is** part, basic structure protected | Badal sakte ho, buniyaad nahi tod sakte |
 
 **Memory trick:** Kaun? Log. Kaisa desh? Kya lakshya? Justice, Liberty, Equality, Fraternity.
 
@@ -172,23 +154,24 @@ The 42nd Amendment Act, 1976 added “socialist”, “secular” and “integri
 
 **Unit I · Features of the Constitution** | Sony Notes 10
 
-The **Preamble** is the opening statement of the Constitution. “WE, THE PEOPLE OF INDIA” identifies the people as the source of its authority.[1]
+**Meaning:** The Preamble is the introduction to the Constitution. It shows its source, nature and goals.
 
-**Nature.** India is a sovereign, socialist, secular, democratic republic. It governs itself, seeks social justice and has no official religion. People choose their representatives. The President is elected.[1]
+1. **Source:** We, the people of India.
+2. **Nature:** Sovereign, Socialist, Secular, Democratic, Republic.
+3. **Goals:** Justice, Liberty, Equality, Fraternity.
+4. **Use:** It helps courts understand unclear provisions.
+5. **Amendment:** The 42nd Amendment, 1976 added Socialist, Secular and Integrity.
 
-**Objectives.** It promises social, economic and political justice. It protects liberty of thought, expression, belief, faith and worship. It seeks equality of status and opportunity. Fraternity means brotherhood and a shared sense of belonging. It promotes individual dignity and national unity and integrity.[1]
+**Case: *Kesavananda Bharati v. State of Kerala* (1973)**
+- **Facts:** The head of a Kerala mutt challenged land reform laws and constitutional amendments.
+- **Judgment:** The Preamble is part of the Constitution.
+- **Principle:** Parliament can amend the Constitution, but cannot destroy its basic structure.
 
-**Significance.** The Preamble guides courts when a provision has two possible meanings. It cannot override clear words or create a separate power.[5]
+**Conclusion:** The Preamble is a guide to the meaning and values of the Constitution.
 
-**Kesavananda Bharati v State of Kerala (1973)**
+*If you have time, add: "Earlier, Berubari (1960) had said it was not part of the Constitution."*
 
-**Facts:** A religious head challenged land reforms and constitutional amendments.
-
-**Held:** The Preamble is part of the Constitution.
-
-**Principle:** Parliament may amend it without destroying the basic structure.[4][10]
-
-The 42nd Amendment Act, 1976 added “socialist”, “secular” and “integrity”.[1]
+---
 
 **Memory trick:** JLEF: Justice, Liberty, Equality, Fraternity. Pehle insaaf, phir azaadi, barabari aur bhaichara.
 
@@ -206,63 +189,43 @@ The 42nd Amendment Act, 1976 added “socialist”, “secular” and “integri
 
 **Unit I · Features of the Constitution** | Sony Notes 13, 15, 16, 23
 
-Citizenship means legal membership of a country. First ask **when** the person claims citizenship. Part II deals mainly with the start of the Constitution. The Citizenship Act, 1955 provides the later rules.[1][6]
+### Introduction
+Citizenship is the legal bond between an individual and the State. It gives a person rights and imposes duties. India follows single citizenship. Articles 5-11 and the Citizenship Act, 1955 govern the subject.
 
-###  Who qualified at the start? Articles 5–11
+### A. Citizenship at the commencement of the Constitution
+1. **Article 5, domicile:** A person domiciled in India was a citizen if born in India, if either parent was born in India, or if ordinarily resident in India for at least five years before commencement.
+2. **Article 6:** Certain migrants from Pakistan to India.
+3. **Article 7:** Persons who migrated to Pakistan were generally not citizens, except those who returned under a permit for resettlement.
+4. **Article 8:** Persons of Indian origin living abroad could register as citizens.
+5. **Article 9:** A person who voluntarily acquired foreign citizenship was not a citizen under these provisions.
+6. **Articles 10 and 11:** Citizenship continues subject to law, and Parliament may make laws on it.
 
-**Article 5.** On 26 January 1950, a person needed a domicile in India. Domicile means a permanent legal home. The person also needed **one** of these connections:[1]
+### B. Acquisition under the Citizenship Act, 1955
+1. **Birth (Section 3):** Birth in India may give citizenship. For later births, the citizenship or legal status of the parents also matters.
+2. **Descent (Section 4):** A child born abroad to an Indian citizen may become a citizen, subject to conditions such as registration of the birth.
+3. **Registration (Section 5):** Eligible persons, such as the foreign spouse of an Indian citizen, may apply after meeting the residence requirement.
+4. **Naturalisation (Section 6):** An adult foreigner may apply after meeting conditions on residence, good character and language.
+5. **Incorporation of territory (Section 7):** When a new territory joins India, the government may specify who becomes a citizen.
 
-**Birth:** The person was born in India.
+### C. Citizenship (Amendment) Act, 2019
+It created a route for Hindu, Sikh, Buddhist, Jain, Parsi and Christian migrants from Afghanistan, Bangladesh and Pakistan who entered India on or before 31 December 2014, subject to conditions.
 
-**Parentage:** Either parent was born in India.
+### Illustration
+```text
+Born in India (conditions met)      → Birth
+Born abroad to Indian parent        → Descent
+Foreign spouse of an Indian         → Registration
+Foreigner with required residence   → Naturalisation
+New territory joins India           → Incorporation
+```
 
-**Residence:** The person normally lived here for at least five years immediately before that date.
+### D. Loss of citizenship
+Citizenship may end by renunciation (Section 8), termination (Section 9) or deprivation (Section 10).
 
-For example, A was born abroad but had an Indian domicile. A’s mother was born in India. A could qualify through her without proving five years of residence.
+### Conclusion
+The Constitution decided who was a citizen at its commencement. The Citizenship Act, 1955 now decides how citizenship is acquired and lost.
 
-**Article 6.** For migrants from Pakistan, the person, a parent or a grandparent had to be born in India as defined by the original Government of India Act, 1935.[1]
-
-**Before 19 July 1948:** The person needed ordinary residence in India since migration.
-
-**On or after that date:** Registration was necessary. The person had to apply before commencement and live here for at least six months immediately before applying.[1]
-
-**Article 7.** A person who moved to Pakistan after 1 March 1947 was generally excluded. A permit for permanent return or resettlement allowed the person to use the later registration route under Article 6.[1]
-
-**Article 8.** A person of Indian origin ordinarily living outside India could apply to an Indian diplomatic or consular representative. Registration was essential. The person, a parent or a grandparent needed the birth link described under Article 6.[1]
-
-**Article 9.** Voluntarily acquiring foreign citizenship barred a claim under Articles 5, 6 or 8.[1]
-
-**Articles 10 and 11.** Citizens retain their status subject to parliamentary law. Parliament may regulate how people gain and lose citizenship.[1]
-
-###  Five ordinary ways to acquire citizenship under the 1955 Act
-
-**1. Birth in India · Section 3.** The rule depends on when the child was born. Section 3(2) lists exceptions.[6]
-
-**26 January 1950 to 30 June 1987:** Birth in India generally sufficed.
-
-**1 July 1987 to 2 December 2004:** At least one parent had to be Indian at the time of birth.
-
-**From 3 December 2004:** Both parents must be Indian, or one must be Indian and the other must not be an illegal migrant at birth.
-
-**2. Descent · Section 4.** For a birth abroad from 3 December 2004, at least one parent must be Indian when the child is born. The birth must be registered at an Indian consulate, normally within one year. Late registration requires Central Government permission. The parents must declare that the child holds no foreign passport.[6]
-
-**3. Registration · Section 5.** The applicant must fall within a listed category and must not be an illegal migrant. Marriage alone does not grant citizenship. The usual spouse route requires seven years of ordinary residence as defined by the Act. An adult under Section 5(1) must take the prescribed oath **before registration** under Section 5(2).[6]
-
-**4. Naturalisation · Section 6.** An eligible adult applies to the Central Government. The ordinary route excludes illegal migrants. The Third Schedule covers residence and good character. The Government may grant a certificate. Under Section 6(2), the applicant must also take the oath of allegiance. Citizenship then counts from the **certificate date**.[6]
-
-**5. Incorporation of territory · Section 7.** When territory joins India, a government order can specify who becomes Indian and from what date. Sections 6A and 6B cover special categories separately.[6][8]
-
-###  Later loss of citizenship
-
-**Izhar Ahmad Khan v Union of India (1962)**
-
-**Facts:** The petitioners disputed findings that they had taken Pakistani citizenship.
-
-**Held:** The majority upheld the procedure under Section 9(2) and the evidence rule then in force.
-
-**Principle:** The prescribed authority decides disputed cases of voluntary foreign citizenship.[7]
-
-**Conclusion:** Birthplace alone cannot settle every claim. Apply the correct rule for the date and check each condition.
+---
 
 **Memory trick:** Pehle tareekh dekho, phir niyam. Article 5 mein domicile aur koi ek sambandh.
 
@@ -314,27 +277,25 @@ India follows **single citizenship**. There is no separate State citizenship. Ar
 
 **Unit I · Features of the Constitution** | Sony Notes 13~, 15~, 16~, 23
 
-Article 11 gives Parliament power to regulate citizenship. The Citizenship Act, 1955 explains how a person gains or loses it.[1][6]
+**Introduction:** Citizenship is the legal bond between a person and the State. Articles 5-11 deal with citizenship at commencement and Parliament's power. The Citizenship Act, 1955 governs acquisition and loss.
 
-###  Acquisition: five ordinary modes
+**Acquisition**
+1. **Birth (S. 3):** Birth in India, subject to conditions about the parents for later births.
+2. **Descent (S. 4):** Birth abroad to an Indian citizen, subject to conditions.
+3. **Registration (S. 5):** For example, an eligible foreign spouse.
+4. **Naturalisation (S. 6):** A foreigner who satisfies residence and other conditions.
+5. **Incorporation of territory (S. 7):** New territory becomes part of India.
 
-**Birth (s. 3):** The date and the parents’ status matter. For births in India from 3 December 2004, check both parents at birth. Either both are Indian citizens, or one is Indian and the other is not an illegal migrant. Statutory exceptions apply.[6]
+**Termination or loss**
+1. **Renunciation (S. 8):** The person voluntarily gives up citizenship by declaration.
+2. **Termination (S. 9):** The person voluntarily acquires foreign citizenship.
+3. **Deprivation (S. 10):** The government withdraws citizenship from certain categories of citizens on legal grounds, such as fraud.
 
-**Descent (s. 4):** A child born abroad today needs a qualifying Indian parent and consular registration.[6]
+**Example:** A, an Indian citizen, voluntarily becomes a citizen of Canada. His Indian citizenship terminates under Section 9.
 
-**Registration (s. 5):** A person in a listed category may apply. Adults under Section 5(1) must take the oath before registration.[6]
+**Conclusion:** India recognises single citizenship, so a person cannot remain an Indian citizen after voluntarily acquiring another.
 
-**Naturalisation (s. 6):** An eligible applicant needs a certificate and the prescribed oath. Citizenship then counts from the certificate date.[6]
-
-**Incorporation (s. 7):** When an area joins India, a government order can specify who becomes a citizen.[6]
-
-###  Loss: three distinct modes
-
-**Renunciation (s. 8):** A legally competent adult chooses to give up citizenship. It ends when the declaration is registered.[6]
-
-**Termination (s. 9):** Voluntarily taking another country’s citizenship normally ends Indian citizenship. Working abroad alone does not.[6]
-
-**Deprivation (s. 10):** The Central Government can act only against specified citizens on legal grounds such as fraud. It must give written notice, follow the required procedure and satisfy the public-interest test.[6]
+---
 
 **Memory trick:** 8 khud chhoda, 9 doosri citizenship li, 10 sarkar ka order.
 
@@ -349,29 +310,47 @@ Article 11 gives Parliament power to regulate citizenship. The Citizenship Act, 
 
 **Unit I · Features of the Constitution** | Sony Notes 2~
 
-The Constituent Assembly framed the rules for governing independent India. It had to unite different regions, protect individual rights and make the government accountable.
+### Introduction
+The Constituent Assembly was the body that framed the Constitution of India. It was set up in 1946 under the Cabinet Mission Plan.
 
-###  How the Assembly framed the Constitution
+### Composition
+1. Members from the provinces were elected indirectly by the provincial legislative assemblies.
+2. The princely states were given separate representation.
+3. The planned strength was 389. It fell to 299 after Partition.
 
-**Representation.** The Assembly first met on 9 December 1946 under the Cabinet Mission plan. Provincial legislators chose their representatives. Princely States were also represented. This brought different regions into the debate, although voters did not elect the Assembly directly.[2]
+### Important stages
 
-On **11 December 1946**, members elected Dr Rajendra Prasad as permanent Chairman, also known as President of the Assembly. He presided over the proceedings.[12][14]
+| Date | Event |
+|---|---|
+| 9 December 1946 | First meeting |
+| 11 December 1946 | Dr. Rajendra Prasad elected President |
+| 13 December 1946 | Nehru moved the Objectives Resolution |
+| 22 January 1947 | Objectives Resolution adopted |
+| 29 August 1947 | Drafting Committee set up under Dr. B.R. Ambedkar |
+| 26 November 1949 | Constitution adopted |
+| 26 January 1950 | Constitution came into force |
 
-**Common aims.** Jawaharlal Nehru moved the Objectives Resolution on 13 December 1946. The Assembly adopted it on 22 January 1947. It gave members common goals such as justice and equality. These later shaped the Preamble.[3]
+### Importance of the Assembly
+1. **Constitution made by Indians:** Indians decided their own system of government.
+2. **Gave the basic philosophy:** The Objectives Resolution became the foundation of the Preamble.
+3. **Detailed work through committees:** Ambedkar chaired the Drafting Committee, Nehru the Union Powers Committee, and Patel the Advisory Committee on Fundamental Rights and Minorities.
+4. **Democratic debate:** Members discussed the draft clause by clause and proposed many amendments.
+5. **Protection of rights:** It included enforceable Fundamental Rights and safeguards for minorities and weaker sections.
+6. **Unity:** It created a federal system with a strong Centre after Partition.
+7. **Useful foreign ideas:** It adapted features of other constitutions to Indian conditions.
+8. **Legislative role:** It also worked as the legislature after independence.
 
-**Committee work.** The Union Powers Committee examined what the Centre should control. The Advisory Committee studied rights and minority safeguards. Each group examined a smaller problem before the full Assembly considered its proposals.[3]
+### Criticism
+1. Members were not directly elected by universal adult franchise.
+2. Congress dominated the Assembly.
+3. It took nearly three years to complete the work.
 
-**Drafting.** The Assembly set up the Drafting Committee on 29 August 1947. Dr B.R. Ambedkar chaired it. B.N. Rau was the Constitutional Adviser. He prepared the initial draft. The committee revised it. Ambedkar presented the draft to the Assembly on 4 November 1948.[3][11][14]
+**Reply:** The Assembly included members from different regions, communities and views. The size and diversity of the country justified careful discussion.
 
-**Public debate.** The public could suggest changes. Members debated clauses and proposed amendments. The Assembly spent 114 days considering the draft. The committee proposed the wording, but the Assembly decided what to adopt.[2][3]
+### Conclusion
+Despite its limitations, the Assembly gave India a democratic Constitution that protects rights and has adapted to change.
 
-**Adoption.** The Assembly adopted the Constitution on 26 November 1949. Members signed it on 24 January 1950. Most provisions took effect on 26 January 1950. Article 394 brought certain provisions into force earlier.[1][3]
-
-###  Why its work mattered
-
-The Seventh Schedule divided power between the Union and States. Article 32 gave people a remedy for violations of Fundamental Rights. Articles 75 and 326 linked government to voters: citizens elect the Lok Sabha, and ministers must retain its confidence.[1]
-
-The Assembly thus created a government with enough power to govern and clear limits on how it may use that power.
+---
 
 **Memory trick:** Maksad tay hua, committees ne kaam kiya, draft bana, behas hui, phir sweekar hua.
 
@@ -386,17 +365,23 @@ The Assembly thus created a government with enough power to govern and clear lim
 
 **Unit I · Features of the Constitution** | Sony Notes 2~
 
-The Constituent Assembly framed and adopted India’s Constitution. Its task was to decide how India would be governed and how people’s rights would be protected.
+**Introduction:** The Constituent Assembly was set up in 1946 under the Cabinet Mission Plan to frame the Constitution. It first met on 9 December 1946. Dr. Rajendra Prasad was its President.
 
-**Representation.** The Assembly first met on 9 December 1946. Provincial legislators chose representatives. Princely States also participated. Dr Rajendra Prasad was elected President on 11 December 1946.[2][12]
+**Role**
+1. **Set the objectives:** It adopted the Objectives Resolution on 22 January 1947, which shaped the Preamble.
+2. **Prepared the draft:** The Drafting Committee was chaired by Dr. B.R. Ambedkar.
+3. **Debated the provisions:** Members discussed the draft clause by clause.
+4. **Protected rights:** It included Fundamental Rights and safeguards for minorities.
+5. **Designed the government:** It chose a parliamentary system and a federation with a strong Centre.
+6. **Acted as legislature:** It also made ordinary laws after independence.
 
-**Planning.** Nehru’s Objectives Resolution set out goals such as justice and equality. Committees studied rights, minorities and the division of power.[3]
+**Result:** The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.
 
-**Drafting.** B.N. Rau prepared the initial draft. Dr B.R. Ambedkar chaired the Drafting Committee formed on 29 August 1947. It revised the text. Members debated the proposals and voted on changes.[3][11][14]
+**Criticism:** Its members were indirectly elected, and Congress had a dominant position.
 
-**Result.** The Assembly divided powers and protected rights. Article 32 gave people a way to enforce Fundamental Rights in court.[1]
+**Conclusion:** The Assembly laid the foundation of democratic government in India.
 
-The Assembly adopted the Constitution on 26 November 1949. Most provisions came into force on 26 January 1950.[1]
+---
 
 **Memory trick:** Committee ne draft banaya; Assembly ne behas karke apnaya.
 
