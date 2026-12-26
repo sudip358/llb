@@ -3,7 +3,7 @@
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 25–41
 
-[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
+[Article 12 · 10 marks](#answer-2-1) · [Case revision](#cases) · [Article 13 · 10 marks](#answer-2-2) · [5 marks](#answer-2-2a) · [Judicial review](#answer-2-3) · [Eclipse](#answer-2-4) · [Print PDF](Constitution-I-Unit-02-Fundamental-Rights.pdf)
 
 ## Previous Year Questions (PYQs)
 
@@ -408,7 +408,7 @@ You do not need three different answers.
 
 ---
 
-**Unit II Progress: 6/11 PYQs covered.**
+**Unit II Progress: 8/11 PYQs covered; Summer 2024 Q8(a) also covered, Q8(b) pending.**
 
 ---
 
@@ -1049,3 +1049,255 @@ Remember the four objectives of judicial review.
 | New cases required | **Zero** |
 
 **Golden Line:** Judicial Review ensures that the Constitution remains supreme and that no organ of government exceeds its constitutional powers.
+
+---
+
+<a id="answer-2-4"></a>
+
+# 2.4 — Doctrine of Eclipse
+
+## Previous Year Questions (PYQs)
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 – Q1(b) | Doctrine of Eclipse | 5* |
+| Summer 2025 – Q1(c) | Doctrine of Eclipse | 5* |
+| Summer 2024 – Q8(a) | Explain the Doctrine of Eclipse in detail. | 5† |
+
+**Sony Notes:** Page 40  
+**Relevant Article:** Article 13(1)  
+**Frequency:** Three examination papers.
+
+*Five marks inferred. † Part of a combined 10-mark question with the Doctrine of Severability.*
+
+**Three PYQs → One answer → No new case law.**
+
+We will reuse **Bhikaji Narain Dhakras (1955)** from Section 2.2.
+
+---
+
+## What does this question mean?
+
+First, understand the word **Eclipse (Grahan).**
+
+During a solar eclipse, the Sun does not disappear permanently. It is temporarily hidden by the Moon.
+
+Similarly, when a valid pre-Constitutional law conflicts with Fundamental Rights, it does not necessarily disappear permanently. It becomes temporarily ineffective to the extent of the conflict.
+
+Once the conflict is removed, the law may become enforceable again.
+
+| Solar Eclipse | Doctrine of Eclipse |
+|---|---|
+| Sun | Existing law |
+| Moon | Conflicting Fundamental Right |
+| Shadow | Temporary unenforceability |
+| Eclipse ends | Constitutional inconsistency removed |
+| Sun becomes visible again | Law becomes operative again |
+
+**Hindi:** Kanoon khatam nahi hua hai, sirf uspar Fundamental Rights ka grahan laga hai.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+The Doctrine of Eclipse is a constitutional principle under which a pre-Constitutional law inconsistent with Fundamental Rights becomes dormant (temporarily ineffective) instead of being completely destroyed.
+
+The word Eclipse means overshadowing or temporary disappearance.
+
+## 2. Constitutional Provision
+
+Article 13(1) provides that laws existing before the commencement of the Constitution (26 January 1950) shall be void to the extent of their inconsistency with Fundamental Rights.
+
+## 3. Essential Features
+
+1. **Pre-Constitutional Law:** The doctrine primarily applies to laws existing before the Constitution came into force.
+2. **Inconsistency:** The law must conflict with a Fundamental Right.
+3. **Temporary Inactivity:** The law becomes unenforceable against persons protected by that right.
+4. **Revival:** If the inconsistency is removed, the law may become operative again without re-enactment (passing the law again).
+
+## 4. Illustration
+
+A law passed in 1948 was valid when enacted. In 1950, it became inconsistent with a Fundamental Right.
+
+If a subsequent constitutional amendment removes the inconsistency, the law may become enforceable again.
+
+## 5. Landmark Case — Bhikaji Narain Dhakras v. State of Madhya Pradesh (1955)
+
+**Facts:** A pre-Constitutional law permitted the Government to establish a monopoly over road transport, restricting private transport operators.
+
+**Judgment:** The Supreme Court held that the First Constitutional Amendment, 1951 removed the inconsistency with Article 19 and allowed the law to operate again.
+
+**Principle:** An inconsistent pre-Constitutional law may become dormant rather than permanently invalid.
+
+## 6. Conclusion
+
+The Doctrine of Eclipse allows an existing law to become operative again when its constitutional inconsistency is removed.
+
+---
+
+# Visual Explanation — Most Important
+
+```text
+             1948 — Law Enacted
+                      ↓
+                  Valid Law
+                      ↓
+         1950 — Constitution Begins
+                      ↓
+        Conflicts with Fundamental Right
+                      ↓
+              DOCTRINE OF ECLIPSE
+                      ↓
+              Law Becomes Dormant
+                      ↓
+          Constitutional Amendment
+                      ↓
+           Inconsistency Removed
+                      ↓
+             Law Operates Again
+```
+
+**This is the flowchart I recommend drawing in the examination.**
+
+---
+
+# Understand Through Three Stages
+
+| Stage | Year | Position of Law | Hindi |
+|---|---|---|---|
+| Before Eclipse | 1948 | Valid and enforceable | Kanoon lagu hai |
+| During Eclipse | 1950 | Temporarily unenforceable to the extent of conflict | Kanoon par grahan |
+| After Eclipse | Later amendment | May become enforceable again | Grahan hat gaya |
+
+```text
+     BEFORE              DURING              AFTER
+     ECLIPSE             ECLIPSE             ECLIPSE
+        │                   │                   │
+     Valid Law          Dormant Law         Revived Law
+        │                   │                   │
+      Active             Inactive              Active
+```
+
+---
+
+# Case Law — Visual Memory
+
+## Bhikaji Narain Dhakras v. State of Madhya Pradesh (1955)
+
+To understand this case, connect it with **Article 19(1)(g)**, which we already studied in Unit IV.
+
+### What Happened?
+
+1. An existing law allowed the Government to take over road transport services.
+2. This restricted private bus operators.
+3. In 1950, Article 19(1)(g) guaranteed freedom of profession, trade and business.
+4. The existing law became inconsistent with this Fundamental Right.
+5. The First Amendment, 1951 permitted State monopoly under Article 19(6).
+6. The inconsistency was removed, and the existing law became operative again.
+
+```text
+            Government Bus Monopoly
+                       ↓
+              Private Bus Operators
+                  Restricted
+                       ↓
+             Article 19(1)(g)
+           Freedom of Business
+                       ↓
+              Law Overshadowed
+                       ↓
+           First Amendment, 1951
+                       ↓
+                Article 19(6)
+           State Monopoly Permitted
+                       ↓
+                  Law Revived
+```
+
+**Hindi Memory Trick:**
+
+> Sarkari bus → Private bus par rok → Article 19 ka grahan → Amendment → Grahan hata → Kanoon wapas lagu.
+
+---
+
+# Doctrine of Eclipse vs. Doctrine of Severability
+
+This comparison will also help us answer the Summer 2024 combined question.
+
+| Basis | Doctrine of Eclipse | Doctrine of Severability |
+|---|---|---|
+| Meaning | Law becomes overshadowed | Invalid portion is separated |
+| Nature | Temporary unenforceability | Separation of unconstitutional provision |
+| Effect | Law remains dormant to the extent of conflict | Valid portion continues |
+| Revival | Possible when conflict is removed | Not the central purpose |
+| Constitutional basis | Primarily Article 13(1) | Articles 13(1) and 13(2) |
+| Example | Transport monopoly | Invalid section of an Act |
+| Memory | Sleeping law | Cutting invalid part |
+| Hindi | Grahan lagna | Galat hissa kaatna |
+
+```text
+                     ARTICLE 13
+                         │
+          ┌──────────────┴──────────────┐
+          │                             │
+       ECLIPSE                    SEVERABILITY
+          │                             │
+     Law Overshadowed           Invalid Part Separated
+          │                             │
+     May Become Active          Valid Part Continues
+          │                             │
+      Sleeping Law                 Cutting Law
+```
+
+---
+
+# Important Concept — Dormant vs. Repealed
+
+Do not confuse these two terms.
+
+| Dormant Law | Repealed Law |
+|---|---|
+| Temporarily ineffective | Formally cancelled |
+| Still exists | Removed from operation by legislation |
+| May revive when inconsistency is removed | Does not automatically revive |
+| Kanoon so raha hai | Kanoon hata diya gaya hai |
+
+---
+
+# Memory Trick — VICR
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **V** | Valid existing law | Pehle se valid kanoon |
+| **I** | Inconsistency | Fundamental Right se takraav |
+| **C** | Conflict causes dormancy | Kanoon par grahan |
+| **R** | Revival | Kanoon dobara lagu |
+
+```text
+           VALID → CONFLICT → SLEEP → REVIVE
+```
+
+# Final 30-Second Revision
+
+| Topic | Remember |
+|---|---|
+| Doctrine of Eclipse | Overshadowing |
+| Article | 13(1) |
+| Primarily applicable to | Pre-Constitutional laws |
+| Constitution commenced | 26 January 1950 |
+| Dormant | Temporarily ineffective |
+| Re-enactment | Not necessary when conflict is removed |
+| Case | Bhikaji Narain Dhakras |
+| Year | 1955 |
+| Facts | Bus monopoly |
+| Fundamental Right | Article 19(1)(g) |
+| Amendment | First Amendment, 1951 |
+| Additional cases required | **Zero** |
+
+**Golden Line for Examination:**
+
+> An eclipsed law is not dead but merely dormant and may revive when the constitutional inconsistency is removed.
+
+**Verified sources:** [Article 13](https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/) · [Bhikaji Narain Dhakras judgment](https://indiankanoon.org/doc/762155/)
