@@ -1460,3 +1460,11 @@ We have covered all seven PYQs with only **two priority new judgments**.
            │                       │
         Balance                Excellence
 ```
+
+---
+
+## Unit navigation
+
+**Units:** [1](Constitution-I-Unit-01-Features-of-the-Constitution.md) · [2](Constitution-I-Unit-02-Fundamental-Rights.md) · [3](Constitution-I-Unit-03-Right-to-Equality.md) · [4](Constitution-I-Unit-04-Right-to-Freedom.md) · [5](Constitution-I-Unit-05-Right-Against-Exploitation.md) · [6](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md) · **`7`**
+
+[← Previous](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md) · [Unit index](README.md)

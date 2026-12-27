@@ -2832,3 +2832,11 @@ You can also reuse this judgment under the **New Dimensions of Right to Life** i
 **Golden Line:** Education is not merely a welfare measure but a constitutionally guaranteed Fundamental Right for children between the ages of six and fourteen years.
 
 **Sources:** [Article 21A — Constitutional text](https://www.constitutionofindia.net/articles/article-21a-right-to-education/) · [Unni Krishnan — Supreme Court judgment](https://indiankanoon.org/doc/1775396/)
+
+---
+
+## Unit navigation
+
+**Units:** [1](Constitution-I-Unit-01-Features-of-the-Constitution.md) · [2](Constitution-I-Unit-02-Fundamental-Rights.md) · [3](Constitution-I-Unit-03-Right-to-Equality.md) · **`4`** · [5](Constitution-I-Unit-05-Right-Against-Exploitation.md) · [6](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md) · [7](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md)
+
+[← Previous](Constitution-I-Unit-03-Right-to-Equality.md) · [Unit index](README.md) · [Next →](Constitution-I-Unit-05-Right-Against-Exploitation.md)

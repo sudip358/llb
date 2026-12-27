@@ -1727,3 +1727,11 @@ For the entire unit, prioritise these judgments:
 | Anwar Ali Sarkar (1952) | Special courts | 3.2 — Supporting case |
 
 **Only three priority new judgments for the entire unit.**
+
+---
+
+## Unit navigation
+
+**Units:** [1](Constitution-I-Unit-01-Features-of-the-Constitution.md) · [2](Constitution-I-Unit-02-Fundamental-Rights.md) · **`3`** · [4](Constitution-I-Unit-04-Right-to-Freedom.md) · [5](Constitution-I-Unit-05-Right-Against-Exploitation.md) · [6](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md) · [7](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md)
+
+[← Previous](Constitution-I-Unit-02-Fundamental-Rights.md) · [Unit index](README.md) · [Next →](Constitution-I-Unit-04-Right-to-Freedom.md)

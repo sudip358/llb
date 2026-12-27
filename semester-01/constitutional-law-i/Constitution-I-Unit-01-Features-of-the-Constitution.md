@@ -490,3 +490,11 @@ Numbers in brackets refer to sources. Leave them and the memory tricks out of yo
 [19] https://indiankanoon.org/doc/434106
 [21] https://egyankosh.ac.in/bitstream/123456789/19090/1/Unit-6.pdf
 [22] https://indiankanoon.org/doc/1351128
+
+---
+
+## Unit navigation
+
+**Units:** **`1`** · [2](Constitution-I-Unit-02-Fundamental-Rights.md) · [3](Constitution-I-Unit-03-Right-to-Equality.md) · [4](Constitution-I-Unit-04-Right-to-Freedom.md) · [5](Constitution-I-Unit-05-Right-Against-Exploitation.md) · [6](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md) · [7](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md)
+
+[Unit index](README.md) · [Next →](Constitution-I-Unit-02-Fundamental-Rights.md)

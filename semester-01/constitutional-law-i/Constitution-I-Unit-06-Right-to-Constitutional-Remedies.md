@@ -1674,3 +1674,11 @@ We have covered the entire unit with three judgments, including one already stud
 ```
 
 **Only two new judgments for the entire unit.**
+
+---
+
+## Unit navigation
+
+**Units:** [1](Constitution-I-Unit-01-Features-of-the-Constitution.md) · [2](Constitution-I-Unit-02-Fundamental-Rights.md) · [3](Constitution-I-Unit-03-Right-to-Equality.md) · [4](Constitution-I-Unit-04-Right-to-Freedom.md) · [5](Constitution-I-Unit-05-Right-Against-Exploitation.md) · **`6`** · [7](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md)
+
+[← Previous](Constitution-I-Unit-05-Right-Against-Exploitation.md) · [Unit index](README.md) · [Next →](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md)
