@@ -96,6 +96,15 @@ Doctrine of Waiver (Sony page 41) has no direct question in our available PYQ ba
 
 <a id="answer-2-1"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q3 · 10 marks · Sony 31**<br>
+> Define the term 'State'. Explain with the help of judicial decisions the need for widening the scope of the definition of 'State'.
+
+> **PYQ · Summer 2024 · CBCS NEP · Q5 · 10 marks · Sony 31**<br>
+> Define State under Indian Constitution. Explain with the help of case laws how other authorities can be interpreted under definition of State.
+
+> **PYQ · Summer 2025 · CBCS NEP · Q4 · 10 marks · Sony 31**<br>
+> Explain the concept of State with reference to Art. 12 and examine the authorities constituted "any other authority" with the help of case laws.
+
 # 2.1 — Definition of State Under Article 12
 
 **Winter 2025 – Q3 | Summer 2024 – Q5 | Summer 2025 – Q4**  
@@ -451,14 +460,12 @@ You do not need three different answers.
 
 <a id="answer-2-2"></a>
 
+> **PYQ · Nov 2023 · scheme unconfirmed · Q6 · 10 marks · Sony 35, 37, 39, 40**<br>
+> The Indian Constitution defines Law and also provides when such law can be declared inconsistent. Elaborately discuss the concept under Article 13 of the Constitution.
+
 # 2.2 — Article 13: Laws Inconsistent with Fundamental Rights
 
-## Previous Year Questions (PYQs)
-
-| Section | Examination | Question | Marks |
-|---|---|---|---:|
-| 2.2 | November 2023 – Q6 | The Indian Constitution defines Law and also provides when such law can be declared inconsistent. Elaborately discuss the concept under Article 13 of the Constitution. | 10 |
-| 2.2A | Winter 2024 – Q1(f) | Laws in derogation with fundamental rights. | 5* |
+**Related PYQs:** [2.2A](#answer-2-2a)
 
 **Sony Notes:** Pages 35, 37, 39 and 40  
 **Relevant Article:** Article 13
@@ -494,9 +501,7 @@ This is the basic purpose of Article 13.
 
 ---
 
-# 2.2 — Article 13: Meaning of Law and Inconsistency with Fundamental Rights
-
-**November 2023 – Q6 | 10 Marks**
+**Answer focus:** Article 13: Meaning of Law and Inconsistency with Fundamental Rights
 
 ## Actual Examination Answer
 
@@ -678,6 +683,9 @@ Article 13(1) addresses existing laws; (2) bars new violations; (3) defines law;
 
 <a id="answer-2-2a"></a>
 
+> **PYQ · Winter 2024 · CBCS NEP · Q1(f) · 5 marks (inferred) · Sony 35\~, 37\~**<br>
+> Write short notes on (any four) : (f) Laws in derogation with fundamental rights.
+
 # 2.2A — Laws in Derogation of Fundamental Rights (5 Marks)
 
 **Winter 2024 – Q1(f)**
@@ -846,13 +854,10 @@ This judgment will also be used in Section 2.4, Doctrine of Eclipse.
 
 <a id="answer-2-3"></a>
 
+> **PYQ · Summer 2024 · CBCS NEP · Q1(c) · 5 marks (inferred) · Sony 37**<br>
+> Write short notes on (any four) : (c) Judicial Review
+
 # 2.3 — Judicial Review
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Summer 2024 – Q1(c) | Judicial Review | 5* |
 
 **Sony Notes:** Page 37  
 **Relevant Articles:** Articles 13, 32 and 226  
@@ -1097,21 +1102,22 @@ Remember the four objectives of judicial review.
 
 <a id="answer-2-4"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q1(b) · 5 marks (inferred) · Sony 40**<br>
+> Write short notes on any FOUR of the following : (b) Doctrine of Eclipse
+
+> **PYQ · Summer 2025 · CBCS NEP · Q1(c) · 5 marks (inferred) · Sony 40**<br>
+> Write short notes on any four : (c) Doctrine of Eclipse.
+
+> **PYQ · Summer 2024 · CBCS NEP · Q8(a) · 10 marks total, no split stated · Sony (a) 40; (b) 39**<br>
+> Explain the following in detail : (a) Doctrine of eclipse (b) Doctrine of Severability.
+
 # 2.4 — Doctrine of Eclipse
-
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q1(b) | Doctrine of Eclipse | 5* |
-| Summer 2025 – Q1(c) | Doctrine of Eclipse | 5* |
-| Summer 2024 – Q8(a) | Explain the Doctrine of Eclipse in detail. | 5† |
 
 **Sony Notes:** Page 40  
 **Relevant Article:** Article 13(1)  
 **Frequency:** Three examination papers.
 
-*Five marks inferred. † Part of a combined 10-mark question with the Doctrine of Severability.*
+*Q1 marks are inferred. Q8 covers both Eclipse and Severability for 10 marks in total.*
 
 **Three PYQs → One answer → No new case law.**
 
@@ -1349,17 +1355,14 @@ Do not confuse these two terms.
 
 <a id="answer-2-5"></a>
 
+> **PYQ · Summer 2024 · CBCS NEP · Q8(b) · 10 marks total, no split stated · Sony (a) 40; (b) 39**<br>
+> Explain the following in detail : (a) Doctrine of eclipse (b) Doctrine of Severability.
+
 # 2.5 — Doctrine of Severability
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Summer 2024 – Q8 | Explain the following in detail: (a) Doctrine of Eclipse (b) Doctrine of Severability. | 10 combined |
 
 **Sony Notes:** Page 39  
 **Relevant Article:** Article 13(1) and 13(2)  
-**Target:** 5 marks (inferred for part b).
+**Question:** Part (b) of a 10-mark question. No separate marks were printed.
 
 **No new case law to memorise.** We will reuse Shreya Singhal (2015), which directly discusses whether the unconstitutional provision could be separated.
 
@@ -1624,14 +1627,12 @@ Remember the three conditions of Severability.
 
 <a id="answer-2-6"></a>
 
+> **PYQ · Summer 2024 · CBCS NEP · Q4 · 10 marks · Sony 25\~**<br>
+> Explain the significance of Fundamental rights and discuss the relationship between Fundamental rights and Human rights.
+
 # 2.6 — Fundamental Rights and Human Rights
 
-## Previous Year Questions (PYQs)
-
-| Section | Examination | Question | Marks |
-|---|---|---|---:|
-| 2.6 | Summer 2024 – Q4 | Explain the significance of Fundamental rights and discuss the relationship between Fundamental rights and Human rights. | 10 |
-| 2.6A | November 2023 – Q1(c) | Concept of Human Rights | 5* |
+**Related PYQs:** [2.6A](#answer-2-6a)
 
 **Sony Notes:** Page 25 (related heading; exact topic page unconfirmed).  
 **Relevant Articles:** Articles 12–35.  
@@ -1669,9 +1670,7 @@ When the Indian Constitution expressly protects life and personal liberty under 
 
 ---
 
-# 2.6 — Significance of Fundamental Rights and Their Relationship with Human Rights
-
-**Summer 2024 – Q4 | 10 Marks**
+**Answer focus:** Significance of Fundamental Rights and Their Relationship with Human Rights
 
 # Actual Examination Answer
 
@@ -1900,6 +1899,9 @@ Compare source, beneficiaries and remedy. Article 21 protects every person; Arti
 ---
 
 <a id="answer-2-6a"></a>
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q1(c) · 5 marks (inferred) · Sony 25\~**<br>
+> Write short notes on any four: (c) Concept of Human Rights
 
 # 2.6A — Concept of Human Rights (5 Marks)
 

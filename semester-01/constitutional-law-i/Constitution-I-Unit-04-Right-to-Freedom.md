@@ -21,7 +21,7 @@
 | Winter 2025 – Q5 | “No person shall be deprived of his life and personal liberty except according to procedure established by law.” Explain in light of various facets of life and liberty. | 10 |
 | Summer 2024 – Q9 | Discuss the developments of right to life and personal liberty contained in Article 21. | 10 |
 | Summer 2025 – Q8 | Discuss the new dimensions of Right to Life under the Indian Constitution in the light of decided case laws. | 10 |
-| November 2023 – Q5(a) | Personal Liberty. | 5† |
+| November 2023 – Q5(a) | Personal Liberty. | 10 total† |
 
 ### B. Article 19 — Fundamental Freedoms
 
@@ -31,7 +31,7 @@
 | Winter 2025 – Q7 | Freedom of profession, occupation, trade or business. Explain with case laws. | 10 |
 | Summer 2024 – Q7 | Importance of fundamental freedoms and reasonable restrictions on freedom of movement. | 10 |
 | Summer 2025 – Q6 | Nature and scope of freedom of speech and expression with special reference to press and media. | 10 |
-| November 2023 – Q8(a) | Freedom of speech and expression. | 5† |
+| November 2023 – Q8(a) | Freedom of speech and expression. | 10 total† |
 
 ### C. Articles 20 and 22 — Protection of Accused Persons
 
@@ -52,7 +52,7 @@
 | Summer 2024 – Q1(f) | Right to Education. | 5* |
 | November 2023 – Q1(e) | Right to Education. | 5* |
 
-*Questions shortened for readability from your [GitHub PYQ bank](https://github.com/sudip358/llb/blob/main/semester-01/constitutional-law-i/Constitution-I-PYQs.md#unit-iv). 5\* = inferred marks; † = five-mark preparation for shared questions. November 2023 scheme unconfirmed.*
+*Questions shortened for readability from your [GitHub PYQ bank](https://github.com/sudip358/llb/blob/main/semester-01/constitutional-law-i/Constitution-I-PYQs.md#unit-iv). 5\* = inferred marks; † = shared question, no split stated. November 2023 scheme unconfirmed.*
 
 **17 standalone PYQs (16 NEP + 1 November 2023) + 2 shared subquestions.**
 
@@ -95,6 +95,18 @@
 ---
 
 <a id="answer-4-1"></a>
+
+> **PYQ · Winter 2024 · CBCS NEP · Q6 · 10 marks · Sony 68, 70, 71**<br>
+> "Indian judiciary has attributed wider connotation and meaning to Article 21 which implies the transformative character of the Indian Constitution". Explain this with the help of relevant landmark decisions till date, relating to expansion of the ambit of right to life and personal liberty.
+
+> **PYQ · Winter 2025 · CBCS NEP · Q5 · 10 marks · Sony 68, 70, 71**<br>
+> "No person shall be deprived of his life and personal liberty except according to procedure established by law." Explain the above statement in the light of various facets of life and liberty.
+
+> **PYQ · Summer 2024 · CBCS NEP · Q9 · 10 marks · Sony 68, 70, 71**<br>
+> Discuss the developments of right to life and personal liberty contained in Article 21 of the Indian Constitution.
+
+> **PYQ · Summer 2025 · CBCS NEP · Q8 · 10 marks · Sony 68, 70, 71**<br>
+> Discuss the New dimensions of 'Right to Life' under Indian Constitution in the light of decided case laws.
 
 # 4.1 — Right to Life and Personal Liberty (Article 21)
 
@@ -237,6 +249,9 @@ Article 21 protects every person. Explain fair procedure through Maneka Gandhi, 
 ---
 
 <a id="answer-4-1a"></a>
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q5(a) · 10 marks total, no split stated · Sony (a) 64, 68; (b) 49**<br>
+> Explain the following: (a) Personal Liberty (b) Equality in Public Employment.
 
 # 4.1A — Personal Liberty (5 Marks)
 
@@ -435,20 +450,15 @@ A deprivation of personal liberty needs a law and fair, just and reasonable proc
 
 <a id="answer-4-2"></a>
 
+> **PYQ · Winter 2024 · CBCS NEP · Q5 · 10 marks · Sony 55**<br>
+> Explain the fundamental freedoms enshrined under Article 19 of the Indian Constitution and state the grounds on which the state can impose reasonable restriction on individual freedom.
+
 # 4.2 — Article 19: Six Fundamental Freedoms and Reasonable Restrictions
 
-## Previous Year Questions (PYQs) — study wording
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2024 – Q5 | Explain the fundamental freedoms enshrined under Article 19 of the Indian Constitution and state the grounds on which the State can impose reasonable restrictions on individual freedom. | 10 |
-| Summer 2024 – Q7 | Highlight the importance of fundamental freedoms enshrined in the Indian Constitution and discuss the reasonable restrictions imposed on freedom of movement. | 10 |
-| Winter 2025 – Q7 | All citizens shall have the right to practice any profession or to carry on any occupation, trade or business. Explain with the help of case laws. | 10 |
-| Summer 2025 – Q6 | Explain the nature and scope of freedom of speech and expression with special reference to press and media. | 10 |
-| November 2023 – Q8(a) | Freedom of speech and expression. | 5* |
+**Related PYQs:** [4.3](#answer-4-3) · [4.4](#answer-4-4) · [4.5](#answer-4-5) · [4.5A](#answer-4-5a)
 
 [Winter 2024 Q5 · PYQ index](Constitution-I-PYQs.md) · **Sony Notes:** Page 55 onwards  
-*Five marks inferred from the shared question. November 2023 scheme unconfirmed.*
+*The shared question carries 10 marks. No separate marks were printed.*
 
 ## Preparation Strategy
 
@@ -461,9 +471,7 @@ A deprivation of personal liberty needs a law and fair, just and reasonable proc
 
 ---
 
-# 4.2 — Six Fundamental Freedoms Under Article 19
-
-**Winter 2024 – Q5 | 10 Marks**
+**Answer focus:** Six Fundamental Freedoms Under Article 19
 
 ## What does this question mean?
 
@@ -717,13 +725,10 @@ It was removed by the **44th Constitutional Amendment Act, 1978**.
 
 <a id="answer-4-3"></a>
 
+> **PYQ · Summer 2024 · CBCS NEP · Q7 · 10 marks · Sony 55\~**<br>
+> Highlight the importance of fundamental freedoms enshrined in the Indian Constitution and discuss the reasonable restrictions imposed on Freedom of movement.
+
 # 4.3 — Importance of Fundamental Freedoms and Freedom of Movement
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Summer 2024 – Q7 | Highlight the importance of fundamental freedoms enshrined in the Indian Constitution and discuss the reasonable restrictions imposed on Freedom of movement. | 10 |
 
 **Sony Notes:** Page 55 onwards  
 **Relevant Articles:** Article 19(1)(d) and Article 19(5)
@@ -968,13 +973,10 @@ An easy way to remember the two grounds of Article 19(5).
 
 <a id="answer-4-4"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q7 · 10 marks · Sony 55\~**<br>
+> "All citizens shall have the right to practice any profession or to carry on any occupation, trade or business." Explain with the help of case laws.
+
 # 4.4 — Freedom of Profession, Occupation, Trade or Business
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q7 | "All citizens shall have the right to practice any profession or to carry on any occupation, trade or business." Explain with the help of case laws. | 10 |
 
 **Sony Notes:** Page 55 onwards  
 **Relevant Articles:** Article 19(1)(g) and Article 19(6)
@@ -1216,19 +1218,17 @@ I would retain both because the question specifically asks for case laws, and th
 
 <a id="answer-4-5"></a>
 
+> **PYQ · Summer 2025 · CBCS NEP · Q6 · 10 marks · Sony 55\~**<br>
+> Explain the nature and scope of freedom of speech and expression with special reference to press and media.
+
 # 4.5 — Freedom of Speech and Expression
 
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Summer 2025 – Q6 | Explain the nature and scope of freedom of speech and expression with special reference to press and media. | 10 |
-| November 2023 – Q8(a) | Freedom of speech and expression. | 5* |
+**Related PYQs:** [4.5A](#answer-4-5a)
 
 **Sony Notes:** Page 55 onwards  
 **Relevant Articles:** Article 19(1)(a) and Article 19(2)
 
-*Five marks inferred from the shared question. November 2023 scheme unconfirmed.*
+*The shared question carries 10 marks. No separate marks were printed.*
 
 ## What does this question mean?
 
@@ -1242,9 +1242,7 @@ The examiner wants to know:
 
 ---
 
-# 4.5 — Freedom of Speech and Expression with Special Reference to Press and Media
-
-**Summer 2025 – Q6 | 10 Marks**
+**Answer focus:** Freedom of Speech and Expression with Special Reference to Press and Media
 
 ## Actual Examination Answer
 
@@ -1413,9 +1411,12 @@ Article 19(1)(a) includes press and online expression. Check legal authority, on
 
 <a id="answer-4-5a"></a>
 
+> **PYQ · Nov 2023 · scheme unconfirmed · Q8(a) · 10 marks total, no split stated · Sony (a) 55\~; (b) 47**<br>
+> Write a note on: (a) Freedom of speech and expression (b) Prohibition against Discrimination.
+
 # 4.5A — Freedom of Speech and Expression (5 Marks)
 
-**November 2023 – Q8(a) | 5 Marks Inferred**
+**November 2023 – Q8(a) | 10 marks shared with part (b)**
 
 ## Actual Examination Answer
 
@@ -1559,18 +1560,12 @@ However, neither directly establishes freedom of the press. Therefore, prioritis
 
 <a id="answer-4-6"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q6 · 10 marks · Sony 65, 66, 64\~**<br>
+> Explain the constitutional safeguards available to an accused person under the Indian Constitution.
+
 # 4.6 — Constitutional Safeguards Available to an Accused Person
 
-## Previous Year Questions (PYQs)
-
-| Section | Examination | Question | Marks |
-|---|---|---|---:|
-| 4.6 | Winter 2025 – Q6 | Explain the constitutional safeguards available to an accused person under the Indian Constitution. | 10 |
-| 4.7 | Winter 2024 – Q1(a) | Ex-post facto laws and rights of accused. | 5* |
-| 4.7 | Summer 2025 – Q1(d) | Protection against ex-post facto law. | 5* |
-| 4.8 | Summer 2024 – Q1(e) | Protection against Double Jeopardy. | 5* |
-| 4.9 | Winter 2025 – Q1(c) | Right against self-incrimination. | 5* |
-| 4.10 | Winter 2024 – Q1(c) | Preventive Detention. | 5* |
+**Related PYQs:** [4.7](#answer-4-7) · [4.7A](#answer-4-7a) · [4.8](#answer-4-8) · [4.9](#answer-4-9) · [4.10](#answer-4-10)
 
 **Sony Notes:** Pages 64–66  
 **Relevant Articles:** Articles 20, 21 and 22.
@@ -1581,9 +1576,7 @@ These six PYQs are interconnected. Once you understand the 10-mark master answer
 
 ---
 
-# 4.6 — Constitutional Safeguards Available to an Accused Person
-
-**Winter 2025 – Q6 | 10 Marks**
+**Answer focus:** Constitutional Safeguards Available to an Accused Person
 
 ## What does this question mean?
 
@@ -1853,14 +1846,12 @@ You already know this judgment. Use it under Article 21 if you want a second cas
 
 <a id="answer-4-7"></a>
 
+> **PYQ · Summer 2025 · CBCS NEP · Q1(d) · 5 marks (inferred) · Sony 65**<br>
+> Write short notes on any four : (d) Protection against ex-post facto law.
+
 # 4.7 — Protection Against Ex-Post Facto Law
 
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Summer 2025 – Q1(d) | Protection against ex-post facto law. | 5* |
-| Winter 2024 – Q1(a) | Ex-post facto laws and rights of accused. | 5* |
+**Related PYQs:** [4.7A](#answer-4-7a)
 
 **Sony Notes:** Pages 65–66  
 **Relevant Article:** Article 20(1)  
@@ -1876,9 +1867,7 @@ Suppose you performed an act in 2024 which was completely legal. In 2025, the Go
 
 ---
 
-# 4.7 — Protection Against Ex-Post Facto Law (5 Marks)
-
-**Summer 2025 – Q1(d)**
+**Answer focus:** Protection Against Ex-Post Facto Law (5 Marks)
 
 ## Actual Examination Answer
 
@@ -1978,6 +1967,9 @@ Article 20(1) bars retrospective criminalisation and increased punishment. A lat
 ---
 
 <a id="answer-4-7a"></a>
+
+> **PYQ · Winter 2024 · CBCS NEP · Q1(a) · 5 marks (inferred) · Sony 65, 66**<br>
+> Write short notes on (any four) : (a) Ex-post facto laws and rights of accused
 
 # 4.7A — Ex-Post Facto Laws and Rights of Accused (5 Marks)
 
@@ -2090,13 +2082,10 @@ Only **one new judgment** for both PYQs. You can also reuse T. Barai in the 10-m
 
 <a id="answer-4-8"></a>
 
+> **PYQ · Summer 2024 · CBCS NEP · Q1(e) · 5 marks (inferred) · Sony 66**<br>
+> Write short notes on (any four) : (e) Protection against Double Jeopardy
+
 # 4.8 — Protection Against Double Jeopardy
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Summer 2024 – Q1(e) | Protection against Double Jeopardy | 5* |
 
 **Sony Notes:** Page 66  
 **Relevant Article:** Article 20(2)  
@@ -2255,13 +2244,10 @@ We can also reuse it in Section 4.6 under Article 20(2).
 
 <a id="answer-4-9"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q1(c) · 5 marks (inferred) · Sony 66**<br>
+> Write short notes on any FOUR of the following : (c) Right against self-incrimination
+
 # 4.9 — Right Against Self-Incrimination
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q1(c) | Right against self-incrimination | 5* |
 
 **Sony Notes:** Page 66  
 **Relevant Article:** Article 20(3)  
@@ -2458,13 +2444,10 @@ Let's reuse Rahul's mobile theft example for all three clauses.
 
 <a id="answer-4-10"></a>
 
+> **PYQ · Winter 2024 · CBCS NEP · Q1(c) · 5 marks (inferred) · Sony 64\~**<br>
+> Write short notes on (any four) : (c) Preventive Detention
+
 # 4.10 — Preventive Detention
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2024 – Q1(c) | Preventive Detention | 5* |
 
 **Sony Notes:** Page 64 (related topic — Personal Liberty)  
 **Relevant Article:** Article 22(3)–22(7)  
@@ -2684,15 +2667,16 @@ For this five-mark question, I recommend remembering **Harikisan alone** because
 
 <a id="answer-4-11"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q1(e) · 5 marks (inferred) · Sony 74**<br>
+> Write short notes on any FOUR of the following : (e) Right to Education
+
+> **PYQ · Summer 2024 · CBCS NEP · Q1(f) · 5 marks (inferred) · Sony 74**<br>
+> Write short notes on (any four) : (f) Right to education.
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q1(e) · 5 marks (inferred) · Sony 74**<br>
+> Write short notes on any four: (e) Right to Education
+
 # 4.11 — Right to Education (Article 21A)
-
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q1(e) | Right to Education | 5* |
-| Summer 2024 – Q1(f) | Right to education | 5* |
-| November 2023 – Q1(e) | Right to Education | 5* |
 
 **Sony Notes:** Page 74  
 **Relevant Article:** Article 21A  

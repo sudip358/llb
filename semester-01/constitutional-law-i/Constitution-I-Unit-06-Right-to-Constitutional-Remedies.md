@@ -22,7 +22,7 @@
 
 | Section | Examination | Question | Marks |
 |---|---|---|---:|
-| 6.2 | Winter 2025 – Q9(b) | Write notes on: Writ of Mandamus. | 5† |
+| 6.2 | Winter 2025 – Q9(b) | Write notes on: Writ of Mandamus. | 10 total† |
 
 ### C. Public Interest Litigation (PIL)
 
@@ -96,6 +96,15 @@ We can reuse that knowledge here.
 ---
 
 <a id="answer-6-1"></a>
+
+> **PYQ · Winter 2024 · CBCS NEP · Q9 · 10 marks · Sony 90, 91, 92–96**<br>
+> What is writ jurisdiction? Explain the constitutional remedies available under Indian Constitution for violation of fundamental rights.
+
+> **PYQ · Summer 2025 · CBCS NEP · Q9 · 10 marks · Sony 90, 91, 92–96**<br>
+> Examine the constitutional remedies for enforcement of Fundamental Rights under the Indian Constitution.
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q3 · 10 marks · Sony 90, 91**<br>
+> What is 'writ jurisdiction'? Under which Article writs can be issued by the Supreme Court and High Courts?
 
 # 6.1 — Writ Jurisdiction and Constitutional Remedies
 
@@ -632,17 +641,14 @@ The same master answer covers all three 10-mark questions.
 
 <a id="answer-6-2"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q9(b) · 10 marks total, no split stated · Sony (a) 117; (b) 93**<br>
+> Write notes on : (a) Fundamental Duties (b) Writ of Mandamus.
+
 # 6.2 — Writ of Mandamus
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q9(b) | Write notes on: Writ of Mandamus. | 5* |
 
 **Sony Notes:** Page 93  
 **Relevant Articles:** Articles 32 and 226  
-*Five marks inferred. Part of a combined 10-mark question with Fundamental Duties from Unit VII.*
+*Part (b) shares 10 marks with Fundamental Duties in part (a). No split was printed.*
 
 We have already studied Mandamus briefly in Section 6.1. Now we need to prepare a complete, independent five-mark answer.
 
@@ -962,14 +968,13 @@ Remember the three essential conditions of Mandamus.
 
 <a id="answer-6-3"></a>
 
+> **PYQ · Winter 2024 · CBCS NEP · Q1(d) · 5 marks (inferred) · Sony 98**<br>
+> Write short notes on (any four) : (d) Public Interest Litigation
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q1(d) · 5 marks (inferred) · Sony 98**<br>
+> Write short notes on any four: (d) Public Interest Litigation
+
 # 6.3 — Public Interest Litigation (PIL)
-
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2024 – Q1(d) | Public Interest Litigation | 5* |
-| November 2023 – Q1(d) | Public Interest Litigation | 5* |
 
 **Sony Notes:** Page 98  
 **Relevant Articles:** Articles 32 and 226  
@@ -1299,13 +1304,10 @@ Remember this distinction because we will use it in our next practical question.
 
 <a id="answer-6-4"></a>
 
+> **PYQ · Nov 2023 · scheme unconfirmed · Q9 · 10 marks · Sony 76\~, 90\~, 98\~**<br>
+> A group of four students pursuing their post graduation in Law decided to carry out an empirical research related to production of firecrackers. According they visited to factories where they found around ten young boys in the age group of approximately 12-15 yrs. working on regular basis. How these students can help these worker boys and what is the remedy available to them?
+
 # 6.4 — Practical Problem: Child Labour in Firecracker Factories
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| November 2023 – Q9 | A group of four students pursuing their post graduation in Law decided to carry out an empirical research related to production of firecrackers. According they visited to factories where they found around ten young boys in the age group of approximately 12-15 yrs. working on regular basis. How these students can help these worker boys and what is the remedy available to them? | 10 |
 
 **Sony Notes:** Pages 76, 90 and 98 (related headings).  
 **Relevant Units:** Unit V and Unit VI.  

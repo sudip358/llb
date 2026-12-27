@@ -28,7 +28,7 @@
 | Section | Examination | Question | Marks |
 |---|---|---|---:|
 | 7.3 | Winter 2024 – Q2 | Discuss the significance of Fundamental duties enshrined in the Indian Constitution by highlighting the enforceability of fundamental duties. | 10 |
-| 7.3A | Winter 2025 – Q9(a) | Fundamental Duties. | 5† |
+| 7.3A | Winter 2025 – Q9(a) | Fundamental Duties. | 10 total† |
 | 7.3B | November 2023 – Q1(f) | Enforce ability of Fundamental Duties. | 5* |
 
 *Five marks inferred. † Part of a combined 10-mark question with Writ of Mandamus from Unit VI. November 2023 examination scheme unconfirmed. Wording follows the repository's PYQ transcription.*
@@ -85,6 +85,12 @@ This unit is comparatively short. We can cover all seven questions through three
 ---
 
 <a id="answer-7-1"></a>
+
+> **PYQ · Winter 2024 · CBCS NEP · Q8 · 10 marks · Sony 100, 113**<br>
+> Describe the concept of welfare state and social justice and the significance of directive principles of state policies and its non-justiciability.
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q4 · 10 marks · Sony 100, 113**<br>
+> Discuss the concept of 'Welfare State' in India. How the Directive Principles of State Policy can help to achieve this goal of Welfare State?
 
 # 7.1 — Welfare State, Social Justice and Directive Principles of State Policy
 
@@ -479,14 +485,12 @@ The same master answer covers both questions.
 
 <a id="answer-7-2"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q8 · 10 marks · Sony 105, 106**<br>
+> Discuss the inter-relationship between Fundamental Rights and Directive Principles of State Policy.
+
 # 7.2 — Interrelationship Between Fundamental Rights and Directive Principles of State Policy
 
-## Previous Year Questions (PYQs)
-
-| Section | Examination | Question | Marks |
-|---|---|---|---:|
-| 7.2 | Winter 2025 – Q8 | Discuss the inter-relationship between Fundamental Rights and Directive Principles of State Policy. | 10 |
-| 7.2A | Summer 2025 – Q1(e) | Fundamental Rights and Directive Principles of State Policy. | 5* |
+**Related PYQs:** [7.2A](#answer-7-2a)
 
 **Sony Notes:** Pages 105 and 106  
 **Relevant Articles:** Articles 12–35 and 36–51  
@@ -539,9 +543,7 @@ The State must work towards providing free legal aid so that financial difficult
 
 ---
 
-# 7.2 — Interrelationship Between Fundamental Rights and DPSP
-
-**Winter 2025 – Q8 | 10 Marks**
+**Answer focus:** Interrelationship Between Fundamental Rights and DPSP
 
 # Actual Examination Answer
 
@@ -849,6 +851,9 @@ Contrast enforceability under Articles 32 and 37. Explain Article 31C and 39(b)�
 
 <a id="answer-7-2a"></a>
 
+> **PYQ · Summer 2025 · CBCS NEP · Q1(e) · 5 marks (inferred) · Sony 105, 106**<br>
+> Write short notes on any four : (e) Fundamental Rights and Directive Principles of State Policy.
+
 # 7.2A — Fundamental Rights and Directive Principles of State Policy
 
 **Summer 2025 – Q1(e) | 5 Marks (Inferred)**
@@ -978,15 +983,12 @@ This diagram will also help us in the next question on **Fundamental Duties**.
 
 <a id="answer-7-3"></a>
 
+> **PYQ · Winter 2024 · CBCS NEP · Q2 · 10 marks · Sony 117, 118, 120**<br>
+> Discuss the significance of Fundamental duties enshrined in the Indian Constitution by highlighting the enforceability of fundamental duties.
+
 # 7.3 — Fundamental Duties and Their Enforceability
 
-## Previous Year Questions (PYQs)
-
-| Section | Examination | Question | Marks |
-|---|---|---|---:|
-| 7.3 | Winter 2024 – Q2 | Discuss the significance of Fundamental duties enshrined in the Indian Constitution by highlighting the enforceability of fundamental duties. | 10 |
-| 7.3A | Winter 2025 – Q9(a) | Write notes on: Fundamental Duties. | 5† |
-| 7.3B | November 2023 – Q1(f) | Enforce ability of Fundamental Duties. | 5* |
+**Related PYQs:** [7.3A](#answer-7-3a) · [7.3B](#answer-7-3b)
 
 **Sony Notes:** Pages 117, 118 and 120  
 **Relevant Article:** Article 51A  
@@ -1042,9 +1044,7 @@ You have the right to protest peacefully, but this does not give you the right t
 
 ---
 
-# 7.3 — Significance and Enforceability of Fundamental Duties
-
-**Winter 2024 – Q2 | 10 Marks**
+**Answer focus:** Significance and Enforceability of Fundamental Duties
 
 # Actual Examination Answer
 
@@ -1265,9 +1265,12 @@ Article 51A contains eleven duties. Group them as 4 + 2 + 3 + 2. Distinguish con
 
 <a id="answer-7-3a"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q9(a) · 10 marks total, no split stated · Sony (a) 117; (b) 93**<br>
+> Write notes on : (a) Fundamental Duties (b) Writ of Mandamus.
+
 # 7.3A — Fundamental Duties
 
-**Winter 2025 – Q9(a) | 5 Marks (Inferred)**
+**Winter 2025 – Q9(a) | 10 marks shared with part (b)**
 
 ## What does this question mean?
 
@@ -1348,6 +1351,9 @@ Part IVA: the 42nd Amendment added ten duties; the 86th added clause (k). Give e
 ---
 
 <a id="answer-7-3b"></a>
+
+> **PYQ · Nov 2023 · scheme unconfirmed · Q1(f) · 5 marks (inferred) · Sony 120**<br>
+> Write short notes on any four: (f) Enforce ability of Fundamental Duties.
 
 # 7.3B — Enforceability of Fundamental Duties
 

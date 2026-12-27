@@ -85,13 +85,13 @@ Assembly → Draft → Adoption → General commencement
 
 <a id="answer-1-4"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q2 · 10 marks · Sony 4**<br>
+> Explain the salient features of the Indian Constitution.
+
+> **PYQ · Summer 2025 · CBCS NEP · Q2 · 10 marks · Sony 4**<br>
+> Explain the salient features of the Indian Constitution.
+
 ## 1.4 · Salient features of the Indian Constitution
-
-> **Winter 2025 · CBCS NEP · Q2 · 10 marks · Sony 4**<br>
-> Explain the salient features of the Indian Constitution.
-
-> **Summer 2025 · CBCS NEP · Q2 · 10 marks · Sony 4**<br>
-> Explain the salient features of the Indian Constitution.
 
 **Unit I · Features of the Constitution** | Sony Notes 4
 
@@ -145,10 +145,10 @@ Parliament may amend the Constitution → can it destroy its basic structure? �
 
 <a id="answer-1-6"></a>
 
-## 1.6 · The Preamble as a key to the makers’ intentions
-
-> **Summer 2025 · CBCS NEP · Q3 · 10 marks · Sony 10**<br>
+> **PYQ · Summer 2025 · CBCS NEP · Q3 · 10 marks · Sony 10**<br>
 > 'The Preamble in the Constitution is a key to open the mind of the makers.' — Explain.
+
+## 1.6 · The Preamble as a key to the makers’ intentions
 
 **Unit I · Features of the Constitution** | Sony Notes 10
 
@@ -251,13 +251,13 @@ Fraternity assures the dignity of the individual and the unity and integrity of 
 
 <a id="answer-1-6a"></a>
 
-## 1.6A · Preamble · short note
-
-> **Summer 2024 · CBCS NEP · Q1(a) · 5\* marks · Sony 10**<br>
+> **PYQ · Summer 2024 · CBCS NEP · Q1(a) · 5 marks (inferred) · Sony 10**<br>
 > Write short notes on (any four) : (a) Preamble
 
-> **Winter 2025 · NCBS 6363 · Q1(f) · 5\* marks · Sony 10**<br>
+> **PYQ · Winter 2025 · NCBS 6363, separate scheme · Q1(f) · 5 marks (inferred) · Sony 10**<br>
 > Write short notes on any FOUR of the following: (f) Nature and Significance of Preamble.
+
+## 1.6A · Preamble · short note
 
 **Unit I · Features of the Constitution** | Sony Notes 10
 
@@ -317,13 +317,13 @@ Fraternity assures the dignity of the individual and the unity and integrity of 
 
 <a id="answer-1-7"></a>
 
-## 1.7 · Who can become a citizen of India?
-
-> **Nov 2023 · scheme unconfirmed · Q2 · 10 marks · Sony 13, 15, 16, 23**<br>
+> **PYQ · Nov 2023 · scheme unconfirmed · Q2 · 10 marks · Sony 13, 15, 16, 23**<br>
 > Who can become a 'citizen' of India? Elaborate
 
-> **Winter 2025 · NCBS 6363 · Q2 · 10 marks · Sony 13, 15, 16, 23**<br>
+> **PYQ · Winter 2025 · NCBS 6363, separate scheme · Q2 · 10 marks · Sony 13, 15, 16, 23**<br>
 > How can a person acquire Indian Citizenship? Write an elaborative note on provisions relating to "Citizenship under Indian Constitution."
+
+## 1.7 · Who can become a citizen of India?
 
 **Unit I · Features of the Constitution** | Sony Notes 13, 15, 16, 23
 
@@ -395,10 +395,10 @@ Compare a claim based on residence in India in 1950 with a foreign spouse applyi
 
 <a id="answer-1-7a"></a>
 
-## 1.7A · Right of citizenship under the Constitution
-
-> **Summer 2024 · CBCS NEP · Q1(b) · 5\* marks · Sony 13, 15, 16, 23**<br>
+> **PYQ · Summer 2024 · CBCS NEP · Q1(b) · 5 marks (inferred) · Sony 13, 15, 16, 23**<br>
 > Write short notes on (any four) : (b) Right of Citizenship under Indian Constitution
+
+## 1.7A · Right of citizenship under the Constitution
 
 **Unit I · Features of the Constitution** | Sony Notes 13, 15, 16, 23
 
@@ -454,10 +454,10 @@ A person domiciled in India and born abroad could qualify through a parent born 
 
 <a id="answer-1-7b"></a>
 
-## 1.7B · Acquisition and loss of citizenship
-
-> **Summer 2025 · CBCS NEP · Q1(a) · 5\* marks · Sony 13~, 15~, 16~, 23**<br>
+> **PYQ · Summer 2025 · CBCS NEP · Q1(a) · 5 marks (inferred) · Sony 13\~, 15\~, 16\~, 23**<br>
 > Write short notes on any four : (a) Modes of Acquisition and Termination of Citizenship.
+
+## 1.7B · Acquisition and loss of citizenship
 
 **Unit I · Features of the Constitution** | Sony Notes 13~, 15~, 16~, 23
 
@@ -507,10 +507,10 @@ A citizen formally gives up citizenship: **renunciation**. Voluntarily acquires 
 
 <a id="answer-1-3"></a>
 
-## 1.3 · Why the Constituent Assembly mattered
-
-> **Summer 2024 · CBCS NEP · Q3 · 10 marks · Sony 2~**<br>
+> **PYQ · Summer 2024 · CBCS NEP · Q3 · 10 marks · Sony 2\~**<br>
 > Elucidate the importance of Constituent assembly in framing of the Indian Constitution.
+
+## 1.3 · Why the Constituent Assembly mattered
 
 **Unit I · Features of the Constitution** | Sony Notes 2~
 
@@ -583,10 +583,10 @@ Despite its limitations, the Assembly gave India a democratic Constitution that 
 
 <a id="answer-1-3a"></a>
 
-## 1.3A · Role of the Constituent Assembly · short note
-
-> **Nov 2023 · scheme unconfirmed · Q1(a) · 5\* marks · Sony 2~**<br>
+> **PYQ · Nov 2023 · scheme unconfirmed · Q1(a) · 5 marks (inferred) · Sony 2\~**<br>
 > Write short notes on any four: (a) Role of Constituent Assembly of India
+
+## 1.3A · Role of the Constituent Assembly · short note
 
 **Unit I · Features of the Constitution** | Sony Notes 2~
 

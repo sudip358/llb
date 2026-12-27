@@ -26,10 +26,10 @@
 | 3.3 | Winter 2024 – Q1(b) | Article 15 and Gender discrimination. | 5* |
 | 3.4 | Winter 2025 – Q1(a) | Protective discrimination. | 5* |
 | 3.4 | Summer 2025 – Q1(b) | Protective Discrimination. | 5* |
-| 3.5 | November 2023 – Q8(b) | Prohibition against Discrimination. | 5† |
-| 3.6 | November 2023 – Q5(b) | Equality in Public Employment. | 5† |
+| 3.5 | November 2023 – Q8(b) | Prohibition against Discrimination. | 10 total† |
+| 3.6 | November 2023 – Q5(b) | Equality in Public Employment. | 10 total† |
 
-*Five marks inferred. † Shared questions treated as five marks for preparation. November 2023 scheme unconfirmed.*
+*Five marks inferred. † Shared question; no split stated. November 2023 scheme unconfirmed.*
 
 ## Study Strategy
 
@@ -83,6 +83,15 @@ Article 14 appeared as a **10-mark question in all four NEP papers**.
 ---
 
 <a id="answer-3-1"></a>
+
+> **PYQ · Winter 2024 · CBCS NEP · Q3 · 10 marks · Sony 42\~**<br>
+> "Equality is a dynamic concept with many aspects and dimensions, and it cannot be 'cribbed cabined and confined' within traditional and doctrinaire limits". Discuss.
+
+> **PYQ · Summer 2024 · CBCS NEP · Q6 · 10 marks · Sony 42\~**<br>
+> Explain the judicial interpretation of the new doctrine of equality by discussing the case of E.P. Royappa Vs. State of Tamil Nadu.
+
+> **PYQ · Summer 2025 · CBCS NEP · Q5 · 10 marks · Sony 42\~**<br>
+> 'Article 14 strikes against arbitrariness.' — Explain.
 
 # 3.1 — Article 14: New Doctrine of Equality and Arbitrariness
 
@@ -429,14 +438,12 @@ You do not need to memorise three separate answers.
 
 <a id="answer-3-2"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q4 · 10 marks · Sony 42, 44**<br>
+> Article 14 permits reasonable classification but prohibits class legislation. Explain the test and grounds of classification with the help of decided case laws.
+
 # 3.2 — Doctrine of Reasonable Classification and Class Legislation
 
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q4 | Article 14 permits reasonable classification but prohibits class legislation. Explain the test and grounds of classification with the help of decided case laws. | 10 |
-| November 2023 – Q1(b) | Doctrine of Reasonable Classification. | 5* |
+**Related PYQs:** [3.2A](#answer-3-2a)
 
 **Sony Notes:** Pages 42, 44  
 **Relevant Article:** Article 14
@@ -460,9 +467,7 @@ Because **Article 14 does not prohibit every difference in treatment. It prohibi
 
 ---
 
-# 3.2 — Reasonable Classification and Class Legislation (10 Marks)
-
-**Winter 2025 – Q4**
+**Answer focus:** Reasonable Classification and Class Legislation (10 Marks)
 
 ## Actual Examination Answer
 
@@ -646,6 +651,9 @@ Dalmia: identify an intelligible differentia (clear basis for grouping) and a ra
 
 <a id="answer-3-2a"></a>
 
+> **PYQ · Nov 2023 · scheme unconfirmed · Q1(b) · 5 marks (inferred) · Sony 44**<br>
+> Write short notes on any four: (b) Doctrine of Reasonable Classification
+
 # 3.2A — Doctrine of Reasonable Classification (5 Marks)
 
 **November 2023 – Q1(b)**
@@ -793,13 +801,10 @@ Classification test satisfied
 
 <a id="answer-3-3"></a>
 
+> **PYQ · Winter 2024 · CBCS NEP · Q1(b) · 5 marks (inferred) · Sony 47**<br>
+> Write short notes on (any four) : (b) Article 15 and Gender discrimination
+
 # 3.3 — Article 15 and Gender Discrimination
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2024 – Q1(b) | Article 15 and Gender discrimination | 5* |
 
 **Sony Notes:** Page 47  
 **Relevant Articles:** Article 15(1), 15(2) and 15(3)  
@@ -1026,14 +1031,13 @@ Remember the five prohibited grounds of discrimination.
 
 <a id="answer-3-4"></a>
 
+> **PYQ · Winter 2025 · CBCS NEP · Q1(a) · 5 marks (inferred) · Sony 47\~, 51\~**<br>
+> Write short notes on any FOUR of the following : (a) Protective discrimination
+
+> **PYQ · Summer 2025 · CBCS NEP · Q1(b) · 5 marks (inferred) · Sony 47\~, 51\~**<br>
+> Write short notes on any four : (b) Protective Discrimination
+
 # 3.4 — Protective Discrimination
-
-## Previous Year Questions (PYQs)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| Winter 2025 – Q1(a) | Protective discrimination | 5* |
-| Summer 2025 – Q1(b) | Protective Discrimination | 5* |
 
 **Sony Notes:** Pages 47 and 51 (related topics)  
 **Relevant Articles:** Articles 14, 15 and 16  
@@ -1278,17 +1282,14 @@ These two terms will make your answer stronger without making it difficult to me
 
 <a id="answer-3-5"></a>
 
+> **PYQ · Nov 2023 · scheme unconfirmed · Q8(b) · 10 marks total, no split stated · Sony (a) 55\~; (b) 47**<br>
+> Write a note on: (a) Freedom of speech and expression (b) Prohibition against Discrimination.
+
 # 3.5 — Prohibition Against Discrimination
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| November 2023 – Q8(b) | Prohibition against Discrimination | 5* |
 
 **Sony Notes:** Page 47  
 **Relevant Article:** Article 15  
-*Shared question treated as five marks. Examination scheme unconfirmed.*
+*The question carries 10 marks in total. No separate marks were printed.*
 
 **No new judgment or major concept to memorise.** We can combine what we already studied in Sections 3.3 and 3.4.
 
@@ -1505,17 +1506,14 @@ The same **Facts, Judgment and Principle** can be written in all three answers.
 
 <a id="answer-3-6"></a>
 
+> **PYQ · Nov 2023 · scheme unconfirmed · Q5(b) · 10 marks total, no split stated · Sony (a) 64, 68; (b) 49**<br>
+> Explain the following: (a) Personal Liberty (b) Equality in Public Employment.
+
 # 3.6 — Equality of Opportunity in Public Employment
-
-## Previous Year Question (PYQ)
-
-| Examination | Question | Marks |
-|---|---|---:|
-| November 2023 – Q5(b) | Equality in Public Employment | 5* |
 
 **Sony Notes:** Page 49  
 **Relevant Article:** Article 16  
-*Shared question treated as five marks. Examination scheme unconfirmed.*
+*The question carries 10 marks in total. No separate marks were printed.*
 
 **Last PYQ of Unit III. No new case law to memorise.**
 
