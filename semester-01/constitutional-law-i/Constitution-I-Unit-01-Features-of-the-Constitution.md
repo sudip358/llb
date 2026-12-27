@@ -195,6 +195,21 @@ If a provision has two possible meanings, the Preamble can guide the choice. It 
 
 **30-second revision:** Start with the people. Write SSSDR and JLEF. Contrast the two cases. The Preamble guides interpretation but grants no independent power.
 
+### Memory trick · Preamble keywords
+
+**Dr. Sushant Singh Saini is fond of jalebi.**<br>
+*Dr. Sushant Singh Saini ko jalebi bahut pasand hai.*
+
+- **Dr.** = Democratic Republic.
+- **Sushant Singh Saini** = Sovereign, Socialist, Secular.
+- **Jalebi:** J = Justice, L = Liberty, E = Equality, B = Brotherhood, I = Integrity.
+
+Skip the A in jalebi. B reminds you of brotherhood. Write **Fraternity** in the exam.
+
+**Preamble order:** Sovereign, Socialist, Secular, Democratic Republic.<br>
+Justice, Liberty, Equality, Fraternity.<br>
+Fraternity assures the dignity of the individual and the unity and integrity of the Nation.
+
 [Back to questions](#questions)
 
 <a id="answer-1-6a"></a>
@@ -245,6 +260,21 @@ If a provision has two possible meanings, the Preamble can guide the choice. It 
 **English:** Justice, liberty, equality, fraternity.
 
 **30-second revision:** People → nature of India → four goals. Add Kesavananda (1973): the Preamble is part of the Constitution.
+
+### Memory trick · Preamble keywords
+
+**Dr. Sushant Singh Saini is fond of jalebi.**<br>
+*Dr. Sushant Singh Saini ko jalebi bahut pasand hai.*
+
+- **Dr.** = Democratic Republic.
+- **Sushant Singh Saini** = Sovereign, Socialist, Secular.
+- **Jalebi:** J = Justice, L = Liberty, E = Equality, B = Brotherhood, I = Integrity.
+
+Skip the A in jalebi. B reminds you of brotherhood. Write **Fraternity** in the exam.
+
+**Preamble order:** Sovereign, Socialist, Secular, Democratic Republic.<br>
+Justice, Liberty, Equality, Fraternity.<br>
+Fraternity assures the dignity of the individual and the unity and integrity of the Nation.
 
 [Back to questions](#questions)
 
