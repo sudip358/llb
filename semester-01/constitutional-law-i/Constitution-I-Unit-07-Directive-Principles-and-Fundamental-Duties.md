@@ -1,6 +1,6 @@
 # Unit VII — Directive Principles of State Policy and Fundamental Duties
 
-[PYQ index](#pyq-index) · [One-page revision](#quick-sheet)
+[PYQ index](#pyq-index) · [One-page revision](#quick-sheet) · [Article 51A · A–K memory trick](#duties-ak)
 
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Page 100 onwards.
@@ -74,7 +74,7 @@ This unit is comparatively short. We can cover all seven questions through three
 | 39A | Equal justice and free legal aid | Lawyer |
 | 41, 46, 47 | Assistance, weaker sections and public health | Welfare examples |
 | 7.2 · 31C | Limited protection for qualifying laws implementing 39(b) or (c) | Not all DPSPs |
-| 7.3 · 51A | Ten duties in 1976, one more in 2002 | 4 + 2 + 3 + 2 |
+| 7.3 · 51A | Ten duties in 1976, one more in 2002 | [A–K](#duties-ak) · Anthem to Kids |
 | Education | 45 below six; 21A and 51A(k) ages 6–14 | State, child, guardian |
 
 **Hindi:** *Mera haq, sarkar ka lakshya, meri zimmedari.*  
@@ -1160,7 +1160,7 @@ Fundamental Duties encourage responsible citizenship and guide legislation witho
 
 # How to Memorise All 11 Fundamental Duties
 
-Instead of memorising eleven separate sentences, divide them into four groups.
+**First learn the [A–K story](#duties-ak)** to match each letter to the correct duty. Use the four groups below as a second way to recall the list.
 
 ## Group 1 — Duties Towards the Nation (4)
 
@@ -1509,7 +1509,7 @@ Fundamental Duties have legal significance despite the absence of a direct remed
 | Direct enforcement | No |
 | Supporting legislation | Yes |
 | Case | AIIMS Students' Union (2001) |
-| Memory trick | 4 + 2 + 3 + 2 |
+| Memory trick | [A–K](#duties-ak) · Backup: 4 + 2 + 3 + 2 |
 
 **Golden Line for Examination:**
 
@@ -1520,6 +1520,398 @@ Fundamental Duties have legal significance despite the absence of a direct remed
 **Hindi:** *Kartavya disha deta hai, saza kanoon deta hai.* (A duty guides conduct; a law provides the penalty.)
 
 [↑ Back to PYQ index](#pyq-index)
+
+---
+
+<a id="duties-ak"></a>
+
+# Article 51A — Fundamental Duties (A to K Memory Trick)
+
+This is a useful memory trick because **the first letter of each keyword directly corresponds to the constitutional clause**. You don't have to memorise the order separately.
+
+- **Part:** IVA
+- **Article:** 51A
+- **Total Fundamental Duties:** 11
+- **42nd Amendment, 1976:** First 10 duties (A–J)
+- **86th Amendment, 2002:** Eleventh duty (K)
+- **Applicable to:** Citizens of India
+
+---
+
+## A — ABIDE & ANTHEM 🇮🇳
+
+### Article 51A(a) — Respect the Constitution
+
+Every citizen has a duty to:
+
+1. Abide by (follow) the Constitution.
+2. Respect its ideals and institutions.
+3. Respect the National Flag.
+4. Respect the National Anthem.
+
+**Illustration:** Respecting the National Flag and National Anthem during an Independence Day celebration.
+
+🧠 **Memory:** A = Abide + Anthem.
+
+> Samvidhan ka paalan karo, Jhande aur Rashtragan ka samman karo.
+
+(Follow the Constitution and respect the National Flag and Anthem.)
+
+---
+
+## B — BAPUJI 👓
+
+### Article 51A(b) — Follow the Ideals of the Freedom Struggle
+
+Every citizen must cherish (value) and follow the noble ideals that inspired India's freedom struggle.
+
+These include:
+
+1. Truth.
+2. Non-violence.
+3. Patriotism.
+4. Sacrifice.
+5. National unity.
+
+**Illustration:** Following Mahatma Gandhi's principles of truth and non-violence while protesting against injustice.
+
+🧠 **Memory:** B = Bapuji → Mahatma Gandhi → Freedom struggle.
+
+> Bapuji ke azaadi ke aadarsh yaad rakho.
+
+(Remember the ideals of the freedom struggle.)
+
+**Note:** Bapuji is only a memory cue. The duty covers the ideals of the entire freedom struggle.
+
+---
+
+## C — CONSOLIDATION 🤝
+
+### Article 51A(c) — Protect the Unity and Integrity of India
+
+Consolidation means bringing things together and making them stronger.
+
+Every citizen must protect:
+
+| Term | Meaning |
+|---|---|
+| **Sovereignty** | India's independence from external control |
+| **Unity** | Keeping the nation together |
+| **Integrity** | Protecting the country's wholeness and territorial unity |
+
+**Illustration:** Opposing activities that threaten India's national unity and territorial integrity.
+
+🧠 **Memory:** C = Consolidation → Keep India together.
+
+> Desh ko jodkar rakho, tootne mat do.
+
+(Keep the country united and protect it from division.)
+
+---
+
+## D — DEFEND 🛡️
+
+### Article 51A(d) — Defend the Country
+
+Every citizen has a duty to:
+
+1. Defend the country.
+2. Render national service when called upon to do so.
+
+**Illustration:** During a war or national emergency, citizens may be called upon to provide national service.
+
+🧠 **Memory:** D = Defend → Defence of India.
+
+> Zarurat padne par desh ki raksha karo.
+
+(Defend the country when required.)
+
+### Difference between C and D
+
+| C — Consolidation | D — Defend |
+|---|---|
+| Protect national unity and integrity | Defend the country and render national service |
+| Keep India together | Protect India when called upon |
+
+---
+
+## E — EQUALITY & BROTHERHOOD 🫂
+
+### Article 51A(e) — Promote Harmony and Respect Women
+
+Every citizen must:
+
+1. Promote harmony among people.
+2. Develop a spirit of common brotherhood.
+3. Rise above religious, linguistic and regional differences.
+4. Reject practices that insult the dignity of women.
+
+**Illustration:** Hindus, Muslims, Christians and Sikhs living peacefully together and opposing practices such as dowry.
+
+🧠 **Memory:** E = Equality → Brotherhood → Women's dignity.
+
+> Sabko bhai samjho aur mahilaon ka samman karo.
+
+(Promote brotherhood and respect women.)
+
+**Important:** Do not forget women's dignity while writing this duty. Also, the constitutional wording here is harmony and brotherhood; equality is your memory cue.
+
+---
+
+## F — FORTS 🏰
+
+### Article 51A(f) — Preserve Cultural Heritage
+
+Every citizen must value and preserve India's rich composite culture (culture formed by different communities and traditions).
+
+This includes:
+
+1. Historical monuments.
+2. Traditional art.
+3. Music and dance.
+4. Languages and literature.
+5. Cultural traditions.
+
+**Illustration:** Preserving the Red Fort, Ajanta and Ellora Caves and other historical monuments.
+
+🧠 **Memory:** F = Forts → Historical monuments → Cultural heritage.
+
+> Kile aur sanskriti ko bachao.
+
+(Preserve forts and cultural heritage.)
+
+---
+
+## G — GREEN 🌳
+
+### Article 51A(g) — Protect the Environment
+
+Every citizen must:
+
+1. Protect and improve the natural environment.
+2. Protect forests.
+3. Protect lakes and rivers.
+4. Protect wildlife.
+5. Show compassion (kindness) towards living creatures.
+
+**Illustration:** Planting trees, preventing river pollution and protecting animals from cruelty.
+
+🧠 **Memory:** G = Green → Forests → Environment.
+
+> Ped bachao, paani bachao, jaanwaron ka dhyan rakho.
+
+(Protect trees, water and animals.)
+
+### Related Article
+
+```text
+                 ENVIRONMENT
+                      │
+           ┌──────────┴──────────┐
+           │                     │
+      Article 48A           Article 51A(g)
+           │                     │
+       State's Duty         Citizen's Duty
+```
+
+---
+
+## H — HUMANISM 🔬
+
+### Article 51A(h) — Develop Scientific Temper
+
+Every citizen must develop:
+
+| Term | Meaning |
+|---|---|
+| **Scientific temper** | Thinking logically and relying on evidence |
+| **Humanism** | Respecting human dignity and welfare |
+| **Spirit of inquiry** | Asking questions and seeking knowledge |
+| **Reform** | Improving society by correcting harmful practices |
+
+**Illustration:** Seeking medical treatment instead of relying blindly on superstition.
+
+🧠 **Memory:** H = Humanism → Science → Logical thinking.
+
+> Andhvishwas nahi, sawaal karo aur tark se socho.
+
+(Do not blindly follow superstition; ask questions and think logically.)
+
+---
+
+## I — EYE 👁️
+
+### Article 51A(i) — Protect Public Property and Reject Violence
+
+This is a sound-based memory trick.
+
+**I sounds like Eye.**
+
+Imagine keeping an eye on public property to prevent violence and destruction.
+
+Every citizen must:
+
+1. Safeguard public property.
+2. Abjure (give up or reject) violence.
+
+**Illustration:** During a protest, citizens should not damage government buses, railway stations, public hospitals or other public property.
+
+```text
+              I = EYE 👁
+                   │
+          Keep an eye on
+                   │
+          ┌────────┴────────┐
+          │                 │
+    Public Property      Violence
+          │                 │
+       Protect             Reject
+```
+
+🧠 **Memory:** I = Eye → Watch public property → No violence.
+
+> Sarkari sampatti bachao, hinsa mat karo.
+
+(Protect public property and avoid violence.)
+
+---
+
+## J — JACK OF ALL / GENIUS 🏆
+
+### Article 51A(j) — Strive Towards Excellence
+
+Every citizen must strive (make continuous efforts) to achieve excellence in:
+
+1. Individual activities.
+2. Collective activities.
+3. Professional and social activities.
+
+The purpose is to help India achieve higher levels of progress and achievement.
+
+**Illustration:** A student working hard to become an excellent lawyer, a doctor improving medical services or an athlete representing India successfully.
+
+🧠 **Memory:** J = Jack of all → Genius → Excellence.
+
+> Jo bhi karo, behtareen karne ki koshish karo.
+
+(Whatever you do, try to do it exceptionally well.)
+
+### Relevant Case — AIIMS Students' Union v. AIIMS (2001)
+
+**Facts:** The case concerned institutional preference in postgraduate medical admissions at AIIMS.
+
+**Judgment:** The Supreme Court emphasised the importance of merit and excellence in higher medical education.
+
+**Principle:** Fundamental Duties, particularly Article 51A(j), can guide constitutional and legal interpretation.
+
+**Case Memory:** AIIMS → Medical students → Excellence → J.
+
+---
+
+## K — KIDS (6–14 Years) 🎒
+
+### Article 51A(k) — Duty to Provide Education
+
+Every parent or guardian must provide opportunities for education to their child or ward between the ages of **6 and 14 years**.
+
+1. Added by the 86th Constitutional Amendment, 2002.
+2. It is the eleventh Fundamental Duty.
+3. It places responsibility on parents and guardians.
+
+**Illustration:** A father or guardian ensuring that a ten-year-old child has the opportunity to attend school.
+
+🧠 **Memory:** K = Kids → 6–14 years → Education.
+
+> Bachchon ko school bhejo.
+
+(Send children to school.)
+
+### Related Articles — Education Triangle
+
+```text
+                   EDUCATION
+                       │
+          ┌────────────┼────────────┐
+          │            │            │
+         21A           45         51A(k)
+          │            │            │
+       Child's       State's      Parent's
+        Right          Goal         Duty
+          │            │            │
+        6–14        Below 6       6–14
+```
+
+---
+
+# Master Memory Table — A to K
+
+**This is the table you should memorise for the examination.**
+
+| Clause | Memory Keyword | Fundamental Duty |
+|---|---|---|
+| **A** | 🇮🇳 Abide & Anthem | Respect Constitution, Flag and Anthem |
+| **B** | 👓 Bapuji | Follow freedom struggle ideals |
+| **C** | 🤝 Consolidation | Protect sovereignty, unity and integrity |
+| **D** | 🛡️ Defend | Defend country and render national service |
+| **E** | 🫂 Equality & Brotherhood | Promote harmony and respect women's dignity |
+| **F** | 🏰 Forts | Preserve cultural heritage |
+| **G** | 🌳 Green | Protect environment and living creatures |
+| **H** | 🔬 Humanism | Develop scientific temper, inquiry and reform |
+| **I** | 👁️ Eye | Protect public property and reject violence |
+| **J** | 🏆 Jack of All | Strive towards excellence |
+| **K** | 🎒 Kids | Provide educational opportunities, 6–14 years |
+
+---
+
+# Hindi Memory Story
+
+Imagine one Indian citizen performing all eleven duties in sequence.
+
+> **A** — Anthem ka samman kiya.  
+> **B** — Bapuji ko yaad kiya.  
+> **C** — Country ko jodkar rakha.  
+> **D** — Desh ko defend kiya.  
+> **E** — Equality aur bhaichara badhaya, mahilaon ka samman kiya.  
+> **F** — Forts aur culture ko bachaya.  
+> **G** — Green environment bachaya.  
+> **H** — Humanism aur science apnaya.  
+> **I** — Eye rakhkar public property bachayi, hinsa roki.  
+> **J** — Genius banne ki koshish ki.  
+> **K** — Kids ko school bheja.
+
+---
+
+# 30-Second Revision
+
+```text
+             ARTICLE 51A
+                  │
+       ┌──────────┴──────────┐
+       │                     │
+  42nd Amendment        86th Amendment
+       1976                  2002
+       │                     │
+     A to J                    K
+   10 Duties                1 Duty
+
+A → Anthem
+B → Bapuji
+C → Consolidation
+D → Defend
+E → Equality
+F → Forts
+G → Green
+H → Humanism
+I → Eye
+J → Jack of All
+K → Kids
+```
+
+**My recommendation:** Use this A–K trick as your primary memory method instead of our earlier **4 + 2 + 3 + 2** trick. The advantage is that you will remember both the exact clause letter and its corresponding Fundamental Duty without having to count them separately.
+
+[Source: Article 51A — Constitution of India](https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/)
+
+[↑ Back to 7.3](#answer-7-3) · [↑ Back to PYQ index](#pyq-index)
 
 ---
 
