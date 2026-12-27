@@ -1,5 +1,7 @@
 # Unit II — Fundamental Rights
 
+[One-page revision](#quick-sheet)
+
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 25–41
 
@@ -54,6 +56,41 @@
 **Total: 11 PYQs, including one combined question.**
 
 Doctrine of Waiver (Sony page 41) has no direct question in our available PYQ bank, so we will leave it for last.
+
+---
+
+<a id="quick-sheet"></a>
+
+## Unit II · One-page revision
+
+### Who acts, and which law applies?
+
+**Repeated PYQs · 2024–25:** Article 12 and the doctrine of eclipse. For a combined problem, distinguish eclipse from severability.
+
+```text
+                 ARTICLE 13
+       ┌─────────────┴─────────────┐
+   13(1) Existing laws         13(2) New laws
+       └─────────────┬─────────────┘
+               Judicial review
+         Void to the extent of conflict
+```
+
+| Topic | What to write | Recall cue |
+|---|---|---|
+| 2.1 · Article 12 | Union, States, local and other authorities | Who acted? |
+| 2.2 · Article 13 | Old laws, new laws, definitions, amendments | Clauses 1–4 |
+| 2.3 · Review | Courts test constitutionality; distinguish review from appeal | 13, 32, 226 |
+| 2.4 · Eclipse | An earlier law may operate again when the conflict disappears | Shadow lifts |
+| 2.5 · Severability | Preserve the valid part only if separable and consistent with legislative intent | Cut or keep? |
+| 2.6 · Rights | Human rights concern human dignity; Part III gives specific constitutional guarantees | Overlap |
+
+**Hindi:** *Kaun, kaunsa kanoon, kitna takraav?*  
+**Meaning:** Who acted, which law applies, and how far does it conflict?
+
+**Cases to learn first:** Ajay Hasia: government control matters more than legal form. Bhikaji: the bus law could operate again. R.M.D. Chamarbaugwalla: test what the legislature intended.
+
+**Exam distinction:** Article 13(4) excludes amendments under Article 368 from Article 13. Basic structure review still applies.
 
 ---
 
@@ -630,6 +667,12 @@ Later, a constitutional amendment removes the inconsistency.
 **Hindi:** Kanoon mara nahi hai, sirf uspar grahan laga hai.
 
 **Memory:** Eclipse = Sleeping law.
+
+### 30-second revision · 2.2
+
+Article 13(1) addresses existing laws; (2) bars new violations; (3) defines law; (4) deals with amendments. Invalidity extends only as far as the conflict.
+
+**Hindi:** *Purana, naya, matlab, badlav.* (Old, new, definition, amendment.)
 
 ---
 
@@ -1847,6 +1890,12 @@ Suppose Rahul is an Indian citizen and John is a foreign tourist visiting Nagpur
 ```
 
 **Remember:** Not every Fundamental Right is restricted to Indian citizens.
+
+### 30-second revision · 2.6
+
+Compare source, beneficiaries and remedy. Article 21 protects every person; Article 19 protects citizens. Not every human rights claim automatically supports an Article 32 petition.
+
+**Hindi:** *Insaan ka haq, Samvidhan ki suraksha.* (Human entitlement and constitutional protection.)
 
 ---
 

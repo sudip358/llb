@@ -1,5 +1,7 @@
 # Unit IV — Right to Freedom
 
+[One-page revision](#quick-sheet) · [Unit case table](#unit-cases)
+
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes: Pages 55–75**
 
@@ -53,6 +55,42 @@
 *Questions shortened for readability from your [GitHub PYQ bank](https://github.com/sudip358/llb/blob/main/semester-01/constitutional-law-i/Constitution-I-PYQs.md#unit-iv). 5\* = inferred marks; † = five-mark preparation for shared questions. November 2023 scheme unconfirmed.*
 
 **17 standalone PYQs (16 NEP + 1 November 2023) + 2 shared subquestions.**
+
+---
+
+<a id="quick-sheet"></a>
+
+## Unit IV · One-page revision
+
+### Five protections to locate quickly
+
+**Repeated PYQs · 2024–25:** Article 21 in all four papers. Also prioritise Article 19, ex-post facto law and education.
+
+```text
+                    RIGHT TO FREEDOM
+     ┌───────────┬─────────┼───────────┬──────────┐
+    19          20        21          21A        22
+ Freedoms    Accused     Life      Education  Detention
+   Speech     Selvi     Maneka       Unni     Harikisan
+```
+
+| Topic | What to write | Recall cue |
+|---|---|---|
+| 19 | Six freedoms for citizens | SAU MRP · Chintaman Rao |
+| 19(1)(a) | Speech and expression; restrictions under 19(2) | Internet · Shreya Singhal |
+| 20(1) | No retrospective offence or heavier penalty | Lighter penalty · T. Barai |
+| 20(2) | Prior prosecution and punishment for the same offence | Gold · Maqbool Hussain |
+| 20(3) | No compelled self-incriminating testimony by an accused | Narco test · Selvi |
+| 21 | Life and liberty require fair procedure | Passport · Maneka Gandhi |
+| 21A | Free and compulsory education, ages 6–14 | Earlier roots · Unni Krishnan |
+| 22 | Arrest safeguards and preventive detention | Language · Harikisan |
+
+**Hindi:** *Passport, roti, nijta.*  
+**Meaning:** Fair procedure, livelihood and privacy.
+
+**Cases to learn first:** Maneka Gandhi, Olga Tellis and Puttaswamy explain Article 21. For the other topics use the [unit case table](#unit-cases).
+
+**Exam distinction:** Unni Krishnan interpreted Article 21 in 1993. The 86th Amendment introduced Article 21A in 2002.
 
 ---
 
@@ -189,6 +227,12 @@ Suppose the Government takes away A's passport.
 ```
 
 **Government ko sirf kanoon banana hi nahi, kanoon ka tareeka bhi fair hona chahiye.**
+
+### 30-second revision · 4.1
+
+Article 21 protects every person. Explain fair procedure through Maneka Gandhi, livelihood through Olga Tellis and privacy through Puttaswamy. Connect Articles 14, 19 and 21 where applicable.
+
+**Hindi:** *Passport, roti, nijta.* (Passport, livelihood, privacy.)
 
 ---
 
@@ -382,6 +426,12 @@ This is particularly important because we can reuse **Maneka Gandhi** in Units I
   Fundamental Rights        Fundamental Rights
            Only              + Other Legal Rights
 ```
+
+### 30-second revision · 4.1A
+
+A deprivation of personal liberty needs a law and fair, just and reasonable procedure. Use Maneka Gandhi for the test; use habeas corpus to challenge unlawful custody.
+
+**Hindi:** *Azaadi chheeni, tareeka kaisa tha?* (How was liberty restricted?)
 
 <a id="answer-4-2"></a>
 
@@ -1353,6 +1403,12 @@ Freedom of speech and expression is the foundation of democracy. It protects ind
 - **Romesh Thappar:** Akhbaar baantne par rok laga di.
 - **Shreya Singhal:** Internet par bolne par galat kanooni rok laga di.
 
+### 30-second revision · 4.5
+
+Article 19(1)(a) includes press and online expression. Check legal authority, one of the eight grounds in 19(2) and reasonableness. Use Romesh Thappar or Shreya Singhal.
+
+**Hindi:** *Bolne ka haq, rok ka aadhar.* (The right to speak and the ground for restriction.)
+
 ---
 
 <a id="answer-4-5a"></a>
@@ -1913,6 +1969,12 @@ Article 20(1) protects individuals against unfair criminal punishment through re
 
 > Purane kaam par naya apradh nahi, purane apradh par zyada saza nahi.
 
+### 30-second revision · 4.7
+
+Article 20(1) bars retrospective criminalisation and increased punishment. A later, lighter penalty is different. Use T. Barai for that distinction.
+
+**Hindi:** *Kaam ke din ka kanoon.* (Check the law on the date of the act.)
+
 ---
 
 <a id="answer-4-7a"></a>
@@ -1922,6 +1984,10 @@ Article 20(1) protects individuals against unfair criminal punishment through re
 **Winter 2024 – Q1(a)**
 
 This question is slightly different because it also asks about the rights of an accused person. We should cover all three protections under Article 20, with additional emphasis on ex-post facto law.
+
+## What does this question mean?
+
+Can a later criminal law punish an earlier act or increase its punishment? What two other safeguards does Article 20 give an accused person?
 
 ## Actual Examination Answer
 
@@ -2017,6 +2083,8 @@ Only **one new judgment** for both PYQs. You can also reuse T. Barai in the 10-m
 | Memory | Food adulteration |
 
 **Golden Line:** A person must not be punished for an act which was lawful when committed, nor subjected to a punishment greater than that prescribed at that time.
+
+**Hindi:** *Peechhe nahi, dobara nahi, zabardasti nahi.* (No retrospective criminalisation, no second prosecution and punishment for the same offence, no compelled self-incrimination.)
 
 ---
 
@@ -2834,6 +2902,30 @@ You can also reuse this judgment under the **New Dimensions of Right to Life** i
 **Sources:** [Article 21A — Constitutional text](https://www.constitutionofindia.net/articles/article-21a-right-to-education/) · [Unni Krishnan — Supreme Court judgment](https://indiankanoon.org/doc/1775396/)
 
 ---
+
+<a id="unit-cases"></a>
+
+## Unit IV · Consolidated case revision
+
+**Start with the issue, not the year.** The three Article 21 cases form a sequence. For a narrow question, select the judgment that answers it.
+
+| Judgment | Fact cue | Principle to write | Answer |
+|---|---|---|---|
+| Maneka Gandhi (1978) | Passport | Procedure affecting liberty must be fair, just and reasonable. | 4.1, 4.1A, 4.6 |
+| Olga Tellis (1985) | Pavement dwellers | Livelihood is part of life, not an absolute right to occupy a pavement. | 4.1 |
+| Puttaswamy (2017) | Privacy | Privacy is a fundamental right. | 4.1 |
+| Chintaman Rao (1950) | Beedi workers | A sweeping prohibition went beyond what the objective required. | 4.2, 4.4 |
+| Kaushaliya (1963) | Removal order | Movement restrictions require a reasonable public-interest basis. | 4.3 |
+| Sodan Singh (1989) | Street traders | Trading is protected, not a permanent claim to one spot. | 4.4 |
+| Romesh Thappar (1950) | Magazine ban | Press circulation falls within free expression. | 4.5, 4.5A |
+| Shreya Singhal (2015) | Online speech | Section 66A was struck down; distinguish discussion from incitement. | 4.5 |
+| T. Barai (1982) | Reduced sentence | A beneficial reduction is not a prohibited increase. | 4.7, 4.7A |
+| Maqbool Hussain (1953) | Gold confiscated | Customs confiscation was not prior criminal prosecution and punishment. | 4.8 |
+| Selvi (2010) | Narcoanalysis | Involuntary testing violated protections against compelled testimony and intrusion into liberty. | 4.6, 4.9 |
+| Harikisan (1962) | Language | A detainee must understand the grounds to make a representation. | 4.10 |
+| Unni Krishnan (1993) | Schooling | Article 21 supported education up to age fourteen before Article 21A. | 4.11 |
+
+**One contrast:** Maneka asks whether the procedure was fair. Harikisan asks whether the detainee could understand and challenge the grounds.
 
 ## Unit navigation
 

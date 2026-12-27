@@ -1,5 +1,7 @@
 # Unit VII — Directive Principles of State Policy and Fundamental Duties
 
+[One-page revision](#quick-sheet)
+
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Page 100 onwards.
 
@@ -44,6 +46,41 @@ This unit is comparatively short. We can cover all seven questions through three
 | 🔴 3 | Fundamental Duties | 3 | 117, 118, 120 |
 
 **Case law strategy:** We will reuse Kesavananda Bharati wherever relevant and introduce **Minerva Mills (1980)** as our main judgment for Directive Principles.
+
+---
+
+<a id="quick-sheet"></a>
+
+## Unit VII · One-page revision
+
+### Rights, State goals and citizens’ duties
+
+**Repeated PYQs · 2024–25:** The relationship between rights and Directive Principles in both 2025 papers. Fundamental Duties in Winter 2024 and Winter 2025.
+
+```text
+             Constitution of India
+    ┌─────────────────┼──────────────────┐
+ Part III          Part IV            Part IVA
+ Rights            State goals        Citizen duties
+ 12–35             36–51              51A
+```
+
+| Topic | What to write | Recall cue |
+|---|---|---|
+| 7.1 · Article 37 | Not directly enforceable, but fundamental to governance | Duty to apply |
+| 38 and 39 | Welfare and distribution of resources | Social justice |
+| 39A | Equal justice and free legal aid | Lawyer |
+| 41, 46, 47 | Assistance, weaker sections and public health | Welfare examples |
+| 7.2 · 31C | Limited protection for qualifying laws implementing 39(b) or (c) | Not all DPSPs |
+| 7.3 · 51A | Ten duties in 1976, one more in 2002 | 4 + 2 + 3 + 2 |
+| Education | 45 below six; 21A and 51A(k) ages 6–14 | State, child, guardian |
+
+**Hindi:** *Mera haq, sarkar ka lakshya, meri zimmedari.*  
+**Meaning:** My right, the State’s goal, my responsibility.
+
+**Cases to learn first:** Minerva Mills: balance between Parts III and IV. AIIMS Students’ Union: duties guide interpretation.
+
+**Exam distinction:** Article 51 concerns international peace. Article 51A concerns duties. A statute may penalise conduct even though Article 51A itself does not prescribe punishment.
 
 ---
 
@@ -802,6 +839,12 @@ This judgment applies the basic structure doctrine to the relationship between F
 
 **For the 10-mark answer:** Prioritise Minerva Mills. You can mention Kesavananda Bharati to explain the origin of the basic structure doctrine.
 
+### 30-second revision · 7.2
+
+Contrast enforceability under Articles 32 and 37. Explain Article 31C and 39(b)–(c). Minerva Mills rejected the extension to all Directive Principles and protected constitutional balance.
+
+**Hindi:** *Haq aur lakshya, dono saath.* (Rights and goals go together.)
+
 ---
 
 <a id="answer-7-2a"></a>
@@ -928,6 +971,8 @@ This diagram will also help us in the next question on **Fundamental Duties**.
 > Fundamental Rights and Directive Principles are complementary, not contradictory. Their harmony and balance form part of the basic structure of the Indian Constitution.
 
 **Verified legal sources:** [Article 37](https://www.constitutionofindia.net/articles/article-37-application-of-the-principles-contained-in-this-part/) · [Minerva Mills judgment](https://indiankanoon.org/doc/1939993/)
+
+**Hindi:** *Haq adalat mein, lakshya sarkar ke liye.* (Rights are enforceable in court; Directive Principles guide the State.)
 
 ---
 
@@ -1210,6 +1255,12 @@ Each law applies according to its own provisions and conditions.
 
 **Hindi:** Sirf Fundamental Duty todne par automatic punishment nahi hoti. Agar us duty ko lagu karne ke liye kanoon bana hai, toh us kanoon ke tahat punishment ho sakti hai.
 
+### 30-second revision · 7.3
+
+Article 51A contains eleven duties. Group them as 4 + 2 + 3 + 2. Distinguish constitutional guidance from statutory enforcement. Illustrate excellence with AIIMS Students’ Union.
+
+**Hindi:** *Desh, samaj, bhalai, tarakki.* (Nation, society, welfare, progress.)
+
 ---
 
 <a id="answer-7-3a"></a>
@@ -1279,6 +1330,20 @@ A citizen who deliberately damages a public bus may face punishment under a sepa
 ## 7. Conclusion
 
 These duties encourage responsible use of freedom.
+
+```text
+             51A · Eleven duties
+          ┌───────────┴───────────┐
+     42nd · 1976               86th · 2002
+     (a)–(j)                   (k) Education
+     Ten duties                Ages 6–14
+```
+
+### 30-second revision · 7.3A
+
+Part IVA: the 42nd Amendment added ten duties; the 86th added clause (k). Give examples such as harmony, environmental protection and education. No automatic punishment follows from Article 51A alone.
+
+**Hindi:** *Das pehle, padhai baad mein.* (Ten first, education later.)
 
 ---
 
@@ -1433,6 +1498,8 @@ Fundamental Duties have legal significance despite the absence of a direct remed
 > Fundamental Duties are not directly enforceable by courts, but they guide legislation, judicial interpretation and responsible citizenship.
 
 **Verified legal sources:** [Article 51A](https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/) · [AIIMS Students' Union judgment](https://indiankanoon.org/doc/1496684/) · [Prevention of Damage to Public Property Act, Section 3](https://indiankanoon.org/doc/126810723/)
+
+**Hindi:** *Kartavya disha deta hai, saza kanoon deta hai.* (A duty guides conduct; a law provides the penalty.)
 
 ---
 

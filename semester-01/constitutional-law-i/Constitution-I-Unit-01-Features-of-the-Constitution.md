@@ -1,5 +1,7 @@
 # Constitutional Law I · Unit I · Features of the Constitution
 
+[One-page revision](#quick-sheet)
+
 RTMNU · Three-year LL.B. · Semester I · Sony Notes starts on p. 1
 
 [PDF](Constitution-I-Unit-01-Features-of-the-Constitution.pdf) · [PYQ bank](Constitution-I-PYQs.md#unit-i) · [Extra Sony topics](#sony-extras) · [Revision](#recap) · [Case revision](#unit-cases)
@@ -34,6 +36,41 @@ The five-paper bank contains seven NEP options and two November 2023 options. Th
 |---|---|---|---|---|
 | Q1(f) | 5* | `10` | Write short notes on any FOUR of the following: (f) Nature and Significance of Preamble. | [1.6A](#answer-1-6a) |
 | Q2 | 10 | `13, 15, 16, 23` | How can a person acquire Indian Citizenship? Write an elaborative note on provisions relating to "Citizenship under Indian Constitution." | [1.7](#answer-1-7) |
+
+<a id="quick-sheet"></a>
+
+## Unit I · One-page revision
+
+### From the Assembly to citizenship
+
+**Repeated PYQs · 2024–25:** Salient features in both 2025 papers. Also revise the Preamble and citizenship in different question formats.
+
+```text
+Assembly → Draft → Adoption → General commencement
+  1946      1947    26 Nov 1949    26 Jan 1950
+                      │
+             People → State → Goals
+```
+
+| Topic | What to write | Recall cue |
+|---|---|---|
+| 1.3 · Assembly | Prasad presided, Nehru proposed the aims, Ambedkar chaired drafting | Three roles |
+| 1.4 · Features | Federal distribution, parliamentary government, judicial review | 1, 75(3), 368 |
+| 1.6 · Nature | Sovereign, socialist, secular, democratic republic | SSSDR |
+| 1.6 · Goals | Justice, liberty, equality, fraternity | JLEF |
+| 1.7 · Article 5 | Domicile plus birth, parental birth or qualifying residence | One of three |
+| 6–11 | Migration, origin abroad, foreign citizenship, continuity, Parliament | In, out, abroad |
+| 1955 Act | Birth, descent, registration, naturalisation, incorporation | BDRNI |
+| Loss | Renunciation, termination, deprivation | RTD |
+
+**Hindi:** *Pehle tareekh, phir kanoon.*  
+**Meaning:** Identify the date before choosing the citizenship rule.
+
+**Cases to learn first:** Berubari (1960) took the earlier view. Kesavananda (1973) recognised the Preamble as part of the Constitution and limited amendment power.
+
+**Exam distinction:** The Preamble guides interpretation. It does not independently confer power or override clear text.
+
+---
 
 <a id="unit-cases"></a>
 

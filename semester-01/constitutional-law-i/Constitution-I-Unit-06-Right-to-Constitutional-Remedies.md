@@ -1,5 +1,7 @@
 # Unit VI — Right to Constitutional Remedies
 
+[One-page revision](#quick-sheet)
+
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 90–98  
 **Relevant Articles:** Articles 32 and 226
@@ -53,6 +55,43 @@ We can cover all seven PYQs and shared questions through four answers.
 **Good news:** We have already studied Articles 32 and 226 in Judicial Review, Habeas Corpus in Personal Liberty, and Nilabati Behera in Law of Torts.
 
 We can reuse that knowledge here.
+
+---
+
+<a id="quick-sheet"></a>
+
+## Unit VI · One-page revision
+
+### Choose the court before the writ
+
+**Repeated PYQs · 2024–25:** Writ jurisdiction and constitutional remedies in Winter 2024 and Summer 2025. Practise one example per writ.
+
+```text
+                  RIGHT VIOLATED
+         ┌───────────────┴────────────────┐
+      Fundamental                 Other legal right
+    32 or 226, as appropriate       226, if maintainable
+                         ↓
+               Match remedy to wrong
+```
+
+| Topic | What to write | Recall cue |
+|---|---|---|
+| 32 | Supreme Court: enforce Fundamental Rights | Part III |
+| 226 | High Court: also other legal rights | Wider scope |
+| Habeas corpus | Test custody; release if detention is unlawful | Produce the person |
+| Mandamus | Require performance of a public duty | Right, duty, failure |
+| Prohibition | Stop proceedings beyond jurisdiction | Before completion |
+| Certiorari | Quash an unlawful order on recognised grounds | Order already made |
+| Quo warranto | Test legal authority to hold public office | By what authority? |
+| PIL | Public-minded person approaches court for affected people | Standing |
+
+**Hindi:** *Pesh karo, kaam karo, roko, radd karo, adhikar batao.*  
+**Meaning:** Produce, perform, stop, quash, show authority.
+
+**Cases to learn first:** Nilabati Behera: public law compensation. Andi Mukta: public duty matters. M.C. Mehta: hazardous child labour and rehabilitation.
+
+**Exam distinction:** PIL is not a sixth writ. In the factory problem, explain Article 24, standing, the proper court and practical relief.
 
 ---
 

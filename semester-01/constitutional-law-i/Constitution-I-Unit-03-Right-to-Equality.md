@@ -1,5 +1,7 @@
 # Unit III — Right to Equality
 
+[One-page revision](#quick-sheet)
+
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Pages 42–54
 
@@ -43,6 +45,40 @@
 **10 PYQs and shared subquestions → 6 main topics.**
 
 Article 14 appeared as a **10-mark question in all four NEP papers**.
+
+---
+
+<a id="quick-sheet"></a>
+
+## Unit III · One-page revision
+
+### Equality does not always mean identical treatment
+
+**Repeated PYQs · 2024–25:** Article 14 appeared in all four papers. Both 2025 papers asked about protective discrimination.
+
+```text
+           Article 14 · Equal protection
+          ┌──────────────┴──────────────┐
+   Is the State arbitrary?     Is the grouping justified?
+                                Difference + connection
+```
+
+| Topic | What to write | Recall cue |
+|---|---|---|
+| 3.1 · Article 14 | Equality before law and equal protection for every person | No arbitrariness |
+| 3.2 · Classification | Clear distinction linked to the law’s purpose | Two tests |
+| 3.3 · 15(1) | Religion, race, caste, sex, place of birth | RRCSP |
+| 3.4 · Special measures | 15(3) women and children; 15(4) backward classes, SCs and STs | Enabling power |
+| 3.5 · 15(2) | Access to specified public places and facilities | Public access |
+| 3.6 · Article 16 | Equality of opportunity in public employment | Public jobs |
+| 16(4) | Backward class inadequately represented in State service | Reservation |
+
+**Hindi:** *Farak kya hai? Maksad se rishta kya hai?*  
+**Meaning:** Identify the difference and its connection with the aim.
+
+**Cases to learn first:** Royappa: arbitrariness conflicts with equality. Dalmia: the two classification tests. P.B. Vijayakumar: special measures for women in public employment.
+
+**Exam distinction:** Place of birth is not residence. Article 16(2) also lists residence and descent. Parliament has a limited residence power under 16(3).
 
 ---
 
@@ -600,6 +636,12 @@ Suppose the Government wants to provide scholarships to financially weaker stude
 
 **Important:** A clear difference alone is insufficient. That difference must also have a logical connection with the purpose of the law.
 
+### 30-second revision · 3.2
+
+Dalmia: identify an intelligible differentia (clear basis for grouping) and a rational nexus (logical link to the objective). A visible difference alone is insufficient.
+
+**Hindi:** *Farak aur maksad ka rishta.* (Connect the distinction to the purpose.)
+
 ---
 
 <a id="answer-3-2a"></a>
@@ -607,6 +649,10 @@ Suppose the Government wants to provide scholarships to financially weaker stude
 # 3.2A — Doctrine of Reasonable Classification (5 Marks)
 
 **November 2023 – Q1(b)**
+
+## What does this question mean?
+
+When can the State treat two groups differently without violating Article 14? Explain both tests and apply them to one example.
 
 ## Actual Examination Answer
 
@@ -730,6 +776,18 @@ However, Anwar Ali Sarkar is the stronger direct example of unconstitutional cla
 **Golden Line:** Article 14 does not prohibit classification; it prohibits classification without reasonable justification.
 
 **Verified sources:** [Article 14](https://www.constitutionofindia.net/articles/article-14-equality-before-law/) · [Ram Krishna Dalmia judgment](https://indiankanoon.org/doc/685234/) · [Anwar Ali Sarkar judgment](https://indiankanoon.org/doc/184660633/)
+
+### Draw the two tests
+
+```text
+Clear basis for grouping?  ── No → Fails
+        Yes
+         ↓
+Linked to the law’s aim?   ── No → Fails
+        Yes
+         ↓
+Classification test satisfied
+```
 
 ---
 
