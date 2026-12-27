@@ -2,7 +2,7 @@
 
 RTMNU · Three-year LL.B. · Semester I · Sony Notes starts on p. 1
 
-[PDF](Constitution-I-Unit-01-Features-of-the-Constitution.pdf) · [PYQ bank](Constitution-I-PYQs.md#unit-i) · [Extra Sony topics](#sony-extras) · [Revision](#recap)
+[PDF](Constitution-I-Unit-01-Features-of-the-Constitution.pdf) · [PYQ bank](Constitution-I-PYQs.md#unit-i) · [Extra Sony topics](#sony-extras) · [Revision](#recap) · [Case revision](#unit-cases)
 
 **Study order:** 1.4 Salient features → 1.6 Preamble → 1.7 Citizenship → 1.3 Constituent Assembly. For Q1 use the short notes. The 10 features are a study list, not a prescribed count.
 
@@ -34,6 +34,17 @@ The five-paper bank contains seven NEP options and two November 2023 options. Th
 |---|---|---|---|---|
 | Q1(f) | 5* | `10` | Write short notes on any FOUR of the following: (f) Nature and Significance of Preamble. | [1.6A](#answer-1-6a) |
 | Q2 | 10 | `13, 15, 16, 23` | How can a person acquire Indian Citizenship? Write an elaborative note on provisions relating to "Citizenship under Indian Constitution." | [1.7](#answer-1-7) |
+
+<a id="unit-cases"></a>
+
+## Unit I · Case revision
+
+| Case | Facts | Judgment or opinion | Principle and reuse |
+|---|---|---|---|
+| **In re Berubari Union (1960)** | Proposed transfer of Indian territory to Pakistan. | The Court advised that amendment was necessary and did not treat the Preamble as part of the Constitution. | Earlier view only on the Preamble. [1.6](#answer-1-6) |
+| **Kesavananda Bharati (1973)** | Land reform laws and constitutional amendments were challenged. | The Preamble is part of the Constitution. Parliament cannot destroy the basic structure. | Amendment has limits. [1.4](#answer-1-4) · [1.6](#answer-1-6) · [1.6A](#answer-1-6a) |
+
+**Recall:** *Zameen → pehle bahar. Basic structure → ab andar.* Berubari = earlier view; Kesavananda = Preamble included.
 
 <a id="answer-1-4"></a>
 
@@ -73,6 +84,25 @@ The Constitution gives India a strong government, but also protects rights, welf
 ---
 
 **Memory trick:** Satta kiski? Kaam kiska? Haq kaun bachayega? Badlav kaise hoga?
+
+### Visual revision · Salient features
+
+```text
+                 INDIAN CONSTITUTION
+          ┌──────────────┼──────────────┐
+      Structure       Government      Safeguards
+      Written         Parliamentary   Rights
+      Federal         Republic        Independent courts
+      Rigid +         Adult vote      Judicial review
+      flexible
+```
+
+Parliament may amend the Constitution → can it destroy its basic structure? → **No** (Kesavananda, 1973).
+
+**Hindi cue:** *Likha kaise? Sarkar kaise? Suraksha kaun karega?*  
+**English:** How is it written, how is India governed, and who protects rights?
+
+**30-second revision:** Use the three branches to start. Add single citizenship, Directive Principles and Fundamental Duties. Link Article 75(3) to the Lok Sabha and Article 368 to amendment.
 
 [Back to questions](#questions)
 
@@ -140,6 +170,31 @@ The statement is correct. The Preamble shows the makers' aims and helps explain 
 
 **Memory trick:** Kaun? Log. Kaisa desh? Kya lakshya? Justice, Liberty, Equality, Fraternity.
 
+### Visual revision · Preamble: source, nature and goals
+
+```text
+                 WE, THE PEOPLE
+                        │
+             ┌──────────┴───────────┐
+       Nature · SSSDR           Goals · JLEF
+       Sovereign                Justice
+       Socialist                Liberty
+       Secular                  Equality
+       Democratic               Fraternity
+       Republic
+
+1960  Berubari      → Preamble not treated as part
+1973  Kesavananda   → Preamble recognised as part
+1976  42nd Amendment → Socialist, Secular, Integrity
+```
+
+If a provision has two possible meanings, the Preamble can guide the choice. It cannot override clear constitutional text.
+
+**Hindi cue:** *Logon ne diya, desh kaisa, lakshya kya?*  
+**English:** Who gave it, what kind of country, and with what goals?
+
+**30-second revision:** Start with the people. Write SSSDR and JLEF. Contrast the two cases. The Preamble guides interpretation but grants no independent power.
+
 [Back to questions](#questions)
 
 <a id="answer-1-6a"></a>
@@ -174,6 +229,22 @@ The statement is correct. The Preamble shows the makers' aims and helps explain 
 ---
 
 **Memory trick:** JLEF: Justice, Liberty, Equality, Fraternity. Pehle insaaf, phir azaadi, barabari aur bhaichara.
+
+### Visual revision · Preamble: four goals
+
+```text
+                  PREAMBLE
+       ┌────────┬─────┴────┬──────────┐
+    Justice  Liberty    Equality   Fraternity
+       J        L          E           F
+```
+
+**Justice** includes social, economic and political justice. **Equality** covers status and opportunity. Fraternity links individual dignity with national unity and integrity.
+
+**Hindi cue:** *Insaaf, azaadi, barabari, bhaichara.*  
+**English:** Justice, liberty, equality, fraternity.
+
+**30-second revision:** People → nature of India → four goals. Add Kesavananda (1973): the Preamble is part of the Constitution.
 
 [Back to questions](#questions)
 
@@ -229,6 +300,30 @@ The Constitution decided who was a citizen at its commencement. The Citizenship 
 
 **Memory trick:** Pehle tareekh dekho, phir niyam. Article 5 mein domicile aur koi ek sambandh.
 
+### Visual revision · Citizenship: choose the right route
+
+```text
+                 WHEN IS THE CLAIM?
+          ┌───────────────┴────────────────┐
+      At commencement                 Later acquisition
+      26 January 1950                 Citizenship Act, 1955
+      Articles 5–11                   Sections 3–10
+          │                               │
+      5    Domicile + link             3–7  Acquisition
+      6–7  Migration                  8–10  Loss
+      8    Indian origin abroad
+      9    Foreign citizenship
+      10   Continuation
+      11   Parliamentary power
+```
+
+Compare a claim based on residence in India in 1950 with a foreign spouse applying today. The first may fall under Article 5; the second requires the statutory registration conditions. Marriage alone is insufficient.
+
+**Hindi cue:** *Pehle tareekh, phir kanoon.*  
+**English:** Choose the date before choosing the law.
+
+**30-second revision:** 5 = domicile plus one link. 6 = from Pakistan; 7 = to Pakistan; 8 = abroad. Finish with 9–11. For later acquisition and loss, use the 1955 Act.
+
 [Back to questions](#questions)
 
 <a id="answer-1-7a"></a>
@@ -266,6 +361,28 @@ India follows **single citizenship**. There is no separate State citizenship. Ar
 
 **Memory trick:** 5 ghar, 6–7 migration, 8 videsh, 9 foreign citizenship, 10 jaari, 11 Parliament.
 
+### Visual revision · Article 5: a two-step test
+
+```text
+       Domiciled in India at commencement?
+              ┌────────────┴───────────┐
+             No                       Yes
+       Not under Art. 5        Any ONE link?
+                               ├─ Born in India
+                               ├─ Either parent born in India
+                               └─ Ordinarily resident in India
+                                  for the preceding 5 years
+                                        ↓
+                              Article 5 test met if yes
+```
+
+A person domiciled in India and born abroad could qualify through a parent born in India. The five-year route is an alternative, not an extra condition. Check Article 9 separately.
+
+**Hindi cue:** *Ghar zaroori, rasta koi ek.*  
+**English:** Domicile is required; choose any one qualifying link.
+
+**30-second revision:** Article 5 is one route, not the only route. If it fails, examine Articles 6–8 where relevant. Do not confuse the five-year test with Article 6 registration.
+
 [Back to questions](#questions)
 
 <a id="answer-1-7b"></a>
@@ -298,6 +415,26 @@ India follows **single citizenship**. There is no separate State citizenship. Ar
 ---
 
 **Memory trick:** 8 khud chhoda, 9 doosri citizenship li, 10 sarkar ka order.
+
+### Visual revision · Citizenship Act, 1955: gain and loss
+
+```text
+                  CITIZENSHIP ACT, 1955
+           ┌──────────────┴──────────────┐
+       Gain · BDRNI                  Loss · RTD
+       3  Birth                      8  Renunciation
+       4  Descent                    9  Termination
+       5  Registration              10  Deprivation
+       6  Naturalisation
+       7  Incorporation of territory
+```
+
+A citizen formally gives up citizenship: **renunciation**. Voluntarily acquires foreign citizenship: **termination**. Government withdraws citizenship on specified statutory grounds: **deprivation**.
+
+**Hindi cue:** *Khud chhoda, doosri li, sarkar ne hataya.*  
+**English:** Gave it up, acquired another, or lost it by government order.
+
+**30-second revision:** Five routes in, three routes out. Write the section numbers. These are sections of the 1955 Act, not Articles of the Constitution.
 
 [Back to questions](#questions)
 
@@ -354,6 +491,27 @@ Despite its limitations, the Assembly gave India a democratic Constitution that 
 
 **Memory trick:** Maksad tay hua, committees ne kaam kiya, draft bana, behas hui, phir sweekar hua.
 
+### Visual revision · Constituent Assembly: five milestones
+
+```text
+ 9 Dec 1946   First meeting
+      ↓
+22 Jan 1947   Objectives Resolution adopted
+      ↓
+29 Aug 1947   Drafting Committee appointed
+      ↓
+26 Nov 1949   Constitution adopted
+      ↓
+26 Jan 1950   Constitution generally came into force
+```
+
+**Who did what?** Rajendra Prasad presided over the Assembly. Nehru moved the Objectives Resolution. Ambedkar chaired the Drafting Committee. The Assembly debated and adopted the text.
+
+**Hindi cue:** *Baithak, lakshya, masooda, manzoori, lagu.*  
+**English:** Meeting, objectives, draft, adoption, commencement.
+
+**30-second revision:** Use the dates as a framework. Explain why debate mattered: rights, minority safeguards and the division of power. Mention indirect election and answer the criticism.
+
 [Back to questions](#questions)
 
 <a id="answer-1-3a"></a>
@@ -384,6 +542,26 @@ Despite its limitations, the Assembly gave India a democratic Constitution that 
 ---
 
 **Memory trick:** Committee ne draft banaya; Assembly ne behas karke apnaya.
+
+### Visual revision · Assembly: people and process
+
+```text
+                  CONSTITUENT ASSEMBLY
+         ┌────────────────┼────────────────┐
+    Rajendra Prasad     Nehru          Ambedkar
+       President       Objectives       Drafting
+                       Resolution       Committee chair
+
+  1946        1947           1949            1950
+  Formation → Drafting → Adoption → General commencement
+```
+
+Nehru moved the Resolution on 13 December 1946. The Assembly adopted it on 22 January 1947. Moving a proposal and adopting it are different acts.
+
+**Hindi cue:** *Prasad ne sambhala, Nehru ne lakshya diya, Ambedkar ne drafting sambhali.*  
+**English:** Prasad presided, Nehru proposed the aims, Ambedkar led drafting.
+
+**30-second revision:** Name the three roles. Add debate, rights and government structure. End with 26 November 1949 versus 26 January 1950.
 
 [Back to questions](#questions)
 
