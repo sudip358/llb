@@ -486,8 +486,6 @@ A person domiciled in India and born abroad could qualify through a parent born 
 
 ---
 
-<a id="citizen-brand-retired"></a>
-
 ### Citizen BRAND RETIRED
 
 **BRAND = five ways to acquire citizenship.** Use the letters for recall, not for section order.
