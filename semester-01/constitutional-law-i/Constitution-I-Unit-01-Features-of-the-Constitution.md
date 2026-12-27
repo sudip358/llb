@@ -252,6 +252,8 @@ Skip the A in jalebi. B reminds you of brotherhood. Write **Fraternity** in the 
 Justice, Liberty, Equality, Fraternity.<br>
 Fraternity assures the dignity of the individual and the unity and integrity of the Nation.
 
+**Second memory trick:** U Can Fly Directly From US To UP to Meet Child Of Shyam and Ram; Fruit Taste Sweet To Eat So Only Eat Maggi As Tasty Snacks
+
 [Back to questions](#questions)
 
 <a id="answer-1-6a"></a>
@@ -317,6 +319,8 @@ Skip the A in jalebi. B reminds you of brotherhood. Write **Fraternity** in the 
 **Preamble order:** Sovereign, Socialist, Secular, Democratic Republic.<br>
 Justice, Liberty, Equality, Fraternity.<br>
 Fraternity assures the dignity of the individual and the unity and integrity of the Nation.
+
+**Second memory trick:** U Can Fly Directly From US To UP to Meet Child Of Shyam and Ram; Fruit Taste Sweet To Eat So Only Eat Maggi As Tasty Snacks
 
 [Back to questions](#questions)
 
