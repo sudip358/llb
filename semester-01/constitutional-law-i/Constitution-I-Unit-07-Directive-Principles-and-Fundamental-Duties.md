@@ -101,6 +101,8 @@ This unit is comparatively short. We can cover all seven questions through three
 **Marks:** 10  
 **Relevant Articles:** Articles 36–51, Part IV
 
+**Watch:** [DPSP memory trick · Dr Amit IAS Academy · 2:54](https://www.youtube.com/shorts/WYIHlh9DJkU?feature=share)
+
 **One master answer for both 10-mark questions.**
 
 ---
