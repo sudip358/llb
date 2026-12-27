@@ -66,6 +66,8 @@ Assembly → Draft → Adoption → General commencement
 **Hindi:** *Pehle tareekh, phir kanoon.*  
 **Meaning:** Identify the date before choosing the citizenship rule.
 
+**Citizenship · [Citizen BRAND RETIRED](#citizen-brand-retired)** — BRAND helps you recall the five ways in. Pick R, T and D from RETIRED for the three ways out.
+
 **Preamble · Priya Jain’s memory trick:** “Dr. Sushant Singh Saini is fond of Jalebi.”<br>
 See the keyword breakdown: [1.6 · Essay](#memory-trick--preamble-keywords) · [1.6A · Short note](#memory-trick--preamble-keywords-1)
 
@@ -483,6 +485,22 @@ A person domiciled in India and born abroad could qualify through a parent born 
 **Conclusion:** India recognises single citizenship, so a person cannot remain an Indian citizen after voluntarily acquiring another.
 
 ---
+
+<a id="citizen-brand-retired"></a>
+
+### Citizen BRAND RETIRED
+
+**BRAND = five ways to acquire citizenship.** Use the letters for recall, not for section order.
+
+- **B** — Birth (Section 3)
+- **R** — Registration (Section 5)
+- **A** — Add territory: write **incorporation of territory** (Section 7) in the exam.
+- **N** — Naturalisation (Section 6)
+- **D** — Descent (Section 4)
+
+**RETIRED = three ways to lose citizenship.** Pick out **R**e**T**ire**D**: Renunciation (Section 8), Termination (Section 9), Deprivation (Section 10).
+
+**English:** Five ways in, three ways out. **Hinglish:** *Paanch tareeke se nagrikta mili, teen tareeke se gayi.*
 
 **Memory trick:** 8 khud chhoda, 9 doosri citizenship li, 10 sarkar ka order.
 
