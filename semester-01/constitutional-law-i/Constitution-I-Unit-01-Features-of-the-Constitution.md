@@ -66,6 +66,9 @@ Assembly → Draft → Adoption → General commencement
 **Hindi:** *Pehle tareekh, phir kanoon.*  
 **Meaning:** Identify the date before choosing the citizenship rule.
 
+**Preamble · Priya Jain’s memory trick:** “Dr. Sushant Singh Saini is fond of Jalebi.”<br>
+See the keyword breakdown: [1.6 · Essay](#memory-trick--preamble-keywords) · [1.6A · Short note](#memory-trick--preamble-keywords-1)
+
 **Cases to learn first:** Berubari (1960) took the earlier view. Kesavananda (1973) recognised the Preamble as part of the Constitution and limited amendment power.
 
 **Exam distinction:** The Preamble guides interpretation. It does not independently confer power or override clear text.
