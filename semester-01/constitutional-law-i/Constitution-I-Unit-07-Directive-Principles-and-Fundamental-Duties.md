@@ -1,11 +1,13 @@
 # Unit VII — Directive Principles of State Policy and Fundamental Duties
 
-[One-page revision](#quick-sheet)
+[PYQ index](#pyq-index) · [One-page revision](#quick-sheet)
 
 **Constitutional Law I | RTMNU | Semester I**  
 **Sony Notes:** Page 100 onwards.
 
 [Welfare State](#answer-7-1) · [Case revision](#cases) · [FR and DPSP · 10 marks](#answer-7-2) · [5 marks](#answer-7-2a) · [Duties](#answer-7-3) · [Short note](#answer-7-3a) · [Enforceability](#answer-7-3b) · [Unit cases](#unit-cases) · [Print PDF](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.pdf)
+
+<a id="pyq-index"></a>
 
 ## Previous Year Questions (PYQs)
 
@@ -13,23 +15,23 @@
 
 | Section | Examination | Question | Marks |
 |---|---|---|---:|
-| 7.1 | Winter 2024 – Q8 | Describe the concept of welfare state and social justice and the significance of directive principles of state policies and its non-justiciability. | 10 |
-| 7.1 | November 2023 – Q4 | Discuss the concept of 'Welfare State' in India. How the Directive Principles of State Policy can help to achieve this goal of Welfare State? | 10 |
+| [7.1](#answer-7-1) | Winter 2024 – Q8 | [Describe the concept of welfare state and social justice and the significance of directive principles of state policies and its non-justiciability.](#answer-7-1) | 10 |
+| [7.1](#answer-7-1) | November 2023 – Q4 | [Discuss the concept of 'Welfare State' in India. How the Directive Principles of State Policy can help to achieve this goal of Welfare State?](#answer-7-1) | 10 |
 
 ### B. Fundamental Rights and Directive Principles
 
 | Section | Examination | Question | Marks |
 |---|---|---|---:|
-| 7.2 | Winter 2025 – Q8 | Discuss the inter-relationship between Fundamental Rights and Directive Principles of State Policy. | 10 |
-| 7.2A | Summer 2025 – Q1(e) | Fundamental Rights and Directive Principles of State Policy. | 5* |
+| [7.2](#answer-7-2) | Winter 2025 – Q8 | [Discuss the inter-relationship between Fundamental Rights and Directive Principles of State Policy.](#answer-7-2) | 10 |
+| [7.2A](#answer-7-2a) | Summer 2025 – Q1(e) | [Fundamental Rights and Directive Principles of State Policy.](#answer-7-2a) | 5* |
 
 ### C. Fundamental Duties
 
 | Section | Examination | Question | Marks |
 |---|---|---|---:|
-| 7.3 | Winter 2024 – Q2 | Discuss the significance of Fundamental duties enshrined in the Indian Constitution by highlighting the enforceability of fundamental duties. | 10 |
-| 7.3A | Winter 2025 – Q9(a) | Fundamental Duties. | 10 total† |
-| 7.3B | November 2023 – Q1(f) | Enforce ability of Fundamental Duties. | 5* |
+| [7.3](#answer-7-3) | Winter 2024 – Q2 | [Discuss the significance of Fundamental duties enshrined in the Indian Constitution by highlighting the enforceability of fundamental duties.](#answer-7-3) | 10 |
+| [7.3A](#answer-7-3a) | Winter 2025 – Q9(a) | [Fundamental Duties.](#answer-7-3a) | 10 total† |
+| [7.3B](#answer-7-3b) | November 2023 – Q1(f) | [Enforce ability of Fundamental Duties.](#answer-7-3b) | 5* |
 
 *Five marks inferred. † Part of a combined 10-mark question with Writ of Mandamus from Unit VI. November 2023 examination scheme unconfirmed. Wording follows the repository's PYQ transcription.*
 
@@ -41,9 +43,9 @@ This unit is comparatively short. We can cover all seven questions through three
 
 | Priority | Topic | PYQs | Sony Page |
 |---|---|---:|---|
-| 🔴 1 | Welfare State and Social Justice | 2 | 100, 113 |
-| 🔴 2 | Fundamental Rights vs. DPSP | 2 | 105, 106 |
-| 🔴 3 | Fundamental Duties | 3 | 117, 118, 120 |
+| 🔴 1 | [Welfare State and Social Justice](#answer-7-1) | 2 | 100, 113 |
+| 🔴 2 | [Fundamental Rights vs. DPSP](#answer-7-2) | 2 | 105, 106 |
+| 🔴 3 | [Fundamental Duties](#answer-7-3) | 3 | 117, 118, 120 |
 
 **Case law strategy:** We will reuse Kesavananda Bharati wherever relevant and introduce **Minerva Mills (1980)** as our main judgment for Directive Principles.
 
@@ -481,6 +483,8 @@ The same master answer covers both questions.
 
 **Unit VII Progress: 7/7 PYQs and shared subquestions covered.**
 
+[↑ Back to PYQ index](#pyq-index)
+
 ---
 
 <a id="answer-7-2"></a>
@@ -847,6 +851,8 @@ Contrast enforceability under Articles 32 and 37. Explain Article 31C and 39(b)�
 
 **Hindi:** *Haq aur lakshya, dono saath.* (Rights and goals go together.)
 
+[↑ Back to PYQ index](#pyq-index)
+
 ---
 
 <a id="answer-7-2a"></a>
@@ -978,6 +984,8 @@ This diagram will also help us in the next question on **Fundamental Duties**.
 **Verified legal sources:** [Article 37](https://www.constitutionofindia.net/articles/article-37-application-of-the-principles-contained-in-this-part/) · [Minerva Mills judgment](https://indiankanoon.org/doc/1939993/)
 
 **Hindi:** *Haq adalat mein, lakshya sarkar ke liye.* (Rights are enforceable in court; Directive Principles guide the State.)
+
+[↑ Back to PYQ index](#pyq-index)
 
 ---
 
@@ -1261,6 +1269,8 @@ Article 51A contains eleven duties. Group them as 4 + 2 + 3 + 2. Distinguish con
 
 **Hindi:** *Desh, samaj, bhalai, tarakki.* (Nation, society, welfare, progress.)
 
+[↑ Back to PYQ index](#pyq-index)
+
 ---
 
 <a id="answer-7-3a"></a>
@@ -1347,6 +1357,8 @@ These duties encourage responsible use of freedom.
 Part IVA: the 42nd Amendment added ten duties; the 86th added clause (k). Give examples such as harmony, environmental protection and education. No automatic punishment follows from Article 51A alone.
 
 **Hindi:** *Das pehle, padhai baad mein.* (Ten first, education later.)
+
+[↑ Back to PYQ index](#pyq-index)
 
 ---
 
@@ -1506,6 +1518,8 @@ Fundamental Duties have legal significance despite the absence of a direct remed
 **Verified legal sources:** [Article 51A](https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/) · [AIIMS Students' Union judgment](https://indiankanoon.org/doc/1496684/) · [Prevention of Damage to Public Property Act, Section 3](https://indiankanoon.org/doc/126810723/)
 
 **Hindi:** *Kartavya disha deta hai, saza kanoon deta hai.* (A duty guides conduct; a law provides the penalty.)
+
+[↑ Back to PYQ index](#pyq-index)
 
 ---
 
