@@ -2,6 +2,20 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.1
 
+## Unit index
+
+**Reading on GitHub?** Open the unit title below. GitHub’s PDF preview ignores links. Use the numbered links at the bottom of each unit to switch chapters.
+
+| Unit | Read on GitHub | Revision | Past questions |
+|---|---|---|---|
+| 1 | [Features of the Constitution](Constitution-I-Unit-01-Features-of-the-Constitution.md) | [One page](Constitution-I-Unit-01-Features-of-the-Constitution.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-i) |
+| 2 | [Fundamental Rights](Constitution-I-Unit-02-Fundamental-Rights.md) | [One page](Constitution-I-Unit-02-Fundamental-Rights.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-ii) |
+| 3 | [Right to Equality](Constitution-I-Unit-03-Right-to-Equality.md) | [One page](Constitution-I-Unit-03-Right-to-Equality.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-iii) |
+| 4 | [Right to Freedom](Constitution-I-Unit-04-Right-to-Freedom.md) | [One page](Constitution-I-Unit-04-Right-to-Freedom.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-iv) |
+| 5 | [Exploitation, religion and minority rights](Constitution-I-Unit-05-Right-Against-Exploitation.md) | [One page](Constitution-I-Unit-05-Right-Against-Exploitation.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-v) |
+| 6 | [Right to Constitutional Remedies](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md) | [One page](Constitution-I-Unit-06-Right-to-Constitutional-Remedies.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-vi) |
+| 7 | [Directive Principles and Fundamental Duties](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md) | [One page](Constitution-I-Unit-07-Directive-Principles-and-Fundamental-Duties.md#quick-sheet) | [PYQs](Constitution-I-PYQs.md#unit-vii) |
+
 ## [Unit I · Features of the Constitution](Constitution-I-Unit-01-Features-of-the-Constitution.md)
 
 [Printable answers](Constitution-I-Unit-01-Features-of-the-Constitution.pdf) · [Salient features](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-4) · [Preamble](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-6) · [Citizenship](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-7) · [Constituent Assembly](Constitution-I-Unit-01-Features-of-the-Constitution.md#answer-1-3)
