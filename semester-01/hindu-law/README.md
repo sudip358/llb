@@ -24,6 +24,12 @@ Prepared: **1.3 Sources**, **1.3A Modern sources**, [1.4–1.5 Sources and custo
 
 Winter 2025 Q3 and [Q4 · Void and voidable marriages](Hindu-Law-Unit-II-Draft.md#void) are prepared. [2.6–2.7 Restitution and defences](Hindu-Law-Unit-II-Draft.md#restitution) covers Summer 2025 Q2 and Summer 2024 Q3. [2.8 Judicial separation](Hindu-Law-Unit-II-Draft.md#separation) covers Winter 2024 Q4 and November 2023 Q3; [2.8A](Hindu-Law-Unit-II-Draft.md#separation-short) covers Summer 2024 Q1(c). All 19 headings have notes. Includes [all four divorce answers](Hindu-Law-Unit-II-Draft.md#a2-10), [consent](Hindu-Law-Unit-II-Draft.md#a2-11), [wife’s maintenance across statutes](Hindu-Law-Unit-II-Draft.md#a2-18a) and the [two additional dowry questions](Hindu-Law-Unit-II-Draft.md#a2-d). [Complete case table](Hindu-Law-Unit-II-Draft.md#all-cases).
 
+## Unit III · Joint family, coparcenary and property
+
+[Study notes](Hindu-Law-Unit-III.md) · [PDF](Hindu-Law-Unit-III.pdf) · [Questions](Hindu-Law-Unit-III.md#pyqs) · [One-page sheet](Hindu-Law-Unit-III.md#sheet) · [Cases](Hindu-Law-Unit-III.md#cases)
+
+All 20 topics. [Debt and relation back · both halves](Hindu-Law-Unit-III.md#a3-15a) · [Partition](Hindu-Law-Unit-III.md#a3-17) · [Savada problem and shares](Hindu-Law-Unit-III.md#a3-17b). The shared HUF question also has a complete answer here; it is counted once, under Unit I.
+
 ## Previous-year papers
 
 **[Read all 84 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
