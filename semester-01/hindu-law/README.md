@@ -2,6 +2,12 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
 
+**[Sony Notes index · 6 units · 91 topics](Hindu-Law-Printed-Index.md)**
+
+Use this order, topic numbering and printed page references for revision and previous-year questions.
+
+[Unit I](Hindu-Law-Printed-Index.md#sony-i) · [Unit II](Hindu-Law-Printed-Index.md#sony-ii) · [Unit III](Hindu-Law-Printed-Index.md#sony-iii) · [Unit IV](Hindu-Law-Printed-Index.md#sony-iv) · [Unit V](Hindu-Law-Printed-Index.md#sony-v-ch-1) · [Unit VI](Hindu-Law-Printed-Index.md#sony-vi-ch-1)
+
 **[Open the subject PDF](04-Hindu-Law.pdf)** · Use the PDF bookmarks to switch papers.
 
 ## Papers in this file
