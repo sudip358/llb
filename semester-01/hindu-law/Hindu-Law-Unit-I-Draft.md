@@ -1,6 +1,6 @@
 # Hindu Law · Unit I · Sources and schools
 
-**RTMNU · Semester I · Working draft: 1.1–1.9, including short notes**
+**RTMNU · Semester I · Study edition: 1.1–1.9, including short notes**
 
 [One-page revision](#sheet) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
 
@@ -10,23 +10,23 @@
 
 ## Previous questions · 13 entries
 
-Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 marks are inferred. Summer 2025 Q8 still needs Unit III.
+Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 marks are inferred. Q8 is integrated below; its shared mapping does not count twice.
 
 | Paper | Question | Marks | Coverage |
 |---|---|---|---|
-| Winter 2025 Q1(f) | (f) Custom as a source of Hindu Law | 5 inferred | Draft 1.4A |
-| Winter 2025 Q2 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 total | Draft 1.6–1.7 |
-| Winter 2024 Q1(a) | (a) Concept of Hindu | 5 inferred | Draft 1.2 |
-| Winter 2024 Q2 | 2. Describe various sources of Hindu Law. | 10 total | Draft 1.3 |
-| Summer 2025 Q1(a) | (a) Modern sources of Hindu Law | 5 inferred | Draft 1.3A |
-| Summer 2025 Q1(f) | (f) Dayabhaga school of Hindu Law. | 5 inferred | Draft 1.6B |
-| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | 10 total | Partial: Unit III pending |
-| Summer 2024 Q4 | 4. Describe various sources of Hindu Law. | 10 total | Draft 1.3 |
-| November 2023 Q1(a) | (a) Schools of HINDU LAW. | 5 inferred | Draft 1.6A |
-| November 2023 Q2 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | 10 total | Draft 1.4–1.5 |
-| November 2022 Q1(f) | (f) Doctrine of Factum Valet. | 5 inferred | Draft 1.9 |
-| November 2022 Q2 | 2. Explain in detail the various schools of Hindu Law. | 10 total | Draft 1.6–1.7 |
-| November 2022 Q3 | 3. Describe in detail the sources of Hindu Law. | 10 total | Draft 1.3 |
+| Winter 2025 Q1(f) | (f) Custom as a source of Hindu Law | 5 inferred | [1.4A](#custom-short) |
+| Winter 2025 Q2 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 total | [1.6–1.7](#schools) |
+| Winter 2024 Q1(a) | (a) Concept of Hindu | 5 inferred | [1.2](#concept) |
+| Winter 2024 Q2 | 2. Describe various sources of Hindu Law. | 10 total | [1.3](#sources) |
+| Summer 2025 Q1(a) | (a) Modern sources of Hindu Law | 5 inferred | [1.3A](#modern) |
+| Summer 2025 Q1(f) | (f) Dayabhaga school of Hindu Law. | 5 inferred | [1.6B](#dayabhaga) |
+| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | 10 total | [1.7A](#a1-7a) |
+| Summer 2024 Q4 | 4. Describe various sources of Hindu Law. | 10 total | [1.3](#sources) |
+| November 2023 Q1(a) | (a) Schools of HINDU LAW. | 5 inferred | [1.6A](#schools-short) |
+| November 2023 Q2 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | 10 total | [1.4–1.5](#custom) |
+| November 2022 Q1(f) | (f) Doctrine of Factum Valet. | 5 inferred | [1.9](#factum-valet) |
+| November 2022 Q2 | 2. Explain in detail the various schools of Hindu Law. | 10 total | [1.6–1.7](#schools) |
+| November 2022 Q3 | 3. Describe in detail the sources of Hindu Law. | 10 total | [1.3](#sources) |
 
 
 ---
@@ -1030,7 +1030,7 @@ This is one of the most important topics because it also forms the foundation of
 | Summer 2025 Q1(f) | Dayabhaga school of Hindu Law. | 5* |
 | Summer 2025 Q8 | What do you mean by a Hindu undivided family? What are the rules for holding family property in both schools of Hindu law? How are partition and reunion of property effected? | 10 |
 
-*Five marks inferred. November 2022 and 2023 schemes unconfirmed. Summer 2025 Q8 overlaps with Unit III and will remain open until partition and reunion are covered.*
+*Five marks inferred. November 2022 and 2023 schemes unconfirmed. Summer 2025 Q8 also belongs to Unit III. See [full Q8 answer](#a1-7a).*
 
 ---
 
@@ -2939,3 +2939,76 @@ We have now prepared all nine Sony Notes topics using **five selected judgments*
 > **Perumal** mein conversion ka sawaal aaya.  
 > **Hem Singh** ne door ke rishtedaar ko adopt karne ka principle samjhaya.  
 > **Hirabai** mein migration ka sawaal aaya.
+
+<a id="a1-7a"></a>
+
+# 1.7A — One family, two schools: property, partition and reunion
+
+**10 marks** · Sony pp. 6, 30, 43, 51, 55 · related heading(s)
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? |
+
+### What does this question mean?
+
+Who is in the family? When does ownership arise? How do members separate and later reunite?
+
+## Examination answer · 356 words
+
+**1. Hindu undivided family.** A Hindu joint family is a family connected by status, including lineal descendants, spouses and persons entering by valid adoption. It can exist without property. A coparcenary is the narrower group with special proprietary rights. A wife belongs to the family but does not become a coparcener merely by marriage.
+
+**2. Identify the asset.** Property may be held jointly, or it may belong to one person separately. A house bought out of a member’s independent salary is not automatically family property. Look for a joint source, joint acquisition or a deliberate decision to put separate property into the common stock.
+
+**3. Mitakshara.** In an existing coparcenary a child who is a coparcener acquires an interest by birth. Under amended Section 6 of the Hindu Succession Act, a daughter of a coparcener has the same status, rights and liabilities as a son. The interest is undivided and shares can change before partition. There is no automatic birthright in every asset belonging to a parent.
+
+**4. Dayabhaga.** Under the traditional rule, children have no right by birth in their father’s property. On his death, successors take defined shares. They may possess or manage the estate together without losing their individual shares. Today apply the governing succession statute to identify the heirs and their shares.
+
+**5. Partition.** An entitled Mitakshara coparcener can separate by an unequivocal intention to divide communicated to those affected. A private intention is insufficient. Separation of legal status and physical division are distinct. Agreement, an effective family arrangement or court proceedings can carry the process forward. Identify the divisible estate, provide for binding obligations and allot the shares. Under Dayabhaga, partition normally separates possession of shares already defined. Comply with applicable registration and proof requirements.
+
+**6. Reunion.** Separated persons who were parties to the earlier partition may agree to reunite in estate and interest. The intention must be proved clearly, either expressly or by conduct admitting no other reasonable explanation. Merely sharing a kitchen or house does not restore joint ownership.
+
+**Conclusion:** Membership, ownership and possession are different. The school helps explain the original interest, partition separates it, and reunion requires proof of a renewed legal jointness.
+
+### Illustration
+
+Two brothers divide a field by agreement but share a house to care for their mother. Joint residence alone does not reverse the field division.
+
+```text
+Partition → separate holdings
+Same address alone → still separate
+Clear agreement to reunite in estate → reunion possible
+```
+
+**Hindi cue:** Saath rehna aur hissa jodna alag hai. (Living together differs from pooling ownership again.)
+
+> **Golden line:** Ask who owns the interest, not who holds the keys.
+
+**Exam tip:** Write all four limbs. Do not stop at the two-school comparison.
+
+**30-second revision:** Family ≠ coparcenary; birth vs succession; intention communicated; reunion proved.
+
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Index](#sheet)
+
+# Unit I · Answer selection and cross-check
+
+| Prompt | Rule to write | Common mistake |
+|---|---|---|
+| [1.3 Sources](#sources) | SSCC and LJJ. Contrast texts with binding modern law. | Treating older texts as superior to legislation. |
+| [1.3A Modern sources](#modern) | Statute, binding precedent, residual justice/equity/good conscience. | Spending the answer on the Vedas. |
+| [1.4–1.5 Custom](#custom) | Show recognition, proof and limits. Section 4 overrides unless saved. | Assuming every family practice is law. |
+| [1.6–1.7 Schools](#schools) | Compare rights, shares and inheritance; separately explain migration. | Calling every inherited house coparcenary property. |
+| [1.7A HUF problem](#a1-7a) | Family, property, division and renewed intention. | Ending the answer at the two schools. |
+| [1.8 Application](#application) | Name the statute before identifying persons and exceptions. | Treating coverage as a religious conversion. |
+
+**Modern sources:** *Pehle likha kanoon, phir faisla, khaali jagah mein nyay.* (Statute first, judicial interpretation next, fairness where a genuine gap remains.)
+
+**Custom — golden line:** Prove the rule, then show why the relevant statute still allows it. A marriage ceremony under HMA §7 may follow either party’s custom; a prohibited-degree or sapinda exception under §5 must govern each party.
+
+**Schools — golden line:** A child’s birthright in a Mitakshara coparcenary does not convert a parent’s personal savings into joint property.
+
+**Application — exam tip:** *Dharm aur kanoon ka daayra alag hai.* (Religious identity and statutory scope differ.) State the one-parent upbringing test and the Scheduled Tribe qualification.
+
+**Statutes for checking:** [Marriage](https://indiankanoon.org/doc/590166/) · [Succession](https://indiankanoon.org/doc/685111/) · [Adoption](https://indiankanoon.org/doc/946025/)
+
+[Return to the one-page sheet](#sheet) · [Cases](#unit-cases)
