@@ -1,6 +1,6 @@
 # Family Law I · Unit II · Hindu Marriage Act, 1955
 
-**RTMNU · Semester I · Answers 2.4, 2.9, 2.6–2.7 and 2.8/2.8A** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Cases](#cases) · [Restitution](#restitution) · [Defences](#defences)
+**RTMNU · Semester I · All 19 printed headings** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [All cases](#all-cases) · [Restitution](#restitution) · [Defences](#defences)
 
 ## 23 mapped question entries
 
@@ -8,37 +8,37 @@ The 21 primary entries and two Unit V cross-references are kept distinct. Novemb
 
 | Lesson | Paper | Marks | Question | Sony |
 |---|---|---|---|---|
-| 2.1 | Summer 2025 Q1(b) | 5 inferred | (b) Institution of marriage and family-evolution and development | Unit II · p. 10 (related) |
-| 2.3 | November 2023 Q1(c) | 5 inferred | (c) Sapinda Relationship. | Unit II · p. 14 (related) |
-| 2.3 | November 2022 Q1(a) | 5 inferred | (a) Sapinda Relationship | Unit II · p. 14 (related) |
+| [2.1](#a2-1) | Summer 2025 Q1(b) | 5 inferred | (b) Institution of marriage and family-evolution and development | Unit II · p. 10 (related) |
+| [2.3A](#a2-3a) | November 2023 Q1(c) | 5 inferred | (c) Sapinda Relationship. | Unit II · p. 14 (related) |
+| [2.3A](#a2-3a) | November 2022 Q1(a) | 5 inferred | (a) Sapinda Relationship | Unit II · p. 14 (related) |
 | [2.4](#essentials) | Winter 2025 Q3 | 10 total | 3. Write an exhaustive note on the essentials of Hindu Marriage under Hindu Law. | Unit II · p. 15 |
-| 2.5 | Summer 2025 Q1(d) | 5 inferred | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar | Unit II · p. 16 (related) |
-| 2.5 | Summer 2024 Q1(b) | 5 inferred | (b) Registration of Marriage under Hindu Law | Unit II · p. 16 |
-| 2.5 | November 2023 Q1(d) | 5 inferred | (d) Seema Vs. Aswini Kumar Case. | Unit II · p. 16 (related) |
-| [2.6–7](#restitution) | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
-| [2.6–7](#restitution) | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
-| [2.8 + 2.10](#separation) | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
+| [2.5](#a2-5) | Summer 2025 Q1(d) | 5 inferred | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar | Unit II · p. 16 (related) |
+| [2.5](#a2-5) | Summer 2024 Q1(b) | 5 inferred | (b) Registration of Marriage under Hindu Law | Unit II · p. 16 |
+| [2.5A](#a2-5a) | November 2023 Q1(d) | 5 inferred | (d) Seema Vs. Aswini Kumar Case. | Unit II · p. 16 (related) |
+| [2.6–2.7](#restitution) | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
+| [2.6–2.7](#restitution) | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
+| [2.8](#separation) | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
 | [2.8A](#separation-short) | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
 | [2.8](#separation) | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
 | [2.9](#void) | Winter 2025 Q4 | 10 total | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | Unit II · p. 19 |
-| 2.10 | Summer 2025 Q1(e) | 5 inferred | (e) Mental Cruelty as a ground for divorce | Unit II · p. 21 (related) |
-| 2.10 | Summer 2025 Q4 | 10 total | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | Unit II · p. 21 (related) |
-| 2.10 | November 2022 Q1(c) | 5 inferred | (c) Adultery | Unit II · p. 21 (related) |
-| 2.10 | November 2022 Q5 | 10 total | 5. Explain different grounds of Divorce available under Hindu Marriage Act, 1955. | Unit II · p. 21 |
-| 2.17–18 + V | Winter 2025 Q9 | 10 total | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
-| 2.17–18 | Winter 2024 Q1(b) | 5 inferred | (b) Maintenance pendente lite and permanant alimony | Unit II · p. 27 |
-| 2.17–18 + V | Winter 2024 Q5 | 10 total | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
-| 2.17–18 | Summer 2025 Q1(c) | 5 inferred | (c) Maintenance Pendente lite and permanent alimony | Unit II · p. 27 |
-| 2.17 | November 2023 Q1(e) | 5 inferred | (e) Maintenance Pendente lite. | Unit II · p. 27 |
-| 2.17 | November 2022 Q1(b) | 5 inferred | (b) Maintenance Pendentelite | Unit II · p. 27 |
+| [2.10B](#a2-10b) | Summer 2025 Q1(e) | 5 inferred | (e) Mental Cruelty as a ground for divorce | Unit II · p. 21 (related) |
+| [2.10A](#a2-10a) | Summer 2025 Q4 | 10 total | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | Unit II · p. 21 (related) |
+| [2.10C](#a2-10c) | November 2022 Q1(c) | 5 inferred | (c) Adultery | Unit II · p. 21 (related) |
+| [2.10](#a2-10) | November 2022 Q5 | 10 total | 5. Explain different grounds of Divorce available under Hindu Marriage Act, 1955. | Unit II · p. 21 |
+| [2.18A](#a2-18a) | Winter 2025 Q9 | 10 total | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
+| [2.17A](#a2-17a) | Winter 2024 Q1(b) | 5 inferred | (b) Maintenance pendente lite and permanant alimony | Unit II · p. 27 |
+| [2.18A](#a2-18a) | Winter 2024 Q5 | 10 total | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
+| [2.17A](#a2-17a) | Summer 2025 Q1(c) | 5 inferred | (c) Maintenance Pendente lite and permanent alimony | Unit II · p. 27 |
+| [2.17](#a2-17) | November 2023 Q1(e) | 5 inferred | (e) Maintenance Pendente lite. | Unit II · p. 27 |
+| [2.17](#a2-17) | November 2022 Q1(b) | 5 inferred | (b) Maintenance Pendentelite | Unit II · p. 27 |
 
 ## Separate questions outside this count
 
-Dowry prohibition needs its own answer: Winter 2025 Q6 and November 2023 Q4, 10 marks each. No separate Sony heading. Keep the wider maintenance claims with Unit V; do not close them after studying Sections 24–25 alone.
+[Dowry prohibition](#a2-d): Winter 2025 Q6 and November 2023 Q4, 10 marks each. No separate Sony heading. [Multi-Act maintenance](#a2-18a) covers both general wife questions; see also Unit V.
 
 <a id="sheet"></a>
 
-# Unit II · One-page revision · 2.4 and 2.9
+# Unit II · One-page revision · marriage and remedies
 
 **Winter 2025 Q3 · 10 marks · Sony p. 15**
 
@@ -78,33 +78,35 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 
 **[2.8](#separation):** Section 10 preserves marriage. Section 13A limits substitution, not direct petitions. Dastane: cruelty condoned. [5 marks](#separation-short)
 
+**Divorce:** 8 common grounds, 2 post-decree grounds, 4 for wives. §13B: one year apart; six-month wait may be waived. §15: check appeal. **Support:** §24 during, §25 at or after decree. **Dowry:** test the demand and marriage connection.
+
 <a id="checklist"></a>
 
-## Sony topic checklist · not a completion claim
+## Sony topic checklist · jump to the lesson
 
 
 
-| No. | Topic | Printed page |
+| Lesson | Topic | Printed page |
 |---:|:---|---:|
-| 1 | Traditional Forms of Hindu Marriage in India | 10 |
-| 2 | Application of Hindu Marriage Act, 1955 | 13 |
-| 3 | Some Important Terms | 14 |
-| 4 | Essentials of a Valid Hindu Marriage | 15 |
-| 5 | Registration of Hindu Marriage | 16 |
-| 6 | Restitution of Conjugal Rights | 17 |
-| 7 | Defences by Wife to a petition of Conjugal Rights | 17 |
-| 8 | Judicial Separation | 18 |
-| 9 | Void and Voidable Marriage | 19 |
-| 10 | Divorce | 21 |
-| 11 | Divorce by Mutual Consent | 23 |
-| 12 | Remarriage of Parties | 24 |
-| 13 | Jurisdiction of the Court | 24 |
-| 14 | Legitimacy of Children of Void or Voidable Marriages | 25 |
-| 15 | Punishment | 26 |
-| 16 | Proceedings in Camera | 26 |
-| 17 | Maintenance Pendente-Lite | 27 |
-| 18 | Permanent Alimony | 27 |
-| 19 | Custody of Children | 29 |
+| [2.1](#a2-1) | Traditional Forms of Hindu Marriage in India | 10 |
+| [2.2](#a2-2) | Application of Hindu Marriage Act, 1955 | 13 |
+| [2.3](#a2-3) | Some Important Terms | 14 |
+| [2.4](#essentials) | Essentials of a Valid Hindu Marriage | 15 |
+| [2.5](#a2-5) | Registration of Hindu Marriage | 16 |
+| [2.6](#restitution) | Restitution of Conjugal Rights | 17 |
+| [2.7](#defences) | Defences by Wife to a petition of Conjugal Rights | 17 |
+| [2.8](#separation) | Judicial Separation | 18 |
+| [2.9](#void) | Void and Voidable Marriage | 19 |
+| [2.10](#a2-10) | Divorce | 21 |
+| [2.11](#a2-11) | Divorce by Mutual Consent | 23 |
+| [2.12](#a2-12) | Remarriage of Parties | 24 |
+| [2.13](#a2-13) | Jurisdiction of the Court | 24 |
+| [2.14](#a2-14) | Legitimacy of Children of Void or Voidable Marriages | 25 |
+| [2.15](#a2-15) | Punishment | 26 |
+| [2.16](#a2-16) | Proceedings in Camera | 26 |
+| [2.17](#a2-17) | Maintenance Pendente-Lite | 27 |
+| [2.17A](#a2-17a) | Permanent Alimony | 27 |
+| [2.19](#a2-19) | Custody of Children | 29 |
 
 ---
 
@@ -123,7 +125,7 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 | 🟠 9 | 2.3 | Sapinda Relationship | 5 |
 | 🟠 10 | 2.1 | Traditional Forms and Evolution | 5 |
 
-The remaining printed topics will also be covered, even where no direct PYQ is available.
+Every printed topic has an answer. Use the lesson links above for topics without a direct question.
 
 ---
 
@@ -170,7 +172,7 @@ This is our master section chart for Unit II.
 | **28A** | Enforcement of decrees and orders | Enforcement |
 | **29** | Savings | Saved rights |
 
-We will develop a complete section-number memory story separately, like our Constitutional Law Article Memory Tricks booklet.
+For the procedure after a petition, distinguish [mutual consent](#a2-11), [appeals and remarriage](#a2-12) and [custody](#a2-19).
 
 ---
 
@@ -567,7 +569,7 @@ Therefore, they are sapindas and cannot ordinarily marry each other.
 
 **Exception:** A valid custom governing each party may permit such marriage.
 
-We will prepare a separate five-mark answer on Sapinda Relationship because it appeared in both November 2022 and November 2023.
+See the [five-mark Sapinda answer](#a2-3a), asked in November 2022 and November 2023.
 
 ---
 
@@ -1428,7 +1430,7 @@ The property rights conferred through this provision are restricted to the prope
 
 (The defect is in the parents' marriage, not the child's fault.)
 
-We will prepare the detailed Section 16 answer separately, including succession implications.
+See [Section 16 and succession](#a2-14) for the full answer.
 
 ---
 
@@ -1498,7 +1500,7 @@ We will prepare the detailed Section 16 answer separately, including succession 
 
 <a id="cases"></a>
 
-# Unit II — Minimum Case Law Strategy So Far
+# Unit II — Case law · validity and remedies
 
 | Case | Year | Memory | Application |
 |---|---:|---|---|
@@ -1532,7 +1534,7 @@ We will prepare the detailed Section 16 answer separately, including succession 
 
 Both questions and their marks have been verified against the original examination scans.
 
-**One master answer will cover both questions.**
+**One master answer covers both questions.**
 
 This topic is particularly important because it appeared in two consecutive summer examinations.
 
@@ -2315,7 +2317,7 @@ All three questions have been checked against the original examination scans.
 
 *Five marks inferred. November 2023 examination scheme unconfirmed.*
 
-We will prepare:
+Two answers:
 
 1. **2.8 — Ten-mark master answer** covering both long questions.
 2. **2.8A — Independent five-mark short note.**
@@ -2623,7 +2625,7 @@ Rahul and Priya are married. Rahul voluntarily enters into a sexual relationship
 
 **Important:** Adultery may constitute a matrimonial ground even though it is no longer a criminal offence under the former adultery provision.
 
-We will prepare its separate November 2022 short note under divorce.
+See [Adultery · November 2022](#a2-10c).
 
 ---
 
@@ -2837,7 +2839,7 @@ These grounds are also available for judicial separation through Section 10.
 
 Remember that the bigamy provision here is a historical provision. A modern second marriage during the subsistence of the first marriage must also be examined under Sections 5(i), 11 and 17.
 
-We will cover these grounds in greater detail for **Summer 2025 Q4**, which independently asks about special grounds of divorce available to a Hindu wife.
+See [2.10A · Summer 2025 Q4](#a2-10a) for the separate special grounds available to a Hindu wife.
 
 ---
 
@@ -3273,3 +3275,1825 @@ We have now covered several important time periods across Unit II.
 > 13A mein court doosra relief de sakti hai.  
 > 13B mein dono ki marzi.  
 > 15 mein dobara shaadi.
+
+# 2.10 — Divorce Under Hindu Marriage Act, 1955 ⭐⭐⭐
+
+**Unit II | Sony Notes: Page 21**
+
+## Previous Year Questions
+
+| Examination | Original Question | Marks | Answer |
+|---|---|---:|---|
+| November 2022 Q5 | Explain different grounds of Divorce available under Hindu Marriage Act, 1955. | 10 | 2.10 |
+| Summer 2025 Q4 | Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | 10 | 2.10A |
+| Summer 2025 Q1(e) | Mental Cruelty as a ground for divorce | 5* | 2.10B |
+| November 2022 Q1(c) | Adultery | 5* | 2.10C |
+
+*Five marks inferred. November 2022 scheme unconfirmed. Page 21 is the printed Divorce heading; the individual subtopics are related to that heading.*
+
+Winter 2024 Q4 concerning differences between divorce and judicial separation has already been covered in Section 2.8. We will not count it again.
+
+---
+
+# First Understand — Structure of Divorce Under Hindu Law
+
+Most of this foundation is already covered in judicial separation.
+
+We need to remember four main provisions.
+
+```text
+                     DIVORCE
+                        │
+       ┌──────────┬─────┴─────┬──────────┐
+       │          │           │          │
+    13(1)      13(1A)      13(2)       13B
+       │          │           │          │
+    Common     Previous     Wife's     Mutual
+    Grounds     Decree      Grounds    Consent
+       │          │           │
+       8          2           4
+```
+
+| Section | Provision | Memory |
+|---|---|---|
+| **13(1)** | Common grounds for either spouse | ACD–CM–VRP |
+| **13(1A)** | Non-resumption after matrimonial decree | 1 year |
+| **13(2)** | Special grounds available to wife | BRMR |
+| **13A** | Alternative relief of judicial separation | CRP exceptions |
+| **13B** | Divorce by mutual consent | Both agree |
+| **14** | Restriction on early divorce petitions | First year, subject to exceptions |
+| **15** | Remarriage after divorce | Appeal conditions |
+
+## Memory Trick — 8–2–4
+
+- **8** common grounds.
+- **2** grounds following previous decrees.
+- **4** additional grounds for a wife.
+
+Mutual consent is a separate statutory route.
+
+🧠 **Hindi Memory:**
+
+> Aath sabke liye, do decree ke baad, chaar patni ke liye.
+
+(Eight common grounds, two following decrees and four additional grounds for the wife.)
+
+---
+
+<a id="a2-10"></a>
+
+# 2.10 — General Grounds of Divorce
+
+**Sony Notes: Page 21 | 10 Marks**
+
+| Examination | Original Question |
+|---|---|
+| November 2022 Q5 | Explain different grounds of Divorce available under Hindu Marriage Act, 1955. |
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. What is divorce?
+2. On which grounds can either spouse obtain divorce?
+3. What additional grounds are available to a wife?
+4. Can a previous court decree become a ground for divorce?
+5. Can both parties mutually agree to divorce?
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 355 words, excluding headings and list numbers.**
+
+## 1. Introduction
+
+Divorce is the legal dissolution of a valid marriage by a court decree.
+
+Unlike judicial separation, it ends the marriage.
+
+The Hindu Marriage Act, 1955 provides several routes.
+
+## 2. Grounds Available to Either Spouse — Section 13(1)
+
+1. **Adultery:** After marriage, the other spouse voluntarily had sexual intercourse with someone other than the petitioner.
+
+2. **Cruelty:** The other spouse treated the petitioner with physical or mental cruelty after marriage. Ordinary disagreements do not by themselves establish cruelty.
+
+3. **Desertion:** The other spouse abandoned the petitioner without reasonable cause and without consent or against the petitioner's wishes for at least two continuous years immediately before filing. Desertion includes wilful neglect.
+
+4. **Conversion:** The other spouse ceased to be Hindu by converting to another religion. Conversion alone does not dissolve the marriage.
+
+5. **Mental condition:** The other spouse is incurably of unsound mind or suffers from mental disorder of such kind and extent that the petitioner cannot reasonably be expected to live with them.
+
+6. **Communicable disease:** The other spouse suffers from venereal disease in a communicable form.
+
+7. **Renunciation:** The other spouse gave up worldly life by entering a religious order.
+
+8. **Presumed death:** Those who would naturally hear from the other spouse have not heard of that person as alive for seven years or more.
+
+## 3. Divorce After a Decree — Section 13(1A)
+
+Either spouse may petition if, for one year or more after the relevant decree, the parties have not resumed cohabitation following judicial separation or have not restored marital companionship following a restitution decree.
+
+## 4. Additional Grounds for a Wife — Section 13(2)
+
+These cover specified pre-Act marriages involving another living wife; the husband's rape, sodomy or bestiality after marriage; no resumed cohabitation for at least one year after a qualifying maintenance order; and marriage before fifteen repudiated after attaining fifteen but before eighteen.
+
+## 5. Mutual Consent — Section 13B
+
+Both spouses may petition jointly if they have lived separately for at least one year, cannot live together and mutually agree to dissolve the marriage.
+
+## 6. Saroj Rani v. Sudarshan Kumar Chadha (1984)
+
+**Facts:** A restitution decree was passed by consent, but married life did not resume.
+
+**Judgment:** The Supreme Court upheld the divorce granted to the husband.
+
+**Principle:** Mere non-compliance did not, on those facts, establish the wrong that would bar relief under Section 23.
+
+## 7. Conclusion
+
+A statutory ground permits a petition. The marriage ends only when the court grants divorce.
+
+---
+
+# Detailed Understanding — Common Grounds
+
+## Section 13(1) — ACD–CM–VRP
+
+We are reusing the same mnemonic from Section 2.8.
+
+| Letter | Ground | Section | Remember |
+|---|---|---|---|
+| **A** | Adultery | 13(1)(i) | Voluntary extramarital relations |
+| **C** | Cruelty | 13(1)(ia) | Physical or mental |
+| **D** | Desertion | 13(1)(ib) | Two years |
+| **C** | Conversion | 13(1)(ii) | Ceases to be Hindu |
+| **M** | Mental condition | 13(1)(iii) | Statutory threshold |
+| **V** | Venereal disease | 13(1)(v) | Communicable |
+| **R** | Renunciation | 13(1)(vi) | Religious order |
+| **P** | Presumed death | 13(1)(vii) | Seven years |
+
+```text
+              SECTION 13(1)
+                    │
+         ┌──────────┼──────────┐
+         │          │          │
+        ACD        CM         VRP
+         │          │          │
+     Adultery   Conversion   Venereal Disease
+     Cruelty    Mental       Renunciation
+     Desertion  Disorder     Presumed Death
+```
+
+### Important Amendment
+
+Section 13(1)(iv), concerning leprosy, was removed through the Personal Laws (Amendment) Act, 2019.
+
+**Do not write leprosy as a current ground for divorce.**
+
+---
+
+# Practical Illustration — Three Different Time Periods
+
+| Situation | Provision | Time Requirement |
+|---|---|---|
+| Rahul deserts Priya without justification. | 13(1)(ib) | Two continuous years immediately before filing |
+| Judicial separation granted but married life does not resume. | 13(1A)(i) | One year or more after decree |
+| Restitution granted but marital companionship is not restored. | 13(1A)(ii) | One year or more after decree |
+| Rahul has not been heard of as alive by those who would naturally hear from him. | 13(1)(vii) | Seven years or more |
+
+```text
+                   DIVORCE
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+      1 YEAR        2 YEARS       7 YEARS
+        │             │             │
+  After Specified   Desertion    Not Heard
+      Decree                      of as Alive
+```
+
+🧠 **Hindi Memory:**
+
+> Ek saal decree ka, do saal desertion ka, saat saal laapata hone ka.
+
+(One year following a specified decree, two years for desertion and seven years without being heard of as alive.)
+
+---
+
+## Section 13(1A) — Reuse Saroj Rani
+
+```text
+         SECTION 9                 SECTION 10
+         Restitution           Judicial Separation
+              │                        │
+       No Restitution          No Resumption
+              │                        │
+              └───────────┬────────────┘
+                          │
+                    1 Year or More
+                          ↓
+                    Section 13(1A)
+                          ↓
+                 Divorce Petition
+```
+
+Remember that a separate divorce petition is required. The marriage does not automatically terminate.
+
+### Golden Line
+
+> Judicial separation preserves marriage, whereas divorce legally dissolves it.
+
+### Examination Tip
+
+For a general question on grounds of divorce:
+
+1. Explain all eight common grounds.
+2. Mention both grounds under Section 13(1A).
+3. Briefly explain the four additional grounds available to a wife.
+4. Mention mutual consent.
+5. Reuse Saroj Rani.
+
+### ⚡ 30-Second Revision — 2.10
+
+| Topic | Remember |
+|---|---|
+| Divorce | Section 13 |
+| Common grounds | ACD–CM–VRP |
+| Previous decree | 13(1A) |
+| Wife's grounds | BRMR |
+| Mutual consent | 13B |
+| Desertion | Two years |
+| Presumed death | Seven years |
+| Leprosy | Removed in 2019 |
+| Reusable case | Saroj Rani, 1984 |
+
+---
+
+<a id="a2-10a"></a>
+
+# 2.10A — Special Grounds of Divorce Available to a Hindu Wife ⭐⭐⭐
+
+**Section 13(2) | Sony Notes: Page 21, related | 10 Marks**
+
+| Examination | Original Question |
+|---|---|
+| Summer 2025 Q4 | Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. |
+
+## What does this question mean?
+
+The examiner is **not asking for all eight common grounds of divorce**.
+
+The examiner wants the four additional grounds specifically available to a Hindu wife.
+
+Do not spend most of the answer explaining Section 13(1).
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 356 words, excluding headings.**
+
+## 1. Introduction
+
+Section 13(2) of the Hindu Marriage Act, 1955 gives a wife four additional grounds for divorce.
+
+She may also use the general grounds available to either spouse.
+
+Each special ground has its own conditions.
+
+## 2. Another Living Wife in Specified Pre-Act Marriages — Section 13(2)(i)
+
+This provision concerns a marriage solemnised before the Act commenced on 18 May 1955.
+
+It applies where the husband married again before commencement, or another wife whom he married before commencement was alive when the petitioner married him.
+
+In either case, the other wife must still be alive when the petition is presented.
+
+This historical provision should not be confused with Section 11, which addresses the invalidity of a later marriage contracted in breach of Section 5(i) after commencement.
+
+## 3. Specified Sexual Misconduct — Section 13(2)(ii)
+
+The wife may seek divorce if, since the marriage, her husband has been guilty of rape, sodomy or bestiality.
+
+These are the terms used in the Act.
+
+The important point is that the conduct must have occurred after the marriage.
+
+The wife need not establish desertion for two years to rely on this independent ground.
+
+## 4. Maintenance Followed by Non-Resumption — Section 13(2)(iii)
+
+A qualifying decree or order must award the wife maintenance against her husband despite her living separately.
+
+The provision refers to Section 18 of the Hindu Adoptions and Maintenance Act, 1956 and the specified criminal procedure maintenance provisions, including former Section 125 CrPC.
+
+The corresponding maintenance provision is now Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023.
+
+The spouses must not have resumed cohabitation (living together as spouses) for at least one year after that decree or order.
+
+Merely applying for maintenance is insufficient.
+
+The year runs from the order, not from the day the wife left home.
+
+## 5. Repudiation of Child Marriage — Section 13(2)(iv)
+
+The marriage must have taken place before the wife attained fifteen.
+
+She must have repudiated (rejected) it after attaining fifteen but before attaining eighteen.
+
+The provision applies whether or not the marriage was consummated.
+
+For example, a girl married at fourteen who clearly rejects the marriage at sixteen satisfies these age conditions.
+
+The statutory age window concerns repudiation, not necessarily the date of filing the divorce petition.
+
+## 6. Conclusion
+
+These grounds give the wife independent remedies.
+
+Proving one applicable ground may suffice, subject to Section 23.
+
+None automatically dissolves the marriage.
+
+---
+
+# Detailed Understanding — Four Special Grounds
+
+## Memory Trick — BRMR
+
+| Letter | Ground | Section |
+|---|---|---|
+| **B** | Bigamy — specified historical marriages | 13(2)(i) |
+| **R** | Rape and other specified acts | 13(2)(ii) |
+| **M** | Maintenance order | 13(2)(iii) |
+| **R** | Repudiation | 13(2)(iv) |
+
+```text
+              SECTION 13(2)
+             WIFE'S GROUNDS
+                    │
+       ┌────────┬───┴────┬─────────┐
+       B        R        M         R
+       │        │        │         │
+    Bigamy    Rape   Maintenance Repudiation
+```
+
+---
+
+## A. Historical Bigamy — Before and After 1955
+
+This is where students can confuse Section 11 with Section 13(2)(i).
+
+| Before Hindu Marriage Act | After Hindu Marriage Act |
+|---|---|
+| Specified historical polygamous marriages | Monogamy is a statutory condition |
+| Section 13(2)(i) may apply | Sections 5(i), 11 and 17 become relevant |
+| Wife may seek divorce if statutory conditions are satisfied | Second marriage during subsistence of first marriage is void |
+
+```text
+                  18 MAY 1955
+                       │
+        ┌──────────────┴──────────────┐
+        │                             │
+    Before Act                    After Act
+        │                             │
+    Historical                     Monogamy
+    Polygamy                     Section 5(i)
+        │                             │
+   Section 13(2)(i)               Section 11
+```
+
+### Reuse — Yamunabai (1988)
+
+Remember the second marriage case from Section 2.9.
+
+Use it to explain the **distinction between modern void marriages and historical polygamous marriages**, not as a direct judgment interpreting Section 13(2)(i).
+
+---
+
+## B. Maintenance Order — Section 13(2)(iii)
+
+### Important Connected Provisions
+
+| Act | Section | Provision |
+|---|---|---|
+| Hindu Adoptions and Maintenance Act, 1956 | 18 | Maintenance of Hindu wife |
+| Former Criminal Procedure Code, 1973 | 125 | Maintenance |
+| Bharatiya Nagarik Suraksha Sanhita, 2023 | 144 | Corresponding maintenance provision |
+| Hindu Marriage Act, 1955 | 13(2)(iii) | Divorce following qualifying maintenance order |
+
+### Illustration
+
+Priya is living separately from Rahul due to cruelty.
+
+She obtains a qualifying maintenance order against him.
+
+The parties do not resume married life for one year or more following the order.
+
+```text
+             Wife Living Separately
+                       ↓
+             Maintenance Order
+                       ↓
+              One Year or More
+                       ↓
+          No Resumption of Cohabitation
+                       ↓
+               Section 13(2)(iii)
+                       ↓
+            Wife May Seek Divorce
+```
+
+### Important Distinction
+
+| Situation | Section 13(2)(iii) |
+|---|---|
+| Wife merely applies for maintenance | ❌ Insufficient |
+| Maintenance order is passed today | ❌ One-year condition not yet met |
+| Qualifying order followed by one year without resumed cohabitation | ✅ Ground may be established |
+
+🧠 **Hindi Memory:**
+
+> Maintenance ki arzi se nahi, maintenance ke order se ek saal gino.
+
+(Count one year from the maintenance order, not from the application.)
+
+---
+
+## C. Repudiation of Child Marriage — Section 13(2)(iv)
+
+Repudiation means rejecting or refusing to accept the marriage.
+
+### Three Conditions
+
+1. Marriage before attaining 15 years.
+2. Repudiation after attaining 15 years.
+3. Repudiation before attaining 18 years.
+
+It does not matter for this provision whether the marriage was consummated.
+
+## Timeline Illustration
+
+```text
+         Age 14          Age 15           Age 18
+            │               │                │
+         Marriage           │                │
+            │               ├────────────────┤
+            │               Repudiation Window
+            │                       │
+            │                    Age 16
+            │                       ↓
+            │              Marriage Rejected
+            │                       ↓
+            └──────────── Section 13(2)(iv)
+```
+
+### Side-by-Side Examples
+
+| Age at Marriage | Age at Repudiation | Section 13(2)(iv) |
+|---:|---:|---|
+| 14 | 16 | ✅ Age conditions satisfied |
+| 13 | 17 | ✅ Age conditions satisfied |
+| 16 | 17 | ❌ Marriage was not before 15 |
+| 14 | 19 | ❌ Repudiation was not before 18 |
+
+These examples concern this particular provision. Separate remedies may be available under the Prohibition of Child Marriage Act, 2006.
+
+🧠 **Memory Trick:**
+
+> 15 se pehle shaadi, 15 ke baad aur 18 se pehle inkaar.
+
+(Marriage before fifteen; rejection after attaining fifteen but before eighteen.)
+
+---
+
+## Golden Line — 2.10A
+
+> Section 13(2) provides four additional grounds to a Hindu wife without depriving her of the general grounds available under Section 13(1).
+
+### Case Strategy
+
+This question is primarily statutory. There is no need to memorise an unrelated new judgment merely to add a case.
+
+Use the four provisions, their conditions and practical illustrations.
+
+### ⚡ 30-Second Revision — 2.10A
+
+| Topic | Remember |
+|---|---|
+| Wife's special grounds | Section 13(2) |
+| Memory | BRMR |
+| Historical bigamy | Before 18 May 1955 |
+| Specified misconduct | After marriage |
+| Maintenance | One year after qualifying order |
+| Repudiation | Before 15; reject between 15 and 18 |
+| Consummation relevant to repudiation? | No |
+
+---
+
+**Exam tip:** State the date condition, the one-year clock and the age at repudiation before writing your conclusion.
+
+<a id="a2-10b"></a>
+
+# 2.10B — Mental Cruelty as a Ground for Divorce ⭐
+
+**Section 13(1)(ia) | Sony Notes: Page 21, related | 5 Marks**
+
+| Examination | Original Question |
+|---|---|
+| Summer 2025 Q1(e) | Mental Cruelty as a ground for divorce |
+
+## What does this question mean?
+
+1. Can divorce be granted without physical violence?
+2. Can emotional suffering constitute cruelty?
+3. How do courts distinguish ordinary arguments from mental cruelty?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+**Word count: 161 words, excluding headings and list numbers.**
+
+## 1. Meaning
+
+Mental cruelty is conduct causing such serious mental pain that the injured spouse cannot reasonably be expected to continue married life.
+
+Under Section 13(1)(ia) of the Hindu Marriage Act, 1955, either spouse may seek divorce for cruelty after marriage.
+
+## 2. Essential Features
+
+1. **Nature:** Physical injury is unnecessary. Persistent humiliation, serious threats or repeated degrading accusations may amount to mental cruelty.
+
+2. **Context:** The court considers the parties' circumstances, the seriousness of the conduct and its cumulative effect. Ordinary quarrels and minor irritations are generally insufficient.
+
+3. **Illustration:** A single disagreement about expenses ordinarily falls short. Repeated public humiliation causing serious distress may justify relief.
+
+## 3. Samar Ghosh v. Jaya Ghosh (2007)
+
+**Facts:** The husband alleged mental cruelty. The trial court granted divorce, but the High Court reversed it.
+
+**Judgment:** The Supreme Court considered the entire matrimonial relationship and restored the divorce decree.
+
+**Principle:** No fixed formula defines mental cruelty. The Court's examples are illustrative, not exhaustive.
+
+## 4. Conclusion
+
+The court examines the real effect of the conduct on married life rather than counting individual quarrels.
+
+---
+
+# Detailed Understanding — Mental Cruelty
+
+## Ordinary Quarrel vs. Mental Cruelty
+
+| Ordinary Marital Disagreement | Possible Mental Cruelty |
+|---|---|
+| Occasional disagreement about expenses | Persistent degrading accusations |
+| Temporary misunderstanding | Sustained humiliation |
+| Minor irritation | Serious threats and intimidation |
+| Ordinary differences of opinion | Conduct causing serious mental suffering |
+
+The court examines the complete circumstances. No example automatically proves cruelty.
+
+## Practical Illustration
+
+```text
+            Marriage Disagreement
+                     │
+        ┌────────────┴────────────┐
+        │                         │
+  Ordinary Argument        Serious Humiliation
+        │                         │
+  Generally Insufficient    Serious Mental Pain
+                                  ↓
+                         Mental Cruelty Possible
+```
+
+## Physical Cruelty vs. Mental Cruelty
+
+| Physical Cruelty | Mental Cruelty |
+|---|---|
+| Physical assault | Persistent humiliation |
+| Bodily injury | Emotional suffering |
+| Physical violence | Serious threats |
+| Physical harm | Psychological harm |
+
+Both may fall under **Section 13(1)(ia)**.
+
+---
+
+# Landmark Case — Samar Ghosh v. Jaya Ghosh (2007)
+
+**Supreme Court | 26 March 2007**
+
+## Facts
+
+The husband sought divorce on the ground of mental cruelty. The matrimonial relationship had seriously deteriorated, and the parties had lived separately for a prolonged period.
+
+## Judgment
+
+The Supreme Court restored the divorce decree granted by the trial court.
+
+It explained that:
+
+1. Mental cruelty cannot be determined through a single universal formula.
+2. The entire matrimonial relationship must be considered.
+3. Ordinary wear and tear of married life is insufficient.
+4. The cumulative effect of conduct is important.
+5. The examples provided by the Court are illustrative rather than exhaustive.
+
+## Principle
+
+The court must examine whether the conduct makes continued matrimonial life unreasonable in the circumstances.
+
+```text
+             Allegation of Mental Cruelty
+                         ↓
+               Trial Court — Divorce
+                         ↓
+              High Court — Reversed
+                         ↓
+                 Supreme Court
+                         ↓
+              Divorce Decree Restored
+```
+
+🧠 **Memory:**
+
+> Samar Ghosh mein sirf jhagda nahi, poori married life dekhi gayi.
+
+(In Samar Ghosh, the entire matrimonial relationship was examined, not merely an individual argument.)
+
+[Verified Supreme Court Judgment — Samar Ghosh](https://indiankanoon.org/doc/766894/)
+
+---
+
+## Can We Reuse Dastane v. Dastane?
+
+**Yes.** This is a useful case from our previous chapter.
+
+| Dastane (1975) | Samar Ghosh (2007) |
+|---|---|
+| Judicial separation | Divorce |
+| Cruelty established but condoned | Mental cruelty established |
+| Civil standard of proof | Overall effect of matrimonial conduct |
+| Relief refused | Divorce restored |
+
+If you want to minimise memorisation, Dastane remains useful for cruelty and proof. However, **Samar Ghosh is the more directly relevant judgment for mental cruelty.**
+
+### Golden Line
+
+> Mental cruelty is determined by the seriousness and effect of the conduct, not merely by the number of disagreements.
+
+### Examination Tip
+
+Write the meaning, two examples, the distinction from ordinary marital quarrels and Samar Ghosh.
+
+### ⚡ 30-Second Revision — 2.10B
+
+| Topic | Remember |
+|---|---|
+| Section | 13(1)(ia) |
+| Physical injury necessary? | No |
+| Ordinary quarrels | Generally insufficient |
+| Test | Seriousness and cumulative effect |
+| Main case | Samar Ghosh, 2007 |
+| Reusable case | Dastane, 1975 |
+
+---
+
+<a id="a2-10c"></a>
+
+# 2.10C — Adultery
+
+**Section 13(1)(i) | Sony Notes: Page 21, related | 5 Marks**
+
+| Examination | Original Question |
+|---|---|
+| November 2022 Q1(c) | Adultery |
+
+## What does this question mean?
+
+The examiner wants to understand:
+
+1. What constitutes adultery?
+2. Is adultery a ground for divorce?
+3. Is it still a criminal offence under the former adultery provision?
+4. What did the Supreme Court decide?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+**Word count: 156 words, excluding headings and list numbers.**
+
+## 1. Meaning
+
+Adultery under Section 13(1)(i) of the Hindu Marriage Act, 1955 means voluntary sexual intercourse by a married person, after marriage, with someone other than their spouse.
+
+Either spouse may petition for divorce on this ground.
+
+## 2. Essential Conditions
+
+1. **Essentials:** The conduct must occur during the marriage and be voluntary. A single proved act can suffice. A continuing affair is not required.
+
+2. **Proof:** The court may consider circumstantial evidence (facts supporting a reasonable inference). Suspicion alone is insufficient. The civil standard is the balance of probabilities.
+
+3. **Illustration:** Friendly messages alone do not necessarily prove adultery. The court must consider what the evidence establishes as a whole.
+
+## 3. Joseph Shine v. Union of India (2018)
+
+**Facts:** The petitioner challenged the criminal adultery provision in Section 497 of the Indian Penal Code.
+
+**Judgment:** The Supreme Court struck down Section 497 as unconstitutional.
+
+**Principle:** Removing the criminal punishment did not remove adultery as a matrimonial ground.
+
+## 4. Conclusion
+
+A spouse may still seek divorce by proving adultery. The marriage does not end automatically.
+
+---
+
+# Detailed Understanding — Adultery
+
+## Most Important Distinction
+
+| Criminal Law | Matrimonial Law |
+|---|---|
+| Former Section 497 IPC | Section 13(1)(i) HMA |
+| Struck down in 2018 | Continues as a ground for divorce |
+| Criminal punishment under Section 497 removed | Civil matrimonial remedy available |
+
+```text
+                   ADULTERY
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+      Criminal Law             Hindu Marriage Act
+          │                         │
+    Former IPC 497              Section 13(1)(i)
+          │                         │
+       Struck Down              Still Applicable
+          │                         │
+    No Punishment Under        Divorce May Be
+      That Provision               Granted
+```
+
+### Hindi Memory Trick
+
+> Adultery ka jurm hata hai, talaaq ka ground nahi.
+
+(The criminal adultery provision was removed, not the ground for divorce.)
+
+---
+
+# Landmark Case — Joseph Shine v. Union of India (2018) ⭐
+
+**Supreme Court | 27 September 2018**
+
+## Facts
+
+1. Section 497 IPC criminalised adultery under a discriminatory statutory framework.
+2. The provision treated men and women differently.
+3. Joseph Shine challenged its constitutional validity.
+
+## Judgment
+
+The Supreme Court struck down Section 497 IPC as unconstitutional.
+
+The judgment recognised constitutional concerns relating to equality, dignity, autonomy and personal liberty.
+
+## Principle
+
+Adultery may remain a civil matrimonial wrong and a ground for dissolution of marriage, even though the criminal provision was declared unconstitutional.
+
+## Connection with Constitutional Law I
+
+| Article | Connection |
+|---|---|
+| Article 14 | Equality |
+| Article 15 | Prohibition of discrimination |
+| Article 21 | Dignity, autonomy and personal liberty |
+
+```text
+               Section 497 IPC
+                       ↓
+             Constitutional Challenge
+                       ↓
+                Articles 14, 15, 21
+                       ↓
+              Joseph Shine — 2018
+                       ↓
+              Provision Struck Down
+                       ↓
+          Matrimonial Ground Continues
+```
+
+[Verified Supreme Court Judgment — Joseph Shine](https://indiankanoon.org/doc/42184625/)
+
+### Golden Line
+
+> Decriminalisation of adultery does not amount to its removal as a ground for divorce.
+
+### Examination Tip
+
+Always distinguish the former criminal provision from the continuing matrimonial ground. This is the strongest point in the answer.
+
+### ⚡ 30-Second Revision — 2.10C
+
+| Topic | Remember |
+|---|---|
+| Adultery | Voluntary extramarital sexual intercourse |
+| Ground for divorce | Section 13(1)(i) |
+| Former criminal provision | Section 497 IPC |
+| Judgment | Joseph Shine |
+| Year | 2018 |
+| Constitutional articles | 14, 15 and 21 |
+| Divorce automatic? | No |
+
+---
+
+# Master Revision — All Four Divorce Answers
+
+## One Diagram to Remember Everything
+
+```text
+                       DIVORCE
+                          │
+     ┌─────────────┬──────┴──────┬─────────────┐
+     │             │             │             │
+   13(1)         13(1A)        13(2)          13B
+     │             │             │             │
+  8 Common      2 Decree      4 Special      Mutual
+   Grounds       Grounds       Grounds       Consent
+     │             │             │
+ ACD-CM-VRP     1 Year          BRMR
+     │
+     ├── Adultery → Joseph Shine
+     ├── Cruelty → Samar Ghosh
+     ├── Desertion → 2 Years
+     ├── Conversion
+     ├── Mental Disorder
+     ├── Venereal Disease
+     ├── Renunciation
+     └── Presumed Death → 7 Years
+```
+
+---
+
+# Minimum Case Law Strategy
+
+| Case | Year | Memory | Status |
+|---|---:|---|---|
+| Yamunabai | 1988 | Existing spouse | Reuse |
+| Saroj Rani | 1984 | Restitution followed by divorce | Reuse |
+| Dastane | 1975 | Cruelty and condonation | Reuse |
+| Samar Ghosh | 2007 | Mental cruelty | New |
+| Joseph Shine | 2018 | Adultery decriminalised | New |
+
+**Only two additional priority judgments for these four answers.**
+
+---
+
+# Master Numbers Revision
+
+| Number | Provision |
+|---|---|
+| **1 year** | Non-restitution after decree |
+| **1 year** | Non-resumption after judicial separation |
+| **1 year** | Non-resumption after qualifying maintenance order |
+| **1 year** | Living separately for mutual consent petition |
+| **2 years** | Desertion |
+| **3 generations** | Maternal sapinda |
+| **5 generations** | Paternal sapinda |
+| **7 years** | Presumed death ground |
+| **15–18** | Repudiation of specified child marriage |
+| **18–21** | Minimum marriage ages — bride and bridegroom |
+
+<a id="a2-1"></a>
+
+# 2.1 — Marriage and family: evolution and development
+
+**5 marks (inferred)** · Sony p. 10 · related heading(s)
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Summer 2025 Q1(b) | (b) Institution of marriage and family-evolution and development |
+
+### What does this question mean?
+
+How did the roles of marriage and the family change, and how far does custom still matter?
+
+## Examination answer · 159 words
+
+**1. Meaning.** Marriage creates a recognised relationship between spouses. A family is wider: it includes relationships through birth, marriage or adoption, with duties of support and care.
+
+**2. Earlier position.** Classical Hindu writers described marriage as a sacrament (a sacred union) connected with religious duties, children and continuity of the family. They classified eight forms, including Brahma and Gandharva. Practices differed among communities. A joint household often combined residence, property and economic support.
+
+**3. Social change.** Education, paid employment and migration encouraged smaller households and greater individual choice. Moving away does not by itself prove a legal partition of joint property.
+
+**4. Statutory development.** The Hindu Marriage Act, 1955 requires monogamy and prescribes conditions for marriage. It recognises customary rites while providing judicial separation and divorce. Adoption and maintenance legislation regulates family obligations. The 2005 succession reform gives daughters equal Mitakshara coparcenary rights by birth.
+
+**Conclusion:** Hindu family law combines continuing cultural practices with enforceable rights, equality and remedies for individual family members.
+
+### Illustration
+
+A couple marry by recognised family rites and move for work. Their marriage ceremony and the ownership of family land are separate legal questions.
+
+```text
+Customary rites → test marriage under HMA
+Moving to a new flat → no automatic partition
+```
+
+**Hindi cue:** Ghar badla, hissa zaroori nahi badla. (Moving house need not alter ownership.)
+
+> **Golden line:** Household size is a social fact; legal status depends on law.
+
+**Exam tip:** Write about family as well as marriage. Eight names alone do not explain evolution.
+
+**30-second revision:** Sacrament; households; statutory conditions and remedies; equal birthright.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Traditional classification](https://indiankanoon.org/doc/1165947/) · [Index](#sheet)
+
+<a id="a2-1a"></a>
+
+# 2.1A — Eight traditional forms of marriage
+
+**5-mark practice** · Sony p. 10 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+What distinguishes the eight historical descriptions from a valid modern marriage?
+
+## Examination answer · 151 words
+
+**1. Background.** Smriti writers described eight modes. The classification is historical; it does not provide eight independent methods of acquiring a spouse today.
+
+**2. First group.** In Brahma the bride was given to a qualified groom without a price. Daiva involved a priest officiating at a sacrifice. Arsha involved a traditional token of cattle, rather than a purchase price. Prajapatya emphasised the couple’s shared performance of duty.
+
+**3. Second group.** Asura involved wealth paid to obtain the bride. Gandharva rested on mutual choice. Rakshasa described forcible capture. Paisacha described exploitation of a person incapable of consenting. The last two descriptions record wrongdoing; they are not authority for coercion.
+
+**4. Modern test.** Apply Sections 5 and 7 of the Hindu Marriage Act. Check eligibility and solemnisation through applicable rites. Force or qualifying fraud may support annulment under Section 12. Criminal prohibitions operate independently.
+
+**Conclusion:** Historical labels cannot cure a statutory defect or replace legally required ceremonies.
+
+### Illustration
+
+A couple choose each other and call the relationship Gandharva. The name alone neither establishes nor disproves a duly solemnised marriage.
+
+```text
+Brahma · Daiva · Arsha · Prajapatya
+Asura · Gandharva · Rakshasa · Paisacha
+Today → eligibility + applicable ceremonies
+```
+
+**Hindi cue:** Naam purana, kanooni kasauti aaj ki. (Historical name, present legal test.)
+
+> **Golden line:** Description is not legal permission.
+
+**Exam tip:** Pair each name with one feature; never justify force by custom.
+
+**30-second revision:** BDAP and AGRP; then §§5, 7 and 12.
+
+[Traditional classification](https://indiankanoon.org/doc/1165947/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+
+<a id="a2-2"></a>
+
+# 2.2 — Who comes under the Hindu Marriage Act?
+
+**5-mark practice** · Sony p. 13 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Is the person governed by this Act, and is that enough for a marriage to be valid?
+
+## Examination answer · 153 words
+
+**1. Religion.** Section 2 includes Hindus in their various forms, including Virashaivas, Lingayats and the specified reform movements. It also applies to Buddhists, Jainas and Sikhs. This is statutory coverage, not a change of religious identity.
+
+**2. Children and conversion.** A child of two qualifying parents is covered. If only one qualifies, the child must be brought up in that parent’s tribe, community, group or family. Birth outside marriage does not exclude the child. Converts and reconverts are included.
+
+**3. Residual provision.** Other domiciled persons outside the Muslim, Christian, Parsi and Jewish religions are covered subject to proof that Hindu law or a related custom would not otherwise have governed them on these matters.
+
+**4. Exception.** Members of Scheduled Tribes within Article 366(25) are generally excluded unless a Central Government notification in the Official Gazette provides otherwise.
+
+**Conclusion:** After applying Section 2 to each party, examine marriage conditions under Section 5 and ceremonies under Section 7 independently.
+
+### Illustration
+
+Priya is Hindu and Aman Sikh. Both can fall within the Act. Their religious status alone is not proof that a marriage was performed.
+
+```text
+Each party → §2 coverage → §5 conditions → §7 rites
+§8 registration records; it does not replace rites
+```
+
+**Hindi cue:** Pehle kis par, phir kaise. (First whom the Act covers, then how to marry.)
+
+> **Golden line:** Applicability is not validity.
+
+**Exam tip:** Reuse Unit I’s Perumal Nadar only if conversion is disputed.
+
+**30-second revision:** HBJS; children; conversion; residual category; tribal exception.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Perumal Nadar](https://indiankanoon.org/doc/1421679/) · [Index](#sheet)
+
+<a id="a2-3"></a>
+
+# 2.3 — Important statutory terms
+
+**5-mark practice** · Sony p. 14 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Which definitions help decide whether people are too closely related to marry?
+
+## Examination answer · 154 words
+
+**1. Custom or usage.** Section 3(a) requires a rule continuously and uniformly observed for a long time and accepted as law within a community, locality, group or family. It must be certain, reasonable and consistent with public policy. A family custom must not have been discontinued.
+
+**2. Relationship.** Full blood means descent from the same ancestor through the same wife. Half blood means descent from the same ancestor through different wives. Uterine blood means descent from a common mother or female ancestor through different husbands.
+
+**3. Sapindas.** Section 3(f) applies generation limits to direct ancestry and common ancestors. Count the person as one.
+
+**4. Prohibited degrees.** Section 3(g) lists relationships, including lineal ascendants, siblings, uncle and niece, aunt and nephew, first cousins and specified relationships by marriage. The statutory rules also recognise half and uterine blood, relationships outside marriage and adoption.
+
+**Conclusion:** Test both restrictions separately. A permitted exception must be proved under the custom governing each party.
+
+### Illustration
+
+Two people share a mother but have different fathers. They are uterine siblings, not unrelated people for the marriage rules.
+
+```text
+Same mother + different fathers → uterine blood
+Sibling relationship → check §5(iv) prohibition
+```
+
+**Hindi cue:** Maa ek, pita alag. (One mother, different fathers.)
+
+> **Golden line:** Different surnames do not decide legal kinship.
+
+**Exam tip:** Distinguish §3(f) counting from §3(g) listed relationships.
+
+**30-second revision:** Custom; blood; ancestry; prohibited relationships; adoption.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+
+<a id="a2-3a"></a>
+
+# 2.3A — Sapinda relationship
+
+**5 marks (inferred)** · Sony p. 14 · related heading(s) · November scheme unprinted
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| November 2023 Q1(c) | (c) Sapinda Relationship. |
+| November 2022 Q1(a) | (a) Sapinda Relationship |
+
+### What does this question mean?
+
+How are generations counted, and when is a marriage between relatives prohibited?
+
+## Examination answer · 155 words
+
+**1. Meaning.** Section 3(f) of the Hindu Marriage Act, 1955 defines sapinda relationship by reference to ancestry. The person whose relationship is being tested counts as the first generation, not generation zero.
+
+**2. Limits.** Trace upwards through the mother to the third generation inclusive and through the father to the fifth inclusive. Count separately for each person.
+
+**3. Relationship test.** Two people are sapindas if one is a lineal ascendant of the other within the limit, or if they share a lineal ancestor who falls within the relevant limit for both. Relationships through adoption and the other relationships covered by the statutory Explanation must also be considered.
+
+**4. Effect.** Section 5(v) prohibits marriage between sapindas unless a valid custom governing each permits their marriage. In the absence of that exception, a marriage violating the condition is void under Section 11.
+
+**Conclusion:** Find the ancestor, count both lines and check the customary exception. Prohibited degrees should also be tested separately.
+
+### Illustration
+
+Neha and Ravi have the same maternal grandmother. She is generation three on each side, so both lines reach her within the statutory limit.
+
+```text
+            Grandmother (3)
+          ┌────────┴────────┐
+      Mother (2)        Mother (2)
+       Neha (1)          Ravi (1)
+```
+
+**Hindi cue:** Khud ek, maa teen, pita paanch. (Self first, maternal limit three, paternal five.)
+
+> **Golden line:** The common ancestor must be within both limits.
+
+**Exam tip:** Write §§3(f), 5(v) and 11 in sequence. Do not start counting at a parent.
+
+**30-second revision:** Self 1; maternal 3; paternal 5; custom of each party.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+
+<a id="a2-5"></a>
+
+# 2.5 — Registration of a Hindu marriage
+
+**5 marks (inferred)** · Sony p. 16 · related heading(s)
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Summer 2024 Q1(b) | (b) Registration of Marriage under Hindu Law |
+| Summer 2025 Q1(d) | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar |
+
+### What does this question mean?
+
+What does registration prove, and how did the Supreme Court strengthen it?
+
+## Examination answer · 168 words
+
+**1. Object.** Section 8 of the Hindu Marriage Act facilitates proof of a marriage already solemnised. A State may frame rules for entering the particulars in a Hindu Marriage Register and make registration compulsory for specified cases or areas.
+
+**2. Evidence.** The register is open to inspection at reasonable times. Its statements are admissible in evidence and certified extracts can be obtained on payment of the prescribed fee. Section 8(5) says that omission of the entry alone does not affect validity.
+
+### 3. Seema v. Ashwani Kumar (2006)
+
+**Facts:** A matrimonial transfer matter raised the difficulty of proving marriages that had not been registered.
+
+**Judgment:** The Supreme Court directed governments to provide for compulsory registration of citizens’ marriages irrespective of religion. Rules should specify the officer, the parties’ age and marital status and consequences of omission or false statements.
+
+**Principle:** Reliable records protect spouses and children and help expose child marriage and bigamy.
+
+**Conclusion:** Follow the applicable registration rules, but distinguish proof under Section 8 from solemnisation under Section 7. A certificate cannot replace the necessary ceremonies.
+
+### Illustration
+
+A properly solemnised couple omit the register entry. They may face a proof problem or a statutory consequence, but omission alone does not invalidate their marriage.
+
+```text
+Required rites performed → register the marriage
+Missing entry alone ≠ invalid marriage
+Certificate without required rites ≠ valid marriage
+```
+
+**Hindi cue:** Pehle rasmein, phir record. (Rites first, record afterwards.)
+
+> **Golden line:** Registration records a marriage; it does not perform it.
+
+**Exam tip:** Maharashtra: check the State Act, especially §§6 and 10. Its memorandum rule is not a national 90-day rule.
+
+**30-second revision:** §8 register; Seema directions; §8(5) omission; Dolly Rani on no rites.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Seema (2006)](https://indiankanoon.org/doc/1037437/) · [Maharashtra Act](https://indiankanoon.org/doc/83443283/) · [Index](#sheet)
+
+<a id="a2-5a"></a>
+
+# 2.5A — Seema v. Ashwani Kumar: case note
+
+**5 marks (inferred)** · Sony p. 16 · related heading(s) · November scheme unprinted
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| November 2023 Q1(d) | (d) Seema Vs. Aswini Kumar Case. |
+
+### What does this question mean?
+
+What problem did the Court identify, and what did it direct governments to do?
+
+## Examination answer · 164 words
+
+**1. Facts.** In a matrimonial transfer proceeding, the Supreme Court examined the consequences of marriages going unregistered. Lack of a reliable public record can make it difficult to prove status, age and the existence of an earlier marriage.
+
+**2. Issue.** Should registration be provided for across religious communities instead of leaving spouses dependent only on witnesses to ceremonies?
+
+**3. Judgment.** In 2006 the Supreme Court directed steps towards compulsory registration of marriages of Indian citizens belonging to different religions in the States where the marriages were solemnised. Governments were to notify procedures, invite objections, designate an authorised officer and record age and marital status. Rules should provide consequences for failure to register and false declarations. A further order in 2007 pursued compliance.
+
+**4. Principle.** Registration supplies valuable evidence and helps protect women and children. It can assist in preventing child marriage and detecting a subsisting marriage.
+
+**Conclusion:** The direction strengthens proof. It does not mean that an entry by itself validates a marriage lacking the legally necessary ceremonies.
+
+### Illustration
+
+An earlier marriage is denied during a maintenance case. A certified register extract can support the claimant; the court still examines validity if disputed.
+
+```text
+Unrecorded marriage → proof dispute → common procedure
+Record age and status → evidence and safeguards
+```
+
+**Hindi cue:** Saboot pakka, rasmon ka badal nahi. (Stronger evidence, not a substitute for ceremonies.)
+
+> **Golden line:** Seema concerns registration; Dolly Rani concerns the limit of a certificate.
+
+**Exam tip:** The paper spells the name Aswini. Use the judgment title Ashwani in the answer.
+
+**30-second revision:** 2006 directions; 2007 follow-up; age, status, official, consequences.
+
+[Seema (2006)](https://indiankanoon.org/doc/1037437/) · [Seema (2007)](https://indiankanoon.org/doc/1558779/) · [Dolly Rani](https://indiankanoon.org/doc/48454477/) · [Index](#sheet)
+
+<a id="a2-11"></a>
+
+# 2.11 — Divorce by mutual consent and waiver of the waiting period
+
+**10-mark practice** · Sony p. 23 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Which period precedes the joint petition? Which one can the court waive? May one spouse change their mind?
+
+## Examination answer · 359 words
+
+**1. Nature.** Section 13B of the Hindu Marriage Act, 1955 allows a marriage to be dissolved on a joint request. Neither spouse needs to prove cruelty or adultery. Both must genuinely want dissolution. A private settlement is not a decree of divorce.
+
+**2. First motion — Section 13B(1).** The spouses jointly present the petition. They must have been living separately for one year or more, be unable to live together and mutually agree that the marriage should end. Living separately concerns the absence of marital life, not merely separate addresses. Even people under one roof may have stopped living as spouses.
+
+**3. Second motion — Section 13B(2).** Ordinarily both move the court again not earlier than six months and not later than eighteen months from presentation of the petition. The petition must not have been withdrawn. The court hears them, enquires into the marriage and verifies that the statements are true. Section 23 requires consent free from force, fraud or undue influence. Dissolution takes effect from the decree.
+
+**4. Why wait?.** The interval permits reconsideration and reconciliation. It should not become pointless hardship where efforts have failed and the parties have settled the consequences of separation. A judge considers the facts, not a mechanical request for speed.
+
+### 5. Amardeep Singh v. Harveen Kaur (2017)
+
+**Facts:** Spouses living apart for years had settled their differences, including financial and custody issues, and sought to avoid further waiting.
+
+**Judgment:** The Supreme Court held the six-month interval directory (capable of waiver), not invariably compulsory. The court hearing the petition can decide a reasoned request.
+
+**Principle:** Relevant considerations include time already apart, failed reconciliation, genuine settlement of alimony and child arrangements, and whether further waiting only prolongs hardship. These are guides, not an inflexible checklist.
+
+**6. Continuing consent.** Consent must subsist until the ordinary mutual-consent decree. If one spouse withdraws before that stage, the other cannot obtain a Section 13B decree merely by producing the first signed petition.
+
+**Conclusion:** Waiver concerns the waiting interval after filing. It does not dispense with the initial statutory separation requirement or replace genuine continuing consent. Section 14 separately restricts presenting a divorce petition in the first year of marriage. Exceptional leave under that provision does not itself establish the Section 13B requirements.
+
+### Illustration
+
+A couple separated for two years settle all issues. They can request waiver, but a court must decide. If one withdraws before the decree, the ordinary joint route fails.
+
+```text
+At least 1 year apart → joint petition
+Ordinarily 6–18 months from filing → joint motion
+Genuine consent + judicial inquiry → decree
+```
+
+**Hindi cue:** Pehle ek saal alag, phir chhe mahine par chhoot mumkin. (First one year apart; the later six-month wait may be waived.)
+
+> **Golden line:** Waiving time is not waiving consent.
+
+**Exam tip:** Distinguish Section 14’s filing restriction from the separate §13B tests. The Supreme Court’s constitutional powers are not ordinary Family Court powers.
+
+**30-second revision:** 1 before filing; 6–18 after; settlement; continuing consent.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Amit Kumar](https://indiankanoon.org/doc/159260134/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/) · [Index](#sheet)
+
+<a id="a2-12"></a>
+
+# 2.12 — When may divorced persons marry again?
+
+**5-mark practice** · Sony p. 24 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Does pronouncement of a divorce decree always permit an immediate second marriage?
+
+## Examination answer · 163 words
+
+**1. Starting point.** Section 15 of the Hindu Marriage Act addresses remarriage after a marriage has been dissolved by a decree of divorce. Mere separation, a pending divorce petition or a judicial separation decree under Section 10 is not a divorce.
+
+**2. Three alternatives.** Remarriage is lawful where there is no right of appeal from the decree; or a right exists but the permitted period has expired without an appeal; or an appeal was presented but has been dismissed.
+
+**3. Application.** Check the actual decree, the forum, the applicable appeal provisions and any pending challenge or stay. Do not substitute an assumed waiting period for this enquiry. The six-month interval associated with mutual consent concerns the divorce procedure, not a universal period following divorce.
+
+**4. Other requirements.** The proposed new marriage must independently satisfy the applicable conditions of marriage.
+
+**Conclusion:** A person should establish lawful freedom to remarry before celebrating another marriage. The status of an appeal matters, not simply the date the parties began living apart.
+
+### Illustration
+
+Priya has judicial separation. She cannot remarry. If a divorce is later granted and an appeal is dismissed, Section 15 permits remarriage subject to the other legal requirements.
+
+```text
+Section 10 → still married
+Divorce → no appeal right, time expired unused or appeal dismissed
+```
+
+**Hindi cue:** Pehle decree, phir appeal ki sthiti. (Check the decree, then the appeal position.)
+
+> **Golden line:** Section 15 concerns remarriage, not the grant of divorce.
+
+**Exam tip:** Do not describe every breach of §15 as automatically void under §11.
+
+**30-second revision:** No appeal right; no timely appeal; appeal dismissed.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+
+<a id="a2-13"></a>
+
+# 2.13 — Territorial jurisdiction of the matrimonial court
+
+**5-mark practice** · Sony p. 24 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+What connects a matrimonial petition to a particular district?
+
+## Examination answer · 159 words
+
+**1. Court.** Section 19 identifies the proper territorial court for a Hindu Marriage Act petition. Jurisdiction means legal authority to hear a matter. Where a Family Court has been established with jurisdiction, Sections 7 and 8 of the Family Courts Act govern the forum.
+
+**2. Ordinary connections.** A petition may be filed where the marriage was solemnised, where the respondent resides when the petition is presented, or where the spouses last resided together. These are alternatives, not cumulative requirements.
+
+**3. Wife as petitioner.** She may also file where she resides on the date of presentation. That protection should not be converted into an unrestricted rule for every petitioner.
+
+**4. Special cases.** The petitioner’s residence is available where the respondent lives outside the territories to which the Act extends, or has not been heard of as alive for seven years or more by those who would naturally hear from that person.
+
+**Conclusion:** Identify an authorised place first, then select the competent court serving it.
+
+### Illustration
+
+A couple married in Pune and last lived together in Wardha. The wife now lives in Nagpur. If she petitions, Nagpur is a permissible connection under §19(iiia).
+
+```text
+Where married?
+Where respondent lives?
+Last shared home?
+Wife filing → her current residence also counts
+```
+
+**Hindi cue:** Jagah ka sambandh dikhao. (Show the connection with the place.)
+
+> **Golden line:** The correct district and the correct court are separate questions.
+
+**Exam tip:** A temporary visit is not automatically residence.
+
+**30-second revision:** Marriage, respondent, last home, wife, special cases.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Family Courts Act](https://indiankanoon.org/doc/373687/) · [Index](#sheet)
+
+<a id="a2-14"></a>
+
+# 2.14 — Children of void and annulled voidable marriages
+
+**5-mark practice** · Sony p. 25 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+What does Section 16 protect, and whose property can be inherited?
+
+## Examination answer · 158 words
+
+**1. Void marriage.** Under Section 16(1), a child who would have been legitimate had the marriage been valid is treated as legitimate despite nullity under Section 11. A declaration of nullity is not essential for that protection.
+
+**2. Voidable marriage.** Where a court annuls a marriage under Section 12, subsection (2) protects qualifying children begotten or conceived before the decree. Do not confuse the date of conception with the date of birth.
+
+**3. Property limit.** Section 16(3) confines the property rights conferred by this provision to the parents’ property. It does not itself grant a share in another relative’s estate.
+
+### 4. Revanasiddappa v. Mallikarjun (2023)
+
+**Facts:** A reference asked how this protection operates when a parent has an interest in Mitakshara joint property.
+
+**Judgment:** The Supreme Court recognised succession to the parent’s ascertainable share, not an independent coparcenary birthright in the whole estate.
+
+**Principle:** First quantify the parent’s interest. Then apply succession to that interest.
+
+**Conclusion:** The child is protected without validating the parents’ defective marriage.
+
+### Illustration
+
+A father dies owning a separate flat and an undivided family interest. The relevant estate includes the flat and his calculated interest, not the entire family holding.
+
+```text
+Whole joint estate → calculate parent’s share
+Parent’s estate → apply succession → qualifying heirs
+```
+
+**Hindi cue:** Pehle maa-baap ka hissa, phir viraasat. (Find the parent’s share before distributing it.)
+
+> **Golden line:** Legitimacy of the child and validity of the marriage are different questions.
+
+**Exam tip:** Identify whether §11 or a §12 decree is involved before using §16.
+
+**30-second revision:** Void: no decree necessary; voidable: before decree; property of parents.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Revanasiddappa](https://indiankanoon.org/doc/30241407/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
+
+<a id="a2-15"></a>
+
+# 2.15 — Punishments connected with marriage
+
+**5-mark practice** · Sony p. 26 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Which breach concerns marital status and which may also attract punishment?
+
+## Examination answer · 163 words
+
+**1. Bigamy.** Section 17 addresses a second marriage between Hindus while an earlier spouse is living and the marriage subsists. The Act historically refers to IPC Sections 494 and 495. For conduct under the new criminal code, check Section 82 of the Bharatiya Nyaya Sanhita, 2023, including its exceptions.
+
+**2. Punishment.** The basic offence carries imprisonment up to seven years and liability to fine. Concealment of the earlier marriage from the new spouse may raise the maximum to ten years and a fine. A later relationship alone does not prove a second marriage.
+
+**3. Age condition.** Under Section 18(a) of the Hindu Marriage Act, contravention of Section 5(iii) attracts rigorous imprisonment up to two years, a fine up to one lakh rupees, or both. The child marriage legislation must also be examined.
+
+**4. Prohibited degrees and sapindas.** Section 18(b) provides simple imprisonment up to one month, fine up to one thousand rupees, or both, for the relevant prohibited marriages.
+
+**Conclusion:** Determine civil validity and criminal liability separately.
+
+### Illustration
+
+An existing spouse is alleged. Prove the subsisting first marriage and legally required evidence of the second ceremony before asserting bigamy.
+
+```text
+Existing marriage → §§5(i), 11: civil status
+Proved offence → §17 and applicable penal statute
+```
+
+**Hindi cue:** Amaanyata aur saza alag hain. (Invalidity and punishment are distinct.)
+
+> **Golden line:** A void marriage finding does not eliminate the need to prove an offence.
+
+**Exam tip:** Use the criminal law applicable on the date of conduct.
+
+**30-second revision:** 17 bigamy; 18 age and relatives; BNS 82.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNS 2023](https://i4c.mha.gov.in/theme/resources/actRule/BNS%202023.pdf) · [Child Marriage Act](https://indiankanoon.org/doc/790355/) · [Index](#sheet)
+
+<a id="a2-16"></a>
+
+# 2.16 — Proceedings in camera and publication restrictions
+
+**5-mark practice** · Sony p. 26 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Who may attend matrimonial proceedings, and can someone publish what happened?
+
+## Examination answer · 165 words
+
+**1. Meaning.** In camera means in private, not a hearing recorded by a camera. Section 22 of the Hindu Marriage Act requires proceedings under that Act to be conducted in camera.
+
+**2. Purpose.** Matrimonial litigation may involve medical details, financial information, children and allegations concerning intimate conduct. A private hearing protects dignity and encourages parties to speak frankly without unnecessary public exposure.
+
+**3. Publication.** The section also prohibits printing or publishing matters relating to such proceedings. It permits publication of a High Court or Supreme Court judgment with previous permission of the court. A person should not treat knowledge of a hearing as permission to report it.
+
+**4. Penalty.** Contravention of the publication restriction may attract a fine up to one thousand rupees under Section 22(2).
+
+**5. Distinction.** Section 11 of the Family Courts Act allows an in-camera hearing at the court’s discretion and requires it if either party desires. The Hindu Marriage Act rule is independently mandatory for its proceedings.
+
+**Conclusion:** Private hearing and restricted publication are separate safeguards.
+
+### Illustration
+
+A witness attends a closed hearing. That attendance does not by itself authorise posting details of the spouses’ evidence online.
+
+```text
+HMA proceeding → private hearing
+Publication → separate restriction and narrow exception
+```
+
+**Hindi cue:** Band kamra, khuli khabar nahi. (A private hearing is not public news.)
+
+> **Golden line:** Access to a hearing is not a licence to publish it.
+
+**Exam tip:** Name the Act: HMA §11 is void marriage; Family Courts Act §11 concerns privacy.
+
+**30-second revision:** HMA 22; private; prior permission; publication fine.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Family Courts Act](https://indiankanoon.org/doc/373687/) · [Index](#sheet)
+
+<a id="a2-17"></a>
+
+# 2.17 — Maintenance pendente lite and litigation expenses
+
+**5 marks (inferred)** · Sony p. 27 · November scheme unprinted
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| November 2023 Q1(e) | (e) Maintenance Pendente lite. |
+| November 2022 Q1(b) | (b) Maintenance Pendentelite |
+
+### What does this question mean?
+
+Can a spouse without enough income afford to defend a matrimonial case?
+
+## Examination answer · 157 words
+
+**1. Meaning.** Pendente lite means while litigation is pending. Section 24 of the Hindu Marriage Act gives financial assistance so that a spouse need not abandon a case for lack of money.
+
+**2. Eligibility.** Either spouse, whether petitioner or respondent in the main proceeding, may apply. The applicant must lack independent income sufficient for personal support and the necessary expenses of the proceeding. Having some income is not an automatic disqualification.
+
+**3. Relief.** The court may order reasonable expenses of the proceeding and a monthly sum during its pendency. It considers both parties’ income. Disclosure of income, assets, obligations and other maintenance awards helps it assess the actual shortfall.
+
+**4. Timing.** As far as possible the application should be disposed of within sixty days from service of notice on the other spouse. This is not a guaranteed disposal date.
+
+**Conclusion:** Section 24 supports the spouse during litigation. Continuing support at or after a decree is a separate question under Section 25.
+
+### Illustration
+
+A husband earns irregular wages and cannot fund a defence. He may apply; the court weighs both spouses’ means before deciding.
+
+```text
+Pending case → insufficient means → §24 application
+Expenses + monthly support during proceedings
+```
+
+**Hindi cue:** Case chalu, kharcha chalu. (Support while the case is pending.)
+
+> **Golden line:** The test is sufficient income, not zero income.
+
+**Exam tip:** Mention both litigation expenses and monthly support.
+
+**30-second revision:** Either spouse; insufficient income; notice starts the 60-day aim.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Index](#sheet)
+
+<a id="a2-17a"></a>
+
+# 2.17A — Interim maintenance and permanent alimony compared
+
+**5 marks (inferred)** · Sony p. 27
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Winter 2024 Q1(b) | (b) Maintenance pendente lite and permanant alimony |
+| Summer 2025 Q1(c) | (c) Maintenance Pendente lite and permanent alimony |
+
+### What does this question mean?
+
+How do the purpose, timing and form of relief change between Sections 24 and 25?
+
+## Examination answer · 163 words
+
+**1. Interim support.** Section 24 permits either spouse without sufficient independent income to seek support while a Hindu Marriage Act proceeding is pending. The court may award necessary litigation expenses and a reasonable monthly amount after considering both incomes.
+
+**2. Permanent alimony.** Section 25 permits either spouse to apply at the time of a matrimonial decree or afterwards. The court considers income, property, conduct and other relevant circumstances. It can award a lump sum or periodic payments for a term not exceeding the applicant’s life and may secure payment by a charge on immovable property.
+
+**3. Change.** The court may vary, modify or cancel a Section 25 order in appropriate circumstances. Permanent does not mean unchangeable.
+
+**4. Illustration.** A spouse unable to pay legal fees during a divorce case may seek Section 24 relief. After the decree, the spouse may separately seek support under Section 25.
+
+**Conclusion:** Interim relief enables participation in proceedings. Permanent alimony addresses longer financial needs; neither is automatic or reserved exclusively for wives.
+
+### Illustration
+
+During a hearing, ask who can afford the case. At the decree, ask what continuing support is just. The two applications need different facts.
+
+```text
+Pending → §24 → expenses and monthly assistance
+At or after decree → §25 → lump sum or instalments
+```
+
+**Hindi cue:** Chau-bees case ke dauraan, pachchees decree ke saath ya baad. (24 during the case, 25 at or after decree.)
+
+> **Golden line:** Permanent describes the remedy, not an unalterable amount.
+
+**Exam tip:** Give both sections equal space. Avoid a fixed percentage of salary.
+
+**30-second revision:** 24 means and expenses; 25 assets, conduct, change.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Index](#sheet)
+
+<a id="a2-18"></a>
+
+# 2.18 — Permanent alimony: discretion and modification
+
+**5-mark practice** · Sony p. 27 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+May a court award support even after a marriage is declared void?
+
+## Examination answer · 160 words
+
+**1. Scope.** Under Section 25 either spouse may apply when the court passes a decree under the Hindu Marriage Act or later. The court considers the parties’ income and property, conduct and all other relevant circumstances.
+
+**2. Form.** Relief may be a gross sum or monthly or other periodic payments for a term not exceeding the applicant’s life. The court may secure the award against immovable property. Changed circumstances can justify modification or cancellation on application. Remarriage is specifically relevant under subsection (3).
+
+### 3. Sukhdev Singh v. Sukhbir Kaur (2025)
+
+**Facts:** A reference asked whether relief under Sections 24 and 25 was available where the marriage was void or its validity disputed.
+
+**Judgment:** The Supreme Court held that a spouse may seek Section 25 relief following a Section 11 declaration. Interim relief is not barred merely by a preliminary view of invalidity.
+
+**Principle:** Eligibility to apply is distinct from entitlement to an award. Relief remains discretionary.
+
+**Conclusion:** A decree of nullity does not automatically answer a separate maintenance application.
+
+### Illustration
+
+Rahul’s second marriage is declared void. The court can still consider an application under §25 on its own merits; no fixed sum follows.
+
+```text
+Void marriage declaration → separate §25 inquiry
+Resources + conduct + circumstances → discretion
+```
+
+**Hindi cue:** Arzi mumkin, paisa pakka nahi. (The application is possible; payment is not guaranteed.)
+
+> **Golden line:** Do not transplant a maintenance ruling under one statute to every other remedy.
+
+**Exam tip:** Contrast Yamunabai on marital validity with Sukhdev Singh on HMA support.
+
+**30-second revision:** At or after decree; either party; discretionary; modifiable.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Index](#sheet)
+
+<a id="a2-18a"></a>
+
+# 2.18A — Maintenance of a Hindu wife across different statutes
+
+**10 marks** · Sony pp. 27, 97, 102 · related heading(s)
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Winter 2025 Q9 | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. |
+| Winter 2024 Q5 | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. |
+
+### What does this question mean?
+
+Which remedy fits an existing marriage, pending proceedings, a decree, neglect or domestic violence?
+
+## Examination answer · 363 words
+
+**1. Introduction.** Maintenance is legal support for reasonable needs such as food, clothing, residence and medical care. A wife’s remedy depends on her circumstances. Different enactments serve different purposes and their conditions should be considered separately.
+
+**2. During marriage — Section 18 HAMA.** A Hindu wife has a right to maintenance from her husband during her lifetime while the marriage subsists. She may live apart without forfeiting the claim where there is desertion or wilful neglect, cruelty creating reasonable fear of harm, another wife living, the prescribed circumstances involving a concubine, the husband’s conversion from Hinduism or another justifying cause. Under subsection (3), unchastity or her conversion out of Hinduism bars separate residence and maintenance under this provision.
+
+**3. Pending matrimonial proceedings.** Under Section 24 of the Hindu Marriage Act, either spouse without sufficient independent income may seek monthly support and necessary litigation expenses. Both incomes matter. The remedy enables the financially weaker spouse to participate effectively in the case.
+
+**4. At or after a decree.** Section 25 permits an application for permanent alimony. The court may order a lump sum or periodic payments after considering the parties’ means, property, conduct and other circumstances. The order can be varied when circumstances change.
+
+**5. Summary remedy.** Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 corresponds to former Section 125 CrPC. A person with sufficient means who neglects or refuses to maintain a wife unable to maintain herself may be ordered to pay maintenance. Wife includes a divorced woman who has not remarried. Interim maintenance is possible. Apply the statutory restrictions and savings for older proceedings.
+
+**6. Domestic violence.** Under Section 20 of the Protection of Women from Domestic Violence Act, 2005 the Magistrate may order monetary relief, including maintenance for the aggrieved woman and her children, for losses resulting from domestic violence. Residence relief is a distinct protection.
+
+### 7. Rajnesh v. Neha (2020)
+
+**Facts:** A maintenance dispute exposed delays and overlapping claims under different statutes.
+
+**Judgment:** The Supreme Court required financial disclosure, disclosure of earlier proceedings and consideration of adjustment of earlier awards.
+
+**Principle:** Multiple remedies do not justify duplicate recovery of the same support.
+
+**Conclusion:** Select the correct provision, prove its requirements and disclose existing orders so the court can assess a fair amount.
+
+### Illustration
+
+Priya already receives a monthly sum under a summary order. She discloses it with her §24 application. The court decides what further assistance, if any, is justified.
+
+```text
+Existing order → disclose amount and proceedings
+Second forum → consider adjustment → no double recovery
+```
+
+**Hindi cue:** Raaste alag, ek hi kharche ka dohra bhugtan nahi. (Different routes do not justify duplicate payment.)
+
+> **Golden line:** The source of the right determines what the claimant must prove.
+
+**Exam tip:** For a general wife question include all four Acts. For HAMA alone, concentrate on §18 and §23.
+
+**30-second revision:** HAMA 18; HMA 24–25; BNSS 144; DV Act 20; Rajnesh disclosure.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [DV Act §20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Index](#sheet)
+
+<a id="a2-19"></a>
+
+# 2.19 — Custody, support and education of minor children
+
+**5-mark practice** · Sony p. 29 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+How can a matrimonial court protect a child during and after the parents’ case?
+
+## Examination answer · 158 words
+
+**1. Power.** Section 26 of the Hindu Marriage Act allows the court in a proceeding under the Act to pass interim orders and include appropriate provisions in its decree about minor children. It covers custody, maintenance and education, not merely where the child sleeps.
+
+**2. Welfare.** Safety, emotional stability, schooling, health and continuity of care are central. The court should consider the child’s wishes wherever possible. A parent’s larger income or a claim to be natural guardian does not decide custody by itself.
+
+**3. Continuing supervision.** On an application after the decree the court can make appropriate further orders. It may revoke, suspend or vary earlier arrangements when circumstances justify change.
+
+**4. Timing.** A pending application for maintenance and education of minor children should, as far as possible, be decided within sixty days from service of notice on the respondent.
+
+**Conclusion:** The court can adapt arrangements to the child’s changing needs. A custody order is not a reward for the successful spouse.
+
+### Illustration
+
+A residential move would disrupt a child’s examinations. The court can review the schedule, listen to a sufficiently mature child and arrange safe contact.
+
+```text
+Child’s needs → interim arrangements → decree
+Changed circumstances → review custody or expenses
+```
+
+**Hindi cue:** Bachche ki bhalai pehle. (The child’s welfare comes first.)
+
+> **Golden line:** Guardianship is legal authority; custody concerns day-to-day care.
+
+**Exam tip:** Do not apply the sixty-day aim to every contested custody hearing.
+
+**30-second revision:** §26 custody, money, schooling, wishes, later variation.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Index](#sheet)
+
+<a id="a2-d"></a>
+
+# 2.D — Dowry: customary practice, gifts and prohibition
+
+**10 marks** · No separate Sony heading · November scheme unprinted
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Winter 2025 Q6 | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. |
+| November 2023 Q4 | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. |
+
+### What does this question mean?
+
+When does a wedding present become dowry, and which civil and criminal safeguards apply?
+
+## Examination answer · 362 words
+
+**1. Background.** Families may voluntarily give jewellery, clothing or money to celebrate marriage. Pressure to provide cash, a vehicle or other property as the price of marriage converts a social occasion into coercion. A demand does not become lawful merely because a community calls it customary.
+
+**2. Definition — Section 2.** The Dowry Prohibition Act, 1961 covers property or valuable security given or agreed to be given, directly or indirectly, in connection with marriage. The transfer may be between the parties or involve parents or others. It may occur before, at or at any time after marriage. Dower or mahr governed by Muslim personal law is excluded. A later financial dispute must still have the necessary marriage connection.
+
+**3. Giving, taking and demanding.** Section 3 penalises giving, taking or abetting dowry. The ordinary central minimum is five years’ imprisonment and a fine of at least fifteen thousand rupees or the value of the dowry, whichever is higher. A court may reduce imprisonment for adequate and special recorded reasons. Section 4 separately penalises a direct or indirect demand from the specified relatives or guardian; payment need not actually occur.
+
+**4. Presents.** The Section 3 exception concerns undemanded marriage gifts entered in prescribed lists. Gifts to the bridegroom from the bride’s side must also be customary and not excessive having regard to the giver’s financial status. The 1985 Rules require descriptions, approximate values, donors, relationships where relevant and both spouses’ signatures.
+
+**5. Protection.** Section 5 makes dowry agreements void. Section 6 requires a person receiving dowry other than the woman to transfer it to her within the applicable period and hold it in trust meanwhile. Section 7 recognises specified complaints and protects an aggrieved person’s statement from subjecting that person to prosecution under the Act. Section 8B provides for Dowry Prohibition Officers.
+
+**6. Related offences.** For conduct governed by the Bharatiya Nyaya Sanhita, Section 80 concerns an unnatural death within seven years of marriage where dowry-related cruelty or harassment by the husband or his relative occurred soon before death. Sections 85–86 address cruelty. Not every dowry demand is a dowry death.
+
+**Conclusion:** Examine the marriage connection, the existence of a demand and the safeguards for genuine presents. Custom cannot excuse coercion.
+
+### Illustration
+
+A voluntary listed shawl differs from a demanded car. Calling the car a gift on a receipt cannot remove evidence of the demand.
+
+```text
+Marriage-linked demand → §4 may apply even without payment
+Unrequested present → examine §3 conditions and lists
+```
+
+**Hindi cue:** Naam tohfa ho, maang phir bhi dekho. (Even if called a gift, check for a demand.)
+
+> **Golden line:** The transaction and its marriage connection matter more than the label.
+
+**Exam tip:** There is no separate printed Sony heading. Do not omit this repeated 10-mark question.
+
+**30-second revision:** 2 definition; 3 give or take; 4 demand; 5 void; 6 trust; 8B officers.
+
+[Dowry Prohibition Act](https://indiankanoon.org/doc/1763444/) · [1985 Rules](https://indiankanoon.org/doc/115016081/) · [BNS 2023](https://i4c.mha.gov.in/theme/resources/actRule/BNS%202023.pdf) · [Index](#sheet)
+
+<a id="all-cases"></a>
+
+# Which judgment answers which question?
+
+One authority per point is usually enough. Keep the three conflicting decisions for the Section 9 constitutional question. Years refer to decisions, not necessarily the law report year.
+
+| Use | Fact cue | What the court established |
+|---|---|---|
+| [2.4](#essentials) · Dolly Rani (2024) | Certificate, no required rites | Registration cannot manufacture a marriage. |
+| [2.5](#a2-5) · Seema (2006/07) | Missing records | Make marriages compulsorily registrable; record age and status. |
+| [2.6](#restitution) · T. Sareetha (1983) | Intimate choice | Andhra Pradesh High Court struck down §9; not the final position. |
+| Harvinder Kaur (1983) | Wife appealed | Delhi High Court distinguished companionship from compulsion. |
+| Saroj Rani (1984) | Decree; no reunion | Supreme Court upheld §9. Also use for §13(1A)(ii). |
+| [2.8](#separation) · Dastane (1975) | Cruelty condoned | Civil proof; finding cruelty does not end the relief enquiry. |
+| [2.9](#void) · Yamunabai (1988) | First wife still living | Second marriage void in the circumstances; status is not a universal ruling on money. |
+| [2.10B](#a2-10b) · Samar Ghosh (2007) | Relationship as a whole | Mental cruelty has no fixed checklist. |
+| [2.10C](#a2-10c) · Joseph Shine (2018) | Former IPC 497 | Criminal provision struck down; matrimonial remedy remains. |
+| [2.11](#a2-11) · Amardeep Singh (2017) | Settled disputes | Waiver of six months discretionary. Sureshta Devi: consent must continue. |
+| [2.14](#a2-14) · Revanasiddappa (2023) | Parent’s interest | First compute the parent’s share. No new right to the entire estate. |
+| [2.18](#a2-18) · Sukhdev Singh (2025) | Nullity and support | A claim may be considered; an award is not automatic. |
+| [2.18A](#a2-18a) · Rajnesh (2020) | Multiple orders | Disclose and adjust. Use again for Unit V. |
+
+**Statute first:** For [2.10A](#a2-10a) use all four §13(2) grounds, not an invented case for each one. For [2.D](#a2-d) explain the gift exception before giving penalties.
+
+[Back to the quick sheet](#sheet)
+
+# Four legal clocks that people confuse
+
+| Clock | Start | End or legal consequence |
+|---|---|---|
+| HMA §14 | Date of marriage | Ordinarily one year before presenting a divorce petition. The court may allow an earlier filing for exceptional hardship to the petitioner or exceptional depravity of the respondent. |
+| HMA §13B(1) | Living separately as spouses | At least one year before the joint petition. Not necessarily one year after an argument or a change of address. |
+| HMA §13B(2) | Presentation of the petition | Ordinarily second motion at 6–18 months. Waiver concerns the six-month wait. |
+| HMA §13(1A) | Restitution or separation decree | A year without the specified reunion may support divorce; the decree does not expire into divorce. |
+
+### Is consent still required?
+
+**Sureshta Devi v. Om Prakash (1991)**
+
+**Facts:** A wife withdrew consent after the joint petition. The husband wanted a divorce on the strength of the earlier agreement.
+
+**Judgment:** The Supreme Court set aside the dissolution decree.
+
+**Principle:** In ordinary Section 13B proceedings both spouses must continue to consent until the decree. A joint filing is not irrevocable permission.
+
+```text
+Joint petition → Is continuing consent proved?
+  No  → no ordinary mutual-consent decree
+  Yes → check timing, settlement and judicial inquiry
+```
+
+### Civil status and criminal labels
+
+**Age:** 21 for the groom, 18 for the bride. The 15–18 repudiation window is a different question. **Adultery:** do not write that the former IPC punishment still applies. **Bigamy:** use BNS §82 for conduct under the new law. **Dowry death:** §80, not the bare demand provision. **Procedure:** old CrPC §125 corresponds to BNSS §144; preserve old citations when explaining old judgments and check transitional savings.
+
+[HMA](https://indiankanoon.org/doc/590166/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Study index](#sheet)
