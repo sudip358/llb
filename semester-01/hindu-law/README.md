@@ -36,6 +36,12 @@ All 20 topics. [Debt and relation back · both halves](Hindu-Law-Unit-III.md#a3-
 
 All 22 printed headings. [Male intestacy](Hindu-Law-Unit-IV.md#a4-6) · [2005 changes](Hindu-Law-Unit-IV.md#a4-4a) and [female intestacy](Hindu-Law-Unit-IV.md#a4-9) · [widow and adoption timeline](Hindu-Law-Unit-IV.md#a4-9a) · [Gifts and wills](Hindu-Law-Unit-IV.md#a4-21a). Includes branch calculations and the 2025 probate change.
 
+## Unit V · Guardianship, adoption and maintenance
+
+[Study notes](Hindu-Law-Unit-V.md) · [PDF](Hindu-Law-Unit-V.pdf) · [Questions](Hindu-Law-Unit-V.md#pyqs) · [One-page sheet](Hindu-Law-Unit-V.md#sheet) · [Cases](Hindu-Law-Unit-V.md#cases)
+
+Both chapters and all 13 topics. [Natural and testamentary guardians](Hindu-Law-Unit-V.md#a5-1-4) · [Valid adoption](Hindu-Law-Unit-V.md#a5-2-1) · [40/20 problem](Hindu-Law-Unit-V.md#a5-2-1d) · [Wife living apart](Hindu-Law-Unit-V.md#a5-2-3) · [Widowed daughter-in-law](Hindu-Law-Unit-V.md#a5-2-3a) and [dependants](Hindu-Law-Unit-V.md#a5-2-4). The mixed questions also have both limbs here.
+
 ## Previous-year papers
 
 **[Read all 84 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
