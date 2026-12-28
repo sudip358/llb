@@ -10,9 +10,9 @@ Use this order, topic numbering and printed page references for revision and pre
 
 ## Previous-year papers
 
-**[Read all 56 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
+**[Read all 84 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
 
-- **CBCS NEP:** [Winter 2025](Previous-Year-Papers/Winter-2025-NEP-11557.pdf) · [Winter 2024](Previous-Year-Papers/Winter-2024-NEP-11539.pdf)
+- **CBCS NEP:** [Winter 2025](Previous-Year-Papers/Winter-2025-NEP-11557.pdf) · [Winter 2024](Previous-Year-Papers/Winter-2024-NEP-11539.pdf) · [Summer 2025](Previous-Year-Papers/Summer-2025-NEP-11539.pdf) · [Summer 2024](Previous-Year-Papers/Summer-2024-NEP-11034.pdf)
 - **Sony Notes reprints, scheme not printed:** [November 2023](Previous-Year-Papers/Nov-2023.pdf) · [November 2022](Previous-Year-Papers/Nov-2022.pdf)
 
 ### Combined NEP paper PDF
@@ -21,6 +21,10 @@ Use this order, topic numbering and printed page references for revision and pre
 
 - [Winter 2025 · CBCS NEP · 11557](04-Hindu-Law.pdf#page=1) · p. 1 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2025-NEP.pdf#page=4)
 - [Winter 2024 · CBCS NEP · 11539](04-Hindu-Law.pdf#page=2) · p. 2 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2024-NEP.pdf#page=4)
+- [Summer 2025 · CBCS NEP · KRS/KS/25/11539](04-Hindu-Law.pdf#page=3) · pp. 3–4
+- [Summer 2024 · CBCS NEP · PRS/KS/24/11034](04-Hindu-Law.pdf#page=5) · p. 5
+
+Summer 2025 and Winter 2024 both end in 11539 but are different papers.
 
 Use the printed subject and item code to identify these papers. The Winter 2025 scan says “Paper-3 Elective”; the Winter 2024 scan says “Paper-4 (Elective)”.
 
@@ -28,7 +32,7 @@ Use the printed subject and item code to identify these papers. The Winter 2025 
 
 **3 hours · 80 marks.** Q1 is compulsory: answer four short notes for 20 marks in total (5 per note inferred). Answer any six from Q2–Q9, 10 marks each. A shared question total does not establish a separate mark for each subpart.
 
-## Selected questions from the two NEP papers
+## Selected questions from the two winter NEP papers
 
 These are question summaries. Use the scans for the full wording and all choices.
 

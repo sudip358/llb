@@ -6,7 +6,7 @@
 
 ## Choose a paper
 
-**CBCS NEP** · [Winter 2025 · CBCS NEP · 11557](#paper-2025) · [Winter 2024 · CBCS NEP · 11539](#paper-2024)
+**CBCS NEP** · [Winter 2025 · CBCS NEP · 11557](#paper-2025) · [Winter 2024 · CBCS NEP · 11539](#paper-2024) · [Summer 2025 · CBCS NEP · 11539](#paper-summer-2025) · [Summer 2024 · CBCS NEP · 11034](#paper-summer-2024)
 
 **Sony Notes reprints · scheme not printed** · [November 2023](#paper-2023) · [November 2022](#paper-2022)
 
@@ -151,6 +151,148 @@ No separate Sony heading for dowry prohibition.
 > 9\. What do you mean by Partition and what Reunion property is liable for partition ? What are various modes of Affecting Partition ?
 
 [Unit III · pp. 51, 53, 55, 56](Hindu-Law-Printed-Index.md#sony-iii)
+
+[↑ Choose a paper](#paper-index)
+
+<a id="paper-summer-2025"></a>
+
+## Summer 2025 · CBCS NEP · 11539
+
+[Open the scan](Previous-Year-Papers/Summer-2025-NEP-11539.pdf) · [Q6–Q9 on page 2](Previous-Year-Papers/Summer-2025-NEP-11539.pdf#page=2)
+
+### Q1 · 20 marks
+
+**1. Write short notes on any four of the following :**
+
+> (a) Modern sources of Hindu Law
+
+[Unit I · p. 3 (related)](Hindu-Law-Printed-Index.md#sony-i)
+
+> (b) Institution of marriage and family-evolution and development
+
+[Unit II · p. 10 (related)](Hindu-Law-Printed-Index.md#sony-ii)
+
+> (c) Maintenance Pendente lite and permanent alimony
+
+[Unit II · p. 27](Hindu-Law-Printed-Index.md#sony-ii)
+
+> (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar
+
+[Unit II · p. 16 (related)](Hindu-Law-Printed-Index.md#sony-ii)
+
+> (e) Mental Cruelty as a ground for divorce
+
+[Unit II · p. 21 (related)](Hindu-Law-Printed-Index.md#sony-ii)
+
+> (f) Dayabhaga school of Hindu Law.
+
+[Unit I · p. 6](Hindu-Law-Printed-Index.md#sony-i)
+
+### Q2–Q9 · 10 marks each
+
+> 2\. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements.
+
+[Unit II · p. 17 (related)](Hindu-Law-Printed-Index.md#sony-ii)
+
+> 3\. Explain doctrine of pious obligation and doctrine of relation back.
+
+[Unit III · p. 48](Hindu-Law-Printed-Index.md#sony-iii) · [Unit V Ch. 2 · p. 96 (related)](Hindu-Law-Printed-Index.md#sony-v-ch-2)
+
+> 4\. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act.
+
+[Unit II · p. 21 (related)](Hindu-Law-Printed-Index.md#sony-ii)
+
+> 5\. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ?
+
+[Unit VI Ch. 2 · p. 116](Hindu-Law-Printed-Index.md#sony-vi-ch-2) · [Unit IV · pp. 68, 69 (related)](Hindu-Law-Printed-Index.md#sony-iv)
+
+> 6\. Who are natural and testamentary guardians of a Hindu minor ? Discuss their rights and obligations.
+
+[Unit V Ch. 1 · pp. 90, 91](Hindu-Law-Printed-Index.md#sony-v-ch-1)
+
+> 7\. Explain the concept of Adoption—who may give and take in adoption.
+
+[Unit V Ch. 2 · p. 93 (related)](Hindu-Law-Printed-Index.md#sony-v-ch-2)
+
+> 8\. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ?
+
+[Unit I · p. 6](Hindu-Law-Printed-Index.md#sony-i) · [Unit III · pp. 30, 43, 51, 55 (related)](Hindu-Law-Printed-Index.md#sony-iii)
+
+> 9\. Write notes on the following :  
+> (i) Maintenance of a widowed daughter-in-law  
+> (ii) “Dependents” under Hindu Adoptions and Maintenance Act
+
+[Unit V Ch. 2 · pp. 97, 99 (related)](Hindu-Law-Printed-Index.md#sony-v-ch-2)
+
+[↑ Choose a paper](#paper-index)
+
+<a id="paper-summer-2024"></a>
+
+## Summer 2024 · CBCS NEP · 11034
+
+[Open the scan](Previous-Year-Papers/Summer-2024-NEP-11034.pdf)
+
+### Q1 · 20 marks
+
+**1. Write short notes on (any four) :**
+
+> (a) Maintenance of dependants
+
+[Unit V Ch. 2 · pp. 97, 99](Hindu-Law-Printed-Index.md#sony-v-ch-2)
+
+> (b) Registration of Marriage under Hindu Law
+
+[Unit II · p. 16](Hindu-Law-Printed-Index.md#sony-ii)
+
+> (c) Judicial Separation
+
+[Unit II · p. 18](Hindu-Law-Printed-Index.md#sony-ii)
+
+> (d) Mitakshara Joint Family – Formation and Incidents
+
+[Unit III · pp. 30, 33, 34 (related)](Hindu-Law-Printed-Index.md#sony-iii)
+
+> (e) Gifts and Wills
+
+[Unit IV · pp. 83, 87](Hindu-Law-Printed-Index.md#sony-iv)
+
+> (f) Powers and Duties of Testamentary Guardians.
+
+[Unit V Ch. 1 · p. 91](Hindu-Law-Printed-Index.md#sony-v-ch-1)
+
+### Q2–Q9 · 10 marks each
+
+> 2\. What are conditions of a valid adoption under Hindu Adoption and Maintenance Act, 1956 ?
+
+[Unit V Ch. 2 · p. 93](Hindu-Law-Printed-Index.md#sony-v-ch-2)
+
+> 3\. Discuss constitutional validity of Section 9 of Hindu Marriage Act.
+
+[Unit II · p. 17 (related)](Hindu-Law-Printed-Index.md#sony-ii)
+
+> 4\. Describe various sources of Hindu Law.
+
+[Unit I · p. 3](Hindu-Law-Printed-Index.md#sony-i)
+
+> 5\. What do you mean by Debt ? Explain the Doctrine of Pious obligation.
+
+[Unit III · pp. 48, 50 (related)](Hindu-Law-Printed-Index.md#sony-iii)
+
+> 6\. How property of Hindu Male is devolved according to Hindu Succession Act.
+
+[Unit IV · pp. 65, 67](Hindu-Law-Printed-Index.md#sony-iv)
+
+> 7\. Explain the concept of maintenance. In which circumstances wife is entitled to maintenance by residing separate from Husband.
+
+[Unit V Ch. 2 · p. 97 (related)](Hindu-Law-Printed-Index.md#sony-v-ch-2)
+
+> 8\. What are various kinds of Guardians ? Explain the powers and Duties of Natural Guardian.
+
+[Unit V Ch. 1 · pp. 90, 91, 92](Hindu-Law-Printed-Index.md#sony-v-ch-1)
+
+> 9\. Write an exhaustive note on need for Uniform Civil Code in India.
+
+[Unit VI Ch. 1 · p. 113](Hindu-Law-Printed-Index.md#sony-vi-ch-1)
 
 [↑ Choose a paper](#paper-index)
 

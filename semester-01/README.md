@@ -10,7 +10,7 @@ The five written subjects are in the order shown in the [Winter 2026 timetable](
 
 3. **[Constitutional Law I](constitutional-law-i/README.md)** · [Unit I answers](constitutional-law-i/Constitution-I-Unit-01-Features-of-the-Constitution.md) · [70 PYQs](constitutional-law-i/Constitution-I-PYQs.md) · [PDF with scans](constitutional-law-i/Constitution-I-Sony-Index-PYQ-Map.pdf) · [Winter archive](constitutional-law-i/03-Constitutional-Law-I.pdf)
 
-4. **[Family Law I (Hindu Law)](hindu-law/README.md)** · [Past papers PDF](hindu-law/04-Hindu-Law.pdf) · 2 papers
+4. **[Family Law I (Hindu Law)](hindu-law/README.md)** · [Past papers PDF](hindu-law/04-Hindu-Law.pdf) · 4 NEP papers
 
 5. **[Legal Language & Legal Writing](legal-language-and-legal-writing/README.md)** · [Past papers PDF](legal-language-and-legal-writing/05-Legal-Language-and-Legal-Writing.pdf) · 1 paper
 
