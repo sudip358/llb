@@ -1,6 +1,6 @@
 # Family Law I · Unit II · Hindu Marriage Act, 1955
 
-**RTMNU · Semester I · Answers 2.4 and 2.9** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Cases](#cases)
+**RTMNU · Semester I · Answers 2.4, 2.9 and 2.6–2.7** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Cases](#cases) · [Restitution](#restitution) · [Defences](#defences)
 
 ## 23 mapped question entries
 
@@ -15,8 +15,8 @@ The 21 primary entries and two Unit V cross-references are kept distinct. Novemb
 | 2.5 | Summer 2025 Q1(d) | 5 inferred | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar | Unit II · p. 16 (related) |
 | 2.5 | Summer 2024 Q1(b) | 5 inferred | (b) Registration of Marriage under Hindu Law | Unit II · p. 16 |
 | 2.5 | November 2023 Q1(d) | 5 inferred | (d) Seema Vs. Aswini Kumar Case. | Unit II · p. 16 (related) |
-| 2.6–7 | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
-| 2.6–7 | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
+| [2.6–7](#restitution) | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
+| [2.6–7](#restitution) | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
 | 2.8 + 2.10 | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
 | 2.8 | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
 | 2.8 | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
@@ -73,6 +73,8 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 **Exam distinction:** Under Section 11 remember 1–4–5. A breach of Section 5(ii) is a ground under Section 12, not Section 11. Do not treat every age violation as automatically void.
 
 **2.9 · Winter 2025 Q4:** Section 11 declares (145); Section 12 annuls (IMFP). Yamunabai: first marriage continued, second void. Section 16 protects qualifying children.
+
+**2.6–2.7 · Section 9:** Prove withdrawal; the withdrawing spouse proves the excuse. Sareetha: no. Harvinder: yes. Saroj Rani: upheld; no physical force.
 
 <a id="checklist"></a>
 
@@ -1501,7 +1503,790 @@ We will prepare the detailed Section 16 answer separately, including succession 
 | Yamanaji Jadhav | 2002 | Prove custom | Reuse Unit I |
 | Dolly Rani | 2024 | Certificate without ceremony | 2.4, 2.5 |
 | Yamunabai | 1988 | Second marriage | 2.4, 2.9 |
+| T. Sareetha | 1983 | Privacy challenge; struck down | 2.6 · AP High Court |
+| Harvinder Kaur | 1983 | Companionship, not compulsion | 2.6 · Delhi High Court |
+| Saroj Rani | 1984 | Consent decree; upheld | 2.6–2.7 · Supreme Court |
 
 **Only one new priority judgment for Section 2.9 — Yamunabai.**
 
 **Exam tip:** Start with the legal effect. Give 145 and IMFP, then the special time limits and the Yamunabai decision.
+
+---
+
+<a id="restitution"></a>
+
+# 2.6–2.7 — Restitution of Conjugal Rights ⭐
+## Defences and Constitutional Validity
+
+**Hindu Marriage Act, 1955 | Section 9 | Sony Notes: Page 17 | 10 Marks**
+
+## Original Previous Year Questions
+
+| Examination | Original Question | Marks |
+|---|---|---:|
+| Summer 2025 Q2 | What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | 10 |
+| Summer 2024 Q3 | Discuss constitutional validity of Section 9 of Hindu Marriage Act. | 10 |
+
+Both questions and their marks have been verified against the original examination scans.
+
+**One master answer will cover both questions.**
+
+This topic is particularly important because it appeared in two consecutive summer examinations.
+
+---
+
+# What does this question mean?
+
+The examiner wants to know:
+
+1. What rights do a husband and wife have regarding each other's companionship?
+2. What happens if one spouse leaves the other without a reasonable excuse?
+3. Can the other spouse approach the court?
+4. What defences are available to the wife?
+5. Does this provision violate Fundamental Rights?
+6. What has the Supreme Court decided?
+
+---
+
+# First Understand the Concept
+
+## Meaning of Restitution of Conjugal Rights
+
+| Word | English Meaning | Hindi Meaning |
+|---|---|---|
+| Restitution | Restoration | Wapas laana |
+| Conjugal | Relating to marriage | Vivaah se sambandhit |
+| Rights | Legal entitlements | Adhikar |
+| Conjugal rights | Rights to marital companionship | Pati-patni ke saath rehne aur saath paane ka adhikar |
+
+### Simple Definition
+
+Restitution of conjugal rights is a legal remedy through which one spouse may approach the court when the other spouse withdraws from marital companionship without a reasonable excuse.
+
+### Practical Example
+
+Rahul and Priya are legally married.
+
+Priya leaves Rahul without any reasonable excuse and refuses to resume married life.
+
+Rahul wants to continue the marriage.
+
+```text
+             Rahul + Priya
+             Valid Marriage
+                    ↓
+         Priya Withdraws from
+          Marital Companionship
+                    ↓
+          No Reasonable Excuse
+                    ↓
+         Rahul Approaches Court
+                    ↓
+                Section 9
+                    ↓
+        Court May Grant Restitution
+```
+
+The same remedy is available to Priya if Rahul withdraws without reasonable excuse.
+
+**Section 9 is available to both husband and wife.**
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 375 words, excluding headings.**
+
+## 1. Meaning and Object
+
+Conjugal rights are the mutual rights of spouses to each other's company and companionship. Restitution means restoration.
+
+Section 9 of the Hindu Marriage Act, 1955 allows either spouse to seek restoration of married life when the other withdraws without reasonable excuse.
+
+## 2. Conditions and Procedure
+
+1. **Valid marriage:** A valid marriage must exist between the parties.
+
+2. **Withdrawal:** The petitioner (spouse approaching the court) must establish that the other spouse has withdrawn from marital companionship. Living at different addresses alone does not prove withdrawal.
+
+3. **Jurisdiction:** The aggrieved spouse may petition the district court. Where a Family Court has jurisdiction, the petition goes there.
+
+4. **Burden of proof:** Under the Explanation to Section 9, the spouse who withdrew must prove any reasonable excuse relied upon.
+
+5. **Satisfaction of court:** The court must be satisfied that the allegations are true and that no legal ground prevents relief. Under Section 23, it must consider whether the petitioner is taking advantage of their own wrong and attempt reconciliation wherever possible.
+
+## 3. Defences
+
+A wife may show that she left because of cruelty, violence or a genuine fear for her safety.
+
+She may also establish that her husband expelled her. In that case, she can dispute the allegation that she withdrew.
+
+The same principles protect either spouse.
+
+## 4. Constitutional Validity
+
+The challenge concerned equality under Article 14 and personal liberty, dignity and privacy under Article 21.
+
+### A. T. Sareetha v. T. Venkata Subbaiah (1983)
+
+**Facts:** A husband sought restitution against his wife.
+
+**Judgment:** The Andhra Pradesh High Court struck down Section 9.
+
+**Principle:** Judicial pressure to resume intimate life could violate privacy and bodily autonomy (control over one's body).
+
+### B. Harvinder Kaur v. Harmander Singh (1983)
+
+**Facts:** A wife appealed against a restitution decree obtained by her husband.
+
+**Judgment:** The Delhi High Court upheld Section 9.
+
+**Principle:** Restoring companionship is different from compelling sexual intercourse.
+
+### C. Saroj Rani v. Sudarshan Kumar Chadha (1984)
+
+**Facts:** The wife obtained a restitution decree by consent. The husband later sought divorce after marital life did not resume.
+
+**Judgment:** The Supreme Court upheld Section 9 against challenges under Articles 14 and 21.
+
+**Principle:** The remedy gives spouses an opportunity to reconcile. Under Order XXI Rule 32 of the Code of Civil Procedure, wilful disobedience despite an opportunity to comply may lead to attachment of property, not physical compulsion.
+
+## 5. Conclusion
+
+Section 9 provides a civil remedy to restore companionship. It does not authorise forced intimacy or override a reasonable excuse for living apart.
+
+---
+
+# Detailed Understanding — Section 9
+
+## A. Essential Conditions
+
+There are five important conditions to remember.
+
+### Memory Trick — VWRCN
+
+| Letter | Condition | Meaning |
+|---|---|---|
+| **V** | Valid marriage | A legally recognised marriage exists. |
+| **W** | Withdrawal | One spouse has withdrawn from the other's society. |
+| **R** | Reasonable excuse absent | There is no sufficient justification. |
+| **C** | Court satisfied | The court accepts the truth of the petition. |
+| **N** | No legal bar | No legal ground prevents the relief. |
+
+```text
+                Valid Marriage
+                      ↓
+         Withdrawal from Companionship
+                      ↓
+          No Reasonable Excuse
+                      ↓
+              Court Satisfied
+                      ↓
+                No Legal Bar
+                      ↓
+           Restitution May Be Granted
+```
+
+🧠 **Hindi Memory:**
+
+> Shaadi valid hai, saathi chala gaya, wajah nahi hai, court santusht hai, kanooni rukawat nahi hai.
+
+(The marriage is valid, a spouse has withdrawn, there is no reasonable excuse, the court is satisfied and there is no legal obstacle.)
+
+---
+
+# B. What Is Withdrawal from Society?
+
+Here, the word **society** does not mean the general public.
+
+It means the company, companionship and shared matrimonial life of the other spouse.
+
+## Important Distinction
+
+| Living Separately | Withdrawal from Society |
+|---|---|
+| Physical separation | Withdrawal from marital companionship |
+| May be temporary | Depends on intention and conduct |
+| May occur due to employment or education | May occur through unjustified refusal to continue married life |
+| Not automatically a ground under Section 9 | May justify a Section 9 petition |
+
+## Illustration — Same Couple, Different Situations
+
+| Situation | Legal Position |
+|---|---|
+| Priya works in Mumbai while Rahul works in Nagpur, by mutual agreement. | Not automatically withdrawal. |
+| Priya temporarily stays with her parents for medical treatment. | May be reasonably justified. |
+| Priya leaves because Rahul physically assaults her. | Reasonable excuse may be established. |
+| Priya refuses marital companionship without justification. | Section 9 may apply. |
+| Rahul throws Priya out of the house. | Rahul cannot simply blame Priya for living separately. |
+
+```text
+             Spouses Living Apart
+                      │
+         ┌────────────┴─────────────┐
+         │                          │
+   Employment, Safety        Unjustified Withdrawal
+   or Other Valid Cause      from Married Life
+         │                          │
+  Restitution May Be         Restitution May Be
+        Refused                   Granted
+```
+
+### Golden Concept
+
+> Physical separation and withdrawal from marital companionship are not necessarily the same thing.
+
+🧠 **Hindi:**
+
+> Door rehna aur rishta chhodna alag baatein hain.
+
+(Living apart is different from withdrawing from the marriage.)
+
+---
+
+# C. Burden of Proof — Very Important ⭐
+
+**Burden of proof** means the responsibility of proving a particular fact before the court.
+
+Under Section 9, both parties have different responsibilities.
+
+| Petitioner | Respondent who withdrew |
+|---|---|
+| Person approaching the court | Person against whom the petition is filed |
+| Establishes marriage and withdrawal | Establishes the reasonable excuse relied upon |
+| Example: Rahul | Example: Priya |
+
+## Illustration
+
+Rahul approaches the court and alleges that Priya has withdrawn from his society.
+
+Priya argues that Rahul regularly assaulted her.
+
+```text
+              Rahul Files Petition
+                       ↓
+           Rahul Establishes Marriage
+                 and Withdrawal
+                       ↓
+             Priya Claims Cruelty
+                       ↓
+             Priya Proves Excuse
+                       ↓
+          Court May Refuse Restitution
+```
+
+| Question | Who must prove it? |
+|---|---|
+| Was there a valid marriage? | Petitioner, if disputed |
+| Did the other spouse withdraw? | Petitioner |
+| Was there a reasonable excuse? | Spouse who withdrew |
+
+🧠 **Memory Trick:**
+
+> Jo court gaya, woh withdrawal prove karega.  
+> Jo alag hua, woh apni wajah prove karega.
+
+(The person approaching the court establishes withdrawal. The withdrawing spouse establishes the justification.)
+
+---
+
+<a id="defences"></a>
+
+# 2.7 — Defences Available to a Wife Against Restitution
+
+**Sony Notes: Page 17**
+
+There is no separate direct PYQ on this heading in our available papers. However, it is an important part of the Summer 2025 master answer.
+
+A wife cannot be compelled to return merely because her husband has filed a petition.
+
+She may oppose the petition on the following grounds.
+
+## 1. Cruelty
+
+If the husband subjects the wife to physical or mental cruelty, she may have a reasonable excuse to live separately.
+
+**Example:** Rahul regularly assaults and threatens Priya.
+
+## 2. Apprehension of Danger
+
+Apprehension means a reasonable fear of harm.
+
+If returning to the matrimonial home would expose the wife to a genuine threat to her life or safety, restitution may be refused.
+
+## 3. Expulsion from Matrimonial Home
+
+If the husband himself forces the wife to leave, he cannot simply claim that she voluntarily withdrew from his society.
+
+## 4. Conduct of the Husband
+
+Serious misconduct, persistent humiliation or other circumstances making cohabitation unreasonable may provide a defence, depending on the evidence.
+
+## 5. Absence of a Valid Marriage
+
+If the alleged marriage is legally void, the foundation for seeking restitution as spouses may be absent.
+
+**Reuse from Section 2.9:** Yamunabai — subsisting first marriage makes the second marriage void.
+
+## 6. Taking Advantage of His Own Wrong — Section 23(1)(a)
+
+A petitioner cannot obtain matrimonial relief by taking advantage of their own wrong.
+
+### Illustration
+
+Rahul physically assaults Priya and throws her out of the matrimonial home.
+
+He subsequently approaches the court alleging that Priya has deserted him.
+
+```text
+             Rahul Assaults Priya
+                       ↓
+            Forces Her Out of House
+                       ↓
+              Files Section 9 Case
+                       ↓
+          Section 23(1)(a) Considered
+                       ↓
+          Cannot Take Advantage of
+                 His Own Wrong
+```
+
+The court must examine his conduct before granting relief.
+
+### Memory Trick — CARE
+
+| Letter | Defence | Hindi |
+|---|---|---|
+| **C** | Cruelty | Atyachaar |
+| **A** | Apprehension of danger | Khatre ka darr |
+| **R** | Reasonable justification | Uchit wajah |
+| **E** | Expulsion | Ghar se nikaalna |
+
+**Important:** These are illustrative defences, not an exhaustive statutory list. The same legal protections apply to husbands where the facts justify them.
+
+---
+
+# D. Constitutional Validity of Section 9 ⭐⭐⭐
+
+This is the most important part for both previous-year questions.
+
+We can reuse concepts from our **Constitutional Law I preparation.**
+
+## Why Was Section 9 Challenged?
+
+The argument was that marriage does not destroy a person's Fundamental Rights.
+
+Even after marriage, a person retains:
+
+1. Personal liberty.
+2. Privacy.
+3. Human dignity.
+4. Bodily autonomy.
+5. Freedom to make intimate personal decisions.
+
+## Fundamental Rights Involved
+
+| Article | Right | Connection with Section 9 |
+|---|---|---|
+| Article 14 | Equality before law | Does the remedy create unequal or arbitrary pressure? |
+| Article 21 | Life and personal liberty | Does judicial intervention interfere with personal liberty? |
+| Article 21 | Right to privacy | Can the State interfere with intimate marital decisions? |
+| Article 21 | Human dignity | Can unwilling companionship be legally compelled? |
+
+```text
+                  SECTION 9
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+      Article 14              Article 21
+          │                       │
+       Equality             Personal Liberty
+                                  │
+                       ┌──────────┼──────────┐
+                       │          │          │
+                    Privacy    Dignity    Autonomy
+```
+
+## Meaning of Ultra Vires
+
+| Latin Word | Meaning |
+|---|---|
+| Ultra | Beyond |
+| Vires | Powers |
+
+**Ultra vires** means beyond legal authority or power.
+
+In this question, the examiner is asking whether Section 9 is unconstitutional because it violates Fundamental Rights.
+
+---
+
+# E. Arguments For and Against Section 9
+
+| Arguments Against Section 9 | Arguments Supporting Section 9 |
+|---|---|
+| It may interfere with personal liberty. | It seeks to preserve marriage. |
+| It may place pressure on intimate decisions. | It provides an opportunity for reconciliation. |
+| It may interfere with privacy. | Either spouse can apply. |
+| Financial enforcement may create indirect pressure. | A reasonable excuse is a defence. |
+| Formal equality may not prevent unequal practical effects. | Physical enforcement of marital intimacy is not authorised. |
+
+This comparison is particularly useful for **Summer 2024 Q3**, where constitutional validity is the entire question.
+
+---
+
+# F. Three Landmark Judgments — Learn Them as One Story
+
+Normally, we minimise the number of cases.
+
+However, this question specifically requires landmark judgments and involves conflicting High Court decisions. We should retain these three.
+
+## 1. T. Sareetha v. T. Venkata Subbaiah (1983)
+
+**Andhra Pradesh High Court | AIR 1983 AP 356**
+
+### Facts
+
+1. The husband filed a petition for restitution of conjugal rights.
+2. The wife challenged the constitutional validity of Section 9.
+3. She argued that the remedy interfered with her personal freedom and privacy.
+
+### Judgment
+
+The Andhra Pradesh High Court declared Section 9 unconstitutional.
+
+The Court considered judicial interference with intimate personal decisions a violation of constitutional protections.
+
+### Principle
+
+Marriage does not extinguish an individual's right to privacy, dignity and bodily autonomy.
+
+```text
+          Husband Seeks Restitution
+                       ↓
+            Wife Challenges Section 9
+                       ↓
+         Andhra Pradesh High Court
+                       ↓
+           Privacy and Liberty Concerns
+                       ↓
+            Section 9 Unconstitutional
+```
+
+🧠 **Memory: Sareetha said NO.**
+
+This was the High Court's view, not the final Supreme Court position.
+
+[Verified Judgment — T. Sareetha](https://indiankanoon.org/doc/1987982/)
+
+---
+
+## 2. Harvinder Kaur v. Harmander Singh Choudhry (1983)
+
+**Delhi High Court | AIR 1984 Delhi 66**
+
+### Facts
+
+1. The husband sought restitution of conjugal rights.
+2. The trial court granted the decree.
+3. The wife challenged the decree before the Delhi High Court.
+
+### Judgment
+
+The Delhi High Court disagreed with the Andhra Pradesh High Court and upheld Section 9.
+
+It distinguished restoration of marital companionship from compulsory sexual intercourse.
+
+### Principle
+
+The object of restitution is the restoration of marital society and companionship, rather than physical compulsion.
+
+```text
+            Husband Seeks Restitution
+                       ↓
+               Trial Court Grants
+                       ↓
+                  Wife Appeals
+                       ↓
+               Delhi High Court
+                       ↓
+               Section 9 Valid
+```
+
+🧠 **Memory: Harvinder said YES.**
+
+**Year clarification:** The judgment was delivered in November 1983 and reported in AIR 1984 Delhi 66.
+
+[Verified Judgment — Harvinder Kaur](https://indiankanoon.org/doc/191703/)
+
+---
+
+## 3. Saroj Rani v. Sudarshan Kumar Chadha (1984) ⭐
+
+**Supreme Court | AIR 1984 SC 1562**
+
+This is the most important judgment for the examination.
+
+### Facts
+
+1. The wife filed a petition for restitution of conjugal rights.
+2. A decree was passed with the husband's consent.
+3. Marital life was not restored.
+4. The husband subsequently sought divorce.
+5. The constitutional validity of Section 9 was considered by the Supreme Court.
+
+### Judgment
+
+The Supreme Court upheld Section 9.
+
+It held that:
+
+1. The provision serves the social purpose of preventing the breakdown of marriage.
+2. It gives spouses an opportunity to reconcile.
+3. Properly understood, the remedy does not violate Articles 14 and 21.
+4. Its enforcement does not authorise physical compulsion.
+
+### Principle
+
+Restitution of conjugal rights is a constitutionally permissible civil remedy intended to encourage reconciliation.
+
+```text
+           Wife Files Section 9 Petition
+                        ↓
+               Consent Decree Granted
+                        ↓
+            Married Life Does Not Resume
+                        ↓
+               Husband Seeks Divorce
+                        ↓
+                  Supreme Court
+                        ↓
+                Section 9 Upheld
+```
+
+🧠 **Memory: Saroj Rani gave the Supreme Court's YES.**
+
+[Verified Supreme Court Judgment — Saroj Rani](https://indiankanoon.org/doc/1382895/)
+
+### Case Reuse Strategy
+
+| Topic | Reusable? |
+|---|:---:|
+| Restitution of conjugal rights | ✅ |
+| Constitutional validity of Section 9 | ✅ |
+| Divorce following non-restitution | ✅ |
+| Taking advantage of one's own wrong | ✅ With factual qualification |
+| Void and voidable marriage | ❌ |
+
+---
+
+# Master Case Timeline — Most Important Diagram
+
+```text
+                     1983
+                  T. SAREETHA
+             Andhra Pradesh HC
+                        │
+              UNCONSTITUTIONAL
+                        ↓
+                     1983
+                HARVINDER KAUR
+                   Delhi HC
+                        │
+                  CONSTITUTIONAL
+                        ↓
+                     1984
+                  SAROJ RANI
+                 Supreme Court
+                        │
+                  CONSTITUTIONAL
+```
+
+## Memory Trick — SHS
+
+| Letter | Case | Court | Decision |
+|---|---|---|---|
+| **S** | Sareetha | Andhra Pradesh HC | ❌ Invalid |
+| **H** | Harvinder Kaur | Delhi HC | ✅ Valid |
+| **S** | Saroj Rani | Supreme Court | ✅ Valid |
+
+### Hindi Memory Story
+
+> Sareetha ne mana kiya.  
+> Harvinder ne haan kaha.  
+> Saroj Rani ne Supreme Court mein haan pakki kar di.
+
+(Sareetha rejected the provision, Harvinder upheld it, and Saroj Rani established the Supreme Court's position.)
+
+**Remember: NO → YES → YES.**
+
+### Modern Constitutional Development
+
+The right to privacy has received further constitutional recognition, and Section 9 has faced a fresh constitutional challenge in *Ojaswa Pathak v. Union of India*.
+
+The [Supreme Court Observer case tracker](https://www.scobserver.in/cases/ojaswa-pathak-union-of-india-challenge-to-restitution-of-conjugal-rights-case-background/) lists that challenge as pending. For examination purposes, distinguish this continuing debate from the verified holding in *Saroj Rani*.
+
+---
+
+# G. Can the Court Physically Force a Spouse to Return?
+
+**No. This is an important distinction.**
+
+A decree for restitution of conjugal rights does not authorise the police or court to physically compel marital companionship or sexual relations.
+
+## Order XXI Rule 32 — Code of Civil Procedure, 1908
+
+Where a person has an opportunity to comply with the decree but wilfully disobeys it, execution may occur through attachment of property.
+
+**Attachment of property** means a legal restriction imposed upon property through court proceedings for enforcement purposes.
+
+| Permitted | Not Permitted |
+|---|---|
+| Court decree | Forced physical return |
+| Opportunity for reconciliation | Forced sexual relations |
+| Attachment of property where legal requirements are met | Physical coercion |
+
+```text
+              Section 9 Decree
+                      ↓
+            Opportunity to Comply
+                      ↓
+             Wilful Disobedience
+                      ↓
+          Attachment of Property
+                 May Follow
+
+            NOT Physical Force
+```
+
+### Golden Line
+
+> The court may enforce a civil decree through legally permitted means, but it cannot manufacture marital consent.
+
+---
+
+# H. What Happens If the Decree Is Not Followed for One Year?
+
+## Section 13(1A)(ii) — Ground for Divorce
+
+Where there has been no restitution of conjugal rights for **one year or more** after the passing of the decree, either party may petition for divorce, subject to applicable legal requirements.
+
+```text
+           Section 9 Decree Granted
+                       ↓
+            One Year or More Passes
+                       ↓
+            No Restoration of Married Life
+                       ↓
+                Section 13(1A)(ii)
+                       ↓
+          Either Spouse May Seek Divorce
+```
+
+**Important:** Divorce is not automatic. A separate petition must be filed and the statutory conditions must be satisfied.
+
+### Connection with Saroj Rani
+
+This is exactly why we will reuse *Saroj Rani* when studying divorce.
+
+---
+
+# I. Connection with Our Previous and Upcoming Chapters
+
+| Section | Provision | Simple Memory |
+|---|---|---|
+| Section 9 | Restitution | Come back |
+| Section 10 | Judicial separation | Live separately |
+| Section 11 | Void marriage | Invalid from beginning |
+| Section 12 | Voidable marriage | Court may annul |
+| Section 13 | Divorce | End marriage |
+| Section 13B | Mutual consent divorce | Both agree |
+| Section 23 | Conditions for granting relief | Court checks conduct |
+
+## Best Memory Story — Sections 9 to 13
+
+```text
+          SECTION 9 — Come Back
+                     ↓
+       SECTION 10 — Live Separately
+                     ↓
+       SECTION 11 — Already Invalid
+                     ↓
+         SECTION 12 — Annul It
+                     ↓
+          SECTION 13 — Divorce
+```
+
+This is a memory sequence, not a compulsory legal procedure.
+
+🧠 **Hindi Memory:**
+
+> 9 — Wapas aao.  
+> 10 — Alag raho.  
+> 11 — Shaadi shuru se invalid thi.  
+> 12 — Shaadi radd karwao.  
+> 13 — Talaaq le lo.
+
+---
+
+# Examination Strategy — Both PYQs
+
+## Summer 2025 Q2 — 10 Marks
+
+Write in this order:
+
+1. Meaning of conjugal rights.
+2. Definition of restitution.
+3. Section 9 and its essential conditions.
+4. Burden of proof.
+5. Defences available to the wife.
+6. Articles 14 and 21.
+7. Three landmark judgments.
+8. Enforcement and conclusion.
+
+## Summer 2024 Q3 — 10 Marks
+
+The focus is specifically on constitutional validity.
+
+1. Brief introduction to Section 9.
+2. Right to equality under Article 14.
+3. Privacy, dignity and liberty under Article 21.
+4. Arguments against constitutionality.
+5. Arguments supporting constitutionality.
+6. T. Sareetha.
+7. Harvinder Kaur.
+8. Saroj Rani.
+9. Constitutional conclusion.
+
+Do not spend most of this answer explaining ordinary matrimonial procedure. The conflicting judgments and the Supreme Court's reasoning are central.
+
+---
+
+# ⚡ Master 30-Second Revision — 2.6–2.7
+
+| Topic | Remember |
+|---|---|
+| Restitution | Restoration |
+| Conjugal rights | Marital companionship |
+| Relevant section | 9 |
+| Who can apply? | Husband or wife |
+| Withdrawal proved by | Petitioner |
+| Reasonable excuse proved by | Withdrawing spouse |
+| Defences | CARE |
+| Constitutional articles | 14 and 21 |
+| Leading cases | SHS |
+| Sareetha | ❌ Invalid |
+| Harvinder | ✅ Valid |
+| Saroj Rani | ✅ Valid |
+| Enforcement | Order XXI Rule 32 CPC |
+| Reconciliation | Section 23 |
+| Divorce after non-restitution | Section 13(1A)(ii) |
+| Period | One year or more |
+| Physical compulsion | Not permitted |
+
+## Master Hindi Memory Trick
+
+> **9 mein wapas aao, wajah hai toh bachao.**  
+> **Sareetha NO, Harvinder YES, Saroj Rani YES.**  
+> **Ek saal tak saath nahi aaye, toh divorce ki arzi laga sakte hain.**
+
+(Section 9 seeks reunion, reasonable justification provides a defence, and one year of non-restitution after the decree may provide a ground to petition for divorce.)
