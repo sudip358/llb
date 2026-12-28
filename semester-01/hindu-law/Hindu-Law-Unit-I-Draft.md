@@ -1,10 +1,12 @@
 # Hindu Law · Unit I · Sources and schools
 
-**RTMNU · Semester I · Working draft: 1.3–1.7, including short notes**
+**RTMNU · Semester I · Working draft: 1.1–1.8, including short notes**
 
 [One-page revision](#sheet) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
 
 [Schools · 10 marks](#schools) · [Migration](#migration) · [Schools · 5 marks](#schools-short) · [Dayabhaga · 5 marks](#dayabhaga)
+
+[Nature](#nature) · [Concept of Hindu](#concept) · [Application](#application) · [Unit cases](#unit-cases)
 
 ## Previous questions · 13 entries
 
@@ -14,7 +16,7 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 |---|---|---|---|
 | Winter 2025 Q1(f) | (f) Custom as a source of Hindu Law | 5 inferred | Draft 1.4A |
 | Winter 2025 Q2 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 total | Draft 1.6–1.7 |
-| Winter 2024 Q1(a) | (a) Concept of Hindu | 5 inferred | Open |
+| Winter 2024 Q1(a) | (a) Concept of Hindu | 5 inferred | Draft 1.2 |
 | Winter 2024 Q2 | 2. Describe various sources of Hindu Law. | 10 total | Draft 1.3 |
 | Summer 2025 Q1(a) | (a) Modern sources of Hindu Law | 5 inferred | Draft 1.3A |
 | Summer 2025 Q1(f) | (f) Dayabhaga school of Hindu Law. | 5 inferred | Draft 1.6B |
@@ -1836,3 +1838,705 @@ The distinctive feature of Dayabhaga is separate ownership of defined shares des
 | Amendment effective date | 9 September 2005 |
 | Main case | Vineeta Sharma (2020) |
 | Supporting migration case | Hirabai Chauhan (1967) |
+
+---
+
+<a id="nature"></a>
+
+# 1.1, 1.2 and 1.8 — Nature, Concept and Application of Hindu Law
+
+**Unit I | Sony Notes: Pages 1 and 7**
+
+## Previous Year Questions
+
+| Examination | Question | Marks | Sony Page |
+|---|---|---:|---:|
+| Winter 2024 Q1(a) | Concept of Hindu | 5* | 1 |
+| — | Nature of Hindu Law | Supplementary topic | 1 |
+| — | Application of Hindu Law | Supplementary topic | 7 |
+
+*Five marks inferred. Nature and Application are included in your Sony Notes index but have no separate direct question in our six available papers.*
+
+We will prepare all three so that nothing from the printed index is skipped.
+
+---
+
+# 1.1 — Nature of Hindu Law
+
+**Sony Notes: Page 1 | Supplementary five-mark preparation**
+
+## What does this question mean?
+
+The examiner wants to understand:
+
+1. What is Hindu Law?
+2. How did Hindu Law originate?
+3. Is Hindu Law purely religious?
+4. How has it developed into modern law?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+Hindu Law is a system of personal law. It deals with family matters such as marriage, divorce, adoption, maintenance, guardianship and succession.
+
+## 2. Religious Origin
+
+Its early rules developed from **Dharma** (a broad idea covering duties, right conduct and moral obligations).
+
+Religious texts, commentaries and established customs influenced these rules.
+
+## 3. Different Schools
+
+Different interpretations produced schools such as Mitakshara and Dayabhaga.
+
+Their traditional rules were not identical, especially concerning ownership of family property.
+
+## 4. Codified Nature
+
+Today, legislation governs many of these subjects.
+
+- The Hindu Marriage Act, 1955 deals with marriage and divorce.
+- The Hindu Succession Act, 1956 deals with inheritance.
+- Separate Acts of 1956 deal with guardianship and with adoption and maintenance.
+
+## 5. Role of Courts and Customs
+
+Courts interpret these statutes. A custom can still matter where the law recognises it.
+
+For example, Section 7 of the Hindu Marriage Act recognises the customary marriage ceremonies of either party.
+
+## 6. Conclusion
+
+Hindu Law has religious and customary roots, but a modern dispute must be decided by applying the governing law, not by relying on tradition alone.
+
+---
+
+# Visual Explanation — Development of Hindu Law
+
+```text
+                   DHARMA
+             Religious Duties
+                      ↓
+              Shruti and Smriti
+                      ↓
+           Commentaries and Customs
+                      ↓
+           Different Schools of Law
+                      ↓
+          Legislation and Judgments
+                      ↓
+              Modern Hindu Law
+```
+
+This is a simplified development diagram. Customs and judicial interpretations continue to operate alongside legislation.
+
+## Ancient Hindu Law vs. Modern Hindu Law
+
+| Basis | Ancient Hindu Law | Modern Hindu Law |
+|---|---|---|
+| Foundation | Religion and Dharma | Legislation and recognised legal principles |
+| Main sources | Shruti, Smriti and customs | Statutes and judicial decisions |
+| Nature | Religious and customary | Largely codified |
+| Interpretation | Scholars and commentators | Courts |
+| Example | Yajnavalkya Smriti | Hindu Marriage Act, 1955 |
+
+## Illustration
+
+Suppose Rahul and Priya want to get married.
+
+| Traditional Approach | Modern Legal Approach |
+|---|---|
+| Examine traditional marriage ceremonies | Examine statutory marriage conditions |
+| Follow recognised community customs | Apply the Hindu Marriage Act |
+| Religious practices guide conduct | Section 7 recognises applicable customary ceremonies |
+
+## Memory Trick — DRSC
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **D** | Dharma | Dharm se shuruaat |
+| **R** | Religious texts | Dharmik granth |
+| **S** | Schools | Alag-alag vichar |
+| **C** | Codification | Likha hua kanoon |
+
+🧠 **Hindi Memory:**
+
+> Dharma se shuru hua, granthon mein likha gaya, scholars ne samjhaya aur Parliament ne kanoon banaya.
+
+(It originated in Dharma, developed through texts and interpretation, and was extensively codified by legislation.)
+
+### Golden Line
+
+> Hindu Law is religious in origin but largely statutory in its modern application.
+
+### 30-Second Revision — 1.1
+
+| Topic | Remember |
+|---|---|
+| Nature | Personal law |
+| Origin | Dharma |
+| Ancient sources | SSCC |
+| Modern sources | LJJ |
+| Major schools | Mitakshara and Dayabhaga |
+| Codification | 1955–1956 |
+| Customary ceremonies | Section 7 |
+
+**Case strategy:** No separate judgment is necessary for this introductory answer.
+
+---
+
+<a id="concept"></a>
+
+# 1.2 — Who Is a Hindu? ⭐
+## Concept of Hindu
+
+**Sony Notes: Page 1**
+
+| Examination | Original Question | Marks |
+|---|---|---:|
+| Winter 2024 Q1(a) | Concept of Hindu | 5* |
+
+## What does this question mean?
+
+The examiner is not simply asking who worships Hindu gods.
+
+The examiner wants to know:
+
+1. Who is legally considered Hindu for the application of Hindu personal law?
+2. Does Hindu Law apply to Buddhists, Sikhs and Jains?
+3. Can a person become Hindu through conversion?
+4. What happens when only one parent is Hindu?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+The word Hindu has a wider meaning under the Hindu Marriage Act, 1955 than in ordinary religious usage.
+
+**Section 2** identifies the persons governed by the Act.
+
+## 2. Hindus by Religion
+
+It covers Hindus by religion, including Virashaivas, Lingayats and followers of the Brahmo, Prarthana and Arya Samaj.
+
+It also applies to Buddhists, Jainas and Sikhs without changing their religious identity.
+
+## 3. Hindus by Birth and Conversion
+
+A child of two parents belonging to these religions is covered.
+
+Where only one parent belongs to such a religion, the child must be brought up in that parent's tribe, community, group or family.
+
+Converts and reconverts are also included.
+
+## 4. Other Persons and Exceptions
+
+Section 2(1)(c) covers certain other domiciled persons, subject to exceptions.
+
+Scheduled Tribe members are generally excluded unless the Central Government directs otherwise by Gazette notification.
+
+## 5. Landmark Case — Perumal Nadar v. Ponnuswami (1970)
+
+**Facts:** A son's property claim involved a dispute over his mother's conversion from Christianity to Hinduism.
+
+**Judgment:** The Supreme Court accepted the conversion without requiring a formal purification ceremony.
+
+**Principle:** Genuine intention supported by clear conduct may prove conversion.
+
+## 6. Conclusion
+
+Birth, upbringing, conversion and statutory rules determine the application of Hindu Law.
+
+---
+
+# Detailed Understanding — Section 2
+
+## A. Persons Covered Under Hindu Law
+
+```text
+            PERSONS COVERED BY HMA
+                       │
+       ┌───────────────┼────────────────┐
+       │               │                │
+   By Religion      By Birth       By Conversion
+       │               │                │
+     Hindu         Both Parents       Convert
+     Buddhist      One Parent            or
+     Jain          + Upbringing       Reconvert
+     Sikh
+                       │
+             Other Persons Under
+                Section 2(1)(c)
+```
+
+## B. Hindu by Religion — Section 2(1)(a)
+
+The Act applies to Hindus by religion in any of its forms or developments.
+
+This includes:
+
+1. Virashaiva.
+2. Lingayat.
+3. Brahmo Samaj.
+4. Prarthana Samaj.
+5. Arya Samaj.
+
+## C. Other Religions Covered — Section 2(1)(b)
+
+### Memory Trick — HBJS
+
+| Letter | Religion |
+|---|---|
+| **H** | Hindu |
+| **B** | Buddhist |
+| **J** | Jain |
+| **S** | Sikh |
+
+**Important:** Buddhists, Jains and Sikhs retain their separate religious identities. They are included within the application of these Hindu personal law statutes.
+
+Do not write that they lose their religious identity.
+
+---
+
+# D. Hindu by Birth — Most Important Illustration
+
+## Situation 1 — Both Parents Are Hindu
+
+```text
+        Hindu Father + Hindu Mother
+                     │
+                   Child
+                     ↓
+          Covered Under Section 2
+```
+
+The child is covered irrespective of whether the parents were legally married, subject to applicable statutory exceptions.
+
+---
+
+## Situation 2 — Father Hindu, Mother Christian
+
+```text
+      Hindu Father + Christian Mother
+                       │
+                     Child
+                       │
+       ┌───────────────┴──────────────┐
+       │                              │
+ Brought Up in Hindu          Brought Up Solely
+ Family or Community           as a Christian
+       │                              │
+   Covered Under               Not Automatically
+   the Explanation             Covered by This Rule
+```
+
+The upbringing of the child becomes important when only one parent belongs to a qualifying religion.
+
+---
+
+## Situation 3 — Mother Hindu, Father Muslim
+
+```text
+       Muslim Father + Hindu Mother
+                       │
+                     Child
+                       ↓
+           Brought Up as Member of
+             Mother's Hindu Family
+                       ↓
+           Covered Under Section 2
+```
+
+The relevant statutory rule does not distinguish between a Hindu father and a Hindu mother.
+
+---
+
+## Situation 4 — Parents Belong to Different Covered Religions
+
+```text
+         Sikh Father + Jain Mother
+                      │
+                    Child
+                      ↓
+           Both Parents Belong to
+             Covered Religions
+                      ↓
+              Act Applicable
+```
+
+## Master Comparison
+
+| Father | Mother | Upbringing | Application |
+|---|---|---|---|
+| Hindu | Hindu | — | ✅ Covered |
+| Hindu | Sikh | — | ✅ Covered |
+| Buddhist | Jain | — | ✅ Covered |
+| Hindu | Christian | Hindu family | ✅ Covered |
+| Hindu | Christian | Christian family only | Not automatically covered under the one-parent rule |
+| Muslim | Hindu | Hindu family | ✅ Covered |
+
+*These illustrations assume no separate statutory exclusion applies.*
+
+🧠 **Hindi Memory:**
+
+> Dono covered hain toh birth ka rule. Ek covered hai toh parvarish bhi dekho.
+
+(When both parents are covered, apply the birth rule. When only one is covered, examine upbringing too.)
+
+---
+
+# E. Hindu by Conversion and Reconversion
+
+## 1. Conversion
+
+Conversion means adopting a religion different from one's previous religion.
+
+**Example:** A Christian person genuinely adopts Hinduism.
+
+## 2. Reconversion
+
+Reconversion means returning to one's former religion.
+
+**Example:** A person originally Hindu converts to another religion and subsequently returns to Hinduism.
+
+```text
+           CONVERSION             RECONVERSION
+
+            Christian                 Hindu
+                ↓                       ↓
+              Hindu                 Christian
+                                        ↓
+                                      Hindu
+```
+
+## Essential Considerations
+
+1. Genuine intention to adopt the religion.
+2. Conduct clearly supporting that intention.
+3. Evidence showing actual acceptance of the religion.
+4. Mere declaration without genuine intention may be insufficient.
+5. Compliance with any applicable statutory requirements must also be considered.
+
+---
+
+# Landmark Case — Perumal Nadar v. Ponnuswami (1970) ⭐
+
+**Citation: AIR 1971 SC 2352**
+
+## Facts
+
+1. Perumal Nadar was a Hindu.
+2. He married Annapazham, who came from a Christian family.
+3. Their marriage was performed according to Hindu rites.
+4. Their son subsequently claimed a share in joint family property.
+5. The validity of the mother's conversion to Hinduism became an important issue.
+
+## Legal Issue
+
+Whether a person can validly convert to Hinduism without performing a formal purification ceremony.
+
+## Judgment
+
+The Supreme Court held that:
+
+1. A formal purification ceremony is not invariably necessary for conversion to Hinduism.
+2. Genuine intention to adopt Hinduism is important.
+3. Conduct clearly expressing that intention can establish conversion.
+4. The conversion was accepted on the evidence before the Court.
+
+## Principle
+
+A bona fide intention (genuine intention made in good faith), accompanied by unequivocal conduct (clear conduct leaving no reasonable doubt), may establish conversion to Hinduism.
+
+## Case Flowchart
+
+```text
+          Woman from Christian Family
+                       ↓
+              Adopts Hinduism
+                       ↓
+           Marriage According to
+                Hindu Rites
+                       ↓
+           Son Claims Property
+                       ↓
+           Conversion Challenged
+                       ↓
+               Supreme Court
+                       ↓
+       Genuine Intention + Clear Conduct
+                       ↓
+            Conversion Recognised
+```
+
+🧠 **Memory Trick — IC**
+
+| Letter | Meaning |
+|---|---|
+| **I** | Intention |
+| **C** | Conduct |
+
+> Sirf bolna kaafi nahi, iraada aur vyavahar bhi dikhna chahiye.
+
+(A mere declaration is insufficient; genuine intention and conduct should support it.)
+
+### Case Reuse Strategy
+
+| Topic | Reuse |
+|---|---|
+| Concept of Hindu | ✅ |
+| Who is a Hindu? | ✅ |
+| Application of Hindu Law | ✅ |
+| Conversion and reconversion | ✅ |
+| Hindu marriage involving conversion | ✅ Where conversion is disputed |
+| General divorce grounds | ❌ |
+
+**Only one new case to memorise for this group of questions.**
+
+[Verified Supreme Court Judgment — Perumal Nadar v. Ponnuswami](https://indiankanoon.org/doc/1421679/)
+
+---
+
+## Golden Line — 1.2
+
+> For the application of Hindu personal law, the term Hindu has a wider statutory meaning than its ordinary religious meaning.
+
+## Examination Strategy
+
+For a five-mark question on **Concept of Hindu**, write:
+
+1. Meaning and Section 2.
+2. HBJS.
+3. Birth and upbringing.
+4. Conversion and reconversion.
+5. Scheduled Tribe exception.
+6. Perumal Nadar case.
+7. Conclusion.
+
+## ⚡ 30-Second Revision — 1.2
+
+| Topic | Remember |
+|---|---|
+| Relevant provision | Section 2, HMA |
+| Religions | HBJS |
+| Both qualifying parents | Birth |
+| One qualifying parent | Birth + upbringing |
+| Conversion | Intention + Conduct |
+| Exception | Scheduled Tribes |
+| Case | Perumal Nadar (1970) |
+| Case memory | Christian woman → Hindu marriage → Property |
+
+---
+
+<a id="application"></a>
+
+# 1.8 — Application of Hindu Law
+
+**Sony Notes: Page 7 | Supplementary five-mark preparation**
+
+## What does this question mean?
+
+Although similar to Section 1.2, the emphasis here is slightly different.
+
+| Who is a Hindu? | Application of Hindu Law |
+|---|---|
+| Who falls within the legal category? | Which persons are governed by a particular Act? |
+| Personal status | Scope of legislation |
+| Birth and conversion | Inclusion, exclusion and exceptions |
+
+We can reuse most of the same provisions and the same case.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+To decide whether Hindu Law applies, first identify the subject of the dispute and the relevant Act.
+
+For marriage, Section 2 of the Hindu Marriage Act, 1955 is the starting point.
+
+## 2. Persons Covered by Religion
+
+Section 2(1)(a) covers Hindus by religion in any of its forms.
+
+Clause (b) includes Buddhists, Jainas and Sikhs.
+
+## 3. Birth and Conversion
+
+The Explanation covers children of two qualifying parents, whether born within or outside marriage.
+
+If only one parent qualifies, the child's upbringing in that parent's tribe, community, group or family matters.
+
+Converts and reconverts are included.
+
+## 4. Other Persons — Section 2(1)(c)
+
+Clause (c) covers other persons domiciled in India who are not Muslim, Christian, Parsi or Jewish by religion, unless it is proved that Hindu Law or an associated custom would not otherwise have governed them in the relevant matters.
+
+## 5. Exception — Section 2(2)
+
+Section 2(2) generally excludes members of Scheduled Tribes unless the Central Government directs otherwise by notification in the Official Gazette.
+
+## 6. Conclusion
+
+Section 2(3) gives the word Hindu this wider meaning for the Act.
+
+Coverage determines which law applies; it does not by itself establish a valid marriage.
+
+---
+
+# Detailed Understanding — Persons Not Generally Covered
+
+### Memory Trick — MCPJ
+
+| Letter | Religion |
+|---|---|
+| **M** | Muslim |
+| **C** | Christian |
+| **P** | Parsi |
+| **J** | Jew |
+
+These religions are expressly excluded from the residual category under Section 2(1)(c).
+
+### HBJS vs. MCPJ
+
+```text
+              HINDU MARRIAGE ACT
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+       Covered              Excluded from the
+       Religions             Residual Category
+          │                         │
+         HBJS                      MCPJ
+          │                         │
+        Hindu                     Muslim
+       Buddhist                  Christian
+        Jain                      Parsi
+        Sikh                       Jew
+```
+
+**Important:** A person originally belonging to another religion may subsequently come within the Act through a legally established conversion.
+
+---
+
+# Scheduled Tribe Exception — Section 2(2)
+
+Even if a person follows Hindu religious practices, membership of a Scheduled Tribe requires separate consideration.
+
+```text
+             Scheduled Tribe Member
+                       │
+          Central Government Notification
+           Making the Act Applicable?
+                       │
+           ┌───────────┴───────────┐
+          YES                      NO
+           │                        │
+     Act Applicable          Generally Excluded
+     As Notified             Under Section 2(2)
+```
+
+**Illustration:** A person belongs to a constitutionally recognised Scheduled Tribe and follows Hindu customs.
+
+The Hindu Marriage Act does not automatically apply merely because of those practices. The statutory exception and any relevant notification must be examined.
+
+---
+
+# Important Section Numbers Across Four Acts ⭐
+
+Read the Acts in this order: marriage, succession, guardianship, adoption.
+
+| Act | Year | Application Provision |
+|---|---:|---|
+| Hindu Marriage Act | 1955 | Section 2 |
+| Hindu Succession Act | 1956 | Section 2 |
+| Hindu Minority and Guardianship Act | 1956 | Section 3 |
+| Hindu Adoptions and Maintenance Act | 1956 | Section 2 |
+
+**Remember:** Three Acts use Section 2; the Hindu Minority and Guardianship Act uses **Section 3**.
+
+Remember:
+
+```text
+            APPLICATION OF HINDU LAW
+                       │
+        ┌─────────┬────┴────┬─────────┐
+        │         │         │         │
+     Marriage Succession Guardianship Adoption
+        │         │         │         │
+        2         2         3         2
+```
+
+🧠 **Memory Trick — 2232**
+
+> Guardian alag hai — uska Section 3 hai.
+
+(Guardianship is the exception; its application provision is Section 3.)
+
+The detailed wording and exceptions must be checked under the particular Act governing the dispute.
+
+**Section references:** [Marriage §2](https://indiankanoon.org/doc/590166/) · [Succession §2](https://indiankanoon.org/doc/37219/) · [Guardianship §3](https://indiankanoon.org/doc/190718436/) · [Adoption §2](https://indiankanoon.org/doc/839212/)
+
+---
+
+# Complete Section 2 Revision — Hindu Marriage Act
+
+| Section | Provision | Memory |
+|---|---|---|
+| 2(1)(a) | Hindu by religion | Hindu |
+| 2(1)(b) | Buddhist, Jain and Sikh | BJS |
+| 2(1)(c) | Other qualifying domiciled persons | Residual category |
+| Explanation (a) | Both qualifying parents | Birth |
+| Explanation (b) | One qualifying parent and relevant upbringing | Parvarish |
+| Explanation (c) | Conversion and reconversion | IC |
+| 2(2) | Scheduled Tribe exception | Notification |
+| 2(3) | Extended statutory meaning of Hindu | Wider meaning |
+
+## Case — Perumal Nadar (1970) — Reuse
+
+- **Facts:** A woman's conversion from Christianity to Hinduism was disputed in a property case.
+- **Judgment:** The Supreme Court accepted evidence of genuine intention and conduct without requiring a formal purification ceremony.
+- **Principle:** Conversion may be established through genuine intention and unequivocal conduct.
+
+**No additional case required.**
+
+### Golden Line
+
+> The application of Hindu Law depends upon the relevant statutory provisions, religious status, upbringing, conversion and applicable exceptions.
+
+### ⚡ 30-Second Revision — 1.8
+
+| Topic | Remember |
+|---|---|
+| Covered religions | HBJS |
+| Residual exclusions | MCPJ |
+| One qualifying parent | Upbringing |
+| Conversion | IC |
+| Scheduled Tribes | Section 2(2) |
+| Four application sections | 2232 |
+| Case | Perumal Nadar |
+
+[Legal source — Hindu Marriage Act, 1955, Section 2](https://indiankanoon.org/doc/590166/)
+
+---
+
+<a id="unit-cases"></a>
+
+# Unit I — Minimum Case Law Revision So Far
+
+We are keeping the number of judgments as low as possible.
+
+| Case | Year | Memory | Applicable Sections |
+|---|---:|---|---|
+| Yamanaji H. Jadhav | 2002 | Divorce deed | 1.3, 1.4, 1.5 |
+| Vineeta Sharma | 2020 | Daughter's birthright | 1.6, 1.7 and future Units III–IV |
+| Perumal Nadar | 1970 | Conversion | 1.2, 1.8 |
+| Hirabai Chauhan | 1967 | Migration | 1.7 — Supporting case |
+| Hem Singh | 1954 | Directory custom | 1.9 — Upcoming |
