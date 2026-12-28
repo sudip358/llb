@@ -1,16 +1,16 @@
 # Hindu Law · Unit I · Sources and schools
 
-**RTMNU · Semester I · Working draft: 1.1–1.8, including short notes**
+**RTMNU · Semester I · Working draft: 1.1–1.9, including short notes**
 
 [One-page revision](#sheet) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
 
 [Schools · 10 marks](#schools) · [Migration](#migration) · [Schools · 5 marks](#schools-short) · [Dayabhaga · 5 marks](#dayabhaga)
 
-[Nature](#nature) · [Concept of Hindu](#concept) · [Application](#application) · [Unit cases](#unit-cases)
+[Nature](#nature) · [Concept of Hindu](#concept) · [Application](#application) · [Factum Valet](#factum-valet) · [Unit cases](#unit-cases)
 
 ## Previous questions · 13 entries
 
-Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 marks are inferred. “Open” means the full answer is not in this draft.
+Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 marks are inferred. Summer 2025 Q8 still needs Unit III.
 
 | Paper | Question | Marks | Coverage |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 | Summer 2024 Q4 | 4. Describe various sources of Hindu Law. | 10 total | Draft 1.3 |
 | November 2023 Q1(a) | (a) Schools of HINDU LAW. | 5 inferred | Draft 1.6A |
 | November 2023 Q2 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | 10 total | Draft 1.4–1.5 |
-| November 2022 Q1(f) | (f) Doctrine of Factum Valet. | 5 inferred | Open |
+| November 2022 Q1(f) | (f) Doctrine of Factum Valet. | 5 inferred | Draft 1.9 |
 | November 2022 Q2 | 2. Explain in detail the various schools of Hindu Law. | 10 total | Draft 1.6–1.7 |
 | November 2022 Q3 | 3. Describe in detail the sources of Hindu Law. | 10 total | Draft 1.3 |
 
@@ -2529,7 +2529,7 @@ The detailed wording and exceptions must be checked under the particular Act gov
 
 <a id="unit-cases"></a>
 
-# Unit I — Minimum Case Law Revision So Far
+# Unit I — Case Law Index
 
 We are keeping the number of judgments as low as possible.
 
@@ -2539,4 +2539,403 @@ We are keeping the number of judgments as low as possible.
 | Vineeta Sharma | 2020 | Daughter's birthright | 1.6, 1.7 and future Units III–IV |
 | Perumal Nadar | 1970 | Conversion | 1.2, 1.8 |
 | Hirabai Chauhan | 1967 | Migration | 1.7 — Supporting case |
-| Hem Singh | 1954 | Directory custom | 1.9 — Upcoming |
+| Hem Singh | 1954 | Directory custom | 1.9 |
+
+
+---
+
+<a id="factum-valet"></a>
+
+# 1.9 — Doctrine of Factum Valet
+
+**Unit I | Sony Notes: Page 8 | 5 Marks**
+
+## Previous Year Question
+
+| Examination | Question | Marks |
+|---|---|---:|
+| November 2022 Q1(f) | Doctrine of Factum Valet. | 5* |
+
+*Five marks inferred. November 2022 examination scheme unconfirmed.*
+
+## What does this question mean?
+
+Suppose an act has already been performed, but a particular traditional rule was not followed.
+
+1. Does that automatically make the act invalid?
+2. Can the completed act still be recognised by law?
+3. What happens if a compulsory legal condition was violated?
+
+The answer depends on whether the rule was **directory (advisory) or mandatory (compulsory).**
+
+---
+
+# First Understand the Latin Meaning
+
+## Factum Valet
+
+| Latin Word | English Meaning | Hindi Meaning |
+|---|---|---|
+| **Factum** | Act already done | Kiya hua kaam |
+| **Valet** | It stands or remains valid | Maanya hai |
+
+The doctrine is traditionally associated with the maxim:
+
+**Factum valet quod fieri non debuit.**
+
+Meaning: An act which ought not to have been done may nevertheless remain valid once completed.
+
+**However, this does not mean that every illegal act becomes legal merely because it has been completed.**
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+**Answer length: Approximately 170 words**
+
+## 1. Meaning
+
+Factum means an act done, and valet means it stands.
+
+Under traditional Hindu Law, a completed act may remain valid despite departure from a rule that merely recommends how the act should be performed.
+
+## 2. Application of the Doctrine
+
+A **directory rule** gives guidance. Failure to follow it does not necessarily invalidate the act.
+
+A **mandatory rule** lays down an essential legal requirement. The doctrine cannot cure its breach.
+
+## 3. Illustration
+
+A custom may recommend adopting a close relative.
+
+If this is only a preference, selecting a more distant relative does not by itself invalidate an otherwise valid adoption.
+
+## 4. Landmark Case — Hem Singh v. Harnam Singh (1954)
+
+**Facts:** An adoption was challenged because the person adopted was a distant relative rather than a near relative.
+
+**Judgment:** The Supreme Court upheld the adoption under the applicable Punjab custom. The preference for a near relative was directory.
+
+**Principle:** A preference is not the same as a prohibition.
+
+## 5. Present Position and Conclusion
+
+Today, Section 5 of the Hindu Adoptions and Maintenance Act, 1956 makes an adoption contrary to Chapter II void.
+
+Completion alone cannot make such an adoption valid.
+
+---
+
+# Detailed Understanding and Visual Explanation
+
+## 1. Directory Rule vs. Mandatory Rule ⭐
+
+This is the most important part of the entire question.
+
+| Basis | Directory Rule | Mandatory Rule |
+|---|---|---|
+| Meaning | Advisory or recommendatory rule | Compulsory legal requirement |
+| Nature | Should ordinarily be followed | Must be followed |
+| Hindi | Salah | Anivarya shart |
+| Effect of violation | Act may remain valid | Breach of an essential validity condition defeats the act |
+| Factum Valet | May apply | Cannot cure the violation |
+| Example | Historical customary preference for a near relative | Essential statutory conditions of adoption |
+
+```text
+              RULE NOT FOLLOWED
+                      │
+         ┌────────────┴────────────┐
+         │                         │
+    Directory Rule           Mandatory Rule
+         │                         │
+      Advisory                 Compulsory
+         │                         │
+    Act May Remain          Doctrine Cannot
+         Valid              Cure the Breach
+         │                         │
+   Factum Valet May         Factum Valet
+         Apply              Does Not Apply
+```
+
+🧠 **Hindi Memory:**
+
+> Salah nahi maani toh kaam bach sakta hai.  
+> Kanooni shart nahi maani toh Factum Valet nahi bacha sakta.
+
+(Ignoring advice may leave an act valid. Ignoring an essential legal condition cannot be cured by Factum Valet.)
+
+---
+
+# 2. Practical Illustration — Adoption
+
+Let us understand both situations using the same family.
+
+Suppose Ram wants to adopt a child.
+
+## Situation A — Directory Rule
+
+A traditional family custom recommends adopting a close relative.
+
+However, Ram adopts a more distant relative while satisfying all compulsory legal requirements.
+
+```text
+                    RAM
+                     │
+         Wants to Adopt a Child
+                     │
+          ┌──────────┴──────────┐
+          │                     │
+     Close Relative      Distant Relative
+       Preferred              Adopted
+                                  │
+                     All Mandatory Conditions
+                            Satisfied
+                                  ↓
+                       Adoption May Be Valid
+```
+
+Since the preference was merely directory, the adoption is not automatically invalid.
+
+## Situation B — Mandatory Rule
+
+Suppose Ram merely signs an adoption document, but the essential act of actually giving and taking the child never occurs.
+
+```text
+                      RAM
+                       ↓
+              Adoption Document
+                    Signed
+                       ↓
+            No Actual Giving and
+               Taking of Child
+                       ↓
+            Section 11(vi) Violated
+                       ↓
+               Adoption Invalid
+```
+
+Factum Valet cannot cure the absence of a mandatory statutory requirement.
+
+---
+
+# 3. Modern Statutory Position
+
+## Hindu Adoptions and Maintenance Act, 1956
+
+Remember these sections because we will reuse them in **Unit V — Adoption.**
+
+| Section | Provision |
+|---|---|
+| **5** | Adoptions regulated by the Act; contrary adoption void |
+| **6** | Requisites of a valid adoption |
+| **7** | Capacity of a male Hindu to adopt |
+| **8** | Capacity of a female Hindu to adopt |
+| **9** | Persons capable of giving a child in adoption |
+| **10** | Persons who may be adopted |
+| **11** | Other conditions for valid adoption |
+| **12** | Effects of adoption |
+
+## Section 11(vi) — Important Distinction
+
+| Requirement | Legal Position |
+|---|---|
+| Actual giving and taking of the child with the required intention | Mandatory |
+| Datta Homam (traditional religious fire ceremony) | Not essential to validity under the Act |
+
+```text
+                 ADOPTION
+                     │
+        ┌────────────┴────────────┐
+        │                         │
+   Giving and Taking          Datta Homam
+        │                         │
+     Mandatory                Not Essential
+        │                         │
+   Cannot Be Omitted          May Be Omitted
+```
+
+**Important:** Datta Homam is expressly made non-essential by the statute. It is an illustration of how the law distinguishes essential conditions from optional ceremonies, not a situation requiring Factum Valet to override the Act.
+
+---
+
+# 4. Landmark Case — Hem Singh v. Harnam Singh (1954)
+
+**Citation: AIR 1954 SC 581**
+
+## A. Facts
+
+1. An adoption took place under the customary law applicable to the community concerned in Punjab.
+2. The adopted person was a distant relative.
+3. The applicable customary rule expressed a preference for adopting a near relative.
+4. The validity of the adoption was challenged.
+
+## B. Legal Issue
+
+Whether an adoption becomes invalid merely because a customary preference for selecting a near relative was not followed.
+
+## C. Judgment
+
+The Supreme Court held that:
+
+1. The preference for adopting a near relative under the applicable custom was directory.
+2. The rule was not an absolute prohibition against adopting a distant relative.
+3. The adoption was therefore valid.
+
+## D. Principle
+
+Non-compliance with a merely directory rule does not necessarily invalidate a completed act.
+
+## Case Flowchart
+
+```text
+           Preference for Near Relative
+                        ↓
+              Distant Relative Adopted
+                        ↓
+               Adoption Challenged
+                        ↓
+                 Supreme Court
+                        ↓
+             Rule Merely Directory
+                        ↓
+                  Adoption Valid
+```
+
+🧠 **Memory Trick:**
+
+> Hem Singh → Door ka rishtedaar → Adoption valid.
+
+(Hem Singh → Distant relative → Adoption upheld.)
+
+**Historical distinction:** This judgment was delivered in 1954, before the Hindu Adoptions and Maintenance Act, 1956. It should not be used to override the present statutory conditions.
+
+[Verified Supreme Court Judgment — Hem Singh v. Harnam Singh](https://indiankanoon.org/doc/1239692/)
+
+---
+
+# 5. Essential Conditions of Factum Valet
+
+For examination purposes, remember the following:
+
+1. **Completed act:** The act must already have been performed.
+2. **Directory rule:** The departure must concern a merely recommendatory rule.
+3. **No mandatory violation:** An essential legal condition must not have been breached.
+4. **No statutory prohibition:** The act must not be prohibited by applicable legislation.
+5. **Otherwise valid:** The act must satisfy its remaining legal requirements.
+
+### Memory Trick — CDA
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **C** | Completed act | Kaam ho gaya |
+| **D** | Directory rule | Sirf salah thi |
+| **A** | Act otherwise valid | Baaki shartein poori hain |
+
+```text
+           Completed Act
+                 +
+           Directory Rule
+                 +
+         Otherwise Valid
+                 ↓
+          FACTUM VALET
+```
+
+---
+
+# 6. Connection with Our Previous Answers
+
+| Previous Topic | Connection |
+|---|---|
+| 1.3 Sources of Hindu Law | Traditional rules and customs |
+| 1.4 Kinds of Customs | Family and community practices |
+| 1.5 Valid Custom | Recognition and limits of custom |
+| Unit II — Marriage | Distinction between essential and non-essential requirements |
+| Unit V — Adoption | Statutory validity of adoption |
+
+## Can We Reuse Yamanaji Jadhav Instead?
+
+Not as the principal authority for Factum Valet.
+
+| Yamanaji Jadhav | Hem Singh |
+|---|---|
+| Whether a customary right was proved | Whether a customary rule was mandatory |
+| Customary divorce | Customary adoption |
+| Custom must be established | Directory preference may be disregarded |
+| 2002 | 1954 |
+
+Both concern customs, but they establish different legal principles.
+
+Therefore, retaining **Hem Singh** is preferable to forcing the reuse of an unrelated judgment.
+
+---
+
+# Golden Line for Examination
+
+> The Doctrine of Factum Valet may cure a departure from a directory rule, but it cannot validate an act prohibited by mandatory law.
+
+🧠 **Simplest Hindi Memory Trick**
+
+> Salah todo toh bach sakte ho, kanooni shart todo toh nahi.
+
+(A departure from a recommendation may be excused; breach of an essential legal condition cannot.)
+
+---
+
+# Examination Writing Strategy
+
+| Order | What to Write |
+|---|---|
+| 1 | Latin meaning of Factum Valet |
+| 2 | Definition of doctrine |
+| 3 | Directory vs. mandatory rule |
+| 4 | Adoption illustration |
+| 5 | Hem Singh case |
+| 6 | Section 5, HAMA, 1956 |
+| 7 | Conclusion |
+
+**Do not write that every completed act becomes valid.** That would be legally incorrect.
+
+---
+
+# ⚡ 30-Second Revision — 1.9
+
+| Topic | Remember |
+|---|---|
+| Factum | Act done |
+| Valet | It stands |
+| Application | Directory rules |
+| Limitation | Mandatory rules |
+| Case | Hem Singh |
+| Year | 1954 |
+| Memory | Distant relative |
+| Relevant legislation | HAMA, 1956 |
+| Section 5 | Contrary adoption void |
+| Section 11(vi) | Actual giving and taking |
+| Datta Homam | Not essential |
+| Memory trick | CDA |
+
+[Legal source — Hindu Adoptions and Maintenance Act, 1956](https://indiankanoon.org/doc/946025/)
+
+---
+
+# Unit I — Final Case Law Strategy
+
+We have now prepared all nine Sony Notes topics using **five selected judgments**.
+
+| Priority | Case | Year | Memory | Application |
+|---|---|---:|---|---|
+| 🔴 | Yamanaji H. Jadhav | 2002 | Divorce deed | Validity and proof of custom |
+| 🔴 | Vineeta Sharma | 2020 | Daughter's birthright | Mitakshara and coparcenary |
+| 🔴 | Perumal Nadar | 1970 | Conversion | Who is Hindu |
+| 🟠 | Hem Singh | 1954 | Distant relative | Factum Valet |
+| 🟠 | Hirabai Chauhan | 1967 | Migration | Effect of migration |
+
+### Master Case Memory Story
+
+> **Yamanaji** ne divorce ka riwaaz prove karne ko kaha.  
+> **Vineeta** ko property mein barabar adhikar mila.  
+> **Perumal** mein conversion ka sawaal aaya.  
+> **Hem Singh** ne door ke rishtedaar ko adopt karne ka principle samjhaya.  
+> **Hirabai** mein migration ka sawaal aaya.

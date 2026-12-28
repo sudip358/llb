@@ -12,9 +12,9 @@ Use this order, topic numbering and printed page references for revision and pre
 
 [Study draft](Hindu-Law-Unit-I-Draft.md) · [Printable PDF](Hindu-Law-Unit-I-Draft.pdf) · [One-page revision](Hindu-Law-Unit-I-Draft.md#sheet)
 
-[1.1 Nature](Hindu-Law-Unit-I-Draft.md#nature) · [1.2 Concept of Hindu](Hindu-Law-Unit-I-Draft.md#concept) · [1.8 Application](Hindu-Law-Unit-I-Draft.md#application) · [Unit cases](Hindu-Law-Unit-I-Draft.md#unit-cases)
+[1.1 Nature](Hindu-Law-Unit-I-Draft.md#nature) · [1.2 Concept of Hindu](Hindu-Law-Unit-I-Draft.md#concept) · [1.8 Application](Hindu-Law-Unit-I-Draft.md#application) · [1.9 Factum Valet](Hindu-Law-Unit-I-Draft.md#factum-valet) · [Unit cases](Hindu-Law-Unit-I-Draft.md#unit-cases)
 
-Prepared: **1.3 Sources**, **1.3A Modern sources**, [1.4–1.5 Sources and custom](Hindu-Law-Unit-I-Draft.md#custom) and [1.4A Custom · 5 marks](Hindu-Law-Unit-I-Draft.md#custom-short). [1.6–1.7 Schools and migration](Hindu-Law-Unit-I-Draft.md#schools) · [Schools short note](Hindu-Law-Unit-I-Draft.md#schools-short) · [Dayabhaga](Hindu-Law-Unit-I-Draft.md#dayabhaga). Summer 2025 Q8 still needs the Unit III material.
+Prepared: **1.3 Sources**, **1.3A Modern sources**, [1.4–1.5 Sources and custom](Hindu-Law-Unit-I-Draft.md#custom) and [1.4A Custom · 5 marks](Hindu-Law-Unit-I-Draft.md#custom-short). [1.6–1.7 Schools and migration](Hindu-Law-Unit-I-Draft.md#schools) · [Schools short note](Hindu-Law-Unit-I-Draft.md#schools-short) · [Dayabhaga](Hindu-Law-Unit-I-Draft.md#dayabhaga). All nine Sony headings have study notes. Of 13 linked PYQ entries, 12 have full answers. Summer 2025 Q8 still requires Unit III on joint property, partition and reunion.
 
 [84 question options · CSV](Hindu-Law-84-PYQ-Tracker.csv) · [91 Sony headings · CSV](Hindu-Law-91-Topic-Tracker.csv)
 
