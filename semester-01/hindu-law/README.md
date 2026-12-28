@@ -8,6 +8,12 @@ RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
 
 **84 paper options · 91 numbered Sony topics · 328 pages of unit notes.** The four separate revision books add 113 pages. Read the [six papers in Markdown](Hindu-Law-PYQs.md) for question wording. Use the [answer map](Hindu-Law-PYQ-Answer-Map.md) to jump from any question to its full answer, fast revision cue and page numbers.
 
+**Read the full answers in Markdown:** [I · Sources and schools](Hindu-Law-Unit-I-Draft.md) · [II · Marriage and divorce](Hindu-Law-Unit-II-Draft.md) · [III · Joint family and partition](Hindu-Law-Unit-III.md) · [IV · Inheritance](Hindu-Law-Unit-IV.md) · [V · Guardianship, adoption and support](Hindu-Law-Unit-V.md) · [VI · Family Courts and reforms](Hindu-Law-Unit-VI.md)
+
+**Plain-English exam answers.** Read “What does this question mean?”, then the numbered answer. Use the legal term in your exam and explain it in your own words. The paper questions keep their original wording.
+
+**Example:** [Factum Valet: advice or a compulsory rule?](Hindu-Law-Unit-I-Draft.md#factum-valet) · [Quick revision](Hindu-Law-Fast-Revision-All-Units.md#topic-1-10) · [Section memory](Hindu-Law-Section-Memory-and-Amendments.md#origins)
+
 **[Simple case notes](Hindu-Law-Minimum-Cases.md)** · [Printable guide](Hindu-Law-Minimum-Cases.pdf) · [Find a case by topic](Hindu-Law-Minimum-Cases.md#case-finder) · [Yamanaji example](Hindu-Law-Minimum-Cases.md#case-cases1)
 
 Start with the **12 priority cases on pages 2–5** of the case guide. Page 6 is the recall chart. Each case has **Facts → Judgment → Principle**, a Roman Hindi memory trick with its English meaning, and a golden line. Select a case name in the unit tables or quick sheets to open the short note. In the case guide, select its title to read the judgment.
@@ -45,7 +51,7 @@ These are alternate views of the same material, **not extra study pages**. All t
 | [V · Guardianship, adoption and maintenance](Hindu-Law-Unit-V.md) | [43 pp.](Hindu-Law-Unit-V.pdf) | 13 | 18 | [p. 4](Hindu-Law-Unit-V.md#sheet) | [p. 40](Hindu-Law-Fast-Revision-All-Units.md#recap-5) |
 | [VI · Family Courts, reform and dispute resolution](Hindu-Law-Unit-VI.md) | [24 pp.](Hindu-Law-Unit-VI.pdf) | 8 | 9 | [p. 3](Hindu-Law-Unit-VI.md#sheet) | [p. 46](Hindu-Law-Fast-Revision-All-Units.md#recap-6) |
 
-The “Sheet” number refers to the **unit PDF**. “Fast recap” refers to the separate **fast-revision PDF**. The links open the corresponding text. Unit I and II retain `Draft` in their filenames so earlier links keep working; both units have complete study editions.
+“Sheet” is the page in the **unit PDF**. “Fast recap” is the page in the **fast-revision PDF**. Select a link to read the matching notes. Units I and II are complete. Their filenames still say `Draft` so older links keep working.
 
 - **Question count:** one row per paper option, including the two dowry essays without separate Sony headings. Seven options are taught in two unit books but counted only once. [How the totals reconcile](Hindu-Law-PYQ-Answer-Map.md#verified).
 - **Coverage basis:** all six transcribed papers, including the two November reprints. Only the four confirmed CBCS NEP papers are used for recurrence. These frequencies are not predictions. Sony numbers are printed topic starts, not pages in the study PDFs.
@@ -92,7 +98,7 @@ Prepared: **1.3 Sources**, **1.3A Modern sources**, [1.4–1.5 Sources and custo
 
 ## Unit II · Hindu Marriage Act, 1955
 
-[23 mapped questions](Hindu-Law-Unit-II-Draft.md) · [One-page revision](Hindu-Law-Unit-II-Draft.md#sheet) · [2.4 Essentials](Hindu-Law-Unit-II-Draft.md#essentials) · [Printable PDF](Hindu-Law-Unit-II-Draft.pdf)
+[25 questions: 23 mapped plus 2 on dowry](Hindu-Law-Unit-II-Draft.md) · [One-page revision](Hindu-Law-Unit-II-Draft.md#sheet) · [2.4 Essentials](Hindu-Law-Unit-II-Draft.md#essentials) · [Printable PDF](Hindu-Law-Unit-II-Draft.pdf)
 
 Winter 2025 Q3 and [Q4 · Void and voidable marriages](Hindu-Law-Unit-II-Draft.md#void) are prepared. [2.6–2.7 Restitution and defences](Hindu-Law-Unit-II-Draft.md#restitution) covers Summer 2025 Q2 and Summer 2024 Q3. [2.8 Judicial separation](Hindu-Law-Unit-II-Draft.md#separation) covers Winter 2024 Q4 and November 2023 Q3; [2.8A](Hindu-Law-Unit-II-Draft.md#separation-short) covers Summer 2024 Q1(c). All 19 headings have notes. Includes [all four divorce answers](Hindu-Law-Unit-II-Draft.md#a2-10), [consent](Hindu-Law-Unit-II-Draft.md#a2-11), [wife’s maintenance across statutes](Hindu-Law-Unit-II-Draft.md#a2-18a) and the [two additional dowry questions](Hindu-Law-Unit-II-Draft.md#a2-d). [Complete case table](Hindu-Law-Unit-II-Draft.md#all-cases).
 
@@ -112,13 +118,13 @@ All 22 printed headings. [Male intestacy](Hindu-Law-Unit-IV.md#a4-6) · [2005 ch
 
 [Study notes](Hindu-Law-Unit-V.md) · [PDF](Hindu-Law-Unit-V.pdf) · [Questions](Hindu-Law-Unit-V.md#pyqs) · [One-page sheet](Hindu-Law-Unit-V.md#sheet) · [Cases](Hindu-Law-Unit-V.md#cases)
 
-Both chapters and all 13 topics. [Natural and testamentary guardians](Hindu-Law-Unit-V.md#a5-1-4) · [Valid adoption](Hindu-Law-Unit-V.md#a5-2-1) · [40/20 problem](Hindu-Law-Unit-V.md#a5-2-1d) · [Wife living apart](Hindu-Law-Unit-V.md#a5-2-3) · [Widowed daughter-in-law](Hindu-Law-Unit-V.md#a5-2-3a) and [dependants](Hindu-Law-Unit-V.md#a5-2-4). The mixed questions also have both limbs here.
+Both chapters and all 13 topics. [Natural and testamentary guardians](Hindu-Law-Unit-V.md#a5-1-4) · [Valid adoption](Hindu-Law-Unit-V.md#a5-2-1) · [40/20 problem](Hindu-Law-Unit-V.md#a5-2-1d) · [Wife living apart](Hindu-Law-Unit-V.md#a5-2-3) · [Widowed daughter-in-law](Hindu-Law-Unit-V.md#a5-2-3a) and [dependants](Hindu-Law-Unit-V.md#a5-2-4). Both parts of the mixed questions are here.
 
 ## Unit VI · Family Courts, reform and dispute resolution
 
 [Study notes](Hindu-Law-Unit-VI.md) · [PDF](Hindu-Law-Unit-VI.pdf) · [Questions](Hindu-Law-Unit-VI.md#pyqs) · [One-page sheet](Hindu-Law-Unit-VI.md#sheet) · [Cases](Hindu-Law-Unit-VI.md#cases)
 
-All eight topics and ten linked questions. [Family Courts](Hindu-Law-Unit-VI.md#a6-1-1) · [Jurisdiction](Hindu-Law-Unit-VI.md#a6-1-2) · [Conciliation](Hindu-Law-Unit-VI.md#a6-1-3) · [UCC](Hindu-Law-Unit-VI.md#a6-1-5) · [Maharashtra and central succession reforms](Hindu-Law-Unit-VI.md#a6-2-1) · [NGOs and Lok Adalats](Hindu-Law-Unit-VI.md#a6-2-3). Summer 2025 Q5 is also in Unit IV and is counted once.
+All eight topics and ten linked questions (nine here and one shared with Unit IV). [Family Courts](Hindu-Law-Unit-VI.md#a6-1-1) · [Jurisdiction](Hindu-Law-Unit-VI.md#a6-1-2) · [Conciliation](Hindu-Law-Unit-VI.md#a6-1-3) · [UCC](Hindu-Law-Unit-VI.md#a6-1-5) · [Maharashtra and central succession reforms](Hindu-Law-Unit-VI.md#a6-2-1) · [NGOs and Lok Adalats](Hindu-Law-Unit-VI.md#a6-2-3). Summer 2025 Q5 is also in Unit IV and is counted once.
 
 ## Previous-year papers
 

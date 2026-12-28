@@ -4,7 +4,7 @@
 
 **RTMNU · Three-year LL.B. · Semester I · CC-1.4**
 
-Name the Act before the section. A number by itself is not an answer. Read the recall line, picture the example, then add the qualification that changes the result.
+Start with the name of the Act, then give the section. Read the memory cue, picture the example and ask which fact could change the answer.
 
 | Open a page | PDF | Memory cue |
 | --- | --- | --- |
@@ -30,9 +30,9 @@ Name the Act before the section. A number by itself is not an answer. Read the r
 | [Amendments and dates at a glance](#timeline) | 21 | All units · timeline |
 | [Cover-and-recall chart](#memtest) | 22 | Final check |
 
-**Start here:** If the paper asks about a joint family, open the property pages. If it says “dies intestate”, identify the estate, then choose the male or female route. If it says “wife”, ask whether she needs support, separation or dissolution.
+**Start here:** Joint family? Go to the property pages. “Dies intestate” means dies without a valid will. List the property, then use the rules for a man or a woman. If the question mentions a wife, ask what she wants: support, separation or divorce.
 
-**Key:** § means section. A decimal number such as 5.2.1 is a lesson link, not a provision. This is a memory aid, not a reproduction of entire statutes. Use the question map to open the full answers.
+**Key:** § means section. A number like 5.2.1 points to a lesson, not a law. This guide helps you remember the main rules. Use the question map for complete answers.
 
 [Fast revision](Hindu-Law-Fast-Revision-All-Units.md) · [Cases](Hindu-Law-Minimum-Cases.md) · [Answer map](Hindu-Law-PYQ-Answer-Map.md)
 
@@ -44,10 +44,10 @@ Name the Act before the section. A number by itself is not an answer. Read the r
 
 | Read in this order | Application | Keep this detail |
 |---|---|---|
-| Hindu Marriage Act (HMA) | §2 | Both parties must fall within the Act for an HMA marriage. |
-| Hindu Succession Act (HSA) | §2 | Do not insert HMA’s express domicile wording into HSA §2(1)(c). |
-| Hindu Minority and Guardianship Act (HMGA) | §3 | Section 2 instead says the Act supplements the Guardians and Wards Act. |
-| Hindu Adoptions and Maintenance Act (HAMA) | §2 | The Explanation also addresses certain abandoned children or children of unknown parentage brought up in a covered faith. |
+| Hindu Marriage Act (HMA) | §2 | For a marriage under this Act, it must cover both people. |
+| Hindu Succession Act (HSA) | §2 | HSA §2(1)(c) does not repeat the HMA wording about domicile (permanent legal home). |
+| Hindu Minority and Guardianship Act (HMGA) | §3 | Its §2 says to read it with the Guardians and Wards Act. |
+| Hindu Adoptions and Maintenance Act (HAMA) | §2 | The Explanation also covers certain abandoned children and children whose parents are unknown, if raised in a religion the Act covers. |
 
 ```text
 Marriage    Succession    Guardianship    Adoption
@@ -57,10 +57,10 @@ Marriage    Succession    Guardianship    Adoption
 
 ### For “Concept of Hindu” use HMA §2
 
-1. **HBJS:** Hindus in their recognised forms, Buddhists, Jains and Sikhs. Coverage is statutory, not a change of religious identity.
-2. **Parentage:** both qualifying parents, or one qualifying parent plus upbringing in that parent’s tribe, community, group or family. Add conversion or reconversion. *[Perumal](Hindu-Law-Minimum-Cases.md#case-per)*: clear actions can prove a genuine change of faith.
-3. **Residual clause:** other domiciled persons who are not Muslim, Christian, Parsi or Jewish by religion, subject to contrary proof concerning prior Hindu law or usage. This is not a blanket religious definition.
-4. **Exception:** members of Scheduled Tribes generally excluded unless the Central Government otherwise directs by Gazette notification. Check the particular Act.
+1. **HBJS:** Hindus, Buddhists, Jains and Sikhs. The Act can apply without changing anyone’s religion.
+2. **Children:** Both parents belong to these groups, or only one does and the child grows up in that parent’s tribe, community, group or family. Include people who join or return to the religion. *[Perumal](Hindu-Law-Minimum-Cases.md#case-per)*: actions can show a genuine change of faith.
+3. **HMA §2(1)(c):** Other people domiciled in India who are not Muslim, Christian, Parsi or Jewish may be covered. They can show that neither Hindu law nor a related custom would otherwise have applied. This is not a definition of anyone’s faith.
+4. **Exception:** The Acts generally exclude Scheduled Tribe members unless the Central Government issues a Gazette notification. Read the wording of the particular Act.
 
 > *Shaadi pehle, baaki teen baad mein. Beech mein guardian ka teen.* (Marriage first, then the other three Acts. Guardianship is the one with Section 3.)
 
@@ -72,15 +72,15 @@ Marriage    Succession    Guardianship    Adoption
 
 ## Sources, custom and schools
 
-**SSCC**: Shruti (heard), Smriti (remembered), commentaries and digests (explain and collect), custom (accepted binding practice). **LJJ**: legislation, judicial decisions, justice/equity/good conscience in a genuine gap.
+**SSCC:** Shruti (heard), Smriti (remembered), commentaries and digests (explain and collect), custom (a practice treated as law). **LJJ:** legislation, judgments, justice/equity/good conscience when no rule gives an answer.
 
 | HMA provision | Memory image | Rule to write |
 |---|---|---|
-| §3(a) | A long unbroken line | Long, continuous, uniform, binding, certain, reasonable, consistent with public policy. Family custom must not have stopped. |
-| §4 | The statute on top | Earlier rules yield on covered matters unless preserved. |
-| §§5(iv)–(v) | Two keys | A permitting custom governing **each** party is needed for the relevant kinship exception. |
-| §7 | Either family’s rites | Applicable customary ceremonies of **either** party. Seven steps only where included. |
-| §29(2) | Divorce deed questioned | A recognised right of dissolution may survive. Prove the custom, not merely the signature. |
+| §3(a) | A long unbroken line | People must follow a binding rule in the same way for years. It must be clear, reasonable and consistent with public policy. A family must not have given it up. |
+| §4 | The Act on top | For matters the Act covers, follow it unless it keeps the old rule. |
+| §§5(iv)–(v) | Two keys | A custom allowing prohibited relatives or sapindas to marry must apply to **both** people. |
+| §7 | Either family’s rites | Follow **either** person’s recognised ceremonies. Take seven steps if those ceremonies require them. |
+| §29(2) | Divorce deed questioned | A right to divorce under a recognised custom may continue. Prove the custom, not just the signature. |
 
 ### BBMM versus DDD
 
@@ -91,9 +91,9 @@ Dayabhaga: Jimutavahana → Death → Definite share
 Migration → test origin and proof of change, not address alone
 ```
 
-**Factum valet — CDA:** completed act, directory rule, act otherwise valid. A departure from advice may be excused; a mandatory legal defect cannot. In HAMA §11(vi), actual giving and taking is required, datta homam is not. A contrary adoption is void under §5.
+**Factum valet — CDA:** Completed act, Directory rule (only advice), Act otherwise valid. Ignoring a guideline may be excused. Missing a compulsory step is different. HAMA §11(vi) requires actual giving and taking, not datta homam (fire ceremony). Section 5 makes an adoption against Chapter II void.
 
-**Quick contrasts:** Daughters now share equally in a Mitakshara coparcenary. The birthright does not extend automatically to all parental assets. Migration does not itself change schools.
+**Quick contrasts:** A daughter has the same Mitakshara coparcenary rights as a son. That does not give either child a right by birth in everything a parent owns. Moving house does not by itself change schools.
 
 > *Rishton ke liye dono, rasmon ke liye kisi ek ka riwaaz.* (For kinship exceptions, both parties; for ceremonies, either party’s applicable custom.)
 
@@ -109,11 +109,11 @@ Migration → test origin and proof of change, not address alone
 
 | Letter | Condition | One detail that changes the answer |
 |---|---|---|
-| S | Spouse · §5(i) | No spouse living in a subsisting marriage. A separation decree is not a divorce. |
-| M | Mind · §5(ii) | Inability to consent from unsoundness, the stipulated disorder affecting fitness for marriage and procreation, or recurrent attacks of insanity. Diagnosis alone is not enough. |
+| S | Spouse · §5(i) | Neither person can still be married to a living spouse. Judicial separation is not divorce. |
+| M | Mind · §5(ii) | Can each give valid consent? Check unsoundness of mind, a mental disorder making a person unfit for marriage and having children, or “recurrent attacks of insanity”. A diagnosis alone is not enough. |
 | A | Age · §5(iii) | Bridegroom 21, bride 18. Do not put age in §11’s void list. |
-| P | Prohibited relationship · §5(iv) | Test the statutory relationship under §3(g), including specified relationships by marriage, not just a shared ancestor. |
-| S | Sapindas · §5(v) | Count each person as one. Trace each line independently. |
+| P | Prohibited relationship · §5(iv) | Check the relatives listed in §3(g). Some are related by marriage, not by a common ancestor. |
+| S | Sapindas · §5(v) | Draw both family lines separately. Start each person at one. |
 
 ```text
 §3(f) · Generation count, not number of people in a house
@@ -121,11 +121,11 @@ Mother’s line:  self 1 → mother 2 → grandparent 3
 Father’s line:  self 1 → father 2 → 3 → 4 → ancestor 5
 ```
 
-One may be the other’s lineal ancestor within the limit, or a common ancestor must fall within the limit for each. Check both relationship bars and each applicable exception.
+Is one person a direct ancestor of the other within the limit? Or do they share an ancestor within **both** limits? Check prohibited degrees separately. For either exception, the custom must allow this marriage for both people.
 
-**Section 7:** solemnisation. If the rites require saptapadi, the seventh step completes the marriage. **Section 8:** proof by registration. Omission by itself does not invalidate a duly solemnised HMA marriage; registration does not supply missing essential rites.
+**Section 7:** solemnisation (performing the wedding ceremonies). If the couple’s ceremonies include saptapadi, step seven completes the marriage. **Section 8:** registration helps prove it. Missing registration alone does not undo a valid wedding. A certificate cannot replace a required ceremony.
 
-**Historical forms:** BDAP = Brahma, Daiva, Arsha, Prajapatya. AGRP = Asura, Gandharva, Rakshasa, Paisacha. This is a classification of past practice, not permission to use force today.
+**Historical forms:** BDAP = Brahma, Daiva, Arsha, Prajapatya. AGRP = Asura, Gandharva, Rakshasa, Paisacha. These names describe the past. They do not allow anyone to use force.
 
 > *Paanch mein shartein, saat mein rasmein, aath mein saboot.* (Five sets conditions, seven deals with ceremonies, eight helps prove them.)
 
@@ -139,14 +139,14 @@ One may be the other’s lineal ancestor within the limit, or a common ancestor 
 
 | Step | Provision | Precise result |
 |---|---|---|
-| **145** | §11, read with §5(i), (iv), (v) | Spouse living, prohibited relationship, sapindas. Subject to applicable exceptions. Invalid from inception; declaration confirms it. |
-| **IMFP** | §12(1)(a)–(d) | Non-consummation owing to respondent’s impotence; §5(ii) mental condition; force or qualifying fraud; pregnancy by another at marriage. Effective unless annulled. |
-| **Age** | §5(iii), §18 and child marriage legislation | A separate legal enquiry. Not a fourth §11 ground. Age penalties and civil status are different. |
+| **145** | §11 with §5(i), (iv), (v) | Already married to a living spouse, prohibited relatives or sapindas. Check customary exceptions for the last two. Void from the start. The court confirms it. |
+| **IMFP** | §12(1)(a)–(d) | No intercourse because of the other spouse’s impotence, failure to meet §5(ii), force or qualifying fraud, pregnancy by another at marriage. Valid until a court cancels it. |
+| **Age** | §5(iii), §18 and child marriage law | Not a fourth §11 ground. Check punishment and whether the marriage is valid separately. |
 
 ### Two one-year rules under §12(2)
 
-1. **Force or fraud:** not more than a year from cessation of force or discovery of fraud. No subsequent fully consensual living as spouses after that event.
-2. **Pregnancy by another:** petitioner unaware at marriage; for a post-Act marriage institute within a year of marriage; no marital intercourse with petitioner’s consent after discovery.
+1. **Force or fraud:** File within a year of the force ending or the fraud coming to light. After that, the applicant must not have freely lived with the other person as a spouse.
+2. **Pregnancy by another:** The applicant did not know at marriage and did not consent to intercourse after finding out. For a marriage after the Act began, file within a year of the wedding.
 
 ```text
 Child marriage under the central PCMA
@@ -156,9 +156,9 @@ Child marriage under the central PCMA
           Last two: void when statutory conditions are met
 ```
 
-**PCMA** = Prohibition of Child Marriage Act, 2006. Under §3 the child party must apply before completing two years after attaining majority. Where still a minor, follow the statutory representation procedure. Check applicable State variations in a fact problem.
+**PCMA** = Prohibition of Child Marriage Act, 2006. Under §3 the person married as a child must apply before two years have passed after reaching legal adulthood. A minor applies through a guardian or next friend with the Child Marriage Prohibition Officer. Check State differences.
 
-**HMA §16:** qualifying children of a void marriage are protected without requiring a nullity decree. For annulled voidable marriages apply the statutory conception and decree rule. Property protection concerns the parents’ property, not every relative’s.
+**HMA §16:** A child of a void marriage may qualify even without a court declaration. If a court cancels a voidable marriage, check whether the child was conceived before the order and meets §16(2). The property rights concern the parents, not all relatives.
 
 > *Gyarah mein shuru se kharabi; baarah mein decree se radd.* (Eleven: void from the start; twelve: annulment by decree.)
 
@@ -172,18 +172,18 @@ Child marriage under the central PCMA
 
 | HMA | Roman Hindi | Exam meaning |
 |---|---|---|
-| 9 | Saath wapas | Seek restoration of companionship, not physical compulsion. |
-| 10 | Alag raho | Judicial separation suspends the cohabitation duty; marriage continues. The court may rescind if just and reasonable. |
-| 11–12 | Shuru ka dosh | A defect at formation: declaration of nullity or annulment. |
-| 13 | Rishta khatam | Divorce requires a legal ground and decree. |
-| 13A | Doosra upaay | The court may substitute judicial separation where just, except the specified grounds. |
-| 13B | Dono ki marzi | Mutual consent, statutory timing and consent continuing until decree. |
-| 14 | Pehla saal | Ordinarily no divorce petition in the first year of marriage. Exceptional leave is limited. |
-| 15 | Phir shaadi | After divorce, check whether appeal is unavailable, the time expired without appeal, or the appeal was dismissed. |
+| 9 | Saath wapas | Ask to resume married life. No physical force. |
+| 10 | Alag raho | Live apart but stay married. The court may cancel the separation order if fair and reasonable. |
+| 11–12 | Shuru ka dosh | Problem at marriage: the court confirms it was void or cancels it. |
+| 13 | Rishta khatam | Give a legal ground and obtain a divorce order. |
+| 13A | Doosra upaay | In some divorce cases the judge may give judicial separation instead. Check CRP below. |
+| 13B | Dono ki marzi | Meet the time limits. Both must keep agreeing until the divorce order. |
+| 14 | Pehla saal | Normally do not file for divorce in the first year. Early permission is exceptional. |
+| 15 | Phir shaadi | After divorce, check: no right to appeal, time passed without an appeal, or appeal dismissed. |
 
 ### Restitution: who proves what? · [Three Section 9 cases](Hindu-Law-Minimum-Cases.md#shs)
 
-**Petitioner:** actual withdrawal from marital companionship. **Withdrawing party:** reasonable excuse when disputed. Use CARE: cruelty, apprehension of danger, reasonable justification, expulsion. They are illustrations, not a closed statutory list. Section 23 guards against using one’s own wrong.
+**Who proves what?** The person filing proves the other spouse withdrew from married life. That spouse must prove any disputed reason for leaving. CARE: cruelty, apprehension (fear) of harm, reasonable justification, expulsion (being forced out). These are examples. Section 23 prevents anyone using their own wrongdoing to win.
 
 ```text
 Sareetha (AP) → no    Harvinder (Delhi) → yes
@@ -192,7 +192,7 @@ Saroj Rani (SC) → upheld; no forced intimacy
                  → possible §13(1A) petition, not divorce itself
 ```
 
-**CRP:** conversion, religious renunciation, presumed death. These exclude substitution under §13A on those grounds. They are not removed from a **direct** §10 petition. Direct §10 imports §13(1) and, for the wife, §13(2), not §13(1A) or §13B.
+**CRP:** conversion, religious renunciation, presumed death. On these grounds a judge cannot switch a divorce request to separation under §13A. But a spouse can still ask **directly** for separation under §10. Use §13(1) and, for a wife, §13(2). Do not add §13(1A) or §13B.
 
 **Read:** [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Saroj Rani](https://indiankanoon.org/doc/1382895/) · [Dastane](https://indiankanoon.org/doc/198827109/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/)
 
@@ -206,23 +206,23 @@ Saroj Rani (SC) → upheld; no forced intimacy
 
 | Cue | Clauses | Expand the letters |
 |---|---|---|
-| **ACD** | (i), (ia), (ib) | Adultery: voluntary intercourse outside the marriage. Cruelty: physical or mental. Desertion: continuous for at least two years immediately before petition. |
-| **CM** | (ii), (iii) | Conversion ending Hindu status. Incurable unsoundness of mind, or mental disorder of the statutory kind and extent making continued cohabitation unreasonable. |
-| **VRP** | (v), (vi), (vii) | Venereal disease in communicable form, renunciation by entering a religious order, presumed death: not heard alive for at least seven years by those who would naturally hear. |
+| **ACD** | (i), (ia), (ib) | Adultery: willing sexual intercourse with someone other than the spouse. Cruelty: physical or mental. Desertion: at least two continuous years just before filing. |
+| **CM** | (ii), (iii) | Conversion out of Hinduism. Incurable unsoundness of mind, or a mental disorder whose nature and severity make it unreasonable to expect the spouses to live together. |
+| **VRP** | (v), (vi), (vii) | A venereal disease that can spread. Giving up worldly life to join a religious order. No news of life for at least seven years from people who would normally hear. |
 
-Clause **(iv)** was omitted in 2019. Do not reinsert leprosy or renumber the later clauses. *[Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph)* struck down IPC §497. Adultery remains a ground for divorce.
+Parliament removed clause **(iv)** in 2019. Leave out leprosy but keep the later clause numbers. *[Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph)* struck down IPC §497. Adultery is still a ground for divorce.
 
 ### Two post-decree grounds · §13(1A)
 
-1. Judicial separation decree, no resumed cohabitation for one year or more.
-2. Restitution decree, no restitution for one year or more. Either spouse may petition, subject to the court’s statutory checks.
+1. The court orders judicial separation. They do not live together again for at least one year after that order.
+2. The court orders restitution. They do not resume married life for at least one year afterwards. In either case, either spouse can apply. The court still checks the legal conditions.
 
 ### Four additional grounds for wives · §13(2)
 
-- **B:** specified pre-Act plural marriage; the other wife must still be alive at petition. Not a shortcut for every modern second marriage.
+- **B:** Certain marriages before the Act involving another wife. She must still be alive when the petition is filed. Check modern second marriages separately.
 - **R:** husband guilty of rape, sodomy or bestiality since marriage.
-- **M:** qualifying maintenance decree or order despite separate residence; at least a year without resumed cohabitation **after the order**.
-- **R:** married before 15, repudiated after attaining 15 but before 18. Consummation is immaterial. The age window concerns repudiation.
+- **M:** A qualifying order gives the wife support while living apart. Count at least a year without reunion **from that order**.
+- **R:** She married before 15, then repudiated (rejected) it after turning 15 but before 18. It does not matter whether the couple had intercourse. Check the date of rejection.
 
 ```text
 13(1) eight common → 13(1A) two after decrees
@@ -241,11 +241,11 @@ Clause **(iv)** was omitted in 2019. Do not reinsert leprosy or renumber the lat
 
 | Start the clock at | Time | What it actually controls |
 |---|---|---|
-| Marriage · HMA §14 | One year | Ordinary bar on filing for divorce. Court may grant early leave for exceptional hardship to the petitioner or exceptional depravity of the respondent. |
-| Living separately · §13B(1) | At least one year | Initial consent petition. Also show inability to live together and agreement to dissolve. Addresses alone do not decide this. |
-| Joint petition · §13B(2) | Normally 6–18 months | Second motion. Six-month wait can be waived judicially where justified. It does not remove the initial separation requirement. |
-| Restitution or judicial separation decree | At least one year | No relevant reunion; §13(1A) permits a further petition. |
-| Specified maintenance order | At least one year | §13(2)(iii), wife’s separate ground. Not counted from an application or moving out. |
+| Marriage · HMA §14 | One year | Normally wait to file. Earlier permission requires exceptional hardship to the applicant or exceptional depravity (extremely bad conduct) by the other spouse. |
+| Living separately · §13B(1) | At least one year | File together. Show they cannot live together and both agree to divorce. Different addresses alone do not prove this. |
+| Joint petition · §13B(2) | Normally 6–18 months | Both ask again. A judge can excuse the six-month wait for good reasons, not the initial year of separation. |
+| Restitution or judicial separation order | At least one year | Without reunion, §13(1A) allows a separate divorce petition. |
+| Specified maintenance order | At least one year | Under §13(2)(iii), count from the order, not when the wife applied or moved out. |
 
 ```text
 Marriage → first-year restriction        §14
@@ -254,11 +254,11 @@ Separation → joint petition → second motion → decree
                                      appeal status → §15
 ```
 
-**Venue, §19:** place of marriage, respondent’s residence, last shared residence, wife-petitioner’s current residence, or petitioner’s residence where the respondent lives outside the Act’s territories or has not been heard alive for seven years by expected contacts. Check whether a Family Court has the jurisdiction locally.
+**Where to file, §19:** Check the wedding place, the other spouse’s home or the last shared home. A wife filing can also use her own home. Either spouse can file where they live if the other lives outside the area the Act covers. The same applies if those normally in contact have had no news of that spouse being alive for seven years. Check for a local Family Court.
 
-**Private hearing, §22:** HMA proceedings must be in camera. Publication is restricted. **§23:** prove the ground and check legal bars. **§§24–26:** interim support, permanent alimony, minor children. For §24 and specified pending §26 applications the sixty-day aim runs from notice service, as far as possible. **§27:** specified joint wedding presents.
+**Privacy, §22:** Hear HMA cases in camera (in private). Publication is restricted. **§23:** Prove the ground and check legal bars. **§§24–26:** support during the case, longer-term support and care of minors. For §24 and certain §26 requests on support and education, aim to decide within 60 days after the other person receives notice. **§27:** certain wedding presents owned together.
 
-**Appeal:** FCA §19(3) states thirty days. In *[Shivram Shetty](Hindu-Law-Minimum-Cases.md#case-bombay)*, the Bombay High Court applied the 90 days in HMA §28(4) to that appeal. Check the law before counting days.
+**Appeal:** FCA §19(3) says 30 days. In *[Shivram Shetty](Hindu-Law-Minimum-Cases.md#case-bombay)*, the Bombay High Court applied the 90 days in HMA §28(4) to that appeal. Identify the law before counting days.
 
 > *Ghadi kab se chali?* (Which event started the clock?)
 
@@ -272,13 +272,13 @@ Separation → joint petition → second motion → decree
 
 | Situation | Provision | Memory plus limit |
 |---|---|---|
-| During subsisting marriage | HAMA §18 | Wife’s support; examine separate residence and statutory bars. |
-| Pending HMA case | HMA §24 | Either spouse without sufficient independent income. Expenses and monthly relief. |
-| At or after HMA decree | HMA §25 | Either spouse, lump sum or periodic support. Changes and specified later events can justify revision. |
-| Neglect or refusal | BNSS §144, formerly CrPC §125 | Sufficient means and eligible wife unable to maintain herself. Includes an unremarried divorced wife. Check statutory restrictions. |
-| Domestic violence | DV Act §20 | Monetary relief including maintenance for the woman and children where the statutory basis is shown. Residence relief is distinct. |
+| While the marriage continues | HAMA §18 | Wife’s support. If she lives apart, check her reasons and any legal bar. |
+| During an HMA case | HMA §24 | Either spouse whose own income is not enough. Case expenses and monthly support. |
+| At or after an HMA decree | HMA §25 | Either spouse. One payment or regular support. Later events can justify changing the order. |
+| Neglect or refusal | BNSS §144, formerly CrPC §125 | He has enough means. She cannot support herself. A divorced wife who has not remarried may qualify. Check restrictions. |
+| Domestic violence | DV Act §20 | Money for losses, including support for the woman and children. A residence order is separate. |
 
-*[Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj)*: reveal finances and earlier orders. Check what has been awarded before ordering more for the same need. Under BNSS §144(4) check living in adultery, unjustified refusal to live together or separation by mutual consent in the applicable circumstances.
+*[Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj)*: disclose finances and earlier orders. Check what the person already receives for the same need. Under BNSS §144(4) check any relevant bar: living in adultery, refusing without good reason to live together, or living apart by mutual consent.
 
 ### Dowry Prohibition Act, 1961
 
@@ -288,8 +288,8 @@ Separation → joint petition → second motion → decree
 §6 transfer to the woman    → §8B prevention officers
 ```
 
-1. A demanded car is not made lawful by calling it a gift. For the presents exception, no demand, gifts at marriage and prescribed lists. Groom’s presents from the bride’s side must also be customary and not excessive for the giver.
-2. **BNS:** §80 dowry death requires an unnatural death within seven years of marriage and the dowry-related cruelty or harassment by the husband or his relative soon before death. §82 concerns bigamy. §§85–86 concern cruelty. A demand alone is not a dowry death.
+1. Calling a demanded car a gift does not make it legal. The exception is for wedding presents given without a demand and listed as required. Gifts to the groom from the bride’s side must also be customary and reasonable for the giver’s finances.
+2. **BNS:** For §80, look for an unnatural death within seven years of marriage. Soon before death, the husband or his relative must have caused cruelty or harassment over a dowry demand. A demand alone is not dowry death. Section 82 covers bigamy. Sections 85–86 cover cruelty.
 
 > *Pehle wajah, phir dhara; ek kharche ka do baar paisa nahin.* (Identify the basis and section; no double recovery.)
 
@@ -303,18 +303,18 @@ Separation → joint petition → second motion → decree
 
 ### Walk through one family’s house
 
-1. **Who belongs?** The joint family arises by status. A coparcenary is a narrower proprietary body. Marriage can make someone a member without making that person a coparcener. HSA §6 gives the daughter of a Mitakshara coparcener equal status by birth.
-2. **Whose asset?** Family living together does not make every asset joint. Establish an adequate joint-family nucleus (common resources capable of funding the purchase). If shown, the evidential burden can shift to the person asserting separate acquisition.
-3. **Whose earnings?** Under the Hindu Gains of Learning Act, 1930, §3, education funded by the family does not alone make earnings from that learning joint. A deliberate blending of separate property into common stock is a different event.
+1. **Who belongs?** Family ties create a joint family. A coparcenary is the smaller group with joint property rights. Marriage alone does not make a spouse a coparcener. HSA §6 gives a Mitakshara coparcener’s daughter equal rights by birth.
+2. **Who paid?** Living together does not make every asset joint. Did the family have enough shared funds (a sufficient nucleus) to buy it? If so, the person claiming to have bought it separately may need to prove that claim.
+3. **Who earned it?** Under §3 of the Hindu Gains of Learning Act, 1930, paying a child’s fees does not automatically give the family a right to that child’s earnings. Blending means the owner deliberately makes personal property joint.
 
 | Old label | Memory | When the interest arises |
 |---|---|---|
-| Apratibandha daya | No obstruction | Birth interest in qualifying property. |
-| Sapratibandha daya | Owner’s life intervenes | Succession opens later. Always test the current statute. |
+| Apratibandha daya | No obstacle | A right by birth in the property that qualifies. |
+| Sapratibandha daya | Wait for the owner’s death | Inheritance comes later. Check the law in force. |
 
 ### Who may manage or sell?
 
-**Karta:** ordinarily the senior competent coparcener; a qualifying daughter is not barred merely by sex. Manage, represent, protect, maintain and account. For alienation (transfer), look for authority: legal necessity, benefit of the estate, indispensable duties or proper consent. A genuine enquiry into necessity matters.
+**Karta:** Usually the senior coparcener able to manage. A daughter is not barred because she is a woman. Manage, represent, protect, support and keep accounts. For a transfer (alienation), check legal necessity, benefit to the property, an essential duty or proper consent. Ask whether the buyer honestly checked the need.
 
 ```text
 Trace assets → separate out individual property and liabilities
@@ -323,7 +323,7 @@ Shares identified → physical allotment, complete or partial
 Later shared shop ≠ reunion without restored joint intention
 ```
 
-**Rights:** common possession, protection from improper transfers, partition and a will of one’s own disposable interest. A divided property claim is not ownership of a chosen room before allotment.
+**Rights:** Use property together, challenge an improper transfer, demand partition and make a will for your own share. A right to a share does not mean you already own a particular room.
 
 > *Saath rehne se har cheez saajhi nahin.* (Sharing a home does not make every asset joint.)
 
@@ -337,19 +337,19 @@ Later shared shop ≠ reunion without restored joint intention
 
 | HSA subsection | Cue | Rule |
 |---|---|---|
-| 6(1) | Birth | Daughter of a Mitakshara coparcener has the same rights and liabilities as a son. Check savings for earlier transactions. |
-| 6(2) | Her interest | Held with incidents of coparcenary ownership and disposable by will. |
-| 6(3) | Death | For death after commencement compute the notional interest, then succession rather than survivorship. |
-| 6(4) | Debt | No new recovery solely on descendants’ pious obligation; apply earlier-debt savings separately. |
-| 6(5) | Earlier partition | Check the statutory evidence and the pre-20 December 2004 cut-off. Bare oral claims do not suffice. |
+| 6(1) | Birth | A Mitakshara coparcener’s daughter has the same rights and duties as a son. Check protected earlier dealings. |
+| 6(2) | Her share | She holds it as a coparcener and can leave it by will. |
+| 6(3) | Death | For a death after the change, imagine partition first. Then pass the deceased’s share by succession, not survivorship. |
+| 6(4) | Debt | For new debts, the old family duty alone is not enough. Check earlier debts separately. |
+| 6(5) | Earlier partition | Check proof and the cut-off of 20 December 2004. Saying “we divided it orally” is not enough. |
 
 ### Old debt versus new debt
 
-Traditional pious obligation concerned a son, grandson or great-grandson and qualifying ancestral debt. **Avyavaharika** means tainted in origin by illegality or immorality. A commercial loss alone is not proof. For a pre-commencement debt, test protected creditor rights and relevant alienations. The creditor-right saving concerns qualifying descendants born or adopted before commencement. Separately check contract, security, inherited estate and family necessity.
+**Pious obligation:** Under the old rule a son, grandson or great-grandson could face claims for certain debts of an ancestor. **Avyavaharika** debts were illegal or immoral from the start. A business loss alone does not prove that. For old debts check protected creditor rights and transfers. The creditor protection concerns qualifying descendants born or adopted before the amendment began. Check any separate contract, security, inheritance or family necessity too.
 
 ### X dies after the reform: the Savada calculation
 
-Assume an intact Mitakshara estate, no other heirs, and the usual allotment to the wife on division between husband and children. W is not a coparcener by marriage. D1 is a coparcener by birth.
+Assume the joint Mitakshara property is still intact, nobody else inherits and the wife gets a share at partition between the husband and children. W is not a coparcener by marriage. D1 is a coparcener by birth.
 
 ```text
                  X, deceased + W, widow
@@ -370,7 +370,7 @@ Total        1/5 + 1/20 = 1/4 each; four quarters = 1
 
 ## A male intestate: 8 ranks, 9 prefers, 10 divides
 
-**Intestate** means there is no effective will for the property in question. It can be partial. Exclude property belonging to someone else. If the deceased had a joint interest, start with §6. The old schools help explain history; the applicable statute governs today’s succession.
+**Intestate** means the person left no valid will for that property. A will may cover only part of what they owned. Leave out other people’s property. For a joint interest, first check §6. Use the old schools for history and the law in force for today’s answer.
 
 ```text
 §8 → Class I → Class II → agnates → cognates
@@ -379,14 +379,14 @@ Total        1/5 + 1/20 = 1/4 each; four quarters = 1
 §10 → Class I shares    §11 → equal within Class II entry
 ```
 
-**Section 10: give the branch its share before counting heads.**
+**Section 10: first give a branch its share, then divide it among the people in that branch.**
 
 | Rule | First division |
 |---|---|
-| 1 | The widow, or all legally qualifying widows together, receive one share. |
-| 2 | Each surviving son, each daughter and the mother receive one share. The father is in Class II, entry I. |
-| 3 | Each qualifying branch of a predeceased son or daughter receives one primary share. |
-| 4 | A son’s branch has its own widow, child and sub-branch rules. Surviving children in the predeceased daughter’s branch divide her allotment equally. Check the Schedule for more remote heirs. |
+| 1 | The widow gets one share. If more than one widow qualifies, they share that one share. |
+| 2 | One share each for every surviving son, surviving daughter and the mother. The father comes later: Class II, entry I. |
+| 3 | If a son or daughter died earlier, give each qualifying branch one share to divide. |
+| 4 | In a son’s branch check his widow, children and further branches. In a daughter’s branch her surviving children divide her share equally. Check the Schedule for more distant heirs. |
 
 ```text
 X leaves only these Class I lines:
@@ -397,7 +397,7 @@ Widow     Mother     Daughter     Predeceased daughter
                                     1/8       1/8
 ```
 
-**§§12–13:** an agnate is connected wholly through males; a cognate is not. Within the relevant group prefer fewer upward degrees, then fewer downward degrees. Equal claimants take together. Count generations including the intestate as the statute directs.
+**§§12–13:** For an agnate, trace the link entirely through men. For a cognate, the link includes a woman. Compare relatives in the same group. Prefer fewer steps up the tree, then fewer steps down. If tied, they inherit together. Count the person who died as the Act directs.
 
 > *Pehle shaakh ka hissa, phir uske andar bantwara.* (Fix each branch’s share before dividing within it.)
 
@@ -409,15 +409,15 @@ Widow     Mother     Daughter     Predeceased daughter
 
 ## A woman’s property: 14 owns, 15 ranks, 16 divides
 
-1. **Ownership, §14:** a female Hindu generally holds qualifying property possessed by her as full owner, not merely a limited holder. Distinguish recognition of an existing maintenance right from a fresh restricted grant in a qualifying instrument or order under §14(2). Possession without legal entitlement is not the point of this rule.
-2. **Stridhana:** identify the intended owner of gifts and other acquisitions. Entrusting a woman’s jewellery to someone else for safekeeping need not transfer ownership. Do not treat every wedding present as joint property or every gift as dowry.
-3. **If she dies intestate:** identify the source of each asset and check qualifying children or their represented lines before selecting the statutory route.
+1. **Ownership, §14:** A Hindu woman who lawfully holds property under §14(1) generally owns it fully. Was the property given to meet a maintenance right she already had? Or did a new document or court order give her a limited right for the first time under §14(2)? Mere possession without a right is not enough.
+2. **Stridhana (her own property):** Who was the gift meant for? A woman can give someone her jewellery for safekeeping and still own it. Not every wedding gift belongs to both spouses. Not every gift is dowry.
+3. **No valid will:** For each asset, ask where it came from. Did she leave a son, daughter or children of a son or daughter who died earlier? Then choose the rule.
 
-| Source | No qualifying son, daughter or represented line | Provision |
+| Source | If no child or qualifying grandchild survives her | Provision |
 |---|---|---|
 | Inherited from father **or mother** | Father’s heirs | §15(2)(a) |
 | Inherited from husband or father-in-law | Husband’s heirs | §15(2)(b) |
-| Own salary savings or other property outside the exceptions | Ordinary order below | §15(1) |
+| Salary savings or assets outside the two exceptions | Use the normal order below | §15(1) |
 
 ```text
 Ordinary order, stop at the first qualifying entry:
@@ -426,9 +426,9 @@ Children + children of predeceased children + husband
 → father’s heirs → mother’s heirs
 ```
 
-**Section 16:** take simultaneously in the same entry. Children of a predeceased child share their parent’s allotment. Where an entry refers to another person’s heirs, apply the statutory reconstruction in Rule 3.
+**Section 16:** Heirs in the same entry inherit together. If the woman’s son or daughter died before her, that child’s children divide their parent’s share. For another person’s heirs, Rule 3 asks who would inherit if that person died without a will immediately after the woman.
 
-**2002 / 2010:** the widow already owned the inherited share. A valid adoption in 2010 creates an adoptive relationship, not an immediate transfer. The surviving adopted son can later inherit on her intestacy and prevent the childless-return exception.
+**2002 / 2010:** The widow already owned her share in 2002. Adoption in 2010 made the boy her son. It did not give him her property then. If he survives her, he can inherit when she dies without a will. She has a child, so the exception for no children does not apply.
 
 > *Pehle adhikar, phir srot, phir waaris.* (Ownership, then source, then heirs.)
 
@@ -444,13 +444,13 @@ Children + children of predeceased children + husband
 
 | Section | Picture | Rule |
 |---|---|---|
-| 18 | Same family line | Prefer full blood to half blood when the relationship is otherwise identical. Not a universal priority over a closer entry. |
-| 19 | Separate slices | Co-heirs take as tenants-in-common, per capita (by head) unless otherwise provided. Branch distribution is a statutory exception. |
-| 20 | Child in womb | In the womb at death and subsequently born alive: inheritance is treated as vested from the date of death. |
-| 21 | Two deaths | If survival order is uncertain, presume the younger survived the elder, until the contrary is proved. |
-| 22 | Property offered for sale | Specified Class I co-heirs have a preferential right to acquire a proposed transfer of an interest in the intestate’s immovable property or business. |
+| 18 | Same family line | For the same relationship, prefer full blood over half blood. This does not move a distant heir ahead of a closer group. |
+| 19 | Separate slices | Co-heirs take separate shares (tenants-in-common). Normally count each person (per capita). Follow branch rules where the Act requires them. |
+| 20 | Child in the womb | If the child was in the womb when the person died and is later born alive, count the right from the date of death. |
+| 21 | Two deaths | If nobody knows who died first, assume the younger person survived the older one unless evidence shows otherwise. |
+| 22 | Proposed transfer | Certain Class I heirs have the first chance to buy a co-heir’s share in inherited land, a building or a business. |
 
-**23 and 24 were omitted in 2005.** The former dwelling-house restriction and remarriage disqualification of specified widows are not current bars.
+**Parliament removed §§23 and 24 in 2005.** Do not use the old restriction on dividing a family home or the old rule excluding certain widows who remarried.
 
 ### Then walk 25–30
 
@@ -464,9 +464,9 @@ Children + children of predeceased children + husband
 30  Disposable property → may pass by will
 ```
 
-**Worked contrast:** a son born before his father’s conversion is not within §26’s post-conversion description. For a son born after it, ask about his religion when the Hindu relative died. That section does not disqualify the convert personally just for conversion.
+**Change one date:** A son born before his father converted is outside §26’s exclusion. For a son born afterwards, ask whether he was Hindu when the relative died. This section does not bar the father himself just because he converted.
 
-**Escheat** means the government takes when there is no qualified heir. It is not a way to cancel the estate’s liabilities.
+**Escheat:** If no heir qualifies, the Government takes the property. The debts attached to it do not disappear.
 
 > *Pachees jurm, chhabbees dharm, sattais ped dobara.* (Twenty-five: killing. Twenty-six: conversion rule. Twenty-seven: redraw the family tree.)
 
@@ -480,10 +480,10 @@ Children + children of predeceased children + husband
 
 | Question | Gift · Transfer of Property Act (TPA) | Will · Indian Succession Act (ISA) |
 |---|---|---|
-| When? | Present transfer of existing property without consideration, voluntarily accepted in the donor’s lifetime and capacity. §122. | Declaration intended to operate after death. §2(h). A competent testator can ordinarily change it. §§59, 62. |
-| Form? | Immovable: registered instrument signed by or for donor, at least two attesting witnesses. Movables: also by delivery. §123. | Ordinary unprivileged will: due signature or mark and at least two attesting witnesses. Registration generally optional. §63. |
-| Can it be undone? | §126 permits defined grounds, not unilateral change of mind. Under §124 a gift of existing and future property fails as to the future part. | A later valid will or other lawful revocation can change the disposition. Check capacity and intention. |
-| Future beneficiary? | §§13–14, 20: where preceded by a prior interest, confer the entire remaining interest. Test remoteness. Ordinarily vests at birth. | §§113–114: where a prior bequest precedes the unborn beneficiary, leave the whole remaining interest and respect the limit on remote vesting. |
+| When? | A person freely gives existing property now without payment in return. The recipient accepts while the giver is alive and legally capable. §122. | The will takes effect after death. §2(h). The testator (person making it) can usually change it if legally capable. §§59, 62. |
+| Form? | Land or buildings: registered document signed by or for the giver and attested by at least two witnesses. Movables can also pass by delivery. §123. | An ordinary will needs a proper signature or mark and at least two attesting witnesses. Registration is usually optional. §63. |
+| Can it be undone? | Under §126, the giver needs a legal ground, not just a change of mind. Under §124, a gift covering present and future property fails for the future part. | A later valid will or another lawful cancellation can change who gets what. Check the person’s ability and intention. |
+| Unborn beneficiary? | §§13–14, 20: If someone else gets an earlier right, give the unborn person the whole remaining interest. Check the legal time limit. The right normally starts at birth. | §§113–114: If someone else takes first under the will, leave the whole remaining interest to the unborn person. Check how long the law allows the right to be delayed. |
 
 ### Two witnesses to execute is not two to prove
 
@@ -494,9 +494,9 @@ BSA §67 → proof: ordinarily call at least one available,
 Probate → separate court certification question
 ```
 
-**BSA** = Bharatiya Sakshya Adhiniyam. The registered-document proviso does not excuse proof of a will. Explain any genuine suspicious circumstances. Check special proof provisions if witnesses cannot be called.
+**BSA** = Bharatiya Sakshya Adhiniyam. Even a registered will needs proof. Explain any suspicious facts. If witnesses cannot be called, check the special rules on proof.
 
-**2025 correction:** Act 37 of 2025 omitted former ISA §213. It did not abolish probate, cure poor execution or remove the obligation to prove a disputed will. Check date and applicable savings.
+**2025 change:** Act 37 of 2025 removed former ISA §213. It did not abolish probate (court certification of a will), fix a wrongly signed will or remove the need to prove a disputed will. Check the date and any earlier rights the law protects.
 
 > *Abhi dena gift, baad mein dena will.* (A gift transfers now; a will operates after death.)
 
@@ -508,17 +508,17 @@ Probate → separate court certification question
 
 ## Guardianship: the child, the power and the court
 
-**Act first:** HMGA is the Hindu Minority and Guardianship Act, 1956. Section 4: minor below eighteen; guardian of person, property or both. Authority may arise by law, will, court appointment or a Court of Wards enactment.
+**HMGA** means Hindu Minority and Guardianship Act, 1956. Under §4 a minor is under 18. A guardian may look after the child, the property or both. Check the source of power: law, a will, a court appointment or a Court of Wards law.
 
 | Section | Recall | Qualification |
 |---|---|---|
-| 6 | Natural | §6(a) father and after him mother. “After” includes effective absence, not just death. Under §6(b) the mother comes first for children born outside marriage. Custody below five is **ordinarily** with mother. |
-| 7 | Adoption | Adoptive father and after him adoptive mother for the adopted minor son named in the provision. |
-| 8 | Powers | Necessary, reasonable and proper acts for benefit or estate protection. No personal covenant binding the child. |
-| 9 | Parent’s will | Test who could appoint, when it operates and limits in statute and will. Mother’s appointment in §9(4) concerns children born outside marriage. |
-| 10–11 | Minor and caregiver | A minor cannot be guardian of property. A caregiver has no power to transfer merely from actual care. |
-| 12 | Joint interest | Ordinarily no separate appointment for an undivided interest under adult family management. Preserve High Court power. |
-| 13 | Welfare | The child’s welfare is paramount, not a parent’s preference. |
+| 6 | Natural | Under §6(a), father and after him mother. “After” can mean the father takes no real part in care, not just death. Under §6(b), mother comes first for a child born outside marriage. A child under five **usually** lives with the mother. |
+| 7 | Adoption | For the adopted minor son named in §7, the adoptive father and after him the adoptive mother. |
+| 8 | Powers | Do what is necessary or proper for the child or the child’s property. Do not make the child personally liable on a contract. |
+| 9 | Parent’s will | Who can appoint? When does the choice take effect? What limits do the Act and will set? Section 9(4) covers the mother of a child born outside marriage. |
+| 10–11 | Minor and caregiver | A minor cannot guard property. Caring for a child alone gives no right to sell the child’s property. |
+| 12 | Joint share | If an adult family member manages the joint property, usually no separate guardian is needed for the child’s share. The High Court keeps its power. |
+| 13 | Welfare | The child’s welfare comes before a parent’s wishes. |
 
 ```text
 Child’s separate land → mortgage, charge, sale, gift or exchange?
@@ -527,7 +527,7 @@ Lease → over five years OR over one year beyond majority?
   Yes → permission needed. Breach by natural guardian → voidable
 ```
 
-**Will trap:** father dies before the mother. His appointment does not operate immediately; it may revive if she later dies without appointing by will. Read the married-girl wording in §§6(c) and 9(6) with child-protection law and paramount welfare.
+**Father dies first:** The guardian he named does not take over immediately. His choice may take effect if the mother dies without naming a guardian in her will. Read §§6(c) and 9(6) on married girls with child-protection law. The child’s welfare comes first.
 
 > *Chhe kaun, aath kya, nau vasiyat, terah bhala.* (Six: who. Eight: powers. Nine: will. Thirteen: welfare.)
 
@@ -539,16 +539,16 @@ Lease → over five years OR over one year beyond majority?
 
 ## Adoption: four gates, two ages, three protections
 
-**§5:** an adoption contrary to Chapter II is void. **§6:** the table gives the four cumulative checks. A defect at any one gate matters.
+**§5:** An adoption that breaks a rule in Chapter II is void. **§6:** Work through all four questions. Passing one does not make up for failing another.
 
 | Gate | Section | Test |
 |---|---|---|
-| Taker | §§7–8 | Adult Hindu of sound mind. Living spouse’s consent ordinarily necessary. Check each wife where relevant. |
-| Giver | §9 | Birth parents have equal rights, normally with the other’s consent. In specified cases a guardian needs prior court permission. Welfare, wishes and payments matter. |
-| Child | §10 | Hindu, not previously adopted, ordinarily unmarried and below fifteen. A proved applicable custom can separately relax the marriage or age limit. |
-| Other conditions | §11 | Existing relatives, opposite-sex gap of at least 21 years, no simultaneous adoption by multiple persons and actual giving and taking with transfer intention. Datta homam is not essential. |
+| Who adopts? | §§7–8 | An adult Hindu of sound mind. A living spouse normally must consent. Check each living wife where relevant. |
+| Who gives the child? | §9 | Birth parents have equal rights. One normally needs the other’s consent. In certain cases a guardian can act with prior court permission. Check welfare, the child’s wishes and forbidden payments. |
+| Which child? | §10 | Hindu, not already adopted, normally unmarried and under 15. Prove a relevant custom for an exception to either marriage or age. |
+| What else? | §11 | Check living relatives and a gap of at least 21 years for opposite sexes. No simultaneous adoption by multiple people. Actually give and take the child with intent to transfer. Datta homam is optional. |
 
-**Consent exceptions:** complete and final renunciation, ceasing to be Hindu, or a competent court’s declaration of unsoundness. Mere attendance is not proof of consent.
+**When is consent not needed?** The other person finally gave up worldly life, stopped being Hindu or a competent court declared them of unsound mind. Attending the ceremony alone does not prove consent.
 
 ```text
 Taking a son? No living Hindu son, son’s son or son’s son’s son.
@@ -558,9 +558,9 @@ Adopter 40, proposed daughter 20 → gap 20, below 21 → fails.
 Daughter’s daughter alone is not the listed granddaughter.
 ```
 
-**Section 12:** adoptive ties from adoption. Protect birth-family marriage restrictions, the child’s previously vested property with its burdens, and other persons’ vested estates. No general relation back today.
+**Section 12:** Adoption starts on the adoption date, not an earlier date. The child keeps birth-family marriage restrictions and property already owned, with its duties. Nobody else loses property they already own.
 
-**13–17:** parental disposal subject to contrary agreement; identify adoptive mother and step-relationships; valid adoption cannot be cancelled; qualifying signed registered record raises rebuttable presumption; no prohibited reward.
+**13–17:** Parents may still transfer property unless they agreed otherwise. Identify the adoptive mother and step-relations. A valid adoption cannot be cancelled. A qualifying signed, registered document creates a presumption that evidence can disprove. No payment as a reward for adoption.
 
 **History:** Dattaka and Kritrima are older forms. The Juvenile Justice route is separate from HAMA.
 
@@ -574,15 +574,15 @@ Daughter’s daughter alone is not the listed granddaughter.
 
 ## Maintenance: follow the person, then the property
 
-**§3(b):** maintenance includes food, clothing, residence, education and medical attendance and treatment. An unmarried daughter’s reasonable marriage expenses are included.
+**§3(b):** Maintenance covers food, clothes, housing, schooling and medical care. It also includes reasonable marriage expenses for an unmarried daughter.
 
 | Section | Claimant | Condition that changes the answer |
 |---|---|---|
-| 18 | Wife | During marriage. Separate residence can be justified by desertion or wilful neglect, cruelty, another wife living, statutory concubine circumstances, his conversion or other just cause. Her unchastity or conversion out of Hinduism bars this separate claim. |
-| 19 | Widowed daughter-in-law | Her resources and specified alternative sources fail. Father-in-law must have means from coparcenary property in his possession from which she has not obtained a share. Ends at remarriage. |
-| 20 | Children and parents | Children while minors. Aged or infirm parents and unmarried daughters have the statutory inability-to-maintain test. Parent includes a childless stepmother. |
-| 21 | Who is a dependant? | Statutory list of relatives of a deceased Hindu. Check age, widowhood and nearer funds. |
-| 22 | Who pays? | Recipients of the estate, out of what they took, subject to statutory conditions. Consider support of an inheriting dependant too. |
+| 18 | Wife | She may live apart for desertion, deliberate neglect, cruelty causing fear of harm, another living wife, the specified relationship with a concubine, his conversion or other good cause. Her unchastity or conversion out of Hinduism bars this separate claim. |
+| 19 | Widowed daughter-in-law | Check her own resources and the other sources listed in §19. Her father-in-law must have means from joint coparcenary property he holds in which she got no share. The duty ends if she remarries. |
+| 20 | Children and parents | Children while under 18. Check whether aged or infirm parents and unmarried daughters can support themselves. A childless stepmother counts as a parent. |
+| 21 | Who qualifies? | Use the list of relatives of the Hindu who died. Check age, widowhood and who else can provide support first. |
+| 22 | Who pays? | The heirs pay from the property they received, subject to the Act. Protect a dependant who is also an heir. |
 
 ### Turn the remaining numbers into a story
 
@@ -591,8 +591,8 @@ Daughter’s daughter alone is not the listed granddaughter.
 26 Debts → 27 charge → 28 property transferred
 ```
 
-- **23–25:** needs, resources and competing claims matter. A claimant who ceased to be Hindu by conversion is excluded under this chapter. Material changes can justify alteration.
-- **26–28:** debts take priority subject to §27. A dependant’s claim is not automatically a charge. Check will, decree, agreement or other creation. Enforce against a transferee with notice or a gratuitous transferee, not a purchaser for value without notice.
+- **23–25:** Check needs, resources and other claims. This chapter excludes a claimant who changed religion and stopped being Hindu. A major change in circumstances can justify changing the amount.
+- **26–28:** Debts normally come first, subject to §27. A support claim does not automatically attach to property. Check for a will, court order, agreement or another source of a charge. A new owner who knew of the right or got the property free may be bound. A buyer who paid without notice is protected.
 
 > *Kaun maangta hai? Kis se? Kis sampatti se?* (Who claims, from whom, and from which property?)
 
@@ -604,19 +604,19 @@ Daughter’s daughter alone is not the listed granddaughter.
 
 ## Family Courts: 3 creates, 7 hears, 9 settles
 
-**Family Courts Act, 1984 (FCA).** §3: State notification after High Court consultation; compulsory for an area comprising a city or town with population exceeding one million, possible elsewhere. §4: judges with High Court concurrence, preference for women. §§5–6: welfare bodies and counsellors.
+**Family Courts Act, 1984 (FCA).** §3: The State consults the High Court and issues a notification. A court is compulsory in an area with a city or town of over ten lakh people and optional elsewhere. §4: The High Court must agree on judges. Women get preference. §§5–6: Welfare groups and counsellors help.
 
 ### Section 7: four marriage-related heads plus three more
 
 | Explanation | Civil head |
 |---|---|
-| (a) | Nullity, restitution, judicial separation, dissolution between spouses. |
-| (b) | Declaration of validity of marriage or matrimonial status. |
-| (c) | Property of either or both parties to a marriage. A qualifying claim may survive divorce. |
-| (d) | Orders or injunctions arising from the marital relationship. |
-| (e), (f), (g) | Legitimacy; maintenance; guardianship of the person, custody or access to a minor. |
+| (a) | Marriage declared void or cancelled, restoring married life, separation or divorce. |
+| (b) | Is the marriage valid? Is the person legally married? |
+| (c) | A dispute between spouses over property of either or both. Some claims can continue after divorce. |
+| (d) | Orders to do or stop doing something because of a dispute arising from marriage. |
+| (e), (f), (g) | Legitimacy, financial support, guardianship of the child’s person, daily care or visits. |
 
-**§7(2):** summary maintenance jurisdiction and further statutory grants. **§8:** corresponding ordinary jurisdiction excluded in the area; qualifying cases transfer. **§9:** explore suitable settlement without coercion.
+**§7(2):** Quicker maintenance claims and powers under other laws. **§8:** The ordinary local courts lose those powers. Eligible cases move to the Family Court. **§9:** Try to settle if suitable. Do not force agreement.
 
 ```text
 10 procedure    11 privacy     12 experts      13 lawyers
@@ -624,8 +624,8 @@ Daughter’s daughter alone is not the listed granddaughter.
 18 execution → 19 appeal or limited scrutiny → 20 override
 ```
 
-- **11:** court may hear privately; must if either requests it. HMA §22 independently mandates in-camera proceedings. **13:** no automatic entitlement to counsel, not an absolute ban. **14:** receiving material is not believing it automatically.
-- **19:** ordinary appeal on facts and law against qualifying non-interlocutory decisions to at least two High Court judges. Consent and summary maintenance orders excluded. Section 19(4) gives limited scrutiny of non-interlocutory summary orders. Check the applicable time limit. §§21–23 concern rules.
+- **11:** The court may hear the case privately and must if either side asks. HMA §22 already requires private hearings under that Act. **13:** A lawyer is not an automatic right, but legal help is not banned. **14:** Accepting a report does not mean believing it.
+- **19:** At least two High Court judges hear an ordinary appeal on facts and law if the order qualifies and is not merely an interim step. Consent orders and summary maintenance orders are excluded. Section 19(4) allows a limited check of qualifying summary orders. Check the deadline. §§21–23 cover rules.
 
 > *Saat mein adhikar, aath mein transfer, nau mein sulah.* (Seven gives jurisdiction, eight reallocates cases, nine encourages settlement.)
 
@@ -641,11 +641,11 @@ Daughter’s daughter alone is not the listed granddaughter.
 
 | Legal Services Authorities Act, 1987 | Cue | Example |
 |---|---|---|
-| §19 | Organise | Legal services bodies organise the forum. Eligible pending and pre-litigation matters may be considered. |
-| §20 | Refer | Use the proper reference procedure. No agreement? Return the pending case to court or advise the pre-litigation parties to seek judicial remedy. |
-| §21 | Award | A lawful settlement award is deemed a decree or corresponding order, binding and not ordinarily appealable. |
+| §19 | Organise | Legal services bodies organise it. Some cases can go there before or after filing in court. |
+| §20 | Refer | Check how the case was sent. No agreement? An existing case goes back to court. Otherwise advise the parties to go to court. |
+| §21 | Award | A lawful award records the settlement and works like a court order. It binds both sides. No ordinary appeal. |
 
-**NGO:** supports safety, legal aid and counselling. **Ordinary Lok Adalat:** facilitates settlement, cannot force it. Under the proviso to NALSA Regulation 10(2) do not refer divorce matters or non-compoundable criminal cases. A separate, lawfully referable payment issue may settle. A statutory HMA divorce needs a court decree.
+**NGO:** Safety, legal aid and counselling. **Ordinary Lok Adalat:** helps parties agree but cannot force a result. Under NALSA Regulation 10(2), do not send it divorce cases or crimes that cannot be settled privately. A separate eligible payment claim may settle. A divorce under the HMA still needs a court order.
 
 ```text
 Ordinary Lok Adalat → consent is essential
@@ -655,11 +655,11 @@ UCC → an aim of lawmaking, not an individual decree
 
 ### Articles 44 and 37: read together
 
-**44:** the State should endeavour to secure a uniform civil code for citizens throughout India. **37:** not directly enforceable in court, yet fundamental in governance and to be applied in making laws.
+**44:** The State should work towards a common civil code for citizens throughout India. **37:** Courts cannot directly enforce this goal, but it is fundamental and must guide lawmakers.
 
-1. **Need:** legal certainty, equal civil rights, gender justice, common citizenship and reduced conflict between personal laws.
-2. **Checks:** Articles 14–15 equality, 21 liberty and dignity, 25 conscience and religion subject to its qualifications. Distinguish civil consequences from religious ceremonies.
-3. **Implementation:** consult affected communities and States; protect accrued rights; consider Concurrent List Entry 5. Uttarakhand in January 2025 is a State example. *[Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal)*: conversion did not end the first marriage. The judgment did not create a code.
+1. **Why?** Clearer rules, equal rights for women and men, common citizenship and fewer conflicts between personal laws.
+2. **Checks:** Articles 14–15 protect equality, 21 protects liberty and dignity, and 25 protects conscience and religion within limits. A shared rule on support need not require the same wedding ceremony.
+3. **How?** Consult the States and affected communities. Protect rights people already have. Consider Concurrent List Entry 5. Uttarakhand in January 2025 is a State example. *[Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal)*: changing religion did not end the first marriage. The Court did not create a code.
 
 > *Sulah ke liye marzi, kanoon ke liye vidhan.* (Settlement needs agreement; a code requires legislation.)
 
@@ -674,16 +674,16 @@ UCC → an aim of lawmaking, not an individual decree
 | Date or year | Event | Write this distinction |
 |---|---|---|
 | 1955 / 1956 | Marriage Act, then the other three major Acts | Marriage, succession, guardianship, adoption and maintenance. Remember 2232. |
-| 1976 | Marriage Laws (Amendment) Act | Added HMA §§13A and 13B. Alternative relief is not mutual consent. Read the revised direct separation route separately. |
-| 22 June 1994 | Maharashtra succession chapter deemed effective | §29-A daughter’s coparcenary position with prior-marriage and earlier-partition limits; §29-B devolution; §29-C preference in specified transfers. |
-| Before 20 Dec 2004 | Central saving boundary | Check protected dispositions, alienations, partitions and testamentary dispositions. Not the amendment commencement date. |
-| 9 Sept 2005 | Substituted central HSA §6 | Equal coparcenary rights. No State-style marriage cut-off. §§4(2), 23 and 24 omitted; Schedule and §30 amended. |
-| 2010 | Personal Laws amendment | HAMA §8 substituted and §9 changed. Adult woman’s capacity; parents’ equal giving rights. Consent still matters. |
-| 2019 | Personal Laws amendment | Removed former HMA §13(1)(iv) and HAMA §18(2)(c). Do not list leprosy as a current independent ground there. |
+| 1976 | Marriage Laws (Amendment) Act | Added HMA §§13A and 13B. Giving separation instead of divorce differs from both spouses agreeing to divorce. A direct separation request is separate. |
+| 22 June 1994 | Maharashtra succession changes took effect | §29-A gave daughters coparcenary rights with limits for earlier marriage and partition. §29-B covered what happens on death. §29-C gave priority in certain transfers. |
+| Before 20 Dec 2004 | Earlier dealings protected | Check transfers, partitions and arrangements by will that the Act protects. This is not when the change took effect. |
+| 9 Sept 2005 | New central HSA §6 | Equal coparcenary rights. No marriage cut-off like the State rule. Parliament removed §§4(2), 23 and 24 and changed the Schedule and §30. |
+| 2010 | Personal Laws amendment | Changed HAMA §§8–9. Check when an adult woman may adopt and the parents’ equal rights to give a child. Consent still matters. |
+| 2019 | Personal Laws amendment | Removed HMA §13(1)(iv) and HAMA §18(2)(c). Leprosy is no longer a separate ground there. |
 | 2020 | *[Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)* | The Court explained the 2005 law. The father need not have been alive on 9 September 2005. |
-| 2022 | Family Courts amendment | Validation under §3A concerning Himachal Pradesh and Nagaland; not a new nationwide foundation date. |
-| 1 July 2024 | Relevant new criminal and evidence provisions commenced | CrPC 125 → BNSS 144; IPC 494/495 → BNS 82; IPC 304B → BNS 80; 498A → BNS 85–86. Preserve older-case citations and transitional savings. |
-| 2025 | Repealing and Amending Act, No. 37 | Former Indian Succession Act §213 omitted. Execution, proof and probate remain different issues. |
+| 2022 | Family Courts amendment | Section 3A confirmed certain earlier steps in Himachal Pradesh and Nagaland. It did not create all Indian Family Courts in 2022. |
+| 1 July 2024 | New criminal and evidence laws took effect | CrPC 125 → BNSS 144. IPC 494/495 → BNS 82. IPC 304B → BNS 80. IPC 498A → BNS 85–86. Keep old case citations. Check which law still applies to older cases. |
+| 2025 | Repealing and Amending Act, No. 37 | Removed former Indian Succession Act §213. Making a will, proving it and getting probate remain different questions. |
 
 > *Pehle ghatna ki tareekh, phir laagoo kanoon.* (First date the event, then identify the applicable law.)
 
@@ -695,29 +695,29 @@ UCC → an aim of lawmaking, not an individual decree
 
 ## Last check · cover the answer column
 
-Say the Act, provision and qualification together. Compare similar numbers across Acts.
+Say the name of the Act, its section and the exception together. The same number can mean different things in different Acts.
 
 | Picture or number | Rule to say aloud |
 | --- | --- |
 | 2232 | Marriage §2, succession §2, guardianship §3, adoption and maintenance §2. |
 | SSCC / LJJ | Shruti, Smriti, commentaries and digests, custom. Legislation, judicial decisions, justice/equity/good conscience. |
-| Both / either | HMA §5(iv)–(v) permitting custom governs each. Section 7 permits customary rites of either. |
+| Both / either | For close relatives under HMA §5(iv)–(v), the custom must allow the marriage for both. Under §7, use either person’s ceremonies. |
 | SMAPS | Spouse, mind, age, prohibited degrees and sapindas. Count self first: mother 3, father 5. |
-| 145 / IMFP | Void: HMA §5(i), (iv), (v). Voidable: impotence causing non-consummation, mental condition, force or fraud, pregnancy by another. |
-| 9, 10, 13 | Restore, separate, dissolve. One year without the relevant reunion after decree is not automatic divorce. |
-| 8 + 2 + 4 | Eight common grounds, two post-decree, four additional grounds for the wife. Mutual consent is separate. |
-| CRP / BRMR | §13A exceptions: conversion, renunciation, presumed death. Wife: historical bigamy, rape etc., maintenance order plus non-resumption, repudiation. |
-| 24 and 25 | HMA: pending case versus at or after decree. HAMA: claimant’s conversion versus changed circumstances. |
-| 1994 / 2004 / 2005 | Maharashtra reform 22 June. Check dealings before 20 Dec 2004. Central commencement 9 Sept 2005. |
-| HSA 6, 8, 10 | Compute deceased’s interest, rank male heirs, divide Class I. Father is not in Class I. |
-| HSA 14, 15, 16 | Her ownership, order and source exceptions, then distribution. |
-| HSA 25–28 | Killer or abettor; specified descendants; deemed earlier death; no invented disqualification. |
-| HMGA 6, 8, 9, 13 | Natural guardian; powers; appointment by will; welfare paramount. |
-| HAMA 10 and 11 | Ordinarily below 15; opposite-sex gap at least 21. No age custom cures the separate gap. |
-| HAMA 18–22 | Wife, widowed daughter-in-law, children and parents, listed dependants, estate liability. |
-| FCA 7, 8, 9, 19 | Jurisdiction, exclusion/transfer, settlement, appeal or limited scrutiny. |
-| LSAA 19–21 | Organisation, reference, consensual award. Do not refer divorce matters to an ordinary Lok Adalat. |
-| Articles 44 and 37 | Uniform code objective and the duty to apply non-justiciable directives in lawmaking. |
+| 145 / IMFP | Void: HMA §5(i), (iv), (v). Voidable: no intercourse due to impotence, mental condition, force or fraud, pregnancy by another. |
+| 9, 10, 13 | Reunite, separate, divorce. A year without reunion after the order is not an automatic divorce. |
+| 8 + 2 + 4 | Eight shared grounds, two after court orders, four extra for the wife. Mutual consent is separate. |
+| CRP / BRMR | §13A exceptions: conversion, renunciation, presumed death. Wife: certain old marriages, rape etc., a maintenance order plus a year apart, rejection of child marriage. |
+| 24 and 25 | HMA: during the case vs at the order or later. HAMA: change of religion vs change of circumstances. |
+| 1994 / 2004 / 2005 | Maharashtra change 22 June 1994. Check dealings before 20 Dec 2004. Central law from 9 Sept 2005. |
+| HSA 6, 8, 10 | Find the deceased’s share, identify the man’s heirs, divide Class I. Father comes in Class II. |
+| HSA 14, 15, 16 | What did she own? Who inherits? Does the source change the order? How much does each get? |
+| HSA 25–28 | Murder or help in murder, certain descendants of converts, count a barred heir as dying first, no extra bars. |
+| HMGA 6, 8, 9, 13 | Natural guardian, powers, appointment by will, child’s welfare first. |
+| HAMA 10 and 11 | Normally under 15. Opposite-sex gap at least 21. A custom about age does not remove the gap. |
+| HAMA 18–22 | Wife, widowed daughter-in-law, children and parents, listed dependants, payment from inherited property. |
+| FCA 7, 8, 9, 19 | Which court, which cases move, how to settle, appeal or limited check. |
+| LSAA 19–21 | Who organises, how the case gets there and how agreement becomes binding. Do not send divorce cases to an ordinary Lok Adalat. |
+| Articles 44 and 37 | Goal: a common civil code. It must guide lawmakers but is not directly enforceable in court. |
 
 > *Dhara ke saath kanoon ka naam.* (Give the Act together with its section.)
 

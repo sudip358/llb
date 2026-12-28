@@ -45,7 +45,7 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 
 **Jump to:** [04:00 Shruti and Smriti](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=240s) · [10:30 Modern sources](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=630s)
 
-**First priority:** Sources appeared in each confirmed 2024–25 paper. Both 2024 papers asked the full question. In 2025, Summer asked modern sources and Winter asked custom.
+**First priority:** Start with sources. Both 2024 papers asked the full question. Summer 2025 asked about modern sources. Winter 2025 asked about custom.
 
 ```text
                     HINDU LAW
@@ -58,20 +58,20 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 | Sony topic | Exam cue | Printed page |
 |---|---|---|
 | 1.1 Nature | Religious origins; custom, judgments and modern legislation | 1 |
-| 1.2 Who is Hindu? | Hindu Marriage Act (HMA), s. 2: Hindus, Buddhists, Jains, Sikhs and other covered persons. Check exclusions. | 1 |
+| 1.2 Who is Hindu? | Hindu Marriage Act (HMA), s. 2: Hindus, Buddhists, Jains, Sikhs and certain others. Check who is left out. | 1 |
 | 1.3 Sources | SSCC = Shruti, Smriti, commentaries and digests, customs. LJJ = legislation, judicial decisions, justice/equity/good conscience. | 3 |
 | 1.4 Kinds of custom | Local, community or group, family | 5 |
-| 1.5 Valid custom | HMA s. 3(a): long, continuous, uniform, certain, reasonable and consistent with public policy. A family custom must not have been discontinued. | 5 |
+| 1.5 Valid custom | HMA s. 3(a): people must follow a clear, reasonable rule in the same way for a long time, without a break. It must not go against public policy. A family must not have given up its custom. | 5 |
 | 1.6 Schools | Mitakshara: Vijnaneshwara. Dayabhaga: Jimutavahana. | 6 |
-| 1.7 Distinction | Traditional Mitakshara coparcenary: birth interest. Dayabhaga: no birth interest in a living father’s property. Discuss migration separately in Winter 2025 Q2. | 6 |
-| 1.8 Application | Identify the relevant Act, persons covered and exceptions. Under HMA s. 2(2), Scheduled Tribes are generally excluded unless notified. | 7 |
-| 1.9 Factum valet | A completed act may survive departure from a directory rule, not breach of a mandatory requirement. | 8 |
+| 1.7 Distinction | Mitakshara: a coparcener gets a right by birth in joint property. Dayabhaga: children have no birthright in a living father’s property. Add migration for Winter 2025 Q2. | 6 |
+| 1.8 Application | Which Act applies? To whom? Under HMA s. 2(2), the Act generally excludes Scheduled Tribe members unless the Central Government issues a notification. | 7 |
+| 1.9 Factum valet | An act may still be valid if someone ignored a guideline. This rule cannot excuse a missing compulsory condition. | 8 |
 
 **Hindi:** *Pehle kanoon dekho, phir riwaaz.* (Check the statute before relying on custom.)
 
 **Case cue:** [Hem Singh (1954)](Hindu-Law-Minimum-Cases.md#case-hem) · The adoption stood. Custom preferred a close relative but did not require one. This old ruling cannot override today’s adoption law. [Judgment](https://indiankanoon.org/doc/1239692/)
 
-**Exam distinction:** [HMA](https://indiankanoon.org/doc/590166/) s. 4 generally overrides inconsistent prior rules on matters covered by the Act. Section 7 recognises customary rites; s. 29(2) preserves qualifying customary divorce rights. Do not write “custom always prevails”.
+**Exam distinction:** [HMA](https://indiankanoon.org/doc/590166/) s. 4 generally replaces old rules on matters the Act covers. But s. 7 allows customary marriage ceremonies and s. 29(2) protects certain rights to divorce by custom. Do not say “custom always wins”.
 
 
 ---
@@ -102,7 +102,7 @@ The examiner wants to know:
 1. Where does Hindu Law come from?
 2. What were the original sources of Hindu Law?
 3. How has Hindu Law developed in modern times?
-4. What is the importance of customs, legislation and judicial decisions?
+4. How do customs, laws passed by the legislature and court decisions help us decide a dispute?
 
 ---
 
@@ -110,11 +110,11 @@ The examiner wants to know:
 
 ## 1. Introduction
 
-Hindu Law is one of the oldest systems of law in the world. It governs matters such as marriage, divorce, adoption, maintenance, guardianship and succession among Hindus.
+Hindu Law is one of the oldest systems of law. It deals with marriage, divorce, adoption, maintenance (financial support), guardianship and succession (who gets property after a death).
 
-Originally, Hindu Law was mainly based on religion, sacred texts and customs. With the passage of time, judicial decisions and legislation have played an important role in its development.
+Earlier, people mainly followed sacred texts and customs. Today, Acts and court decisions also tell us which rules to follow.
 
-The sources of Hindu Law are broadly classified into ancient and modern sources.
+We can divide the sources of Hindu Law into two groups: ancient and modern.
 
 ## 2. Classification of Sources
 
@@ -138,9 +138,9 @@ The sources of Hindu Law are broadly classified into ancient and modern sources.
 
 ### A. Shruti (That Which Is Heard)
 
-The word Shruti means that which is heard.
+Shruti means “what was heard”.
 
-It is traditionally considered the earliest and highest source of Hindu Law. It consists primarily of sacred religious texts believed to have been revealed to ancient sages.
+Tradition treats Shruti as the earliest and highest source of Hindu Law. People believed that the ancient sages heard these sacred teachings through divine revelation.
 
 The four Vedas are:
 
@@ -149,15 +149,15 @@ The four Vedas are:
 3. Samaveda.
 4. Atharvaveda.
 
-They contain religious principles, moral duties and rules of conduct.
+They explain religious principles, moral duties and how people should behave.
 
 ### B. Smriti (That Which Is Remembered)
 
-Smriti means that which is remembered.
+Smriti means “what was remembered”.
 
-Smritis were written by ancient sages based on their understanding of religious principles and social practices.
+Ancient sages wrote down how they understood religious teachings and the practices of society.
 
-They contain more detailed rules relating to marriage, inheritance, family relations and other legal matters.
+The Smritis give more detailed rules on marriage, inheritance, family relationships and other legal matters.
 
 Important Smritis include:
 
@@ -167,11 +167,11 @@ Important Smritis include:
 
 ### C. Commentaries and Digests
 
-Commentaries are explanations and interpretations of earlier legal texts.
+A **commentary** explains what an earlier legal text means.
 
-Digests are collections and arrangements of legal principles taken from different sources.
+A **digest** collects rules from several texts and arranges them by subject.
 
-They helped explain difficult rules and resolve conflicting interpretations.
+Both helped people understand difficult rules and decide which meaning to follow when texts disagreed.
 
 Two important works are:
 
@@ -180,15 +180,15 @@ Two important works are:
 | Mitakshara | Vijnaneshwara |
 | Dayabhaga | Jimutavahana |
 
-These works contributed to the development of the two principal schools of Hindu Law.
+These works helped shape the two main schools of Hindu Law.
 
 ### D. Customs
 
-Custom means a practice continuously and uniformly followed by a community, locality or family for a long period which has acquired the force of law.
+A **custom** is a practice that the law accepts as a rule. A family, community or locality must have followed it in the same way for a long time, without a break.
 
-A valid custom must be certain, reasonable and not opposed to public policy.
+The rule must be clear, reasonable and in line with public policy (the interests of society).
 
-Section 4 of the Hindu Marriage Act generally overrides earlier custom on matters the Act covers, unless expressly saved. Section 7 of the Hindu Marriage Act, 1955 recognises customary rites and ceremonies of marriage.
+Section 4 of the Hindu Marriage Act, 1955 generally replaces old customs on matters the Act covers. But the Act keeps some customs. For example, Section 7 allows customary marriage ceremonies.
 
 ---
 
@@ -196,9 +196,9 @@ Section 4 of the Hindu Marriage Act generally overrides earlier custom on matter
 
 ### A. Legislation
 
-Legislation means laws enacted by a competent legislature.
+**Legislation** means laws passed by a body that has the power to make them, such as Parliament.
 
-Legislation has codified and reformed traditional rules.
+These laws put many traditional rules in writing (codification) and changed others.
 
 Important enactments include:
 
@@ -211,19 +211,19 @@ Important enactments include:
 
 ### B. Judicial Decisions
 
-Courts interpret legal provisions, resolve disputes and clarify uncertainties in Hindu Law.
+Courts settle disputes by explaining what a law means and applying it to the facts.
 
-Judicial precedents (earlier court judgments establishing legal principles) help maintain consistency in the application of law.
+A **precedent** is a rule from an earlier judgment. Binding precedents help courts decide similar cases in the same way.
 
 ### C. Justice, Equity and Good Conscience
 
-Where no applicable statutory provision or established legal rule provides a solution, courts may apply principles of fairness, justice and good conscience.
+Sometimes no written law or settled rule answers the question. The court may then use justice, equity and good conscience (what is fair and right).
 
-These principles help courts decide disputes fairly without overriding binding law.
+A court cannot ignore a binding rule just because another result seems fairer.
 
 ## 5. Conclusion
 
-Hindu Law has developed from religious texts and traditional customs into a modern legal system. Ancient sources provide its historical foundation, while legislation and judicial decisions ensure its development according to changing social needs.
+Ancient texts and customs explain how Hindu Law began. Today, we check the written law and binding judgments first. We also apply customs where the law allows them.
 
 ---
 
@@ -239,7 +239,7 @@ Suppose Rahul and Priya want to get married.
 | Custom | Marriage ceremonies followed by their community |
 | Legislation | Hindu Marriage Act, 1955 |
 | Judicial decisions | Court determines whether the marriage is legally valid |
-| Justice, Equity and Good Conscience | Fair solution where applicable law leaves a genuine gap |
+| Justice, Equity and Good Conscience | A fair solution when no binding rule answers the question |
 
 ---
 
@@ -298,7 +298,7 @@ Suppose Rahul and Priya want to get married.
         APNAYA — Customs
 ```
 
-This is a memory story, not a strict historical chronology.
+Use this story to remember the sources. It is not an exact timeline.
 
 ---
 
@@ -363,7 +363,7 @@ These four Acts will be useful throughout the entire Hindu Law subject.
 ---
 
 
-**Golden line:** Legislation governs matters it covers; a recognised custom may still operate where the statute permits it.
+**Golden line:** Start with the written law. Apply a recognised custom only where the law allows it.
 
 **Exam tip:** Use SSCC and LJJ for a general sources question. For November 2023, do not stop after listing the sources.
 
@@ -386,21 +386,21 @@ Shruti = heard; Smriti = remembered. Commentaries explain, customs come from pra
 
 ## What does this question mean?
 
-Who makes modern Hindu law, how do courts interpret it, and when can fairness fill a gap?
+Who makes Hindu law today? What do judges do? When can they decide a case on the basis of fairness?
 
 ## Actual Examination Answer — 5 Marks
 
 ### 1. Introduction
 
-Modern sources of Hindu Law are those sources which have developed Hindu Law according to changing social, economic and legal conditions.
+When a family takes a dispute to court today, the judge first checks the written law and earlier court decisions.
 
-Unlike ancient sources, they are mainly based on legislation, judicial interpretation and principles of fairness.
+These are the main modern sources of Hindu Law. If neither answers the question, fairness may help.
 
 ### 2. Legislation
 
-Legislation means laws enacted by a competent legislature.
+**Legislation** means laws passed by a body with the power to make them, such as Parliament.
 
-It has removed many uncertainties and reformed traditional Hindu Law.
+These laws make old rules clearer and change some of them.
 
 Important enactments include:
 
@@ -411,23 +411,23 @@ Important enactments include:
 
 ### 3. Judicial Decisions
 
-Courts interpret Hindu Law and resolve disputes relating to marriage, adoption, succession and maintenance.
+Courts explain what the law means in disputes about marriage, adoption, succession and maintenance.
 
-The legal principles established through judicial precedents help maintain uniformity and consistency.
+A **precedent** is a rule from an earlier judgment. Courts must follow binding precedents in similar cases.
 
 ### 4. Justice, Equity and Good Conscience
 
-Where no applicable statutory provision or established rule provides a solution, courts may apply principles of fairness, reasonableness and justice.
+If no written law or settled rule answers the question, a court may decide what is fair, reasonable and just.
 
-However, these principles cannot override an express provision of law.
+It cannot use fairness to ignore a clear legal rule.
 
 ### 5. Illustration
 
-If the validity of a Hindu marriage is disputed, the court examines Section 7 of the Hindu Marriage Act, 1955, the applicable customary ceremonies and binding judgments. Fairness alone cannot replace a ceremony required by law.
+Suppose a couple disagree about whether they married. The court checks Section 7 of the Hindu Marriage Act, 1955, the ceremonies their custom requires and binding judgments. Fairness cannot replace a required ceremony.
 
 ### 6. Conclusion
 
-Modern sources make Hindu Law more systematic, progressive and suitable for the changing needs of society.
+The legislature makes the law. Judges explain it. Fairness helps only when the law leaves a gap.
 
 ---
 
@@ -439,7 +439,7 @@ Section 7 → Which customary rites apply?
           → Apply the law and binding judgments
 ```
 
-**LJJ:** *Kanoon banao → matlab samjhao → khaali jagah mein nyay karo.* (Legislate, interpret, use fairness where the law leaves a genuine gap.)
+**LJJ:** *Kanoon banao → matlab samjhao → khaali jagah mein nyay karo.* (Make the law, explain it and use fairness only if no rule gives an answer.)
 
 **Golden line:** Fairness fills gaps; it cannot override the law.
 
@@ -458,7 +458,7 @@ Legislature makes the law. Courts interpret it. Justice, equity and good conscie
 | Ancient Sources — 5 marks | Introduction + SSCC + Examples |
 | Sources and importance of custom — 10 marks | SSCC + LJJ + detailed custom explanation from the next section |
 
-**No separate landmark judgment needs to be memorised for these two answers.** We will use a relevant judgment in the detailed custom answer.
+**You need no separate case for these two answers.** Use the case in the next answer when the question asks about custom.
 
 ---
 
@@ -506,7 +506,7 @@ The examiner wants to know:
 2. What are the different kinds of customs?
 3. When does a custom become legally valid?
 4. Can a custom override written law?
-5. Does custom still have importance after codification (conversion of traditional rules into written legislation)?
+5. Does custom still matter after codification (putting rules into written law)?
 
 ---
 
@@ -516,69 +516,69 @@ The examiner wants to know:
 
 ## 1. Introduction
 
-Hindu law developed through religious texts, scholarly interpretation and the practices of communities. Today, legislation and judicial decisions determine how far these earlier rules continue to operate.
+Early Hindu law came from sacred texts, the writings of scholars and community customs. Today, we look at Acts and court decisions to see which old rules still apply.
 
 ## 2. Ancient Sources of Hindu Law
 
 ### A. Shruti (That Which Is Heard)
 
-It includes the four Vedas: Rigveda, Yajurveda, Samaveda and Atharvaveda. They form the religious foundation of traditional Hindu law.
+Shruti includes the four Vedas: Rigveda, Yajurveda, Samaveda and Atharvaveda. Traditional Hindu law drew its religious ideas from them.
 
 ### B. Smriti (That Which Is Remembered)
 
-Manu, Yajnavalkya and Narada explained rules concerning family relations, inheritance and other matters.
+Manu, Yajnavalkya and Narada explained rules about family life, inheritance and other matters.
 
 ### C. Commentaries and Digests
 
-Commentaries explain earlier texts. Digests collect and reconcile rules from different sources.
+Commentaries explain earlier texts. Digests bring rules together and help settle differences between them.
 
 Important works include Vijnaneshwara's Mitakshara and Jimutavahana's Dayabhaga.
 
 ### D. Custom
 
-Custom is a practice that has acquired the force of law through long, continuous and uniform observance. It may apply to a locality, a community or a particular family.
+A **custom** is a practice that people accept as a legal rule. They must follow it in the same way for a long time without a break. It can apply to a place, a community or a family.
 
 ## 3. Modern Sources of Hindu Law
 
 ### A. Legislation
 
-Parliament codified major branches of Hindu law through the Hindu Marriage Act, 1955, and three Acts of 1956 dealing with succession, minority and guardianship, and adoption and maintenance.
+Parliament put many rules into written law (codification). It passed the Hindu Marriage Act in 1955. In 1956, it passed three more Acts on succession, minority and guardianship, and adoption and maintenance.
 
 ### B. Judicial Decisions
 
-Courts interpret these Acts and determine whether an alleged custom is legally recognised.
+Courts explain these Acts. When someone relies on a custom, the court decides whether the law accepts it.
 
 ### C. Justice, Equity and Good Conscience
 
-Courts may apply principles of fairness where no binding rule settles the dispute. Fairness cannot override a statute.
+If no binding rule gives an answer, courts may use fairness to decide the dispute. They cannot use it to ignore an Act.
 
 ## 4. Continuing Importance of Custom
 
 ### A. Recognition of Valid Customs — Section 3(a)
 
-Section 3(a) of the Hindu Marriage Act requires a custom to be certain, reasonable and consistent with public policy.
+Under Section 3(a) of the Hindu Marriage Act, the rule must be clear and reasonable. It must not harm public policy (the interests of society).
 
-A family custom must not have been discontinued.
+A family cannot rely on a custom it has given up.
 
 ### B. Overriding Effect of Legislation — Section 4
 
-Earlier customs cease to operate on matters covered by the Act unless the Act itself provides otherwise.
+If the Act deals with a matter, an old custom on that matter no longer applies unless the Act allows it.
 
 ### C. Prohibited Relationships — Sections 5(iv) and 5(v)
 
-These provisions permit marriages within prohibited relationships or between sapindas (specified relatives by descent) where a valid custom governing each party permits that marriage.
+The Act normally bars marriage between certain close relatives, including sapindas (relatives within specified generations). These provisions allow an exception only if a valid custom permits this marriage and applies to **both** people.
 
 ### D. Marriage Ceremonies — Section 7
 
-Section 7 recognises the customary marriage ceremonies of either party.
+Under Section 7, the couple may follow the customary marriage ceremonies of **either** person.
 
 ### E. Customary Divorce — Section 29(2)
 
-Section 29(2) preserves a right to obtain divorce recognised by custom.
+Under Section 29(2), a couple may still use a right to divorce that a valid custom gives them.
 
 ## 5. Illustration
 
-If a couple did not take seven steps, the court must first ask whether their applicable marriage ceremonies included that ritual.
+Suppose a couple marry without taking seven steps. First ask: did the ceremonies they followed require those steps?
 
 ## 6. Landmark Case — Yamanaji H. Jadhav v. Nirmala (2002)
 
@@ -591,7 +591,7 @@ If a couple did not take seven steps, the court must first ask whether their app
 
 ## 7. Conclusion
 
-Custom remains a source of Hindu law where the law recognises it. Long practice alone cannot defeat a binding statutory rule.
+A custom can still be a source of Hindu law. But following a practice for many years cannot make it stronger than a law that forbids it.
 
 ---
 
@@ -599,13 +599,13 @@ Custom remains a source of Hindu law where the law recognises it. Long practice 
 
 ## A. Meaning of Custom
 
-A custom is a practice which has been followed for such a long period that people accept it as a legally binding rule.
+A **custom** is more than a habit. People have followed it for so long that they treat it as a rule they must obey. The law must also accept it.
 
 ### Simple Example
 
-Suppose a particular Hindu community has traditionally performed marriages through a recognised ceremony different from the ceremonies followed by another community.
+Suppose one Hindu community uses a wedding ceremony that another community does not follow.
 
-If that ceremony satisfies the applicable legal requirements, it may be recognised under Section 7 of the Hindu Marriage Act.
+Section 7 of the Hindu Marriage Act can recognise that ceremony if it meets the legal requirements. Not every community has to use the same ceremony.
 
 ```text
              Social Practice
@@ -625,41 +625,41 @@ If that ceremony satisfies the applicable legal requirements, it may be recognis
 
 > Purani reet jo kanooni shartein poori karke kanoon ki tarah maani jaaye.
 
-(An established practice that satisfies legal requirements and is accepted as binding.)
+(People treat an old practice as binding, and it meets the legal conditions.)
 
 ---
 
 # B. Kinds of Customs — Sony Page 5
 
-There are three principal kinds of customs.
+Ask **who follows the rule**. That tells you which of the three kinds it is.
 
 ## Memory Trick — LCF
 
 | Letter | Type | Meaning |
 |---|---|---|
-| **L** | Local Custom | Followed in a particular geographical area |
-| **C** | Community Custom | Followed by a tribe, community, class or group |
-| **F** | Family Custom | Followed by a particular family |
+| **L** | Local Custom | People in a particular area |
+| **C** | Community Custom | A tribe, community, class or group |
+| **F** | Family Custom | A particular family |
 
 ### 1. Local Custom
 
-A custom followed by people within a particular village, town or geographical area.
+This rule applies because people live in a particular village, town or area.
 
-**Illustration:** A particular customary marriage ceremony followed by the inhabitants of a locality.
+**Illustration:** Families from different communities in one village follow the same local wedding ceremony.
 
 ### 2. Community Custom
 
-A custom followed by members of a particular community or group, irrespective of where they reside.
+The rule follows the community or group, even when its members live in different places.
 
-**Illustration:** A particular community following its own recognised marriage ceremonies.
+**Illustration:** Members of one community use the same recognised wedding ceremony in two different towns.
 
 ### 3. Family Custom
 
-A custom applicable to members of a particular family.
+The rule applies to one family.
 
-**Illustration:** A family following a particular established rule concerning the performance of religious ceremonies.
+**Illustration:** A family follows a long-standing rule about how to perform a religious ceremony.
 
-A family custom must not have been discontinued.
+The family must not have given up the custom.
 
 ## Classification Diagram
 
@@ -689,49 +689,49 @@ A family custom must not have been discontinued.
 
 Section 3(a) of the Hindu Marriage Act, 1955 defines custom and usage.
 
-Every tradition does not automatically become a legally valid custom.
+A tradition does not become law just because people call it a custom.
 
 ## 1. Long Established
 
-The custom must have been followed for a sufficiently long period.
+People must have followed the practice for a long time.
 
-A practice started recently does not automatically acquire the force of law.
+Starting a new practice does not make it legally binding.
 
 ## 2. Continuous
 
-The practice must have been regularly followed without substantial interruption.
+People must keep following the practice without a major break.
 
 ## 3. Uniform
 
-The practice must be consistently observed by persons claiming to be governed by it.
+People who say the custom applies to them must follow it in the same way.
 
 ## 4. Certain
 
-The custom must be clear, definite and free from ambiguity (uncertainty).
+Everyone must be able to say exactly what the rule requires.
 
 ## 5. Reasonable
 
-The custom must not be unreasonable or oppressive.
+The rule must be reasonable. It must not treat people harshly or unfairly.
 
 ## 6. Not Opposed to Public Policy
 
-The custom must not conflict with public policy or a binding statutory prohibition.
+The rule must not harm public policy (the interests of society) or allow something the law forbids.
 
-For example, an unlawful dowry demand cannot be justified merely because it has been traditionally practised.
+For example, no one can justify an illegal dowry demand by saying, “Our family has always done this.”
 
 ## 7. Acquired Force of Law
 
-People must recognise the practice as a binding rule and not merely follow it for convenience.
+People must treat it as a rule they have to follow, not just a convenient way of doing things.
 
 ## 8. Not Discontinued — Family Custom
 
-Where a custom applies only to a family, it must not have been discontinued by that family.
+If only one family follows the custom, that family must not have abandoned it.
 
 ---
 
 ## Memory Trick — Old, Regular, Clear and Fair
 
-Instead of memorising eight unrelated conditions, divide them into four groups.
+Remember the eight conditions in four groups.
 
 ```text
                 VALID CUSTOM
@@ -746,14 +746,14 @@ Instead of memorising eight unrelated conditions, divide them into four groups.
 
 Also remember:
 
-- It must have acquired the force of law.
-- A family custom must not have been discontinued.
+- People treat it as a rule the law recognises.
+- The family has not given up its custom.
 
 🧠 **Hindi Memory Story:**
 
 > Reet purani honi chahiye, lagataar chalni chahiye, sab ek jaisa maanein, saaf honi chahiye aur galat nahi honi chahiye.
 
-(The practice must be old, continuous, uniformly followed, clear and reasonable.)
+(People must follow an old practice regularly and in the same way. The rule must be clear and reasonable.)
 
 ---
 
@@ -766,29 +766,29 @@ Also remember:
 | Uniformity | Consistently observed | Applied inconsistently |
 | Certainty | Clear and definite | Vague and uncertain |
 | Reasonableness | Reasonable | Oppressive or unreasonable |
-| Public policy | Consistent with public policy | Opposed to public policy |
-| Statutory law | Legally recognised or not displaced | Conflicts with an overriding statutory rule |
-| Example | Recognised customary marriage ceremony | Dowry demand justified merely by tradition |
+| Public policy | Does not harm society’s interests | Goes against society’s interests |
+| Written law | The law allows the custom | A binding law rules it out |
+| Example | A recognised wedding ceremony | An illegal dowry demand defended as tradition |
 
 ---
 
 # E. Can Custom Override Written Hindu Law? ⭐
 
-This is the central issue of the November 2023 question.
+November 2023 Q2 asks how far custom still matters today.
 
 ## General Rule — Section 4
 
-The Hindu Marriage Act, 1955 overrides earlier Hindu law, customs and usages concerning matters for which the Act makes provision, unless the Act expressly provides otherwise.
+First ask whether the Hindu Marriage Act, 1955 deals with this issue. If it does, Section 4 normally replaces the earlier rule, custom or usage. Next check whether the Act itself keeps an exception.
 
 ## Exceptions — Where Custom Is Recognised
 
 | Section | Provision | Role of Custom |
 |---|---|---|
-| **3(a)** | Definition | Determines a legally valid custom |
-| **5(iv)** | Prohibited relationships | Custom governing each party may permit marriage |
-| **5(v)** | Sapinda relationships | Custom governing each party may permit marriage |
-| **7** | Marriage ceremonies | Recognises customary rites of either party |
-| **29(2)** | Customary divorce | Preserves legally recognised customary divorce rights |
+| **3(a)** | Meaning | Lists the tests a custom must meet |
+| **5(iv)** | Prohibited relationships | A valid custom must allow this marriage for both people |
+| **5(v)** | Sapindas | A valid custom must allow this marriage for both people |
+| **7** | Marriage ceremonies | The couple may follow either person’s customary ceremonies |
+| **29(2)** | Customary divorce | A right to divorce under a valid custom can continue |
 
 ## Decision Flowchart
 
@@ -813,19 +813,19 @@ The Hindu Marriage Act, 1955 overrides earlier Hindu law, customs and usages con
 
 > Pehle kanoon dekho, phir riwaaz dekho.
 
-(First examine the statute, then examine the custom.)
+(Read the written law first. Then see if it allows the custom.)
 
 ---
 
 # F. Practical Illustration — Marriage Without Seven Steps
 
-Suppose Rahul and Priya marry without performing Saptapadi (taking seven steps together).
+Suppose Rahul and Priya do not perform Saptapadi (taking seven steps together).
 
 | Situation A | Situation B |
 |---|---|
-| Their applicable customary rites require Saptapadi | Their applicable customary rites do not require Saptapadi |
-| They omit the required ceremony | They complete their recognised customary ceremonies |
-| Marriage is not completed through those rites | Marriage need not be invalid merely because seven steps were not taken |
+| Their marriage ceremonies require Saptapadi | Their marriage ceremonies do not require Saptapadi |
+| They skip a required step | They complete all the ceremonies their custom requires |
+| They have not completed the marriage under those rites | Skipping seven steps alone does not make their marriage invalid |
 
 ```text
              Marriage Without
@@ -842,7 +842,7 @@ Suppose Rahul and Priya marry without performing Saptapadi (taking seven steps t
    Not Completed             May Be Valid
 ```
 
-**Important:** Saptapadi is not compulsory for every Hindu marriage. Under Section 7(2), where the applicable ceremonies include Saptapadi, the marriage becomes complete and binding when the seventh step is taken.
+**Important:** Not every Hindu couple has to perform Saptapadi. Under Section 7(2), if their customary ceremonies include Saptapadi, the marriage becomes complete and binding when they take the seventh step.
 
 We will reuse this concept in **Unit II — Hindu Marriage Act.**
 
@@ -888,11 +888,11 @@ We will reuse this concept in **Unit II — Hindu Marriage Act.**
 
 [Verified Supreme Court Judgment — Yamanaji H. Jadhav v. Nirmala](https://indiankanoon.org/doc/1641482/)
 
-**Golden line:** A practice must first be proved as law and then shown to survive the statute.
+**Golden line:** Prove the custom first. Then show that the written law still allows it.
 
-**Exam tip:** For November 2023 Q2, first identify all ancient and modern sources. Spend the second part on the extent to which a proved custom survives codification.
+**Exam tip:** For November 2023 Q2, name the ancient and modern sources first. Then explain which customs people can still follow after Parliament put the rules into writing.
 
-**30-second revision:** Local, community or family. Check continuity, certainty and reasonableness. Section 4 overrides unless saved. Use Sections 5, 7 and 29(2) for distinct examples.
+**30-second revision:** Who follows it: a place, community or family? Is it continuous, clear and reasonable? Start with Section 4. Give a different example under Sections 5, 7 and 29(2).
 
 ---
 
@@ -908,15 +908,15 @@ We will reuse this concept in **Unit II — Hindu Marriage Act.**
 
 ## What does this question mean?
 
-Explain what custom means, its different types, the requirements of a valid custom and its present legal importance.
+What is a custom? Who follows it? When does it become law? Does it still matter today?
 
 # Actual Examination Answer — 5 Marks
 
 ## 1. Meaning
 
-Custom is a practice which people follow as a binding rule, not merely as a matter of convenience.
+A **custom** is a practice people treat as a rule they must obey, not just something convenient.
 
-Section 3(a) of the Hindu Marriage Act, 1955 recognises a practice that has acquired the force of law.
+Under Section 3(a) of the Hindu Marriage Act, 1955, the practice must have become legally binding.
 
 ## 2. Kinds of Customs
 
@@ -926,17 +926,17 @@ Section 3(a) of the Hindu Marriage Act, 1955 recognises a practice that has acqu
 
 ## 3. Essentials of a Valid Custom
 
-The practice must be followed continuously and uniformly for a long time.
+People must have followed it in the same way for a long time without a break.
 
-It must be certain, reasonable and consistent with public policy.
+The rule must be clear, reasonable and in line with public policy (society’s interests).
 
-A family custom must not have been discontinued.
+A family must not have given up its custom.
 
 ## 4. Present Importance
 
-Section 4 generally overrides earlier customs on matters covered by the Act.
+Section 4 generally replaces earlier customs on matters that the Act covers.
 
-However, Section 7 recognises customary marriage ceremonies of either party, and Section 29(2) preserves recognised customary divorce rights.
+But Section 7 allows either person’s customary marriage ceremonies. Section 29(2) protects a right to divorce under a valid custom.
 
 ## 5. Landmark Case — Yamanaji H. Jadhav v. Nirmala (2002)
 
@@ -949,13 +949,13 @@ However, Section 7 recognises customary marriage ceremonies of either party, and
 
 ## 6. Conclusion
 
-Thus, custom remains important within the limits set by legislation.
+Custom still matters where the written law allows it.
 
 ---
 
 ## Illustration — Five-Mark Answer
 
-A community follows recognised customary marriage ceremonies. The Hindu Marriage Act permits such ceremonies under Section 7.
+A couple marry using the bride’s recognised community ceremony. Section 7 allows them to follow her custom.
 
 ```text
        Long-established Practice
@@ -969,11 +969,11 @@ A community follows recognised customary marriage ceremonies. The Hindu Marriage
 
 ### Golden Line
 
-> Custom is a recognised source of Hindu Law, but its legal authority is subject to statutory provisions and the requirements of validity.
+> A custom can be a source of Hindu Law. It must meet the legal tests, and the written law must allow it.
 
 **Hindi:** *Gaon, samaj, parivar.* (Local, community and family customs.)
 
-**Exam tip:** State the validity requirements before the example.
+**Exam tip:** Explain what makes a custom valid before giving an example.
 
 ### 30-Second Revision — 1.4A
 
@@ -1025,7 +1025,7 @@ A community follows recognised customary marriage ceremonies. The Hindu Marriage
 
 **Sony Notes: Page 6 | Unit I**
 
-This is one of the most important topics because it also forms the foundation of **Unit III — Joint Hindu Family and Coparcenary** and **Unit IV — Inheritance and Succession**.
+These two schools help you understand **Unit III — Joint Hindu Family and Coparcenary** and **Unit IV — Inheritance and Succession**.
 
 ## Previous Year Questions
 
@@ -1043,19 +1043,19 @@ This is one of the most important topics because it also forms the foundation of
 
 ## What does this question mean?
 
-Compare when property rights arise, what each person owns and whether a move changes the applicable law. For Winter 2025 Q2, answer the migration part separately.
+When do children get property rights? What share does each person own? Does the law change if the family moves? In Winter 2025 Q2, give migration its own heading.
 
 # First Understand the Concept
 
-Before memorising the answer, understand why these two schools exist.
+Why are there two schools of Hindu Law?
 
 ## What is a School of Hindu Law?
 
-Here, school does not mean an educational institution.
+Here, a school is not a place where people study.
 
-It means a **particular system of interpreting and applying Hindu Law.**
+It means **a way of understanding and applying the rules of Hindu Law.**
 
-Different scholars interpreted ancient Hindu legal texts differently. These interpretations became popular in different geographical regions.
+Scholars read the same ancient texts but did not always agree on their meaning. People in different regions followed different explanations.
 
 ```text
                Ancient Hindu Law
@@ -1076,43 +1076,43 @@ Different scholars interpreted ancient Hindu legal texts differently. These inte
 
 | Term | Simple Meaning |
 |---|---|
-| **Ancestral property** | Property received through ancestors, subject to the applicable legal rules |
-| **Self-acquired property** | Property acquired independently, such as through one's own earnings |
-| **Coparcener** | A person having a joint ownership interest in coparcenary property |
-| **Coparcenary** | A narrower body of joint family members having legally recognised rights in coparcenary property |
-| **Partition** | Division or separation of joint property interests |
-| **Succession** | Transfer of property rights following death |
-| **Survivorship** | Passing of an interest to surviving coparceners under the traditional rule |
-| **Migration** | Moving from one geographical region to another |
+| **Ancestral property** | Property passed down from ancestors. Check the law and how the person received it. |
+| **Self-acquired property** | Property a person obtains independently, for example with their own salary |
+| **Coparcener** | A family member who has a legal share in coparcenary property |
+| **Coparcenary** | The smaller group within a joint family that shares special rights in joint property |
+| **Partition** | Ending joint ownership or dividing specific property |
+| **Succession** | Who gets a person’s property after death |
+| **Survivorship** | Under the old rule, when a coparcener died, the surviving coparceners took that interest |
+| **Migration** | Moving from one region to another |
 | **Intestate** | Dying without a valid will |
 
-**Important:** Not every inherited property automatically becomes Mitakshara coparcenary property.
+**Important:** Just because a person inherits a house does not mean the whole family gets rights in it.
 
 ---
 
 # 1.6–1.7 — Actual Examination Answer
 ## Schools of Hindu Law and Effect of Migration — 10 Marks
 
-**Answer length: 441 words**
+**Answer length: 436 words**
 
 ## 1. Introduction
 
-A school of Hindu Law is a tradition of interpreting Hindu legal texts.
+A school of Hindu Law is a way of understanding Hindu legal texts.
 
-Scholars interpreted the same texts differently, so different rules developed in different regions, especially concerning joint property and inheritance.
+Scholars read the same texts differently. This led to different rules on joint property and inheritance in different regions.
 
-There are two principal schools of Hindu Law:
+There are two main schools:
 
 1. Mitakshara School.
 2. Dayabhaga School.
 
 ## 2. Mitakshara School
 
-Mitakshara was written by **Vijnaneshwara** as a commentary on the Yajnavalkya Smriti.
+**Vijnaneshwara** wrote Mitakshara to explain the Yajnavalkya Smriti.
 
-It traditionally prevailed in most parts of India.
+Most of India traditionally followed this school.
 
-Its four principal regional branches are:
+It has four main regional branches:
 
 1. Benares School.
 2. Mithila School.
@@ -1121,46 +1121,46 @@ Its four principal regional branches are:
 
 ## 3. Dayabhaga School
 
-Dayabhaga was written by **Jimutavahana**.
+**Jimutavahana** wrote Dayabhaga.
 
-It traditionally prevailed mainly in Bengal and parts of Assam.
+People mainly followed it in Bengal and parts of Assam.
 
-It gives particular importance to succession after the owner's death.
+It focuses on who inherits property after the owner dies.
 
 ## 4. Difference Between Mitakshara and Dayabhaga
 
-A coparcener is a person who has a joint ownership interest in coparcenary property. Not every member of a joint Hindu family is necessarily a coparcener.
+A **coparcener** shares legal rights in joint family property. Not every family member is a coparcener.
 
 | Basis | Mitakshara | Dayabhaga |
 |---|---|---|
 | Author | Vijnaneshwara | Jimutavahana |
 | Geographical area | Most parts of India | Bengal and parts of Assam |
-| Acquisition of rights | A qualifying coparcener acquires an interest by birth | No ownership in father's property merely by birth |
-| Share | Generally fluctuates before partition | Definite shares upon inheritance |
-| Ownership | Community of ownership | Individual ownership of defined shares |
-| Possession | Unity of possession | Joint possession despite defined shares |
-| Father's power | Cannot ordinarily dispose of the entire coparcenary estate as his own | Generally has wider control over property he owns |
-| Partition | Coparcener can generally demand partition | Children cannot demand partition of living father's own property merely by birth |
-| Traditional devolution | Survivorship was important | Succession was central |
+| When rights start | A coparcener gets a right by birth in coparcenary property | Birth alone gives no right in the father’s property |
+| Share | Can change before partition | Fixed when the heir inherits |
+| Ownership | Coparceners own the property together | Each heir owns a fixed share |
+| Possession | They hold the property together | They can use it together even with fixed shares |
+| Father’s power | Generally cannot treat the whole joint property as his own | Generally has more control over his own property |
+| Partition | A coparcener can generally ask to divide the property | Children cannot demand a share of their living father’s property just by birth |
+| Old rule on death | Survivorship (surviving coparceners take the interest) | Succession (heirs inherit) |
 
 ## 5. Effect of Migration
 
 Migration means moving from one region to another.
 
-A family moving from Bengal to Maharashtra does not automatically adopt the Bombay School.
+A family that moves from Bengal to Maharashtra does not automatically come under the Bombay School.
 
 The following principles apply:
 
-1. **Presumption of original law:** Once its origin is established, the family is generally presumed to retain its original personal law.
-2. **Change of residence:** Mere residence in another region does not automatically change the school.
-3. **Adoption of new law:** The presumption may be rebutted (disproved) by evidence that the family adopted the law of the new place.
-4. **Burden of proof:** The person claiming such a change must establish it through sufficient evidence.
+1. **Original law:** Once the family’s place of origin is clear, the court normally assumes its old personal law continues.
+2. **New address:** Moving to another region alone does not change the school.
+3. **Change of law:** Evidence can disprove this assumption. It must show that the family adopted the new region’s law.
+4. **Burden of proof:** The person who says the law changed must prove it.
 
 ## 6. Present Legal Position
 
-Under amended Section 6 of the Hindu Succession Act, 1956, a daughter of a Mitakshara coparcener is a coparcener by birth like a son.
+Under amended Section 6 of the Hindu Succession Act, 1956, a Mitakshara coparcener’s daughter is a coparcener by birth, just like a son.
 
-For deaths after the amendment commenced, a deceased coparcener's interest passes by succession under Section 6(3), not survivorship.
+If a coparcener dies after the amendment took effect, Section 6(3) applies. That share passes by succession, not survivorship.
 
 ## 7. Landmark Case — Vineeta Sharma v. Rakesh Sharma (2020)
 
@@ -1173,7 +1173,7 @@ For deaths after the amendment commenced, a deceased coparcener's interest passe
 
 ## 8. Conclusion
 
-The two schools differ principally regarding when ownership rights arise. However, statutory Hindu Law prevails wherever it governs the matter.
+Ask when the right begins. Where an Act covers the issue, follow the Act rather than the old rule.
 
 ---
 
@@ -1181,7 +1181,7 @@ The two schools differ principally regarding when ownership rights arise. Howeve
 
 ## 1. Mitakshara School — Right by Birth
 
-Suppose Ram is a father and the family possesses Mitakshara coparcenary property.
+Suppose Ram’s family owns Mitakshara coparcenary property.
 
 Ram has two sons and one daughter.
 
@@ -1203,8 +1203,8 @@ Under amended Mitakshara law:
 
 - Rahul has coparcenary rights.
 - Mohan has coparcenary rights.
-- Priya also has equal coparcenary rights.
-- They do not need to wait for their father's death to acquire these birthrights.
+- Priya has the same rights as her brothers.
+- All three get these rights by birth. They do not have to wait for Ram to die.
 
 ### Hindi Explanation
 
@@ -1216,7 +1216,7 @@ Under amended Mitakshara law:
 
 ## 2. Dayabhaga School — Right Through Succession
 
-Suppose Ram owns property under the traditional Dayabhaga system.
+Now suppose Ram owns property under the traditional Dayabhaga system.
 
 ```text
                   RAM — Alive
@@ -1238,22 +1238,22 @@ Suppose Ram owns property under the traditional Dayabhaga system.
 
 Under Dayabhaga:
 
-1. Children do not acquire ownership merely by birth.
-2. The father retains control over property he owns.
-3. Inheritance opens upon death.
-4. Heirs obtain definite shares according to the applicable succession law.
+1. The children do not own a share just because they were born.
+2. Ram controls his own property during his lifetime.
+3. The children can inherit when Ram dies.
+4. The law of succession decides who inherits and what fixed share each heir gets.
 
 ### Hindi Explanation
 
 > Dayabhaga mein pita ki property mein sirf janam lene se hissa nahi milta. Inheritance pita ki death ke baad khulti hai.
 
-(Under Dayabhaga, birth alone does not give a share in the father's property. Inheritance opens after his death.)
+(Under Dayabhaga, children do not get a share in their father’s property by birth. They can inherit when he dies.)
 
 ---
 
 # 3. Side-by-Side Family Tree
 
-**This is the diagram I recommend drawing in the examination.**
+**Draw this comparison in the exam.**
 
 ```text
          MITAKSHARA                  DAYABHAGA
@@ -1284,7 +1284,7 @@ Under Dayabhaga:
 
 **D = Dayabhaga = Death.**
 
-This is a memory shortcut for the central traditional distinction, not a rule that every property owned by a Mitakshara father belongs to his children.
+Use this trick to remember **when** rights begin. It does not mean a Mitakshara father’s children own a share in everything he buys.
 
 ---
 
@@ -1299,7 +1299,7 @@ Suppose a joint family consists only of:
 - Mohan — Son.
 - Priya — Daughter.
 
-Assume the family has ₹40 lakh of Mitakshara coparcenary property, all four are coparceners, and there are no other persons entitled to a share on partition.
+The four coparceners own ₹40 lakh of joint Mitakshara property. Assume that no one else has a right to a share when they divide it.
 
 ### At Partition
 
@@ -1315,11 +1315,11 @@ Assume the family has ₹40 lakh of Mitakshara coparcenary property, all four ar
       ₹10L      ₹10L      ₹10L      ₹10L
 ```
 
-Each receives an equal share in this simplified example.
+In this example, each person gets an equal share.
 
 ## Example B — Dayabhaga
 
-Suppose Ram owns ₹30 lakh and dies intestate (without making a valid will), leaving only two sons and one daughter as his Class I heirs.
+Now suppose Ram owns ₹30 lakh and dies intestate (without a valid will). His two sons and one daughter are his only Class I heirs (the first group entitled to inherit).
 
 ```text
              Ram's Property
@@ -1337,9 +1337,9 @@ Suppose Ram owns ₹30 lakh and dies intestate (without making a valid will), le
         ₹10L      ₹10L      ₹10L
 ```
 
-Here, the equal inheritance follows the Hindu Succession Act, 1956.
+Here the Hindu Succession Act, 1956 gives each child an equal share.
 
-**Key difference:** In the first example, the children already have coparcenary rights before the father's death. In the second, their inheritance rights arise upon death.
+**Key difference:** In the first example, the children already have rights while Ram is alive. In the second, they inherit only when he dies.
 
 ---
 
@@ -1349,9 +1349,9 @@ This is another important distinction.
 
 ## Mitakshara — Fluctuating Share
 
-Fluctuating means a share that may increase or decrease.
+A **fluctuating share** is a share that can grow or shrink.
 
-Suppose a simplified coparcenary initially consists of a father and one son.
+Start with two coparceners: a father and one son.
 
 ```text
              Before Another Birth
@@ -1377,15 +1377,15 @@ Another child becomes a coparcener by birth.
          ₹20L       ₹20L       ₹20L
 ```
 
-These amounts illustrate what each would receive if partition occurred at the respective stage, assuming no other claimants.
+The figures show what each person would get if they divided the property at that point. Assume no one else has a claim.
 
-The individual interest changes because the number of coparceners changes.
+The shares change because there are now more coparceners.
 
 ## Dayabhaga — Definite Share
 
 Suppose two heirs inherit a house in equal shares.
 
-Even if they continue living together, each owns a definite half-share.
+Even if they live in the same house, each owns a fixed half-share.
 
 ```text
                Inherited House
@@ -1396,14 +1396,14 @@ Even if they continue living together, each owns a definite half-share.
            50%                50%
 ```
 
-The subsequent birth of Rahul's child does not automatically reduce Mohan's existing share.
+If Rahul later has a child, that birth does not automatically reduce Mohan’s half-share.
 
 🧠 **Memory:**
 
 > Mitakshara — Hissa badal sakta hai.  
 > Dayabhaga — Inheritance ke baad hissa tay hota hai.
 
-(Mitakshara shares may fluctuate; Dayabhaga inherited shares are defined.)
+(A Mitakshara share can change. Under Dayabhaga, each heir inherits a fixed share.)
 
 ---
 
@@ -1427,7 +1427,7 @@ The subsequent birth of Rahul's child does not automatically reduce Mohan's exis
          B         B         M         M
 ```
 
-Some textbooks separately identify the Punjab school or regional customary tradition. The four principal branches above are also identified by the Supreme Court in *Vineeta Sharma*.
+Some books list Punjab separately because of its regional customs. In *Vineeta Sharma*, the Supreme Court also named the four main branches shown above.
 
 ---
 
@@ -1439,17 +1439,17 @@ Some textbooks separately identify the Punjab school or regional customary tradi
 
 ## Meaning
 
-Migration means a Hindu family shifting from a region governed by one school of Hindu Law to another region governed by a different school.
+Here, **migration** means a family moves from a region that follows one school of Hindu Law to a region that follows another.
 
 ## General Rule
 
-A change of geographical location does not automatically result in a change of personal law.
+Does the family’s personal law change just because its address changes? **No.**
 
-The family is generally presumed to carry its original personal law with it.
+The court usually starts by assuming that the family still follows its original personal law.
 
 ## Illustration
 
-Suppose a Bengali Hindu family governed by Dayabhaga moves from Kolkata to Nagpur.
+A Bengali Hindu family follows Dayabhaga in Kolkata. It moves to Nagpur.
 
 ```text
                    KOLKATA
@@ -1477,11 +1477,11 @@ Suppose a Bengali Hindu family governed by Dayabhaga moves from Kolkata to Nagpu
 | Principle | Explanation |
 |---|---|
 | Original law | Generally continues after migration |
-| Mere residence | Insufficient to establish a change |
-| Presumption | Original personal law continues unless rebutted |
-| Evidence | Family conduct and established practices may be relevant |
-| Burden of proof | On the person asserting a change |
-| Statutory law | Applicable legislation prevails |
+| New address | Moving alone does not prove that the law changed |
+| Presumption | The court assumes the old law continues unless someone proves a change |
+| Evidence | How the family actually dealt with its property may help prove a change |
+| Burden of proof | The person who says the law changed must prove it |
+| Written law | Follow the Act if it covers the issue |
 
 🧠 **Hindi Memory:**
 
@@ -1518,14 +1518,14 @@ Suppose a Bengali Hindu family governed by Dayabhaga moves from Kolkata to Nagpu
 
 # 8. Traditional Law vs. Modern Hindu Law ⭐
 
-This distinction is particularly important. Do not write outdated legal rules as though they are still universally applicable.
+Label the old rule and the present rule separately. Do not write the old rule as today’s law.
 
 | Basis | Traditional Mitakshara Law | After the 2005 Amendment |
 |---|---|---|
-| Coparcenary membership | Traditionally male-line coparceners | Daughters also become coparceners by birth |
-| Daughter's position | Traditionally excluded from coparcenary by birth | Same coparcenary rights and liabilities as sons |
-| Right to demand partition | Traditionally available to qualifying male coparceners | Daughters also have this right |
-| Devolution on death | Survivorship historically important | Section 6(3) provides succession rather than survivorship for covered deaths |
+| Coparcenary membership | Traditionally limited to males in the male line | Daughters are also coparceners by birth |
+| Daughter’s position | No coparcenary right by birth under the old rule | Same rights and responsibilities as sons |
+| Who can ask for partition? | Male coparceners who had that right | Daughters can also ask for partition |
+| What happens on death? | Survivorship was important | Section 6(3): for deaths after the amendment took effect, succession replaces survivorship |
 
 ## Important Section — Section 6
 
@@ -1593,15 +1593,15 @@ Effective date: **9 September 2005.**
 | Hindu Succession Amendment, 2005 | ✅ |
 | Migration between schools | ❌ |
 
-**Remember this case properly. It will reduce our memorisation burden in Units III and IV.**
+**Learn this case once. You can use it again in Units III and IV.**
 
 [Verified Supreme Court judgment — Vineeta Sharma v. Rakesh Sharma](https://indiankanoon.org/doc/67965481/)
 
-**Golden line:** The source of a property right matters more than the family’s current address.
+**Golden line:** Ask how the family got its property rights, not just where it lives today.
 
-**Exam tip:** In Winter 2025 Q2, add the migration rule even after completing the comparison. In November 2022 Q2, expand the two traditions and branches instead.
+**Exam tip:** Winter 2025 Q2 asks about migration as well as the two schools. For November 2022 Q2, give more detail about the two schools and their branches.
 
-**30-second revision:** Birth versus succession, fluctuating versus defined shares, original law generally continues after migration. Apply amended Section 6 to a Mitakshara daughter.
+**30-second revision:** Right by birth or on death? Changing share or fixed share? Moving usually does not change personal law. For a daughter’s Mitakshara rights, add amended Section 6.
 
 ---
 
@@ -1616,43 +1616,43 @@ Effective date: **9 September 2005.**
 
 ## What does this question mean?
 
-Explain the two main schools of Hindu Law, their founders and their principal differences.
+Who wrote about each school? How do the two schools differ on property rights?
 
 ## 1. Introduction
 
-Schools of Hindu law developed because scholars interpreted ancient texts differently.
+A school of Hindu law is a way of explaining the ancient texts. Scholars did not always agree on their meaning.
 
-The two principal schools are Mitakshara and Dayabhaga. Their main difference concerns when children acquire an interest in family property.
+The two main schools are Mitakshara and Dayabhaga. They differ on when children get property rights.
 
 ## 2. Mitakshara School
 
-Mitakshara was written by Vijnaneshwara as a commentary on Yajnavalkya Smriti.
+Vijnaneshwara wrote Mitakshara to explain Yajnavalkya Smriti.
 
-It traditionally prevailed in most of India.
+Most of India traditionally followed it.
 
-Its principal branches include Benares, Mithila, Bombay and Madras.
+Its four main branches are Benares, Mithila, Bombay and Madras.
 
-A coparcener has an interest by birth in coparcenary property. Before partition, the exact share may change.
+A coparcener (a member with rights in joint property) gets a right by birth in coparcenary property. The size of the share can change before partition (division).
 
 ## 3. Dayabhaga School
 
-Dayabhaga was written by Jimutavahana and traditionally prevailed mainly in Bengal and parts of Assam.
+Jimutavahana wrote Dayabhaga. People followed it mainly in Bengal and parts of Assam.
 
-A child acquires no ownership in the father's property merely by birth.
+Children do not own a share of their father’s property by birth.
 
-On inheritance, heirs take definite shares, although they may continue to possess the property jointly.
+When heirs inherit, each gets a fixed share. They can still use the property together.
 
 ## 4. Illustration
 
-A child cannot demand a share of a living father's own property under Dayabhaga merely by being born.
+Under Dayabhaga, a child cannot demand a share of the father’s own property while he is alive just because the child was born.
 
 ## 5. Present Legal Position
 
-Today, Section 6 of the Hindu Succession Act, 1956 recognises daughters as Mitakshara coparceners by birth on the same footing as sons.
+Today, Section 6 of the Hindu Succession Act, 1956 gives a Mitakshara coparcener’s daughter the same rights by birth as a son.
 
 ## 6. Conclusion
 
-Thus, the traditional distinction is birth under Mitakshara and succession under Dayabhaga.
+Remember the difference: birth under Mitakshara, inheritance under Dayabhaga.
 
 ### Visual Explanation
 
@@ -1670,7 +1670,7 @@ Thus, the traditional distinction is birth under Mitakshara and succession under
 
 ### Golden Line
 
-> Mitakshara recognises birthright in coparcenary property, whereas Dayabhaga traditionally recognises succession upon death.
+> Under Mitakshara, a coparcener gets rights in joint property by birth. Under Dayabhaga, heirs inherit when the owner dies.
 
 **Hindi:** *Janam ya viraasat?* (Birthright or inheritance?)
 
@@ -1685,7 +1685,7 @@ Thus, the traditional distinction is birth under Mitakshara and succession under
 | Four branches | BBMM |
 | Modern position | Section 6 — 2005 |
 
-**Exam tip:** A separate case is not essential for this general five-mark note. Mention Vineeta Sharma if you have time and discuss the modern position.
+**Exam tip:** This five-mark answer does not need a separate case. If you discuss a daughter’s rights today, you can add Vineeta Sharma.
 
 ---
 
@@ -1700,43 +1700,43 @@ Thus, the traditional distinction is birth under Mitakshara and succession under
 
 ## What does this question mean?
 
-The examiner wants the author, geographical application and important characteristics of the Dayabhaga School.
+Who wrote Dayabhaga? Where did people follow it? When do children get a share?
 
 ## 1. Introduction
 
-Dayabhaga is one of the two principal schools of Hindu law.
+Dayabhaga is one of the two main schools of Hindu law.
 
-Jimutavahana wrote the Dayabhaga, which traditionally governed Hindus mainly in Bengal and parts of Assam.
+Jimutavahana wrote Dayabhaga. Hindus in Bengal and parts of Assam mainly followed this school.
 
 ## 2. No Right by Birth
 
-A son or daughter does not acquire an ownership interest in the father's property merely by birth.
+A son or daughter does not get a share of the father’s property just by being born.
 
-The father generally retains control over property he owns during his lifetime.
+The father generally controls his own property while he is alive.
 
 ## 3. Right by Succession
 
-When the father dies, his property passes according to the applicable rules of succession.
+When he dies, the law of succession decides who inherits his property.
 
 ## 4. Definite Share
 
-If several heirs inherit together, each receives a definite share. They may continue to live together and possess the property jointly without physically dividing it.
+If several heirs inherit, each gets a fixed share. They can live in the same house and use it together. They do not have to divide the rooms immediately.
 
 ## 5. Partition
 
-An heir may generally seek partition to separate that share.
+An heir can generally ask for partition (division) to take a share separately.
 
-A child cannot demand partition of the father's own property during his lifetime simply on the ground of birth.
+But children cannot demand a share of their living father’s own property just because they are his children.
 
 ## 6. Illustration
 
-Two heirs may inherit a house in equal shares. Each owns half even before separate rooms are allotted.
+Suppose two heirs inherit a house equally. Each owns half even before they decide who gets which rooms.
 
 ## 7. Conclusion
 
-Modern succession is governed by the Hindu Succession Act, 1956 wherever it applies.
+Today, follow the Hindu Succession Act, 1956 wherever it applies.
 
-The distinctive feature of Dayabhaga is separate ownership of defined shares despite common possession.
+The main point is simple: heirs can use property together even though each owns a fixed share.
 
 ### Visual Explanation
 
@@ -1766,13 +1766,13 @@ The distinctive feature of Dayabhaga is separate ownership of defined shares des
 
 > Dayabhaga mein death ke baad definite hissa.
 
-(In Dayabhaga, inheritance opens on death and shares are defined.)
+(Under Dayabhaga, heirs inherit fixed shares when the owner dies.)
 
 ### Golden Line
 
-> Under Dayabhaga, heirs may have unity of possession without community of ownership.
+> The heirs may live together in one house, but each owns a fixed share. This is joint possession with separate ownership.
 
-**Exam tip:** Explain definite shares separately from joint possession.
+**Exam tip:** State who owns each share. Then explain how the heirs can use the house together.
 
 ### 30-Second Revision — 1.6B
 
@@ -1809,9 +1809,9 @@ The distinctive feature of Dayabhaga is separate ownership of defined shares des
 | Region | Most of India | Bengal and parts of Assam |
 | Rights | Birth | Succession on death |
 | Shares | Fluctuating | Definite |
-| Ownership | Joint | Defined individual shares |
-| Possession | Joint | May remain joint |
-| Partition | Birthright in coparcenary property | After acquiring ownership |
+| Ownership | The coparceners own it together | Each heir owns a fixed share |
+| Possession | They use it together | They may still use it together |
+| Partition | A coparcener may ask to divide joint property | An heir can separate a share already inherited |
 | Memory | Birth | DDD |
 
 ### Important Legal Points
@@ -1845,7 +1845,7 @@ The distinctive feature of Dayabhaga is separate ownership of defined shares des
 
 *Five marks inferred. Nature and Application are included in your Sony Notes index but have no separate direct question in our six available papers.*
 
-We will prepare all three so that nothing from the printed index is skipped.
+Use these three short notes to cover all three headings in the printed index.
 
 ---
 
@@ -1855,7 +1855,7 @@ We will prepare all three so that nothing from the printed index is skipped.
 
 ## What does this question mean?
 
-The examiner wants to understand:
+Answer four questions:
 
 1. What is Hindu Law?
 2. How did Hindu Law originate?
@@ -1868,37 +1868,37 @@ The examiner wants to understand:
 
 ## 1. Introduction
 
-Hindu Law is a system of personal law. It deals with family matters such as marriage, divorce, adoption, maintenance, guardianship and succession.
+Hindu Law is a personal law (a law that deals with family life). It covers marriage, divorce, adoption, maintenance (financial support), guardianship and succession (inheritance).
 
 ## 2. Religious Origin
 
-Its early rules developed from **Dharma** (a broad idea covering duties, right conduct and moral obligations).
+Its early rules came from **Dharma** (the duties people should perform and the right way to behave).
 
-Religious texts, commentaries and established customs influenced these rules.
+Sacred texts, their explanations and long-standing customs helped shape these rules.
 
 ## 3. Different Schools
 
-Different interpretations produced schools such as Mitakshara and Dayabhaga.
+Scholars understood the texts differently. This led to schools such as Mitakshara and Dayabhaga.
 
-Their traditional rules were not identical, especially concerning ownership of family property.
+For example, the two schools differed on when children got a right in family property.
 
 ## 4. Codified Nature
 
-Today, legislation governs many of these subjects.
+Today, Acts of Parliament set out many of the rules.
 
 - The Hindu Marriage Act, 1955 deals with marriage and divorce.
 - The Hindu Succession Act, 1956 deals with inheritance.
-- Separate Acts of 1956 deal with guardianship and with adoption and maintenance.
+- Two other Acts of 1956 cover guardianship and adoption and maintenance.
 
 ## 5. Role of Courts and Customs
 
-Courts interpret these statutes. A custom can still matter where the law recognises it.
+Courts explain these Acts. A custom still matters if the law allows it.
 
-For example, Section 7 of the Hindu Marriage Act recognises the customary marriage ceremonies of either party.
+For example, Section 7 of the Hindu Marriage Act allows a couple to follow the customary wedding ceremonies of either person.
 
 ## 6. Conclusion
 
-Hindu Law has religious and customary roots, but a modern dispute must be decided by applying the governing law, not by relying on tradition alone.
+Hindu Law began with religion and custom. Today, a court must apply the law that governs the dispute. Tradition alone is not enough.
 
 ---
 
@@ -1919,7 +1919,7 @@ Hindu Law has religious and customary roots, but a modern dispute must be decide
               Modern Hindu Law
 ```
 
-This is a simplified development diagram. Customs and judicial interpretations continue to operate alongside legislation.
+This diagram shows how the law developed. Courts still explain the Acts, and the law still allows some customs.
 
 ## Ancient Hindu Law vs. Modern Hindu Law
 
@@ -1954,11 +1954,11 @@ Suppose Rahul and Priya want to get married.
 
 > Dharma se shuru hua, granthon mein likha gaya, scholars ne samjhaya aur Parliament ne kanoon banaya.
 
-(It originated in Dharma, developed through texts and interpretation, and was extensively codified by legislation.)
+(It began with Dharma. Texts recorded it, scholars explained it and Parliament put many rules into written law.)
 
 ### Golden Line
 
-> Hindu Law is religious in origin but largely statutory in its modern application.
+> Hindu Law has religious roots. Today, written laws decide many family disputes.
 
 ### 30-Second Revision — 1.1
 
@@ -1972,9 +1972,9 @@ Suppose Rahul and Priya want to get married.
 | Codification | 1955–1956 |
 | Customary ceremonies | Section 7 |
 
-**Case strategy:** No separate judgment is necessary for this introductory answer.
+**Case strategy:** This introductory answer does not need a separate case.
 
-**Exam tip:** For the nature of Hindu law, explain how an older source operates under a modern Act. For example, Section 7 of the Marriage Act recognises customary ceremonies.
+**Exam tip:** Show how an old custom still matters today. For example, Section 7 of the Marriage Act allows customary wedding ceremonies.
 
 ---
 
@@ -1991,13 +1991,13 @@ Suppose Rahul and Priya want to get married.
 
 ## What does this question mean?
 
-The examiner is not simply asking who worships Hindu gods.
+This is a question about the law, not just about whom a person worships.
 
-The examiner wants to know:
+Explain these four points:
 
-1. Who is legally considered Hindu for the application of Hindu personal law?
+1. Who comes under Hindu personal law?
 2. Does Hindu Law apply to Buddhists, Sikhs and Jains?
-3. Can a person become Hindu through conversion?
+3. Can someone become Hindu by changing religion?
 4. What happens when only one parent is Hindu?
 
 ---
@@ -2006,29 +2006,29 @@ The examiner wants to know:
 
 ## 1. Meaning
 
-The word Hindu has a wider meaning under the Hindu Marriage Act, 1955 than in ordinary religious usage.
+The Hindu Marriage Act, 1955 uses “Hindu” in a wider sense than religion alone.
 
-**Section 2** identifies the persons governed by the Act.
+**Section 2** tells us who comes under the Act.
 
 ## 2. Hindus by Religion
 
 It covers Hindus by religion, including Virashaivas, Lingayats and followers of the Brahmo, Prarthana and Arya Samaj.
 
-It also applies to Buddhists, Jainas and Sikhs without changing their religious identity.
+It also covers Buddhists, Jainas and Sikhs. They keep their own religious identities.
 
 ## 3. Hindus by Birth and Conversion
 
-A child of two parents belonging to these religions is covered.
+The Act covers a child if both parents belong to these religions.
 
-Where only one parent belongs to such a religion, the child must be brought up in that parent's tribe, community, group or family.
+If only one parent does, the child must grow up in that parent’s tribe, community, group or family.
 
-Converts and reconverts are also included.
+It also covers people who join or return to these religions.
 
 ## 4. Other Persons and Exceptions
 
-Section 2(1)(c) covers certain other domiciled persons, subject to exceptions.
+Section 2(1)(c) covers some others domiciled in India (with their permanent legal home here). It has exceptions.
 
-Scheduled Tribe members are generally excluded unless the Central Government directs otherwise by Gazette notification.
+Scheduled Tribe members are generally outside the Act unless the Central Government notifies otherwise in the Official Gazette.
 
 ## 5. Landmark Case — Perumal Nadar v. Ponnuswami (1970)
 
@@ -2041,7 +2041,7 @@ Scheduled Tribe members are generally excluded unless the Central Government dir
 
 ## 6. Conclusion
 
-Birth, upbringing, conversion and statutory rules determine the application of Hindu Law.
+Check the law, birth, upbringing and any change of religion.
 
 ---
 
@@ -2067,7 +2067,7 @@ Birth, upbringing, conversion and statutory rules determine the application of H
 
 ## B. Hindu by Religion — Section 2(1)(a)
 
-The Act applies to Hindus by religion in any of its forms or developments.
+The Act covers people who follow any form of Hinduism.
 
 This includes:
 
@@ -2088,9 +2088,9 @@ This includes:
 | **J** | Jain |
 | **S** | Sikh |
 
-**Important:** Buddhists, Jains and Sikhs retain their separate religious identities. They are included within the application of these Hindu personal law statutes.
+**Important:** The Act also applies to Buddhists, Jains and Sikhs. This does not change their religion.
 
-Do not write that they lose their religious identity.
+Write “the Act applies to them”, not “they become Hindu by religion”.
 
 ---
 
@@ -2106,7 +2106,7 @@ Do not write that they lose their religious identity.
           Covered Under Section 2
 ```
 
-The child is covered irrespective of whether the parents were legally married, subject to applicable statutory exceptions.
+It does not matter whether the child’s parents were married. You still have to check the Act’s exceptions.
 
 ---
 
@@ -2126,7 +2126,7 @@ The child is covered irrespective of whether the parents were legally married, s
    the Explanation             Covered by This Rule
 ```
 
-The upbringing of the child becomes important when only one parent belongs to a qualifying religion.
+If only one parent belongs to one of these religions, ask how the child was brought up.
 
 ---
 
@@ -2143,7 +2143,7 @@ The upbringing of the child becomes important when only one parent belongs to a 
            Covered Under Section 2
 ```
 
-The relevant statutory rule does not distinguish between a Hindu father and a Hindu mother.
+The same test applies whether the Hindu parent is the father or the mother.
 
 ---
 
@@ -2171,13 +2171,13 @@ The relevant statutory rule does not distinguish between a Hindu father and a Hi
 | Hindu | Christian | Christian family only | Not automatically covered under the one-parent rule |
 | Muslim | Hindu | Hindu family | ✅ Covered |
 
-*These illustrations assume no separate statutory exclusion applies.*
+*These examples assume that no other exception in the Act applies.*
 
 🧠 **Hindi Memory:**
 
 > Dono covered hain toh birth ka rule. Ek covered hai toh parvarish bhi dekho.
 
-(When both parents are covered, apply the birth rule. When only one is covered, examine upbringing too.)
+(If both parents belong to these religions, check birth. If only one does, check upbringing too.)
 
 ---
 
@@ -2185,15 +2185,15 @@ The relevant statutory rule does not distinguish between a Hindu father and a Hi
 
 ## 1. Conversion
 
-Conversion means adopting a religion different from one's previous religion.
+**Conversion** means changing from one religion to another.
 
-**Example:** A Christian person genuinely adopts Hinduism.
+**Example:** A Christian genuinely adopts Hinduism.
 
 ## 2. Reconversion
 
-Reconversion means returning to one's former religion.
+**Reconversion** means going back to a religion a person followed earlier.
 
-**Example:** A person originally Hindu converts to another religion and subsequently returns to Hinduism.
+**Example:** A Hindu changes religion and later returns to Hinduism.
 
 ```text
            CONVERSION             RECONVERSION
@@ -2207,11 +2207,11 @@ Reconversion means returning to one's former religion.
 
 ## Essential Considerations
 
-1. Genuine intention to adopt the religion.
-2. Conduct clearly supporting that intention.
-3. Evidence showing actual acceptance of the religion.
-4. Mere declaration without genuine intention may be insufficient.
-5. Compliance with any applicable statutory requirements must also be considered.
+1. Did the person genuinely intend to change religion?
+2. Did the person’s actions show that intention?
+3. What evidence shows that the person actually accepted the new faith?
+4. A statement alone may not be enough if the intention was not genuine.
+5. Check whether any law requires the person to take other steps.
 
 ---
 
@@ -2275,7 +2275,7 @@ Reconversion means returning to one's former religion.
 
 ## Golden Line — 1.2
 
-> For the application of Hindu personal law, the term Hindu has a wider statutory meaning than its ordinary religious meaning.
+> Hindu personal law can apply to someone who is not Hindu by religion.
 
 ## Examination Strategy
 
@@ -2312,15 +2312,15 @@ For a five-mark question on **Concept of Hindu**, write:
 
 ## What does this question mean?
 
-Although similar to Section 1.2, the emphasis here is slightly different.
+The two questions overlap, but start your answers differently.
 
 | Who is a Hindu? | Application of Hindu Law |
 |---|---|
-| Who falls within the legal category? | Which persons are governed by a particular Act? |
+| Who comes within the legal meaning of “Hindu”? | Does this particular Act apply to this person? |
 | Personal status | Scope of legislation |
 | Birth and conversion | Inclusion, exclusion and exceptions |
 
-We can reuse most of the same provisions and the same case.
+You can use most of the same sections and the same case in both answers.
 
 ---
 
@@ -2328,37 +2328,37 @@ We can reuse most of the same provisions and the same case.
 
 ## 1. Introduction
 
-To decide whether Hindu Law applies, first identify the subject of the dispute and the relevant Act.
+First identify the family dispute and the Act that deals with it.
 
-For marriage, Section 2 of the Hindu Marriage Act, 1955 is the starting point.
+For marriage, start with Section 2 of the Hindu Marriage Act, 1955.
 
 ## 2. Persons Covered by Religion
 
-Section 2(1)(a) covers Hindus by religion in any of its forms.
+Section 2(1)(a) covers people who follow any form of Hinduism.
 
-Clause (b) includes Buddhists, Jainas and Sikhs.
+Clause (b) covers Buddhists, Jainas and Sikhs.
 
 ## 3. Birth and Conversion
 
-The Explanation covers children of two qualifying parents, whether born within or outside marriage.
+The Act covers children of two such parents, whether or not the parents married.
 
-If only one parent qualifies, the child's upbringing in that parent's tribe, community, group or family matters.
+If only one parent belongs to these religions, the child must grow up in that parent’s tribe, community, group or family.
 
-Converts and reconverts are included.
+It also covers converts and reconverts (people who join or return to these religions).
 
 ## 4. Other Persons — Section 2(1)(c)
 
-Clause (c) covers other persons domiciled in India who are not Muslim, Christian, Parsi or Jewish by religion, unless it is proved that Hindu Law or an associated custom would not otherwise have governed them in the relevant matters.
+Clause (c) covers other people domiciled in India (having their permanent legal home here) who are not Muslim, Christian, Parsi or Jewish. It does not apply if evidence shows that neither Hindu law nor a related custom would otherwise have governed them on these matters.
 
 ## 5. Exception — Section 2(2)
 
-Section 2(2) generally excludes members of Scheduled Tribes unless the Central Government directs otherwise by notification in the Official Gazette.
+The Act generally excludes members of Scheduled Tribes unless the Central Government directs otherwise in the Official Gazette.
 
 ## 6. Conclusion
 
-Section 2(3) gives the word Hindu this wider meaning for the Act.
+Section 2(3) uses this wider meaning of “Hindu” for the Act.
 
-Coverage determines which law applies; it does not by itself establish a valid marriage.
+The Act may cover both people. Their marriage must still meet its legal conditions.
 
 ---
 
@@ -2373,7 +2373,7 @@ Coverage determines which law applies; it does not by itself establish a valid m
 | **P** | Parsi |
 | **J** | Jew |
 
-These religions are expressly excluded from the residual category under Section 2(1)(c).
+Section 2(1)(c) does not include these religions in its “other persons” group.
 
 ### HBJS vs. MCPJ
 
@@ -2393,13 +2393,13 @@ These religions are expressly excluded from the residual category under Section 
         Sikh                       Jew
 ```
 
-**Important:** A person originally belonging to another religion may subsequently come within the Act through a legally established conversion.
+**Important:** Someone born into another religion may later come under the Act if they genuinely convert and can prove it.
 
 ---
 
 # Scheduled Tribe Exception — Section 2(2)
 
-Even if a person follows Hindu religious practices, membership of a Scheduled Tribe requires separate consideration.
+If someone belongs to a Scheduled Tribe, check the exception even if the person follows Hindu customs.
 
 ```text
              Scheduled Tribe Member
@@ -2414,9 +2414,9 @@ Even if a person follows Hindu religious practices, membership of a Scheduled Tr
      As Notified             Under Section 2(2)
 ```
 
-**Illustration:** A person belongs to a constitutionally recognised Scheduled Tribe and follows Hindu customs.
+**Illustration:** A member of a Scheduled Tribe recognised under the Constitution follows Hindu customs.
 
-The Hindu Marriage Act does not automatically apply merely because of those practices. The statutory exception and any relevant notification must be examined.
+That fact alone does not bring the person under the Hindu Marriage Act. Check Section 2(2) and look for a Central Government notification covering that tribe.
 
 ---
 
@@ -2449,9 +2449,9 @@ Remember:
 
 > Guardian alag hai — uska Section 3 hai.
 
-(Guardianship is the exception; its application provision is Section 3.)
+(Guardianship is different. Section 3 tells you who comes under that Act.)
 
-The detailed wording and exceptions must be checked under the particular Act governing the dispute.
+Each Act has its own wording and exceptions. Read the section in the Act that deals with the dispute.
 
 **Section references:** [Marriage §2](https://indiankanoon.org/doc/590166/) · [Succession §2](https://indiankanoon.org/doc/37219/) · [Guardianship §3](https://indiankanoon.org/doc/190718436/) · [Adoption §2](https://indiankanoon.org/doc/839212/)
 
@@ -2463,12 +2463,12 @@ The detailed wording and exceptions must be checked under the particular Act gov
 |---|---|---|
 | 2(1)(a) | Hindu by religion | Hindu |
 | 2(1)(b) | Buddhist, Jain and Sikh | BJS |
-| 2(1)(c) | Other qualifying domiciled persons | Residual category |
-| Explanation (a) | Both qualifying parents | Birth |
-| Explanation (b) | One qualifying parent and relevant upbringing | Parvarish |
+| 2(1)(c) | Certain other people whose permanent legal home is in India | Other people |
+| Explanation (a) | Both parents belong to the groups listed | Birth |
+| Explanation (b) | One parent belongs to these religions: check how the child grew up | Parvarish |
 | Explanation (c) | Conversion and reconversion | IC |
 | 2(2) | Scheduled Tribe exception | Notification |
-| 2(3) | Extended statutory meaning of Hindu | Wider meaning |
+| 2(3) | “Hindu” has a wider meaning for this Act | Wider meaning |
 
 ## Case — Perumal Nadar (1970) — Reuse
 
@@ -2483,7 +2483,7 @@ The detailed wording and exceptions must be checked under the particular Act gov
 
 ### Golden Line
 
-> The application of Hindu Law depends upon the relevant statutory provisions, religious status, upbringing, conversion and applicable exceptions.
+> Start with the Act. Check religion, upbringing, conversion and any exception before you decide whether it applies.
 
 ### ⚡ 30-Second Revision — 1.8
 
@@ -2499,7 +2499,7 @@ The detailed wording and exceptions must be checked under the particular Act gov
 
 [Legal source — Hindu Marriage Act, 1955, Section 2](https://indiankanoon.org/doc/590166/)
 
-**Exam tip:** Name the specific Act. Never define a person’s religion solely by the legislation that applies to a particular family dispute.
+**Exam tip:** Name the Act. The law that applies to a family dispute does not by itself tell you a person’s religion.
 
 ---
 
@@ -2546,13 +2546,13 @@ Choose a case name for the short facts, judgment, principle and memory trick. Le
 
 ## What does this question mean?
 
-Suppose an act has already been performed, but a particular traditional rule was not followed.
+Suppose someone has already done something but did not follow a traditional rule.
 
 1. Does that automatically make the act invalid?
-2. Can the completed act still be recognised by law?
-3. What happens if a compulsory legal condition was violated?
+2. Can the law still accept what the person did?
+3. What if the rule was compulsory?
 
-The answer depends on whether the rule was **directory (advisory) or mandatory (compulsory).**
+First ask: was the rule **directory (only advice)** or **mandatory (compulsory)**?
 
 ---
 
@@ -2565,37 +2565,37 @@ The answer depends on whether the rule was **directory (advisory) or mandatory (
 | **Factum** | Act already done | Kiya hua kaam |
 | **Valet** | It stands or remains valid | Maanya hai |
 
-The doctrine is traditionally associated with the maxim:
+The Latin maxim (legal saying) is:
 
 **Factum valet quod fieri non debuit.**
 
-Meaning: An act which ought not to have been done may nevertheless remain valid once completed.
+Meaning: A person did something they should not have done. Once done, the act may still be valid.
 
-**However, this does not mean that every illegal act becomes legal merely because it has been completed.**
+**This does not mean that finishing an illegal act makes it legal.**
 
 ---
 
 # Actual Examination Answer — 5 Marks
 
-**Answer length: 169 words**
+**Answer length: 192 words**
 
 ## 1. Meaning
 
-Factum means an act done, and valet means it stands.
+**Factum** means “an act already done”. **Valet** means “it stands”.
 
-Under traditional Hindu Law, a completed act may remain valid despite departure from a rule that merely recommends how the act should be performed.
+Under traditional Hindu Law, some rules were only guidelines and not compulsory. If a person did not follow such a guideline, the act could still be valid.
 
 ## 2. Application of the Doctrine
 
-A **directory rule** gives guidance. Failure to follow it does not necessarily invalidate the act.
+A **directory rule** tells people what they should normally do. Ignoring it does not automatically make the act invalid.
 
-A **mandatory rule** lays down an essential legal requirement. The doctrine cannot cure its breach.
+A **mandatory rule** tells people what they must do. Factum Valet cannot excuse a failure to meet this condition.
 
 ## 3. Illustration
 
-A custom may recommend adopting a close relative.
+Suppose a custom says a person should preferably adopt a close relative.
 
-If this is only a preference, selecting a more distant relative does not by itself invalidate an otherwise valid adoption.
+The person adopts a distant relative instead. If all compulsory conditions are met, that choice alone does not make the adoption invalid.
 
 ## 4. Landmark Case — Hem Singh v. Harnam Singh (1954)
 
@@ -2608,9 +2608,9 @@ If this is only a preference, selecting a more distant relative does not by itse
 
 ## 5. Present Position and Conclusion
 
-Today, Section 5 of the Hindu Adoptions and Maintenance Act, 1956 makes an adoption contrary to Chapter II void.
+Today, Section 5 of the Hindu Adoptions and Maintenance Act, 1956 applies. An adoption that breaks a rule in Chapter II is void (not valid in law).
 
-Completion alone cannot make such an adoption valid.
+Factum Valet cannot make it valid.
 
 ---
 
@@ -2618,16 +2618,16 @@ Completion alone cannot make such an adoption valid.
 
 ## 1. Directory Rule vs. Mandatory Rule ⭐
 
-This is the most important part of the entire question.
+Ask one question: **Was this advice or a condition the law required?**
 
 | Basis | Directory Rule | Mandatory Rule |
 |---|---|---|
-| Meaning | Advisory or recommendatory rule | Compulsory legal requirement |
-| Nature | Should ordinarily be followed | Must be followed |
+| Meaning | A guideline | A legal requirement |
+| Nature | You should follow it | You must follow it |
 | Hindi | Salah | Anivarya shart |
-| Effect of violation | Act may remain valid | Breach of an essential validity condition defeats the act |
-| Factum Valet | May apply | Cannot cure the violation |
-| Example | Historical customary preference for a near relative | Essential statutory conditions of adoption |
+| If ignored | The act may still be valid | The act is invalid if the law makes this condition essential |
+| Factum Valet | May apply | Cannot make up for the missing condition |
+| Example | Old custom: prefer a close relative | Adoption law: the child must actually be given and taken |
 
 ```text
               RULE NOT FOLLOWED
@@ -2650,21 +2650,21 @@ This is the most important part of the entire question.
 > Salah nahi maani toh kaam bach sakta hai.  
 > Kanooni shart nahi maani toh Factum Valet nahi bacha sakta.
 
-(Ignoring advice may leave an act valid. Ignoring an essential legal condition cannot be cured by Factum Valet.)
+(If you ignore advice, the act may still be valid. Factum Valet cannot help if you miss a compulsory legal condition.)
 
 ---
 
 # 2. Practical Illustration — Adoption
 
-Let us understand both situations using the same family.
+Compare two choices in the same family.
 
 Suppose Ram wants to adopt a child.
 
 ## Situation A — Directory Rule
 
-A traditional family custom recommends adopting a close relative.
+Ram’s family prefers to adopt a close relative. This is a guideline, not a binding rule.
 
-However, Ram adopts a more distant relative while satisfying all compulsory legal requirements.
+Ram adopts a distant relative instead. He meets every compulsory legal condition.
 
 ```text
                     RAM
@@ -2682,11 +2682,11 @@ However, Ram adopts a more distant relative while satisfying all compulsory lega
                        Adoption May Be Valid
 ```
 
-Since the preference was merely directory, the adoption is not automatically invalid.
+The adoption can stand. Ram ignored a preference, not a legal requirement.
 
 ## Situation B — Mandatory Rule
 
-Suppose Ram merely signs an adoption document, but the essential act of actually giving and taking the child never occurs.
+Now suppose Ram signs the adoption papers. But no one actually gives the child to Ram, and he does not take the child in adoption.
 
 ```text
                       RAM
@@ -2702,7 +2702,7 @@ Suppose Ram merely signs an adoption document, but the essential act of actually
                Adoption Invalid
 ```
 
-Factum Valet cannot cure the absence of a mandatory statutory requirement.
+Signing the papers is not enough. The law requires actual giving and taking. Factum Valet cannot replace that step.
 
 ---
 
@@ -2714,21 +2714,21 @@ Remember these sections because we will reuse them in **Unit V — Adoption.**
 
 | Section | Provision |
 |---|---|
-| **5** | Adoptions regulated by the Act; contrary adoption void |
-| **6** | Requisites of a valid adoption |
-| **7** | Capacity of a male Hindu to adopt |
-| **8** | Capacity of a female Hindu to adopt |
-| **9** | Persons capable of giving a child in adoption |
-| **10** | Persons who may be adopted |
+| **5** | An adoption that breaks a rule in Chapter II is void |
+| **6** | What makes an adoption valid |
+| **7** | When a Hindu man can adopt |
+| **8** | When a Hindu woman can adopt |
+| **9** | Who can give a child in adoption |
+| **10** | Who can be adopted |
 | **11** | Other conditions for valid adoption |
-| **12** | Effects of adoption |
+| **12** | What changes after adoption |
 
 ## Section 11(vi) — Important Distinction
 
 | Requirement | Legal Position |
 |---|---|
-| Actual giving and taking of the child with the required intention | Mandatory |
-| Datta Homam (traditional religious fire ceremony) | Not essential to validity under the Act |
+| Actually giving and taking the child with the intention of transferring the child to the adoptive family | Compulsory |
+| Datta Homam (traditional religious fire ceremony) | The Act does not require it |
 
 ```text
                  ADOPTION
@@ -2742,7 +2742,7 @@ Remember these sections because we will reuse them in **Unit V — Adoption.**
    Cannot Be Omitted          May Be Omitted
 ```
 
-**Important:** Datta Homam is expressly made non-essential by the statute. It is an illustration of how the law distinguishes essential conditions from optional ceremonies, not a situation requiring Factum Valet to override the Act.
+**Important:** The Act itself says that Datta Homam is optional. You do not need Factum Valet to explain why an adoption can be valid without this ceremony.
 
 ---
 
@@ -2775,7 +2775,7 @@ Remember these sections because we will reuse them in **Unit V — Adoption.**
                   Adoption Valid
 ```
 
-**Historical distinction:** This judgment was delivered in 1954, before the Hindu Adoptions and Maintenance Act, 1956. It should not be used to override the present statutory conditions.
+**Old law and current law:** The Court decided this case in 1954. The Hindu Adoptions and Maintenance Act came in 1956. The judgment cannot remove any condition that the Act now requires.
 
 [Verified Supreme Court Judgment — Hem Singh v. Harnam Singh](https://indiankanoon.org/doc/1239692/)
 
@@ -2783,13 +2783,13 @@ Remember these sections because we will reuse them in **Unit V — Adoption.**
 
 # 5. Essential Conditions of Factum Valet
 
-For examination purposes, remember the following:
+Check these five points in order:
 
-1. **Completed act:** The act must already have been performed.
-2. **Directory rule:** The departure must concern a merely recommendatory rule.
-3. **No mandatory violation:** An essential legal condition must not have been breached.
-4. **No statutory prohibition:** The act must not be prohibited by applicable legislation.
-5. **Otherwise valid:** The act must satisfy its remaining legal requirements.
+1. **Completed act:** Has the person already done the act?
+2. **Directory rule:** Was the rule only a guideline?
+3. **Compulsory conditions:** Did the person meet every essential condition?
+4. **No legal ban:** Does any law forbid the act? If so, this doctrine cannot help.
+5. **Otherwise valid:** Did the person meet all the other legal requirements?
 
 ### Memory Trick — CDA
 
@@ -2817,36 +2817,36 @@ For examination purposes, remember the following:
 |---|---|
 | 1.3 Sources of Hindu Law | Traditional rules and customs |
 | 1.4 Kinds of Customs | Family and community practices |
-| 1.5 Valid Custom | Recognition and limits of custom |
-| Unit II — Marriage | Distinction between essential and non-essential requirements |
-| Unit V — Adoption | Statutory validity of adoption |
+| 1.5 Valid Custom | When the law accepts a custom and when it does not |
+| Unit II — Marriage | Which ceremonies are required and which are optional? |
+| Unit V — Adoption | Which conditions make an adoption valid? |
 
 ## Can We Reuse Yamanaji Jadhav Instead?
 
-Not as the principal authority for Factum Valet.
+No. The two cases answer different questions.
 
 | [Yamanaji Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) |
 |---|---|
-| Whether a customary right was proved | Whether a customary rule was mandatory |
+| Did the person prove the custom existed? | Did the custom make this step compulsory? |
 | Customary divorce | Customary adoption |
 | State the custom and prove it | A preference need not be followed |
 | 2002 | 1954 |
 
-Both concern customs, but they establish different legal principles.
+Use **Yamanaji** when the question is about proving a custom.
 
-Therefore, retaining **Hem Singh** is preferable to forcing the reuse of an unrelated judgment.
+Use **Hem Singh** when the question is about ignoring a guideline.
 
 ---
 
 # Golden Line for Examination
 
-> The Doctrine of Factum Valet may cure a departure from a directory rule, but it cannot validate an act prohibited by mandatory law.
+> Ignoring a guideline may leave a completed act valid. Factum Valet cannot make a forbidden act legal or replace a compulsory step.
 
 🧠 **Simplest Hindi Memory Trick**
 
 > Salah todo toh bach sakte ho, kanooni shart todo toh nahi.
 
-(A departure from a recommendation may be excused; breach of an essential legal condition cannot.)
+(Ignoring advice may be excused. Missing an essential legal condition cannot.)
 
 ---
 
@@ -2862,7 +2862,7 @@ Therefore, retaining **Hem Singh** is preferable to forcing the reuse of an unre
 | 6 | Section 5, HAMA, 1956 |
 | 7 | Conclusion |
 
-**Do not write that every completed act becomes valid.** That would be legally incorrect.
+**Do not say that every completed act is valid.** First check whether the rule was compulsory.
 
 ---
 
@@ -2878,7 +2878,7 @@ Therefore, retaining **Hem Singh** is preferable to forcing the reuse of an unre
 | Year | 1954 |
 | Memory | Distant relative |
 | Relevant legislation | HAMA, 1956 |
-| Section 5 | Contrary adoption void |
+| Section 5 | An adoption against Chapter II is void |
 | Section 11(vi) | Actual giving and taking |
 | Datta Homam | Not essential |
 | Memory trick | CDA |
@@ -2921,27 +2921,27 @@ We have now prepared all nine Sony Notes topics using **five selected judgments*
 
 ### What does this question mean?
 
-Who is in the family? When does ownership arise? How do members separate and later reunite?
+Who belongs to the family? Who owns the property? How can they divide it and later become joint owners again?
 
-## Examination answer · 356 words
+## Examination answer · 389 words
 
-**1. Hindu undivided family.** A Hindu joint family is a family connected by status, including lineal descendants, spouses and persons entering by valid adoption. It can exist without property. A coparcenary is the narrower group with special proprietary rights. A wife belongs to the family but does not become a coparcener merely by marriage.
+**1. Hindu undivided family.** A Hindu joint family exists because of family ties. It includes direct descendants (children, grandchildren and so on), spouses and people who join through a valid adoption. The family need not own property. A **coparcenary** is a smaller group within the family whose members have special rights in joint property. A wife joins the family by marriage. Marriage alone does not make her a coparcener.
 
-**2. Identify the asset.** Property may be held jointly, or it may belong to one person separately. A house bought out of a member’s independent salary is not automatically family property. Look for a joint source, joint acquisition or a deliberate decision to put separate property into the common stock.
+**2. Who owns the property?** The family may own a house together, or one member may own it alone. If a member buys it with personal earnings, it does not automatically belong to the family. Ask who paid, who bought it and whether the owner clearly chose to share it as family property.
 
-**3. Mitakshara.** In an existing coparcenary a child who is a coparcener acquires an interest by birth. Under amended Section 6 of the Hindu Succession Act, a daughter of a coparcener has the same status, rights and liabilities as a son. The interest is undivided and shares can change before partition. There is no automatic birthright in every asset belonging to a parent.
+**3. Mitakshara.** A coparcener has a right by birth in existing coparcenary property. Under amended Section 6 of the Hindu Succession Act, a coparcener’s daughter has the same rights and responsibilities as a son. Before partition, no one can point to a particular room as their own. The size of each share can change. Children do not get a birthright in everything a parent owns.
 
-**4. Dayabhaga.** Under the traditional rule, children have no right by birth in their father’s property. On his death, successors take defined shares. They may possess or manage the estate together without losing their individual shares. Today apply the governing succession statute to identify the heirs and their shares.
+**4. Dayabhaga.** Traditionally, children had no birthright in their father’s property. When he died, each heir got a fixed share. The heirs could live together or manage the property together and still keep their separate shares. Today, check the succession law to find the heirs and their shares.
 
-**5. Partition.** An entitled Mitakshara coparcener can separate by an unequivocal intention to divide communicated to those affected. A private intention is insufficient. Separation of legal status and physical division are distinct. Agreement, an effective family arrangement or court proceedings can carry the process forward. Identify the divisible estate, provide for binding obligations and allot the shares. Under Dayabhaga, partition normally separates possession of shares already defined. Comply with applicable registration and proof requirements.
+**5. Partition (division).** A Mitakshara coparcener who can demand partition must make that decision clear to the people affected. A private wish is not enough. The legal separation can happen before anyone physically divides the land. The family can use an agreement, a valid family settlement or a court case. List the property, provide for debts the family must pay and give each person their share. Follow the rules on registration and proof. Under Dayabhaga, the shares are usually fixed already. Partition lets each person take separate possession.
 
-**6. Reunion.** Separated persons who were parties to the earlier partition may agree to reunite in estate and interest. The intention must be proved clearly, either expressly or by conduct admitting no other reasonable explanation. Merely sharing a kitchen or house does not restore joint ownership.
+**6. Reunion.** People who took part in the earlier partition may agree to hold property jointly again. They must clearly show that intention. They can say so directly, or their conduct must leave no other reasonable explanation. Living or eating together alone is not enough.
 
-**Conclusion:** Membership, ownership and possession are different. The school helps explain the original interest, partition separates it, and reunion requires proof of a renewed legal jointness.
+**Conclusion:** A family member need not be an owner. Partition separates rights in property. Reunion requires proof that the separated members agreed to share those rights again.
 
 ### Illustration
 
-Two brothers divide a field by agreement but share a house to care for their mother. Joint residence alone does not reverse the field division.
+Two brothers divide a field. They still live in the same house to care for their mother. Sharing the house does not make the field joint property again.
 
 ```text
 Partition → separate holdings
@@ -2953,9 +2953,9 @@ Clear agreement to reunite in estate → reunion possible
 
 > **Golden line:** Ask who owns the interest, not who holds the keys.
 
-**Exam tip:** Write all four limbs. Do not stop at the two-school comparison.
+**Exam tip:** Cover all four parts: the family, both schools, partition and reunion.
 
-**30-second revision:** Family ≠ coparcenary; birth vs succession; intention communicated; reunion proved.
+**30-second revision:** Who belongs? Who owns? Did they tell the others they wanted to separate? Can they prove reunion?
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Index](#sheet)
 
@@ -2963,20 +2963,20 @@ Clear agreement to reunite in estate → reunion possible
 
 | Prompt | Rule to write | Common mistake |
 |---|---|---|
-| [1.3 Sources](#sources) | SSCC and LJJ. Contrast texts with binding modern law. | Treating older texts as superior to legislation. |
-| [1.3A Modern sources](#modern) | Statute, binding precedent, residual justice/equity/good conscience. | Spending the answer on the Vedas. |
-| [1.4–1.5 Custom](#custom) | Show recognition, proof and limits. Section 4 overrides unless saved. | Assuming every family practice is law. |
+| [1.3 Sources](#sources) | SSCC and LJJ. Compare old texts with the law courts must follow today. | Putting an old text above an Act. |
+| [1.3A Modern sources](#modern) | Written law, binding judgments, then fairness if no rule answers the question. | Spending the answer on the Vedas. |
+| [1.4–1.5 Custom](#custom) | Prove the custom. Does the Act still allow it? Check Section 4. | Assuming every family practice is law. |
 | [1.6–1.7 Schools](#schools) | Compare rights, shares and inheritance; separately explain migration. | Calling every inherited house coparcenary property. |
-| [1.7A HUF problem](#a1-7a) | Family, property, division and renewed intention. | Ending the answer at the two schools. |
-| [1.8 Application](#application) | Name the statute before identifying persons and exceptions. | Treating coverage as a religious conversion. |
+| [1.7A HUF problem](#a1-7a) | Who belongs, who owns, how they divide and how they reunite. | Stopping after the two schools. |
+| [1.8 Application](#application) | Name the Act. Say who it covers and who it leaves out. | Assuming that the Act changes a person’s religion. |
 
-**Modern sources:** *Pehle likha kanoon, phir faisla, khaali jagah mein nyay.* (Statute first, judicial interpretation next, fairness where a genuine gap remains.)
+**Modern sources:** *Pehle likha kanoon, phir faisla, khaali jagah mein nyay.* (Read the law first, then the court’s explanation. Use fairness only if no rule gives an answer.)
 
-**Custom — golden line:** Prove the rule, then show why the relevant statute still allows it. A marriage ceremony under HMA §7 may follow either party’s custom; a prohibited-degree or sapinda exception under §5 must govern each party.
+**Custom — golden line:** First prove the custom. Then check whether the law allows it. Under HMA §7, the couple can follow either person’s customary ceremonies. Under §5, a custom allowing marriage between prohibited relatives or sapindas must apply to both people.
 
-**Schools — golden line:** A child’s birthright in a Mitakshara coparcenary does not convert a parent’s personal savings into joint property.
+**Schools — golden line:** A child may have a birthright in joint Mitakshara property, but not in a parent’s personal savings.
 
-**Application — exam tip:** *Dharm aur kanoon ka daayra alag hai.* (Religious identity and statutory scope differ.) State the one-parent upbringing test and the Scheduled Tribe qualification.
+**Application — exam tip:** *Dharm aur kanoon ka daayra alag hai.* (Your religion and the laws that apply to you are different questions.) Explain how upbringing matters when only one parent belongs to a covered group. Add the Scheduled Tribe exception.
 
 **Statutes for checking:** [Marriage](https://indiankanoon.org/doc/590166/) · [Succession](https://indiankanoon.org/doc/685111/) · [Adoption](https://indiankanoon.org/doc/946025/)
 

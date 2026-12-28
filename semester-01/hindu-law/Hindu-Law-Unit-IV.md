@@ -42,7 +42,7 @@ Summer 2025 Q5 needs [4.4A](#a4-4a) and [4.9](#a4-9). Use [4.9A](#a4-9a) for the
 | --- | --- | --- |
 | [Class I and II heirs](https://www.youtube.com/watch?v=iDr6MG_hVk0) | Law Vidhya · 3:06 | [4.6 Male succession](#a4-6) · [4.7 Later heirs](#a4-7) |
 
-**Repeated in the confirmed papers:** gifts and wills appeared in both winter papers and Summer 2024. Both 2024 papers asked about a male estate. Summer 2025 combined the 2005 reform with female intestacy.
+**Repeated in the confirmed papers:** Both winter papers and Summer 2024 asked about gifts and wills. Both 2024 papers asked who inherits a man’s property. Summer 2025 paired the 2005 reform with inheritance when a woman dies without a will.
 
 ```text
               What did the deceased own?
@@ -58,20 +58,20 @@ Summer 2025 Q5 needs [4.4A](#a4-4a) and [4.9](#a4-9). Use [4.9A](#a4-9a) for the
 
 | Task | Provision | Memory |
 |---|---|---|
-| Male | §8 Class I, Class II, agnates, cognates | Mother first class; father second class |
-| Female | §14 title; §§15–16 succession | Children and husband first; check source exceptions |
-| Disqualified | §§25–28 | Murder; certain descendants; deemed earlier death; no extra bars |
-| No qualified heirs | §29 | Government takes with liabilities |
-| Womb | §20 | Already conceived, later born alive |
-| Gift | TPA §§122–123 | Existing property, acceptance during life |
-| Will | ISA §§59, 63 | Competence; signature; two witnesses; effect on death |
-| Unborn beneficiary | TPA §§13–14, 20; ISA §§113–114 | Whole remainder; no remote vesting |
+| Man dies without a will | §8: Class I, Class II, agnates, then cognates | Mother in Class I; father in Class II |
+| Woman dies without a will | §14: what she owns; §§15–16: who inherits | Children and husband generally come first. Check where inherited property came from. |
+| Who cannot inherit? | §§25–28 | Murder or abetment; certain descendants of converts. Treat anyone barred as having died earlier. No extra grounds. |
+| No eligible heir | §29 | Government takes the property with its debts and obligations. |
+| Child in the womb | §20 | Already conceived at death and later born alive |
+| Gift | TPA §§122–123 | Existing property. Accept while the donor is alive and able to give. |
+| Ordinary will | ISA §§59, 63 | Maker must be capable. Proper signature or mark and at least two witnesses. Takes effect on death. |
+| Unborn beneficiary | TPA §§13–14, 20; ISA §§113–114 | After a prior interest, give the whole remainder. The right must arise within the legal time limit. |
 
 **Cases:** [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) — equal by birth. [Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad) — count both shares. [Tulasamma](Hindu-Law-Minimum-Cases.md#case-widow) — a right she already had. [Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder) — no inheritance through the killer.
 
 **Hindi:** *Kiski sampatti, kahan se mili, kaun zinda tha?* (Whose asset, what source, who survived?)
 
-**Exam distinction:** A woman may be absolute owner under §14. If she dies intestate, the source of an inherited asset may still change the route under §15(2).
+**Exam distinction:** Under §14, a woman may own an asset outright. If she dies without a will, ask who left her that asset. Under §15(2), the answer may change who inherits it next.
 
 [Question index](#pyqs) · [Topic index](#topics) · [Case law](#cases)
 
@@ -141,23 +141,23 @@ Choose by issue. The first three decisions explain different questions: who has 
 
 ### What does this question mean?
 
-How did the traditional schools select successors, and when does the statute now control?
+How did each school decide who inherited? When must we follow the Act instead?
 
-## Examination answer · 168 words
+## Examination answer · 169 words
 
-**1. Starting point.** Inheritance is the transmission of rights on death. Traditional Hindu law distinguished an interest arising by birth from property obtained on the death of an owner. The nature of the asset and the school mattered before any family tree could be used.
+**1. Starting point.** Inheritance means taking someone’s property rights when that person dies. Under traditional Hindu law, some rights already belonged to family members from birth. To identify those rights, first check the type of property and the school of law.
 
-**2. Mitakshara.** Undivided coparcenary interests traditionally passed by survivorship among continuing coparceners. Separate property passed by succession. Proximity of relationship was important in the traditional order. The old male-centred description must be qualified by later legislation.
+**2. Mitakshara.** Coparceners (family members with a birthright in joint property) traditionally took by survivorship. When one died, the others’ interests grew automatically. Separate property passed to heirs, and closer relatives generally had priority. Later laws changed the old rules favouring males.
 
-**3. Dayabhaga.** The owner’s death, rather than a child’s birth, opened rights in the owner’s property. Spiritual benefit associated with offerings historically influenced priority. Co-heirs could retain joint possession while owning defined shares.
+**3. Dayabhaga.** Children acquired rights when the owner died, not at birth. Traditionally, priority depended partly on the spiritual benefit of offerings for the deceased. Heirs could hold property together while each owned a fixed share.
 
-**4. Codification.** The Hindu Succession Act, 1956 overrides earlier rules on matters it governs. The 2005 reform made daughters equal Mitakshara coparceners and provides for succession to the interest of a coparcener dying after commencement.
+**4. Codification.** The Hindu Succession Act, 1956 replaces earlier rules on matters it covers. The 2005 reform made daughters equal Mitakshara coparceners. When a coparcener dies after the reform took effect, that share passes by succession.
 
-**Conclusion:** Use the traditional comparison to explain the history. Use the applicable statute, relevant date and proved title to decide the modern claim.
+**Conclusion:** For a claim today, check the law in force at the relevant date and proof of ownership.
 
 ### Illustration
 
-A son describes every asset as ancestral. Ask whether the particular asset was jointly held, individually inherited, purchased or left by will before calculating any share.
+A son calls everything ancestral property. Check each asset separately. Did the family own it jointly? Did someone inherit it individually, buy it or receive it under a will? Only then calculate shares.
 
 ```text
 Traditional source of title → death date → governing law
@@ -166,9 +166,9 @@ Classify the estate → identify the heirs
 
 **Hindi cue:** Parampara samjho, faisla kanoon se. (Learn the tradition; decide under the governing law.)
 
-> **Golden line:** Survivorship and inheritance describe different mechanisms.
+> **Golden line:** Survivors’ existing shares may grow automatically. Heirs receive property from the person who died.
 
-**Exam tip:** Do not present the pre-2005 rule as universal current law.
+**Exam tip:** Explain the traditional rule first, then say what changed in 2005.
 
 **30-second revision:** Mitakshara birth interest; Dayabhaga succession; statutory reform.
 
@@ -184,21 +184,21 @@ Classify the estate → identify the heirs
 
 Does this Act govern the person and this particular property?
 
-## Examination answer · 162 words
+## Examination answer · 186 words
 
-**1. Persons.** Section 2 covers Hindus by religion, including specified reform traditions, and Buddhists, Jainas and Sikhs. The Explanation includes qualifying children and converts or reconverts. With only one qualifying parent, upbringing in that parent’s community or family matters.
+**1. Persons.** Section 2 covers Hindus, including members of the reform movements it names, and Buddhists, Jainas and Sikhs. It also covers converts, reconverts and children who meet the Explanation’s conditions. If only one parent qualifies, check whether that parent’s family or community raised the child as a member.
 
-**2. Residual category.** The Act also covers certain other persons outside the Muslim, Christian, Parsi and Jewish religions unless it is shown that Hindu law or a related custom would not otherwise have governed the matter. Apply the wording of the Succession Act itself.
+**2. Others covered.** Section 2 also generally covers people who are not Muslim, Christian, Parsi or Jewish. Ask what rule would have applied without the Act. This clause does not cover someone who proves that neither Hindu law nor a related custom would have applied.
 
-**3. Exceptions.** Section 2(2) generally excludes members of Scheduled Tribes unless the Central Government directs otherwise by Gazette notification. Section 5 excludes specified property, including succession actually governed by the Indian Succession Act through the Special Marriage Act. Check applicable exceptions before assuming that every civil marriage changes succession law.
+**3. Exceptions.** Section 2(2) generally excludes Scheduled Tribe members unless the Central Government directs otherwise by Gazette notification. Section 5 excludes certain property. One example is property where the Special Marriage Act makes the Indian Succession Act govern inheritance. Check the exceptions: a civil marriage alone does not always change the law.
 
-**4. Priority.** Section 4 displaces inconsistent earlier rules, texts and customs on questions for which the Act makes provision, subject to express savings.
+**4. Priority.** On matters it covers, Section 4 replaces earlier Hindu texts, rules and customs unless expressly preserved. It also overrides conflicting earlier laws.
 
-**Conclusion:** Check application, exclusions and title before applying the Schedule.
+**Conclusion:** Before using the Schedule (list of heirs), check who and what the Act covers and who owned the property.
 
 ### Illustration
 
-The deceased was a Sikh. Do not reject the claim merely on a religious label. Check Section 2, the property and any applicable special provision.
+The person who died was a Sikh. Section 2 expressly includes Sikhs. Check the property and any special rule before deciding the claim.
 
 ```text
 Person covered? → property covered? → statutory order
@@ -207,9 +207,9 @@ A true exclusion → identify the alternative law
 
 **Hindi cue:** Vyakti bhi dekho, sampatti bhi. (Check the person and the property.)
 
-> **Golden line:** A personal-law heading is the start of the inquiry, not its conclusion.
+> **Golden line:** Check both the person and the property before choosing the law.
 
-**Exam tip:** HSA §2 and HMA §2 do different work. Do not automatically copy every phrase.
+**Exam tip:** Use Section 2 of the Hindu Succession Act itself. Do not copy Section 2 of the Hindu Marriage Act.
 
 **30-second revision:** 2 persons; 4 override; 5 property exclusions.
 
@@ -223,25 +223,25 @@ A true exclusion → identify the alternative law
 
 ### What does this question mean?
 
-How does a family line become a legal category under Section 3?
+Under Section 3, which relatives count as heirs, agnates or cognates?
 
-## Examination answer · 168 words
+## Examination answer · 171 words
 
-**1. Intestate.** A person dies intestate in respect of property not covered by an effective testamentary disposition. Intestacy can be partial. A valid will of one flat does not necessarily dispose of the remaining estate.
+**1. Intestate.** A person dies intestate for any property that a valid will does not effectively give away. Intestacy can be partial (covering only some assets). A will may leave someone a flat but say nothing about the owner’s savings.
 
-**2. Heir.** An heir is a male or female entitled to succeed to the intestate’s property under the Act. A relative named in conversation is not necessarily the person ranked first by law.
+**2. Heir.** An heir is a man or woman entitled under the Act to inherit such property. Being a relative does not by itself give someone first claim.
 
-**3. Agnate.** Two persons are agnates if related by blood or adoption wholly through males. Examine the connecting line, not simply the sex of the claimant.
+**3. Agnate.** Agnates are relatives by blood or adoption connected entirely through men. Trace the people between the two relatives. The person claiming the property may be a woman.
 
-**4. Cognate.** They are cognates if related by blood or adoption but not wholly through males. One female link in the chain may change the classification. A connection by marriage alone does not meet either definition.
+**4. Cognate.** Cognates are relatives by blood or adoption with at least one woman in the connecting line. Marriage alone makes two people neither agnates nor cognates.
 
-**5. Blood relations.** Full blood and half blood distinguish descent through the same or different wives of a common male ancestor. Uterine relatives trace through a common female ancestor by different husbands.
+**5. Blood relations.** Full blood means descent from the same male ancestor through the same wife. Half blood means descent from him through different wives. Uterine relatives descend from the same woman through different husbands.
 
-**Conclusion:** Apply the scheduled classes before resorting to agnates or cognates.
+**Conclusion:** For a man’s intestate property, check both classes in the Schedule before considering agnates or cognates.
 
 ### Illustration
 
-A paternal uncle’s daughter can be an agnate because the connecting relatives are male. A maternal uncle’s son is connected through the mother and is a cognate. Check the Schedule first.
+Your father’s brother’s daughter can be your agnate. Your father and his brother connect you. Your mother’s brother’s son is your cognate because the link includes your mother. Check the Schedule first.
 
 ```text
 X → father → father’s brother → his daughter: agnate
@@ -254,7 +254,7 @@ X → mother → mother’s brother → his son: cognate
 
 **Exam tip:** Do not define agnate as a male heir.
 
-**30-second revision:** Intestate property; legal heir; male links or mixed links.
+**30-second revision:** What did the will leave out? Who can inherit? Are all the connecting relatives male?
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
 
@@ -266,23 +266,23 @@ X → mother → mother’s brother → his son: cognate
 
 ### What does this question mean?
 
-What passes when a coparcener dies after the reform?
+When a coparcener dies after the 2005 reform, how much property passes to others?
 
-## Examination answer · 164 words
+## Examination answer · 172 words
 
-**1. Identify the estate.** Section 6 applies to an interest in Mitakshara coparcenary property. Separate property and assets belonging to others must be identified before the calculation. Check the date of death and any earlier protected transaction.
+**1. Identify the estate.** Section 6 concerns a coparcener’s share in Mitakshara joint family property. A coparcener has a right in that property by birth. Set aside separate assets and property belonging to others. Check the death date and any earlier transaction the law protects.
 
-**2. Equal status.** A daughter of a coparcener has the same birthright as a son. Under Section 6(2) her own interest is capable of testamentary disposition. Marriage alone does not take it away.
+**2. Equal status.** A coparcener’s daughter has the same birthright as a son. Marriage alone does not affect it. Section 6(2) allows her to leave her share by will.
 
-**3. Notional partition.** For a death after commencement of the 2005 amendment, assume a division immediately before death. Give the daughter the same share as the son. Apply the statutory provisions for represented branches and account for any non-coparcener entitled to an allotment under the applicable partition rule.
+**3. Notional partition.** For a death after the 2005 amendment took effect, imagine dividing the property immediately before death. Give sons and daughters equal shares. Apply Section 6 to the branches of children who died earlier. Include anyone else entitled to a share at partition, even if not a coparcener.
 
-**4. Succession.** The interest calculated for the deceased passes under a valid will or by intestate succession, not by survivorship. The survivors keep their own interests and may also inherit from the deceased.
+**4. Succession.** Only the deceased’s share passes under a valid will or by intestate succession (inheritance under law). It does not pass by survivorship (automatic increase in the others’ shares). Survivors keep their own shares and may also inherit.
 
-**Conclusion:** A notional partition is a calculation. It does not require actual division of every family asset.
+**Conclusion:** This calculation does not require the family to divide its property physically.
 
 ### Illustration
 
-A father and two children are the only persons entitled at partition. Each receives a notional third. Only the father’s third enters his estate; it is not the whole family farm.
+Only a father and his two children qualify for shares at partition. On paper, each gets one-third of the farm. Only the father’s third passes on his death.
 
 ```text
 Joint fund → calculate deceased’s fraction
@@ -293,7 +293,7 @@ Own fraction only → will or intestacy
 
 > **Golden line:** First separate ownership from succession.
 
-**Exam tip:** Use the detailed Savada calculation where a wife is also entitled to an allotment.
+**Exam tip:** If the wife also gets a share at partition, follow the worked Savada example.
 
 **30-second revision:** §6; equal daughter; immediately before death; succession.
 
@@ -311,23 +311,23 @@ Own fraction only → will or intestacy
 
 ### What does this question mean?
 
-Which reforms changed coparcenary, succession and outdated restrictions?
+How did the 2005 reform change joint family rights, inheritance and earlier restrictions?
 
-## Examination answer · 166 words
+## Examination answer · 179 words
 
-**1. Equality.** The Hindu Succession (Amendment) Act, 2005 came into force on 9 September 2005. It substituted Section 6. A daughter of a Mitakshara coparcener becomes a coparcener by birth with the same rights and liabilities as a son. She may claim partition and dispose of her interest by will.
+**1. Equality.** The Hindu Succession (Amendment) Act, 2005 took effect on 9 September 2005. The new Section 6 makes a Mitakshara coparcener’s daughter a coparcener by birth (a joint owner with birthrights). She has the same rights and liabilities as a son. She may demand partition (division) and leave her share by will.
 
-**2. Devolution.** For a coparcener dying after commencement, calculate the interest through a notional partition and pass it by testamentary or intestate succession, not survivorship. Protect qualifying dispositions, alienations, partitions and testamentary dispositions before 20 December 2004.
+**2. Devolution (who gets the share?).** If a coparcener dies after the change, imagine a division just before death (notional partition). Only the deceased’s share passes by will or inheritance. The others do not take it automatically. Check protected transfers, partitions and gifts by will made before 20 December 2004.
 
-**3. Debt.** Section 6(4) removed recovery based solely on the descendants’ pious obligation for new debts, preserving specified earlier rights.
+**3. Debt.** For new debts, creditors cannot rely on pious obligation (religious duty to repay) alone to make descendants pay. Section 6(4) protects certain earlier rights.
 
-**4. Other changes.** Omission of Section 23 removed the special restriction concerning partition of a dwelling house. Omission of Section 24 removed the remarriage bar for specified widows. Section 4(2) was omitted, the Schedule expanded and Section 30 made expressly inclusive of women.
+**4. Other changes.** Removing Sections 23 and 24 ended special restrictions on dividing the family home and on certain remarried widows inheriting. Parliament also removed Section 4(2), added heirs to the Schedule and expressly included women in Section 30.
 
-**Conclusion:** The reform extended equal participation during the daughter’s lifetime, not merely a right to inherit after a parent’s death.
+**Conclusion:** A daughter can claim her own share without waiting for a parent to die.
 
 ### Illustration
 
-A married daughter seeks partition of an existing coparcenary. Her marriage is not a disqualification under substituted Section 6. Examine earlier dealings independently.
+A married daughter asks to divide existing coparcenary property. Under the new Section 6, marriage alone cannot defeat her claim. Check separately whether the law protects any earlier transfer or partition.
 
 ```text
 20 Dec 2004: earlier transactions tested
@@ -354,21 +354,21 @@ A married daughter seeks partition of an existing coparcenary. Her marriage is n
 
 What happens if someone leaves no will, or a will covering only some property?
 
-## Examination answer · 167 words
+## Examination answer · 174 words
 
-**1. Meaning.** Intestate succession is distribution under the law where property is not effectively disposed of by will. The court asks this question separately for each asset. A person can die testate as to one asset and intestate as to another.
+**1. Meaning.** Intestate succession means the law decides who inherits property that no effective will covers. Check each asset separately. A person may die testate (with a valid will) for one asset and intestate for another.
 
-**2. Starting facts.** Establish death, the applicable law and the property the deceased could transmit. Identify assets already gifted away, third-party interests, debts and any limited interest that ended at death. For joint property calculate the deceased’s share first.
+**2. Starting facts.** Confirm the death, the law that applies and what the person owned. Exclude completed gifts, other people’s shares and rights that ended at death. For joint property, calculate the deceased’s share first. Account for debts the estate must pay.
 
-**3. Statutory route.** For an ordinary male intestate, begin with Section 8 and the Schedule. For a female intestate begin with Sections 15 and 16, checking the source of inherited property. Identify relatives who survived, represented branches, qualifying children in the womb and disqualifications.
+**3. Statutory route.** For a Hindu man, generally start with Section 8 and the Schedule. For a Hindu woman, use Sections 15 and 16 and trace the source of inherited assets. Identify surviving relatives and any family branch entitled to represent someone who died earlier. Check children in the womb and any legal bar to inheritance.
 
-**4. Distribution.** Apply the statutory order before calculating fractions. A person in a later class receives nothing while a qualifying earlier class is present. Property passes to government only in default of qualified heirs.
+**4. Distribution.** Rank eligible heirs before calculating their shares. Even one eligible heir in an earlier group excludes later groups. Only if nobody qualifies does the government take the property.
 
-**Conclusion:** Intestacy transfers the net disposable estate, not everything associated with the household.
+**Conclusion:** Heirs divide what remains of the deceased’s property, not everything in the household.
 
 ### Illustration
 
-A valid will gives a house to a friend but has no residuary clause. A separate bank balance not covered by the will follows intestate succession.
+A valid will leaves a house to a friend. It has no residuary clause (a direction covering everything left over). The law therefore decides who inherits a bank balance the will does not mention.
 
 ```text
 Effective will covers it?
@@ -379,7 +379,7 @@ Yes → follow will | No → applicable intestacy rules
 
 > **Golden line:** A will and intestacy can operate in the same estate.
 
-**Exam tip:** Look for a residuary clause before declaring the balance intestate.
+**Exam tip:** Check whether the will covers leftover property before applying intestacy rules.
 
 **30-second revision:** Ownership, effective will, applicable route, eligible heirs, fractions.
 
@@ -400,29 +400,31 @@ Yes → follow will | No → applicable intestacy rules
 
 ### What does this question mean?
 
-Which class inherits first? How are shares allotted among survivors and represented branches?
+Which group inherits first? How much goes to each survivor and each eligible family branch?
 
-## Examination answer · 366 words
+## Examination answer · 411 words
 
-**1. Identify the property.** A male Hindu dies intestate for property not effectively disposed of by will. Ascertain the net estate after binding liabilities. If the deceased had an undivided Mitakshara interest, calculate his interest under the applicable Section 6 before distributing it. Do not distribute the property of surviving coparceners as if it belonged entirely to him.
+**1. Identify the property.** A Hindu man dies intestate for property that no valid will effectively gives away. First work out his net estate (what he leaves after legally binding debts). He may have an undivided share in Mitakshara joint family property. If so, use the applicable Section 6 to calculate his share first. The other coparceners (members with birthrights in that property) keep their own shares.
 
-**2. Order under Section 8.** The first group consists of Class I heirs in the Schedule. Only if that class is empty does Class II take. In the absence of both classes, prefer agnates and finally cognates. One qualifying heir in an earlier group excludes the later groups.
+**2. Order under Section 8.** Start with Class I in the Schedule (the Act’s list of heirs). If nobody qualifies, check Class II. If neither class has an eligible heir, look for agnates, then cognates. Even one eligible person in an earlier group excludes everyone in later groups.
 
-**3. Class I — Sections 9 and 10.** Class I heirs inherit simultaneously according to the statutory rules. The widow receives one share. If more than one widow is legally entitled, they share that one allotment. Each surviving son, daughter and the mother receives one share. The father is not in Class I.
+**3. Class I — Sections 9 and 10.** Class I heirs inherit together, but each person need not receive the same fraction. The widow gets one share. If several widows legally qualify, they divide that one share among them. Give one share each to the mother and every surviving son and daughter. The father belongs to Class II.
 
-**4. Representation.** The eligible branch of each predeceased son or daughter receives one share at the first division. In the son’s branch distribute according to Rule 4, including his widow or widows collectively, surviving sons and daughters and qualifying sub-branches. The surviving children of a predeceased daughter share her branch allotment equally. Consult the Schedule for more remote descendants rather than assuming unlimited representation.
+**4. Representation.** A predeceased child is a son or daughter who died before the father. Give each eligible branch (relatives taking that child’s place) one share.
 
-**5. Illustration.** X leaves a widow, mother, living daughter and two children of a predeceased daughter. There are four primary shares. The widow, mother and living daughter each take one-fourth. The two grandchildren divide their mother’s fourth and receive one-eighth each.
+**Rule 4:** Within a son’s branch, count his widow or widows together as one. Count each surviving son and daughter separately. Include each qualifying branch of his sons who died earlier. Give these units equal portions. Within a daughter’s branch, divide her share equally among her surviving children. For more distant descendants, check the amended Schedule and Rule 4. Not everyone qualifies.
 
-**6. Class II — Sections 9 and 11.** In the absence of Class I, an earlier numbered entry excludes later entries. The father is in the first entry. Within the first available entry the heirs share equally.
+**5. Illustration.** X leaves a widow, his mother, one living daughter and two children of a daughter who died before him. Divide the estate into four shares. His widow, mother and living daughter get one-fourth each. The grandchildren split their mother’s fourth, so each gets one-eighth.
 
-**7. Other heirs.** An agnate is related by blood or adoption wholly through males. A cognate is related by blood or adoption but not wholly through males. Under Sections 12 and 13 prefer fewer degrees of ascent, then fewer degrees of descent. Those equally ranked take together.
+**6. Class II — Sections 9 and 11.** If nobody qualifies in Class I, read Class II in numerical order. The father comes first. Stop at the first entry with eligible heirs. They divide equally and later entries receive nothing.
 
-**Conclusion:** Apply statutory disqualifications and protections before final distribution. Only where no qualified heir exists does the government take under Section 29, subject to the estate’s obligations.
+**7. Other heirs.** Agnates are relatives by blood or adoption connected only through men. Cognates have at least one woman in the connecting line. Within each group, Sections 12 and 13 favour fewer steps up the family tree, then fewer steps down. Those who tie inherit together.
+
+**Conclusion:** Check legal protections and disqualifications before distributing the estate. Under Section 29, the government takes the property with its obligations only if no heir qualifies.
 
 ### Illustration
 
-If X’s net separate estate is ₹8 lakh, the three independent takers get ₹2 lakh each. The represented branch has ₹2 lakh, divided into ₹1 lakh per grandchild.
+X leaves ₹8 lakh after debts, all his separate property. His widow, mother and living daughter each get ₹2 lakh. The grandchildren split the remaining ₹2 lakh and get ₹1 lakh each.
 
 ```text
 X → widow 1/4 | mother 1/4 | daughter 1/4 | branch 1/4
@@ -431,9 +433,9 @@ Branch → two children, 1/8 each
 
 **Hindi cue:** Pehle shaakha, phir uska bantwara. (Give the branch its share before dividing it internally.)
 
-> **Golden line:** Simultaneous inheritance does not always mean equal fractions per person.
+> **Golden line:** Heirs can inherit at the same time but receive different amounts.
 
-**Exam tip:** Write the four successive groups, then demonstrate representation. Do not give the father a Class I share.
+**Exam tip:** List the four groups in order. Show how children share a deceased parent’s portion. Keep the father in Class II.
 
 **30-second revision:** §8 queue; §9 priority; §10 branches; §11 entries; §§12–13 degrees; §29 government.
 
@@ -449,21 +451,21 @@ Branch → two children, 1/8 each
 
 When no Class I heir survives, do all other relatives divide equally?
 
-## Examination answer · 161 words
+## Examination answer · 168 words
 
-**1. Class II.** Read the Schedule entry by entry. Section 9 gives priority to an earlier entry. Under Section 11 the heirs in the winning entry divide equally, subject to the other provisions. A surviving father in entry I excludes a brother in entry II.
+**1. Class II.** If no Class I heir qualifies, read Class II of the Schedule in order. Under Section 9, stop at the first entry with an eligible heir. Under Section 11, those eligible in that entry generally share equally. A father in entry I excludes a brother in entry II.
 
-**2. Agnates.** If Class II is also empty, look for blood or adoptive relatives connected wholly through males. Exhaust the qualifying agnates before looking for cognates. Do not decide only by geographical proximity or emotional closeness.
+**2. Agnates.** If Class II also has no eligible heir, check relatives by blood or adoption connected entirely through men. Even one eligible agnate excludes all cognates. Living nearby or being personally close gives no priority.
 
-**3. Cognates.** The final family category covers relationships by blood or adoption not wholly through males. A woman in the connecting chain is significant. A relationship by marriage alone is not a cognatic link.
+**3. Cognates.** Consider cognates last. Blood or adoption connects these relatives through at least one woman. A link by marriage alone does not qualify.
 
-**4. Degrees.** Within either category, Section 12 first prefers fewer or no degrees of ascent. If equal, prefer fewer or no degrees of descent. Equally ranked persons take simultaneously. Section 13 counts generations, including the intestate, along the relevant line.
+**4. Degrees.** Within each group, Section 12 favours fewer steps up the family tree (ascent), including none. If tied, compare steps down (descent) in the same way. Those still tied inherit together. Under Section 13, count generations along the line, including the intestate (person who died without a will).
 
-**Conclusion:** Only after exhausting eligible relatives does Section 29 apply.
+**Conclusion:** The government takes under Section 29 only if no relative qualifies.
 
 ### Illustration
 
-X leaves no Class I heir. His father and brother survive. The father’s earlier entry excludes the brother. Remove the father and check every qualifying relative in entry II.
+X leaves no Class I heir. His father inherits ahead of his brother. If the father had died earlier, check everyone in entry II before giving the brother the whole estate.
 
 ```text
 Class I empty → father? → yes: entry I
@@ -491,11 +493,11 @@ No Class II → agnates before cognates
 
 Does a document saying “for life” always prevent full ownership?
 
-## Examination answer · 155 words
+## Examination answer · 176 words
 
-**1. Section 14(1).** Property possessed by a female Hindu, acquired before or after the Act, is ordinarily held as full owner, not merely as a limited owner. It includes property received by inheritance, partition, maintenance, gift, purchase or personal effort. Possession must have a lawful foundation; a trespasser does not become owner merely through possession.
+**1. Section 14(1).** A Hindu woman generally owns property she lawfully possesses outright, even if she acquired it before the Act. She may have inherited it or received it on partition (division of family property). Gifts, purchases, her own work and property received for maintenance (financial support) also count. Merely occupying someone else’s land without permission gives her no ownership under this section.
 
-**2. Section 14(2).** A gift, will, other instrument, decree, order or award may create a restricted estate. Ask whether it creates a new right for the first time or merely recognises an existing entitlement.
+**2. Section 14(2).** A gift, will, other legal document, decree, order or award may give her only limited rights. Ask whether it gives her a new right, such as use for life. A document that simply honours an existing right may fall under Section 14(1) instead.
 
 ### 3. V. Tulasamma v. Sesha Reddi (1977)
 
@@ -506,11 +508,11 @@ Does a document saying “for life” always prevent full ownership?
 > **Memory Trick:** *Haq pehle tha, zameen baad mein mili.* (The right came first, the land later.)  
 > **Golden Line:** Ask whether the document recognised an old right or created a new one.
 
-**Conclusion:** The source of title, not merely the drafting label, determines the extent of ownership.
+**Conclusion:** Check how she acquired the right. The words “for life” alone do not settle ownership.
 
 ### Illustration
 
-Contrast land given in recognition of existing maintenance with a stranger’s new testamentary gift expressly for life. The second can fall within §14(2).
+A widow receives land to meet an existing right to maintenance. Compare a stranger’s will giving her land for life for the first time. Section 14(2) may preserve the second limit.
 
 ```text
 Existing right recognised → examine §14(1)
@@ -519,7 +521,7 @@ Independent new restricted grant → examine §14(2)
 
 **Hindi cue:** Pehle se haq tha ya pehli baar mila? (Existing entitlement or a new grant?)
 
-> **Golden line:** Identify the right that the instrument actually implements.
+> **Golden line:** What right did she have before the document was signed?
 
 **Exam tip:** Do not say every life estate automatically becomes absolute.
 
@@ -539,23 +541,23 @@ Independent new restricted grant → examine §14(2)
 
 ### What does this question mean?
 
-Which heirs take her own earnings? Can inherited assets follow a different route?
+Who inherits her earnings if she dies without a will? Can inherited property go to different heirs?
 
-## Examination answer · 162 words
+## Examination answer · 174 words
 
-**1. Ordinary order.** Section 15(1) first calls the sons and daughters, including children of a predeceased son or daughter, together with the husband. The next entries are the husband’s heirs, the mother and father, the father’s heirs and finally the mother’s heirs.
+**1. Ordinary order.** If a Hindu woman dies intestate (without an effective will), Section 15(1) puts her husband, sons and daughters first. Include the children of any predeceased son or daughter (one who died before her). Next come her husband’s heirs, then her mother and father together, then her father’s heirs and finally her mother’s heirs.
 
-**2. Distribution.** Under Section 16 an earlier entry excludes later entries. Members of the same entry take together. The children of a predeceased child divide the share that their parent would have taken.
+**2. Distribution.** Under Section 16, stop at the first entry with eligible heirs. They inherit together. Children of a predeceased son or daughter divide the share their parent would have received.
 
-**3. Source exceptions.** Where the woman leaves no son or daughter, including the statutory representatives of a predeceased child, property inherited from either parent passes to the father’s heirs. Property inherited from the husband or father-in-law passes to the husband’s heirs under Section 15(2). These exceptions are not general rules for everything she owned.
+**3. Source exceptions.** Section 15(2) applies only if no son, daughter or child of a predeceased son or daughter survives her. Property she inherited from either parent then goes to her father’s heirs. Property she inherited from her husband or father-in-law goes to her husband’s heirs. Other assets follow the ordinary order.
 
-**4. Illustration.** A childless widow may leave salary savings and land inherited from her mother. The savings follow the ordinary order; the land follows the father’s heirs.
+**4. Illustration.** A widow leaves no such children or grandchildren. Her salary savings follow Section 15(1). Land she inherited from her mother goes to her father’s heirs.
 
-**Conclusion:** Trace each asset’s source before ranking the surviving relatives.
+**Conclusion:** Ask how she acquired each asset before deciding who inherits it.
 
 ### Illustration
 
-Add a surviving daughter to the same example. The no-child condition for the source exception fails. The first entry now applies to both assets on these assumptions.
+Now suppose the widow leaves a daughter. Section 15(2) no longer applies. On these facts, the daughter inherits both the savings and the land under the first entry.
 
 ```text
 Children or represented child’s line? → first entry
@@ -569,7 +571,7 @@ Other property → apply §15(1)
 
 **Exam tip:** Combine with 4.4A. Do not use the male Class I chart here.
 
-**30-second revision:** 15 ranks; 16 distributes; source exceptions require absence of qualifying issue.
+**30-second revision:** §15 ranks heirs; §16 divides shares. For §15(2), rule out surviving children and children of any predeceased son or daughter.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/) · [Index](#sheet)
 
@@ -585,21 +587,21 @@ Other property → apply §15(1)
 
 ### What does this question mean?
 
-Can adoption reopen the husband’s estate? Can the son later succeed to the widow’s own property?
+Can adoption change who inherited from the husband in 2002? Can the son later inherit from the widow?
 
-## Examination answer · 382 words
+## Examination answer · 398 words
 
-**1. Facts.** A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. The question does not state that the widow has died, left a will or transferred the property. Assume a valid adoption and that the property in question actually vested in her.
+**1. Facts.** A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. Assume the adoption was valid and the property vested in her (became hers by law). Nothing says she has died, made a will or transferred the property.
 
-**2. Issues.** The first question concerns an estate already inherited. The second concerns the son’s future right as an heir of his adoptive mother. The two successions must be kept separate.
+**2. Issues.** Who owned the property when the husband died? Could the adoption change that ownership eight years later? A separate question arises if the widow dies: can the adopted son inherit from her?
 
-**3. Title in 2002.** Under Section 14(1) of the Hindu Succession Act, 1956, property possessed by a female Hindu through ordinary inheritance is held as full owner. Her share became hers when succession opened. Nothing in the facts suggests a fresh restricted grant under Section 14(2). Do not assume she received other heirs’ shares.
+**3. Title in 2002.** Section 14(1) of the Hindu Succession Act, 1956 generally gives a Hindu woman full ownership of property she possesses through ordinary inheritance. The widow owned her share outright from her husband’s death. Nothing suggests a new grant limiting her rights under Section 14(2). If others also inherited, their shares did not become hers.
 
-**4. Adoption in 2010.** Section 12 of the Hindu Adoptions and Maintenance Act treats the adopted child as the child of the adoptive parent from adoption. Clause (c) expressly prevents divesting an estate already vested in another person. Therefore the son cannot reopen the father’s 2002 succession or demand an immediate share in the mother’s separate property merely on adoption.
+**4. Adoption in 2010.** Under Section 12 of the Hindu Adoptions and Maintenance Act, the boy became her son from the adoption date. Clause (c) prevents divesting (taking away ownership that someone already acquired). The son cannot ask to divide his father’s estate again as if the adoption happened before 2002. Adoption alone also gives him no immediate share in his mother’s separate property.
 
-**5. Later disposition.** Under Section 13 of the adoption statute, in the absence of an agreement to the contrary, adoption does not deprive the parent of the power to dispose of property by lifetime transfer or will. The son has no guaranteed right to assets she lawfully disposes of.
+**5. Can the widow still sell the property?** Under Section 13 of the adoption law, she can transfer her property unless an agreement says otherwise. She can sell it or give it away during her life. She may also leave it by will. Her son cannot inherit an asset she lawfully gave someone else.
 
-**6. If she later dies intestate.** The adopted son qualifies as her son under Section 15(1)(a), read with Section 16. He takes along with any other persons entitled in the same entry. The special return of property inherited from a husband to his heirs under Section 15(2)(b) requires the absence of qualifying children or their represented line. A surviving validly adopted son prevents that condition being satisfied.
+**6. If she later dies intestate.** If no effective will covers the property, apply Section 15(1)(a) with Section 16. The adopted son inherits alongside any other eligible heirs in the first entry. Section 15(2)(b) sometimes sends property inherited from a husband to his heirs. This requires that no son, daughter or child of a predeceased son or daughter survives the widow. If her adopted son survives her, that exception cannot apply.
 
 ### 7. Sawan Ram v. Kalawanti (1967)
 
@@ -610,11 +612,11 @@ Can adoption reopen the husband’s estate? Can the son later succeed to the wid
 > **Memory Trick:** *Naya rishta, purana haq barkaraar.* (New family ties do not erase earlier rights.)  
 > **Golden Line:** Adoption changes family status without reopening ownership already settled.
 
-**Conclusion:** No immediate divesting in 2010; yes, he can inherit from the widow later if succession opens in his favour.
+**Conclusion:** The 2010 adoption leaves the 2002 inheritance intact. The son may later inherit from his mother in his own right.
 
 ### Illustration
 
-If she dies intestate still owning the property and the son is the sole first-entry heir, he takes it all. If she validly sold it, that asset is no longer in her estate.
+Suppose the widow dies without a will and still owns the property. If her son alone qualifies in the first entry, he inherits it all. If she sold it lawfully, he cannot inherit that asset.
 
 ```text
 2002: widow acquires title → 2010: son adopted
@@ -623,7 +625,7 @@ No reopening of 2002 → later death: test will or intestacy
 
 **Hindi cue:** Abhi hissa nahi, baad mein viraasat mumkin. (No immediate share; inheritance may arise later.)
 
-> **Golden line:** Do not answer yes or no without specifying whose estate and when.
+> **Golden line:** Name the owner and the date: the husband’s estate in 2002 or the widow’s estate later?
 
 **Exam tip:** The adoption date is not the widow’s death date. Avoid assuming a future event has occurred.
 
@@ -639,23 +641,23 @@ No reopening of 2002 → later death: test will or intestacy
 
 ### What does this question mean?
 
-How does the Act resolve ties, uncertain survival and a proposed sale by a co-heir?
+How does the Act settle competing claims, uncertain deaths and a sale by one heir?
 
-## Examination answer · 169 words
+## Examination answer · 183 words
 
-**1. Full and half blood.** Section 18 prefers heirs related by full blood over those related by half blood only where the nature of the relationship is otherwise the same. It does not reverse the entire statutory order.
+**1. Full and half blood.** Under Section 18, a full brother (both parents in common) generally comes before a half brother (same father, different mothers). This preference applies only when the relationships are otherwise the same. It cannot move a later class ahead of an earlier one.
 
-**2. Joint heirs.** Section 19 ordinarily provides for division per capita (by individual) rather than per stirpes (by branch), unless the Act otherwise provides. Co-heirs take as tenants in common, meaning distinct shares without automatic survivorship. Express branch rules remain important.
+**2. Joint heirs.** Section 19 generally divides property per capita (by person), not per stirpes (by family branch). Follow any specific branch rule in the Act. Heirs take as tenants in common (each owns a separate share). When one dies, the others do not automatically take that share.
 
-**3. Survival.** Section 20 protects a child already in the womb and later born alive. Under Section 21, where the order of deaths is uncertain, the younger is presumed to have survived the elder unless proved otherwise.
+**3. Survival.** Section 20 protects a child already conceived at death and later born alive. If nobody knows who died first, Section 21 presumes the younger person survived the older. Evidence can prove otherwise.
 
-**4. Preferential acquisition.** Under Section 22, when specified immovable property or business interests devolve on multiple Class I heirs and one proposes a transfer, the other qualifying heirs have a preferential right to acquire it. A dispute about price may go to court.
+**4. Preferential acquisition.** Section 22 covers certain interests in land, buildings or businesses inherited by two or more Class I heirs. If one proposes a transfer, the others have the first right to acquire that share. A court may settle a price dispute.
 
-**Conclusion:** Separate the priority of heirs from the rules governing shares and later dealings.
+**Conclusion:** First decide who inherits. Then work out shares and rights on a later transfer.
 
 ### Illustration
 
-A brother and sister inherit a shop from their father. If one proposes to sell the inherited interest, examine the other’s Section 22 right before an outside sale.
+A brother and sister inherit their father’s shop. If the brother wants to sell his share, check his sister’s right under Section 22 before selling to an outsider.
 
 ```text
 Co-heirs → distinct shares → proposed transfer
@@ -664,7 +666,7 @@ Co-heirs → distinct shares → proposed transfer
 
 **Hindi cue:** Hissa alag, pehla mauka saathi ko. (Separate shares; qualifying co-heirs have priority to buy.)
 
-> **Golden line:** A preferential opportunity is not automatic ownership of another heir’s share.
+> **Golden line:** The first chance to buy a share does not make you its owner.
 
 **Exam tip:** Use §18 only where relationship is otherwise identical.
 
@@ -684,13 +686,13 @@ Co-heirs → distinct shares → proposed transfer
 
 ### What does this question mean?
 
-Who is legally excluded, how do we distribute afterwards, and which old exclusions have disappeared?
+Who cannot inherit? Who takes instead? Which older restrictions no longer apply?
 
-## Examination answer · 362 words
+## Examination answer · 408 words
 
-**1. Nature of disqualification.** An heir who would otherwise be entitled may be barred by a statutory rule. Being postponed to a later class is different from being disqualified. A father excluded because a Class I heir exists is not a disqualified heir.
+**1. Nature of disqualification.** Disqualification means the law bars someone who would otherwise inherit. A relative may receive nothing for a different reason: someone else has priority. For example, a father gets nothing if a Class I heir qualifies. He remains eligible in Class II and is not disqualified.
 
-**2. Murder and abetment — Section 25.** A person who murders another or abets the murder cannot inherit the victim’s property. The bar also covers other property for the succession to which the killing was committed or abetted. The law prevents a person benefiting from wrongdoing. State the relevant act and connection; do not treat an unsupported allegation as sufficient.
+**2. Murder and abetment — Section 25.** A murderer cannot inherit from the victim. The same rule applies to anyone who abets the murder (for example, intentionally helps or encourages it). The bar also covers other property if the person committed or abetted the murder to obtain that inheritance. This prevents someone from gaining through the killing. Identify what the person did and how it relates to the inheritance. An accusation alone does not establish the bar.
 
 ### 3. Vellikannu v. R. Singaperumal (2005)
 
@@ -701,19 +703,19 @@ Who is legally excluded, how do we distribute afterwards, and which old exclusio
 > **Memory Trick:** *Qaatil ke zariye hissa nahin.* (No share through the murderer.)  
 > **Golden Line:** The wife’s claim failed because it depended on her husband’s right, not because she was guilty.
 
-**4. Descendants of a convert — Section 26.** When a Hindu converts to another religion, children born after that conversion and their descendants are disqualified from inheriting from Hindu relatives unless they are Hindus when succession opens. The section does not disqualify the convert personally merely because of conversion. Children born before the conversion are not covered by this particular description. Compare two children born on opposite sides of the conversion date before deciding whether the exception needs examination.
+**4. Descendants of a convert — Section 26.** Suppose a Hindu converts to another religion. Children born after conversion and their descendants generally cannot inherit from Hindu relatives. They can inherit if they are Hindus when succession opens (when the relative dies). Conversion alone does not disqualify the person who converted. Compare two children of the same parent. Section 26 does not cover the child born before conversion. For the child born afterwards, check that child’s religion when the Hindu relative died.
 
-**5. Consequence — Section 27.** The property devolves as if the disqualified person had died before the intestate. Redraw the family tree and apply the governing succession provisions. Do not award the excluded share automatically to the person who challenged the heir.
+**5. Consequence — Section 27.** Treat the disqualified person as if they died before the intestate (person who died without a will). Redraw the family tree on that basis. Apply the correct order of heirs and recalculate each share. The person who raised the objection does not automatically receive the excluded heir’s share.
 
-**6. No new bars — Section 28.** Disease, defect or deformity does not disqualify an heir. A supposed moral or customary objection cannot add a ground not recognised by the Act.
+**6. No new bars — Section 28.** Disease, defect or deformity does not prevent inheritance. Family disapproval, moral objections or local customs cannot create a disqualification the Act does not recognise.
 
-**7. Former restrictions.** The 2005 amendment omitted Section 24, which had affected certain remarried widows. Omitted Section 23 restricted partition of a dwelling house; it was not a general extinction of the daughter’s title.
+**7. Former restrictions.** In 2005 Parliament removed Section 24, which barred certain widows who had remarried. It also removed Section 23. That section limited when a daughter could demand division of the family home. It did not take away her ownership.
 
-**Conclusion:** Identify the otherwise entitled heir, apply the precise exclusion and recompute shares. Government takes under Section 29 only if no qualified heir remains.
+**Conclusion:** Identify who would inherit, check the exact legal bar and divide the estate again. Section 29 gives the government the estate only if nobody qualifies.
 
 ### Illustration
 
-A man leaves a widow and two adult sons. One son murdered him; assume no other heirs or represented branch. The widow and eligible son each receive one-half of his separate estate.
+A man dies without a will, leaving his widow and two adult sons. One son murdered him. No other heir or family branch qualifies. The widow and the other son each inherit half his separate property.
 
 ```text
 Identify heirs → remove disqualified son under §25
@@ -724,7 +726,7 @@ Apply §27 → widow 1/2 + eligible son 1/2
 
 > **Golden line:** Disqualification changes the succession calculation; it does not reward the objector.
 
-**Exam tip:** Give §26’s birth and religion tests. Never list conversion itself or disease as an automatic bar.
+**Exam tip:** For §26, compare the birth and conversion dates. Then check religion at the relative’s death. Neither conversion itself nor disease automatically bars inheritance.
 
 **30-second revision:** 25 killing; 26 certain descendants; 27 deemed earlier death; 28 no extra bars.
 
@@ -742,25 +744,25 @@ Apply §27 → widow 1/2 + eligible son 1/2
 
 ### What does this question mean?
 
-Which people are excluded and which supposed disabilities are legally irrelevant?
+Who does the law prevent from inheriting? Which personal conditions make no difference?
 
-## Examination answer · 157 words
+## Examination answer · 167 words
 
-**1. Murder.** Section 25 of the Hindu Succession Act, 1956 bars a murderer and an abettor from inheriting the victim’s property. It also covers other property for the succession to which the murder was committed or abetted.
+**1. Murder.** Section 25 of the Hindu Succession Act, 1956 bars a murderer from inheriting the victim’s property. It also bars an abettor (someone who helps or encourages the murder). Neither can inherit other property they committed or abetted the murder to obtain.
 
-**2. Conversion.** Under Section 26, children born after a Hindu’s conversion and their descendants cannot inherit from Hindu relatives unless Hindu at the opening of succession. Conversion alone does not personally disqualify the convert under this provision.
+**2. Conversion.** Section 26 covers children born after a Hindu converts to another religion, and their descendants. They cannot inherit from Hindu relatives unless they are Hindus when the relative dies. Conversion alone does not bar the convert.
 
-**3. Effect.** Section 27 treats a disqualified heir as having predeceased the intestate. The estate must then be distributed according to the applicable statutory order.
+**3. Effect.** Under Section 27, treat the disqualified heir as having died before the intestate (person who died without a will). Apply the legal order of heirs again.
 
-**4. Limits.** Section 28 rejects exclusion merely for disease, defect or deformity. The old Section 24 disqualification affecting specified widows on remarriage was removed in 2005.
+**4. Limits.** Section 28 says disease, defect or deformity alone cannot prevent inheritance. In 2005 Parliament removed Section 24, which had barred certain remarried widows.
 
-**5. Illustration.** If a son murders his father, he cannot claim his father’s estate on the ground that he is a Class I heir.
+**5. Illustration.** A son normally belongs to Class I. If he murders his father, Section 25 prevents him from inheriting from his father.
 
-**Conclusion:** Disqualification must rest on a recognised statutory ground, not a family objection.
+**Conclusion:** The Act must provide the reason for exclusion. A family objection alone is insufficient.
 
 ### Illustration
 
-Contrast a son proved to have murdered the intestate with a daughter who has a disability. Only the former is barred on the facts stated.
+A parent dies without a will. The son is proved to have murdered that parent. The daughter has a disability. Only the son is barred on these facts.
 
 ```text
 Murder → barred | Disability alone → not barred
@@ -785,23 +787,23 @@ Recalculate the remaining shares
 
 ### What does this question mean?
 
-When may government take an intestate estate, and what liabilities accompany it?
+When can the government take property left without a will? Which debts must it honour?
 
-## Examination answer · 161 words
+## Examination answer · 170 words
 
-**1. Meaning.** Escheat is the passing of property to government in default of qualified heirs. Under Section 29 of the Hindu Succession Act, an intestate must have left no heir entitled under the Act. It is a last resort, not the first answer when relatives are difficult to locate.
+**1. Meaning.** Escheat means property passes to the government because no heir qualifies. Under Section 29 of the Hindu Succession Act, this applies only to intestate property (property no effective will covers). Difficulty finding relatives does not establish that no heir exists.
 
-**2. Inquiry.** Identify the property and any effective will. For a male intestate check both scheduled classes and then agnates and cognates. For a female intestate apply Sections 15 and 16, including the source exceptions. Investigate disputed relationships and disqualifications before treating the estate as heirless.
+**2. Inquiry.** Check ownership and any valid will. For a man, check Class I and Class II in the Schedule. Then check agnates (blood or adoptive relatives linked only through men) and cognates (at least one female link). For a woman, apply Sections 15 and 16. Check where inherited assets came from. Resolve disputed family ties and legal bars to inheritance.
 
-**3. Proof.** The authority asserting escheat bears a heavy burden. A missing address, an absent claimant or a dispute in revenue records does not prove the absence of every qualified heir.
+**3. Proof.** The authority claiming the property must prove that no eligible heir exists. It faces a strict test. A missing address, nobody coming forward or a dispute over land records is not enough.
 
-**4. Consequence.** Government takes subject to all obligations and liabilities that would have bound an heir. Existing enforceable liabilities do not disappear.
+**4. Consequence.** The government takes the property with every obligation that would bind an heir. Creditors can still enforce valid claims against the estate.
 
-**Conclusion:** Section 29 prevents an intestate estate remaining without an owner while protecting valid obligations against it.
+**Conclusion:** Section 29 gives the property an owner without wiping out its debts.
 
 ### Illustration
 
-An unmarried man dies without children. His sister or another scheduled relative may still inherit. Failure of one family branch is not failure of all heirs.
+An unmarried man dies without children. His sister or another relative in the Schedule may still inherit. Check the other branches before concluding that no heir exists.
 
 ```text
 Valid disposition? → if none, search statutory heirs
@@ -812,7 +814,7 @@ No qualified heir proved → government takes subject to debts
 
 > **Golden line:** An unclaimed estate is not necessarily an heirless estate.
 
-**Exam tip:** State both the burden and the liability qualification.
+**Exam tip:** Say who must prove there is no heir and what debts remain enforceable.
 
 **30-second revision:** §29; last resort; strict proof; liabilities remain.
 
@@ -826,23 +828,23 @@ No qualified heir proved → government takes subject to debts
 
 ### What does this question mean?
 
-Can a child born after the intestate’s death inherit as an existing heir?
+Can a child born after someone dies without a will still inherit from that person?
 
-## Examination answer · 158 words
+## Examination answer · 159 words
 
-**1. Rule.** Section 20 protects a child already in the womb when an intestate dies and subsequently born alive. The child has the same right to inherit as if born before the death. The legal rule prevents the timing of delivery from destroying an otherwise valid claim.
+**1. Rule.** Section 20 protects a child already in the womb when someone dies intestate (without an effective will). If born alive, the child inherits as if born before that death. The date of delivery alone cannot defeat the claim.
 
-**2. Conditions.** The child must have been conceived at the relevant death and must later be born alive. The child must also fall within the applicable class of heirs. A merely possible future child is different.
+**2. Conditions.** The child must already have been conceived when the person died. The child must later be born alive and qualify under the applicable order of heirs. Section 20 does not cover a child conceived only after the death.
 
-**3. Vesting.** Once the live-birth condition is satisfied, inheritance is deemed to vest from the date of death, not only from the later birth. Distribution should take this possible share into account.
+**3. Vesting.** Vesting means the child acquires a legal right to the share. After a live birth, the law treats that right as starting on the date of death. Allow for the possible share before dividing the estate.
 
-**4. Example.** X leaves only a pregnant widow and a living daughter. A second child already conceived is born alive. In X’s separate estate the widow and the two children each take one-third.
+**4. Example.** X leaves only a pregnant widow and one living daughter. The baby is later born alive. The widow, daughter and baby each inherit one-third of X’s separate property.
 
-**Conclusion:** Section 20 concerns intestate inheritance, not a voluntary transfer to a future beneficiary.
+**Conclusion:** Section 20 governs inheritance without a will. Different rules govern gifts for future children.
 
 ### Illustration
 
-If the protected child is omitted and the estate divided into two halves, the division would overlook a qualifying third heir on live birth.
+Dividing everything equally between the widow and daughter would leave nothing for the baby. Once born alive, the baby also qualifies for a third.
 
 ```text
 Death: already conceived → later born alive
@@ -851,11 +853,11 @@ Deemed entitled from death → recompute shares
 
 **Hindi cue:** Janam baad mein, haq mrityu se. (Born later, rights relate to death.)
 
-> **Golden line:** A child already conceived differs from an unascertained future beneficiary.
+> **Golden line:** Ask whether the child was already in the womb when the owner died.
 
 **Exam tip:** Distinguish HSA §20 from Transfer of Property Act §20.
 
-**30-second revision:** Womb at death; live birth; relation to death date.
+**30-second revision:** Conceived by death; later born alive; right dates back to death.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
 
@@ -869,11 +871,11 @@ Deemed entitled from death → recompute shares
 
 Who owns a woman’s personal valuables if relatives hold them for safekeeping?
 
-## Examination answer · 156 words
+## Examination answer · 160 words
 
-**1. Meaning.** Stridhana means a woman’s own property. Traditional classifications concerned gifts and property acquired in particular circumstances. Modern ownership should be analysed with Section 14 of the Hindu Succession Act and the actual source of title.
+**1. Meaning.** Stridhana is property that belongs to a woman herself. Traditional law classified it by how and when she received it. Today, check how she acquired ownership and apply Section 14 of the Hindu Succession Act.
 
-**2. Sources.** Examples include gifts intended for her by parents, siblings, husband or others before, at or after marriage. Classical examples include gifts at the nuptial fire and during the bridal procession. Earnings, purchases, inheritance and property received in lieu of maintenance can also constitute her own property under modern law. Identify the intended recipient instead of treating every wedding article alike.
+**2. Sources.** Parents, siblings, a husband or others may give her gifts before, during or after marriage. Traditional examples include gifts at the wedding fire and during the bridal procession. Ask who was meant to receive each item. Under modern law, she may also own her earnings, purchases, inheritances and property received instead of maintenance (financial support).
 
 ### 3. Pratibha Rani v. Suraj Kumar (1985)
 
@@ -884,11 +886,11 @@ Who owns a woman’s personal valuables if relatives hold them for safekeeping?
 > **Memory Trick:** *Rakhne ko diya, maalik nahin banaya.* (She gave it for safekeeping, not ownership.)  
 > **Golden Line:** A husband holding his wife’s property does not become its owner.
 
-**Conclusion:** Distinguish ownership, physical custody and an unlawful dowry demand.
+**Conclusion:** Ask who owns the item, who keeps it and whether anyone unlawfully demanded dowry. These are separate questions.
 
 ### Illustration
 
-A necklace given expressly to Priya is kept in a relative’s locker. The locker key is evidence of custody, not ownership of the necklace.
+Priya receives a necklace expressly meant for her. A relative keeps it in a locker. Holding the key shows who looks after the necklace, not who owns it.
 
 ```text
 Gift intended for Priya → her title
@@ -901,7 +903,7 @@ Safekeeping by another → no automatic transfer
 
 **Exam tip:** Do not call every wedding gift dowry or every household object stridhana.
 
-**30-second revision:** Source; recipient; ownership; entrustment; Pratibha Rani.
+**30-second revision:** Who gave it? Who received it? Who owns it? Who keeps it? Pratibha Rani.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Pratibha Rani](https://indiankanoon.org/doc/1684706/) · [Dowry Prohibition Act](https://indiankanoon.org/doc/1763444/) · [Index](#sheet)
 
@@ -915,21 +917,21 @@ Safekeeping by another → no automatic transfer
 
 How did a traditional limited estate differ from ownership under Section 14?
 
-## Examination answer · 163 words
+## Examination answer · 169 words
 
-**1. Earlier position.** Under traditional rules, a female heir could in certain circumstances take a limited estate in inherited property. A widow’s estate was a common example. The holder could enjoy the income and manage property, but the power to dispose of the corpus (the underlying asset) was restricted.
+**1. Earlier position.** Under traditional law, a woman sometimes inherited only a limited estate (restricted ownership). A widow’s estate was a common example. She could manage land and keep its income, but could not freely sell or give away the land itself.
 
-**2. Alienation and reversion.** A transaction justified by legal necessity, benefit to the estate or recognised duties could bind later claimants. On termination, the persons then entitled under the prior owner’s line might succeed. This was different from her freely disposable separate property.
+**2. Alienation and reversion.** Alienation means transferring property. A transfer could bind later heirs if legal necessity, benefit to the estate or recognised duties justified it. When her limited rights ended, the previous owner’s heirs at that time might inherit (reversion). She could freely transfer her own separate property.
 
-**3. Modern position.** Section 14(1) generally enlarges a qualifying estate possessed by a Hindu woman into full ownership. It covers earlier acquisition as well as later acquisition. Mere possession without a legal basis is insufficient.
+**3. Modern position.** Section 14(1) generally turns a Hindu woman’s qualifying limited interest into full ownership. It covers property she acquired before or after the Act. She must possess it under a legal right. Possession alone is insufficient.
 
-**4. Exception.** Section 14(2) can preserve a genuinely new restricted interest created under the specified instruments or orders. A document recognising an existing maintenance entitlement requires a different analysis.
+**4. Exception.** Under Section 14(2), a specified document or order may give her a new right with restrictions. Check whether it merely recognises an existing right to maintenance (support) instead.
 
-**Conclusion:** Widowhood alone no longer makes an inheritance a limited estate.
+**Conclusion:** A woman does not inherit limited rights simply because she is a widow.
 
 ### Illustration
 
-A widow inherited land outright in 2002. Do not apply a historical reversion simply because her husband originally owned it. Her own later succession must be examined.
+A widow inherited her husband’s land outright in 2002. It does not automatically return to his family under the old rule. Ask who inherits from her when she dies.
 
 ```text
 Historical limited ownership → restricted power
@@ -939,11 +941,11 @@ Fresh limited grant → examine §14(2)
 
 **Hindi cue:** Vidhwa hona, seemit malik hona nahi. (A widow is not necessarily a limited owner.)
 
-> **Golden line:** The nature of the grant, not marital status, controls the interest.
+> **Golden line:** Check what rights she received, not just whether she was a widow.
 
-**Exam tip:** Use Tulasamma from 4.8 for the pre-existing-right distinction.
+**Exam tip:** Use Tulasamma from 4.8 to explain why an existing maintenance right matters.
 
-**30-second revision:** Enjoyment; limits; reversion; statutory enlargement; fresh grant.
+**30-second revision:** Could she use it? Transfer it? Who took it next? Check §14 and any new grant.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Tulasamma](https://indiankanoon.org/doc/485394/) · [Index](#sheet)
 
@@ -955,23 +957,23 @@ Fresh limited grant → examine §14(2)
 
 ### What does this question mean?
 
-What is the testator legally capable of giving, especially in a joint family?
+How much property can someone leave by will, especially in a joint family?
 
-## Examination answer · 164 words
+## Examination answer · 176 words
 
-**1. Meaning.** Testamentary succession means succession under a valid will. The testator (person making the will) directs how property is to pass after death. Intestacy rules govern property left outside an effective disposition.
+**1. Meaning.** Testamentary succession means property passes under a valid will. The testator (person making the will) chooses who receives it after death. Intestacy rules (inheritance under law) cover anything the will does not effectively pass on.
 
-**2. Section 30.** A Hindu may dispose of property capable of testamentary disposition by will or another testamentary act in accordance with the Indian Succession Act, 1925 or other applicable law. This includes an individual’s separately owned assets and a legally disposable share in jointly owned property.
+**2. Section 30.** A Hindu may use a will or another legally recognised testamentary act to leave property after death. The Indian Succession Act, 1925 or other applicable law governs the transfer. The maker may leave separate assets and any share of joint property that the law allows them to transfer.
 
-**3. Coparcenary.** The Explanation to Section 30 and amended Section 6 recognise testamentary power over the relevant interest in Mitakshara property. A daughter may dispose of her own interest. No member can devise the entire common estate as personal property merely because that person manages it.
+**3. Coparcenary.** The Explanation to Section 30 and amended Section 6 cover a coparcener’s interest (birthright in Mitakshara joint property). A daughter may leave her own share by will. Managing the family property does not entitle anyone to leave the whole of it to someone else.
 
-**4. Limits.** Check restrictions on title, binding debts and enforceable claims. A life interest ordinarily ends at death. A person cannot give another owner’s share by writing a broader description in a will.
+**4. Limits.** Check ownership restrictions, binding debts and enforceable claims. A life interest (right lasting only for life) generally ends at death. No wording in a will can give away another owner’s share.
 
-**Conclusion:** Identify the testator’s title before construing the gift.
+**Conclusion:** Establish what the maker could leave before deciding what the beneficiary receives.
 
 ### Illustration
 
-A Karta writes that the family farm passes entirely to his friend. If only an undivided interest is his to dispose of, the direction cannot by itself transfer the other members’ interests.
+A Karta (family manager) leaves the entire family farm to a friend by will. Suppose the Karta can transfer only his own undivided share. The friend cannot take the other family members’ shares under that will.
 
 ```text
 Will refers to whole asset → check ownership
@@ -982,7 +984,7 @@ Own disposable interest only → testamentary transfer
 
 > **Golden line:** Management of family property is not ownership of the whole estate.
 
-**Exam tip:** Treat validity of the document and capacity to dispose of the asset as separate issues.
+**Exam tip:** Ask separately: Is the will valid? Could the maker leave this particular asset?
 
 **30-second revision:** §30; §6; identify share; will or intestacy.
 
@@ -998,21 +1000,21 @@ Own disposable interest only → testamentary transfer
 
 What turns a written wish into an effective ordinary will?
 
-## Examination answer · 173 words
+## Examination answer · 182 words
 
-**1. Meaning and development.** Section 2(h) of the Indian Succession Act defines a will as a legal declaration of the testator’s intention regarding property, to operate after death. Hindu testamentary practice developed through judicial recognition and legislation, including the Hindu Wills Act, 1870, the consolidating Act of 1925 and Section 30 of the Hindu Succession Act.
+**1. Meaning and development.** Under Section 2(h) of the Indian Succession Act, a will legally declares how the testator (maker) intends property to pass after death. Courts and legislation recognised Hindu wills over time. Key laws include the Hindu Wills Act, 1870, the Indian Succession Act, 1925 and Section 30 of the Hindu Succession Act.
 
-**2. Capacity.** Under Section 59 the maker must ordinarily be an adult of sound mind who understands the act. Fraud, coercion or pressure destroying free agency can invalidate a disposition.
+**2. Capacity.** Section 59 generally requires an adult of sound mind who understands the will. Fraud, force or pressure that destroys free choice can invalidate a gift under it.
 
-**3. Execution.** Under Section 63 an ordinary will requires the maker’s signature or mark, or a signature by another in the maker’s presence and at the maker’s direction. At least two witnesses must see the relevant act or receive personal acknowledgment. Each signs in the maker’s presence. They need not sign together.
+**3. Execution.** Under Section 63, the maker signs or marks an ordinary will. Someone else may sign in the maker’s presence and at the maker’s direction. At least two witnesses must each see the signing or marking or receive the maker’s personal acknowledgment of it. Each signs in the maker’s presence. They need not sign together.
 
-**4. Proof.** Registration is optional. Ordinarily at least one available, capable attesting witness must be called to prove execution in court. Suspicious circumstances require explanation.
+**4. Proof.** Registration is optional. In court, normally call at least one available, competent attesting witness (one who signed as a witness) to prove proper execution. Explain any suspicious circumstances.
 
-**Conclusion:** A competent maker may revoke the will during life. It operates on death.
+**Conclusion:** A capable maker may revoke (cancel) the will during life. It takes effect on death.
 
 ### Illustration
 
-A testator acknowledges her signature separately to two witnesses. Each signs in her presence. Their absence from one another’s signing does not alone invalidate the will.
+A woman confirms her signature to each witness separately. Both sign in her presence. The will does not fail merely because neither saw the other sign.
 
 ```text
 Capacity + intention → signature → two attestations
@@ -1021,9 +1023,9 @@ Death → proof if disputed
 
 **Hindi cue:** Do gawah banate waqt; saboot ka sawaal alag. (Two witnesses for execution; proof is a separate issue.)
 
-> **Golden line:** Do not confuse the number required for execution with the ordinary evidentiary requirement.
+> **Golden line:** At least two witnesses must attest an ordinary will. Usually at least one must prove it in court.
 
-**Exam tip:** The 2025 omission of former ISA §213 concerns probate, not execution. See the update sheet.
+**Exam tip:** The 2025 removal of former ISA §213 changed probate (court certification), not how to make a will. See the update sheet.
 
 **30-second revision:** 2(h) meaning; 59 capacity; 62 revocation; 63 execution; BSA 67 proof.
 
@@ -1037,23 +1039,23 @@ Death → proof if disputed
 
 ### What does this question mean?
 
-How can a will provide for an unborn beneficiary without postponing ownership indefinitely?
+How can a will benefit a future child without delaying ownership beyond the legal limit?
 
-## Examination answer · 167 words
+## Examination answer · 180 words
 
-**1. Context.** A bequest is a benefit given by will. The Hindu Disposition of Property Act, 1916 removes invalidity based merely on the beneficiary not existing when the disposition was made, subject to statutory limits. For wills examine the rules in Sections 113 to 116 of the Indian Succession Act.
+**1. Meaning.** A bequest is a gift made by will. Suppose the beneficiary was not yet born when the will was written. That alone does not defeat the gift under the Hindu Disposition of Property Act, 1916. Sections 113–116 of the Indian Succession Act still set limits.
 
-**2. Prior interest.** Under Section 113, when a bequest for someone not in existence at the testator’s death follows a prior bequest in the same property, the later interest must comprise the whole remaining interest of the testator. A second mere life estate for that unborn beneficiary is insufficient.
+**2. Prior interest.** Suppose a will gives someone rights first, then benefits a person not yet born when the maker dies. Under Section 113, that person must receive the maker’s whole remaining interest in the same property. Giving the future child only a life interest (rights ending at death) is insufficient.
 
-**3. Perpetuity.** Section 114 restricts excessively remote vesting. The permitted period is measured by the relevant lives in being at death and the permitted minority of a qualifying beneficiary in existence at the end of that period.
+**3. Perpetuity (time limit).** Section 114 limits how long we can wait for vesting (a fixed legal right). Start with the relevant lifetimes of people alive when the maker dies. When those lifetimes end, the beneficiary must already exist. The extra time generally lasts only until that beneficiary reaches adulthood.
 
-**4. Example.** A will provides income to living A for life and the entire remainder to A’s first child, born during A’s life.
+**4. Example.** A will gives A the income for life. A’s first child, born during A’s lifetime, gets the entire remaining interest.
 
-**Conclusion:** Test the size of the remainder and time of vesting separately.
+**Conclusion:** Check both how much the child gets and when the right becomes fixed.
 
 ### Illustration
 
-Compare a full remainder for the future child with a life interest for that child followed by another gift. The latter raises the §113 defect.
+Compare giving the child everything left after A’s death with giving the child only lifetime use. If someone else gets the property afterwards, the child’s limited gift fails the §113 test on these facts.
 
 ```text
 Testator dies → A for life → child takes full remainder
@@ -1062,11 +1064,11 @@ Child for life only → §113 objection
 
 **Hindi cue:** Bacha hua poora haq do. (Give the entire remaining interest.)
 
-> **Golden line:** A valid prior interest does not automatically validate every later disposition.
+> **Golden line:** A valid first gift does not guarantee that the next gift is valid.
 
 **Exam tip:** For a will use ISA 113–114, not the lifetime transfer sections alone.
 
-**30-second revision:** Death date; prior bequest; full remainder; remoteness.
+**30-second revision:** Who was alive at death? Who takes first? Whole remainder? Right fixed in time?
 
 [1916 Act](https://indiankanoon.org/doc/1363172/) · [Succession Act §113](https://indiankanoon.org/doc/1808900/) · [ISA §114](https://indiankanoon.org/doc/346893/) · [Index](#sheet)
 
@@ -1080,21 +1082,21 @@ Child for life only → §113 objection
 
 When does ownership pass during life, and can the giver change their mind?
 
-## Examination answer · 165 words
+## Examination answer · 175 words
 
-**1. Meaning.** Under Section 122 of the Transfer of Property Act, 1882 a donor voluntarily transfers certain existing property without consideration (a price or return bargain) to a donee who accepts it personally or through someone authorised to accept on their behalf.
+**1. Meaning.** Under Section 122 of the Transfer of Property Act, 1882, a donor (giver) voluntarily transfers existing property without consideration (anything in exchange). The donee (recipient) or someone authorised to act for the donee must accept it.
 
-**2. Essentials.** The donor must be competent and entitled to transfer. Identify the subject matter. Acceptance must occur during the donor’s lifetime while the donor remains capable of giving. If the donee dies before acceptance, the gift is void. A gift covering future property fails as to that part.
+**2. Essentials.** The donor must have legal capacity and the right to transfer the identified property. Acceptance must occur while the donor is alive and still able to give. If the donee dies before acceptance, the gift fails. Section 124 invalidates the part covering future property.
 
-**3. Form.** An immovable gift requires a registered instrument signed by or on behalf of the donor and attested by at least two witnesses. A movable gift may be completed by the prescribed instrument or delivery.
+**3. Form.** Under Section 123, land or buildings require a registered gift deed. The donor or someone acting for the donor must sign it. At least two witnesses must attest it (sign as witnesses). For movable property, use the prescribed registered document or deliver the item.
 
-**4. Revocation.** Section 126 permits specified lawful conditions independent of the donor’s mere will and recognised grounds of rescission. Simple regret ordinarily does not undo a completed gift.
+**4. Revocation.** Under Section 126, both parties may agree on a lawful event that cancels the gift. It cannot depend solely on the donor’s wishes. Recognised legal grounds such as fraud may also justify cancellation.
 
-**Conclusion:** A gift is a present transfer and requires acceptance, unlike a testamentary direction.
+**Conclusion:** An accepted, completed gift transfers rights now. A will operates only on death.
 
 ### Illustration
 
-A parent hands over and the daughter accepts a watch as a gift. Giving her a key to land does not replace the required registered gift instrument for that land.
+A parent hands a watch to a daughter, who accepts it as a gift. Delivery works for the watch. Handing her a key cannot replace a registered deed for land.
 
 ```text
 Movable → prescribed document or delivery
@@ -1104,7 +1106,7 @@ Both → acceptance during donor’s capacity and lifetime
 
 **Hindi cue:** Dena aur sweekar karna. (Giving must be matched by acceptance.)
 
-> **Golden line:** Delivery of the keys is not a registered conveyance of the house.
+> **Golden line:** Handing over house keys cannot replace a registered gift deed.
 
 **Exam tip:** Name donor, donee, existing property, no consideration, form and acceptance.
 
@@ -1126,23 +1128,23 @@ Both → acceptance during donor’s capacity and lifetime
 
 ### What does this question mean?
 
-When does each operate, what form is necessary, and may the maker revoke it?
+When does ownership pass, what must each document contain and who can cancel it?
 
-## Examination answer · 164 words
+## Examination answer · 180 words
 
-**1. Meaning.** A gift under Section 122 of the Transfer of Property Act is a voluntary transfer of existing property without consideration, accepted by or for the donee. A will under Section 2(h) of the Indian Succession Act declares how the maker intends property to pass after death.
+**1. Meaning.** Under Section 122 of the Transfer of Property Act, a donor (giver) voluntarily transfers existing property without consideration (anything in return). The donee (recipient) or someone acting for them accepts it. Under Section 2(h) of the Indian Succession Act, a will states who should receive property after the maker dies.
 
-**2. Time.** A completed gift transfers a present interest. Acceptance must occur during the donor’s lifetime and capacity. A will operates on death. The beneficiary need not accept it during the maker’s lifetime.
+**2. Time.** A completed gift transfers rights immediately. Someone must accept it while the donor is alive and legally able to give. A will takes effect on death. The beneficiary need not accept during the maker’s lifetime.
 
-**3. Form.** A gift of immovable property needs a registered instrument signed by or for the donor and attested by two or more witnesses. Movable property may also pass by delivery. An ordinary will requires due signature and attestation by at least two witnesses, but registration is generally optional.
+**3. Form.** A gift of land or buildings requires a registered deed signed by or for the donor. At least two witnesses must attest it (sign as witnesses). Delivery can also complete a gift of movable property. An ordinary will needs a proper signature or mark and at least two attesting witnesses. Registration is generally optional.
 
-**4. Revocation.** A competent testator can generally change a will. A completed gift cannot ordinarily be cancelled merely because the donor changes their mind.
+**4. Revocation.** A capable testator (will maker) can generally change or cancel a will. A donor normally cannot undo a completed gift merely by changing their mind.
 
-**Conclusion:** The decisive distinction is whether an interest passes now or only on death.
+**Conclusion:** Ask whether the recipient gains rights now or only after death.
 
 ### Illustration
 
-Asha gives her son a flat by a valid registered gift today. In a second example she leaves it by will and keeps title during life. Only the first transfers a present interest.
+Asha gives her son a flat today through a valid registered gift. He acquires ownership now. If she instead leaves him the flat by will, she remains the owner during her lifetime.
 
 ```text
 Gift → transfer now → acceptance required
@@ -1153,7 +1155,7 @@ Will → operation at death → generally revocable in life
 
 > **Golden line:** Ask when title is intended to pass, not what the document is called.
 
-**Exam tip:** Use four paired bases. Do not say every gift requires registration.
+**Exam tip:** Compare meaning, timing, form and cancellation side by side. Some gifts need no registration.
 
 **30-second revision:** Timing, acceptance, registration, revocation.
 
@@ -1169,21 +1171,21 @@ Will → operation at death → generally revocable in life
 
 What is the difference between giving future property and giving existing property for a future child?
 
-## Examination answer · 168 words
+## Examination answer · 185 words
 
-**1. Basic distinction.** The property must exist and be capable of transfer. A person not yet in existence cannot personally accept a direct gift today. A present transfer can instead be structured to benefit a future child subject to the applicable limitations.
+**1. Basic distinction.** The donor must already own transferable property or have authority to transfer it. An unborn child cannot personally accept a direct gift today. But a donor can transfer existing property now on terms that benefit a future child.
 
-**2. Section 13.** Where a prior interest is created by the same transfer and a later interest is intended for a person not then in existence, the later interest must extend to the whole remaining interest of the transferor. An intervening life interest for the unborn person alone will not suffice.
+**2. Section 13.** Suppose the same transfer gives someone rights first and benefits an unborn child afterwards. The child must receive the donor’s whole remaining interest (the remainder). Giving the child only a life interest (rights ending at the child’s death) is insufficient.
 
-**3. Sections 14 and 20.** Vesting cannot be postponed beyond the permitted period under the rule against perpetuity. Unless a contrary intention appears, the unborn beneficiary acquires a vested interest on birth, although actual enjoyment may be postponed.
+**3. Sections 14 and 20.** Section 14 limits how long the right can take to become fixed (vesting). Start with the relevant lifetimes of people alive at the transfer. Then allow only the period until a qualifying beneficiary becomes an adult. Under Section 20, the child normally gets the right at birth unless the document says otherwise. Possession can come later.
 
-**4. Illustration.** A registered settlement gives B a life interest in existing land and the entire remainder to B’s first child, later born during B’s lifetime.
+**4. Illustration.** A registered settlement gives B the use of existing land for life. It gives the whole remainder to B’s first child, born while B is alive.
 
-**Conclusion:** The child’s title can vest on birth while possession waits until B’s interest ends.
+**Conclusion:** The child can acquire the right at birth but take possession only when B dies.
 
 ### Illustration
 
-If B’s child is born while B is alive, ownership of the remainder and possession need not start on the same day. Check proper execution and acceptance of the initial transfer.
+Check that the parties properly completed and accepted the original transfer. If the child is born while B lives, the child can already own the remainder while B still uses the land.
 
 ```text
 Present settlement → B for life
@@ -1197,7 +1199,7 @@ B’s death → possession follows
 
 **Exam tip:** Compare TPA §§13, 14, 20 with ISA §§113–114 and HSA §20.
 
-**30-second revision:** Existing property; entire remainder; vesting at birth; no remote postponement.
+**30-second revision:** Existing asset; whole remainder; right usually fixed at birth; check the legal time limit.
 
 [Transfer of Property Act](https://indiankanoon.org/doc/515323/) · [1916 Act](https://indiankanoon.org/doc/1363172/) · [Devaru](https://indiankanoon.org/doc/96002/) · [Index](#sheet)
 
@@ -1213,19 +1215,19 @@ B’s death → possession follows
 
 ### What does this question mean?
 
-What belongs to X immediately before death? What does each survivor receive by partition and by inheritance?
+What was X’s share just before death? What does each survivor receive separately from partition and inheritance?
 
-## Examination answer · 377 words
+## Examination answer · 417 words
 
-**1. Facts and assumptions.** X dies intestate (without a will), leaving his widow W, sons S1 and S2 and daughter D1. Read yesterday in the 2022 paper as a death after 9 September 2005. Assume an intact Mitakshara coparcenary, the usual rule giving the wife a share on partition between her husband and children, no earlier protected division, no other heirs or branches and a net estate after liabilities.
+**1. Facts and assumptions.** X, a businessman with ancestral property in Savada, dies of cardiac arrest. He dies intestate (without a will), leaving his widow W, sons S1 and S2 and daughter D1. In the 2022 paper, “yesterday” means a death after 9 September 2005. Assume an intact Mitakshara coparcenary (joint ownership group), no earlier protected partition and no other heirs or branches. Deduct liabilities first. Apply the usual rule giving a wife a share when her husband and children divide the property.
 
-**2. Issue.** The family must distinguish a share arising on the assumed partition from a share inherited from X. Simply treating the entire property as X’s separate estate skips the first enquiry.
+**2. Issue.** Each survivor may receive property in two ways. First find each person’s own share on the assumed division. Then add what each inherits from X. The whole family property did not belong to X alone.
 
-**3. Applicable provisions.** Under Section 6 of the Hindu Succession Act, D1 is a coparcener like S1 and S2. Determine X’s interest through a notional partition (a calculation as if the estate had been divided immediately before death). The widow is not a coparcener merely by marriage. Under the stated partition rule, however, she also receives a share when this division is assumed.
+**3. Applicable provisions.** Under Section 6 of the Hindu Succession Act, D1 is a coparcener just like S1 and S2. Use a notional partition (calculate shares as if the family divided the property immediately before X died). Marriage alone did not make W a coparcener. But the assumed partition rule gives her a share at this stage too.
 
-**4. First calculation.** There are five equal allotments: X, W, S1, S2 and D1 receive one-fifth each. Only X’s one-fifth now passes by intestate succession. His profession and cause of death do not change these fractions.
+**4. First calculation.** Divide the net property into five equal shares. X, W, S1, S2 and D1 each get one-fifth. Only X’s one-fifth passes by intestate succession (inheritance without a will). Neither his occupation nor the cause of death changes the shares.
 
-**5. Second calculation.** Under Sections 8, 9 and 10 and the Schedule, the widow and three surviving children are Class I heirs. Each takes one-fourth of X’s one-fifth, namely one-twentieth of the total. Add that amount to each survivor’s one-fifth. Each receives five-twentieths, or one-fourth. Four quarters exhaust the property.
+**5. Second calculation.** Under Sections 8, 9 and 10 and the Schedule, W and the three children are Class I heirs (first in line). Divide X’s one-fifth equally among the four. Each inherits one-fourth of one-fifth, or one-twentieth of the whole. Each already has one-fifth, or four-twentieths. Adding one-twentieth gives each five-twentieths, or one-fourth. Together their four shares account for all the property.
 
 ### 6. Gurupad Khandappa Magdum v. Hirabai (1978)
 
@@ -1238,13 +1240,13 @@ What belongs to X immediately before death? What does each survivor receive by p
 
 **Apply it here:** This case used the older law. Count D1 as an equal coparcener under the 2005 amendment.
 
-**7. Advice.** Obtain title records, any partition instrument and the full family tree. If X’s mother survived, she would also be a Class I heir and the succession step would change. Separate property requires its own calculation.
+**7. Advice.** Check the ownership records, any partition document and the complete family tree. If X’s mother survived him, she too would be a Class I heir. This would change how the heirs divide X’s share. Calculate inheritance of any separate property independently.
 
-**Conclusion:** On the stated facts W, S1, S2 and D1 each receive one-fourth. D1 receives equal treatment at both stages.
+**Conclusion:** W, S1, S2 and D1 each receive one-fourth on these facts. D1 shares equally with her brothers at both stages.
 
 ### Illustration
 
-For a purely illustrative net estate of ₹1 crore, each preliminary allotment is ₹20 lakh. Divide X’s ₹20 lakh into four ₹5 lakh additions. Each survivor receives ₹25 lakh.
+Suppose ₹1 crore remains after paying debts. Each of the five gets ₹20 lakh at the first stage. Divide X’s ₹20 lakh among the four heirs. Each adds ₹5 lakh to ₹20 lakh and receives ₹25 lakh in all.
 
 ```text
 X (1/5) + W (1/5) + S1 (1/5) + S2 (1/5) + D1 (1/5)
@@ -1254,27 +1256,27 @@ W, S1, S2, D1 → each 1/5 + 1/20 = 1/4
 
 **Hindi cue:** Pehle X ka hissa nikalo, phir wahi baanto. (First isolate X’s share; divide only that share.)
 
-> **Golden line:** The widow’s partition entitlement is not a birthright, and her inheritance is not a substitute for it.
+> **Golden line:** The widow’s own partition share is not a birthright. Add her inheritance to it rather than replacing it.
 
-**Exam tip:** State assumptions. Do not give the daughter equality at succession but omit her at the first stage.
+**Exam tip:** State your assumptions. Count the daughter equally with the sons at partition as well as at inheritance.
 
-**30-second revision:** Death after 2005; five preliminary allotments; four heirs; total one.
+**30-second revision:** Death after the 2005 reform. Divide into five shares, then split X’s share among four heirs. Check that the final shares total one.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Gurupad](https://indiankanoon.org/doc/1090707/) · [Index](#sheet)
 
 # Schedule · Class I without losing a branch
 
-**Use for a male intestate under §§8–10.** Do not apply the list to a woman dying intestate. “Predeceased” means the person died before the intestate.
+**Use §§8–10 for a Hindu man who dies intestate (without an effective will).** A woman’s property follows different rules. “Predeceased” means the relative died before X.
 
 | Route from X | Class I descriptions |
 |---|---|
 | Direct | Son, daughter, widow, mother. |
 | Through a predeceased son | His son, daughter and widow. |
-| Through a predeceased daughter | Her son and daughter. Her husband is not substituted for her. |
-| Through a predeceased son’s predeceased son | That grandson’s son, daughter and widow. |
-| Additional descendants listed after amendment | Son and daughter of a predeceased daughter of a predeceased daughter; daughter of a predeceased son of a predeceased daughter; daughter of a predeceased daughter of a predeceased son. |
+| Through a daughter who died before X | Her son and daughter. Her husband does not take her place. |
+| Through a son and that son’s son, both of whom died before X | That grandson’s son, daughter and widow. |
+| Additional descendants listed after amendment | Through X’s daughter’s daughter: her son and daughter. Through X’s daughter’s son: his daughter. Through X’s son’s daughter: her daughter. In each case, both the child and grandchild linking them to X died before X. |
 
-**Read from X outwards.** The four additions can be plotted as D–D–S, D–D–D, D–S–D and S–D–D. In each path, the intermediate child and grandchild have predeceased X. Do not assume every possible remote relative is in Class I. For less usual branches, read the amended Schedule alongside the actual text of Rule 4 rather than assuming unlimited representation.
+**Read from X outwards.** Write D for daughter and S for son. The four added paths are D–D–S, D–D–D, D–S–D and S–D–D. In each path, the first two relatives died before X. Check the amended Schedule to see who qualifies. Then read Rule 4 to work out the branch share. Do not assume every distant descendant can take a parent’s place.
 
 ### Worked example · separate property, ₹24 lakh
 
@@ -1288,16 +1290,16 @@ W, S1, S2, D1 → each 1/5 + 1/20 = 1/4
                                             1/12   1/12     1/12
 ```
 
-1. Divide into **four primary shares**, not six equal heads.
+1. Count **four primary shares**. Do not divide equally among all six people.
 2. Widow, mother and living daughter: ₹6 lakh each.
-3. The deceased son’s branch takes ₹6 lakh. His surviving widow and two children get ₹2 lakh each.
-4. **Check:** ₹18 lakh plus ₹6 lakh equals ₹24 lakh. The deceased son is not a separate living recipient.
+3. The son who died before X leaves a widow and two children. They split their branch’s ₹6 lakh equally and receive ₹2 lakh each.
+4. **Check:** ₹18 lakh plus ₹6 lakh equals ₹24 lakh. Do not count the deceased son again.
 
-**Remember:** X’s widow and the predeceased son’s widow are not two widows of X. They enter at different levels. [Statutory Schedule](https://indiankanoon.org/doc/685111/)
+**Remember:** X’s widow takes a share directly. His son’s widow shares in her husband’s branch. They do not split one widow’s share. [Statutory Schedule](https://indiankanoon.org/doc/685111/)
 
 # Schedule · Class II in nine entries
 
-Only use this table if no eligible Class I heir remains. Read from top to bottom. Stop at the first entry containing an eligible heir. Where an amended Class I description applies, that priority is tested first.
+Check the amended Class I list first. Use this table only if nobody qualifies there. Start at entry I and stop at the first entry with an eligible heir.
 
 | Entry | Relatives named in the Schedule |
 |---|---|
@@ -1311,11 +1313,11 @@ Only use this table if no eligible Class I heir remains. Read from top to bottom
 | VIII | Mother’s father; mother’s mother. |
 | IX | Mother’s brother; mother’s sister. |
 
-**Two qualifications:** The Schedule’s references to brother and sister exclude relatives by uterine blood. Apply full-blood preference under §18 only when relationships are otherwise the same.
+**Two qualifications:** Here, “brother” and “sister” exclude uterine siblings (same mother, different fathers). Under §18, prefer full blood over half blood only if the relationships are otherwise the same.
 
 ### A one-fact switch
 
-| Survivors in a male intestacy | Outcome, assuming no other eligible heirs |
+| Who survives the man who died without a will? | Who inherits if nobody else qualifies? |
 |---|---|
 | Father, brother, sister | Father alone, entry I. |
 | Brother and sister, both full blood | One-half each, entry II. |
@@ -1333,17 +1335,17 @@ No Class II → agnates → cognates → Section 29
 
 # Female succession · follow each asset separately
 
-Assume a Hindu woman dies intestate, her husband is already dead, she has no son, daughter or surviving child of a predeceased child, and each relevant family line contains an eligible heir. Do not apply the same route to every asset.
+A Hindu woman dies without a will. Her husband died before her. No son or daughter survives her, and neither does any child of a predeceased son or daughter. Assume each relevant family line has an eligible heir. Check how she acquired each asset.
 
 | Asset | Provision | Where it goes on these facts |
 |---|---|---|
 | Bank savings from employment | §15(1) | Husband’s heirs come before her parents in this example. |
-| Land inherited from her mother | §15(2)(a) | Heirs of her father, not automatically the mother’s heirs. |
+| Land inherited from her mother | §15(2)(a) | Her father’s heirs inherit, even though the land came from her mother. |
 | Property inherited from her father | §15(2)(a) | Father’s heirs. |
 | House inherited from husband or father-in-law | §15(2)(b) | Husband’s heirs. |
-| Gift from a parent | Check the deed | Do not automatically equate a gift with inheritance under the source exception. |
+| Gift from a parent | Check the deed | A gift from a parent is not automatically an inheritance under §15(2). |
 
-**Section 16 Rule 3:** To identify the relevant husband’s, father’s or mother’s heirs, apply the succession rules as if that person died intestate immediately after the woman. Do not blindly use a list of those alive on the original transfer date.
+**Section 16 Rule 3:** Suppose the law calls for her husband’s heirs. Identify them as if he died without a will immediately after her. Use the same method for her father’s or mother’s heirs where required. Do not simply use the list of relatives alive when she first received the property.
 
 ### Two cases, opposite routes
 
@@ -1365,7 +1367,7 @@ Assume a Hindu woman dies intestate, her husband is already dead, she has no son
 > **Memory Trick:** *Apni kamai, aam niyam.* (Her own earnings follow the ordinary rule.)  
 > **Golden Line:** Living with parents does not turn earnings into property inherited from them.
 
-**Change one fact:** A surviving daughter brings these assets into the first entry on these assumptions. The special no-child condition is no longer satisfied.
+**Change one fact:** Suppose a daughter survives her. The special exceptions no longer apply. On these facts, the daughter inherits under the first entry.
 
 [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/)
 
@@ -1373,16 +1375,16 @@ Assume a Hindu woman dies intestate, her husband is already dead, she has no son
 
 | Facts | Which rule? | Decisive step |
 |---|---|---|
-| Asha signs a deed to give a flat now. | TPA §§122–123 | Present interest, acceptance during life, registered instrument, signature and two witnesses. |
-| Asha keeps the flat and directs who takes at her death. | HSA §30; ISA §§59 and 63 | Ordinary will: capacity, execution, two attestations. Registration is optional. |
-| Asha gives a life estate to an existing person, then an absolute remainder for a future child. | TPA §§13–14, 20 | Full remaining interest; test vesting and remoteness under the lifetime transfer. |
-| Asha gives the same successive interests through a will. | ISA §§113–114 | Examine the prior bequest, whole remainder and remoteness as at the testator’s death. |
+| Asha signs a deed to give a flat now. | TPA §§122–123 | Asha or her representative signs a registered deed. At least two witnesses attest it. The recipient must accept while Asha is alive and able to give. |
+| Asha keeps the flat and names who receives it when she dies. | HSA §30; ISA §§59 and 63 | Check her capacity, proper signing and at least two attesting witnesses. Registering an ordinary will is optional. |
+| Asha gives someone lifetime use now and a future child everything left afterwards. | TPA §§13–14, 20 | Check that the child gets the whole remainder and acquires the right within the legal time limit. |
+| Asha gives the same rights in the same order by will. | ISA §§113–114 | Start at Asha’s death. Check the first gift, the child’s whole remainder and when the child’s right becomes fixed. |
 
 ### The execution, proof and probate distinction
 
-1. **Execution** asks how the will was made. Each of at least two witnesses must satisfy the statutory attestation requirements for an ordinary will.
-2. **Proof** asks how a court is satisfied that it was duly made. Under the applicable evidence law ordinarily call at least one available, competent attesting witness. That witness must prove due execution, not merely identify a signature. Special routes apply when ordinary proof is unavailable.
-3. **Probate** is judicial certification of a will. The Repealing and Amending Act, 2025 (Act 37 of 2025) omitted former Indian Succession Act §213. Do not repeat the old compulsory-probate rule as unchanged. This did not abolish probate, cure defective execution, remove proof requirements or end challenges to suspicious circumstances.
+1. **Execution** means making the will in the way the law requires. For an ordinary will, at least two witnesses must each see the signing or marking, or receive the maker’s personal acknowledgment. Each must sign in the maker’s presence.
+2. **Proof** means showing the court that the maker and witnesses followed those steps. Evidence law normally requires at least one available, competent attesting witness to testify. Simply recognising a signature is not enough. Special rules apply when the usual evidence is unavailable.
+3. **Probate** means a court certifies the will. The Repealing and Amending Act, 2025 (Act 37 of 2025) removed former Indian Succession Act §213. Do not state the old compulsory-probate rule as current law. Courts can still grant probate. The change does not fix an improperly made will or remove the need for proof. Anyone relying on the will must still explain suspicious circumstances.
 
 **H. Venkatachala Iyengar v. B.N. Thimmajamma** (1958; AIR 1959 SC 443)
 
@@ -1419,14 +1421,14 @@ Assume a Hindu woman dies intestate, her husband is already dead, she has no son
 | S2 | 1/5 | 1/20 | 1/4 |
 | D1 | 1/5 | 1/20 | 1/4 |
 
-**Check:** four times one-quarter is one. X’s one-fifth has been distributed; do not leave it as a fifth final share.
+**Check:** Four quarters make one whole. The heirs have already divided X’s one-fifth. Do not count it again.
 
 ### Change only the asset
 
-If X had exclusively owned a separate shop, it would pass directly under Sections 8–10. Those same four heirs would still get one-quarter each on these facts, but there would be no preceding coparcenary calculation. Identical numbers do not prove identical reasoning.
+Suppose X alone owned a separate shop. Under Sections 8–10, the same four heirs would inherit one-quarter each directly. No joint property calculation comes first. The fractions match, but the legal reason differs.
 
 ### Change only the date
 
-A pre-reform death requires the earlier statutory scheme and examination of intervening events. Do not copy the 2022 calculation mechanically. *Vineeta Sharma* also prevents using the father’s death before 2005 as a standalone objection without considering the remaining coparcenary and protected transactions.
+If X died before the reform, apply the law then in force. Check what happened to the property afterwards instead of copying the 2022 calculation. Under *Vineeta Sharma*, the father’s death before 2005 alone cannot defeat the daughter’s claim. Check what remained joint and which earlier transactions the law protects.
 
-**Last line to write:** *W is not a coparcener merely because she is X’s wife. Her first-stage allotment on these facts and her succession as widow are distinct.*
+**Last line to write:** *Marriage alone did not make W a coparcener. On these facts, she receives her own partition share plus what she inherits as X’s widow.*
