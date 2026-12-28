@@ -22,7 +22,7 @@ Prepared: **1.3 Sources**, **1.3A Modern sources**, [1.4–1.5 Sources and custo
 
 [23 mapped questions](Hindu-Law-Unit-II-Draft.md) · [One-page revision](Hindu-Law-Unit-II-Draft.md#sheet) · [2.4 Essentials](Hindu-Law-Unit-II-Draft.md#essentials) · [Printable PDF](Hindu-Law-Unit-II-Draft.pdf)
 
-Winter 2025 Q3 is prepared. Other questions remain open. Two additional dowry questions are listed separately.
+Winter 2025 Q3 and [Q4 · Void and voidable marriages](Hindu-Law-Unit-II-Draft.md#void) are prepared. Other questions remain open. Two additional dowry questions are listed separately.
 
 ## Previous-year papers
 

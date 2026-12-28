@@ -1,6 +1,6 @@
 # Family Law I · Unit II · Hindu Marriage Act, 1955
 
-**RTMNU · Semester I · Answer 2.4 only** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist)
+**RTMNU · Semester I · Answers 2.4 and 2.9** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Cases](#cases)
 
 ## 23 mapped question entries
 
@@ -20,7 +20,7 @@ The 21 primary entries and two Unit V cross-references are kept distinct. Novemb
 | 2.8 + 2.10 | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
 | 2.8 | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
 | 2.8 | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
-| 2.9 | Winter 2025 Q4 | 10 total | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | Unit II · p. 19 |
+| [2.9](#void) | Winter 2025 Q4 | 10 total | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | Unit II · p. 19 |
 | 2.10 | Summer 2025 Q1(e) | 5 inferred | (e) Mental Cruelty as a ground for divorce | Unit II · p. 21 (related) |
 | 2.10 | Summer 2025 Q4 | 10 total | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | Unit II · p. 21 (related) |
 | 2.10 | November 2022 Q1(c) | 5 inferred | (c) Adultery | Unit II · p. 21 (related) |
@@ -38,7 +38,7 @@ Dowry prohibition needs its own answer: Winter 2025 Q6 and November 2023 Q4, 10 
 
 <a id="sheet"></a>
 
-# Unit II · One-page revision · Section 2.4
+# Unit II · One-page revision · 2.4 and 2.9
 
 **Winter 2025 Q3 · 10 marks · Sony p. 15**
 
@@ -71,6 +71,8 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 **Case:** Dolly Rani (2024) · Documents without the required ceremonies did not make the parties husband and wife.
 
 **Exam distinction:** Under Section 11 remember 1–4–5. A breach of Section 5(ii) is a ground under Section 12, not Section 11. Do not treat every age violation as automatically void.
+
+**2.9 · Winter 2025 Q4:** Section 11 declares (145); Section 12 annuls (IMFP). Yamunabai: first marriage continued, second void. Section 16 protects qualifying children.
 
 <a id="checklist"></a>
 
@@ -801,3 +803,705 @@ This table will also prepare us for the next answer on void and voidable marriag
 - [Hindu Marriage Act, 1955 — Sections 2, 3, 5, 7, 8, 11 and 12](https://indiankanoon.org/doc/590166/)
 - [Prohibition of Child Marriage Act, 2006](https://indiankanoon.org/doc/790355/)
 - [Dolly Rani v. Manish Kumar Chanchal, 2024](https://indiankanoon.org/doc/48454477/)
+
+---
+
+<a id="void"></a>
+
+# 2.9 — Void and Voidable Marriages ⭐
+
+**Hindu Marriage Act, 1955 | Sony Notes: Page 19 | 10 Marks**
+
+## Original Previous Year Question
+
+| Examination | Question | Marks |
+|---|---|---:|
+| Winter 2025 Q4 | Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | 10 |
+
+I verified the wording and marks against the original examination paper.
+
+## What does this question mean?
+
+The examiner wants to know:
+
+1. Which marriages are invalid from the beginning?
+2. Which marriages remain valid until cancelled by a court?
+3. What are the grounds for both?
+4. What are the differences between them?
+5. What are their legal consequences?
+
+---
+
+# First Understand — Three Types of Marriage
+
+Before memorising anything, understand this distinction.
+
+| Valid Marriage | Void Marriage | Voidable Marriage |
+|---|---|---|
+| Legally valid | Invalid from beginning | Valid until annulled |
+| All essential conditions satisfied | Fundamental statutory defect under Section 11 | Defect covered under Section 12 |
+| Marriage continues | No valid marital status created | Marriage continues unless annulled |
+| Divorce required to dissolve a valid marriage, subject to other legal modes | Declaration of nullity may be obtained | Annulment required to invalidate it |
+
+```text
+                    MARRIAGES
+                        │
+          ┌─────────────┼─────────────┐
+          │             │             │
+        VALID          VOID        VOIDABLE
+          │             │             │
+     Legally Valid   Invalid       Valid Until
+                    From Start      Annulled
+                        │             │
+                    Section 11    Section 12
+```
+
+## Important Legal Terms
+
+| Term | Simple Meaning | Hindi |
+|---|---|---|
+| Void | Legally invalid | Amaanya |
+| Voidable | Capable of being annulled | Radd karwaya ja sakta hai |
+| Void ab initio | Invalid from the beginning | Shuru se hi amaanya |
+| Annulment | Judicial cancellation of marriage | Court se shaadi radd karwana |
+| Decree of nullity | Court order concerning invalidity of marriage | Shaadi ki amaanyata ka adesh |
+| Consummation | Completion of marriage through sexual intercourse | Sharirik sambandh banana |
+| Impotence | Inability to consummate the marriage | Sharirik sambandh banane mein asamarthata |
+| Petitioner | Person approaching the court | Arzi dene wala |
+| Respondent | Person against whom the petition is filed | Doosra paksh |
+| Subsisting marriage | Marriage that legally continues | Pehli shaadi abhi bhi kaayam hai |
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 379 words, excluding headings and list numbers.**
+
+## 1. Introduction
+
+The Hindu Marriage Act, 1955 distinguishes between a marriage that is invalid from the beginning and one that remains valid until a court annuls it.
+
+The difference lies in the legal effect of the defect.
+
+## 2. Void Marriages — Section 11
+
+A void marriage is **void ab initio** (invalid from the beginning).
+
+Either party may petition against the other for a decree of nullity (a court declaration of invalidity). The decree confirms the existing position.
+
+Section 11 applies to marriages solemnised after the Act commenced that breach any of these conditions:
+
+### A. Existing Spouse — Section 5(i)
+
+Either party already has a living spouse from a subsisting marriage.
+
+### B. Prohibited Relationship — Section 5(iv)
+
+The parties are within prohibited degrees, unless a valid custom governing each permits the marriage.
+
+### C. Sapinda Relationship — Section 5(v)
+
+The parties are related within the prescribed ancestral limits, unless a valid custom governing each permits the marriage.
+
+## 3. Voidable Marriages — Section 12
+
+A voidable marriage remains legally valid unless a court annuls it on a statutory ground.
+
+Section 12(1) provides four grounds:
+
+### A. Impotence
+
+The marriage has not been consummated (the spouses have not had sexual intercourse) owing to the respondent's impotence. Infertility alone is not impotence.
+
+### B. Mental Capacity
+
+At marriage, a party failed to satisfy Section 5(ii). A diagnosis alone is insufficient.
+
+### C. Force or Fraud
+
+The petitioner's consent was obtained by force or by fraud about the nature of the ceremony or a material fact or circumstance concerning the respondent.
+
+### D. Pregnancy by Another Person
+
+At marriage, the respondent was pregnant by someone other than the petitioner.
+
+## 4. Restrictions — Section 12(2)
+
+For force or fraud, the petition must be filed within one year after the force ended or the fraud was discovered.
+
+The petitioner must not thereafter have freely lived with the respondent as a spouse.
+
+For pregnancy, the petitioner must have been unaware at marriage.
+
+For marriages after the Act commenced, proceedings must begin within one year of marriage.
+
+There must have been no marital intercourse with the petitioner's consent after discovery.
+
+## 5. Landmark Case — Yamunabai Anantrao Adhav v. Anantrao Shivram Adhav (1988)
+
+**Facts:** A woman married a man whose first lawful marriage continued.
+
+**Judgment:** The Supreme Court held the second marriage void without requiring a prior declaration of nullity.
+
+**Principle:** Section 11 invalidity exists independently of a court decree.
+
+## 6. Conclusion
+
+Under Section 11, the court declares an existing invalidity. Under Section 12, it annuls a marriage that was legally valid until annulment.
+
+---
+
+# Detailed Understanding — Section 11
+
+## Three Grounds of Void Marriage
+
+Remember our previous answer on the five conditions of marriage.
+
+### SMAPS
+
+| Section | Condition | Violation Results In |
+|---|---|---|
+| 5(i) | **S**pouse | 🔴 Void |
+| 5(ii) | **M**ental capacity | 🟠 Voidable |
+| 5(iii) | **A**ge | Separate child marriage provisions |
+| 5(iv) | **P**rohibited relationship | 🔴 Void, unless customary exception applies |
+| 5(v) | **S**apinda relationship | 🔴 Void, unless customary exception applies |
+
+## Memory Trick — 145 ⭐
+
+```text
+                VOID MARRIAGE
+                  Section 11
+                      │
+          ┌───────────┼───────────┐
+          │           │           │
+        5(i)        5(iv)        5(v)
+          │           │           │
+       Existing    Prohibited   Sapinda
+        Spouse     Relationship Relationship
+          │           │           │
+          1           4           5
+```
+
+**Section 11 = Section 5 clauses 1, 4 and 5.**
+
+---
+
+## A. Existing Spouse — Bigamy
+
+Suppose Rahul is legally married to Priya.
+
+Without obtaining a divorce, Rahul marries Neha while Priya is alive.
+
+```text
+             Rahul ───── Priya
+              Valid Marriage
+                    │
+              No Divorce
+                    │
+             Rahul ───── Neha
+              Second Marriage
+                    ↓
+                 Section 5(i)
+                    ↓
+                 Section 11
+                    ↓
+                    VOID
+```
+
+### Legal Consequences
+
+1. The first marriage continues.
+2. The second marriage is void.
+3. A declaration of nullity may be obtained.
+4. Bigamy may attract criminal liability if the legal ingredients are established.
+
+### Connected Provisions
+
+| Section | Provision |
+|---|---|
+| Section 5(i), HMA | Monogamy |
+| Section 11, HMA | Void marriage |
+| Section 17, HMA | Punishment of bigamy |
+
+---
+
+## B. Prohibited Relationship — Section 5(iv)
+
+Suppose Rahul and Priya are first cousins, being children of two brothers.
+
+```text
+                 Grandfather
+                      │
+           ┌──────────┴──────────┐
+           │                     │
+        Brother A             Brother B
+           │                     │
+         Rahul                  Priya
+           │                     │
+           └──────────┬──────────┘
+                      ↓
+              Prohibited Relationship
+```
+
+Their marriage is ordinarily void under Section 11 unless a valid custom governing each party permits it.
+
+**Reuse:** The same family tree studied in Section 2.4.
+
+---
+
+## C. Sapinda Relationship — Section 5(v)
+
+Remember:
+
+- Mother's side — Three generations.
+- Father's side — Five generations.
+- Count yourself as the first generation.
+
+```text
+                SAPINDA
+                   │
+         ┌─────────┴─────────┐
+         │                   │
+    Mother's Side       Father's Side
+         │                   │
+    3 Generations       5 Generations
+```
+
+If the parties fall within the statutory sapinda relationship, their marriage is ordinarily void unless a valid custom governing each permits it.
+
+🧠 **Hindi Memory:**
+
+> Maa ke teen, Papa ke paanch, khud ko pehla gino.
+
+(Mother's side three, father's side five, count yourself first.)
+
+---
+
+# Detailed Understanding — Section 12
+
+## Four Grounds of Voidable Marriage ⭐
+
+### Memory Trick — IMFP
+
+| Letter | Ground | Section |
+|---|---|---|
+| **I** | Impotence | 12(1)(a) |
+| **M** | Mental incapacity under Section 5(ii) | 12(1)(b) |
+| **F** | Force or Fraud | 12(1)(c) |
+| **P** | Pregnancy by another person | 12(1)(d) |
+
+```text
+              VOIDABLE MARRIAGE
+                  Section 12
+                      │
+        ┌─────────┬───┴────┬─────────┐
+        │         │        │         │
+        I         M        F         P
+        │         │        │         │
+    Impotence   Mental   Force    Pregnancy
+               Capacity  Fraud
+```
+
+---
+
+## A. Impotence — Section 12(1)(a)
+
+A marriage may be annulled if it has not been consummated owing to the impotence of the respondent.
+
+### Illustration
+
+Rahul and Priya get married. The marriage cannot be consummated because of the respondent's impotence.
+
+The affected spouse may approach the court for annulment.
+
+```text
+              Marriage Performed
+                      ↓
+             Not Consummated
+                      ↓
+           Respondent's Impotence
+                      ↓
+              Section 12(1)(a)
+                      ↓
+             Annulment Possible
+```
+
+### Impotence vs. Infertility
+
+| Impotence | Infertility |
+|---|---|
+| Inability to consummate marriage | Difficulty or inability to conceive a child |
+| Concerns consummation | Concerns reproduction |
+| May constitute a ground under Section 12(1)(a) | Not by itself a ground under Section 12(1)(a) |
+
+**Do not confuse these two concepts in the examination.**
+
+---
+
+## B. Mental Capacity — Section 12(1)(b)
+
+A marriage is voidable if Section 5(ii) was violated at the time of marriage.
+
+### Three Important Conditions
+
+1. Inability to give valid consent due to unsoundness of mind.
+2. Mental disorder satisfying the prescribed statutory threshold.
+3. Recurrent attacks of insanity, using the statutory terminology.
+
+### Illustration
+
+Priya was incapable of understanding the nature of the marriage and giving valid consent at the time of the ceremony because of unsoundness of mind.
+
+```text
+           Marriage Performed
+                   ↓
+        Inability to Give Valid Consent
+                   ↓
+          Section 5(ii) Violated
+                   ↓
+             Section 12(1)(b)
+                   ↓
+              Voidable Marriage
+```
+
+**Important:** Mental illness or a medical diagnosis alone does not automatically make a marriage voidable.
+
+---
+
+## C. Force or Fraud — Section 12(1)(c)
+
+### Force
+
+Consent obtained through threats or compulsion.
+
+### Fraud
+
+Consent obtained through deception concerning the nature of the marriage ceremony or a material fact or circumstance concerning the respondent.
+
+Not every false statement constitutes matrimonial fraud.
+
+### Side-by-Side Illustration
+
+| Force | Fraud |
+|---|---|
+| Priya is threatened into marrying Rahul. | Priya is deliberately misled about the nature of the ceremony and believes it is only an engagement. |
+| Consent obtained through compulsion. | Consent obtained through deception. |
+| Section 12(1)(c) may apply. | Section 12(1)(c) may apply. |
+
+```text
+                   Consent
+                      │
+           ┌──────────┴───────────┐
+           │                      │
+         Force                  Fraud
+           │                      │
+        Threat                 Deception
+           │                      │
+           └──────────┬───────────┘
+                      ↓
+              Annulment Possible
+```
+
+---
+
+## D. Pregnancy by Another Person — Section 12(1)(d)
+
+A marriage may be annulled if the respondent was pregnant by a person other than the petitioner at the time of marriage.
+
+### Conditions
+
+1. The pregnancy existed at the time of marriage.
+2. The petitioner was unaware of it at that time.
+3. For a marriage after the commencement of the Act, proceedings must be instituted within one year of marriage.
+4. Marital intercourse with the petitioner's consent must not have occurred after discovery.
+
+```text
+          Pregnancy by Another Person
+                       ↓
+             At Time of Marriage
+                       ↓
+             Petitioner Unaware
+                       ↓
+          Other Conditions Satisfied
+                       ↓
+               Annulment Possible
+```
+
+---
+
+# Section 12(2) — Important Time Limits ⭐
+
+This is an area where students can easily lose marks.
+
+## Remember — One Year, but From Different Dates
+
+| Ground | Time Limit Begins From |
+|---|---|
+| Force | Date when force ceased |
+| Fraud | Date when fraud was discovered |
+| Pregnancy by another person | Date of marriage, for marriages after the Act commenced |
+
+### Example — Fraud
+
+```text
+          Marriage Takes Place
+                  ↓
+          Fraud Discovered Later
+                  ↓
+         One-Year Period Starts
+           From Discovery
+```
+
+### Example — Pregnancy
+
+```text
+          Marriage Takes Place
+                  ↓
+         One-Year Period Starts
+                  ↓
+          Pregnancy Discovered
+                  ↓
+       Deadline Still Calculated
+         From Date of Marriage
+```
+
+🧠 **Hindi Memory:**
+
+> Force khatam hone se, fraud pata chalne se, pregnancy mein shaadi hone se.
+
+(Force from cessation, fraud from discovery, pregnancy from marriage.)
+
+**Important:** This one-year rule under Section 12(2) should not be mechanically applied to all four grounds of voidable marriage.
+
+---
+
+# Most Important Comparison — Void vs. Voidable Marriage
+
+**I recommend reproducing this table in the examination.**
+
+| Basis | Void Marriage | Voidable Marriage |
+|---|---|---|
+| Section | 11 | 12 |
+| Meaning | Invalid from the beginning | Valid until annulled |
+| Legal status | No valid marital status arises | Marital status continues until annulment |
+| Court decree | Declaratory | Necessary for annulment |
+| Grounds | Three | Four |
+| Memory | 145 | IMFP |
+| Existing spouse | Applicable | Not this ground |
+| Mental incapacity | Not a Section 11 ground | Applicable |
+| Force or fraud | Not a Section 11 ground | Applicable |
+| Impotence | Not a Section 11 ground | Applicable |
+| Prohibited relationship | Applicable unless valid custom permits | Not this ground |
+| Time restrictions | Section 12(2) does not apply | Special restrictions for specified grounds |
+| Example | Second marriage while first continues | Consent obtained by force |
+
+---
+
+# Best Illustration — Same Couple, Different Situations
+
+Remember Rahul and Priya in three different situations.
+
+| Situation | Result |
+|---|---|
+| Both satisfy all statutory conditions and complete the applicable ceremonies | Valid marriage |
+| Rahul already has a living spouse from a continuing marriage | Void marriage |
+| Priya's consent is obtained by force | Voidable marriage |
+
+```text
+                 RAHUL + PRIYA
+                       │
+        ┌──────────────┼──────────────┐
+        │              │              │
+  All Conditions   Existing        Forced
+     Satisfied      Spouse         Consent
+        │              │              │
+      VALID           VOID        VOIDABLE
+                       │              │
+                  Section 11     Section 12
+```
+
+🧠 **Hindi Memory:**
+
+> Pehli shaadi kaayam hai — doosri shuru se invalid.  
+> Zabardasti shaadi hui — court se radd karwao.
+
+(An existing marriage makes the second marriage void. Forced consent provides a ground to seek annulment.)
+
+---
+
+# Landmark Case — Yamunabai Anantrao Adhav v. Anantrao Shivram Adhav (1988)
+
+**Supreme Court | AIR 1988 SC 644**
+
+## 1. Facts
+
+1. Yamunabai married a man according to Hindu rites.
+2. The man already had a living wife.
+3. His first marriage had not been legally dissolved.
+4. A maintenance dispute subsequently arose.
+
+## 2. Legal Issue
+
+Whether the second marriage was legally valid and whether a separate declaration of nullity was essential before treating it as void.
+
+## 3. Judgment
+
+The Supreme Court held that:
+
+1. The second marriage violated Section 5(i).
+2. It was void under Section 11.
+3. A prior formal declaration of nullity was not essential for recognising its invalidity.
+
+## 4. Principle
+
+A marriage falling within Section 11 is void from its inception (beginning).
+
+## Case Flowchart
+
+```text
+           First Marriage Continues
+                       ↓
+              Second Marriage
+                       ↓
+            Section 5(i) Violated
+                       ↓
+                 Section 11
+                       ↓
+             Void From Beginning
+```
+
+🧠 **Memory:** Yamunabai → Second wife → Void marriage.
+
+### Case Reuse Strategy
+
+| Topic | Reusable? |
+|---|---|
+| Essentials of valid marriage | ✅ |
+| Monogamy | ✅ |
+| Void marriage | ✅ |
+| Bigamy — marital validity | ✅ |
+| Voidable marriage grounds | ❌ |
+| Maintenance entitlement in every situation | ❌ |
+
+Use the judgment for the invalidity of the second marriage. Do not treat its maintenance ruling as a universal answer to modern maintenance questions.
+
+[Verified Supreme Court Judgment — Yamunabai (1988)](https://indiankanoon.org/doc/663395/)
+
+---
+
+# Related Concept — Legitimacy of Children (Section 16)
+
+This is also a separate Sony Notes topic under **2.14 — Page 25**.
+
+The child should not automatically suffer because of a defect in the parents' marriage.
+
+## Section 16(1)
+
+Children of void marriages receive statutory legitimacy under the conditions prescribed by Section 16.
+
+## Section 16(2)
+
+In the case of an annulled voidable marriage, children begotten or conceived before the decree receive protection subject to the statutory conditions.
+
+## Section 16(3)
+
+The property rights conferred through this provision are restricted to the property of the parents and do not independently create rights in the property of other persons.
+
+```text
+       Void or Annulled Voidable Marriage
+                        ↓
+                  Section 16
+                        ↓
+         Protection of Eligible Children
+                        ↓
+           Rights in Parents' Property
+```
+
+🧠 **Memory:**
+
+> Maa-baap ki shaadi mein galti, bachche ki nahi.
+
+(The defect is in the parents' marriage, not the child's fault.)
+
+We will prepare the detailed Section 16 answer separately, including succession implications.
+
+---
+
+# Important Examination Traps
+
+| Incorrect Statement | Correct Position |
+|---|---|
+| Every illegal marriage is void. | The specific statutory consequence must be examined. |
+| Every child marriage is automatically void. | Generally voidable under central child marriage law, with specified exceptions. |
+| Infertility and impotence are the same. | They are legally distinct. |
+| Mental illness automatically makes marriage void. | Section 5(ii) must be satisfied; the remedy is under Section 12. |
+| Every fraud permits annulment. | Fraud must satisfy Section 12(1)(c). |
+| Every annulment petition must be filed within one year. | Section 12(2) prescribes special restrictions for particular grounds. |
+| Children of void marriages have no legal protection. | Section 16 protects qualifying children. |
+| Registration cures an invalid marriage. | Registration cannot cure fundamental defects or replace solemnisation. |
+
+---
+
+# Golden Line for Examination
+
+> Section 11 declares an existing invalidity, whereas Section 12 empowers the court to annul a marriage that remains valid until annulment.
+
+---
+
+# ⚡ 30-Second Revision — 2.9
+
+| Topic | Remember |
+|---|---|
+| Void marriage | Section 11 |
+| Voidable marriage | Section 12 |
+| Void marriage grounds | 145 |
+| Voidable marriage grounds | IMFP |
+| 5(i) | Existing spouse |
+| 5(iv) | Prohibited relationship |
+| 5(v) | Sapinda |
+| I | Impotence |
+| M | Mental incapacity |
+| F | Force or Fraud |
+| P | Pregnancy by another person |
+| Time restrictions | Section 12(2) |
+| Children's legitimacy | Section 16 |
+| Bigamy | Section 17 |
+| Case | Yamunabai (1988) |
+
+## Master Memory Diagram
+
+```text
+              DEFECTIVE MARRIAGES
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+       Section 11                Section 12
+          │                         │
+         VOID                    VOIDABLE
+          │                         │
+         145                       IMFP
+          │                         │
+    Invalid From Start       Valid Until Annulled
+          │                         │
+          └────────────┬────────────┘
+                       ↓
+                   Section 16
+              Protection of Children
+```
+
+---
+
+<a id="cases"></a>
+
+# Unit II — Minimum Case Law Strategy So Far
+
+| Case | Year | Memory | Application |
+|---|---:|---|---|
+| Yamanaji Jadhav | 2002 | Prove custom | Reuse Unit I |
+| Dolly Rani | 2024 | Certificate without ceremony | 2.4, 2.5 |
+| Yamunabai | 1988 | Second marriage | 2.4, 2.9 |
+
+**Only one new priority judgment for Section 2.9 — Yamunabai.**
+
+**Exam tip:** Start with the legal effect. Give 145 and IMFP, then the special time limits and the Yamunabai decision.
