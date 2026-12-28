@@ -1,6 +1,6 @@
 # Family Law I · Unit II · Hindu Marriage Act, 1955
 
-**RTMNU · Semester I · Answers 2.4, 2.9 and 2.6–2.7** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Cases](#cases) · [Restitution](#restitution) · [Defences](#defences)
+**RTMNU · Semester I · Answers 2.4, 2.9, 2.6–2.7 and 2.8/2.8A** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Cases](#cases) · [Restitution](#restitution) · [Defences](#defences)
 
 ## 23 mapped question entries
 
@@ -17,9 +17,9 @@ The 21 primary entries and two Unit V cross-references are kept distinct. Novemb
 | 2.5 | November 2023 Q1(d) | 5 inferred | (d) Seema Vs. Aswini Kumar Case. | Unit II · p. 16 (related) |
 | [2.6–7](#restitution) | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
 | [2.6–7](#restitution) | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
-| 2.8 + 2.10 | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
-| 2.8 | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
-| 2.8 | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
+| [2.8 + 2.10](#separation) | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
+| [2.8A](#separation-short) | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
+| [2.8](#separation) | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
 | [2.9](#void) | Winter 2025 Q4 | 10 total | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | Unit II · p. 19 |
 | 2.10 | Summer 2025 Q1(e) | 5 inferred | (e) Mental Cruelty as a ground for divorce | Unit II · p. 21 (related) |
 | 2.10 | Summer 2025 Q4 | 10 total | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | Unit II · p. 21 (related) |
@@ -75,6 +75,8 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 **2.9 · Winter 2025 Q4:** Section 11 declares (145); Section 12 annuls (IMFP). Yamunabai: first marriage continued, second void. Section 16 protects qualifying children.
 
 **2.6–2.7 · Section 9:** Prove withdrawal; the withdrawing spouse proves the excuse. Sareetha: no. Harvinder: yes. Saroj Rani: upheld; no physical force.
+
+**[2.8](#separation):** Section 10 preserves marriage. Section 13A limits substitution, not direct petitions. Dastane: cruelty condoned. [5 marks](#separation-short)
 
 <a id="checklist"></a>
 
@@ -1506,6 +1508,7 @@ We will prepare the detailed Section 16 answer separately, including succession 
 | T. Sareetha | 1983 | Privacy challenge; struck down | 2.6 · AP High Court |
 | Harvinder Kaur | 1983 | Companionship, not compulsion | 2.6 · Delhi High Court |
 | Saroj Rani | 1984 | Consent decree; upheld | 2.6–2.7 · Supreme Court |
+| Dastane | 1975 | Cruelty condoned; relief refused | 2.8 · Proof and condonation |
 
 **Only one new priority judgment for Section 2.9 — Yamunabai.**
 
@@ -2290,3 +2293,983 @@ Do not spend most of this answer explaining ordinary matrimonial procedure. The 
 > **Ek saal tak saath nahi aaye, toh divorce ki arzi laga sakte hain.**
 
 (Section 9 seeks reunion, reasonable justification provides a defence, and one year of non-restitution after the decree may provide a ground to petition for divorce.)
+
+---
+
+<a id="separation"></a>
+
+# 2.8 — Judicial Separation ⭐
+## Grounds and Differences Between Judicial Separation and Divorce
+
+**Hindu Marriage Act, 1955 | Sections 10 and 13 | Sony Notes: Pages 18 and 21**
+
+## Original Previous Year Questions
+
+| Examination | Original Question | Marks |
+|---|---|---:|
+| Winter 2024 Q4 | What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | 10 |
+| November 2023 Q3 | Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | 10 |
+| Summer 2024 Q1(c) | Judicial Separation | 5* |
+
+All three questions have been checked against the original examination scans.
+
+*Five marks inferred. November 2023 examination scheme unconfirmed.*
+
+We will prepare:
+
+1. **2.8 — Ten-mark master answer** covering both long questions.
+2. **2.8A — Independent five-mark short note.**
+
+---
+
+# What does this question mean?
+
+The examiner wants to know:
+
+1. Can a husband and wife legally live separately without obtaining a divorce?
+2. Does judicial separation terminate their marriage?
+3. Can they marry another person?
+4. What grounds are available for judicial separation?
+5. Which grounds are common to divorce and judicial separation?
+6. Which divorce provisions are not available for judicial separation?
+
+---
+
+# First Understand — Section 9 vs. Section 10 vs. Section 13
+
+Remember our previous chapter?
+
+| Section | Provision | Simple Meaning |
+|---|---|---|
+| **9** | Restitution of Conjugal Rights | Come back |
+| **10** | Judicial Separation | Live separately |
+| **13** | Divorce | End the marriage |
+
+```text
+                MARRIAGE DISPUTE
+                       │
+         ┌─────────────┼─────────────┐
+         │             │             │
+     Section 9     Section 10    Section 13
+         │             │             │
+    Restitution     Judicial       Divorce
+                   Separation
+         │             │             │
+     Come Back    Live Apart     Marriage Ends
+         │             │             │
+     Marriage      Marriage       Marriage
+     Continues     Continues       Dissolved
+```
+
+🧠 **Hindi Memory:**
+
+> 9 — Wapas aao.  
+> 10 — Alag raho.  
+> 13 — Shaadi khatam karo.
+
+(Section 9 seeks reunion, Section 10 permits separation, and Section 13 dissolves marriage.)
+
+These are alternative remedies, not compulsory consecutive steps.
+
+---
+
+# Practical Example — Rahul and Priya
+
+Rahul and Priya are legally married.
+
+Their relationship deteriorates because of Rahul's cruelty.
+
+Priya has three possible situations:
+
+| Situation A | Situation B | Situation C |
+|---|---|---|
+| Rahul has unjustifiably withdrawn and Priya wants him to return. | Priya wants to live separately but does not want to end the marriage. | Priya wants to terminate the marriage on a legally established ground. |
+| Restitution | Judicial Separation | Divorce |
+| Section 9 | Section 10 | Section 13 |
+
+## Important Legal Terms
+
+| Term | Simple Meaning | Hindi |
+|---|---|---|
+| Judicial separation | Court-recognised separation without ending marriage | Court ki anumati se alag rehna |
+| Decree | Formal order of a court | Court ka adesh |
+| Cohabitation | Living together as spouses | Pati-patni ki tarah saath rehna |
+| Dissolution | Legal termination of marriage | Shaadi ka kanooni ant |
+| Rescind | Cancel an existing order | Adesh radd karna |
+| Reconciliation | Restoration of the relationship | Sulah karna |
+| Desertion | Abandonment satisfying legal requirements | Bina uchit wajah saath chhodna |
+| Repudiation | Rejection of marriage | Shaadi ko asweekar karna |
+| Condonation | Forgiveness and restoration of marital relations, in the legal sense | Maaf karke rishta dobara sweekar karna |
+| Renunciation | Giving up worldly life | Sansaar ka tyag |
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 383 words, excluding headings and list numbers.**
+
+## 1. Meaning and Effect
+
+Judicial separation is a court order under Section 10 of the Hindu Marriage Act, 1955.
+
+It releases the petitioner from the duty to cohabit (live together as spouses) without ending the marriage.
+
+Divorce dissolves the marriage.
+
+## 2. Differences
+
+1. **Status:** Judicially separated parties remain spouses. Divorced parties cease to be spouses.
+
+2. **Remarriage:** Neither spouse may remarry during judicial separation. After divorce, remarriage is permitted when Section 15's appeal conditions are satisfied.
+
+3. **Reconciliation:** Under Section 10(2), either spouse may ask the court to rescind (cancel) the separation decree if just and reasonable. Reconciliation alone cannot reverse a final divorce.
+
+## 3. Common Grounds Under Section 13(1)
+
+Either spouse may seek judicial separation or divorce on these grounds:
+
+1. **Adultery:** Voluntary sexual intercourse with someone other than the spouse after marriage.
+
+2. **Cruelty:** Physical or mental cruelty towards the petitioner after marriage.
+
+3. **Desertion:** Abandonment without reasonable cause and without consent or against the petitioner's wishes for at least two continuous years immediately before filing. It includes wilful neglect.
+
+4. **Conversion:** The other spouse ceases to be Hindu by adopting another religion.
+
+5. **Mental condition:** Incurable unsoundness of mind, or mental disorder of such kind and extent that the petitioner cannot reasonably be expected to live with the respondent.
+
+6. **Disease:** Venereal disease in a communicable form.
+
+7. **Renunciation:** Giving up worldly life by entering a religious order.
+
+8. **Presumed death:** Those who would naturally hear from the spouse have not heard of that person as alive for seven years or more.
+
+## 4. Additional Grounds for a Wife — Section 13(2)
+
+1. Specified pre-Act marriages involving another wife still alive when the petition is filed.
+
+2. The husband's rape, sodomy or bestiality after marriage.
+
+3. No resumption of cohabitation for at least one year after a qualifying maintenance order in her favour while living apart.
+
+4. Marriage before fifteen, repudiated (rejected) after attaining fifteen but before eighteen, whether consummated or not.
+
+## 5. Which Grounds Are Excluded?
+
+Section 10 does not incorporate Section 13(1A), which permits divorce after at least one year without resuming cohabitation following judicial separation or without restitution following a restitution decree.
+
+Mutual consent under Section 13B is also a separate divorce route.
+
+Section 13A concerns a different situation. In divorce proceedings based on conversion, renunciation or presumed death, the court cannot substitute judicial separation under that section.
+
+These remain valid grounds for a direct Section 10 petition.
+
+## 6. Conclusion
+
+Judicial separation permits spouses to live apart while preserving the marriage.
+
+Divorce requires a separate decree and does not follow automatically.
+
+---
+
+# Detailed Understanding — Section 10
+
+## A. Section 10(1) — Application for Judicial Separation
+
+Either the husband or wife may approach the court seeking judicial separation.
+
+The grounds are borrowed from Section 13.
+
+```text
+                 SECTION 10
+             Judicial Separation
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+      Section 13(1)           Section 13(2)
+          │                       │
+     Common Grounds          Special Grounds
+          │                       │
+     Husband or Wife             Wife
+          │                       │
+       8 Grounds              4 Grounds
+```
+
+**This means we do not need to memorise separate lists of grounds for judicial separation and divorce.**
+
+Most of the same material will be reused in Section 2.10 — Divorce.
+
+---
+
+## B. Section 10(2) — Effect and Cancellation of Judicial Separation
+
+Once the court grants a decree of judicial separation:
+
+1. The petitioner is no longer legally obliged to cohabit with the respondent.
+2. The marriage continues.
+3. Neither party can marry another person.
+4. Reconciliation remains possible.
+5. Either party can apply to cancel the decree.
+6. The court may cancel it if satisfied that doing so is just and reasonable.
+
+## Illustration — Reconciliation
+
+Rahul and Priya obtain judicial separation.
+
+After several months, they resolve their differences and decide to resume married life.
+
+```text
+             Judicial Separation
+                      ↓
+             Living Separately
+                      ↓
+                Reconciliation
+                      ↓
+          Application to the Court
+                      ↓
+              Section 10(2)
+                      ↓
+          Decree May Be Cancelled
+```
+
+They do not need to marry each other again because their original marriage was never dissolved.
+
+🧠 **Hindi Memory:**
+
+> Shaadi khatam nahi hui, sirf saath rehne ki majboori khatam hui.
+
+(The marriage has not ended; the legal obligation to live together has been suspended.)
+
+---
+
+# C. Eight Common Grounds of Judicial Separation and Divorce ⭐
+
+## Master Table — Section 13(1)
+
+| No. | Ground | Section |
+|---:|---|---|
+| 1 | Adultery | 13(1)(i) |
+| 2 | Cruelty | 13(1)(ia) |
+| 3 | Desertion | 13(1)(ib) |
+| 4 | Conversion | 13(1)(ii) |
+| 5 | Mental disorder or incurable unsoundness of mind | 13(1)(iii) |
+| — | Leprosy — Removed | Former 13(1)(iv) |
+| 6 | Communicable venereal disease | 13(1)(v) |
+| 7 | Renunciation | 13(1)(vi) |
+| 8 | Presumed death | 13(1)(vii) |
+
+### Important Amendment
+
+Leprosy was removed as a ground for divorce through the **Personal Laws (Amendment) Act, 2019**.
+
+Do not reproduce an outdated nine-ground list.
+
+---
+
+# Memory Trick for Eight Grounds
+
+## ACD — CM — VRP
+
+Rather than memorising eight unrelated terms, divide them into three groups.
+
+```text
+              GROUNDS OF DIVORCE
+            AND JUDICIAL SEPARATION
+                       │
+         ┌─────────────┼─────────────┐
+         │             │             │
+        ACD           CM            VRP
+         │             │             │
+      Adultery     Conversion     Venereal Disease
+      Cruelty      Mental         Renunciation
+      Desertion    Disorder       Presumed Death
+```
+
+| Group | Ground | Hindi Meaning |
+|---|---|---|
+| **A** | Adultery | Vivaah ke bahar sharirik sambandh |
+| **C** | Cruelty | Atyachaar |
+| **D** | Desertion | Saath chhodna |
+| **C** | Conversion | Dharm parivartan |
+| **M** | Mental disorder | Nirdharit gambhir mansik sthiti |
+| **V** | Venereal disease | Sankramak yaun rog |
+| **R** | Renunciation | Sansaar ka tyag |
+| **P** | Presumed death | Saat saal se zinda hone ki khabar nahi |
+
+We will reuse this exact mnemonic in our divorce chapter.
+
+---
+
+# 1. Adultery — Section 13(1)(i)
+
+Adultery means voluntary sexual intercourse by a married person with someone other than their spouse.
+
+### Illustration
+
+Rahul and Priya are married. Rahul voluntarily enters into a sexual relationship with another person.
+
+```text
+              Rahul + Priya
+              Valid Marriage
+                    ↓
+          Rahul Commits Adultery
+                    ↓
+             Section 13(1)(i)
+                    ↓
+        ┌───────────┴───────────┐
+        │                       │
+ Judicial Separation         Divorce
+```
+
+**Important:** Adultery may constitute a matrimonial ground even though it is no longer a criminal offence under the former adultery provision.
+
+We will prepare its separate November 2022 short note under divorce.
+
+---
+
+# 2. Cruelty — Section 13(1)(ia)
+
+Cruelty may be physical or mental.
+
+| Physical Cruelty | Mental Cruelty |
+|---|---|
+| Physical assault | Persistent humiliation |
+| Causing bodily injury | Serious and sustained abusive conduct |
+| Physical violence | Conduct causing serious mental suffering |
+| Threats accompanied by physical aggression | Serious threats and intimidation |
+
+Ordinary disagreements and routine marital quarrels do not automatically establish legal cruelty.
+
+### Illustration
+
+Rahul repeatedly assaults and humiliates Priya.
+
+Priya does not want to terminate the marriage immediately but wants to live separately.
+
+```text
+              Repeated Cruelty
+                     ↓
+               Section 13(1)(ia)
+                     ↓
+        Priya Chooses Judicial Separation
+                     ↓
+                 Section 10
+```
+
+---
+
+# 3. Desertion — Section 13(1)(ib) ⭐
+
+Desertion means abandonment of one spouse by the other without reasonable cause and without consent or against the wishes of the abandoned spouse.
+
+## Essential Conditions
+
+1. Actual separation.
+2. Intention to end marital cohabitation.
+3. Absence of reasonable cause.
+4. Absence of consent or conduct against the petitioner's wishes.
+5. Continuous period of at least two years immediately before filing the petition.
+
+### Important Latin Term
+
+**Animus deserendi** — Intention to desert.
+
+- **Animus:** Intention.
+- **Deserendi:** To abandon.
+
+## Remember — Two Years
+
+```text
+           Unjustified Abandonment
+                      ↓
+              Intention to Desert
+                      ↓
+          Continuous Period of 2 Years
+                      ↓
+              Petition May Be Filed
+```
+
+## Desertion vs. Restitution
+
+This connects directly with our previous answer.
+
+| Section 9 | Section 13(1)(ib) |
+|---|---|
+| Restitution | Desertion |
+| Seeks reunion | Supports separation or divorce |
+| Withdrawal without reasonable excuse | Desertion satisfying statutory requirements |
+| No prescribed two-year waiting period under Section 9 | Minimum two continuous years immediately before petition |
+
+**Do not confuse these two provisions.**
+
+---
+
+# 4. Conversion — Section 13(1)(ii)
+
+Conversion becomes a ground when the other spouse ceases to be Hindu by converting to another religion.
+
+### Illustration
+
+Rahul and Priya marry under Hindu Law.
+
+Rahul subsequently converts to Christianity.
+
+```text
+               Hindu Marriage
+                     ↓
+             Rahul Converts
+                     ↓
+           Ceases to Be Hindu
+                     ↓
+         Priya May Seek Relief
+```
+
+Conversion does not automatically dissolve the marriage.
+
+Priya must approach the court if she wants judicial separation or divorce.
+
+---
+
+# 5. Mental Disorder — Section 13(1)(iii)
+
+Judicial separation or divorce may be sought where the other spouse:
+
+1. Is incurably of unsound mind; or
+2. Suffers continuously or intermittently from a mental disorder of such a kind and extent that the petitioner cannot reasonably be expected to live with that spouse.
+
+A mere medical diagnosis is insufficient.
+
+### Connection with Our Previous Answer
+
+| Section 5(ii) and Section 12 | Section 13(1)(iii) |
+|---|---|
+| Mental capacity at the time of marriage | Statutory ground relevant to continuing married life |
+| Voidable marriage | Judicial separation or divorce |
+| Annulment | Separation or dissolution |
+
+---
+
+# 6. Venereal Disease — Section 13(1)(v)
+
+Venereal disease means a sexually transmitted disease.
+
+The disease must be in a **communicable form** (capable of transmission).
+
+A disease that does not satisfy this statutory condition is not automatically a ground under this clause.
+
+---
+
+# 7. Renunciation — Section 13(1)(vi)
+
+Renunciation means giving up worldly life by entering a religious order.
+
+### Illustration
+
+Rahul formally renounces worldly life and enters a religious order.
+
+Priya may seek judicial separation or divorce.
+
+```text
+             Religious Activities
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+     Regular Worship        Formal Renunciation
+     and Meditation         into Religious Order
+          │                       │
+     Not Sufficient         Statutory Ground
+```
+
+Merely becoming religious, visiting temples or practising meditation is insufficient.
+
+---
+
+# 8. Presumed Death — Section 13(1)(vii)
+
+If a person has not been heard of as being alive for seven years or more by persons who would naturally have heard from them, the other spouse may seek matrimonial relief.
+
+```text
+               Spouse Missing
+                     ↓
+           No News of Being Alive
+                     ↓
+              7 Years or More
+                     ↓
+          Section 13(1)(vii)
+                     ↓
+          Matrimonial Relief Possible
+```
+
+**Important:** This does not mean that the marriage automatically dissolves after seven years.
+
+---
+
+# D. Four Additional Grounds Available to a Wife
+
+## Section 13(2)
+
+These grounds are also available for judicial separation through Section 10.
+
+| Ground | Section | Simple Explanation |
+|---|---|---|
+| Specified pre-Act polygamous marriage | 13(2)(i) | Historical cases involving another living wife |
+| Rape, sodomy or bestiality | 13(2)(ii) | Specified misconduct by husband after marriage |
+| Maintenance order | 13(2)(iii) | No resumption of cohabitation for one year or more after a qualifying maintenance order |
+| Repudiation of child marriage | 13(2)(iv) | Marriage before 15, repudiated after attaining 15 but before 18 |
+
+## Memory Trick — BRMR
+
+| Letter | Meaning |
+|---|---|
+| **B** | Bigamy — specified historical marriages |
+| **R** | Rape and specified acts |
+| **M** | Maintenance order |
+| **R** | Repudiation |
+
+```text
+                WIFE'S GROUNDS
+                       │
+         ┌────────┬────┴────┬────────┐
+         B        R         M        R
+         │        │         │        │
+       Bigamy    Rape   Maintenance Repudiation
+```
+
+Remember that the bigamy provision here is a historical provision. A modern second marriage during the subsistence of the first marriage must also be examined under Sections 5(i), 11 and 17.
+
+We will cover these grounds in greater detail for **Summer 2025 Q4**, which independently asks about special grounds of divorce available to a Hindu wife.
+
+---
+
+# E. Judicial Separation vs. Divorce ⭐⭐⭐
+
+**Winter 2024 Q4 — Directly Asked**
+
+This is the comparison table I recommend learning for the examination.
+
+| Basis | Judicial Separation | Divorce |
+|---|---|---|
+| Section | 10 | 13 |
+| Meaning | Legal permission to live separately | Legal dissolution of marriage |
+| Marriage | Continues | Ends |
+| Marital status | Husband and wife | Former spouses |
+| Cohabitation | Petitioner no longer obliged to cohabit | Marital obligation ends |
+| Remarriage | Not permitted | Permitted subject to Section 15 |
+| Nature | Separation without dissolution | Dissolution |
+| Reconciliation | Original marriage continues | Reconciliation does not automatically restore a dissolved marriage |
+| Cancellation | Decree may be rescinded under Section 10(2) | Final divorce cannot simply be cancelled under Section 10(2) |
+| Grounds | Section 13(1) and applicable Section 13(2) grounds | Includes additional divorce routes |
+| Mutual consent | No equivalent independent Section 13B route | Available under Section 13B |
+| Future divorce | Possible after statutory non-resumption period | Marriage already dissolved |
+
+---
+
+# Best Visual Illustration — Same Couple, Different Outcomes
+
+```text
+                   Rahul + Priya
+                   Valid Marriage
+                         │
+                 Cruelty Established
+                         │
+           ┌─────────────┴─────────────┐
+           │                           │
+     Judicial Separation            Divorce
+         Section 10                Section 13
+           │                           │
+      Live Separately            Marriage Ends
+           │                           │
+     Marriage Continues         Former Spouses
+           │                           │
+      Cannot Remarry             May Remarry
+                                Under Section 15
+```
+
+🧠 **Hindi Memory:**
+
+> Judicial separation mein ghar alag hota hai, rishta nahi.  
+> Divorce mein kanooni rishta bhi khatam ho jaata hai.
+
+(In judicial separation, spouses live apart but remain married. In divorce, the legal marital relationship ends.)
+
+---
+
+# F. What Grounds Are Not Considered for Judicial Separation? ⭐⭐⭐
+
+**This is the trickiest part of Winter 2024 Q4.**
+
+There are two separate legal concepts here. We should understand both to avoid writing an incorrect answer.
+
+## 1. Grounds Not Incorporated into Section 10
+
+Section 10 expressly incorporates:
+
+- Section 13(1) — Common grounds.
+- Section 13(2) — Additional grounds for a wife.
+
+It does not incorporate Section 13(1A).
+
+| Provision | Ground |
+|---|---|
+| 13(1A)(i) | No resumption of cohabitation for one year or more after judicial separation |
+| 13(1A)(ii) | No restitution of conjugal rights for one year or more after a restitution decree |
+| 13B | Divorce by mutual consent — separate statutory route |
+
+These provisions concern divorce rather than independent grounds under Section 10.
+
+---
+
+## 2. Section 13A — Alternative Relief in Divorce Proceedings
+
+Suppose a person approaches the court seeking divorce.
+
+Instead of granting divorce, the court may grant judicial separation if it considers that just and appropriate.
+
+However, this alternative power is not available under Section 13A where the divorce petition is founded on the following grounds.
+
+| Ground | Section |
+|---|---|
+| Conversion | 13(1)(ii) |
+| Renunciation | 13(1)(vi) |
+| Presumed death | 13(1)(vii) |
+
+## Memory Trick — CRP
+
+```text
+          SECTION 13A EXCEPTIONS
+                    │
+          ┌─────────┼─────────┐
+          C         R         P
+          │         │         │
+      Conversion Renunciation Presumed
+                               Death
+```
+
+### Most Important Distinction
+
+| Direct Judicial Separation Petition | Alternative Relief in Divorce Petition |
+|---|---|
+| Section 10 | Section 13A |
+| Conversion can be a ground. | Court cannot substitute separation on this basis under Section 13A. |
+| Renunciation can be a ground. | Court cannot substitute separation on this basis under Section 13A. |
+| Presumed death can be a ground. | Court cannot substitute separation on this basis under Section 13A. |
+
+## Practical Example
+
+Rahul converts to another religion and ceases to be Hindu.
+
+### Situation A — Priya Directly Seeks Judicial Separation
+
+```text
+            Rahul Converts
+                  ↓
+        Priya Files Section 10
+                  ↓
+      Judicial Separation Available
+```
+
+### Situation B — Priya Seeks Divorce on Conversion Alone
+
+```text
+             Rahul Converts
+                   ↓
+        Priya Files Divorce Petition
+                   ↓
+          Section 13A Exception
+                   ↓
+        Court Cannot Substitute
+          Judicial Separation
+           Under Section 13A
+```
+
+**Do not simply write that conversion, renunciation and presumed death are never grounds for judicial separation.**
+
+That would confuse Section 10 with Section 13A.
+
+---
+
+# G. Judicial Separation Leading to Divorce
+
+## Section 13(1A)(i)
+
+Where cohabitation has not resumed for one year or more after a decree of judicial separation, either spouse may petition for divorce.
+
+```text
+         Judicial Separation Granted
+                    ↓
+          One Year or More Passes
+                    ↓
+         No Resumption of Cohabitation
+                    ↓
+             Section 13(1A)(i)
+                    ↓
+        Either Party May Seek Divorce
+```
+
+## Connection with Previous Chapter
+
+| Provision | Initial Decree | Requirement |
+|---|---|---|
+| Section 13(1A)(i) | Judicial Separation — Section 10 | No resumption for one year or more |
+| Section 13(1A)(ii) | Restitution — Section 9 | No restitution for one year or more |
+
+```text
+        SECTION 9                 SECTION 10
+        Restitution          Judicial Separation
+             │                       │
+       No Restitution          No Resumption
+             │                       │
+             └───────────┬───────────┘
+                         │
+                  1 Year or More
+                         ↓
+                   Section 13(1A)
+                         ↓
+                 Divorce Petition
+```
+
+**Divorce is not automatic in either situation.** Section 23 and other applicable conditions must still be satisfied.
+
+---
+
+# Landmark Case — Dastane v. Dastane (1975) ⭐
+
+**Supreme Court | AIR 1975 SC 1534**
+
+We need one directly relevant judgment for judicial separation and cruelty.
+
+## 1. Facts
+
+1. Dr. Dastane sought judicial separation from his wife.
+2. He alleged that she had subjected him to cruelty.
+3. The dispute concerned whether cruelty had been established and whether the conduct had subsequently been condoned.
+
+## 2. Judgment
+
+The Supreme Court held that:
+
+1. Matrimonial proceedings are civil proceedings.
+2. Facts are generally proved through a preponderance of probabilities (the fact is more likely to be true than not).
+3. The wife's conduct amounted to cruelty under the law then applicable.
+4. However, the husband had condoned the cruelty, and subsequent conduct did not revive it.
+5. The husband was therefore not entitled to the relief sought on that ground.
+
+## 3. Principle
+
+Cruelty must be established according to the civil standard of proof. Condonation of matrimonial misconduct can affect entitlement to relief.
+
+## Case Flowchart
+
+```text
+          Husband Alleges Cruelty
+                     ↓
+          Seeks Judicial Separation
+                     ↓
+             Cruelty Established
+                     ↓
+          Husband Had Condoned It
+                     ↓
+             No Revival Proved
+                     ↓
+                Relief Refused
+```
+
+### Memory Trick
+
+> Dastane mein cruelty thi, lekin maaf bhi kar diya tha.
+
+(In Dastane, cruelty was established, but it had been condoned.)
+
+**Historical qualification:** The judgment preceded the 1976 amendment. Use it for cruelty, condonation and the civil standard of proof, not as a verbatim statement of the present statutory grounds.
+
+[Verified Supreme Court Judgment — Dastane v. Dastane](https://indiankanoon.org/doc/198827109/)
+
+## Case Reuse Strategy
+
+| Topic | Reusable? |
+|---|:---:|
+| Judicial separation | ✅ |
+| Cruelty | ✅ |
+| Divorce based on cruelty | ✅ With appropriate qualification |
+| Condonation | ✅ |
+| Standard of proof | ✅ |
+| Restitution's constitutional validity | ❌ |
+
+### Can We Reuse Saroj Rani?
+
+Yes, but only for the relevant connection.
+
+| Dastane | Saroj Rani |
+|---|---|
+| Judicial separation and cruelty | Restitution of conjugal rights |
+| Condonation | Non-restitution following decree |
+| Civil standard of proof | Divorce under Section 13(1A)(ii) |
+| 1975 | 1984 |
+
+For a dedicated judicial separation question, **Dastane is the stronger primary case**. Saroj Rani remains useful for comparing the two routes under Section 13(1A).
+
+---
+
+<a id="separation-short"></a>
+
+# 2.8A — Judicial Separation
+
+**Sony Notes: Page 18 | 5 Marks**
+
+| Examination | Original Question |
+|---|---|
+| Summer 2024 Q1(c) | Judicial Separation |
+
+## What does this question mean?
+
+Explain how a court can permit spouses to live separately without terminating their marriage.
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+**Word count: 176 words, excluding headings and list numbers.**
+
+## 1. Meaning
+
+Judicial separation under Section 10 of the Hindu Marriage Act, 1955 permits spouses to live apart without dissolving their marriage.
+
+Unlike informal separation, it is granted by a court.
+
+## 2. Grounds
+
+Either spouse may apply on the grounds in Section 13(1).
+
+These include adultery, cruelty, desertion for at least two continuous years immediately before filing, conversion, qualifying mental disorder, communicable venereal disease, religious renunciation and not being heard of as alive for seven years by those who would naturally hear from the spouse.
+
+A wife may also rely on Section 13(2), including a qualifying maintenance order followed by at least one year without resumption of cohabitation.
+
+## 3. Effects
+
+1. The petitioner need not cohabit (live together) with the respondent.
+2. The marriage continues, so neither spouse may remarry.
+3. Either spouse may ask the court to cancel the decree if just and reasonable.
+
+## 4. Illustration and Conclusion
+
+Priya obtains judicial separation because of cruelty.
+
+She may live apart but remains married.
+
+If cohabitation does not resume for one year or more after the decree, either spouse may petition for divorce under Section 13(1A)(i).
+
+Divorce is not automatic.
+
+---
+
+## Visual Illustration — Five Marks
+
+```text
+              Cruelty Established
+                      ↓
+             Section 10 Decree
+                      ↓
+              Live Separately
+                      ↓
+             Marriage Continues
+                      ↓
+             Cannot Remarry
+```
+
+### Golden Line
+
+> Judicial separation suspends the obligation to cohabit without dissolving the marriage.
+
+### Hindi Memory
+
+> Alag reh sakte hain, doosri shaadi nahi kar sakte.
+
+(They may live separately but cannot remarry.)
+
+### Examination Tip
+
+For five marks, focus on:
+
+1. Section 10.
+2. Grounds.
+3. Marriage continues.
+4. Cancellation under Section 10(2).
+5. Divorce possibility after one year.
+
+### ⚡ 30-Second Revision — 2.8A
+
+| Topic | Remember |
+|---|---|
+| Judicial separation | Section 10 |
+| Application | 10(1) |
+| Effects and cancellation | 10(2) |
+| Common grounds | 13(1) |
+| Wife's grounds | 13(2) |
+| Marriage | Continues |
+| Remarriage | Not allowed |
+| Future divorce | 13(1A)(i) |
+
+---
+
+# Master Numbers to Remember ⭐
+
+We have now covered several important time periods across Unit II.
+
+| Number | Meaning |
+|---|---|
+| **1 year** | Non-restitution after Section 9 decree |
+| **1 year** | Non-resumption after Section 10 decree |
+| **1 year** | Specified annulment restrictions under Section 12(2), with different starting dates |
+| **2 years** | Desertion |
+| **3 generations** | Maternal sapinda |
+| **5 generations** | Paternal sapinda |
+| **7 years** | Presumed death ground |
+| **15–18 years** | Repudiation of specified child marriage |
+| **18–21 years** | Bride and bridegroom's minimum marriage ages |
+
+### Memory Trick
+
+> **1 — Decree, 2 — Desertion, 3–5 — Sapinda, 7 — Missing.**
+
+---
+
+# Examination Strategy — All Three PYQs
+
+| Examination | What to Emphasise |
+|---|---|
+| Winter 2024 Q4 — 10 marks | Comparison table, common grounds, Section 13(1A), Section 13A exceptions |
+| November 2023 Q3 — 10 marks | Eight common grounds, four additional grounds, Dastane case |
+| Summer 2024 Q1(c) — 5 marks | Meaning, grounds, effects, cancellation and one-year rule |
+
+---
+
+# ⚡ Master 30-Second Revision — 2.8
+
+| Topic | Remember |
+|---|---|
+| Judicial Separation | Section 10 |
+| Direct application | 10(1) |
+| Cancellation | 10(2) |
+| Divorce | Section 13 |
+| Common grounds | ACD–CM–VRP |
+| Wife's grounds | BRMR |
+| Alternative relief | 13A |
+| Exceptions to alternative relief | CRP |
+| Mutual consent divorce | 13B |
+| Remarriage | Section 15 |
+| Desertion | 2 years |
+| Missing spouse | 7 years |
+| Divorce after separation decree | 1 year or more without resumption |
+| Landmark case | Dastane, 1975 |
+| Reusable case | Saroj Rani, 1984 |
+
+## Master Hindi Memory Story
+
+> 9 mein wapas aao.  
+> 10 mein alag raho.  
+> 11 mein shaadi invalid.  
+> 12 mein shaadi cancel karwao.  
+> 13 mein talaaq le lo.  
+> 13A mein court doosra relief de sakti hai.  
+> 13B mein dono ki marzi.  
+> 15 mein dobara shaadi.
