@@ -30,6 +30,12 @@ Winter 2025 Q3 and [Q4 · Void and voidable marriages](Hindu-Law-Unit-II-Draft.m
 
 All 20 topics. [Debt and relation back · both halves](Hindu-Law-Unit-III.md#a3-15a) · [Partition](Hindu-Law-Unit-III.md#a3-17) · [Savada problem and shares](Hindu-Law-Unit-III.md#a3-17b). The shared HUF question also has a complete answer here; it is counted once, under Unit I.
 
+## Unit IV · Inheritance and succession
+
+[Study notes](Hindu-Law-Unit-IV.md) · [PDF](Hindu-Law-Unit-IV.pdf) · [Questions](Hindu-Law-Unit-IV.md#pyqs) · [One-page sheet](Hindu-Law-Unit-IV.md#sheet) · [Cases](Hindu-Law-Unit-IV.md#cases)
+
+All 22 printed headings. [Male intestacy](Hindu-Law-Unit-IV.md#a4-6) · [2005 changes](Hindu-Law-Unit-IV.md#a4-4a) and [female intestacy](Hindu-Law-Unit-IV.md#a4-9) · [widow and adoption timeline](Hindu-Law-Unit-IV.md#a4-9a) · [Gifts and wills](Hindu-Law-Unit-IV.md#a4-21a). Includes branch calculations and the 2025 probate change.
+
 ## Previous-year papers
 
 **[Read all 84 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
