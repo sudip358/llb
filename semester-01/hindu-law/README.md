@@ -8,6 +8,19 @@ RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
 
 **84 paper options · 91 numbered Sony topics · 328 pages of unit notes.** The four separate revision books add 100 pages. Read the [six papers in Markdown](Hindu-Law-PYQs.md) for question wording. Use the [answer map](Hindu-Law-PYQ-Answer-Map.md) to jump from any question to its full answer, fast revision cue and page numbers.
 
+### Two printable downloads
+
+1. **[One-page revision sheets · 6 pages](Hindu-Law-Quick-Sheets.pdf)** — one sheet per unit, in order. Footer numbers are the original unit-book pages.
+2. **[Complete study reader · 428 pages](Hindu-Law-Complete-Reader.pdf)** — download and open in a PDF reader. Start with a paper on the first page; select **Full** for the exam answer or **Fast** for its revision cue. The footer buttons open the question map, fast revision, sections, cases and unit sheets. Original judgments and source documents remain online links.
+
+These are alternate views of the same material, **not extra study pages**. All ten source books remain available in Markdown and PDF below. The reader keeps each book’s own printed page numbers.
+
+| In the combined PDF | First physical page |
+|---|---:|
+| Question map · Fast revision · Sections · Cases | 1 · 24 · 70 · 92 |
+| Units I · II · III | 101 · 166 · 292 |
+| Units IV · V · VI | 322 · 362 · 405 |
+
 | Start here | Markdown | Printable PDF | What to open first |
 |---|---|---|---|
 | 1. Question and topic map | [All questions](Hindu-Law-PYQ-Answer-Map.md) | [23 pages](Hindu-Law-PYQ-Answer-Map.pdf) | [Repeated questions by marks](Hindu-Law-PYQ-Answer-Map.md#repeats) · [Practice choices](Hindu-Law-PYQ-Answer-Map.md#plan) · [Mixed questions](Hindu-Law-PYQ-Answer-Map.md#shared) |
