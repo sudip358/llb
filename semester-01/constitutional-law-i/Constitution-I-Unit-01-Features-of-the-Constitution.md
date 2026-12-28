@@ -100,6 +100,8 @@ See the keyword breakdown: [1.6 · Essay](#memory-trick--preamble-keywords) · [
 
 **Unit I · Features of the Constitution** | Sony Notes 4
 
+**Watch:** [How to remember the 25 Parts of the Indian Constitution · Priya Jain · 3:00](https://www.youtube.com/shorts/dh-9ETpO29s)
+
 ### Introduction
 The Constitution is the highest law of India. It was adopted on 26 November 1949 and came into force on 26 January 1950. It creates the government, limits its power and protects people's rights.
 
