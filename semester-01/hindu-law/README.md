@@ -8,9 +8,16 @@ Use this order, topic numbering and printed page references for revision and pre
 
 [Unit I](Hindu-Law-Printed-Index.md#sony-i) · [Unit II](Hindu-Law-Printed-Index.md#sony-ii) · [Unit III](Hindu-Law-Printed-Index.md#sony-iii) · [Unit IV](Hindu-Law-Printed-Index.md#sony-iv) · [Unit V](Hindu-Law-Printed-Index.md#sony-v-ch-1) · [Unit VI](Hindu-Law-Printed-Index.md#sony-vi-ch-1)
 
-**[Open the subject PDF](04-Hindu-Law.pdf)** · Use the PDF bookmarks to switch papers.
+## Previous-year papers
 
-## Papers in this file
+**[Read all 56 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
+
+- **CBCS NEP:** [Winter 2025](Previous-Year-Papers/Winter-2025-NEP-11557.pdf) · [Winter 2024](Previous-Year-Papers/Winter-2024-NEP-11539.pdf)
+- **Sony Notes reprints, scheme not printed:** [November 2023](Previous-Year-Papers/Nov-2023.pdf) · [November 2022](Previous-Year-Papers/Nov-2022.pdf)
+
+### Combined NEP paper PDF
+
+**[Open the subject PDF](04-Hindu-Law.pdf)** · Use the PDF bookmarks to switch papers.
 
 - [Winter 2025 · CBCS NEP · 11557](04-Hindu-Law.pdf#page=1) · p. 1 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2025-NEP.pdf#page=4)
 - [Winter 2024 · CBCS NEP · 11539](04-Hindu-Law.pdf#page=2) · p. 2 · [source scan](https://github.com/sudip358/llb/blob/main/semester-01/past-papers/Winter-2024-NEP.pdf#page=4)

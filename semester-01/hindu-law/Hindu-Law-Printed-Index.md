@@ -2,7 +2,7 @@
 
 RTMNU · Three-year LL.B. · Semester I · CC-1.4
 
-[Subject guide](README.md) · [Previous question papers](04-Hindu-Law.pdf)
+[Subject guide](README.md) · [Read previous questions](Hindu-Law-PYQs.md) · [Paper PDFs](Previous-Year-Papers/README.md) · [Combined NEP PDF](04-Hindu-Law.pdf)
 
 <a id="sony-contents"></a>
 
