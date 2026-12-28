@@ -140,6 +140,8 @@ Every printed topic has an answer. Use the lesson links above for topics without
 
 # First Remember — Hindu Marriage Act Section Numbers
 
+**Watch:** [Hindu Marriage Act, 1955: Memory Technique to Learn Sections](https://www.youtube.com/watch?v=4NwZauL17so) · Studease · 14:56
+
 This is our master section chart for Unit II.
 
 | Section | Provision | Memory Keyword |
