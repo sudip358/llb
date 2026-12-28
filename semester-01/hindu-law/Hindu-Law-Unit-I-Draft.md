@@ -69,7 +69,7 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 
 **Hindi:** *Pehle kanoon dekho, phir riwaaz.* (Check the statute before relying on custom.)
 
-**Case cue:** [Hem Singh v. Harnam Singh (1954)](https://indiankanoon.org/doc/1239692/) · A customary preference in selecting an adopted heir was directory. The Court upheld the adoption. This is a historical illustration, not permission to disregard current adoption law.
+**Case cue:** [Hem Singh (1954)](Hindu-Law-Minimum-Cases.md#case-hem) · The adoption stood. Custom preferred a close relative but did not require one. This old ruling cannot override today’s adoption law. [Judgment](https://indiankanoon.org/doc/1239692/)
 
 **Exam distinction:** [HMA](https://indiankanoon.org/doc/590166/) s. 4 generally overrides inconsistent prior rules on matters covered by the Act. Section 7 recognises customary rites; s. 29(2) preserves qualifying customary divorce rights. Do not write “custom always prevails”.
 
@@ -582,11 +582,12 @@ If a couple did not take seven steps, the court must first ask whether their app
 
 ## 6. Landmark Case — Yamanaji H. Jadhav v. Nirmala (2002)
 
-**Facts:** A wife challenged a divorce deed said to be based on community custom.
+- **Facts:** A wife challenged a divorce deed based on community custom.
+- **Judgment:** The Supreme Court sent the case back to the trial court to check whether the custom existed and was followed.
+- **Principle:** Whoever claims a customary divorce must clearly state and prove the custom in court.
 
-**Judgment:** The Supreme Court sent the case back for evidence on whether that custom existed and whether the deed was valid under it.
-
-**Principle:** The party relying on customary divorce must specifically plead (formally claim before the court) and prove it.
+> **Memory Trick:** *Custom hai toh saboot dikhao.* (If you claim a custom, prove it.)  
+> **Golden Line:** Merely claiming a custom is not enough; it must be pleaded and proved.
 
 ## 7. Conclusion
 
@@ -851,21 +852,12 @@ We will reuse this concept in **Unit II — Hindu Marriage Act.**
 
 ## Yamanaji H. Jadhav v. Nirmala (2002)
 
-### Facts
+- **Facts:** A wife challenged a divorce deed based on community custom.
+- **Judgment:** The Supreme Court sent the case back to the trial court to check whether the custom existed and was followed.
+- **Principle:** Whoever claims a customary divorce must clearly state and prove the custom in court.
 
-A dispute arose regarding a divorce deed executed between a husband and wife.
-
-The deed was claimed to be valid under the custom followed by their community.
-
-### Judgment
-
-The Supreme Court held that the existence of a customary right of divorce must be specifically pleaded and established through evidence.
-
-The matter was remanded (sent back) to the trial court to examine the custom and the validity of the deed.
-
-### Principle
-
-Merely claiming that a custom exists is insufficient. The person relying upon it must establish its existence and applicability.
+> **Memory Trick:** *Custom hai toh saboot dikhao.* (If you claim a custom, prove it.)  
+> **Golden Line:** Merely claiming a custom is not enough; it must be pleaded and proved.
 
 ```text
                  Divorce Deed
@@ -881,12 +873,6 @@ Merely claiming that a custom exists is insufficient. The person relying upon it
      Examine Validity       Cannot Rely on
         of Divorce          Alleged Custom
 ```
-
-🧠 **Memory:** Yamanaji → Divorce deed → Prove custom.
-
-> Sirf kehne se riwaaz sabit nahi hota.
-
-(A custom is not established merely by claiming it.)
 
 ### Case Reuse Strategy
 
@@ -954,11 +940,12 @@ However, Section 7 recognises customary marriage ceremonies of either party, and
 
 ## 5. Landmark Case — Yamanaji H. Jadhav v. Nirmala (2002)
 
-**Facts:** A wife challenged a divorce deed based on an alleged custom.
+- **Facts:** A wife challenged a divorce deed based on community custom.
+- **Judgment:** The Supreme Court sent the case back to the trial court to check whether the custom existed and was followed.
+- **Principle:** Whoever claims a customary divorce must clearly state and prove the custom in court.
 
-**Judgment:** The Supreme Court sent the matter back for evidence of the custom and the deed's validity.
-
-**Principle:** The party claiming customary divorce must specifically plead and prove it.
+> **Memory Trick:** *Custom hai toh saboot dikhao.* (If you claim a custom, prove it.)  
+> **Golden Line:** Merely claiming a custom is not enough; it must be pleaded and proved.
 
 ## 6. Conclusion
 
@@ -998,7 +985,7 @@ A community follows recognised customary marriage ceremonies. The Hindu Marriage
 | Overriding effect | Section 4 |
 | Marriage ceremonies | Section 7 |
 | Customary divorce | Section 29(2) |
-| Case | Yamanaji — Prove custom |
+| Case | [Yamanaji](Hindu-Law-Minimum-Cases.md#case-cases1) — Prove custom |
 
 ---
 
@@ -1007,8 +994,8 @@ A community follows recognised customary marriage ceremonies. The Hindu Marriage
 | Question Asked | What to Write |
 |---|---|
 | Sources of Hindu Law — 10 marks | SSCC + LJJ + four major Acts |
-| Sources and continuing importance of custom — 10 marks | Short SSCC + LJJ + detailed custom provisions + Yamanaji |
-| Custom as a source — 5 marks | Definition + LCF + essentials + sections + Yamanaji |
+| Sources and continuing importance of custom — 10 marks | Short SSCC + LJJ + detailed custom provisions + [Yamanaji](Hindu-Law-Minimum-Cases.md#case-cases1) |
+| Custom as a source — 5 marks | Definition + LCF + essentials + sections + [Yamanaji](Hindu-Law-Minimum-Cases.md#case-cases1) |
 | Essentials of valid custom | Section 3(a) + eight conditions + illustration |
 | Kinds of customs | LCF + examples |
 
@@ -1024,7 +1011,7 @@ A community follows recognised customary marriage ceremonies. The Hindu Marriage
 | 29(2) | Customary divorce |
 | LCF | Local, Community, Family |
 | Validity | Old, Regular, Clear, Fair + binding force |
-| Case | Yamanaji — Divorce deed |
+| Case | [Yamanaji](Hindu-Law-Minimum-Cases.md#case-cases1) — Divorce deed |
 | Central principle | Custom must be proved |
 
 **Legal source:** [Hindu Marriage Act, 1955 — Sections 3, 4, 5, 7 and 29](https://indiankanoon.org/doc/590166/)
@@ -1106,7 +1093,7 @@ Different scholars interpreted ancient Hindu legal texts differently. These inte
 # 1.6–1.7 — Actual Examination Answer
 ## Schools of Hindu Law and Effect of Migration — 10 Marks
 
-**Answer length: Approximately 400 words**
+**Answer length: 441 words**
 
 ## 1. Introduction
 
@@ -1177,11 +1164,12 @@ For deaths after the amendment commenced, a deceased coparcener's interest passe
 
 ## 7. Landmark Case — Vineeta Sharma v. Rakesh Sharma (2020)
 
-**Facts:** Courts differed on whether the father had to be alive on 9 September 2005 for his daughter to claim coparcenary rights.
+- **Facts:** Did the father have to be alive on 9 September 2005 for his daughter to claim a share?
+- **Judgment:** The Supreme Court said no.
+- **Principle:** A daughter is a coparcener by birth like a son, subject to legal protection for earlier transactions.
 
-**Judgment:** The Supreme Court held that the father need not have been alive on that date.
-
-**Principle:** The daughter's right arises by birth, subject to statutory savings (protection of specified earlier transactions).
+> **Memory Trick:** *Beti ka haq janam se hai.* (A daughter’s right comes by birth.)  
+> **Golden Line:** The daughter’s birth matters, not whether her father was alive in 2005.
 
 ## 8. Conclusion
 
@@ -1505,17 +1493,12 @@ Suppose a Bengali Hindu family governed by Dayabhaga moves from Kolkata to Nagpu
 
 ## Supporting Case — Smt. Hirabai Chauhan v. Mst. Bhagirathibai (1967)
 
-### Facts
+- **Facts:** A family with Maharashtrian roots lived elsewhere. Which school of Hindu law applied?
+- **Judgment:** The Madhya Pradesh High Court applied the Bombay school after examining the family’s language, customs and conduct.
+- **Principle:** Moving to another region does not, by itself, change a family’s personal law.
 
-A dispute arose concerning which school of Hindu Law governed a family of Maharashtrian origin living in another region.
-
-### Judgment
-
-The Madhya Pradesh High Court examined the family's origin, language, customs and conduct. It concluded that the Bombay School of Hindu Law applied.
-
-### Principle
-
-A family's geographical residence alone is not necessarily decisive. Its origin and evidence concerning the applicable personal law must be examined.
+> **Memory Trick:** *Jagah badalne se kanoon apne aap nahin badalta.* (A move alone does not change the law.)  
+> **Golden Line:** Look at the family’s origin and practice, not just its address.
 
 ```text
          Maharashtrian Origin
@@ -1526,8 +1509,6 @@ A family's geographical residence alone is not necessarily decisive. Its origin 
                   ↓
           Bombay School Applied
 ```
-
-🧠 **Memory:** Hirabai → Migration → Original law.
 
 **Priority:** Supporting case for the migration-specific question. You do not need to introduce it in every answer on schools.
 
@@ -1577,25 +1558,12 @@ Effective date: **9 September 2005.**
 
 **This is a priority case because we can reuse it in multiple units.**
 
-## Facts
+- **Facts:** A daughter claimed a share. Her father had died before 9 September 2005.
+- **Judgment:** The Supreme Court said her father did not have to be alive on that date.
+- **Principle:** A daughter is a coparcener by birth like a son. A daughter born earlier can claim under amended Section 6 from 9 September 2005. The law protects specified transfers, wills and partitions before 20 December 2004.
 
-1. The Hindu Succession Act was amended in 2005.
-2. Daughters were given equal coparcenary rights by birth.
-3. Different courts expressed conflicting views regarding these rights.
-4. The question arose whether the father must have been alive on 9 September 2005.
-
-## Judgment
-
-The Supreme Court held that:
-
-1. A daughter is a coparcener by birth in the same manner as a son.
-2. A daughter born before the amendment can claim the statutory rights from 9 September 2005.
-3. It is not necessary for the father to have been alive on 9 September 2005.
-4. Legally protected dispositions and partitions before 20 December 2004 remain subject to statutory savings.
-
-## Principle
-
-A daughter's Mitakshara coparcenary right arises by birth and does not depend upon her father being alive on the date of the amendment.
+> **Memory Trick:** *Beti ka haq janam se hai.* (A daughter’s right comes by birth.)  
+> **Golden Line:** The daughter’s birth matters, not whether her father was alive in 2005.
 
 ## Visual Memory
 
@@ -1612,15 +1580,9 @@ A daughter's Mitakshara coparcenary right arises by birth and does not depend up
           Subject to Statutory Savings
 ```
 
-🧠 **Hindi Memory:**
-
-> Beti ka adhikar janam se hai, pita ke zinda hone se nahi.
-
-(A daughter's right arises by birth, not from the father being alive.)
-
 ## Case Reuse Strategy
 
-| Topic | Can We Reuse Vineeta Sharma? |
+| Topic | Can We Reuse [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)? |
 |---|:---:|
 | Mitakshara School — modern position | ✅ |
 | Mitakshara vs. Dayabhaga | ✅ |
@@ -1835,7 +1797,7 @@ The distinctive feature of Dayabhaga is separate ownership of defined shares des
 | Schools of Hindu Law — 5 marks | Separate 1.6A answer |
 | Dayabhaga School — 5 marks | Separate 1.6B answer |
 | Family property under both schools | Birthright vs. succession + ownership + shares + partition |
-| Effect of 2005 Amendment | Section 6 + Vineeta Sharma |
+| Effect of 2005 Amendment | Section 6 + [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) |
 
 ---
 
@@ -1862,8 +1824,8 @@ The distinctive feature of Dayabhaga is separate ownership of defined shares des
 | Important section | Section 6 |
 | Amendment | 2005 |
 | Amendment effective date | 9 September 2005 |
-| Main case | Vineeta Sharma (2020) |
-| Supporting migration case | Hirabai Chauhan (1967) |
+| Main case | [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) (2020) |
+| Supporting migration case | [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) (1967) |
 
 ---
 
@@ -2070,11 +2032,12 @@ Scheduled Tribe members are generally excluded unless the Central Government dir
 
 ## 5. Landmark Case — Perumal Nadar v. Ponnuswami (1970)
 
-**Facts:** A son's property claim involved a dispute over his mother's conversion from Christianity to Hinduism.
+- **Facts:** A son claimed family property. His father disputed the mother’s conversion from Christianity to Hinduism.
+- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
+- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
 
-**Judgment:** The Supreme Court accepted the conversion without requiring a formal purification ceremony.
-
-**Principle:** Genuine intention supported by clear conduct may prove conversion.
+> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
+> **Golden Line:** A person’s actions can show a genuine change of faith.
 
 ## 6. Conclusion
 
@@ -2256,30 +2219,14 @@ Reconversion means returning to one's former religion.
 
 **Citation: AIR 1971 SC 2352**
 
-## Facts
+**Issue:** Is a formal purification ceremony always necessary?
 
-1. Perumal Nadar was a Hindu.
-2. He married Annapazham, who came from a Christian family.
-3. Their marriage was performed according to Hindu rites.
-4. Their son subsequently claimed a share in joint family property.
-5. The validity of the mother's conversion to Hinduism became an important issue.
+- **Facts:** Perumal married Annapazham, who came from a Christian family, by Hindu rites. When their son claimed family property, Perumal disputed her conversion.
+- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
+- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
 
-## Legal Issue
-
-Whether a person can validly convert to Hinduism without performing a formal purification ceremony.
-
-## Judgment
-
-The Supreme Court held that:
-
-1. A formal purification ceremony is not invariably necessary for conversion to Hinduism.
-2. Genuine intention to adopt Hinduism is important.
-3. Conduct clearly expressing that intention can establish conversion.
-4. The conversion was accepted on the evidence before the Court.
-
-## Principle
-
-A bona fide intention (genuine intention made in good faith), accompanied by unequivocal conduct (clear conduct leaving no reasonable doubt), may establish conversion to Hinduism.
+> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
+> **Golden Line:** A person’s actions can show a genuine change of faith.
 
 ## Case Flowchart
 
@@ -2308,10 +2255,6 @@ A bona fide intention (genuine intention made in good faith), accompanied by une
 |---|---|
 | **I** | Intention |
 | **C** | Conduct |
-
-> Sirf bolna kaafi nahi, iraada aur vyavahar bhi dikhna chahiye.
-
-(A mere declaration is insufficient; genuine intention and conduct should support it.)
 
 ### Case Reuse Strategy
 
@@ -2356,7 +2299,7 @@ For a five-mark question on **Concept of Hindu**, write:
 | One qualifying parent | Birth + upbringing |
 | Conversion | Intention + Conduct |
 | Exception | Scheduled Tribes |
-| Case | Perumal Nadar (1970) |
+| Case | [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) (1970) |
 | Case memory | Christian woman → Hindu marriage → Property |
 
 ---
@@ -2529,9 +2472,12 @@ The detailed wording and exceptions must be checked under the particular Act gov
 
 ## Case — Perumal Nadar (1970) — Reuse
 
-- **Facts:** A woman's conversion from Christianity to Hinduism was disputed in a property case.
-- **Judgment:** The Supreme Court accepted evidence of genuine intention and conduct without requiring a formal purification ceremony.
-- **Principle:** Conversion may be established through genuine intention and unequivocal conduct.
+- **Facts:** A son claimed family property. His father disputed the mother’s conversion from Christianity to Hinduism.
+- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
+- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
+
+> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
+> **Golden Line:** A person’s actions can show a genuine change of faith.
 
 **No additional case required.**
 
@@ -2549,7 +2495,7 @@ The detailed wording and exceptions must be checked under the particular Act gov
 | Conversion | IC |
 | Scheduled Tribes | Section 2(2) |
 | Four application sections | 2232 |
-| Case | Perumal Nadar |
+| Case | [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) |
 
 [Legal source — Hindu Marriage Act, 1955, Section 2](https://indiankanoon.org/doc/590166/)
 
@@ -2561,26 +2507,26 @@ The detailed wording and exceptions must be checked under the particular Act gov
 
 # Unit I — Case Law Index
 
-We are keeping the number of judgments as low as possible.
+Choose a case name for the short facts, judgment, principle and memory trick. Learn a case once and reuse it only where the same rule applies.
 
 | Case | Year | Memory | Applicable Sections |
 |---|---:|---|---|
-| Yamanaji H. Jadhav | 2002 | Divorce deed | 1.3, 1.4, 1.5 |
-| Vineeta Sharma | 2020 | Daughter's birthright | 1.6, 1.7 and Units III, IV and VI |
-| Perumal Nadar | 1970 | Conversion | 1.2, 1.8 |
-| Hirabai Chauhan | 1967 | Migration | 1.7 — Supporting case |
-| Hem Singh | 1954 | Directory custom | 1.9 |
+| [Yamanaji H. Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | 2002 | Divorce deed | 1.3, 1.4, 1.5 |
+| [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) | 2020 | Daughter's birthright | 1.6, 1.7 and Units III, IV and VI |
+| [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) | 1970 | Conversion | 1.2, 1.8 |
+| [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) | 1967 | Migration | 1.7 — Supporting case |
+| [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) | 1954 | Directory custom | 1.9 |
 
 
 ## One fact and one rule to write
 
 | Lesson | What mattered | How to use it |
 |---|---|---|
-| [Custom](#custom) | A divorce deed was relied on. | Yamanaji: plead and prove the custom. Remand was not approval of the deed. |
-| [Schools](#schools) | The father had died before the change. | Vineeta: his survival on 9 September 2005 is not required. Check saved dealings. |
-| [Concept](#concept) | A woman originally Christian married by Hindu rites. | Perumal: clear conduct can establish genuine conversion; a ceremony alone is not the test. |
-| [Migration](#migration) | Family origin and practice were examined. | Hirabai: residence alone was not decisive. |
-| [Factum valet](#factum-valet) | A nearer relative had not been preferred. | Hem Singh: a directory preference differs from a legal prohibition. |
+| [Custom](#custom) | Wife disputed a divorce deed | Yamanaji: The Court sent it back for proof. State the custom and prove it was followed. |
+| [Schools](#schools) | Father died before the reform | Vineeta Sharma: His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. |
+| [Concept](#concept) | Mother’s conversion disputed | Perumal Nadar: Intention and clear conduct can prove conversion without a formal purification ceremony. |
+| [Migration](#migration) | Family living elsewhere | Hirabai Chauhan: The Bombay school applied. Moving alone does not change a family’s law. |
+| [Factum valet](#factum-valet) | A distant relative was adopted | Hem Singh: The adoption stood. A preference is not a ban. Mandatory rules still apply. |
 
 ---
 
@@ -2631,7 +2577,7 @@ Meaning: An act which ought not to have been done may nevertheless remain valid 
 
 # Actual Examination Answer — 5 Marks
 
-**Answer length: Approximately 170 words**
+**Answer length: 169 words**
 
 ## 1. Meaning
 
@@ -2653,11 +2599,12 @@ If this is only a preference, selecting a more distant relative does not by itse
 
 ## 4. Landmark Case — Hem Singh v. Harnam Singh (1954)
 
-**Facts:** An adoption was challenged because the person adopted was a distant relative rather than a near relative.
+- **Facts:** An adoption was challenged because a distant relative was chosen over a nearer one.
+- **Judgment:** The Supreme Court upheld the adoption. The Punjab custom preferred a near relative but did not insist on one.
+- **Principle:** A directory rule is a guideline. Ignoring it need not invalidate a completed act.
 
-**Judgment:** The Supreme Court upheld the adoption under the applicable Punjab custom. The preference for a near relative was directory.
-
-**Principle:** A preference is not the same as a prohibition.
+> **Memory Trick:** *Pasand thi, pabandi nahin.* (It was a preference, not a ban.)  
+> **Golden Line:** Factum valet cannot cure a breach of a mandatory rule.
 
 ## 5. Present Position and Conclusion
 
@@ -2803,28 +2750,14 @@ Remember these sections because we will reuse them in **Unit V — Adoption.**
 
 **Citation: AIR 1954 SC 581**
 
-## A. Facts
+**Issue:** Did a preference for a nearer relative make this adoption invalid?
 
-1. An adoption took place under the customary law applicable to the community concerned in Punjab.
-2. The adopted person was a distant relative.
-3. The applicable customary rule expressed a preference for adopting a near relative.
-4. The validity of the adoption was challenged.
+- **Facts:** An adoption was challenged because a distant relative was chosen over a nearer one.
+- **Judgment:** The Supreme Court upheld the adoption. The Punjab custom preferred a near relative but did not insist on one.
+- **Principle:** A directory rule is a guideline. Ignoring it need not invalidate a completed act.
 
-## B. Legal Issue
-
-Whether an adoption becomes invalid merely because a customary preference for selecting a near relative was not followed.
-
-## C. Judgment
-
-The Supreme Court held that:
-
-1. The preference for adopting a near relative under the applicable custom was directory.
-2. The rule was not an absolute prohibition against adopting a distant relative.
-3. The adoption was therefore valid.
-
-## D. Principle
-
-Non-compliance with a merely directory rule does not necessarily invalidate a completed act.
+> **Memory Trick:** *Pasand thi, pabandi nahin.* (It was a preference, not a ban.)  
+> **Golden Line:** Factum valet cannot cure a breach of a mandatory rule.
 
 ## Case Flowchart
 
@@ -2841,12 +2774,6 @@ Non-compliance with a merely directory rule does not necessarily invalidate a co
                         ↓
                   Adoption Valid
 ```
-
-🧠 **Memory Trick:**
-
-> Hem Singh → Door ka rishtedaar → Adoption valid.
-
-(Hem Singh → Distant relative → Adoption upheld.)
 
 **Historical distinction:** This judgment was delivered in 1954, before the Hindu Adoptions and Maintenance Act, 1956. It should not be used to override the present statutory conditions.
 
@@ -2898,11 +2825,11 @@ For examination purposes, remember the following:
 
 Not as the principal authority for Factum Valet.
 
-| Yamanaji Jadhav | Hem Singh |
+| [Yamanaji Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) |
 |---|---|
 | Whether a customary right was proved | Whether a customary rule was mandatory |
 | Customary divorce | Customary adoption |
-| Custom must be established | Directory preference may be disregarded |
+| State the custom and prove it | A preference need not be followed |
 | 2002 | 1954 |
 
 Both concern customs, but they establish different legal principles.
@@ -2931,7 +2858,7 @@ Therefore, retaining **Hem Singh** is preferable to forcing the reuse of an unre
 | 2 | Definition of doctrine |
 | 3 | Directory vs. mandatory rule |
 | 4 | Adoption illustration |
-| 5 | Hem Singh case |
+| 5 | [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) case |
 | 6 | Section 5, HAMA, 1956 |
 | 7 | Conclusion |
 
@@ -2947,7 +2874,7 @@ Therefore, retaining **Hem Singh** is preferable to forcing the reuse of an unre
 | Valet | It stands |
 | Application | Directory rules |
 | Limitation | Mandatory rules |
-| Case | Hem Singh |
+| Case | [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) |
 | Year | 1954 |
 | Memory | Distant relative |
 | Relevant legislation | HAMA, 1956 |
@@ -2966,19 +2893,19 @@ We have now prepared all nine Sony Notes topics using **five selected judgments*
 
 | Priority | Case | Year | Memory | Application |
 |---|---|---:|---|---|
-| 🔴 | Yamanaji H. Jadhav | 2002 | Divorce deed | Validity and proof of custom |
-| 🔴 | Vineeta Sharma | 2020 | Daughter's birthright | Mitakshara and coparcenary |
-| 🔴 | Perumal Nadar | 1970 | Conversion | Who is Hindu |
-| 🟠 | Hem Singh | 1954 | Distant relative | Factum Valet |
-| 🟠 | Hirabai Chauhan | 1967 | Migration | Effect of migration |
+| First | [Yamanaji H. Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | 2002 | Divorce deed | Validity and proof of custom |
+| First | [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) | 2020 | Daughter's birthright | Mitakshara and coparcenary |
+| First | [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) | 1970 | Conversion | Who is Hindu |
+| If asked | [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) | 1954 | Distant relative | Factum Valet |
+| If asked | [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) | 1967 | Migration | Effect of migration |
 
 ### Master Case Memory Story
 
-> **Yamanaji** ne divorce ka riwaaz prove karne ko kaha.  
-> **Vineeta** ko property mein barabar adhikar mila.  
-> **Perumal** mein conversion ka sawaal aaya.  
-> **Hem Singh** ne door ke rishtedaar ko adopt karne ka principle samjhaya.  
-> **Hirabai** mein migration ka sawaal aaya.
+> **Yamanaji:** Custom hai toh saboot dikhao.  
+> **Vineeta:** Beti ka haq janam se hai.  
+> **Perumal:** Iraada aur vyavahar dekho.  
+> **Hem Singh:** Nazdeeki rishtedaar ki pasand thi, pabandi nahin.  
+> **Hirabai:** Jagah badalne se kanoon apne aap nahin badalta.
 
 **English key:** Prove the divorce custom; remember the daughter’s equal birthright, conversion shown by conduct, the historical adoption preference and the effect of migration. The five names cover different issues.
 

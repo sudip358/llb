@@ -62,7 +62,7 @@ Ordinary Lok Adalat → eligible settlement, no divorce
 | Daughter’s status | Maharashtra §29-A; HSA §6 | 1994 State chapter; central change from 2005. |
 | Lok Adalat | LSAA §§19–21 | Organise, refer, award. Regulation 10(2) excludes divorce. |
 
-**Reuse:** Vineeta for equal status; Sarla Mudgal for conversion and subsisting marriage. Add Abdul Jaleel for former spouses’ property.
+**Reuse:** [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) for equal birthright. [Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal): conversion is not divorce. [Abdul Jaleel](Hindu-Law-Minimum-Cases.md#case-km): former spouses can still take a qualifying property dispute to a Family Court.
 
 **Hindi cue:** *Saat adhikar, nau sulah, unnis appeal.* (Seven gives jurisdiction, nine encourages settlement, nineteen governs appeal.)
 
@@ -93,13 +93,13 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 Learn the provision first. Reuse **Vineeta** from property law and **Sarla Mudgal** for subsisting marriage. For a short note on conciliation, Section 9 plus a family example is enough. The Bombay Full Bench decision is a local qualification, not another nationwide deadline.
 
-| Authority | Fact to remember | Proposition and limit |
+| Case · open its short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| K.A. Abdul Jaleel v. T.A. Shahida (2003) | Former spouses disputed property bought with the wife’s funds. | Qualifying property disputes can survive divorce. Not every inheritance dispute. 6.1.1–2. |
-| Shivram Dodanna Shetty v. Sharmila Shivram Shetty (Bombay HC, 2016) | A Full Bench had to choose between two time limits. | For the HMA appeal in issue apply §28(4), not the general FCA thirty days. 6.1.4 and the appeal example. |
-| Sarla Mudgal v. Union of India (1995) | Husbands converted to remarry while the first marriages continued. | Conversion alone does not dissolve the marriage. The UCC discussion was not enactment. 6.1.5. |
-| Vineeta Sharma v. Rakesh Sharma (2020) | Do coparcener fathers have to survive until the reform? | No. Right by birth, exercisable under substituted §6 with earlier dealings protected as specified. 6.2.1 and 6.2.1A. |
-| State of Punjab v. Jalour Singh (2008) | A compensation amount was imposed without agreement. | Ordinary Lok Adalat cannot adjudicate the dispute. For the separate divorce exclusion cite the regulation itself. 6.2.2–3. |
+| [K.A. Abdul Jaleel v. T.A. Shahida (2003)](Hindu-Law-Minimum-Cases.md#case-km) | Divorced spouses disputed property | A Family Court could hear this property dispute even after divorce. Not every inheritance case qualifies. 6.1.1–2. |
+| [Shivram Dodanna Shetty v. Sharmila Shivram Shetty (Bombay HC, 2016)](Hindu-Law-Minimum-Cases.md#case-bombay) | Two appeal deadlines | For this Hindu Marriage Act appeal, the Bombay High Court applied 90 days under §28(4), not 30 days under FCA §19(3). 6.1.4. |
+| [Sarla Mudgal v. Union of India (1995)](Hindu-Law-Minimum-Cases.md#case-goyal) | Husband converted to remarry | Conversion did not end the first marriage. The Court’s comments did not create a UCC. 6.1.5. |
+| [Vineeta Sharma v. Rakesh Sharma (2020)](Hindu-Law-Minimum-Cases.md#case-vs) | Father died before the reform | His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. 6.2.1 and 6.2.1A. |
+| [State of Punjab v. Jalour Singh (2008)](Hindu-Law-Minimum-Cases.md#case-jal) | Compensation imposed without consent | The order was set aside. An ordinary Lok Adalat needs agreement. Use the regulation for the separate divorce bar. 6.2.2–3. |
 
 [Back to the questions](#pyqs)
 
@@ -175,7 +175,7 @@ Reasoned order → enforcement
 
 1. What makes the court special? 2. Which section confers jurisdiction (power to hear a dispute)? 3. Which claims and pending cases come within it?
 
-## Examination answer · 399 words
+## Examination answer · 412 words
 
 **1. Governing section.** Section 7 of the Family Courts Act, 1984 confers jurisdiction. Section 8 explains the effect on other courts. The Act aims at speedy resolution and conciliation, but the court also decides contested cases. A relationship by itself does not bring every dispute within Section 7.
 
@@ -203,11 +203,12 @@ Reasoned order → enforcement
 
 ### 6. K.A. Abdul Jaleel v. T.A. Shahida (2003)
 
-**Facts:** After divorce, a woman claimed property acquired with her money and ornaments.
+- **Facts:** After divorce, Shahida claimed property she said had been bought with her money and jewellery.
+- **Judgment:** The Supreme Court held that the Family Court could hear her claim. It did not decide who owned the property.
+- **Principle:** Divorce alone does not take a property dispute between former spouses outside Section 7 of the Family Courts Act.
 
-**Judgment:** The Supreme Court upheld Family Court jurisdiction and dismissed the appeal.
-
-**Principle:** A qualifying property dispute between former spouses does not fall outside Section 7 merely because the marriage ended.
+> **Memory Trick:** *Shaadi khatam, daava baaki.* (The marriage ended, but the claim remained.)  
+> **Golden Line:** The court’s power to hear the claim is different from proof of ownership.
 
 **Conclusion:** Test the relief claimed, the parties and the notified area before choosing the forum.
 
@@ -382,7 +383,7 @@ Other final contested decision → test §19(1)
 
 1. Why might civil rights in a family be governed by common rules? 2. How could India do this while protecting freedom, equality and diversity?
 
-## Examination answer · 379 words
+## Examination answer · 377 words
 
 **1. Meaning.** A Uniform Civil Code (UCC) means common rules governing the civil consequences of family relationships for citizens irrespective of religion. It could cover marriage, divorce, maintenance, adoption and succession. A common rule about the legal age or rights of spouses need not require everybody to marry through the same ceremony.
 
@@ -394,11 +395,12 @@ Other final contested decision → test §19(1)
 
 ### 5. Sarla Mudgal v. Union of India (1995)
 
-**Facts:** Hindu husbands converted to Islam and sought to marry again without dissolving their existing Hindu marriages.
+- **Facts:** Hindu husbands converted to Islam to marry again without first ending their Hindu marriages.
+- **Judgment:** The Supreme Court said conversion did not end the first marriage. The second marriage was void and the old bigamy law, IPC §494, applied.
+- **Principle:** Changing religion cannot be used to avoid a continuing marriage. The Court’s comments on a Uniform Civil Code did not create one.
 
-**Judgment:** The Supreme Court held that conversion alone did not dissolve the first marriage. The second marriage in those circumstances was void and attracted the then bigamy provision.
-
-**Principle:** Conversion cannot be used to evade an existing marriage. Observations favouring a UCC did not themselves enact a code.
+> **Memory Trick:** *Dharam badla, shaadi nahin tooti.* (Faith changed; the marriage did not end.)  
+> **Golden Line:** Conversion is not a divorce.
 
 **6. Challenges.** India has diverse customs, minority concerns and special protections for some communities. Article 25 protects religious freedom, subject to constitutional limits, and permits regulation of secular activities and social reform. The difficult question is which practices concern faith and which determine civil rights. Imposing one community’s rules on others could weaken trust.
 
@@ -440,7 +442,7 @@ Consultation → legislation → fair implementation
 
 1. How did the States begin reform? 2. What did Parliament change in 2005? 3. Which old transactions remain protected?
 
-## Examination answer · 391 words
+## Examination answer · 395 words
 
 **1. Starting point.** The Hindu Succession Act, 1956 already recognised a daughter as a Class I heir of a male Hindu dying intestate (without a valid will). But a daughter did not thereby become a Mitakshara coparcener (a member with a birth interest in joint property) under the original central provision. The reforms addressed that difference.
 
@@ -456,11 +458,12 @@ Consultation → legislation → fair implementation
 
 ### 7. Vineeta Sharma v. Rakesh Sharma (2020)
 
-**Facts:** Daughters’ partition claims raised doubts about whether their fathers had to be alive in 2005.
+- **Facts:** A daughter claimed a share. Her father had died before 9 September 2005.
+- **Judgment:** The Supreme Court said her father did not have to be alive on that date.
+- **Principle:** A daughter is a Mitakshara coparcener by birth, like a son. The law protects specified earlier transfers and partitions.
 
-**Judgment:** The Supreme Court said the father need not have been alive on 9 September 2005.
-
-**Principle:** The right is by birth, enforceable under the amendment subject to statutory savings.
+> **Memory Trick:** *Beti ka haq janam se hai.* (A daughter’s right comes by birth.)  
+> **Golden Line:** The daughter’s birth matters, not whether her father was alive in 2005.
 
 **Conclusion:** Do not import the old State marriage restriction into the substituted central section.
 
@@ -585,7 +588,7 @@ Other property → apply §15(1)
 
 How does an agreed settlement become enforceable, and what if one side refuses?
 
-## Examination answer · 177 words
+## Examination answer · 190 words
 
 **1. Nature.** An ordinary Lok Adalat (people’s court for settlement) helps parties reach an agreement. Sections 19–21 of the Legal Services Authorities Act, 1987 govern its organisation, reference and awards. Legal services authorities or committees organise it with serving or retired judicial officers and other members.
 
@@ -595,11 +598,12 @@ How does an agreed settlement become enforceable, and what if one side refuses?
 
 ### 4. State of Punjab v. Jalour Singh (2008)
 
-**Facts:** A Lok Adalat increased accident compensation without an agreed settlement.
+- **Facts:** A Lok Adalat increased accident compensation without the parties agreeing to that amount.
+- **Judgment:** The Supreme Court set the order aside. It asked the High Court to decide the pending appeal on its merits.
+- **Principle:** An ordinary Lok Adalat can help people settle. It cannot impose its own decision when they disagree.
 
-**Judgment:** The Supreme Court quashed its order and directed that the pending appeal be decided on merits.
-
-**Principle:** An ordinary Lok Adalat cannot impose its view on unwilling parties.
+> **Memory Trick:** *Samjhauta nahin, toh faisla nahin.* (Without agreement, there can be no settlement award.)  
+> **Golden Line:** An ordinary Lok Adalat records agreement; it does not decide a contested claim.
 
 **Conclusion:** Agreement is the basis of its award, not merely the occasion for a hearing.
 
@@ -712,11 +716,12 @@ Family Court decision
 
 **Bombay High Court · Full Bench · 1 December 2016**
 
-**Facts:** The question referred to a larger bench was whether the shorter period in the Family Courts Act or the period in the Hindu Marriage Act governed an appeal from the Family Court in an HMA matter.
+- **Facts:** A Family Court decided a Hindu Marriage Act case. Was the time to appeal 30 days or 90 days?
+- **Judgment:** The Bombay High Court applied 90 days under Section 28(4) of the Hindu Marriage Act, not 30 days under Section 19(3) of the Family Courts Act.
+- **Principle:** The deadline for that appeal did not change just because a Family Court heard the case.
 
-**Judgment:** The Full Bench applied the period in Section 28(4) of the Hindu Marriage Act to the appeal under Section 19(1) of the Family Courts Act.
-
-**Principle:** The matrimonial appeal period should not differ merely because the same Hindu Marriage Act dispute was decided in a specialised Family Court instead of an ordinary civil court.
+> **Memory Trick:** *Pehle kanoon dekho, phir din gino.* (Check the law before counting the days.)  
+> **Golden Line:** Use 90 days for this overlap, not for every Family Court order.
 
 | Provision | Safe answer |
 |---|---|
@@ -748,7 +753,7 @@ No saved division proved → test equal §6 claim
 |---|---|
 | 20 December 2004 | Check protected transactions **before** this date. |
 | 9 September 2005 | Amending central Act takes effect. |
-| 2020 | Vineeta interprets the law. It does not start the right. |
+| 2020 | [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) interprets the law. It does not start the right. |
 
 **Conclusion:** The brother’s statements alone do not defeat the claim. A final share requires the actual title, dates of death, surviving branches and proof of any earlier dealings.
 

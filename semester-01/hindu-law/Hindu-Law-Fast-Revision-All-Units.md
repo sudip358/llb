@@ -74,7 +74,7 @@ Summer 2025 Q8 also belongs to Unit III. It is answered as one integrated questi
 
 1. **Religion and law differ.** Section 2 of the Hindu Marriage Act (HMA) covers Hindus in their different forms, Buddhists, Jains and Sikhs, and qualifying converts or reconverts.
 2. **Children:** two qualifying parents; with only one, check upbringing in that parent’s family or group. Section 2(1)(c) covers other domiciled persons who are not Muslim, Christian, Parsi or Jewish by religion unless shown that Hindu law or relevant usage would not have governed them.
-3. **Exception:** Scheduled Tribe members are generally excluded unless the Central Government notifies otherwise. *Perumal Nadar*: genuine intention and conduct can establish conversion. A wedding alone is not conclusive.
+3. **Exception:** Scheduled Tribe members are generally excluded unless the Central Government notifies otherwise. *[Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per)*: a real intention to convert, shown by clear actions, can prove conversion. A wedding alone is not conclusive.
 
 <a id="topic-1-2"></a>
 
@@ -84,7 +84,7 @@ Summer 2025 Q8 also belongs to Unit III. It is answered as one integrated questi
 
 1. **Shruti** (heard or revealed): Vedas, the oldest authority. **Smriti** (remembered): written accounts of duties, including Manu, Yajnavalkya and Narada. Commentaries interpret an individual text; digests bring different authorities together. Mitakshara explains Yajnavalkya Smriti. Local, community and family customs can acquire legal force.
 2. **Legislation:** the Hindu Marriage Act, 1955, followed in 1956 by the Succession, Minority and Guardianship, and Adoptions and Maintenance Acts. A statute controls what it covers unless it preserves an earlier rule.
-3. **Judicial decisions:** binding interpretation guides later courts. For example, *Vineeta Sharma* clarifies amended succession law. **Justice, equity and good conscience** help where the law leaves a real gap. Fairness cannot contradict an Act.
+3. **Judicial decisions:** binding interpretation guides later courts. For example, *[Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)* explains a daughter’s birthright. **Justice, equity and good conscience** help where the law leaves a real gap. Fairness cannot contradict an Act.
 4. **Show both sides:** Section 7 HMA recognises applicable customary ceremonies. A custom cannot permit a second marriage despite a living spouse and subsisting first marriage. The sources therefore work together under statutory limits.
 
 ```text
@@ -105,7 +105,7 @@ Modern:  LJJ  → legislation, judgments, justice in gaps
 **5 marks (inferred)** · S25 Q1(a) · Full: [1.3A](Hindu-Law-Unit-I-Draft.md#modern)
 
 1. Legislation states the rule. Give the 1955 Marriage Act and the three 1956 Acts, or use equal coparcenary rights under the 2005 amendment.
-2. Judicial precedent is an earlier binding decision on a legal issue. The Supreme Court’s interpretation in *Vineeta Sharma* does not require the father to have survived until 9 September 2005.
+2. Judicial precedent is an earlier binding decision on a legal issue. In *[Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)*, the Supreme Court said the father need not have been alive on 9 September 2005.
 3. Justice, equity and good conscience help a court resolve an uncovered issue fairly. They cannot undo a rule Parliament has expressly enacted. Start with **LJJ**, not a lengthy account of the Vedas.
 
 <a id="topic-1-4"></a>
@@ -125,7 +125,7 @@ A custom is a practice accepted as binding, not a habit followed for convenience
 1. Give **both** lists. Ancient: Shruti, Smriti, commentaries and digests, custom. Modern: statutes, binding decisions and justice, equity and good conscience where the law is silent. Explain one item from each.
 2. HMA §4 overrides earlier rules on matters for which the Act makes provision unless expressly saved. Prove the practice, its binding character, continuity, certainty, reasonableness and public-policy compatibility. Family custom must continue.
 3. Compare the savings: §§5(iv)–(v) require a permitting custom governing **each** party to overcome prohibited relationship or sapinda restrictions. Section 7 permits rites of **either** party. Section 29(2) preserves a recognised customary or special-enactment right to dissolution.
-4. *Yamanaji*: a divorce deed was not enough by itself. The Court sent the matter back for findings. Custom therefore remains a source, but only within the scope the law allows.
+4. *[Yamanaji](Hindu-Law-Minimum-Cases.md#case-cases1)*: the Court sent the case back. A divorce deed alone was not enough. The person relying on custom had to state and prove it. Custom therefore remains a source, but only within the scope the law allows.
 
 ```text
 Prove the practice → check the Act → identify saving
@@ -145,7 +145,7 @@ Kinship exception: EACH  |  Ceremony: EITHER
 1. A school is a tradition of interpreting Hindu law. Vijnaneshwara’s **Mitakshara**, a commentary on Yajnavalkya Smriti, prevailed in most of India. Its branches are Benares, Bombay, Mithila and Madras (**BBMM**). Jimutavahana’s **Dayabhaga** was influential in Bengal and parts of Assam.
 2. A Mitakshara coparcener has an interest by birth in coparcenary property. Shares can fluctuate until partition. Under traditional Dayabhaga, a child cannot demand division of a living father’s property merely by birth. On inheritance the heirs hold defined shares even if they possess together.
 3. Apply legislation separately: amended HSA §6 gives daughters equal Mitakshara status. A father’s personal savings do not become coparcenary property merely because he has children.
-4. **Winter 2025:** address migration separately. A family generally carries its original personal law. Residence elsewhere alone is insufficient. Examine evidence of adopting the new law, custom and governing statutes. In *Hirabai*, origin and conduct supported the Bombay school despite relocation.
+4. **Winter 2025:** address migration separately. A family generally carries its original personal law. Residence elsewhere alone is insufficient. Examine evidence of adopting the new law, custom and governing statutes. In *[Hirabai](Hindu-Law-Minimum-Cases.md#case-hira)*, the family’s roots and habits showed that the Bombay school still applied.
 
 <a id="topic-1-7"></a>
 
@@ -189,7 +189,7 @@ Dayabhaga → death → defined inheritance shares
 
 **5 marks (inferred)** · N22 Q1(f) · Full: [1.9](Hindu-Law-Unit-I-Draft.md#factum-valet)
 
-**Factum** means an act done; **valet** means it stands. A completed act may survive breach of a directory rule (guidance). It cannot overcome a mandatory prohibition. In *Hem Singh*, a historical adoption preference under custom was not treated as an absolute prohibition. Today HAMA §5 makes a contrary adoption void. Under §11(vi), actual giving and taking with the required intention is essential, whereas datta homam is not indispensable. Completion cannot cure lack of the required transfer.
+**Factum** means an act done; **valet** means it stands. A completed act may survive breach of a directory rule (guidance). It cannot overcome a mandatory prohibition. In *[Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem)*, the adoption stood. The old custom preferred a near relative but did not require one. Today HAMA §5 makes a contrary adoption void. Under §11(vi), actual giving and taking with the required intention is essential, whereas datta homam is not indispensable. Completion cannot cure lack of the required transfer.
 
 ```text
 Joint status → separation → separate interests
@@ -205,13 +205,13 @@ Agreement restoring joint estate → possible reunion
 
 ## Unit I · cases in one line
 
-| Judgment | Fact cue | Point to write |
+| Case · open short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Perumal Nadar | Change of faith disputed | Intention plus clear conduct; not a certificate test. |
-| Yamanaji | Divorce deed | Prove the custom. The case was remanded. |
-| Vineeta Sharma | Father died earlier | Equal birthright; check saved transactions. |
-| Hirabai Chauhan | Family migrated | Residence alone does not establish change of school. |
-| Hem Singh | Nearer relative not preferred | Directory preference, not repeal of a modern requirement. |
+| [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) | Change of faith | Her conduct showed genuine conversion. No purification ceremony was needed. |
+| [Yamanaji](Hindu-Law-Minimum-Cases.md#case-cases1) | Divorce deed | The Court sent the case back. State the custom and prove it. |
+| [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) | Father died earlier | His death before the amendment did not bar her birthright. Check protected transfers. |
+| [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) | Family moved | A new address alone did not change the law. |
+| [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) | Distant relative adopted | The old custom gave a preference, not a ban. Mandatory law still applies. |
 
 <a id="recap-1"></a>
 
@@ -309,7 +309,7 @@ Section 3(f) counts the person as generation one. Trace the line of ascent throu
 
 1. Check that the Act covers both parties. Use **SMAPS**: no living spouse in a subsisting marriage; statutory mental capacity; age 21 for bridegroom and 18 for bride; no prohibited relationship; no sapinda connection unless a valid permitting custom governs each party for the relevant restriction.
 2. Mental capacity covers inability to consent due to unsoundness, the specified serious disorder making the person unfit for marriage and procreation, and recurrent attacks of insanity. A diagnosis alone is not the legal test.
-3. Under §7 follow the applicable customary rites of either party. Where those rites include saptapadi (seven steps), completion occurs at the seventh step. *Dolly Rani*: papers alone cannot replace missing essential ceremonies.
+3. Under §7 follow the applicable customary rites of either party. Where those rites include saptapadi (seven steps), completion occurs at the seventh step. *[Dolly Rani](Hindu-Law-Minimum-Cases.md#case-dolly)*: papers alone cannot replace missing essential ceremonies.
 4. §8 concerns registration. Separate civil effects from penalties: not every defect is a §11 ground. Age also requires checking the Prohibition of Child Marriage Act.
 
 ```text
@@ -327,7 +327,7 @@ Section 3(f) counts the person as generation one. Trace the line of ascent throu
 **5 marks (inferred)** · S24 Q1(b), S25 Q1(d), N23 Q1(d) · Full: [2.5](Hindu-Law-Unit-II-Draft.md#a2-5) / [2.5A](Hindu-Law-Unit-II-Draft.md#a2-5a)
 
 1. HMA §8 facilitates proof through the register. States may require registration; entries are admissible and certified extracts available. Omission alone does not invalidate a duly solemnised marriage.
-2. In *Seema*, a matrimonial proceeding exposed the problems of missing records. The Supreme Court directed steps for compulsory registration across religions, with notified procedures, an authorised officer, age, marital status and consequences of omission or false particulars. The 2007 order pursued compliance.
+2. In *[Seema](Hindu-Law-Minimum-Cases.md#case-seema06)*, the Supreme Court directed governments to make registration compulsory across religions. Publish the rules, name an officer, record age and marital status and explain the consequences of missing or false entries. In 2007 the Court checked progress.
 3. Records protect spouses and children and help detect child marriage or bigamy. For the case prompt give facts, directions and purpose. A certificate is not itself a ceremony.
 
 <a id="topic-2-5"></a>
@@ -336,7 +336,7 @@ Section 3(f) counts the person as generation one. Trace the line of ascent throu
 
 **10 marks** · W25 Q4 · Full: [2.9](Hindu-Law-Unit-II-Draft.md#void)
 
-1. **Void, §11:** invalid from inception for breach of §5(i), (iv) or (v). Remember **145**: a subsisting spouse, prohibited relationship or sapindas, subject to applicable kinship exceptions. A declaration confirms invalidity. In *Yamunabai* the earlier lawful marriage subsisted.
+1. **Void, §11:** invalid from inception for breach of §5(i), (iv) or (v). Remember **145**: a subsisting spouse, prohibited relationship or sapindas, subject to applicable kinship exceptions. A declaration confirms invalidity. In *[Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu)* the first marriage still existed, so the second was void.
 2. **Voidable, §12:** operative until annulled. **IMFP** means non-consummation due to the respondent’s impotence, breach of the mental condition, force or material fraud affecting consent, or pregnancy by another at marriage.
 3. Force or fraud: file within one year of pressure ending or discovery; no subsequent fully consensual marital living after that event. Pregnancy: petitioner ignorant at marriage; for a post-Act marriage file within one year of marriage; no consensual intercourse after discovery.
 4. An age breach alone is not §11 nullity. Check the child marriage law. Section 16 protects qualifying children, with property rights confined to parents’ property. Annulment concerns a defect at formation; divorce terminates a marriage.
@@ -361,7 +361,7 @@ No required rites → first ask if marriage was solemnised
 
 1. **Meaning:** conjugal rights concern married companionship. Either aggrieved spouse may petition if the other withdrew from their society without reasonable excuse. Show a valid marriage, actual withdrawal and truth of the allegations. The court must find no legal bar.
 2. **Proof:** the petitioner shows withdrawal; the withdrawing party proves a disputed reasonable excuse. Violence, genuine fear of harm or expulsion may defeat the claim. An agreed work posting does not necessarily mean withdrawal. Section 23 prevents reliance on one’s own wrong.
-3. **SHS:** *T. Sareetha* struck down §9 on privacy and constitutional grounds. *Harvinder Kaur* upheld it, distinguishing companionship from coerced intimacy. *Saroj Rani* upheld the remedy against Articles 14 and 21. Its object is an opportunity for reconciliation, not forced relations.
+3. **SHS:** *[T. Sareetha](Hindu-Law-Minimum-Cases.md#case-saree)*: Andhra Pradesh High Court struck down §9 on privacy grounds. *[Harvinder Kaur](Hindu-Law-Minimum-Cases.md#case-harv)*: Delhi High Court upheld it. *[Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj)*: the Supreme Court upheld §9 under Articles 14 and 21. The aim is to help spouses reunite, not force intimacy.
 4. Under Order XXI Rule 32 CPC, an opportunity to comply and wilful disobedience can lead to attachment of property. After a year or more without restitution, either party may seek divorce under §13(1A)(ii). It is not automatic.
 
 <a id="topic-2-7"></a>
@@ -394,7 +394,7 @@ One year after relevant decree without reunion
 1. Judicial separation suspends cohabitation while the marriage continues. Divorce ends the marriage by decree. The former can be rescinded under §10(2); after divorce check §15 before remarriage.
 2. For a direct §10 petition write the common §13(1) grounds: adultery, cruelty, continuous desertion for two years immediately before filing, conversion out of Hinduism, the statutory mental condition, communicable venereal disease, religious renunciation and seven years unheard of by expected contacts. Add the wife’s four grounds under §13(2): specified pre-Act marriage, sexual misconduct, maintenance order with non-resumption and repudiation within the age window.
 3. **Question trap:** direct §10 does not borrow the post-decree divorce routes in §13(1A) or mutual consent divorce in §13B. In a divorce case §13A permits alternative separation, except where founded on conversion, renunciation or presumed death (**CRP**). Those three can still support a **direct** §10 petition.
-4. *Dastane*: civil proof by balance of probabilities. Even proved cruelty did not secure relief where condoned and not revived.
+4. *[Dastane](Hindu-Law-Minimum-Cases.md#case-dastane)*: use the civil test (more likely than not). Cruelty was proved, but the husband had forgiven it and resumed married life. Nothing later revived it, so separation was refused.
 
 <a id="topic-2-9"></a>
 
@@ -433,7 +433,7 @@ Divorce petition → alternative §13A? Check CRP first
 
 **5 marks (inferred)** · S25 Q1(e) · Full: [2.10B](Hindu-Law-Unit-II-Draft.md#a2-10b)
 
-Under §13(1)(ia), serious conduct causing mental pain or distress can make it unreasonable to expect continued married life. Physical injury is not essential. Examine duration, context and cumulative impact. Persistent humiliation or serious baseless accusations may qualify; ordinary quarrels do not automatically suffice. *Samar Ghosh* assessed the marriage as a whole and rejected a rigid formula. A spouse who proves cruelty may seek divorce or direct judicial separation, subject to the court’s checks including condonation.
+Under §13(1)(ia), serious conduct causing mental pain or distress can make it unreasonable to expect continued married life. Physical injury is not essential. Examine duration, context and cumulative impact. Persistent humiliation or serious baseless accusations may qualify; ordinary quarrels do not automatically suffice. In *[Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar)*, the Court looked at the whole marriage and restored the divorce. It gave examples, not a fixed test. A spouse who proves cruelty may seek divorce or direct judicial separation, subject to the court’s checks including condonation.
 
 <a id="topic-2-12"></a>
 
@@ -441,7 +441,7 @@ Under §13(1)(ia), serious conduct causing mental pain or distress can make it u
 
 **5 marks (inferred)** · N22 Q1(c) · Full: [2.10C](Hindu-Law-Unit-II-Draft.md#a2-10c)
 
-Under §13(1)(i), voluntary sexual intercourse after marriage with someone other than the spouse is a matrimonial ground. One proved act can suffice. A mere friendship or suspicion is not proof. The civil court can draw proper inferences from the circumstances on the balance of probabilities. Check participation, connivance and condonation under §23. *Joseph Shine* struck down the former criminal adultery provision. It did not remove the civil ground for divorce or judicial separation.
+Under §13(1)(i), voluntary sexual intercourse after marriage with someone other than the spouse is a matrimonial ground. One proved act can suffice. A mere friendship or suspicion is not proof. The civil court can draw proper inferences from the circumstances on the balance of probabilities. Check participation, connivance and condonation under §23. In *[Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph)*, the Court struck down IPC §497. Adultery can still support divorce or judicial separation.
 
 ```text
 BRMR → historical marriage, misconduct, order, rejection
@@ -477,7 +477,7 @@ Section 24 keeps either financially weaker spouse able to participate in the pen
 1. **HAMA §18:** a wife may claim support during a subsisting marriage. Separate residence can be justified by desertion or wilful neglect, cruelty causing reasonable fear of harm, another wife living, the statutory concubine circumstances, conversion of the husband or other just cause. Section 18(3) excludes this separate-residence claim for unchastity or if the wife ceases to be Hindu by conversion.
 2. **HMA §§24 and 25:** use interim support and expenses during a matrimonial case; permanent relief at or after a decree. Both spouses can apply.
 3. **BNSS §144** corresponds to former CrPC §125. A person with sufficient means neglects or refuses to maintain a wife unable to maintain herself. Includes a divorced wife who has not remarried, subject to statutory conditions.
-4. **Domestic Violence Act §20:** monetary relief can include maintenance for the aggrieved woman and her children for consequences of domestic violence. *Rajnesh v. Neha*: disclose finances and existing proceedings; consider adjustments rather than duplicate recovery.
+4. **Domestic Violence Act §20:** monetary relief can include maintenance for the aggrieved woman and her children for consequences of domestic violence. *[Rajnesh v. Neha](Hindu-Law-Minimum-Cases.md#case-raj)*: reveal finances and earlier claims. Consider earlier awards so the same need is not paid for twice.
 
 ```text
 Married → HAMA 18    Pending → HMA 24    Decree → HMA 25
@@ -516,13 +516,13 @@ Separate issue → facts supporting cruelty or death?
 
 ## Unit II · cases in one line
 
-| Judgment | Fact cue | Point to write |
+| Case · open short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Dolly Rani / Seema | Missing rites / missing records | Formation differs from proof. Cite Seema for directions and Dolly for the limit. |
-| Sareetha → Harvinder → Saroj Rani | Privacy challenge to §9 | Against, for, then Supreme Court upholds. No physical force. |
-| Dastane | Cruelty later condoned | Civil proof does not end the inquiry. |
-| Samar Ghosh / Joseph Shine | Distress / former criminal offence | Assess total conduct; adultery remains a civil ground. |
-| Rajnesh | Several support claims | Disclosure and adjustment. Reuse in Unit V. |
+| [Dolly Rani](Hindu-Law-Minimum-Cases.md#case-dolly) / [Seema](Hindu-Law-Minimum-Cases.md#case-seema06) | No rites / no record | A certificate cannot replace rites. Registration helps prove marriage. |
+| [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) → [Harvinder](Hindu-Law-Minimum-Cases.md#case-harv) → [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Challenge to §9 | AP: no. Delhi: yes. Supreme Court: yes, but no forced intimacy. |
+| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) | Cruelty forgiven | Cruelty was proved, but it was condoned and never revived. No separation. |
+| [Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar) / [Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph) | Mental cruelty / adultery | Look at the whole marriage. Adultery remains a divorce ground despite the criminal law change. |
+| [Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj) | Several claims | Tell the court about earlier orders to avoid double payment. Reuse in Unit V. |
 
 <a id="recap-2"></a>
 
@@ -598,7 +598,7 @@ A joint family arises from family status, not agreement like a partnership. It i
 
 **10 marks** · W24 Q7 · Full: [3.6](Hindu-Law-Unit-III.md#a3-6)
 
-1. A Karta is the manager and representative, ordinarily the senior competent coparcener. Another may manage with appropriate agreement or circumstances. *Manu Gupta*: the Delhi High Court recognised a senior daughter’s capacity; sex alone is no bar. A spouse does not acquire this position just by marriage.
+1. A Karta is the manager and representative, ordinarily the senior competent coparcener. Another may manage with appropriate agreement or circumstances. *[Manu Gupta](Hindu-Law-Minimum-Cases.md#case-karta)*: the Delhi High Court accepted a senior daughter as Karta. Being a woman did not disqualify her. A spouse does not acquire this position just by marriage.
 2. **Manage:** collect rents, pay dues, protect property, maintain members, run the existing family business and make legitimate contracts. **Represent:** litigate and settle disputes honestly for the family.
 3. **Transfer:** without all necessary consents, justify a sale or mortgage by an independent ground such as legal necessity, benefit of the estate or indispensable duties. Compare funding urgent surgery with financing a personal speculative venture.
 4. **Account:** protect minors, avoid diversion and identify available assets at partition. Fraud can justify closer scrutiny; ordinary household spending need not be reconstructed indefinitely. Affected coparceners can challenge unauthorised transfers or seek partition.
@@ -664,7 +664,7 @@ Adoption → date of transfer of status → protect vested title
 1. X dies intestate after the 2005 reform. Assume a net intact Mitakshara estate, no omitted heirs or protected partition, and the wife’s entitlement on a partition between husband and children. Being a businessman or dying of cardiac arrest does not alter shares.
 2. **Assume partition immediately before death.** X, W, S1, S2 and D1 receive one-fifth each. D1 is a coparcener by birth. W gets an allotment under the stated partition rule, not because marriage made her a coparcener.
 3. **Distribute only X’s fifth.** Under HSA §§8–10 his widow and three children take it equally: one-twentieth each of the whole estate. Add each initial fifth: all four survivors receive one-quarter each.
-4. *Gurupad* explains why both stages count. Apply modern equality separately. If X’s mother survived, she would join the second stage. If the entire estate were separate, start directly with succession.
+4. *[Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad)*: add the widow’s own partition share to what she inherits. Apply modern equality separately. If X’s mother survived, she would join the second stage. If the entire estate were separate, start directly with succession.
 
 ```text
 Stage 1    X 1/5   W 1/5   S1 1/5   S2 1/5   D1 1/5
@@ -678,12 +678,12 @@ Each       1/5 + 1/20 = 1/4      Check: 4 × 1/4 = 1
 
 ## Unit III · cases in one line
 
-| Judgment | Fact cue | Point to write |
+| Case · open short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Vineeta Sharma · reuse I | Father no longer alive | Birthright under amended §6, with savings. |
-| Manu Gupta | Senior daughter sought to represent family | Management is not barred merely by sex. |
-| Raghavamma / Bhagwan Dayal | Separation / later shared activity | Communicated intention to separate; agreement to reunite. |
-| Gurupad | Widow’s first share omitted | Carry the assumed partition through both stages. |
+| [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) · reuse I | Father died earlier | A daughter has equal birthrights. Check protected earlier dealings. |
+| [Manu Gupta](Hindu-Law-Minimum-Cases.md#case-karta) | Daughter as manager | A qualified daughter can be Karta. |
+| [Raghavamma](Hindu-Law-Minimum-Cases.md#case-part) / [Bhagwan Dayal](Hindu-Law-Minimum-Cases.md#case-reunion) | Separation / reunion | For separation, communicate your decision. For reunion, prove agreement. |
+| [Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad) | Widow’s two shares | Add her partition share to her inheritance. |
 
 <a id="recap-3"></a>
 
@@ -771,7 +771,7 @@ Female → check §15(2) source → §15(1) order → §16
 **10 marks** · N22 Q8 · Full: [4.9A](Hindu-Law-Unit-IV.md#a4-9a)
 
 1. **2002:** in ordinary intestate inheritance the widow’s share vested in her. Section 14(1) generally makes her full owner. Nothing suggests a fresh restricted grant within §14(2). Do not assume she took the portions of any other heirs.
-2. **2010:** assuming a valid adoption, Hindu Adoptions and Maintenance Act §12 gives the boy adoptive status from adoption. Clause (c) protects an estate already vested in someone else. He cannot reopen the husband’s 2002 succession. *Sawan Ram* helps distinguish family status from divesting ownership.
+2. **2010:** assuming a valid adoption, Hindu Adoptions and Maintenance Act §12 gives the boy adoptive status from adoption. Clause (c) protects an estate already vested in someone else. He cannot reopen the husband’s 2002 succession. *[Sawan Ram](Hindu-Law-Minimum-Cases.md#case-relation)*: the child joins the adoptive family without taking away property already owned by someone else.
 3. **Later:** under §13, absent a contrary agreement, adoption does not prevent her lawful transfer or will. If she later dies intestate owning the property and he survives, he is a son in the first entry under HSA §§15–16 alongside other eligible heirs. His presence prevents resort to the childless-return exception in §15(2)(b).
 4. **Answer:** no immediate right to displace her; yes, a possible later inheritance from her.
 
@@ -801,7 +801,7 @@ No loss of vested title → later death: check will and heirs
 **10 marks** · N23 Q5 · Full: [4.10A](Hindu-Law-Unit-IV.md#a4-10a)
 
 1. An heir who would otherwise qualify can be barred by a statute. A father waiting behind Class I is merely postponed. That is different from disqualification.
-2. **Section 25:** murder or abetment excludes the wrongdoer from the victim’s property and property for whose succession the killing was committed or abetted. In *Vellikannu* the Court rejected the claim through the son who murdered his father. Test any asserted independent title separately.
+2. **Section 25:** murder or abetment excludes the wrongdoer from the victim’s property and property for whose succession the killing was committed or abetted. In *[Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder)*, the son killed his father. Neither he nor his wife claiming through him could inherit. Check a separate right on its own.
 3. **Section 26:** children born after the parent’s conversion out of Hinduism and their descendants cannot inherit from Hindu relatives unless Hindu when succession opens. Conversion does not itself disqualify the convert under this section.
 4. **Sections 27–28:** treat the excluded person as having predeceased the intestate. Recompute shares. Disease, defect or deformity is not a bar. Former §24 on certain remarried widows was omitted in 2005. Government takes under §29 only where no qualified heir remains.
 
@@ -826,12 +826,12 @@ No qualified heir left? → §29, subject to estate obligations
 
 ## Unit IV · cases in one line
 
-| Judgment | Fact cue | Point to write |
+| Case · open short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Vineeta · reuse I | Survival on amendment day disputed | Equal Mitakshara status with statutory savings. |
-| Gurupad · reuse III | Widow’s own allotment omitted | Calculate that allotment before sharing the deceased’s part. |
-| Sawan Ram | Widow adopted after death | Adoptive family membership does not reopen vested title. |
-| Vellikannu | Son murdered father | A barred killer is not a channel of succession. |
+| [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) · reuse I | Daughter’s birthright | Her father did not have to be alive in September 2005. Earlier dealings may be protected. |
+| [Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad) · reuse III | Widow’s own share | Count her partition share before sharing her husband’s estate. |
+| [Sawan Ram](Hindu-Law-Minimum-Cases.md#case-relation) | Widow adopted a son | He joined the family. An earlier inheritance was not taken back. |
+| [Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder) | Son killed father | The son could not inherit. His wife’s claim through him also failed. |
 
 <a id="recap-4"></a>
 
@@ -906,7 +906,7 @@ A minor is under eighteen. Section 4 of the Hindu Minority and Guardianship Act 
 **10 marks** · S24 Q8, N23 Q6 · Full: [5.1.2](Hindu-Law-Unit-V.md#a5-1-2)
 
 1. Begin with the source of authority: law, will, court or special Court of Wards legislation. The will or appointing order may limit authority. The HMGA supplements the Guardians and Wards Act, 1890. Care alone does not confer disposal powers.
-2. HMGA §6(a) names father and after him mother for a boy or unmarried girl in that clause. *Githa Hariharan* reads “after” to include absence from effective care. For children within §6(b), born outside marriage, the mother comes first. Under five, custody is ordinarily with the mother. Guardianship and custody are not identical.
+2. HMGA §6(a) names father and after him mother for a boy or unmarried girl in that clause. In *[Githa Hariharan](Hindu-Law-Minimum-Cases.md#case-gita)*, “after” can mean a father who takes no part in caring for the child, not just one who has died. For children within §6(b), born outside marriage, the mother comes first. Under five, custody is ordinarily with the mother. Guardianship and custody are not identical.
 3. Section 8 authorises necessary and proper acts for benefit or protection. Collect rents, pay taxes, protect title and support education. No personal contractual burden on the child. Obtain prior court permission for specified transfers or long leases of the minor’s immovable estate. A wrongful disposal by a natural guardian is voidable. Section 13 puts welfare first.
 
 <a id="topic-5-3"></a>
@@ -964,7 +964,7 @@ No later nomination → father’s choice may revive
 **10 marks** · W24 Q3, S24 Q2, N22 Q4 · Full: [5.2.1](Hindu-Law-Unit-V.md#a5-2-1)
 
 1. Under the Hindu Adoptions and Maintenance Act (HAMA), §5 makes contrary adoptions void. Use §6: taker, giver, child, other conditions.
-2. **Taker, §§7–8:** adult Hindu of sound mind. Obtain living spouse’s consent unless statutory renunciation, cessation of Hindu status or a competent court’s declaration of unsoundness applies. Check each living wife where relevant. *Ghisalal*: mere presence cannot replace proof of consent.
+2. **Taker, §§7–8:** adult Hindu of sound mind. Obtain living spouse’s consent unless statutory renunciation, cessation of Hindu status or a competent court’s declaration of unsoundness applies. Check each living wife where relevant. *[Ghisalal](Hindu-Law-Minimum-Cases.md#case-cons)*: the wife attended, but she had not consented. The adoption failed.
 3. **Giver, §9:** father or mother with required consent, or qualified guardian with prior court permission. **Child, §10:** Hindu, not previously adopted, ordinarily unmarried and below fifteen. A proved applicable custom may relax the marriage or age restriction separately.
 4. **Section 11:** for a son, exclude a living Hindu son, son’s son or son’s son’s son; for a daughter, a living Hindu daughter or son’s daughter. Check blood and adoptive relationships. Opposite-sex gap at least twenty-one years. No simultaneous multiple adoption. Actual giving and taking with transfer intention is necessary; datta homam is not.
 
@@ -1088,12 +1088,12 @@ Who received property? → contribution + statutory limit
 
 ## Unit V · cases in one line
 
-| Judgment | Fact cue | Point to write |
+| Case · open short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Githa Hariharan | Mother sought an investment for a child | “After” can mean effective absence, not only death. |
-| Ghisalal | Wife attended the adoption | Prove consent; attendance is insufficient by itself. |
-| Sawan Ram · reuse IV | Widow adopted a son | Family status does not divest vested ownership. |
-| Rajnesh · reuse II | Overlapping support proceedings | Disclose and consider adjustment, not double recovery. |
+| [Githa Hariharan](Hindu-Law-Minimum-Cases.md#case-gita) | Mother applied for a bond | A mother may act when the father is absent from care, even if he is alive. |
+| [Ghisalal](Hindu-Law-Minimum-Cases.md#case-cons) | Wife attended adoption | Being there did not prove that she agreed. |
+| [Sawan Ram](Hindu-Law-Minimum-Cases.md#case-relation) · reuse IV | Widow adopted a son | New family ties did not erase earlier ownership. |
+| [Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj) · reuse II | Several support orders | Disclose earlier awards and consider adjustment. Avoid double payment. |
 
 <a id="recap-5"></a>
 
@@ -1163,7 +1163,7 @@ For Summer 2025 Q5, use both the central reform and female succession notes in U
 
 1. Open with specialist judges, counsellors, settlement where suitable, privacy, flexible evidence and a reasoned enforceable decision. Name **Section 7**, not Section 9, as the grant of jurisdiction.
 2. Under the Explanation to §7(1), list: (a) nullity, restitution, judicial separation or dissolution between spouses; (b) validity of marriage or matrimonial status; (c) property of either or both spouses in proceedings between them; (d) orders or injunctions arising from a marital relationship; (e) legitimacy; (f) maintenance; (g) guardianship of the person, custody or access to a minor.
-3. Under §7(2) add the specified summary maintenance jurisdiction, formerly Chapter IX CrPC, now corresponding to BNSS provisions including §144, and other statutory grants. Section 8 excludes corresponding forums locally. *Abdul Jaleel*: a qualifying property dispute can survive divorce. It does not follow that every dispute between relatives belongs here.
+3. Under §7(2) add the specified summary maintenance jurisdiction, formerly Chapter IX CrPC, now corresponding to BNSS provisions including §144, and other statutory grants. Section 8 excludes corresponding forums locally. *[Abdul Jaleel](Hindu-Law-Minimum-Cases.md#case-km)*: the Family Court could hear the former spouses’ property dispute even after divorce. It does not follow that every dispute between relatives belongs here.
 
 ```text
 §3 creates → §7 identifies disputes → §8 reallocates
@@ -1211,7 +1211,7 @@ Divorce under HMA? → competent court and decree
 **10 marks** · W25 Q7, S24 Q9, N23 Q7 · Full: [6.1.5](Hindu-Law-Unit-VI.md#a6-1-5)
 
 1. A Uniform Civil Code (UCC) proposes common civil rules for matters such as marriage, divorce, maintenance and succession irrespective of religion. It need not prescribe one wedding ceremony. Article 44 directs State endeavour throughout India; Article 37 makes the directive fundamental in governance but not directly enforceable.
-2. Explain equality under Articles 14–15, dignity and liberty under Article 21, predictable support and inheritance, less conflict of laws and common citizenship. *Sarla Mudgal*: conversion alone does not dissolve a subsisting Hindu marriage. The Court did not enact a code.
+2. Explain equality under Articles 14–15, dignity and liberty under Article 21, predictable support and inheritance, less conflict of laws and common citizenship. *[Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal)*: changing religion did not end the first marriage. The Court’s comments did not create a code.
 3. **Winter 2025:** address religious freedom under Article 25, diverse customs, minority and tribal interests, privacy and overlapping legislative competence. Entry 5, Concurrent List, covers core family subjects. Consult affected groups, protect accrued rights, publish proposals and provide accessible registration. Uttarakhand in 2025 is a State illustration, not nationwide enactment.
 4. A common rule must be fair in effect, not simply identical in language.
 
@@ -1223,7 +1223,7 @@ Divorce under HMA? → competent court and decree
 
 1. A daughter was already a Class I heir. Coparcenary by birth was a distinct issue. Andhra Pradesh, Tamil Nadu, Karnataka and Maharashtra introduced State reforms. Kerala’s separate abolition model replaced joint holdings within scope with shares held in common.
 2. **Maharashtra, 22 June 1994:** §29-A gave equal birth and partition rights subject to its historical marriage and partition exceptions. Sections 29-B and 29-C concerned devolution and preferential acquisition.
-3. **Central, 9 September 2005:** substituted §6 gives equal birthright, liabilities and partition rights without the State’s prior-marriage exclusion. *Vineeta Sharma*: father need not be living on commencement. Protect qualifying pre-20 December 2004 dealings. Calculate the deceased’s interest, then apply succession. Bar new claims founded solely on pious obligation.
+3. **Central, 9 September 2005:** substituted §6 gives equal birthright, liabilities and partition rights without the State’s prior-marriage exclusion. *[Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)*: the father need not have been alive on 9 September 2005. Protect qualifying pre-20 December 2004 dealings. Calculate the deceased’s interest, then apply succession. Bar new claims founded solely on pious obligation.
 4. Mention omission of §§4(2), 23 and 24, expansion of Class I and express inclusion of women in §30. End by distinguishing a State restriction from the current central rule.
 
 ```text
@@ -1237,11 +1237,11 @@ Divorce under HMA? → competent court and decree
 
 ## Unit VI · cases in one line
 
-| Judgment | Fact cue | Point to write |
+| Case · open short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Abdul Jaleel | Former spouses disputed assets | Divorce did not oust qualifying property jurisdiction. |
-| Sarla Mudgal | Conversion to remarry | First marriage remained; UCC observations were not legislation. |
-| Vineeta Sharma · reuse I | Father had died | No survival condition; check earlier transactions. |
+| [Abdul Jaleel](Hindu-Law-Minimum-Cases.md#case-km) | Divorced spouses | The Family Court could hear their property dispute. |
+| [Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal) | Conversion to remarry | The first marriage continued. The Court did not create a UCC. |
+| [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) · reuse I | Father died earlier | Birthright does not depend on his survival. Check earlier protected transactions. |
 
 <a id="recap-6"></a>
 

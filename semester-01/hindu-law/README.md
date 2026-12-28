@@ -6,29 +6,33 @@ RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
 
 ## Study edition · all six units
 
-**84 paper options · 91 numbered Sony topics · 328 pages of unit notes.** The four separate revision books add 100 pages. Read the [six papers in Markdown](Hindu-Law-PYQs.md) for question wording. Use the [answer map](Hindu-Law-PYQ-Answer-Map.md) to jump from any question to its full answer, fast revision cue and page numbers.
+**84 paper options · 91 numbered Sony topics · 328 pages of unit notes.** The four separate revision books add 113 pages. Read the [six papers in Markdown](Hindu-Law-PYQs.md) for question wording. Use the [answer map](Hindu-Law-PYQ-Answer-Map.md) to jump from any question to its full answer, fast revision cue and page numbers.
+
+**[Simple case notes](Hindu-Law-Minimum-Cases.md)** · [Printable guide](Hindu-Law-Minimum-Cases.pdf) · [Find a case by topic](Hindu-Law-Minimum-Cases.md#case-finder) · [Yamanaji example](Hindu-Law-Minimum-Cases.md#case-cases1)
+
+Start with the **12 priority cases on pages 2–5** of the case guide. Page 6 is the recall chart. Each case has **Facts → Judgment → Principle**, a Roman Hindi memory trick with its English meaning, and a golden line. Select a case name in the unit tables or quick sheets to open the short note. In the case guide, select its title to read the judgment.
 
 [YouTube videos by chapter](#youtube) · [Printable QR card](Hindu-Law-YouTube-Recall.pdf)
 
 ### Two printable downloads
 
 1. **[One-page revision sheets · 6 pages](Hindu-Law-Quick-Sheets.pdf)** — one sheet per unit, in order. Footer numbers are the original unit-book pages.
-2. **[Complete study reader · 428 pages](Hindu-Law-Complete-Reader.pdf)** — download and open in a PDF reader. Start with a paper on the first page; select **Full** for the exam answer or **Fast** for its revision cue. The footer buttons open the question map, fast revision, sections, cases and unit sheets. Original judgments and source documents remain online links.
+2. **[Complete study reader · 441 pages](Hindu-Law-Complete-Reader.pdf)** — download and open in a PDF reader. Start with a paper on the first page; select **Full** for the exam answer or **Fast** for its revision cue. The footer buttons open the question map, fast revision, sections, cases and unit sheets. Original judgments and source documents remain online links.
 
 These are alternate views of the same material, **not extra study pages**. All ten source books remain available in Markdown and PDF below. The reader keeps each book’s own printed page numbers.
 
 | In the combined PDF | First physical page |
 |---|---:|
 | Question map · Fast revision · Sections · Cases | 1 · 24 · 70 · 92 |
-| Units I · II · III | 101 · 166 · 292 |
-| Units IV · V · VI | 322 · 362 · 405 |
+| Units I · II · III | 114 · 179 · 305 |
+| Units IV · V · VI | 335 · 375 · 418 |
 
 | Start here | Markdown | Printable PDF | What to open first |
 |---|---|---|---|
 | 1. Question and topic map | [All questions](Hindu-Law-PYQ-Answer-Map.md) | [23 pages](Hindu-Law-PYQ-Answer-Map.pdf) | [Repeated questions by marks](Hindu-Law-PYQ-Answer-Map.md#repeats) · [Practice choices](Hindu-Law-PYQ-Answer-Map.md#plan) · [Mixed questions](Hindu-Law-PYQ-Answer-Map.md#shared) |
 | 2. Fast revision | [All six units](Hindu-Law-Fast-Revision-All-Units.md) | [46 pages](Hindu-Law-Fast-Revision-All-Units.pdf) | 59 grouped topics, original prompts and six 30-second recaps. These are answer cues, not full essays. |
 | 3. Sections and amendments | [Memory guide](Hindu-Law-Section-Memory-and-Amendments.md) | [22 pages](Hindu-Law-Section-Memory-and-Amendments.pdf) | [Amendments](Hindu-Law-Section-Memory-and-Amendments.md#timeline) · [Cover-and-recall chart](Hindu-Law-Section-Memory-and-Amendments.md#memtest) |
-| 4. Case law | [Twelve core judgments](Hindu-Law-Minimum-Cases.md) | [9 pages](Hindu-Law-Minimum-Cases.pdf) | [Section 9 controversy](Hindu-Law-Minimum-Cases.md#shs) · [Recall chart](Hindu-Law-Minimum-Cases.md#test) · 20 optional decisions for specific issues. |
+| 4. Case law | [Twelve core judgments](Hindu-Law-Minimum-Cases.md) | [22 pages](Hindu-Law-Minimum-Cases.pdf) | [Section 9 controversy](Hindu-Law-Minimum-Cases.md#shs) · [Recall chart](Hindu-Law-Minimum-Cases.md#test) · [Case finder](Hindu-Law-Minimum-Cases.md#case-finder). The 32 optional cases and 11 background decisions or orders are for reference, not a memorisation list. |
 
 ### Full answers and quick-sheet pages
 

@@ -81,7 +81,7 @@ Support → claimant + statutory source + available fund
 | Dependants | §§21–28 | List, estate, amount, charge and transfer. |
 | Summary route | CrPC §125 / BNSS §144 | Separate remedy; disclose earlier orders. |
 
-**Cases:** Githa — “after” means absence. Ghisalal — silent attendance is not proof of consent. Rajnesh — disclose and adjust.
+**Cases:** [Githa](Hindu-Law-Minimum-Cases.md#case-gita) — a mother can act if the father is absent from care. [Ghisalal](Hindu-Law-Minimum-Cases.md#case-cons) — attendance alone is not consent. [Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj) — disclose earlier awards and avoid double payment.
 
 **Hindi:** *Kaun dega, kaun lega, kisko, kaise?* (Who gives, who takes, which child, how?)
 
@@ -117,17 +117,17 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 Use one relevant authority where it clarifies the issue. The age problem turns on the statute, not on remembering nine decisions. Distinguish the Hindu Minority and Guardianship Act (HMGA) from the Hindu Adoptions and Maintenance Act (HAMA).
 
-| Authority | Fact to remember | Proposition and limit |
+| Case · open its short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Githa Hariharan (1999) | Mother sought an investment for her child | After the father can include absence from effective care, not just death. 5.1.2. |
-| Madhegowda (2001) | Caregiver transferred land | Care alone cannot support a transfer. 5.1.5. |
-| Sri Narayan Bal (1996) | Minor had an undivided interest | Do not apply §8 mechanically to an adult manager’s sale. Authority still matters. |
-| Ghisalal (2011) | Wife present but silent | Attendance alone is not proof of consent. 5.2.1. |
-| Lakshman Singh Kothari (1961) | Giving and taking disputed | An alleged adoption failed for want of the required transfer. Use HAMA §11(vi) for the current rule. |
-| Shabnam Hashmi (2014) | Secular route to adoption | Separate statutory route irrespective of religion; not a general holding that adoption is a fundamental right. |
-| Sawan Ram (1967) | Adoption by a widow | Adoptive status and vested ownership are distinct. 5.2.2C. |
-| Abhilasha (2020) | Adult unmarried daughter | Separate HAMA remedy; do not extend summary jurisdiction by assumption. 5.2.3B. |
-| Rajnesh (2020) | Overlapping support awards | Disclosure and adjustment; use in Unit II too. 5.2.8. |
+| [Githa Hariharan (1999)](Hindu-Law-Minimum-Cases.md#case-gita) | Mother applied for a bond | She may act when the father takes no part in the child’s care, even if he is alive. 5.1.2. |
+| [Madhegowda (2001)](Hindu-Law-Minimum-Cases.md#case-de) | Relative sold a minor’s land | The sale failed. Looking after a child is not legal authority to sell the child’s land. 5.1.5. |
+| [Sri Narayan Bal (1996)](Hindu-Law-Minimum-Cases.md#case-alien) | Child had a share in joint land | No separate §8 permission was needed for that undivided interest. The manager still needs lawful grounds. 5.1.2. |
+| [Ghisalal (2011)](Hindu-Law-Minimum-Cases.md#case-cons) | Wife attended the adoption | Her presence alone did not prove consent. 5.2.1. |
+| [Lakshman Singh Kothari (1961)](Hindu-Law-Minimum-Cases.md#case-give) | Was the child actually handed over? | The adoption failed for lack of proof. Today, apply HAMA §11(vi). 5.2.1. |
+| [Shabnam Hashmi (2014)](Hindu-Law-Minimum-Cases.md#case-legal) | Adoption across religions | The Juvenile Justice route is open regardless of religion. The Court did not declare a fundamental right to adopt. 5.2.1B. |
+| [Sawan Ram (1967)](Hindu-Law-Minimum-Cases.md#case-relation) | Widow adopted a son | He joined the adoptive family. Adoption did not take away property someone already owned. 5.2.2C. |
+| [Abhilasha (2020)](Hindu-Law-Minimum-Cases.md#case-hmaint) | Adult unmarried daughter sought support | Her old §125 claim failed. She could still apply under HAMA §20(3). 5.2.3B. |
+| [Rajnesh (2020)](Hindu-Law-Minimum-Cases.md#case-raj) | Several maintenance claims | Disclose earlier orders and consider adjustment. Do not pay twice for the same need. 5.2.8. |
 
 [Back to the questions](#pyqs)
 
@@ -194,7 +194,7 @@ Actual care alone → no disposal power
 
 Identify the guardian, explain management powers and show what requires prior court permission.
 
-## Examination answer · 388 words
+## Examination answer · 397 words
 
 **1. Introduction.** The Hindu Minority and Guardianship Act, 1956 supplements the Guardians and Wards Act, 1890. Under Section 4 a guardian may care for a minor’s person, property or both. A minor has not completed eighteen years.
 
@@ -204,11 +204,12 @@ Identify the guardian, explain management powers and show what requires prior co
 
 ### 4. Githa Hariharan v. Reserve Bank of India (1999)
 
-**Facts:** The mother’s authority to act for her minor child was questioned when she sought a financial investment for the child.
+- **Facts:** A mother applied for a bond for her son. The RBI asked for the father’s signature or a guardianship certificate.
+- **Judgment:** The Supreme Court said “after the father” in Section 6 can mean his absence from the child’s care, not only his death.
+- **Principle:** A mother can act as natural guardian if the father is alive but unable or unwilling to care for the child.
 
-**Judgment:** The Supreme Court read “after” as including the father’s absence from the child’s affairs, not merely his death.
-
-**Principle:** A living but indifferent or unavailable father need not prevent the mother acting for the child.
+> **Memory Trick:** *Pita zinda, par dekhbhaal mein nahin.* (The father is alive but not caring for the child.)  
+> **Golden Line:** “After” can mean absence from care, not just death.
 
 **5. Ordinary powers.** Section 8 allows acts necessary, reasonable and proper for the minor’s benefit or protection of the estate. A guardian may collect income, protect title and arrange education and treatment. The guardian cannot bind the minor by a personal covenant (a personal contractual promise).
 
@@ -391,7 +392,7 @@ Authority limited by both Act and will
 
 Is managing a child’s affairs enough to authorise a sale?
 
-## Examination answer · 160 words
+## Examination answer · 156 words
 
 **1. Meaning.** De facto means in fact. A relative may look after a child and manage everyday affairs without a valid statutory appointment. De jure means by legal authority. The distinction matters when an adult claims power to bind the minor’s estate.
 
@@ -399,11 +400,12 @@ Is managing a child’s affairs enough to authorise a sale?
 
 ### 3. Madhegowda v. Ankegowda (2001)
 
-**Facts:** A conveyance of a minor’s property by a person acting without the required legal authority was challenged.
+- **Facts:** An elder sister sold property that included her minor sister’s share without legal authority.
+- **Judgment:** The Supreme Court held that the sale could not transfer the minor’s share.
+- **Principle:** Section 11 bars a person from selling a minor’s property merely because that person looks after the child. Such a transfer is void.
 
-**Judgment:** The Supreme Court rejected reliance on factual guardianship to sustain the transfer.
-
-**Principle:** A transfer prohibited by Section 11 is invalid. Do not confuse absence of power with an authorised natural guardian exceeding the limits of Section 8.
+> **Memory Trick:** *Dekhrekh ka matlab bechne ka haq nahin.* (Care does not give a right to sell.)  
+> **Golden Line:** A de facto guardian (someone acting as a guardian) cannot sell just because they provide care.
 
 **4. Related limit.** An adult manager’s authority over an undivided joint-family interest is a separate issue under Section 12.
 
@@ -446,7 +448,7 @@ Mere factual manager → §11 no authority from care alone
 
 What has to be proved about the adopter, giver, child and act of adoption?
 
-## Examination answer · 379 words
+## Examination answer · 393 words
 
 **1. Meaning and effect.** Adoption creates a legally recognised parent-child relationship. Under Section 5 of the Hindu Adoptions and Maintenance Act, 1956 an adoption contrary to Chapter II is void. Section 6 requires capacity and authority in the adopter, capacity in the giver, eligibility of the child and compliance with the other statutory conditions.
 
@@ -462,11 +464,12 @@ What has to be proved about the adopter, giver, child and act of adoption?
 
 ### 7. Ghisalal v. Dhapubai (2011)
 
-**Facts:** A wife attended an adoption ceremony but her consent was disputed.
+- **Facts:** A wife attended an adoption ceremony. Did her presence mean that she had agreed to the adoption?
+- **Judgment:** The Supreme Court held the adoption invalid. Her required consent had not been obtained.
+- **Principle:** Where Section 7 requires the wife’s consent, standing silently at the ceremony does not prove that she agreed.
 
-**Judgment:** The Supreme Court rejected reliance on her passive presence as proof of consent.
-
-**Principle:** Prove legally required consent; do not presume it from attendance alone.
+> **Memory Trick:** *Maujood thi, par haan kab kahi?* (She was there, but did she agree?)  
+> **Golden Line:** Presence alone is not proof of consent.
 
 **Conclusion:** All applicable requirements must coexist. A registration entry cannot cure a prohibited adoption.
 
@@ -824,7 +827,7 @@ Future intestacy → child may qualify as an heir
 
 Can adoption reopen the husband’s estate? Can the son later succeed to the widow’s own property?
 
-## Examination answer · 364 words
+## Examination answer · 382 words
 
 **1. Facts.** A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. The question does not state that the widow has died, left a will or transferred the property. Assume a valid adoption and that the property in question actually vested in her.
 
@@ -840,11 +843,12 @@ Can adoption reopen the husband’s estate? Can the son later succeed to the wid
 
 ### 7. Sawan Ram v. Kalawanti (1967)
 
-**Facts:** A widow’s adoption raised a question about the child’s status in the deceased husband’s family.
+- **Facts:** A widow adopted a boy. Was he also the son of her late husband?
+- **Judgment:** The Supreme Court said yes. The boy became the adopted son of her late husband as well.
+- **Principle:** Adoption creates family ties. Under Section 12(c) of the Hindu Adoptions and Maintenance Act, it does not take away property another person already owns.
 
-**Judgment:** The Supreme Court recognised the adoptive family relationship.
-
-**Principle:** Membership of the adoptive family is consistent with protecting property that had already vested.
+> **Memory Trick:** *Naya rishta, purana haq barkaraar.* (New family ties do not erase earlier rights.)  
+> **Golden Line:** Adoption changes family status without reopening ownership already settled.
 
 **Conclusion:** No immediate divesting in 2010; yes, he can inherit from the widow later if succession opens in his favour.
 
@@ -979,7 +983,7 @@ Remarriage → §19 obligation ends
 
 Does turning eighteen always terminate a daughter’s claim? Who can claim as a parent?
 
-## Examination answer · 158 words
+## Examination answer · 167 words
 
 **1. Section 20.** A Hindu has a duty during life to maintain children born within or outside marriage and aged or infirm parents. A minor child may claim against either father or mother. Parent includes a childless stepmother for this section.
 
@@ -987,11 +991,12 @@ Does turning eighteen always terminate a daughter’s claim? Who can claim as a 
 
 ### 3. Abhilasha v. Parkash (2020)
 
-**Facts:** An unmarried daughter sought continued support after majority in summary criminal procedure proceedings.
+- **Facts:** An unmarried daughter asked for maintenance after turning eighteen under the former Section 125 CrPC.
+- **Judgment:** The Supreme Court dismissed her appeal but left her free to apply under Section 20(3) of the Hindu Adoptions and Maintenance Act.
+- **Principle:** An unmarried adult daughter who cannot support herself may claim under that Act. A different remedy has its own conditions.
 
-**Judgment:** The Supreme Court dismissed the appeal but left her free to pursue the appropriate Section 20(3) remedy.
-
-**Principle:** A substantive personal-law claim does not automatically enlarge the jurisdiction or eligibility rules of a different statutory proceeding.
+> **Memory Trick:** *Haq hai toh sahi dhaara chuno.* (Choose the right section for the claim.)  
+> **Golden Line:** A right under Section 20(3) does not automatically give relief under the old Section 125.
 
 **Conclusion:** Always identify the claimant, age, resources and correct legal route before concluding that maintenance ends.
 
@@ -1030,7 +1035,7 @@ Aged or infirm parent without means → §20(3)
 
 Which remedy fits an existing marriage, pending proceedings, a decree, neglect or domestic violence?
 
-## Examination answer · 363 words
+## Examination answer · 377 words
 
 **1. Introduction.** Maintenance is legal support for reasonable needs such as food, clothing, residence and medical care. A wife’s remedy depends on her circumstances. Different enactments serve different purposes and their conditions should be considered separately.
 
@@ -1046,11 +1051,12 @@ Which remedy fits an existing marriage, pending proceedings, a decree, neglect o
 
 ### 7. Rajnesh v. Neha (2020)
 
-**Facts:** A maintenance dispute exposed delays and overlapping claims under different statutes.
+- **Facts:** A wife and child sought maintenance. The dispute showed how delays and overlapping claims could cause unfairness.
+- **Judgment:** The Supreme Court required financial disclosure. Parties must reveal earlier claims and orders so the court can consider adjusting the amount.
+- **Principle:** Different laws may offer support, but the same need should not be paid for twice.
 
-**Judgment:** The Supreme Court required financial disclosure, disclosure of earlier proceedings and consideration of adjustment of earlier awards.
-
-**Principle:** Multiple remedies do not justify duplicate recovery of the same support.
+> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
+> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
 
 **Conclusion:** Select the correct provision, prove its requirements and disclose existing orders so the court can assess a fair amount.
 
@@ -1301,25 +1307,27 @@ Sufficient means + neglect + eligible claimant → possible order
 
 How do courts prevent double recovery without denying a valid legal remedy?
 
-## Examination answer · 154 words
+## Examination answer · 173 words
 
 **1. Problem.** Several statutes can address support for the same family. The court must distinguish the source of entitlement, the forum and the amount. A previous order is relevant but does not by itself eliminate every other remedy.
 
 ### 2. Rajnesh v. Neha (2020)
 
-**Facts:** A dispute about interim support exposed problems of delay, inconsistent financial information and overlapping proceedings.
+- **Facts:** A wife and child sought maintenance. The dispute showed how delays and overlapping claims could cause unfairness.
+- **Judgment:** The Supreme Court required financial disclosure and details of earlier claims. It directed courts to consider adjustment and normally award maintenance from the application date.
+- **Principle:** Tell the next court about earlier orders. To change an existing order, apply in the proper proceeding.
 
-**Judgment:** The Supreme Court directed financial disclosure, disclosure of previous proceedings, consideration of adjustment and maintenance ordinarily from the application date.
-
-**Principle:** A subsequent court must consider what has already been granted. Seek alteration of an earlier order in the proper proceeding.
+> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
+> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
 
 ### 3. Abhilasha v. Parkash (2020)
 
-**Facts:** An unmarried daughter sought support after majority under the former summary provision.
+- **Facts:** An unmarried daughter asked for maintenance after turning eighteen under the former Section 125 CrPC.
+- **Judgment:** The Supreme Court dismissed her appeal but left her free to apply under Section 20(3) of the Hindu Adoptions and Maintenance Act.
+- **Principle:** An unmarried adult daughter who cannot support herself may claim under that Act. A different remedy has its own conditions.
 
-**Judgment:** The Court left her free to pursue the personal-law remedy and dismissed the appeal.
-
-**Principle:** A right under Section 20(3) of the 1956 Act must be pursued through the proper route.
+> **Memory Trick:** *Haq hai toh sahi dhaara chuno.* (Choose the right section for the claim.)  
+> **Golden Line:** A right under Section 20(3) does not automatically give relief under the old Section 125.
 
 **Conclusion:** Choose the statute carefully, disclose the evidence and explain any additional unmet need.
 
@@ -1354,9 +1362,12 @@ A minor, Kavya, lives with her mother and aunt. The family owns some property to
 
 **Sri Narayan Bal v. Sridhar Sutar (1996)**
 
-- **Facts:** A transfer of joint family property was challenged because a minor had an undivided interest and permission under Section 8 had not been obtained.
-- **Judgment:** The Supreme Court held that Section 8 permission was not required for that interest in the circumstances under the adult family management rule.
-- **Principle:** A Karta’s power and the natural guardian’s statutory power concern different proprietary situations. This is not a licence for a Karta to sell for personal luxury.
+- **Facts:** A family sold joint land. A minor had an undivided share, and no prior court permission had been taken under Section 8.
+- **Judgment:** The Supreme Court held that Section 8 permission was not required for that share under adult family management.
+- **Principle:** A manager dealing with joint property is different from a natural guardian selling a minor’s separate land. The manager still needs legal authority.
+
+> **Memory Trick:** *Pehle dekho, zameen kiski?* (First check whose land it is.)  
+> **Golden Line:** The type of property and the seller’s role decide which rule applies.
 
 ### Lease test · use “or”
 
@@ -1412,15 +1423,23 @@ If neither threshold is exceeded: examine other restrictions.
 
 **Lakshman Singh Kothari v. Rup Kanwar (1961)**
 
-- **Facts:** The alleged adopted son relied on arrangements said to constitute giving and taking.
-- **Judgment:** The Supreme Court held the claimed adoption was not proved and dismissed the appeal.
-- **Principle:** A real act of transfer is essential. For a modern HAMA answer apply §11(vi); do not require a particular religious formula or datta homam.
+- **Facts:** A boy was received so he could be sent to school. He later claimed that he had been adopted.
+- **Judgment:** The Supreme Court rejected the claim. No one had actually given and taken him in adoption.
+- **Principle:** The transfer must be for adoption. Today, Section 11(vi) requires actual giving and taking, but no particular religious formula is essential.
+
+> **Memory Trick:** *Padhne bheja, god nahin diya.* (He was sent to study, not given in adoption.)  
+> **Golden Line:** Handing over a child for another purpose is not adoption.
 
 **Shabnam Hashmi v. Union of India (2014)**
 
-- **Facts:** The petitioner raised the availability of adoption beyond personal-law restrictions.
-- **Judgment:** The Court recognised the enabling secular route under the then Juvenile Justice law. It did not declare a freestanding fundamental right to adopt.
-- **Principle:** State the statutory route before testing eligibility. Under the current Juvenile Justice Act, §56 distinguishes adoption under that framework from adoption under HAMA. Inter-country cases require their own statutory process. Do not substitute a private deed for the required process.
+- **Facts:** The petitioner asked whether people could adopt even if their personal law did not provide for adoption.
+- **Judgment:** The Supreme Court confirmed that the Juvenile Justice law offered a route open to people of all religions.
+- **Principle:** This was a statutory choice. The Court did not declare adoption a fundamental right or make this route compulsory for everyone.
+
+> **Memory Trick:** *Dharam alag, kanooni raasta sabke liye.* (Different faiths, one legal route open to all.)  
+> **Golden Line:** A statutory option to adopt is different from a fundamental right to adopt.
+
+**Today:** Section 56 of the Juvenile Justice Act keeps HAMA adoptions separate. Inter-country adoptions must follow the statutory process. A private deed cannot replace it.
 
 **Current forum distinction:** For adoption orders under the amended JJ framework check §61 and the District Magistrate. HAMA §9 court permission for a guardian giving a child is a different question.
 

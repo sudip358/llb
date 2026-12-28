@@ -84,15 +84,15 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 
 **Hindi:** *Paanch mein shartein, saat mein rasmein, aath mein saboot.* (Five sets conditions, seven covers ceremonies, eight provides evidence.)
 
-**Case:** Dolly Rani (2024) · Documents without the required ceremonies did not make the parties husband and wife.
+**Case:** [Dolly Rani](Hindu-Law-Minimum-Cases.md#case-dolly) (2024) · A certificate cannot replace required wedding ceremonies.
 
 **Exam distinction:** Under Section 11 remember 1–4–5. A breach of Section 5(ii) is a ground under Section 12, not Section 11. Do not treat every age violation as automatically void.
 
-**2.9 · Winter 2025 Q4:** Section 11 declares (145); Section 12 annuls (IMFP). Yamunabai: first marriage continued, second void. Section 16 protects qualifying children.
+**2.9 · Winter 2025 Q4:** Section 11 declares (145); Section 12 annuls (IMFP). [Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu): first marriage continued, second void. Section 16 protects qualifying children.
 
-**2.6–2.7 · Section 9:** Prove withdrawal; the withdrawing spouse proves the excuse. Sareetha: no. Harvinder: yes. Saroj Rani: upheld; no physical force.
+**2.6–2.7 · Section 9:** Prove withdrawal; the withdrawing spouse proves the excuse. [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree): no. [Harvinder](Hindu-Law-Minimum-Cases.md#case-harv): yes. [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj): upheld; no physical force.
 
-**[2.8](#separation):** Section 10 preserves marriage. Section 13A limits substitution, not direct petitions. Dastane: cruelty condoned. [5 marks](#separation-short)
+**[2.8](#separation):** Section 10 preserves marriage. Section 13A limits substitution, not direct petitions. [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane): cruelty proved but forgiven. [5 marks](#separation-short)
 
 **Divorce:** 8 common grounds, 2 post-decree grounds, 4 for wives. §13B: one year apart; six-month wait may be waived. §15: check appeal. **Support:** §24 during, §25 at or after decree. **Dowry:** test the demand and marriage connection.
 
@@ -247,7 +247,7 @@ Remember that registration is evidence of marriage, not a substitute for its sol
 
 # Actual Examination Answer — 10 Marks
 
-**Word count: 391 words**
+**Word count: 392 words**
 
 ## 1. Introduction
 
@@ -315,11 +315,12 @@ A certificate cannot replace essential ceremonies.
 
 ## 10. Landmark Case — Dolly Rani v. Manish Kumar Chanchal (2024)
 
-**Facts:** The parties obtained marriage documents without performing the applicable marriage ceremonies.
+- **Facts:** A couple registered their marriage without performing the required Hindu wedding ceremonies.
+- **Judgment:** The Supreme Court held that they had not become husband and wife.
+- **Principle:** Registration under Section 8 helps prove a marriage. It cannot replace the ceremonies required by Section 7.
 
-**Judgment:** The Supreme Court declared that they had not acquired the status of husband and wife.
-
-**Principle:** Registration records a marriage; it does not create one without solemnisation under Section 7.
+> **Memory Trick:** *Kaagaz tha, rasmein nahin.* (They had a document, but no required rites.)  
+> **Golden Line:** A certificate cannot create a marriage that never took place.
 
 ## 11. Conclusion
 
@@ -518,9 +519,7 @@ Their marriage is prohibited unless a valid custom governing each of them permit
 
 ### Reuse from Unit I
 
-Remember the principle from **Yamanaji Jadhav**: a claimed custom must be properly established.
-
-However, that case specifically concerned customary divorce, not cousin marriage. Use it for the evidentiary principle rather than as a direct marriage-validity judgment.
+**[Yamanaji Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1)** concerned a divorce custom, not a marriage between cousins. Use it to show that the person relying on a custom must state and prove it.
 
 ---
 
@@ -675,29 +674,14 @@ It helps establish marital status in matters such as:
 
 **Supreme Court | 19 April 2024 | 2024 INSC 355**
 
-## 1. Facts
+**Issue:** Can registration alone replace the required wedding ceremonies?
 
-The parties obtained documents certifying their marriage and registered it.
+- **Facts:** A couple registered their marriage without performing the required Hindu wedding ceremonies.
+- **Judgment:** The Supreme Court held that they had not become husband and wife.
+- **Principle:** Registration under Section 8 helps prove a marriage. It cannot replace the ceremonies required by Section 7.
 
-However, they had not actually performed the applicable Hindu marriage ceremonies.
-
-A dispute subsequently arose concerning their marital relationship.
-
-## 2. Legal Issue
-
-Whether registration alone creates a valid Hindu marriage without performing the essential ceremonies.
-
-## 3. Judgment
-
-The Supreme Court held that:
-
-1. A Hindu marriage must be solemnised according to Section 7.
-2. Registration under Section 8 cannot replace essential marriage ceremonies.
-3. Since the necessary ceremonies had not been performed, the parties had not acquired the legal status of husband and wife.
-
-## 4. Principle
-
-Registration facilitates proof of an existing marriage. It cannot independently create a valid Hindu marriage without solemnisation.
+> **Memory Trick:** *Kaagaz tha, rasmein nahin.* (They had a document, but no required rites.)  
+> **Golden Line:** A certificate cannot create a marriage that never took place.
 
 ## Case Flowchart
 
@@ -712,12 +696,6 @@ Registration facilitates proof of an existing marriage. It cannot independently 
                        ↓
           No Valid Hindu Marriage
 ```
-
-🧠 **Memory:** Dolly → Documents → No ceremony.
-
-> Documents the, lekin shaadi ki rasmein nahi hui.
-
-(There were documents, but the marriage ceremonies were not performed.)
 
 ## Case Reuse Strategy
 
@@ -784,7 +762,7 @@ This table will also prepare us for the next answer on void and voidable marriag
 | 4 | Sections 3(f) and 3(g) — Relationships |
 | 5 | Section 7 — Ceremonies |
 | 6 | Section 8 — Registration |
-| 7 | Dolly Rani judgment |
+| 7 | [Dolly Rani](Hindu-Law-Minimum-Cases.md#case-dolly) judgment |
 | 8 | Conclusion |
 
 **Only one priority new judgment is required for this answer.**
@@ -809,7 +787,7 @@ This table will also prepare us for the next answer on void and voidable marriag
 | Registration | Section 8 |
 | Void | Section 11 — 1, 4, 5 |
 | Voidable | Section 12 — 5(ii) |
-| Case | Dolly Rani (2024) |
+| Case | [Dolly Rani](Hindu-Law-Minimum-Cases.md#case-dolly) (2024) |
 | Child marriage | PCMA, 2006 |
 
 ### Master Hindi Memory Trick
@@ -899,7 +877,7 @@ Before memorising anything, understand this distinction.
 
 # Actual Examination Answer — 10 Marks
 
-**Word count: 379 words, excluding headings and list numbers.**
+**Word count: 374 words, excluding headings and list numbers.**
 
 ## 1. Introduction
 
@@ -963,11 +941,12 @@ There must have been no marital intercourse with the petitioner's consent after 
 
 ## 5. Landmark Case — Yamunabai Anantrao Adhav v. Anantrao Shivram Adhav (1988)
 
-**Facts:** A woman married a man whose first lawful marriage continued.
+- **Facts:** Yamunabai married a man whose first lawful marriage had not ended. She later claimed maintenance.
+- **Judgment:** The Supreme Court held the second marriage void. Her claim as a wife under the old Section 125 CrPC failed.
+- **Principle:** Under Sections 5(i) and 11, this second marriage was void from the start. No earlier court declaration was needed.
 
-**Judgment:** The Supreme Court held the second marriage void without requiring a prior declaration of nullity.
-
-**Principle:** Section 11 invalidity exists independently of a court decree.
+> **Memory Trick:** *Pehli shaadi kaayam, doosri amaanya.* (The first marriage continued, so the second was void.)  
+> **Golden Line:** A court order confirms the invalidity; the marriage was void from the start.
 
 ## 6. Conclusion
 
@@ -1358,28 +1337,14 @@ Remember Rahul and Priya in three different situations.
 
 **Supreme Court | AIR 1988 SC 644**
 
-## 1. Facts
+**Issue:** Did a court have to declare the second marriage void before treating it as invalid?
 
-1. Yamunabai married a man according to Hindu rites.
-2. The man already had a living wife.
-3. His first marriage had not been legally dissolved.
-4. A maintenance dispute subsequently arose.
+- **Facts:** Yamunabai married a man whose first lawful marriage had not ended. She later claimed maintenance.
+- **Judgment:** The Supreme Court held the second marriage void. Her claim as a wife under the old Section 125 CrPC failed.
+- **Principle:** Under Sections 5(i) and 11, this second marriage was void from the start. No earlier court declaration was needed.
 
-## 2. Legal Issue
-
-Whether the second marriage was legally valid and whether a separate declaration of nullity was essential before treating it as void.
-
-## 3. Judgment
-
-The Supreme Court held that:
-
-1. The second marriage violated Section 5(i).
-2. It was void under Section 11.
-3. A prior formal declaration of nullity was not essential for recognising its invalidity.
-
-## 4. Principle
-
-A marriage falling within Section 11 is void from its inception (beginning).
+> **Memory Trick:** *Pehli shaadi kaayam, doosri amaanya.* (The first marriage continued, so the second was void.)  
+> **Golden Line:** A court order confirms the invalidity; the marriage was void from the start.
 
 ## Case Flowchart
 
@@ -1394,8 +1359,6 @@ A marriage falling within Section 11 is void from its inception (beginning).
                        ↓
              Void From Beginning
 ```
-
-🧠 **Memory:** Yamunabai → Second wife → Void marriage.
 
 ### Case Reuse Strategy
 
@@ -1491,7 +1454,7 @@ See [Section 16 and succession](#a2-14) for the full answer.
 | Time restrictions | Section 12(2) |
 | Children's legitimacy | Section 16 |
 | Bigamy | Section 17 |
-| Case | Yamunabai (1988) |
+| Case | [Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu) (1988) |
 
 ## Master Memory Diagram
 
@@ -1522,13 +1485,13 @@ See [Section 16 and succession](#a2-14) for the full answer.
 
 | Case | Year | Memory | Application |
 |---|---:|---|---|
-| Yamanaji Jadhav | 2002 | Prove custom | Reuse Unit I |
-| Dolly Rani | 2024 | Certificate without ceremony | 2.4, 2.5 |
-| Yamunabai | 1988 | Second marriage | 2.4, 2.9 |
-| T. Sareetha | 1983 | Privacy challenge; struck down | 2.6 · AP High Court |
-| Harvinder Kaur | 1983 | Companionship, not compulsion | 2.6 · Delhi High Court |
-| Saroj Rani | 1984 | Consent decree; upheld | 2.6–2.7 · Supreme Court |
-| Dastane | 1975 | Cruelty condoned; relief refused | 2.8 · Proof and condonation |
+| [Yamanaji Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | 2002 | Prove custom | Reuse Unit I |
+| [Dolly Rani](Hindu-Law-Minimum-Cases.md#case-dolly) | 2024 | Certificate without ceremony | 2.4, 2.5 |
+| [Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu) | 1988 | Second marriage | 2.4, 2.9 |
+| [T. Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | 1983 | Privacy challenge; struck down | 2.6 · AP High Court |
+| [Harvinder Kaur](Hindu-Law-Minimum-Cases.md#case-harv) | 1983 | Companionship, not compulsion | 2.6 · Delhi High Court |
+| [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | 1984 | Consent decree; upheld | 2.6–2.7 · Supreme Court |
+| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) | 1975 | Cruelty condoned; relief refused | 2.8 · Proof and condonation |
 
 **Only one new priority judgment for Section 2.9 — Yamunabai.**
 
@@ -1618,7 +1581,7 @@ The same remedy is available to Priya if Rahul withdraws without reasonable excu
 
 # Actual Examination Answer — 10 Marks
 
-**Word count: 375 words, excluding headings.**
+**Word count: 401 words, excluding headings.**
 
 ## 1. Meaning and Object
 
@@ -1652,27 +1615,30 @@ The challenge concerned equality under Article 14 and personal liberty, dignity 
 
 ### A. T. Sareetha v. T. Venkata Subbaiah (1983)
 
-**Facts:** A husband sought restitution against his wife.
+- **Facts:** A husband asked the court to order his wife to return. She challenged Section 9.
+- **Judgment:** The Andhra Pradesh High Court struck down Section 9 under Articles 14 and 21 and stopped his petition.
+- **Principle:** The court said the law was unfair and interfered with privacy and bodily autonomy (control over one’s own body).
 
-**Judgment:** The Andhra Pradesh High Court struck down Section 9.
+> **Memory Trick:** *Sareetha mein privacy ke liye naa.* (In Sareetha, the court said no to protect privacy.)  
+> **Golden Line:** This was the High Court’s view. The Supreme Court later upheld Section 9.
 
-**Principle:** Judicial pressure to resume intimate life could violate privacy and bodily autonomy (control over one's body).
+### B. Harvinder Kaur v. Harmander Singh Choudhry (1983)
 
-### B. Harvinder Kaur v. Harmander Singh (1983)
+- **Facts:** A wife appealed against an order to resume married life with her husband.
+- **Judgment:** The Delhi High Court upheld Section 9 and dismissed her appeal.
+- **Principle:** The aim is to restore companionship. A court cannot force sexual relations.
 
-**Facts:** A wife appealed against a restitution decree obtained by her husband.
-
-**Judgment:** The Delhi High Court upheld Section 9.
-
-**Principle:** Restoring companionship is different from compelling sexual intercourse.
+> **Memory Trick:** *Saath ka aadesh, zabardasti nahin.* (An order to live together does not allow force.)  
+> **Golden Line:** Harvinder upheld Section 9 by distinguishing companionship from forced intimacy.
 
 ### C. Saroj Rani v. Sudarshan Kumar Chadha (1984)
 
-**Facts:** The wife obtained a restitution decree by consent. The husband later sought divorce after marital life did not resume.
+- **Facts:** The wife obtained a Section 9 order by consent. The couple did not reunite, and the husband sought divorce.
+- **Judgment:** The Supreme Court upheld Section 9 under Articles 14 and 21 and confirmed the divorce.
+- **Principle:** The aim is reconciliation, not forced intimacy. Under Order XXI Rule 32 CPC, deliberate disobedience despite a chance to comply may lead to attachment of property, not physical force.
 
-**Judgment:** The Supreme Court upheld Section 9 against challenges under Articles 14 and 21.
-
-**Principle:** The remedy gives spouses an opportunity to reconcile. Under Order XXI Rule 32 of the Code of Civil Procedure, wilful disobedience despite an opportunity to comply may lead to attachment of property, not physical compulsion.
+> **Memory Trick:** *Sulha ka mauka, zabardasti nahin.* (A chance to reconcile, not a licence to force.)  
+> **Golden Line:** The Supreme Court upheld restitution, not forced intimacy.
 
 ## 5. Conclusion
 
@@ -1967,21 +1933,12 @@ However, this question specifically requires landmark judgments and involves con
 
 **Andhra Pradesh High Court | AIR 1983 AP 356**
 
-### Facts
+- **Facts:** A husband asked the court to order his wife to return. She challenged Section 9.
+- **Judgment:** The Andhra Pradesh High Court struck down Section 9 under Articles 14 and 21 and stopped his petition.
+- **Principle:** The court said the law was unfair and interfered with privacy and bodily autonomy (control over one’s own body).
 
-1. The husband filed a petition for restitution of conjugal rights.
-2. The wife challenged the constitutional validity of Section 9.
-3. She argued that the remedy interfered with her personal freedom and privacy.
-
-### Judgment
-
-The Andhra Pradesh High Court declared Section 9 unconstitutional.
-
-The Court considered judicial interference with intimate personal decisions a violation of constitutional protections.
-
-### Principle
-
-Marriage does not extinguish an individual's right to privacy, dignity and bodily autonomy.
+> **Memory Trick:** *Sareetha mein privacy ke liye naa.* (In Sareetha, the court said no to protect privacy.)  
+> **Golden Line:** This was the High Court’s view. The Supreme Court later upheld Section 9.
 
 ```text
           Husband Seeks Restitution
@@ -1995,8 +1952,6 @@ Marriage does not extinguish an individual's right to privacy, dignity and bodil
             Section 9 Unconstitutional
 ```
 
-🧠 **Memory: Sareetha said NO.**
-
 This was the High Court's view, not the final Supreme Court position.
 
 [Verified Judgment — T. Sareetha](https://indiankanoon.org/doc/1987982/)
@@ -2007,21 +1962,12 @@ This was the High Court's view, not the final Supreme Court position.
 
 **Delhi High Court | AIR 1984 Delhi 66**
 
-### Facts
+- **Facts:** A wife appealed against an order to resume married life with her husband.
+- **Judgment:** The Delhi High Court upheld Section 9 and dismissed her appeal.
+- **Principle:** The aim is to restore companionship. A court cannot force sexual relations.
 
-1. The husband sought restitution of conjugal rights.
-2. The trial court granted the decree.
-3. The wife challenged the decree before the Delhi High Court.
-
-### Judgment
-
-The Delhi High Court disagreed with the Andhra Pradesh High Court and upheld Section 9.
-
-It distinguished restoration of marital companionship from compulsory sexual intercourse.
-
-### Principle
-
-The object of restitution is the restoration of marital society and companionship, rather than physical compulsion.
+> **Memory Trick:** *Saath ka aadesh, zabardasti nahin.* (An order to live together does not allow force.)  
+> **Golden Line:** Harvinder upheld Section 9 by distinguishing companionship from forced intimacy.
 
 ```text
             Husband Seeks Restitution
@@ -2035,8 +1981,6 @@ The object of restitution is the restoration of marital society and companionshi
                Section 9 Valid
 ```
 
-🧠 **Memory: Harvinder said YES.**
-
 **Year clarification:** The judgment was delivered in November 1983 and reported in AIR 1984 Delhi 66.
 
 [Verified Judgment — Harvinder Kaur](https://indiankanoon.org/doc/191703/)
@@ -2049,28 +1993,12 @@ The object of restitution is the restoration of marital society and companionshi
 
 This is the most important judgment for the examination.
 
-### Facts
+- **Facts:** The wife obtained a Section 9 order by consent. The couple did not reunite, and the husband sought divorce.
+- **Judgment:** The Supreme Court upheld Section 9 under Articles 14 and 21 and confirmed the divorce.
+- **Principle:** Section 9 gives spouses a chance to reconcile. It does not allow physical force.
 
-1. The wife filed a petition for restitution of conjugal rights.
-2. A decree was passed with the husband's consent.
-3. Marital life was not restored.
-4. The husband subsequently sought divorce.
-5. The constitutional validity of Section 9 was considered by the Supreme Court.
-
-### Judgment
-
-The Supreme Court upheld Section 9.
-
-It held that:
-
-1. The provision serves the social purpose of preventing the breakdown of marriage.
-2. It gives spouses an opportunity to reconcile.
-3. Properly understood, the remedy does not violate Articles 14 and 21.
-4. Its enforcement does not authorise physical compulsion.
-
-### Principle
-
-Restitution of conjugal rights is a constitutionally permissible civil remedy intended to encourage reconciliation.
+> **Memory Trick:** *Sulha ka mauka, zabardasti nahin.* (A chance to reconcile, not a licence to force.)  
+> **Golden Line:** The Supreme Court upheld restitution, not forced intimacy.
 
 ```text
            Wife Files Section 9 Petition
@@ -2085,8 +2013,6 @@ Restitution of conjugal rights is a constitutionally permissible civil remedy in
                         ↓
                 Section 9 Upheld
 ```
-
-🧠 **Memory: Saroj Rani gave the Supreme Court's YES.**
 
 [Verified Supreme Court Judgment — Saroj Rani](https://indiankanoon.org/doc/1382895/)
 
@@ -2128,9 +2054,9 @@ Restitution of conjugal rights is a constitutionally permissible civil remedy in
 
 | Letter | Case | Court | Decision |
 |---|---|---|---|
-| **S** | Sareetha | Andhra Pradesh HC | ❌ Invalid |
-| **H** | Harvinder Kaur | Delhi HC | ✅ Valid |
-| **S** | Saroj Rani | Supreme Court | ✅ Valid |
+| **S** | [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | Andhra Pradesh HC | Invalid |
+| **H** | [Harvinder Kaur](Hindu-Law-Minimum-Cases.md#case-harv) | Delhi HC | Valid |
+| **S** | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Supreme Court | Valid |
 
 ### Hindi Memory Story
 
@@ -2140,13 +2066,17 @@ Restitution of conjugal rights is a constitutionally permissible civil remedy in
 
 (Sareetha rejected the provision, Harvinder upheld it, and Saroj Rani established the Supreme Court's position.)
 
-**Remember: NO → YES → YES.**
+**Remember: NO → YES → YES.** · [Later challenge](#privacy-challenge)
+
+<a id="privacy-challenge"></a>
 
 ### Modern Constitutional Development
 
-The right to privacy has received further constitutional recognition, and Section 9 has faced a fresh constitutional challenge in *Ojaswa Pathak v. Union of India*.
+**Ojaswa Pathak v. Union of India · a challenge, not a ruling**
 
-The [Supreme Court Observer case tracker](https://www.scobserver.in/cases/ojaswa-pathak-union-of-india-challenge-to-restitution-of-conjugal-rights-case-background/) lists that challenge as pending. For examination purposes, distinguish this continuing debate from the verified holding in *Saroj Rani*.
+- **Petition:** The petitioners questioned whether a court order to resume married life violates equality and privacy.
+- **Status:** The [Supreme Court Observer case tracker](https://www.scobserver.in/cases/ojaswa-pathak-union-of-india-challenge-to-restitution-of-conjugal-rights-case-background/) lists this challenge as pending. Do not quote the petition as a final judgment.
+- **Exam point:** Cite *Saroj Rani* for the Supreme Court decision upholding Section 9.
 
 ---
 
@@ -2297,9 +2227,9 @@ Do not spend most of this answer explaining ordinary matrimonial procedure. The 
 | Defences | CARE |
 | Constitutional articles | 14 and 21 |
 | Leading cases | SHS |
-| Sareetha | ❌ Invalid |
-| Harvinder | ✅ Valid |
-| Saroj Rani | ✅ Valid |
+| [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | Invalid |
+| [Harvinder](Hindu-Law-Minimum-Cases.md#case-harv) | Valid |
+| [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Valid |
 | Enforcement | Order XXI Rule 32 CPC |
 | Reconciliation | Section 23 |
 | Divorce after non-restitution | Section 13(1A)(ii) |
@@ -3058,25 +2988,12 @@ Where cohabitation has not resumed for one year or more after a decree of judici
 
 We need one directly relevant judgment for judicial separation and cruelty.
 
-## 1. Facts
+- **Facts:** A husband sought judicial separation for cruelty. He had later forgiven his wife and resumed married life.
+- **Judgment:** The Supreme Court found cruelty but refused separation. He had condoned it, and no later conduct revived it.
+- **Principle:** Use the civil test: is the allegation more likely true than not? Condonation means forgiveness and restoring the marital relationship.
 
-1. Dr. Dastane sought judicial separation from his wife.
-2. He alleged that she had subjected him to cruelty.
-3. The dispute concerned whether cruelty had been established and whether the conduct had subsequently been condoned.
-
-## 2. Judgment
-
-The Supreme Court held that:
-
-1. Matrimonial proceedings are civil proceedings.
-2. Facts are generally proved through a preponderance of probabilities (the fact is more likely to be true than not).
-3. The wife's conduct amounted to cruelty under the law then applicable.
-4. However, the husband had condoned the cruelty, and subsequent conduct did not revive it.
-5. The husband was therefore not entitled to the relief sought on that ground.
-
-## 3. Principle
-
-Cruelty must be established according to the civil standard of proof. Condonation of matrimonial misconduct can affect entitlement to relief.
+> **Memory Trick:** *Zulm saabit, par maafi ke baad rishta bahaal.* (Cruelty was proved, but the couple had reconciled.)  
+> **Golden Line:** Proving cruelty does not guarantee relief if it was condoned and never revived.
 
 ## Case Flowchart
 
@@ -3093,12 +3010,6 @@ Cruelty must be established according to the civil standard of proof. Condonatio
                      ↓
                 Relief Refused
 ```
-
-### Memory Trick
-
-> Dastane mein cruelty thi, lekin maaf bhi kar diya tha.
-
-(In Dastane, cruelty was established, but it had been condoned.)
 
 **Historical qualification:** The judgment preceded the 1976 amendment. Use it for cruelty, condonation and the civil standard of proof, not as a verbatim statement of the present statutory grounds.
 
@@ -3119,10 +3030,10 @@ Cruelty must be established according to the civil standard of proof. Condonatio
 
 Yes, but only for the relevant connection.
 
-| Dastane | Saroj Rani |
+| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) |
 |---|---|
 | Judicial separation and cruelty | Restitution of conjugal rights |
-| Condonation | Non-restitution following decree |
+| Condonation (forgiveness and reunion) | No reunion after the court order |
 | Civil standard of proof | Divorce under Section 13(1A)(ii) |
 | 1975 | 1984 |
 
@@ -3264,7 +3175,7 @@ We have now covered several important time periods across Unit II.
 | Examination | What to Emphasise |
 |---|---|
 | Winter 2024 Q4 — 10 marks | Comparison table, common grounds, Section 13(1A), Section 13A exceptions |
-| November 2023 Q3 — 10 marks | Eight common grounds, four additional grounds, Dastane case |
+| November 2023 Q3 — 10 marks | Eight common grounds, four additional grounds, [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) case |
 | Summer 2024 Q1(c) — 5 marks | Meaning, grounds, effects, cancellation and one-year rule |
 
 ---
@@ -3286,8 +3197,8 @@ We have now covered several important time periods across Unit II.
 | Desertion | 2 years |
 | Missing spouse | 7 years |
 | Divorce after separation decree | 1 year or more without resumption |
-| Landmark case | Dastane, 1975 |
-| Reusable case | Saroj Rani, 1984 |
+| Landmark case | [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane), 1975 |
+| Reusable case | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj), 1984 |
 
 ## Master Hindi Memory Story
 
@@ -3392,7 +3303,7 @@ The examiner wants to know:
 
 # Actual Examination Answer — 10 Marks
 
-**Word count: 355 words, excluding headings and list numbers.**
+**Word count: 359 words, excluding headings and list numbers.**
 
 ## 1. Introduction
 
@@ -3434,11 +3345,12 @@ Both spouses may petition jointly if they have lived separately for at least one
 
 ## 6. Saroj Rani v. Sudarshan Kumar Chadha (1984)
 
-**Facts:** A restitution decree was passed by consent, but married life did not resume.
+- **Facts:** The spouses agreed to a restitution order but did not resume married life. The husband sought divorce.
+- **Judgment:** The Supreme Court upheld the divorce.
+- **Principle:** On these facts, not resuming married life was not, by itself, the kind of wrong that bars relief under Section 23.
 
-**Judgment:** The Supreme Court upheld the divorce granted to the husband.
-
-**Principle:** Mere non-compliance did not, on those facts, establish the wrong that would bar relief under Section 23.
+> **Memory Trick:** *Sirf alag rehna hi kaafi nahin.* (Living apart alone did not prove the wrong.)  
+> **Golden Line:** Failure to reunite alone did not bar the husband’s divorce claim.
 
 ## 7. Conclusion
 
@@ -3556,7 +3468,7 @@ For a general question on grounds of divorce:
 | Desertion | Two years |
 | Presumed death | Seven years |
 | Leprosy | Removed in 2019 |
-| Reusable case | Saroj Rani, 1984 |
+| Reusable case | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj), 1984 |
 
 ---
 
@@ -3844,7 +3756,7 @@ Use the four provisions, their conditions and practical illustrations.
 
 # Actual Examination Answer — 5 Marks
 
-**Word count: 161 words, excluding headings and list numbers.**
+**Word count: 166 words, excluding headings and list numbers.**
 
 ## 1. Meaning
 
@@ -3862,11 +3774,12 @@ Under Section 13(1)(ia) of the Hindu Marriage Act, 1955, either spouse may seek 
 
 ## 3. Samar Ghosh v. Jaya Ghosh (2007)
 
-**Facts:** The husband alleged mental cruelty. The trial court granted divorce, but the High Court reversed it.
+- **Facts:** A husband sought divorce for mental cruelty. The High Court reversed the trial court’s grant of divorce.
+- **Judgment:** The Supreme Court looked at the whole marriage and restored the divorce.
+- **Principle:** Mental cruelty has no fixed checklist. Look at the combined effect of the conduct, not ordinary quarrels alone.
 
-**Judgment:** The Supreme Court considered the entire matrimonial relationship and restored the divorce decree.
-
-**Principle:** No fixed formula defines mental cruelty. The Court's examples are illustrative, not exhaustive.
+> **Memory Trick:** *Ek jhagda nahin, poori shaadi dekho.* (Look at the whole marriage, not one quarrel.)  
+> **Golden Line:** The Court gave examples of mental cruelty, not a complete list.
 
 ## 4. Conclusion
 
@@ -3918,25 +3831,12 @@ Both may fall under **Section 13(1)(ia)**.
 
 **Supreme Court | 26 March 2007**
 
-## Facts
+- **Facts:** A husband sought divorce for mental cruelty. The High Court reversed the trial court’s grant of divorce.
+- **Judgment:** The Supreme Court looked at the whole marriage and restored the divorce.
+- **Principle:** Mental cruelty has no fixed checklist. Look at the combined effect of the conduct, not ordinary quarrels alone.
 
-The husband sought divorce on the ground of mental cruelty. The matrimonial relationship had seriously deteriorated, and the parties had lived separately for a prolonged period.
-
-## Judgment
-
-The Supreme Court restored the divorce decree granted by the trial court.
-
-It explained that:
-
-1. Mental cruelty cannot be determined through a single universal formula.
-2. The entire matrimonial relationship must be considered.
-3. Ordinary wear and tear of married life is insufficient.
-4. The cumulative effect of conduct is important.
-5. The examples provided by the Court are illustrative rather than exhaustive.
-
-## Principle
-
-The court must examine whether the conduct makes continued matrimonial life unreasonable in the circumstances.
+> **Memory Trick:** *Ek jhagda nahin, poori shaadi dekho.* (Look at the whole marriage, not one quarrel.)  
+> **Golden Line:** The Court gave examples of mental cruelty, not a complete list.
 
 ```text
              Allegation of Mental Cruelty
@@ -3950,12 +3850,6 @@ The court must examine whether the conduct makes continued matrimonial life unre
               Divorce Decree Restored
 ```
 
-🧠 **Memory:**
-
-> Samar Ghosh mein sirf jhagda nahi, poori married life dekhi gayi.
-
-(In Samar Ghosh, the entire matrimonial relationship was examined, not merely an individual argument.)
-
 [Verified Supreme Court Judgment — Samar Ghosh](https://indiankanoon.org/doc/766894/)
 
 ---
@@ -3964,14 +3858,14 @@ The court must examine whether the conduct makes continued matrimonial life unre
 
 **Yes.** This is a useful case from our previous chapter.
 
-| Dastane (1975) | Samar Ghosh (2007) |
+| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) (1975) | [Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar) (2007) |
 |---|---|
 | Judicial separation | Divorce |
-| Cruelty established but condoned | Mental cruelty established |
-| Civil standard of proof | Overall effect of matrimonial conduct |
+| Cruelty proved, then forgiven | Mental cruelty proved |
+| Civil test: more likely than not | Effect of the whole course of conduct |
 | Relief refused | Divorce restored |
 
-If you want to minimise memorisation, Dastane remains useful for cruelty and proof. However, **Samar Ghosh is the more directly relevant judgment for mental cruelty.**
+Use **Dastane** for proof and forgiveness. Use **Samar Ghosh** when the question asks about mental cruelty.
 
 ### Golden Line
 
@@ -3989,8 +3883,8 @@ Write the meaning, two examples, the distinction from ordinary marital quarrels 
 | Physical injury necessary? | No |
 | Ordinary quarrels | Generally insufficient |
 | Test | Seriousness and cumulative effect |
-| Main case | Samar Ghosh, 2007 |
-| Reusable case | Dastane, 1975 |
+| Main case | [Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar), 2007 |
+| Reusable case | [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane), 1975 |
 
 ---
 
@@ -4017,7 +3911,7 @@ The examiner wants to understand:
 
 # Actual Examination Answer — 5 Marks
 
-**Word count: 156 words, excluding headings and list numbers.**
+**Word count: 167 words, excluding headings and list numbers.**
 
 ## 1. Meaning
 
@@ -4035,11 +3929,12 @@ Either spouse may petition for divorce on this ground.
 
 ## 3. Joseph Shine v. Union of India (2018)
 
-**Facts:** The petitioner challenged the criminal adultery provision in Section 497 of the Indian Penal Code.
+- **Facts:** Joseph Shine challenged Section 497 IPC, which punished adultery and treated men and women differently.
+- **Judgment:** The Supreme Court struck down Section 497 for violating constitutional rights, including equality and dignity.
+- **Principle:** Adultery is no longer a crime under that section. It can still be a ground for divorce.
 
-**Judgment:** The Supreme Court struck down Section 497 as unconstitutional.
-
-**Principle:** Removing the criminal punishment did not remove adultery as a matrimonial ground.
+> **Memory Trick:** *Saza gayi, talaaq ka aadhaar raha.* (The punishment went; the divorce ground stayed.)  
+> **Golden Line:** Removing a criminal penalty does not remove a civil remedy.
 
 ## 4. Conclusion
 
@@ -4084,21 +3979,12 @@ A spouse may still seek divorce by proving adultery. The marriage does not end a
 
 **Supreme Court | 27 September 2018**
 
-## Facts
+- **Facts:** Joseph Shine challenged Section 497 IPC, which punished adultery and treated men and women differently.
+- **Judgment:** The Supreme Court struck down Section 497 for violating constitutional rights, including equality and dignity.
+- **Principle:** Adultery is no longer a crime under that section. It can still be a ground for divorce.
 
-1. Section 497 IPC criminalised adultery under a discriminatory statutory framework.
-2. The provision treated men and women differently.
-3. Joseph Shine challenged its constitutional validity.
-
-## Judgment
-
-The Supreme Court struck down Section 497 IPC as unconstitutional.
-
-The judgment recognised constitutional concerns relating to equality, dignity, autonomy and personal liberty.
-
-## Principle
-
-Adultery may remain a civil matrimonial wrong and a ground for dissolution of marriage, even though the criminal provision was declared unconstitutional.
+> **Memory Trick:** *Saza gayi, talaaq ka aadhaar raha.* (The punishment went; the divorce ground stayed.)  
+> **Golden Line:** Removing a criminal penalty does not remove a civil remedy.
 
 ## Connection with Constitutional Law I
 
@@ -4139,7 +4025,7 @@ Always distinguish the former criminal provision from the continuing matrimonial
 | Adultery | Voluntary extramarital sexual intercourse |
 | Ground for divorce | Section 13(1)(i) |
 | Former criminal provision | Section 497 IPC |
-| Judgment | Joseph Shine |
+| Judgment | [Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph) |
 | Year | 2018 |
 | Constitutional articles | 14, 15 and 21 |
 | Divorce automatic? | No |
@@ -4178,11 +4064,11 @@ Always distinguish the former criminal provision from the continuing matrimonial
 
 | Case | Year | Memory | Status |
 |---|---:|---|---|
-| Yamunabai | 1988 | Existing spouse | Reuse |
-| Saroj Rani | 1984 | Restitution followed by divorce | Reuse |
-| Dastane | 1975 | Cruelty and condonation | Reuse |
-| Samar Ghosh | 2007 | Mental cruelty | New |
-| Joseph Shine | 2018 | Adultery decriminalised | New |
+| [Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu) | 1988 | Existing spouse | Reuse |
+| [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | 1984 | Restitution followed by divorce | Reuse |
+| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) | 1975 | Cruelty and condonation | Reuse |
+| [Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar) | 2007 | Mental cruelty | New |
+| [Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph) | 2018 | Adultery decriminalised | New |
 
 **Only two additional priority judgments for these four answers.**
 
@@ -4435,7 +4321,7 @@ Neha and Ravi have the same maternal grandmother. She is generation three on eac
 
 What does registration prove, and how did the Supreme Court strengthen it?
 
-## Examination answer · 168 words
+## Examination answer · 175 words
 
 **1. Object.** Section 8 of the Hindu Marriage Act facilitates proof of a marriage already solemnised. A State may frame rules for entering the particulars in a Hindu Marriage Register and make registration compulsory for specified cases or areas.
 
@@ -4443,11 +4329,12 @@ What does registration prove, and how did the Supreme Court strengthen it?
 
 ### 3. Seema v. Ashwani Kumar (2006)
 
-**Facts:** A matrimonial transfer matter raised the difficulty of proving marriages that had not been registered.
+- **Facts:** A request to transfer a marriage case raised a question: how can spouses prove an unregistered marriage?
+- **Judgment:** The Supreme Court directed governments to provide for compulsory registration for Indian citizens of all religions. Rules should name the officer, record age and marital status, and state the consequences of missing or false entries.
+- **Principle:** A reliable record helps protect spouses and children and can expose child marriage or an earlier marriage.
 
-**Judgment:** The Supreme Court directed governments to provide for compulsory registration of citizens’ marriages irrespective of religion. Rules should specify the officer, the parties’ age and marital status and consequences of omission or false statements.
-
-**Principle:** Reliable records protect spouses and children and help expose child marriage and bigamy.
+> **Memory Trick:** *Shaadi ka record, saboot mazboot.* (A marriage record makes proof stronger.)  
+> **Golden Line:** Registration helps prove a marriage; it cannot replace the required ceremonies.
 
 **Conclusion:** Follow the applicable registration rules, but distinguish proof under Section 8 from solemnisation under Section 7. A certificate cannot replace the necessary ceremonies.
 
@@ -4485,17 +4372,23 @@ Certificate without required rites ≠ valid marriage
 
 What problem did the Court identify, and what did it direct governments to do?
 
-## Examination answer · 164 words
+## Examination answer · 158 words
 
-**1. Facts.** In a matrimonial transfer proceeding, the Supreme Court examined the consequences of marriages going unregistered. Lack of a reliable public record can make it difficult to prove status, age and the existence of an earlier marriage.
+- **Facts:** Seema’s request to transfer a matrimonial case raised a practical problem. Without a public record, a spouse may struggle to prove the marriage, the couple’s ages or an earlier marriage.
+- **Judgment:** In 2006 the Supreme Court directed governments to make registration compulsory for Indian citizens of every religion in the State where they married. In 2007 it asked them to report what they had done.
+- **Principle:** A marriage record helps protect women and children. It can help uncover a child marriage or show that one spouse was already married.
 
-**2. Issue.** Should registration be provided for across religious communities instead of leaving spouses dependent only on witnesses to ceremonies?
+> **Memory Trick:** *Shaadi ka record, saboot mazboot.* (A marriage record makes proof stronger.)  
+> **Golden Line:** Registration helps prove a marriage; it cannot replace the required ceremonies.
 
-**3. Judgment.** In 2006 the Supreme Court directed steps towards compulsory registration of marriages of Indian citizens belonging to different religions in the States where the marriages were solemnised. Governments were to notify procedures, invite objections, designate an authorised officer and record age and marital status. Rules should provide consequences for failure to register and false declarations. A further order in 2007 pursued compliance.
+**What must the rules cover?**
 
-**4. Principle.** Registration supplies valuable evidence and helps protect women and children. It can assist in preventing child marriage and detecting a subsisting marriage.
+1. Publish the proposed rules, invite objections and then notify the final rules.
+2. Name the officer who may register the marriage.
+3. Record each person’s age and marital status.
+4. State the consequences of failing to register or making a false declaration.
 
-**Conclusion:** The direction strengthens proof. It does not mean that an entry by itself validates a marriage lacking the legally necessary ceremonies.
+**Conclusion:** A register entry helps a spouse prove the marriage. It cannot make a Hindu marriage valid if the required ceremonies never took place.
 
 ### Illustration
 
@@ -4505,10 +4398,6 @@ An earlier marriage is denied during a maintenance case. A certified register ex
 Unrecorded marriage → proof dispute → common procedure
 Record age and status → evidence and safeguards
 ```
-
-**Hindi cue:** Saboot pakka, rasmon ka badal nahi. (Stronger evidence, not a substitute for ceremonies.)
-
-> **Golden line:** Seema concerns registration; Dolly Rani concerns the limit of a certificate.
 
 **Exam tip:** The paper spells the name Aswini. Use the judgment title Ashwani in the answer.
 
@@ -4526,7 +4415,7 @@ Record age and status → evidence and safeguards
 
 Which period precedes the joint petition? Which one can the court waive? May one spouse change their mind?
 
-## Examination answer · 359 words
+## Examination answer · 356 words
 
 **1. Nature.** Section 13B of the Hindu Marriage Act, 1955 allows a marriage to be dissolved on a joint request. Neither spouse needs to prove cruelty or adultery. Both must genuinely want dissolution. A private settlement is not a decree of divorce.
 
@@ -4538,11 +4427,12 @@ Which period precedes the joint petition? Which one can the court waive? May one
 
 ### 5. Amardeep Singh v. Harveen Kaur (2017)
 
-**Facts:** Spouses living apart for years had settled their differences, including financial and custody issues, and sought to avoid further waiting.
+- **Facts:** A couple had lived apart for years and settled money and custody issues. They asked to skip the six-month wait.
+- **Judgment:** The Supreme Court said the six-month wait in Section 13B(2) is directory, so the judge hearing the petition may waive it on a reasoned request.
+- **Principle:** The judge looks at time apart, failed reconciliation, a real settlement and whether waiting would only add hardship. These are guides, not a rigid checklist.
 
-**Judgment:** The Supreme Court held the six-month interval directory (capable of waiver), not invariably compulsory. The court hearing the petition can decide a reasoned request.
-
-**Principle:** Relevant considerations include time already apart, failed reconciliation, genuine settlement of alimony and child arrangements, and whether further waiting only prolongs hardship. These are guides, not an inflexible checklist.
+> **Memory Trick:** *Chhe mahine maaf ho sakte hain.* (The six-month wait may be waived.)  
+> **Golden Line:** The judge may waive the wait, not the need for mutual consent.
 
 **6. Continuing consent.** Consent must subsist until the ordinary mutual-consent decree. If one spouse withdraws before that stage, the other cannot obtain a Section 13B decree merely by producing the first signed petition.
 
@@ -4662,7 +4552,7 @@ Wife filing → her current residence also counts
 
 What does Section 16 protect, and whose property can be inherited?
 
-## Examination answer · 158 words
+## Examination answer · 164 words
 
 **1. Void marriage.** Under Section 16(1), a child who would have been legitimate had the marriage been valid is treated as legitimate despite nullity under Section 11. A declaration of nullity is not essential for that protection.
 
@@ -4672,11 +4562,12 @@ What does Section 16 protect, and whose property can be inherited?
 
 ### 4. Revanasiddappa v. Mallikarjun (2023)
 
-**Facts:** A reference asked how this protection operates when a parent has an interest in Mitakshara joint property.
+- **Facts:** What can a child of a void or annulled marriage inherit under Section 16?
+- **Judgment:** The Supreme Court recognised a claim to the parent’s share, not a birthright in the whole joint estate.
+- **Principle:** Work out the parent’s share first. Section 16 protects a qualifying child’s rights in the parents’ property, not other relatives’ property.
 
-**Judgment:** The Supreme Court recognised succession to the parent’s ascertainable share, not an independent coparcenary birthright in the whole estate.
-
-**Principle:** First quantify the parent’s interest. Then apply succession to that interest.
+> **Memory Trick:** *Pehle maa-baap ka hissa nikalo.* (Find the parent’s share first.)  
+> **Golden Line:** The child may inherit a parent’s share without becoming a coparcener by birth.
 
 **Conclusion:** The child is protected without validating the parents’ defective marriage.
 
@@ -4885,7 +4776,7 @@ At or after decree → §25 → lump sum or instalments
 
 May a court award support even after a marriage is declared void?
 
-## Examination answer · 160 words
+## Examination answer · 153 words
 
 **1. Scope.** Under Section 25 either spouse may apply when the court passes a decree under the Hindu Marriage Act or later. The court considers the parties’ income and property, conduct and all other relevant circumstances.
 
@@ -4893,11 +4784,12 @@ May a court award support even after a marriage is declared void?
 
 ### 3. Sukhdev Singh v. Sukhbir Kaur (2025)
 
-**Facts:** A reference asked whether relief under Sections 24 and 25 was available where the marriage was void or its validity disputed.
+- **Facts:** Could a spouse seek financial support if the marriage was void or its validity was in doubt?
+- **Judgment:** The Supreme Court said yes. Section 24 allows a claim while the case is pending. Section 25 allows a claim after the marriage is declared void.
+- **Principle:** The judge considers the facts and the parties’ conduct. Payment is not automatic.
 
-**Judgment:** The Supreme Court held that a spouse may seek Section 25 relief following a Section 11 declaration. Interim relief is not barred merely by a preliminary view of invalidity.
-
-**Principle:** Eligibility to apply is distinct from entitlement to an award. Relief remains discretionary.
+> **Memory Trick:** *Maang sakte ho, milna pakka nahin.* (You can ask; payment is not certain.)  
+> **Golden Line:** A void marriage does not automatically bar a maintenance claim under these sections.
 
 **Conclusion:** A decree of nullity does not automatically answer a separate maintenance application.
 
@@ -4935,7 +4827,7 @@ Resources + conduct + circumstances → discretion
 
 Which remedy fits an existing marriage, pending proceedings, a decree, neglect or domestic violence?
 
-## Examination answer · 363 words
+## Examination answer · 377 words
 
 **1. Introduction.** Maintenance is legal support for reasonable needs such as food, clothing, residence and medical care. A wife’s remedy depends on her circumstances. Different enactments serve different purposes and their conditions should be considered separately.
 
@@ -4951,11 +4843,12 @@ Which remedy fits an existing marriage, pending proceedings, a decree, neglect o
 
 ### 7. Rajnesh v. Neha (2020)
 
-**Facts:** A maintenance dispute exposed delays and overlapping claims under different statutes.
+- **Facts:** A wife and child sought maintenance. The dispute showed how delays and overlapping claims could cause unfairness.
+- **Judgment:** The Supreme Court required financial disclosure. Parties must reveal earlier claims and orders so the court can consider adjusting the amount.
+- **Principle:** Different laws may offer support, but the same need should not be paid for twice.
 
-**Judgment:** The Supreme Court required financial disclosure, disclosure of earlier proceedings and consideration of adjustment of earlier awards.
-
-**Principle:** Multiple remedies do not justify duplicate recovery of the same support.
+> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
+> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
 
 **Conclusion:** Select the correct provision, prove its requirements and disclose existing orders so the court can assess a fair amount.
 
@@ -5073,23 +4966,23 @@ Unrequested present → examine §3 conditions and lists
 
 # Which judgment answers which question?
 
-One authority per point is usually enough. Keep the three conflicting decisions for the Section 9 constitutional question. Years refer to decisions, not necessarily the law report year.
+Select a case name for its simple explanation. For Section 9, remember all three courts in order. The years show when the courts decided the cases.
 
 | Use | Fact cue | What the court established |
 |---|---|---|
-| [2.4](#essentials) · Dolly Rani (2024) | Certificate, no required rites | Registration cannot manufacture a marriage. |
-| [2.5](#a2-5) · Seema (2006/07) | Missing records | Make marriages compulsorily registrable; record age and status. |
-| [2.6](#restitution) · T. Sareetha (1983) | Intimate choice | Andhra Pradesh High Court struck down §9; not the final position. |
-| Harvinder Kaur (1983) | Wife appealed | Delhi High Court distinguished companionship from compulsion. |
-| Saroj Rani (1984) | Decree; no reunion | Supreme Court upheld §9. Also use for §13(1A)(ii). |
-| [2.8](#separation) · Dastane (1975) | Cruelty condoned | Civil proof; finding cruelty does not end the relief enquiry. |
-| [2.9](#void) · Yamunabai (1988) | First wife still living | Second marriage void in the circumstances; status is not a universal ruling on money. |
-| [2.10B](#a2-10b) · Samar Ghosh (2007) | Relationship as a whole | Mental cruelty has no fixed checklist. |
-| [2.10C](#a2-10c) · Joseph Shine (2018) | Former IPC 497 | Criminal provision struck down; matrimonial remedy remains. |
-| [2.11](#a2-11) · Amardeep Singh (2017) | Settled disputes | Waiver of six months discretionary. Sureshta Devi: consent must continue. |
-| [2.14](#a2-14) · Revanasiddappa (2023) | Parent’s interest | First compute the parent’s share. No new right to the entire estate. |
-| [2.18](#a2-18) · Sukhdev Singh (2025) | Nullity and support | A claim may be considered; an award is not automatic. |
-| [2.18A](#a2-18a) · Rajnesh (2020) | Multiple orders | Disclose and adjust. Use again for Unit V. |
+| [2.4](#essentials) · [Dolly Rani (2024)](Hindu-Law-Minimum-Cases.md#case-dolly) | Certificate but no required rites | No valid Hindu marriage. Registration cannot replace the required ceremonies. |
+| [2.5](#a2-5) · [Seema (2006/07)](Hindu-Law-Minimum-Cases.md#case-seema06) | Marriage hard to prove | Register marriages across religions. Record age and marital status. The 2007 order followed up. |
+| [2.6](#restitution) · [T. Sareetha (1983)](Hindu-Law-Minimum-Cases.md#case-saree) | Wife challenged §9 | Andhra Pradesh High Court: no, on privacy grounds. This was not the final view. |
+| [Harvinder Kaur (1983)](Hindu-Law-Minimum-Cases.md#case-harv) | Wife appealed a §9 order | Delhi High Court: yes. An order to live together does not allow forced intimacy. |
+| [Saroj Rani (1984)](Hindu-Law-Minimum-Cases.md#case-saroj) | No reunion after the order | Supreme Court: §9 is valid. No physical force. Also use for §13(1A)(ii). |
+| [2.8](#separation) · [Dastane (1975)](Hindu-Law-Minimum-Cases.md#case-dastane) | Cruelty proved, then forgiven | No separation. Apply the civil standard of proof and check condonation and revival. |
+| [2.9](#void) · [Yamunabai (1988)](Hindu-Law-Minimum-Cases.md#case-yamu) | First marriage still in force | Second marriage void from the start. The old maintenance ruling does not decide every remedy. |
+| [2.10B](#a2-10b) · [Samar Ghosh (2007)](Hindu-Law-Minimum-Cases.md#case-samar) | Mental cruelty alleged | Divorce restored. Look at the whole marriage, not a fixed checklist. |
+| [2.10C](#a2-10c) · [Joseph Shine (2018)](Hindu-Law-Minimum-Cases.md#case-joseph) | Challenge to IPC §497 | The Court struck it down. Adultery can still be a divorce ground. |
+| [2.11](#a2-11) · [Amardeep Singh (2017)](Hindu-Law-Minimum-Cases.md#case-amar) | Couple had settled disputes | A judge may waive six months. [Sureshta Devi](Hindu-Law-Minimum-Cases.md#case-wdr): both must still consent. |
+| [2.14](#a2-14) · [Revanasiddappa (2023)](Hindu-Law-Minimum-Cases.md#case-rev) | Child claimed family property | Work out the parent’s share. The child gets no separate birthright in the whole estate. |
+| [2.18](#a2-18) · [Sukhdev Singh (2025)](Hindu-Law-Minimum-Cases.md#case-dw2025) | Marriage declared void | A spouse may seek support. Payment is not automatic. |
+| [2.18A](#a2-18a) · [Rajnesh (2020)](Hindu-Law-Minimum-Cases.md#case-raj) | Several maintenance claims | Disclose earlier orders and consider adjustment. Do not pay twice for the same need. Reuse in Unit V. |
 
 **Statute first:** For [2.10A](#a2-10a) use all four §13(2) grounds, not an invented case for each one. For [2.D](#a2-d) explain the gift exception before giving penalties.
 
@@ -5108,11 +5001,12 @@ One authority per point is usually enough. Keep the three conflicting decisions 
 
 **Sureshta Devi v. Om Prakash (1991)**
 
-**Facts:** A wife withdrew consent after the joint petition. The husband wanted a divorce on the strength of the earlier agreement.
+- **Facts:** A wife withdrew consent after the couple filed for mutual divorce. The husband still wanted the divorce.
+- **Judgment:** The Supreme Court set aside the divorce decree.
+- **Principle:** In an ordinary Section 13B case, both spouses must still agree when the court grants divorce.
 
-**Judgment:** The Supreme Court set aside the dissolution decree.
-
-**Principle:** In ordinary Section 13B proceedings both spouses must continue to consent until the decree. A joint filing is not irrevocable permission.
+> **Memory Trick:** *Haan arzi se faisle tak.* (Both must say yes from filing to decree.)  
+> **Golden Line:** Signing a joint petition does not make consent final.
 
 ```text
 Joint petition → Is continuing consent proved?

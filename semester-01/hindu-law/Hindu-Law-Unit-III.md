@@ -69,7 +69,7 @@
 
 **Hindi:** *Pehle maal kiska, phir hissa kitna.* (First identify ownership, then calculate shares.)
 
-**Exam distinction:** A wife can receive a partition allotment without becoming a coparcener by marriage. A daughter is a coparcener by birth under amended §6. Use **Vineeta Sharma** for the daughter; **Gurupad** for the two-stage method.
+**Exam distinction:** A wife can receive a partition allotment without becoming a coparcener by marriage. A daughter is a coparcener by birth under amended §6. Use **[Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)** for the daughter; **[Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad)** for the two-stage method.
 
 [Question index](#pyqs) · [Topic index](#topics) · [Case law](#cases)
 
@@ -115,16 +115,16 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 Learn the proposition, not a long list of names. For the age of a debt and effects of adoption, the statute does more work than a historical case.
 
-| Authority | Fact to remember | Proposition and limit |
+| Case · open its short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Vineeta Sharma (2020) | Father had died before reform | Father need not have survived until commencement. Check earlier protected dealings. §§3.1–3.5. |
-| Manu Gupta (Delhi HC, 2023) | Senior daughter sought to represent family | Sex alone does not bar a qualifying coparcener from being Karta. 3.6. |
-| Rani v. Santa Bala (1970) | Transfer disputed for want of need | Use for the evidentiary test, not as a modern Karta fact pattern. 3.9. |
-| D.S. Lakshmaiah (2003) | Purchase allegedly financed by family | Establish sufficient nucleus. Joint residence is inadequate. 3.10. |
-| S.M. Jakati (1958) | Bank director’s negligence | Loss was not necessarily immoral in origin. Historical authority; apply the 2005 amendment. 3.16. |
-| Raghavamma (1963) | Uncommunicated intention disputed | Separation requires manifestation reaching those affected. 3.17. |
-| Bhagwan Dayal (1961) | Earlier separation; common business | Reunion needs convincing evidence; co-ownership alone is insufficient. 3.19. |
-| Gurupad (1978) | Widow’s first-stage share omitted | Give effect to the whole notional calculation, updating the rule for daughters. 3.17B. |
+| [Vineeta Sharma (2020)](Hindu-Law-Minimum-Cases.md#case-vs) | Father died before the reform | His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. 3.1–3.5. |
+| [Manu Gupta (Delhi HC, 2023)](Hindu-Law-Minimum-Cases.md#case-karta) | Senior daughter claimed management | She could be Karta. A qualified coparcener cannot be excluded just for being a woman. 3.6. |
+| [Rani v. Santa Bala (1970)](Hindu-Law-Minimum-Cases.md#case-need) | Sons disputed their mother’s sale | The sale stood. Show real need or reasonable, honest checks. The deed alone is not enough. 3.9. |
+| [D.S. Lakshmaiah (2003)](Hindu-Law-Minimum-Cases.md#case-nucleus) | Who paid for the purchase? | The claim failed. Show that family funds could have paid for it. Living together is not enough. 3.10. |
+| [S.M. Jakati (1958)](Hindu-Law-Minimum-Cases.md#case-avy) | A director was careless | His debt was not immoral merely because he was negligent. Use the current §6(4) rule for later debts. 3.16. |
+| [Raghavamma (1963)](Hindu-Law-Minimum-Cases.md#case-part) | Will mentioned separation | An intention to separate must reach the people affected. A private wish is not enough. 3.17. |
+| [Bhagwan Dayal (1961)](Hindu-Law-Minimum-Cases.md#case-reunion) | Relatives did business together | No reunion proved. Look for an agreement to become joint again. 3.19. |
+| [Gurupad (1978)](Hindu-Law-Minimum-Cases.md#case-gurupad) | Widow’s own share was missed | Count her partition share first. Then add what she inherits from her husband. 3.17B. |
 
 [Back to the questions](#pyqs)
 
@@ -187,7 +187,7 @@ Partition rights of the wife require a separate check
 
 What changed for daughters, and what remains outside the rule?
 
-## Examination answer · 159 words
+## Examination answer · 152 words
 
 **1. Meaning.** Coparcenary is a form of joint ownership governed by special rules. The traditional Mitakshara description traced the holder and three generations below. A purely male diagram is no longer an adequate account of the law.
 
@@ -195,11 +195,12 @@ What changed for daughters, and what remains outside the rule?
 
 ### 3. Vineeta Sharma v. Rakesh Sharma (2020)
 
-**Facts:** Courts differed on whether a daughter could rely on the reform if her father had died before its commencement.
+- **Facts:** A daughter claimed a share. Her father had died before 9 September 2005.
+- **Judgment:** The Supreme Court said her father did not have to be alive on that date.
+- **Principle:** A daughter is a Mitakshara coparcener by birth, like a son. The law protects specified earlier transfers and partitions.
 
-**Judgment:** The Supreme Court held that the father need not have been alive on 9 September 2005.
-
-**Principle:** The right is by birth, enforceable under the amended provision from commencement, subject to statutory savings for earlier transactions.
+> **Memory Trick:** *Beti ka haq janam se hai.* (A daughter’s right comes by birth.)  
+> **Golden Line:** The daughter’s birth matters, not whether her father was alive in 2005.
 
 **Conclusion:** First establish coparcenary property and trace intervening events. A daughter’s equality does not create a birthright in a parent’s separate savings.
 
@@ -284,7 +285,7 @@ Will → only the maker’s disposable interest
 
 Who represents the family, when can the manager bind it, and how are other members protected?
 
-## Examination answer · 373 words
+## Examination answer · 366 words
 
 **1. Meaning and position.** The Karta is the manager and representative of a Hindu joint family. The position arises from family law rather than an ordinary employment contract. The manager has wide discretion over common affairs, but family ownership does not become the manager’s personal property.
 
@@ -292,11 +293,12 @@ Who represents the family, when can the manager bind it, and how are other membe
 
 ### 3. Manu Gupta v. Sujata Sharma (Delhi High Court, 2023)
 
-**Facts:** A senior female coparcener’s right to represent her family as Karta was disputed.
+- **Facts:** A senior daughter’s right to manage the Hindu joint family as its Karta was challenged.
+- **Judgment:** The Delhi High Court held that Sujata could represent the family as its Karta (manager).
+- **Principle:** A senior coparcener cannot be disqualified just because she is a woman. Marriage alone does not make a spouse a coparcener.
 
-**Judgment:** The Division Bench upheld her status as Karta for representing the family before the authority concerned.
-
-**Principle:** Recognising a daughter as a coparcener while excluding her solely by sex from management would undermine equality. A spouse does not become Karta merely by marrying into the family.
+> **Memory Trick:** *Beti bhi Karta ban sakti hai.* (A daughter can also be Karta.)  
+> **Golden Line:** An eligible daughter can manage the family, not just share its property.
 
 **4. Management and income.** The Karta collects rents, pays revenue, preserves assets, organises cultivation and applies income to family needs. Reasonable expenditure may differ between members according to education, illness or dependency. Equal ownership does not require identical monthly spending.
 
@@ -339,7 +341,7 @@ Personal holiday → no family purpose merely from office
 
 What proof can make a manager’s transfer binding on a non-consenting family member?
 
-## Examination answer · 158 words
+## Examination answer · 151 words
 
 **1. Rule.** Legal necessity means real pressure on the estate or an obligation which a prudent manager must reasonably meet. Absolute financial disaster is not required. Revenue arrears, maintenance, medical needs or payment of a binding debt may qualify.
 
@@ -347,11 +349,12 @@ What proof can make a manager’s transfer binding on a non-consenting family me
 
 ### 3. Rani v. Santa Bala Debnath (1970)
 
-**Facts:** Sons challenged a sale made by a Hindu female owner, disputing the necessity stated in her deed.
+- **Facts:** Sons challenged their mother’s sale of land. The deed said she needed money to pay debts.
+- **Judgment:** The Supreme Court upheld the sale because other evidence supported the need for it.
+- **Principle:** The buyer must show actual necessity or honest, reasonable checks that gave good grounds to believe the need was real. The words in the deed alone are not enough.
 
-**Judgment:** The Supreme Court accepted the supporting circumstances and upheld the transaction.
-
-**Principle:** The transferee may prove actual necessity or proper, honest enquiries and reasonable satisfaction. A recital in the deed alone is not conclusive. This is a useful evidentiary principle, not a finding that the seller was a modern Karta.
+> **Memory Trick:** *Kaagaz par zaroorat likhna kaafi nahin.* (Writing “need” in the deed is not enough.)  
+> **Golden Line:** Prove the need or show how the buyer reasonably checked it.
 
 **Conclusion:** Test the purpose, scale and evidence before deciding whether others are bound.
 
@@ -384,7 +387,7 @@ Reasonable enquiry → evaluate authority to transfer
 
 Does living in a joint family prove that a member’s purchase belongs to everyone?
 
-## Examination answer · 161 words
+## Examination answer · 165 words
 
 **1. Joint property.** The common estate may include existing coparcenary assets, their income and acquisitions made with joint funds. A coparcener may also deliberately blend separate assets with the family estate by clearly abandoning a separate claim. Shared use alone does not prove that intention.
 
@@ -392,11 +395,12 @@ Does living in a joint family prove that a member’s purchase belongs to everyo
 
 ### 3. D.S. Lakshmaiah v. L. Balasubramanyam (2003)
 
-**Facts:** A property was claimed as joint although the alleged family source and subsequent blending were disputed.
+- **Facts:** Relatives claimed that a property bought in one member’s name belonged to the whole family.
+- **Judgment:** The Supreme Court rejected the claim. The relatives proved neither sufficient family funds nor a decision by the owner to make the property joint.
+- **Principle:** First show that the family had enough common funds to buy it. The buyer may then have to prove that personal funds were used.
 
-**Judgment:** The Supreme Court rejected the joint-property claim on the evidence.
-
-**Principle:** The person alleging joint ownership must establish it. Proof of a sufficient family nucleus (an income-producing common fund capable of financing the purchase) can shift the burden to the person claiming separate acquisition.
+> **Memory Trick:** *Ghar ek, paisa kiska?* (One household, but whose money?)  
+> **Golden Line:** A joint family does not make every purchase joint property.
 
 **Conclusion:** A family tree establishes relationships. Accounts and title history help establish ownership.
 
@@ -651,7 +655,7 @@ Future intestacy → child may qualify as an heir
 
 When was a debt too tainted for the older doctrine to operate?
 
-## Examination answer · 152 words
+## Examination answer · 157 words
 
 **1. Meaning.** An avyavaharika debt is a liability whose origin is contrary to law or good morals in the sense relevant to the historical doctrine. An obligation should not be placed in this category merely because a business transaction caused a loss.
 
@@ -659,11 +663,12 @@ When was a debt too tainted for the older doctrine to operate?
 
 ### 3. S.M. Jakati v. S.M. Borkar (1958)
 
-**Facts:** A bank director incurred liability connected with negligence in managing investments. Family members challenged recovery against family property.
+- **Facts:** A bank director owed money because he had been careless. His sons said the debt was immoral.
+- **Judgment:** The Supreme Court rejected their argument. This debt arose from negligence, not immoral conduct.
+- **Principle:** Under the old rule, the cause of the debt mattered. Negligence alone did not make it an avyavaharika (immoral) debt.
 
-**Judgment:** The Supreme Court rejected the contention that this liability was necessarily repugnant to good morals.
-
-**Principle:** Negligence and moral turpitude are not identical. Analyse the origin of the liability.
+> **Memory Trick:** *Laaparvahi aur beimaani alag hain.* (Carelessness and dishonesty are different.)  
+> **Golden Line:** For later debts, apply amended Section 6(4), not the old rule alone.
 
 **Conclusion:** Apply this historical distinction only after checking Section 6(4), the borrowing date, its savings and independent legal obligations.
 
@@ -717,6 +722,15 @@ What ends joint status? Which assets can be divided, how is division effected, a
 **7. Reunion.** Previously divided parties may intentionally reunite in estate and interest. If proved, the reunited property can again form a joint estate available for later division. Property kept separate does not enter merely because relatives share a home.
 
 **Conclusion:** A sound answer identifies the estate, proves separation, calculates entitlements and distinguishes physical allotment from reunion.
+
+### Case support · A. Raghavamma v. A. Chenchamma (1963)
+
+- **Facts:** A family relied on a will to show that one member wanted to separate.
+- **Judgment:** The Supreme Court found no proof that the other member or his guardian knew of the decision before the man died.
+- **Principle:** A clear decision to separate must reach the people affected. Their permission is not essential.
+
+> **Memory Trick:** *Mann ki baat ghar tak pahunchao.* (Let the family know your decision.)  
+> **Golden Line:** Separation needs communication, not everyone’s consent.
 
 ### Illustration
 
@@ -789,7 +803,7 @@ Joint but indivisible → value or arrange use
 
 Was a relationship never severed, or did separated persons intentionally restore it?
 
-## Examination answer · 158 words
+## Examination answer · 151 words
 
 **1. Partial partition.** A family may divide some assets and keep others joint. Alternatively, one coparcener separates and the rest continue jointly. The arrangement can be partial both as to persons and as to property. Identify the precise terms, subject to the rights of affected persons.
 
@@ -797,11 +811,12 @@ Was a relationship never severed, or did separated persons intentionally restore
 
 ### 3. Bhagwan Dayal v. Reoti Devi (1961)
 
-**Facts:** Relatives relied on joint activities and acquisitions to establish joint family ownership after earlier separation.
+- **Facts:** An uncle and his nephews worked together after the family had separated. Had they reunited?
+- **Judgment:** The Supreme Court found no clear agreement to become a joint family again.
+- **Principle:** The family must agree to reunite. Clear conduct can show that agreement, but working together or buying property together is not enough.
 
-**Judgment:** The Supreme Court rejected the asserted joint status on the evidence. Common acquisitions did not establish the claimed joint family title.
-
-**Principle:** Reunion can be inferred only from clear conduct pointing to a real agreement. Shared residence or business can have other explanations.
+> **Memory Trick:** *Saath kaam karna, phir se ek hona nahin.* (Working together is not the same as reuniting.)  
+> **Golden Line:** A common business alone does not prove reunion.
 
 **Conclusion:** Continuing jointness requires no reunion; restored jointness does.
 
@@ -888,7 +903,7 @@ Clear agreement to reunite in estate → reunion possible
 
 What belongs to X immediately before death? What does each survivor receive by partition and by inheritance?
 
-## Examination answer · 351 words
+## Examination answer · 377 words
 
 **1. Facts and assumptions.** X dies intestate (without a will), leaving his widow W, sons S1 and S2 and daughter D1. Read yesterday in the 2022 paper as a death after 9 September 2005. Assume an intact Mitakshara coparcenary, the usual rule giving the wife a share on partition between her husband and children, no earlier protected division, no other heirs or branches and a net estate after liabilities.
 
@@ -902,11 +917,14 @@ What belongs to X immediately before death? What does each survivor receive by p
 
 ### 6. Gurupad Khandappa Magdum v. Hirabai (1978)
 
-**Facts:** A widow’s calculation omitted the share she would have obtained on the assumed partition.
+- **Facts:** The trial court counted only what Hirabai inherited from her husband. It left out her own partition share.
+- **Judgment:** The Supreme Court counted both shares. She got 1/4 at the assumed partition plus 1/24 by inheritance, making 7/24 in all.
+- **Principle:** First find the widow’s own share. Then add what she inherits from the husband’s share.
 
-**Judgment:** The Supreme Court included her partition allotment as well as her succession share.
+> **Memory Trick:** *Pehle apna hissa, phir pati se virasat.* (First her own share, then inheritance from her husband.)  
+> **Golden Line:** Remember the two steps, not a fixed fraction for every widow.
 
-**Principle:** Carry the partition fiction through the calculation. The judgment predates the amendment; apply the present equality rule to D1 separately.
+**Apply it here:** This case used the older law. Count D1 as an equal coparcener under the 2005 amendment.
 
 **7. Advice.** Obtain title records, any partition instrument and the full family tree. If X’s mother survived, she would also be a Class I heir and the succession step would change. Separate property requires its own calculation.
 

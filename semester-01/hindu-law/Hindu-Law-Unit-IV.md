@@ -67,7 +67,7 @@ Summer 2025 Q5 needs [4.4A](#a4-4a) and [4.9](#a4-9). Use [4.9A](#a4-9a) for the
 | Will | ISA §§59, 63 | Competence; signature; two witnesses; effect on death |
 | Unborn beneficiary | TPA §§13–14, 20; ISA §§113–114 | Whole remainder; no remote vesting |
 
-**Cases:** Vineeta — equality. Gurupad — two stages. Tulasamma — existing maintenance right. Vellikannu — no gain by murder.
+**Cases:** [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) — equal by birth. [Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad) — count both shares. [Tulasamma](Hindu-Law-Minimum-Cases.md#case-widow) — a right she already had. [Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder) — no inheritance through the killer.
 
 **Hindi:** *Kiski sampatti, kahan se mili, kaun zinda tha?* (Whose asset, what source, who survived?)
 
@@ -119,17 +119,17 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 Choose by issue. The first three decisions explain different questions: who has a birthright, how to calculate a deceased person’s interest and what a woman owns in her own right.
 
-| Authority | Fact to remember | Proposition and limit |
+| Case · open its short note | Facts | Judgment and rule |
 | --- | --- | --- |
-| Vineeta Sharma (2020) | Father-survival dispute | Equal birthright, subject to statutory savings. 4.4–4.4A. |
-| Gurupad (1978) | Widow’s first share was omitted | Use both partition and succession steps. Recalculate under current rules. 4.6A. |
-| Tulasamma (1977) | Compromise recognised maintenance | Existing right and fresh grant are different. 4.8 and 4.15. |
-| Bhagat Ram (1999) | Property came from the mother | Where §15(2)(a) applied, the husband’s line did not take. 4.9. |
-| Omprakash (2009) | Widow’s own savings | Court applied the ordinary statutory order, not a general return to parents. 4.9. |
-| Sawan Ram (1967) | Widow adopted a son | Family status does not displace an already vested estate. 4.9A. |
-| Vellikannu (2005) | Father killed by son | Son disqualified; claim through him rejected on the facts. 4.10A–B. |
-| Pratibha Rani (1985) | Articles held for wife | Entrustment need not transfer title. Complaint restored for trial. 4.13. |
-| H. Venkatachala Iyengar (1958) | Suspicious will | Propounder must explain genuine suspicious circumstances. 4.18. |
+| [Vineeta Sharma (2020)](Hindu-Law-Minimum-Cases.md#case-vs) | Father died before the reform | His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. 4.4–4.4A. |
+| [Gurupad (1978)](Hindu-Law-Minimum-Cases.md#case-gurupad) | Widow’s own share was missed | Count her partition share first. Then add what she inherits from her husband. 4.6A. |
+| [Tulasamma (1977)](Hindu-Law-Minimum-Cases.md#case-widow) | Land given for maintenance | The widow became full owner. The land met a right she already had. 4.8 and 4.15. |
+| [Bhagat Ram (1999)](Hindu-Law-Minimum-Cases.md#case-father) | Childless woman inherited from her mother | Her father’s heirs took under §15(2)(a), not her husband’s heirs. 4.9. |
+| [Omprakash (2009)](Hindu-Law-Minimum-Cases.md#case-mother) | Childless widow saved her earnings | Her husband’s heirs came before her parents under §15(1). These were her own savings. 4.9. |
+| [Sawan Ram (1967)](Hindu-Law-Minimum-Cases.md#case-relation) | Widow adopted a son | He joined the adoptive family. Adoption did not take away property someone already owned. 4.9A. |
+| [Vellikannu (2005)](Hindu-Law-Minimum-Cases.md#case-murder) | Son murdered his father | The son could not inherit. The claim through him also failed on these facts. 4.10A–B. |
+| [Pratibha Rani (1985)](Hindu-Law-Minimum-Cases.md#case-strid) | Wife’s property left with her husband | The complaint went to trial. Giving someone custody does not give them ownership. 4.13. |
+| [H. Venkatachala Iyengar (1958)](Hindu-Law-Minimum-Cases.md#case-bh) | Suspicious will | The will was not proved. The person relying on it must also explain genuine doubts. 4.18. |
 
 [Back to the questions](#pyqs)
 
@@ -491,7 +491,7 @@ No Class II → agnates before cognates
 
 Does a document saying “for life” always prevent full ownership?
 
-## Examination answer · 152 words
+## Examination answer · 155 words
 
 **1. Section 14(1).** Property possessed by a female Hindu, acquired before or after the Act, is ordinarily held as full owner, not merely as a limited owner. It includes property received by inheritance, partition, maintenance, gift, purchase or personal effort. Possession must have a lawful foundation; a trespasser does not become owner merely through possession.
 
@@ -499,11 +499,12 @@ Does a document saying “for life” always prevent full ownership?
 
 ### 3. V. Tulasamma v. Sesha Reddi (1977)
 
-**Facts:** A widow received property under a compromise recognising her maintenance claim, subject to restrictions.
+- **Facts:** A widow received land instead of maintenance. The settlement limited what she could do with it.
+- **Judgment:** The Supreme Court held that she became the full owner under Section 14(1).
+- **Principle:** The settlement recognised a right she already had. A new grant giving only limited rights can be different under Section 14(2).
 
-**Judgment:** The Supreme Court treated the right as pre-existing and applied Section 14(1), rejecting the limited-interest conclusion.
-
-**Principle:** A document implementing an existing maintenance right is different from a fresh grant with its own restrictions.
+> **Memory Trick:** *Haq pehle tha, zameen baad mein mili.* (The right came first, the land later.)  
+> **Golden Line:** Ask whether the document recognised an old right or created a new one.
 
 **Conclusion:** The source of title, not merely the drafting label, determines the extent of ownership.
 
@@ -586,7 +587,7 @@ Other property → apply §15(1)
 
 Can adoption reopen the husband’s estate? Can the son later succeed to the widow’s own property?
 
-## Examination answer · 364 words
+## Examination answer · 382 words
 
 **1. Facts.** A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. The question does not state that the widow has died, left a will or transferred the property. Assume a valid adoption and that the property in question actually vested in her.
 
@@ -602,11 +603,12 @@ Can adoption reopen the husband’s estate? Can the son later succeed to the wid
 
 ### 7. Sawan Ram v. Kalawanti (1967)
 
-**Facts:** A widow’s adoption raised a question about the child’s status in the deceased husband’s family.
+- **Facts:** A widow adopted a boy. Was he also the son of her late husband?
+- **Judgment:** The Supreme Court said yes. The boy became the adopted son of her late husband as well.
+- **Principle:** Adoption creates family ties. Under Section 12(c) of the Hindu Adoptions and Maintenance Act, it does not take away property another person already owns.
 
-**Judgment:** The Supreme Court recognised the adoptive family relationship.
-
-**Principle:** Membership of the adoptive family is consistent with protecting property that had already vested.
+> **Memory Trick:** *Naya rishta, purana haq barkaraar.* (New family ties do not erase earlier rights.)  
+> **Golden Line:** Adoption changes family status without reopening ownership already settled.
 
 **Conclusion:** No immediate divesting in 2010; yes, he can inherit from the widow later if succession opens in his favour.
 
@@ -684,7 +686,7 @@ Co-heirs → distinct shares → proposed transfer
 
 Who is legally excluded, how do we distribute afterwards, and which old exclusions have disappeared?
 
-## Examination answer · 361 words
+## Examination answer · 362 words
 
 **1. Nature of disqualification.** An heir who would otherwise be entitled may be barred by a statutory rule. Being postponed to a later class is different from being disqualified. A father excluded because a Class I heir exists is not a disqualified heir.
 
@@ -692,11 +694,12 @@ Who is legally excluded, how do we distribute afterwards, and which old exclusio
 
 ### 3. Vellikannu v. R. Singaperumal (2005)
 
-**Facts:** The son murdered his father. The son’s wife claimed an interest through him in her father-in-law’s estate.
+- **Facts:** A son murdered his father. The son’s wife claimed a share of her father-in-law’s property through her husband.
+- **Judgment:** The Supreme Court barred the son from inheriting and rejected his wife’s claim through him.
+- **Principle:** A claim through the murderer also fails if it depends on his right to inherit from the victim. Check any independent right separately.
 
-**Judgment:** The Supreme Court rejected the claim through the disqualified murderer on those facts.
-
-**Principle:** A murderer cannot be used as a channel of succession to obtain the victim’s estate. Examine any independently asserted statutory title on its own terms.
+> **Memory Trick:** *Qaatil ke zariye hissa nahin.* (No share through the murderer.)  
+> **Golden Line:** The wife’s claim failed because it depended on her husband’s right, not because she was guilty.
 
 **4. Descendants of a convert — Section 26.** When a Hindu converts to another religion, children born after that conversion and their descendants are disqualified from inheriting from Hindu relatives unless they are Hindus when succession opens. The section does not disqualify the convert personally merely because of conversion. Children born before the conversion are not covered by this particular description. Compare two children born on opposite sides of the conversion date before deciding whether the exception needs examination.
 
@@ -866,7 +869,7 @@ Deemed entitled from death → recompute shares
 
 Who owns a woman’s personal valuables if relatives hold them for safekeeping?
 
-## Examination answer · 158 words
+## Examination answer · 156 words
 
 **1. Meaning.** Stridhana means a woman’s own property. Traditional classifications concerned gifts and property acquired in particular circumstances. Modern ownership should be analysed with Section 14 of the Hindu Succession Act and the actual source of title.
 
@@ -874,11 +877,12 @@ Who owns a woman’s personal valuables if relatives hold them for safekeeping?
 
 ### 3. Pratibha Rani v. Suraj Kumar (1985)
 
-**Facts:** A wife alleged that articles belonging to her had been entrusted to her husband and relatives and were not returned.
+- **Facts:** A wife said her husband and his relatives refused to return her jewellery and other belongings.
+- **Judgment:** The Supreme Court majority restored her complaint for trial. It did not convict anyone.
+- **Principle:** A woman’s stridhana (her own property) remains hers even if her husband keeps it for her.
 
-**Judgment:** The Supreme Court majority restored the criminal complaint for trial. It did not convict the accused at that stage.
-
-**Principle:** Entrustment does not make exclusive property joint marital property.
+> **Memory Trick:** *Rakhne ko diya, maalik nahin banaya.* (She gave it for safekeeping, not ownership.)  
+> **Golden Line:** A husband holding his wife’s property does not become its owner.
 
 **Conclusion:** Distinguish ownership, physical custody and an unlawful dowry demand.
 
@@ -1211,7 +1215,7 @@ B’s death → possession follows
 
 What belongs to X immediately before death? What does each survivor receive by partition and by inheritance?
 
-## Examination answer · 351 words
+## Examination answer · 377 words
 
 **1. Facts and assumptions.** X dies intestate (without a will), leaving his widow W, sons S1 and S2 and daughter D1. Read yesterday in the 2022 paper as a death after 9 September 2005. Assume an intact Mitakshara coparcenary, the usual rule giving the wife a share on partition between her husband and children, no earlier protected division, no other heirs or branches and a net estate after liabilities.
 
@@ -1225,11 +1229,14 @@ What belongs to X immediately before death? What does each survivor receive by p
 
 ### 6. Gurupad Khandappa Magdum v. Hirabai (1978)
 
-**Facts:** A widow’s calculation omitted the share she would have obtained on the assumed partition.
+- **Facts:** The trial court counted only what Hirabai inherited from her husband. It left out her own partition share.
+- **Judgment:** The Supreme Court counted both shares. She got 1/4 at the assumed partition plus 1/24 by inheritance, making 7/24 in all.
+- **Principle:** First find the widow’s own share. Then add what she inherits from the husband’s share.
 
-**Judgment:** The Supreme Court included her partition allotment as well as her succession share.
+> **Memory Trick:** *Pehle apna hissa, phir pati se virasat.* (First her own share, then inheritance from her husband.)  
+> **Golden Line:** Remember the two steps, not a fixed fraction for every widow.
 
-**Principle:** Carry the partition fiction through the calculation. The judgment predates the amendment; apply the present equality rule to D1 separately.
+**Apply it here:** This case used the older law. Count D1 as an equal coparcener under the 2005 amendment.
 
 **7. Advice.** Obtain title records, any partition instrument and the full family tree. If X’s mother survived, she would also be a Class I heir and the succession step would change. Separate property requires its own calculation.
 
@@ -1342,15 +1349,21 @@ Assume a Hindu woman dies intestate, her husband is already dead, she has no son
 
 **Bhagat Ram v. Teja Singh (1999)**
 
-- **Facts:** Property had been inherited from the woman’s mother. Her sister’s claim competed with the predeceased husband’s line.
-- **Judgment:** The Supreme Court applied §15(2)(a) rather than the ordinary route to the husband’s heirs.
-- **Principle:** Prove the source of the property before choosing the entry.
+- **Facts:** Two sisters inherited land from their mother. One died without children, and her husband’s family claimed her share.
+- **Judgment:** The Supreme Court applied Section 15(2)(a). Her share went to her father’s heirs, not her husband’s heirs.
+- **Principle:** If a woman leaves no qualifying descendants, property inherited from either parent goes to her father’s heirs when she dies without a will.
+
+> **Memory Trick:** *Maa se mili, pita ke vaarison ko gayi.* (It came from the mother and went to the father’s heirs.)  
+> **Golden Line:** Check the source of inherited property before applying the usual order.
 
 **Omprakash v. Radhacharan (2009)**
 
-- **Facts:** A childless widow earned and saved money after returning to her parental family.
-- **Judgment:** Her own assets followed §15(1), despite the sympathetic circumstances of her parents.
-- **Principle:** A self-acquired estate is not converted into inherited parental property by parental support.
+- **Facts:** A childless widow lived with her parents and built savings from her work. She died without a will.
+- **Judgment:** The Supreme Court gave her husband’s heirs priority over her mother under Section 15(1).
+- **Principle:** Her parents supported her, but she earned the money herself. The special rule for property inherited from parents did not apply.
+
+> **Memory Trick:** *Apni kamai, aam niyam.* (Her own earnings follow the ordinary rule.)  
+> **Golden Line:** Living with parents does not turn earnings into property inherited from them.
 
 **Change one fact:** A surviving daughter brings these assets into the first entry on these assumptions. The special no-child condition is no longer satisfied.
 
@@ -1373,9 +1386,12 @@ Assume a Hindu woman dies intestate, her husband is already dead, she has no son
 
 **H. Venkatachala Iyengar v. B.N. Thimmajamma** (1958; AIR 1959 SC 443)
 
-- **Facts:** The proponent relied on a disputed will surrounded by suspicious circumstances.
-- **Judgment:** The Supreme Court rejected the appeal; the doubts concerning proof were not satisfactorily resolved.
-- **Principle:** The person putting forward a will must remove legitimate suspicions as well as prove formal execution.
+- **Facts:** A man drafted a woman’s will. It favoured his own sons, which raised doubts about her wishes.
+- **Judgment:** The Supreme Court rejected his appeal. He had not cleared up the doubts about the will.
+- **Principle:** The person relying on a will must prove it was properly signed and witnessed. Any genuine doubts must also be answered.
+
+> **Memory Trick:** *Dastakhat dikhao, shak bhi mitao.* (Prove the signature and clear the doubts.)  
+> **Golden Line:** A signature alone cannot answer a serious doubt about a will.
 
 [Gazette, Second Schedule](https://prsindia.org/files/bills_acts/acts_parliament/2025/The_Repealing_and_Amending_Act_2025.pdf) · [Judgment](https://indiankanoon.org/doc/22929/) · [BSA §67](https://indiankanoon.org/doc/21847555/)
 

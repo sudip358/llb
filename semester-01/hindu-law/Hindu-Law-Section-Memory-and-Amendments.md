@@ -58,7 +58,7 @@ Marriage    Succession    Guardianship    Adoption
 ### For “Concept of Hindu” use HMA §2
 
 1. **HBJS:** Hindus in their recognised forms, Buddhists, Jains and Sikhs. Coverage is statutory, not a change of religious identity.
-2. **Parentage:** both qualifying parents, or one qualifying parent plus upbringing in that parent’s tribe, community, group or family. Add conversion or reconversion. *Perumal*: intention supported by clear conduct.
+2. **Parentage:** both qualifying parents, or one qualifying parent plus upbringing in that parent’s tribe, community, group or family. Add conversion or reconversion. *[Perumal](Hindu-Law-Minimum-Cases.md#case-per)*: clear actions can prove a genuine change of faith.
 3. **Residual clause:** other domiciled persons who are not Muslim, Christian, Parsi or Jewish by religion, subject to contrary proof concerning prior Hindu law or usage. This is not a blanket religious definition.
 4. **Exception:** members of Scheduled Tribes generally excluded unless the Central Government otherwise directs by Gazette notification. Check the particular Act.
 
@@ -181,7 +181,7 @@ Child marriage under the central PCMA
 | 14 | Pehla saal | Ordinarily no divorce petition in the first year of marriage. Exceptional leave is limited. |
 | 15 | Phir shaadi | After divorce, check whether appeal is unavailable, the time expired without appeal, or the appeal was dismissed. |
 
-### Restitution: remember who proves what
+### Restitution: who proves what? · [Three Section 9 cases](Hindu-Law-Minimum-Cases.md#shs)
 
 **Petitioner:** actual withdrawal from marital companionship. **Withdrawing party:** reasonable excuse when disputed. Use CARE: cruelty, apprehension of danger, reasonable justification, expulsion. They are illustrations, not a closed statutory list. Section 23 guards against using one’s own wrong.
 
@@ -210,7 +210,7 @@ Saroj Rani (SC) → upheld; no forced intimacy
 | **CM** | (ii), (iii) | Conversion ending Hindu status. Incurable unsoundness of mind, or mental disorder of the statutory kind and extent making continued cohabitation unreasonable. |
 | **VRP** | (v), (vi), (vii) | Venereal disease in communicable form, renunciation by entering a religious order, presumed death: not heard alive for at least seven years by those who would naturally hear. |
 
-Clause **(iv)** was omitted in 2019. Do not reinsert leprosy or renumber the later clauses. Adultery remains a matrimonial ground even after *Joseph Shine*.
+Clause **(iv)** was omitted in 2019. Do not reinsert leprosy or renumber the later clauses. *[Joseph Shine](Hindu-Law-Minimum-Cases.md#case-joseph)* struck down IPC §497. Adultery remains a ground for divorce.
 
 ### Two post-decree grounds · §13(1A)
 
@@ -258,7 +258,7 @@ Separation → joint petition → second motion → decree
 
 **Private hearing, §22:** HMA proceedings must be in camera. Publication is restricted. **§23:** prove the ground and check legal bars. **§§24–26:** interim support, permanent alimony, minor children. For §24 and specified pending §26 applications the sixty-day aim runs from notice service, as far as possible. **§27:** specified joint wedding presents.
 
-**Appeal:** FCA §19(3) states thirty days. For the relevant HMA appeal, Bombay High Court’s Full Bench in *Shivram Shetty* applied HMA §28(4), ninety days. Identify the appeal first.
+**Appeal:** FCA §19(3) states thirty days. In *[Shivram Shetty](Hindu-Law-Minimum-Cases.md#case-bombay)*, the Bombay High Court applied the 90 days in HMA §28(4) to that appeal. Check the law before counting days.
 
 > *Ghadi kab se chali?* (Which event started the clock?)
 
@@ -278,7 +278,7 @@ Separation → joint petition → second motion → decree
 | Neglect or refusal | BNSS §144, formerly CrPC §125 | Sufficient means and eligible wife unable to maintain herself. Includes an unremarried divorced wife. Check statutory restrictions. |
 | Domestic violence | DV Act §20 | Monetary relief including maintenance for the woman and children where the statutory basis is shown. Residence relief is distinct. |
 
-**Rajnesh rule:** disclose finances and existing orders. Consider adjustment for the same maintenance. A second remedy is not a second payment automatically. Under BNSS §144(4) check living in adultery, unjustified refusal to live together or separation by mutual consent in the applicable circumstances.
+*[Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj)*: reveal finances and earlier orders. Check what has been awarded before ordering more for the same need. Under BNSS §144(4) check living in adultery, unjustified refusal to live together or separation by mutual consent in the applicable circumstances.
 
 ### Dowry Prohibition Act, 1961
 
@@ -659,7 +659,7 @@ UCC → an aim of lawmaking, not an individual decree
 
 1. **Need:** legal certainty, equal civil rights, gender justice, common citizenship and reduced conflict between personal laws.
 2. **Checks:** Articles 14–15 equality, 21 liberty and dignity, 25 conscience and religion subject to its qualifications. Distinguish civil consequences from religious ceremonies.
-3. **Implementation:** consult affected communities and States; protect accrued rights; consider Concurrent List Entry 5. Uttarakhand in January 2025 is a State example. *Sarla Mudgal* did not enact a code.
+3. **Implementation:** consult affected communities and States; protect accrued rights; consider Concurrent List Entry 5. Uttarakhand in January 2025 is a State example. *[Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal)*: conversion did not end the first marriage. The judgment did not create a code.
 
 > *Sulah ke liye marzi, kanoon ke liye vidhan.* (Settlement needs agreement; a code requires legislation.)
 
@@ -680,7 +680,7 @@ UCC → an aim of lawmaking, not an individual decree
 | 9 Sept 2005 | Substituted central HSA §6 | Equal coparcenary rights. No State-style marriage cut-off. §§4(2), 23 and 24 omitted; Schedule and §30 amended. |
 | 2010 | Personal Laws amendment | HAMA §8 substituted and §9 changed. Adult woman’s capacity; parents’ equal giving rights. Consent still matters. |
 | 2019 | Personal Laws amendment | Removed former HMA §13(1)(iv) and HAMA §18(2)(c). Do not list leprosy as a current independent ground there. |
-| 2020 | Vineeta Sharma | Interpretation, not an amendment. Father need not have survived to commencement. |
+| 2020 | *[Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs)* | The Court explained the 2005 law. The father need not have been alive on 9 September 2005. |
 | 2022 | Family Courts amendment | Validation under §3A concerning Himachal Pradesh and Nagaland; not a new nationwide foundation date. |
 | 1 July 2024 | Relevant new criminal and evidence provisions commenced | CrPC 125 → BNSS 144; IPC 494/495 → BNS 82; IPC 304B → BNS 80; 498A → BNS 85–86. Preserve older-case citations and transitional savings. |
 | 2025 | Repealing and Amending Act, No. 37 | Former Indian Succession Act §213 omitted. Execution, proof and probate remain different issues. |
