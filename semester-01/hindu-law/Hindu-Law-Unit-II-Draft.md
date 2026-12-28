@@ -1,47 +1,63 @@
 # Family Law I · Unit II · Hindu Marriage Act, 1955
 
-**RTMNU · Semester I · All 19 printed headings** · [Quick sheet](#sheet) · [Videos](#videos) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Validity cases](#cases) · [All cases](#all-cases) · [Restitution](#restitution) · [Defences](#defences)
+**RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-## 23 mapped question entries
+**Start with [2.1 Marriage and family](#a2-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#checklist) · [Section chart](#sections) · [Cases](#all-cases) · [Subject guide](README.md)
 
-The 21 primary entries and two Unit V cross-references are kept distinct. November papers are supplementary; five-mark notes are inferred. “Related” indicates a relevant heading, not an exact Sony heading. Text follows the [repository transcription](https://github.com/sudip358/llb/blob/main/semester-01/hindu-law/Hindu-Law-PYQs.md).
+<a id="lessons"></a>
 
-| Lesson | Paper | Marks | Question | Sony |
-|---|---|---|---|---|
-| [2.1](#a2-1) | Summer 2025 Q1(b) | 5 inferred | (b) Institution of marriage and family-evolution and development | Unit II · p. 10 (related) |
-| [2.3A](#a2-3a) | November 2023 Q1(c) | 5 inferred | (c) Sapinda Relationship. | Unit II · p. 14 (related) |
-| [2.3A](#a2-3a) | November 2022 Q1(a) | 5 inferred | (a) Sapinda Relationship | Unit II · p. 14 (related) |
-| [2.4](#essentials) | Winter 2025 Q3 | 10 total | 3. Write an exhaustive note on the essentials of Hindu Marriage under Hindu Law. | Unit II · p. 15 |
-| [2.5](#a2-5) | Summer 2025 Q1(d) | 5 inferred | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar | Unit II · p. 16 (related) |
-| [2.5](#a2-5) | Summer 2024 Q1(b) | 5 inferred | (b) Registration of Marriage under Hindu Law | Unit II · p. 16 |
-| [2.5A](#a2-5a) | November 2023 Q1(d) | 5 inferred | (d) Seema Vs. Aswini Kumar Case. | Unit II · p. 16 (related) |
-| [2.6–2.7](#restitution) | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
-| [2.6–2.7](#restitution) | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
-| [2.8](#separation) | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
-| [2.8A](#separation-short) | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
-| [2.8](#separation) | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
-| [2.9](#void) | Winter 2025 Q4 | 10 total | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | Unit II · p. 19 |
-| [2.10B](#a2-10b) | Summer 2025 Q1(e) | 5 inferred | (e) Mental Cruelty as a ground for divorce | Unit II · p. 21 (related) |
-| [2.10A](#a2-10a) | Summer 2025 Q4 | 10 total | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | Unit II · p. 21 (related) |
-| [2.10C](#a2-10c) | November 2022 Q1(c) | 5 inferred | (c) Adultery | Unit II · p. 21 (related) |
-| [2.10](#a2-10) | November 2022 Q5 | 10 total | 5. Explain different grounds of Divorce available under Hindu Marriage Act, 1955. | Unit II · p. 21 |
-| [2.18A](#a2-18a) | Winter 2025 Q9 | 10 total | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
-| [2.17A](#a2-17a) | Winter 2024 Q1(b) | 5 inferred | (b) Maintenance pendente lite and permanant alimony | Unit II · p. 27 |
-| [2.18A](#a2-18a) | Winter 2024 Q5 | 10 total | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
-| [2.17A](#a2-17a) | Summer 2025 Q1(c) | 5 inferred | (c) Maintenance Pendente lite and permanent alimony | Unit II · p. 27 |
-| [2.17](#a2-17) | November 2023 Q1(e) | 5 inferred | (e) Maintenance Pendente lite. | Unit II · p. 27 |
-| [2.17](#a2-17) | November 2022 Q1(b) | 5 inferred | (b) Maintenance Pendentelite | Unit II · p. 27 |
+## 29 answers in lesson order
 
-## Separate questions outside this count
+| Topic | Full answers in order |
+| --- | --- |
+| Marriage | [2.1 Marriage and family](#a2-1) · [2.1A Traditional forms](#a2-1a) · [2.2 Application](#a2-2) · [2.3 Key terms](#a2-3) · [2.3A Sapinda](#a2-3a) |
+| Validity and registration | [2.4 Valid marriage](#essentials) ([case](#dolly) · [recap](#recap)) · [2.5 Registration](#a2-5) · [2.5A Seema case](#a2-5a) |
+| Restitution and separation | [2.6–2.7 Restitution](#restitution) ([defences](#defences)) · [2.7A Wife’s defences](#a2-7a) · [2.8 Judicial separation](#separation) · [2.8A Separation · short note](#separation-short) |
+| Invalidity and divorce | [2.9 Void vs. voidable](#void) ([cases](#cases)) · [2.10 Grounds for divorce](#a2-10) · [2.10A Wife’s grounds](#a2-10a) · [2.10B Mental cruelty](#a2-10b) · [2.10C Adultery](#a2-10c) |
+| Consent and procedure | [2.11 Mutual consent](#a2-11) · [2.12 Remarriage](#a2-12) · [2.13 Jurisdiction](#a2-13) |
+| Children and proceedings | [2.14 Children of invalid marriages](#a2-14) · [2.15 Punishments](#a2-15) · [2.16 Privacy](#a2-16) |
+| Maintenance | [2.17 Interim maintenance](#a2-17) · [2.17A Interim vs. permanent](#a2-17a) · [2.18 Permanent alimony](#a2-18) · [2.18A Wife’s maintenance](#a2-18a) |
+| Custody and extra question | [2.19 Custody](#a2-19) · [2.D Dowry prohibition](#a2-d) |
 
-[Dowry prohibition](#a2-d): Winter 2025 Q6 and November 2023 Q4, 10 marks each. No separate Sony heading. [Multi-Act maintenance](#a2-18a) covers both general wife questions; see also Unit V.
+Letters such as **A** and **B** mark other questions or shorter answers on the same topic. The first 23 questions relate to Sony topics. The last two cover [dowry](#a2-d), which has no separate printed heading. The two [wife-maintenance questions](#a2-18a) also appear in Unit V but count once here. “Related” means a similar heading, not an exact match.
 
-| Additional PYQ | Marks | Transcription | Answer |
-| --- | --- | --- | --- |
-| Winter 2025 Q6 | 10 total | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. | [2.D](#a2-d) |
-| November 2023 Q4 | 10 total | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. | [2.D](#a2-d) |
+<a id="pyqs"></a>
 
-**Total here:** 23 mapped entries plus these two additional questions. The two wife-maintenance cross-references already belong to the mapped set.
+## 25 previous questions in lesson order
+
+**No.** is the order to follow. **Paper** keeps the original exam number. Practice-only lessons are not in this table. [Read the original papers in order](https://github.com/sudip358/llb/blob/main/semester-01/hindu-law/Hindu-Law-PYQs.md).
+
+| No. | Lesson | Paper | Marks | Question | Sony |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | [2.1](#a2-1) | Summer 2025 Q1(b) | 5 inferred | (b) Institution of marriage and family-evolution and development | Unit II · p. 10 (related) |
+| 2 | [2.3A](#a2-3a) | November 2023 Q1(c) | 5 inferred | (c) Sapinda Relationship. | Unit II · p. 14 (related) |
+| 3 | [2.3A](#a2-3a) | November 2022 Q1(a) | 5 inferred | (a) Sapinda Relationship | Unit II · p. 14 (related) |
+| 4 | [2.4](#essentials) | Winter 2025 Q3 | 10 total | 3. Write an exhaustive note on the essentials of Hindu Marriage under Hindu Law. | Unit II · p. 15 |
+| 5 | [2.5](#a2-5) | Summer 2025 Q1(d) | 5 inferred | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar | Unit II · p. 16 (related) |
+| 6 | [2.5](#a2-5) | Summer 2024 Q1(b) | 5 inferred | (b) Registration of Marriage under Hindu Law | Unit II · p. 16 |
+| 7 | [2.5A](#a2-5a) | November 2023 Q1(d) | 5 inferred | (d) Seema Vs. Aswini Kumar Case. | Unit II · p. 16 (related) |
+| 8 | [2.6–2.7](#restitution) | Summer 2025 Q2 | 10 total | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | Unit II · p. 17 (related) |
+| 9 | [2.6–2.7](#restitution) | Summer 2024 Q3 | 10 total | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | Unit II · p. 17 (related) |
+| 10 | [2.8](#separation) | Winter 2024 Q4 | 10 total | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | Unit II · pp. 18, 21 |
+| 11 | [2.8](#separation) | November 2023 Q3 | 10 total | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | Unit II · p. 18 |
+| 12 | [2.8A](#separation-short) | Summer 2024 Q1(c) | 5 inferred | (c) Judicial Separation | Unit II · p. 18 |
+| 13 | [2.9](#void) | Winter 2025 Q4 | 10 total | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | Unit II · p. 19 |
+| 14 | [2.10](#a2-10) | November 2022 Q5 | 10 total | 5. Explain different grounds of Divorce available under Hindu Marriage Act, 1955. | Unit II · p. 21 |
+| 15 | [2.10A](#a2-10a) | Summer 2025 Q4 | 10 total | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | Unit II · p. 21 (related) |
+| 16 | [2.10B](#a2-10b) | Summer 2025 Q1(e) | 5 inferred | (e) Mental Cruelty as a ground for divorce | Unit II · p. 21 (related) |
+| 17 | [2.10C](#a2-10c) | November 2022 Q1(c) | 5 inferred | (c) Adultery | Unit II · p. 21 (related) |
+| 18 | [2.17](#a2-17) | November 2023 Q1(e) | 5 inferred | (e) Maintenance Pendente lite. | Unit II · p. 27 |
+| 19 | [2.17](#a2-17) | November 2022 Q1(b) | 5 inferred | (b) Maintenance Pendentelite | Unit II · p. 27 |
+| 20 | [2.17A](#a2-17a) | Winter 2024 Q1(b) | 5 inferred | (b) Maintenance pendente lite and permanant alimony | Unit II · p. 27 |
+| 21 | [2.17A](#a2-17a) | Summer 2025 Q1(c) | 5 inferred | (c) Maintenance Pendente lite and permanent alimony | Unit II · p. 27 |
+| 22 | [2.18A](#a2-18a) | Winter 2025 Q9 | 10 total | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
+| 23 | [2.18A](#a2-18a) | Winter 2024 Q5 | 10 total | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. | Unit V Ch. 2 · p. 97; Unit II · p. 27 (related) |
+| 24 | [2.D](#a2-d) | Winter 2025 Q6 | 10 total | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. | No separate heading |
+| 25 | [2.D](#a2-d) | November 2023 Q4 | 10 total | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. | No separate heading |
+
+Q1 marks are inferred. November 2022 and 2023 do not state the scheme.
+
+---
 
 <a id="sheet"></a>
 
@@ -88,11 +104,11 @@ Can these two people marry? Check five conditions. Then ask what ceremony they p
 
 **Exam distinction:** Section 11: remember 1–4–5. For Section 5(ii), use Section 12, not 11. Underage does not always mean void.
 
-**2.9 · Winter 2025 Q4:** §11: invalid from day one (145). §12: valid until the court cancels it (IMFP). [Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu): the first marriage continued, so the second was void. §16 protects children who qualify.
-
 **2.6–2.7 · Section 9:** Prove the other spouse withdrew. That spouse must show a good reason. Constitutionally valid? [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree): no. [Harvinder](Hindu-Law-Minimum-Cases.md#case-harv): yes. [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj): yes, but no physical force.
 
 **[2.8](#separation):** §10: still married. §13A limits when a court can give separation instead of divorce, not direct §10 claims. [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane): cruelty proved but forgiven. [5 marks](#separation-short)
+
+**2.9 · Winter 2025 Q4:** §11: invalid from day one (145). §12: valid until the court cancels it (IMFP). [Yamunabai](Hindu-Law-Minimum-Cases.md#case-yamu): the first marriage continued, so the second was void. §16 protects children who qualify.
 
 **Divorce:** 8 grounds for either spouse, 2 after a court order, 4 for wives. §13B: one year apart. Court may waive the six-month wait. §15: check appeals. **Support:** §24 during the case, §25 at or after the order. **Dowry:** was the demand linked to marriage?
 
@@ -123,25 +139,6 @@ Can these two people marry? Check five conditions. Then ask what ceremony they p
 | [2.17](#a2-17) | Maintenance Pendente-Lite | 27 |
 | [2.18](#a2-18) | Permanent Alimony · [compare interim relief](#a2-17a) | 27 |
 | [2.19](#a2-19) | Custody of Children | 29 |
-
----
-
-# Preparation priority
-
-| Priority | Section | Topic | Marks |
-|---|---|---|---|
-| 🔴 1 | 2.4 | Essentials of Valid Hindu Marriage | 10 |
-| 🔴 2 | 2.9 | Void and Voidable Marriage | 10 |
-| 🔴 3 | 2.6–2.7 | Restitution of Conjugal Rights | 10 |
-| 🔴 4 | 2.8 | Judicial Separation | 10, 5 |
-| 🔴 5 | 2.10 | Divorce and Grounds | 10, 5 |
-| 🔴 6 | 2.17–2.18 | Maintenance and Permanent Alimony | 10, 5 |
-| 🔴 7 | 2.5 | Registration of Marriage | 5 |
-| 🔴 8 | Additional | Dowry Prohibition | 10 |
-| 🟠 9 | 2.3 | Sapinda Relationship | 5 |
-| 🟠 10 | 2.1 | Traditional Forms and Evolution | 5 |
-
-Every printed topic has an answer. Use the lesson links above for topics without a direct question.
 
 ---
 
@@ -193,6 +190,233 @@ Use this chart to find the section for each marriage question.
 After someone files a case, check [mutual consent](#a2-11), [appeals and remarriage](#a2-12) and [custody](#a2-19) separately.
 
 ---
+
+<a id="a2-1"></a>
+
+# 2.1 — Marriage and family: evolution and development
+
+**5 marks (inferred)** · Sony p. 10 · related heading(s)
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Summer 2025 Q1(b) | (b) Institution of marriage and family-evolution and development |
+
+### What does this question mean?
+
+How did marriage and family life change over time? Do customs still matter today?
+
+## Examination answer · 172 words
+
+**1. Marriage and family.** Marriage gives the couple a legal relationship. Family is wider. It includes people related by birth, marriage or adoption. Family members may have duties to care for and support one another.
+
+**2. Earlier position.** Hindu writers described marriage as a sacrament (sacred union). It helped people perform religious duties, raise children and continue the family. They described eight forms, including Brahma and Gandharva. Customs differed. In joint families, members often shared a home, property and expenses.
+
+**3. Social change.** Education, paid work and migration gave people more choice. Many formed smaller households. Moving out does not, by itself, prove partition (legal division of joint property).
+
+**4. Changes in law.** The Hindu Marriage Act, 1955 requires monogamy (one spouse at a time). It recognises customary ceremonies and allows judicial separation and divorce. Other Acts deal with adoption and maintenance. The 2005 succession reform gave daughters the same rights by birth as sons in Mitakshara coparcenary property.
+
+**Conclusion:** Families can follow recognised customs. Individual members can also go to court to protect their rights.
+
+### Illustration
+
+A couple follow recognised family wedding ceremonies and move away for work. Their wedding tells us they married. It does not tell us who owns the family land.
+
+```text
+Customary rites → test marriage under HMA
+Moving to a new flat → no automatic partition
+```
+
+**Hindi cue:** Ghar badla, hissa zaroori nahi badla. (Moving house need not alter ownership.)
+
+> **Golden line:** A smaller household does not necessarily mean the family has divided its property.
+
+**Exam tip:** Explain how both marriage and family life changed. The eight names alone do not answer the question.
+
+**30-second revision:** Sacred union, changing households, written law, court remedies, equal rights by birth.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Traditional classification](https://indiankanoon.org/doc/1165947/) · [Quick sheet](#sheet)
+
+[All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.1A · Traditional forms](#a2-1a)
+
+<a id="a2-1a"></a>
+
+# 2.1A — Eight traditional forms of marriage
+
+**5-mark practice** · Sony p. 10 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+What were the eight traditional forms? Does giving a marriage one of these names make it valid today?
+
+## Examination answer · 171 words
+
+**1. Background.** The Smritis describe eight forms of marriage. They tell us about history. They do not give people eight separate legal ways to marry today.
+
+**2. First four.** In **Brahma**, the family gave the bride to a suitable groom without a price. In **Daiva**, the groom was a priest conducting a sacrifice. In **Arsha**, cattle were a token gift, not a price. **Prajapatya** stressed that the couple should carry out their duties together.
+
+**3. Other four.** **Asura** involved payment for the bride. In **Gandharva**, the couple chose each other. **Rakshasa** described taking a person by force. **Paisacha** described exploiting someone unable to consent. Recording these last two practices did not make force or abuse lawful.
+
+**4. Today’s law.** Check who may marry under Section 5 of the Hindu Marriage Act and which ceremonies Section 7 requires. Under Section 12, force or certain kinds of fraud may let a spouse ask the court to annul (cancel) the marriage. Criminal law applies separately.
+
+**Conclusion:** A traditional name cannot replace a legal condition or a required ceremony.
+
+### Illustration
+
+Two people choose each other and call it a Gandharva marriage. The name does not tell us whether they performed the required ceremonies. Check what they actually did.
+
+```text
+Brahma · Daiva · Arsha · Prajapatya
+Asura · Gandharva · Rakshasa · Paisacha
+Today → eligibility + applicable ceremonies
+```
+
+**Hindi cue:** Naam purana, kanooni kasauti aaj ki. (Historical name, present legal test.)
+
+> **Golden line:** Describing an old practice is not the same as legally allowing it.
+
+**Exam tip:** Pair each name with one feature; never justify force by custom.
+
+**30-second revision:** BDAP and AGRP; then §§5, 7 and 12.
+
+[Traditional classification](https://indiankanoon.org/doc/1165947/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+
+[← 2.1](#a2-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.2 · Application](#a2-2)
+
+<a id="a2-2"></a>
+
+# 2.2 — Who comes under the Hindu Marriage Act?
+
+**5-mark practice** · Sony p. 13 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Does the Act apply to both people? If it does, what else must they do to marry legally?
+
+## Examination answer · 172 words
+
+**1. Religion.** Section 2 covers Hindus of different traditions, including Virashaivas, Lingayats and followers of the named reform movements. It also applies to Buddhists, Jainas and Sikhs. They do not change their religion because this Act applies.
+
+**2. Children and conversion.** The Act covers a child of two such parents, married or not. If only one parent belongs to these religions, the child must grow up in that parent’s tribe, community, group or family. People who join or return to these religions are also covered.
+
+**3. Other people.** Section 2(1)(c) covers others domiciled in India (with their permanent legal home here) who are not Muslim, Christian, Parsi or Jewish. It does not apply if evidence shows that neither Hindu law nor a related custom would otherwise have governed them on these matters.
+
+**4. Exception.** The Act generally excludes members of Scheduled Tribes under Article 366(25). The Central Government can include them by a notification in the Official Gazette.
+
+**Conclusion:** Check Section 2 for each person. Then check Section 5 for conditions and Section 7 for ceremonies.
+
+### Illustration
+
+Priya is Hindu and Aman is Sikh. The Act may cover them both. That alone does not show they went through a wedding ceremony.
+
+```text
+Each party → §2 coverage → §5 conditions → §7 rites
+§8 registration records; it does not replace rites
+```
+
+**Hindi cue:** Pehle kis par, phir kaise. (First whom the Act covers, then how to marry.)
+
+> **Golden line:** “The Act applies to us” does not mean “we are legally married”.
+
+**Exam tip:** Reuse Unit I’s Perumal Nadar only if conversion is disputed.
+
+**30-second revision:** HBJS, children, change of religion, other people, Scheduled Tribe exception.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Perumal Nadar](https://indiankanoon.org/doc/1421679/) · [Quick sheet](#sheet)
+
+[← 2.1A](#a2-1a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.3 · Key terms](#a2-3)
+
+<a id="a2-3"></a>
+
+# 2.3 — Important statutory terms
+
+**5-mark practice** · Sony p. 14 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Which definitions help decide whether people are too closely related to marry?
+
+## Examination answer · 158 words
+
+**1. Custom or usage.** Under Section 3(a), a place, community, group or family must treat the rule as law. People must follow it in the same way for years without a break. It must be clear, reasonable and consistent with public policy. A family must not have abandoned its custom.
+
+**2. Blood relationships.** Full blood: the same male ancestor and the same wife. Half blood: the same male ancestor but different wives. Uterine blood: the same mother or female ancestor but different husbands.
+
+**3. Sapindas.** Under Section 3(f), count yourself as generation one. Trace direct and shared ancestors within three generations through the mother and five through the father.
+
+**4. Prohibited degrees.** Section 3(g) lists relatives such as direct ancestors, siblings, uncle and niece, aunt and nephew, first cousins and certain relatives by marriage. Include half and uterine blood, adoption and births outside marriage.
+
+**Conclusion:** Check both restrictions. Anyone claiming a customary exception must prove it allows the marriage for both people.
+
+### Illustration
+
+A brother and sister have the same mother but different fathers. They are uterine siblings. The marriage rules treat them as relatives.
+
+```text
+Same mother + different fathers → uterine blood
+Sibling relationship → check §5(iv) prohibition
+```
+
+**Hindi cue:** Maa ek, pita alag. (One mother, different fathers.)
+
+> **Golden line:** Different surnames do not prove that two people are unrelated.
+
+**Exam tip:** Section 3(f) asks you to count generations. Section 3(g) asks you to check a list of relatives.
+
+**30-second revision:** Custom; blood; ancestry; prohibited relationships; adoption.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+
+[← 2.2](#a2-2) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.3A · Sapinda](#a2-3a)
+
+<a id="a2-3a"></a>
+
+# 2.3A — Sapinda relationship
+
+**5 marks (inferred)** · Sony p. 14 · related heading(s) · November scheme unprinted
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| November 2023 Q1(c) | (c) Sapinda Relationship. |
+| November 2022 Q1(a) | (a) Sapinda Relationship |
+
+### What does this question mean?
+
+How do you count generations? When does the law stop two relatives from marrying?
+
+## Examination answer · 153 words
+
+**1. Meaning.** Section 3(f) of the Hindu Marriage Act, 1955 defines sapindas by how closely two people are related through their ancestors. Start with the person whose family tree you are drawing. That person is generation one.
+
+**2. Limits.** Count up to and including generation three through the mother and generation five through the father. Do this separately for each person.
+
+**3. Test.** Is one person a direct ancestor of the other within the limit? Or do they share a direct ancestor who falls within **both** limits? If either answer is yes, they are sapindas. Include adoption and the other relationships in the Explanation to Section 3.
+
+**4. Effect.** Section 5(v) bars marriage between sapindas unless a valid custom permits that marriage for both people. Without this exception, the marriage is void (invalid from the start) under Section 11.
+
+**Conclusion:** Find the ancestor, count both lines and check the custom. Separately check the list of prohibited relatives.
+
+### Illustration
+
+Neha and Ravi share a maternal grandmother. Each counts: self 1, mother 2, grandmother 3. She is within the limit for both of them.
+
+```text
+            Grandmother (3)
+          ┌────────┴────────┐
+      Mother (2)        Mother (2)
+       Neha (1)          Ravi (1)
+```
+
+**Hindi cue:** Khud ek, maa teen, pita paanch. (Self first, maternal limit three, paternal five.)
+
+> **Golden line:** The common ancestor must be within both limits.
+
+**Exam tip:** Write §§3(f), 5(v) and 11 in sequence. Do not start counting at a parent.
+
+**30-second revision:** Self 1; maternal 3; paternal 5; custom of each party.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+
+[← 2.3](#a2-3) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.4 · Valid marriage](#essentials)
 
 <a id="essentials"></a>
 
@@ -806,7 +1030,1876 @@ This table shows why different mistakes have different legal results.
 - [Prohibition of Child Marriage Act, 2006](https://indiankanoon.org/doc/790355/)
 - [Dolly Rani v. Manish Kumar Chanchal, 2024](https://indiankanoon.org/doc/48454477/)
 
+[← 2.3A](#a2-3a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.5 · Registration](#a2-5)
+
 ---
+
+<a id="a2-5"></a>
+
+# 2.5 — Registration of a Hindu marriage
+
+**5 marks (inferred)** · Sony p. 16 · related heading(s)
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Summer 2024 Q1(b) | (b) Registration of Marriage under Hindu Law |
+| Summer 2025 Q1(d) | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar |
+
+### What does this question mean?
+
+What does registration prove, and how did the Supreme Court strengthen it?
+
+## Examination answer · 181 words
+
+**1. Purpose.** Under Section 8 of the Hindu Marriage Act, registration helps prove a marriage that has already taken place. A State can make rules for entering details in a Hindu Marriage Register. It may require registration in certain cases or areas.
+
+**2. Evidence.** People can inspect the register at reasonable times. The court can accept its entries as evidence. A person can pay the fixed fee for a certified copy of an entry. Under Section 8(5), a missing entry alone does not make a marriage invalid.
+
+### 3. Seema v. Ashwani Kumar (2006)
+
+- **Facts:** A request to transfer a marriage case raised a question: how can spouses prove an unregistered marriage?
+- **Judgment:** The Supreme Court directed governments to provide for compulsory registration for Indian citizens of all religions. Rules should name the officer, record age and marital status, and state the consequences of missing or false entries.
+- **Principle:** A reliable record helps protect spouses and children and can expose child marriage or an earlier marriage.
+
+> **Memory Trick:** *Shaadi ka record, saboot mazboot.* (A marriage record makes proof stronger.)  
+> **Golden Line:** Registration helps prove a marriage; it cannot replace the required ceremonies.
+
+**Conclusion:** Follow the registration rules. Section 7 covers the wedding ceremonies. Section 8 helps prove the marriage. A certificate cannot replace a required ceremony.
+
+### Illustration
+
+The couple perform all the required ceremonies but do not register the marriage. They may struggle to prove it or face a penalty under local law. The missing entry alone does not make it invalid.
+
+```text
+Required rites performed → register the marriage
+Missing entry alone ≠ invalid marriage
+Certificate without required rites ≠ valid marriage
+```
+
+**Hindi cue:** Pehle rasmein, phir record. (Rites first, record afterwards.)
+
+> **Golden line:** Registration records a marriage; it does not perform it.
+
+**Exam tip:** For Maharashtra, check the State Act, especially §§6 and 10. Do not apply its 90-day filing rule to all of India.
+
+**30-second revision:** §8 register, Seema directions, §8(5) missing entry, Dolly Rani on missing ceremonies.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Seema (2006)](https://indiankanoon.org/doc/1037437/) · [Maharashtra Act](https://indiankanoon.org/doc/83443283/) · [Quick sheet](#sheet)
+
+[← 2.4](#essentials) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.5A · Seema case](#a2-5a)
+
+<a id="a2-5a"></a>
+
+# 2.5A — Seema v. Ashwani Kumar: case note
+
+**5 marks (inferred)** · Sony p. 16 · related heading(s) · November scheme unprinted
+
+| Previous paper | Question as transcribed |
+| --- | --- |
+| November 2023 Q1(d) | (d) Seema Vs. Aswini Kumar Case. |
+
+### What does this question mean?
+
+What problem did the Court see? What did it ask governments to do?
+
+## Examination answer · 156 words
+
+- **Facts:** Seema’s request to transfer a matrimonial case raised a practical problem. Without a public record, a spouse may struggle to prove the marriage, the couple’s ages or an earlier marriage.
+- **Judgment:** In 2006 the Supreme Court directed governments to make registration compulsory for Indian citizens of every religion in the State where they married. In 2007 it asked them to report what they had done.
+- **Principle:** A marriage record helps protect women and children. It can help uncover a child marriage or show that one spouse was already married.
+
+> **Memory Trick:** *Shaadi ka record, saboot mazboot.* (A marriage record makes proof stronger.)  
+> **Golden Line:** Registration helps prove a marriage; it cannot replace the required ceremonies.
+
+**What must the rules cover?**
+
+1. Publish the draft rules, ask for objections and then announce the final rules officially.
+2. Say which officer can register marriages.
+3. Record each person’s age and marital status.
+4. Explain what happens if someone fails to register or gives false information.
+
+**Conclusion:** An entry helps prove a marriage. It cannot make a Hindu marriage valid if the couple never performed the required ceremonies.
+
+### Illustration
+
+A husband denies the marriage when his wife asks for maintenance. She can show a certified copy of the register entry. If he disputes validity, the court must still check the marriage itself.
+
+```text
+Unrecorded marriage → proof dispute → common procedure
+Record age and status → evidence and safeguards
+```
+
+**Exam tip:** The question paper says Aswini. Use Ashwani, the spelling in the judgment, in your answer.
+
+**30-second revision:** Directions in 2006, follow-up in 2007. Remember age, marital status, registering officer and consequences.
+
+[Seema (2006)](https://indiankanoon.org/doc/1037437/) · [Seema (2007)](https://indiankanoon.org/doc/1558779/) · [Dolly Rani](https://indiankanoon.org/doc/48454477/) · [Quick sheet](#sheet)
+
+[← 2.5](#a2-5) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.6–2.7 · Restitution and defences](#restitution)
+
+<a id="restitution"></a>
+
+# 2.6–2.7 — Restitution of Conjugal Rights ⭐
+## Defences and Constitutional Validity
+
+**Hindu Marriage Act, 1955 | Section 9 | Sony Notes: Page 17 | 10 Marks**
+
+## Original Previous Year Questions
+
+| Examination | Original Question | Marks |
+|---|---|---:|
+| Summer 2025 Q2 | What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | 10 |
+| Summer 2024 Q3 | Discuss constitutional validity of Section 9 of Hindu Marriage Act. | 10 |
+
+Both questions and their marks have been verified against the original examination scans.
+
+**One master answer covers both questions.**
+
+Both summer papers asked about Section 9, so learn it once for both questions.
+
+---
+
+# What does this question mean?
+
+The examiner wants to know:
+
+1. What does each spouse have a right to expect from the other?
+2. What happens if one spouse leaves the other without a reasonable excuse?
+3. Can the spouse who wants to live together ask the court for help?
+4. How can the wife defend herself against the claim?
+5. Does this provision violate Fundamental Rights?
+6. What has the Supreme Court decided?
+
+---
+
+# First Understand the Concept
+
+## Meaning of Restitution of Conjugal Rights
+
+| Word | English Meaning | Hindi Meaning |
+|---|---|---|
+| Restitution | Restoration | Wapas laana |
+| Conjugal | Relating to marriage | Vivaah se sambandhit |
+| Rights | Legal entitlements | Adhikar |
+| Conjugal rights | Each spouse’s right to the other’s company | Pati-patni ke saath rehne aur saath paane ka adhikar |
+
+### Simple Definition
+
+One spouse stops sharing married life without a good reason. The other can ask the court to help them resume married life. This remedy is called **restitution of conjugal rights**.
+
+### Practical Example
+
+Rahul and Priya are legally married.
+
+Priya leaves without a reasonable excuse and refuses to live with Rahul as his wife.
+
+Rahul wants to continue the marriage.
+
+```text
+             Rahul + Priya
+             Valid Marriage
+                    ↓
+         Priya Withdraws from
+          Marital Companionship
+                    ↓
+          No Reasonable Excuse
+                    ↓
+         Rahul Approaches Court
+                    ↓
+                Section 9
+                    ↓
+        Court May Grant Restitution
+```
+
+Reverse the facts. If Rahul leaves without a reasonable excuse, Priya can also apply.
+
+**Section 9 is available to both husband and wife.**
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 422 words, excluding headings.**
+
+## 1. Meaning and Object
+
+**Conjugal rights** mean the right of a husband and wife to each other’s company. **Restitution** means restoring what was lost.
+
+Section 9 of the Hindu Marriage Act, 1955 applies when one spouse withdraws without a reasonable excuse. Either spouse facing that situation may ask the court to restore married life.
+
+## 2. Conditions and Procedure
+
+1. **Valid marriage:** The two people must be legally married.
+
+2. **Withdrawal:** The petitioner (the spouse filing the case) must prove that the other spouse stopped sharing married life. Different addresses alone are not enough.
+
+3. **Jurisdiction (which court):** Apply to the district court. If a Family Court has the power to hear the case, apply there.
+
+4. **Burden of proof:** Under the Explanation to Section 9, the spouse who withdrew must prove the reason for leaving was reasonable.
+
+5. **What the court checks:** Are the facts true? Does any law prevent the order? Under Section 23 the court must check that the petitioner is not using their own wrongdoing to win the case. It must try to help the couple settle where possible.
+
+## 3. Defences
+
+A wife may show that she left because of cruelty, violence or a genuine fear for her safety.
+
+She may also show that her husband threw her out. That challenges his claim that she chose to leave.
+
+A husband can rely on the same protections.
+
+## 4. Constitutional Validity
+
+The question was whether Section 9 violated equality (Article 14) or personal liberty, dignity and privacy (Article 21).
+
+### A. T. Sareetha v. T. Venkata Subbaiah (1983)
+
+- **Facts:** A husband asked the court to order his wife to return. She challenged Section 9.
+- **Judgment:** The Andhra Pradesh High Court struck down Section 9 under Articles 14 and 21 and stopped his petition.
+- **Principle:** The court said the law was unfair and interfered with privacy and bodily autonomy (control over one’s own body).
+
+> **Memory Trick:** *Sareetha mein privacy ke liye naa.* (In Sareetha, the court said no to protect privacy.)  
+> **Golden Line:** This was the High Court’s view. The Supreme Court later upheld Section 9.
+
+### B. Harvinder Kaur v. Harmander Singh Choudhry (1983)
+
+- **Facts:** A wife appealed against an order to resume married life with her husband.
+- **Judgment:** The Delhi High Court upheld Section 9 and dismissed her appeal.
+- **Principle:** The aim is to restore companionship. A court cannot force sexual relations.
+
+> **Memory Trick:** *Saath ka aadesh, zabardasti nahin.* (An order to live together does not allow force.)  
+> **Golden Line:** Harvinder upheld Section 9 by distinguishing companionship from forced intimacy.
+
+### C. Saroj Rani v. Sudarshan Kumar Chadha (1984)
+
+- **Facts:** The wife obtained a Section 9 order by consent. The couple did not reunite, and the husband sought divorce.
+- **Judgment:** The Supreme Court upheld Section 9 under Articles 14 and 21 and confirmed the divorce.
+- **Principle:** The aim is reconciliation, not forced intimacy. Under Order XXI Rule 32 CPC, deliberate disobedience despite a chance to comply may lead to attachment of property, not physical force.
+
+> **Memory Trick:** *Sulha ka mauka, zabardasti nahin.* (A chance to reconcile, not a licence to force.)  
+> **Golden Line:** The Supreme Court upheld restitution, not forced intimacy.
+
+## 5. Conclusion
+
+Section 9 gives spouses a civil remedy to restore companionship. It does not allow forced intimacy. A spouse who has a good reason to live apart can defend the case.
+
+---
+
+# Detailed Understanding — Section 9
+
+## A. Essential Conditions
+
+Check these five conditions:
+
+### Memory Trick — VWRCN
+
+| Letter | Condition | Meaning |
+|---|---|---|
+| **V** | Valid marriage | A legally recognised marriage exists. |
+| **W** | Withdrawal | One spouse has stopped sharing married life. |
+| **R** | No reasonable excuse | The spouse had no good reason to withdraw. |
+| **C** | Court satisfied | The court finds that the facts in the petition are true. |
+| **N** | No legal bar | No legal rule stops the court from granting the order. |
+
+```text
+                Valid Marriage
+                      ↓
+         Withdrawal from Companionship
+                      ↓
+          No Reasonable Excuse
+                      ↓
+              Court Satisfied
+                      ↓
+                No Legal Bar
+                      ↓
+           Restitution May Be Granted
+```
+
+🧠 **Hindi Memory:**
+
+> Shaadi valid hai, saathi chala gaya, wajah nahi hai, court santusht hai, kanooni rukawat nahi hai.
+
+(A valid marriage, withdrawal without a good reason, facts the court accepts and no legal bar.)
+
+---
+
+# B. What Is Withdrawal from Society?
+
+Here, the word **society** does not mean the general public.
+
+It means the other spouse’s company and the married life they share.
+
+## Important Distinction
+
+| Living Separately | Withdrawal from Society |
+|---|---|
+| Physical separation | Withdrawal from marital companionship |
+| May be temporary | Depends on intention and conduct |
+| The couple may work or study in different cities | One spouse may refuse to share married life without a good reason |
+| Different addresses alone do not prove withdrawal | The other spouse may be able to apply under Section 9 |
+
+## Illustration — Same Couple, Different Situations
+
+| Situation | Legal Position |
+|---|---|
+| Priya works in Mumbai and Rahul in Nagpur. They both agreed to this. | Different addresses alone do not prove withdrawal. |
+| Priya stays with her parents during medical treatment. | She may have a good reason to live apart. |
+| Priya leaves because Rahul hits her. | The violence may justify her leaving. |
+| Priya refuses to share married life without a good reason. | Section 9 may apply. |
+| Rahul throws Priya out of the house. | Rahul cannot simply blame Priya for living separately. |
+
+```text
+             Spouses Living Apart
+                      │
+         ┌────────────┴─────────────┐
+         │                          │
+   Employment, Safety        Unjustified Withdrawal
+   or Other Valid Cause      from Married Life
+         │                          │
+  Restitution May Be         Restitution May Be
+        Refused                   Granted
+```
+
+### Golden Concept
+
+> A couple can live in different cities and still share married life. The court asks why they live apart.
+
+🧠 **Hindi:**
+
+> Door rehna aur rishta chhodna alag baatein hain.
+
+(Living apart is different from withdrawing from the marriage.)
+
+---
+
+# C. Burden of Proof — Very Important ⭐
+
+**Burden of proof** answers the question: who must prove this fact in court?
+
+Section 9 gives each spouse a different fact to prove.
+
+| Petitioner | Respondent who withdrew |
+|---|---|
+| Spouse who files the case | Spouse who is said to have withdrawn |
+| Must prove the marriage and the other spouse’s withdrawal | If withdrawal is shown, must prove a reasonable excuse |
+| Example: Rahul | Example: Priya |
+
+## Illustration
+
+Rahul tells the court that Priya has stopped sharing married life with him.
+
+Priya says she left because Rahul repeatedly hit her.
+
+```text
+              Rahul Files Petition
+                       ↓
+           Rahul Establishes Marriage
+                 and Withdrawal
+                       ↓
+             Priya Claims Cruelty
+                       ↓
+             Priya Proves Excuse
+                       ↓
+          Court May Refuse Restitution
+```
+
+| Question | Who must prove it? |
+|---|---|
+| Was there a valid marriage? | Petitioner, if disputed |
+| Did the other spouse withdraw? | Petitioner |
+| Was there a reasonable excuse? | Spouse who withdrew |
+
+🧠 **Memory Trick:**
+
+> Jo court gaya, woh withdrawal prove karega.  
+> Jo alag hua, woh apni wajah prove karega.
+
+(Whoever files the case must prove withdrawal. The spouse who withdrew must prove a good reason.)
+
+---
+
+<a id="defences"></a>
+
+# 2.7 — Defences Available to a Wife Against Restitution
+
+**Sony Notes: Page 17**
+
+None of the six papers asks this as a separate question. Use the defences in the Summer 2025 answer.
+
+Filing a case does not give a husband the right to force his wife to return.
+
+She can answer the claim in these ways:
+
+## 1. Cruelty
+
+If her husband treats her cruelly, physically or mentally, she may have a good reason to live apart.
+
+**Example:** Rahul regularly assaults and threatens Priya.
+
+## 2. Apprehension of Danger
+
+**Apprehension** means a reasonable fear that someone may harm her.
+
+If going home would put her life or safety at risk, the court may refuse the husband’s request.
+
+## 3. Expulsion from Matrimonial Home
+
+If he forced her to leave, he cannot simply say she chose to withdraw from married life.
+
+## 4. Conduct of the Husband
+
+Serious misconduct or repeated humiliation may make it unreasonable to expect her to live with him. She must show the court what happened.
+
+## 5. Absence of a Valid Marriage
+
+Was there a valid marriage at all? If it was void (invalid from the start), the claim for restitution as spouses may fail.
+
+**Reuse from Section 2.9:** Yamunabai — the first marriage still existed, so the second was void.
+
+## 6. Taking Advantage of His Own Wrong — Section 23(1)(a)
+
+A person cannot use their own wrongdoing as the reason the court should help them.
+
+### Illustration
+
+Rahul hits Priya and throws her out of their home.
+
+He then goes to court and says Priya deserted him.
+
+```text
+             Rahul Assaults Priya
+                       ↓
+            Forces Her Out of House
+                       ↓
+              Files Section 9 Case
+                       ↓
+          Section 23(1)(a) Considered
+                       ↓
+          Cannot Take Advantage of
+                 His Own Wrong
+```
+
+Before deciding the case, the court must ask who actually caused the separation.
+
+### Memory Trick — CARE
+
+| Letter | Defence | Hindi |
+|---|---|---|
+| **C** | Cruelty | Atyachaar |
+| **A** | Apprehension of danger | Khatre ka darr |
+| **R** | Reasonable justification | Uchit wajah |
+| **E** | Expulsion | Ghar se nikaalna |
+
+**Important:** These are examples, not the only possible defences. A husband can use the same protections if the facts support him.
+
+---
+
+# D. Constitutional Validity of Section 9 ⭐⭐⭐
+
+Both previous papers ask whether Section 9 is constitutional.
+
+Use the rights you learnt in **Constitutional Law I**.
+
+## Why Was Section 9 Challenged?
+
+The objection was simple: a person does not lose fundamental rights by getting married.
+
+Marriage does not take away these rights:
+
+1. Personal liberty.
+2. Privacy.
+3. Human dignity.
+4. Bodily autonomy (control over one’s own body).
+5. Freedom to make intimate personal decisions.
+
+## Fundamental Rights Involved
+
+| Article | Right | Connection with Section 9 |
+|---|---|---|
+| Article 14 | Equality before law | Does the order put unfair or unequal pressure on a spouse? |
+| Article 21 | Life and personal liberty | Can a court tell a person how to live their private life? |
+| Article 21 | Privacy | Should the State interfere in a couple’s intimate decisions? |
+| Article 21 | Human dignity | Can the law force two people to be companions? |
+
+```text
+                  SECTION 9
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+      Article 14              Article 21
+          │                       │
+       Equality             Personal Liberty
+                                  │
+                       ┌──────────┼──────────┐
+                       │          │          │
+                    Privacy    Dignity    Autonomy
+```
+
+## Meaning of Ultra Vires
+
+| Latin Word | Meaning |
+|---|---|
+| Ultra | Beyond |
+| Vires | Powers |
+
+**Ultra vires** means “beyond the power the law gives”.
+
+Here the question is: does Section 9 break a fundamental right and therefore go against the Constitution?
+
+---
+
+# E. Arguments For and Against Section 9
+
+| Arguments Against Section 9 | Arguments Supporting Section 9 |
+|---|---|
+| The order may limit personal freedom. | It aims to preserve the marriage. |
+| It may pressure someone into intimate decisions. | It gives the couple a chance to settle their differences. |
+| It may interfere with privacy. | Either spouse can apply. |
+| A possible loss of control over property may put pressure on a spouse. | A spouse can show a good reason for living apart. |
+| The law may appear equal but affect the two spouses differently. | It does not allow anyone to force a spouse into physical intimacy. |
+
+In **Summer 2024 Q3**, constitutional validity is the whole question. Give both sides of this argument.
+
+---
+
+# F. Three Landmark Judgments — Learn Them as One Story
+
+Why learn three cases here?
+
+The two High Courts disagreed. The Supreme Court then settled the issue. The question asks for landmark judgments, so give all three in that order.
+
+## 1. T. Sareetha v. T. Venkata Subbaiah (1983)
+
+**Andhra Pradesh High Court | AIR 1983 AP 356**
+
+- **Facts:** A husband asked the court to order his wife to return. She challenged Section 9.
+- **Judgment:** The Andhra Pradesh High Court struck down Section 9 under Articles 14 and 21 and stopped his petition.
+- **Principle:** The court said the law was unfair and interfered with privacy and bodily autonomy (control over one’s own body).
+
+> **Memory Trick:** *Sareetha mein privacy ke liye naa.* (In Sareetha, the court said no to protect privacy.)  
+> **Golden Line:** This was the High Court’s view. The Supreme Court later upheld Section 9.
+
+```text
+          Husband Seeks Restitution
+                       ↓
+            Wife Challenges Section 9
+                       ↓
+         Andhra Pradesh High Court
+                       ↓
+           Privacy and Liberty Concerns
+                       ↓
+            Section 9 Unconstitutional
+```
+
+This was one High Court’s view. It was **not** the Supreme Court’s answer.
+
+[Verified Judgment — T. Sareetha](https://indiankanoon.org/doc/1987982/)
+
+---
+
+## 2. Harvinder Kaur v. Harmander Singh Choudhry (1983)
+
+**Delhi High Court | AIR 1984 Delhi 66**
+
+- **Facts:** A wife appealed against an order to resume married life with her husband.
+- **Judgment:** The Delhi High Court upheld Section 9 and dismissed her appeal.
+- **Principle:** The aim is to restore companionship. A court cannot force sexual relations.
+
+> **Memory Trick:** *Saath ka aadesh, zabardasti nahin.* (An order to live together does not allow force.)  
+> **Golden Line:** Harvinder upheld Section 9 by distinguishing companionship from forced intimacy.
+
+```text
+            Husband Seeks Restitution
+                       ↓
+               Trial Court Grants
+                       ↓
+                  Wife Appeals
+                       ↓
+               Delhi High Court
+                       ↓
+               Section 9 Valid
+```
+
+**Why two years?** The court decided the case in November 1983. The law report published it as AIR 1984 Delhi 66.
+
+[Verified Judgment — Harvinder Kaur](https://indiankanoon.org/doc/191703/)
+
+---
+
+## 3. Saroj Rani v. Sudarshan Kumar Chadha (1984) ⭐
+
+**Supreme Court | AIR 1984 SC 1562**
+
+Use this judgment to give the Supreme Court’s answer.
+
+- **Facts:** The wife obtained a Section 9 order by consent. The couple did not reunite, and the husband sought divorce.
+- **Judgment:** The Supreme Court upheld Section 9 under Articles 14 and 21 and confirmed the divorce.
+- **Principle:** Section 9 gives spouses a chance to reconcile. It does not allow physical force.
+
+> **Memory Trick:** *Sulha ka mauka, zabardasti nahin.* (A chance to reconcile, not a licence to force.)  
+> **Golden Line:** The Supreme Court upheld restitution, not forced intimacy.
+
+```text
+           Wife Files Section 9 Petition
+                        ↓
+               Consent Decree Granted
+                        ↓
+            Married Life Does Not Resume
+                        ↓
+               Husband Seeks Divorce
+                        ↓
+                  Supreme Court
+                        ↓
+                Section 9 Upheld
+```
+
+[Verified Supreme Court Judgment — Saroj Rani](https://indiankanoon.org/doc/1382895/)
+
+### Case Reuse Strategy
+
+| Topic | Reusable? |
+|---|:---:|
+| Restitution of conjugal rights | ✅ |
+| Constitutional validity of Section 9 | ✅ |
+| Divorce following non-restitution | ✅ |
+| Taking advantage of one's own wrong | ✅ With factual qualification |
+| Void and voidable marriage | ❌ |
+
+---
+
+# Master Case Timeline — Most Important Diagram
+
+```text
+                     1983
+                  T. SAREETHA
+             Andhra Pradesh HC
+                        │
+              UNCONSTITUTIONAL
+                        ↓
+                     1983
+                HARVINDER KAUR
+                   Delhi HC
+                        │
+                  CONSTITUTIONAL
+                        ↓
+                     1984
+                  SAROJ RANI
+                 Supreme Court
+                        │
+                  CONSTITUTIONAL
+```
+
+## Memory Trick — SHS
+
+| Letter | Case | Court | Decision |
+|---|---|---|---|
+| **S** | [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | Andhra Pradesh HC | Invalid |
+| **H** | [Harvinder Kaur](Hindu-Law-Minimum-Cases.md#case-harv) | Delhi HC | Valid |
+| **S** | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Supreme Court | Valid |
+
+### Hindi Memory Story
+
+> Sareetha ne mana kiya.  
+> Harvinder ne haan kaha.  
+> Saroj Rani ne Supreme Court mein haan pakki kar di.
+
+(Sareetha said no, Harvinder said yes, and in Saroj Rani the Supreme Court said yes.)
+
+**Remember: NO → YES → YES.** · [Later challenge](#privacy-challenge)
+
+<a id="privacy-challenge"></a>
+
+### Modern Constitutional Development
+
+**Ojaswa Pathak v. Union of India · a challenge, not a ruling**
+
+- **Petition:** The petitioners questioned whether a court order to resume married life violates equality and privacy.
+- **Status:** The [Supreme Court Observer case tracker](https://www.scobserver.in/cases/ojaswa-pathak-union-of-india-challenge-to-restitution-of-conjugal-rights-case-background/) lists this challenge as pending. Do not quote the petition as a final judgment.
+- **Exam point:** Cite *Saroj Rani* for the Supreme Court decision upholding Section 9.
+
+---
+
+# G. Can the Court Physically Force a Spouse to Return?
+
+**No. An order to resume married life is not permission to use force.**
+
+Neither the police nor the court can physically force spouses to live together or have sexual relations.
+
+## Order XXI Rule 32 — Code of Civil Procedure, 1908
+
+A spouse has a chance to follow the order but deliberately refuses. The court may then enforce it by attaching property.
+
+**Attachment of property** means the court can restrict how the person deals with the property to enforce the order.
+
+| Permitted | Not Permitted |
+|---|---|
+| Court decree | Forced physical return |
+| Opportunity for reconciliation | Forced sexual relations |
+| Attachment of property where legal requirements are met | Physical coercion |
+
+```text
+              Section 9 Decree
+                      ↓
+            Opportunity to Comply
+                      ↓
+             Wilful Disobedience
+                      ↓
+          Attachment of Property
+                 May Follow
+
+            NOT Physical Force
+```
+
+### Golden Line
+
+> The court can enforce a civil order in ways the law allows. It cannot supply a spouse’s consent.
+
+---
+
+# H. What Happens If the Decree Is Not Followed for One Year?
+
+## Section 13(1A)(ii) — Ground for Divorce
+
+After a Section 9 order, the spouses do not resume married life for **one year or more**. Either spouse may then apply for divorce if the other legal conditions are met.
+
+```text
+           Section 9 Decree Granted
+                       ↓
+            One Year or More Passes
+                       ↓
+            No Restoration of Married Life
+                       ↓
+                Section 13(1A)(ii)
+                       ↓
+          Either Spouse May Seek Divorce
+```
+
+**Important:** The marriage does not end on the anniversary of the order. A spouse must file a separate petition and meet the legal conditions.
+
+### Connection with Saroj Rani
+
+This is why *Saroj Rani* is also useful in the divorce answer.
+
+---
+
+# I. Related remedies · Sections 9 to 23
+
+| Section | Provision | Simple Memory |
+|---|---|---|
+| Section 9 | Restitution | Come back |
+| Section 10 | Judicial separation | Live separately |
+| Section 11 | Void marriage | Invalid from beginning |
+| Section 12 | Voidable marriage | Court may annul |
+| Section 13 | Divorce | End marriage |
+| Section 13B | Mutual consent divorce | Both agree |
+| Section 23 | Conditions for granting relief | Court checks conduct |
+
+## Best Memory Story — Sections 9 to 13
+
+```text
+          SECTION 9 — Come Back
+                     ↓
+       SECTION 10 — Live Separately
+                     ↓
+       SECTION 11 — Already Invalid
+                     ↓
+         SECTION 12 — Annul It
+                     ↓
+          SECTION 13 — Divorce
+```
+
+This order helps you remember the sections. A couple does not have to take these steps in sequence.
+
+🧠 **Hindi Memory:**
+
+> 9 — Wapas aao.  
+> 10 — Alag raho.  
+> 11 — Shaadi shuru se invalid thi.  
+> 12 — Shaadi radd karwao.  
+> 13 — Talaaq le lo.
+
+---
+
+# Examination Strategy — Both PYQs
+
+## Summer 2025 Q2 — 10 Marks
+
+Write in this order:
+
+1. Meaning of conjugal rights.
+2. Definition of restitution.
+3. Section 9 and its essential conditions.
+4. Burden of proof.
+5. Defences available to the wife.
+6. Articles 14 and 21.
+7. Three landmark judgments.
+8. Enforcement and conclusion.
+
+## Summer 2024 Q3 — 10 Marks
+
+The focus is specifically on constitutional validity.
+
+1. Brief introduction to Section 9.
+2. Right to equality under Article 14.
+3. Privacy, dignity and liberty under Article 21.
+4. Arguments against constitutionality.
+5. Arguments supporting constitutionality.
+6. T. Sareetha.
+7. Harvinder Kaur.
+8. Saroj Rani.
+9. Constitutional conclusion.
+
+Keep the procedure short. Explain why the High Courts disagreed and why the Supreme Court upheld Section 9.
+
+---
+
+# ⚡ Master 30-Second Revision — 2.6–2.7
+
+| Topic | Remember |
+|---|---|
+| Restitution | Restoration |
+| Conjugal rights | Marital companionship |
+| Relevant section | 9 |
+| Who can apply? | Husband or wife |
+| Withdrawal proved by | Petitioner |
+| Reasonable excuse proved by | Withdrawing spouse |
+| Defences | CARE |
+| Constitutional articles | 14 and 21 |
+| Leading cases | SHS |
+| [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | Invalid |
+| [Harvinder](Hindu-Law-Minimum-Cases.md#case-harv) | Valid |
+| [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Valid |
+| Enforcement | Order XXI Rule 32 CPC |
+| Reconciliation | Section 23 |
+| Divorce after non-restitution | Section 13(1A)(ii) |
+| Period | One year or more |
+| Physical compulsion | Not permitted |
+
+## Master Hindi Memory Trick
+
+> **9 mein wapas aao, wajah hai toh bachao.**  
+> **Sareetha NO, Harvinder YES, Saroj Rani YES.**  
+> **Ek saal tak saath nahi aaye, toh divorce ki arzi laga sakte hain.**
+
+(Section 9 aims to bring spouses back together. A good reason for living apart is a defence. After a year without reunion following the order, either spouse may apply for divorce.)
+
+[← 2.5A](#a2-5a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.7A · Wife’s defences](#a2-7a)
+
+---
+
+<a id="a2-7a"></a>
+
+# 2.7A — How a wife can oppose restitution
+
+**5-mark practice** · Sony p. 17 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+A husband asks the court to restore married life. How can his wife show that his claim is wrong or that she had a good reason to leave?
+
+## Examination answer · 152 words
+
+**1. Starting point.** Under Section 9 of the Hindu Marriage Act, either spouse can ask for restitution of conjugal rights (restoring married life together). A different address alone does not prove the wife has withdrawn.
+
+**2. Challenge the claim.** The husband must prove a valid marriage and withdrawal. The wife can show the marriage was void, they agreed to live apart or he threw her out. She may work in another city but still share married life.
+
+**3. Give a reason.** If she withdrew, she must prove any reasonable excuse she relies on. Violence, repeated humiliation or genuine fear of harm may justify leaving. Explain exactly what happened.
+
+**4. Court’s duty.** The court checks the facts and whether any law prevents the order. Under Section 23(1)(a), a husband cannot use his own wrongdoing to win the case.
+
+**Conclusion:** An order is not automatic. Either spouse can use these protections. The order does not allow physical force.
+
+### Illustration
+
+A nurse works in another district with her spouse’s agreement. She visits regularly and helps pay the bills. Her address alone does not prove she withdrew. If her spouse forced her out, ask who caused the separation.
+
+```text
+Separate addresses → actual withdrawal proved?
+No → address alone is insufficient
+Yes → examine justification and petitioner’s conduct
+```
+
+**Hindi cue:** Door kaam karna, rishta chhodna nahin. (Working away need not mean abandoning the relationship.)
+
+> **Golden line:** The person who files must prove withdrawal. The spouse who withdrew must prove the reason they give for leaving.
+
+**Exam tip:** CARE in 2.7 means cruelty, apprehension (fear), reasonable justification and expulsion (being forced out). This is not the two-year desertion test for divorce.
+
+**30-second revision:** Valid marriage? Withdrawal? Good reason? Who caused it? No physical force.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Saroj Rani](https://indiankanoon.org/doc/1382895/) · [Quick sheet](#sheet)
+
+[← 2.6–2.7](#restitution) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.8 · Judicial separation](#separation)
+
+<a id="separation"></a>
+
+# 2.8 — Judicial Separation ⭐
+## Grounds and Differences Between Judicial Separation and Divorce
+
+**Hindu Marriage Act, 1955 | Sections 10 and 13 | Sony Notes: Pages 18 and 21**
+
+## Original Previous Year Questions
+
+| Examination | Original Question | Marks |
+|---|---|---:|
+| Winter 2024 Q4 | What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | 10 |
+| November 2023 Q3 | Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | 10 |
+| Summer 2024 Q1(c) | Judicial Separation | 5* |
+
+All three questions have been checked against the original examination scans.
+
+*Five marks inferred. November 2023 examination scheme unconfirmed.*
+
+Two answers:
+
+1. **2.8 — Ten-mark master answer** covering both long questions.
+2. **2.8A — Independent five-mark short note.**
+
+---
+
+# What does this question mean?
+
+The examiner wants to know:
+
+1. Can a couple live apart by a court order without getting divorced?
+2. Does that order end the marriage?
+3. Can they marry another person?
+4. What reasons can a spouse give for asking for judicial separation?
+5. Which reasons can a spouse use for either separation or divorce?
+6. Which rules apply only to divorce?
+
+---
+
+# First Understand — Section 9 vs. Section 10 vs. Section 13
+
+Compare [restitution in 2.6](#restitution) with the other two remedies.
+
+| Section | Provision | Simple Meaning |
+|---|---|---|
+| **9** | Restitution of Conjugal Rights | Come back |
+| **10** | Judicial Separation | Live separately |
+| **13** | Divorce | End the marriage |
+
+```text
+                MARRIAGE DISPUTE
+                       │
+         ┌─────────────┼─────────────┐
+         │             │             │
+     Section 9     Section 10    Section 13
+         │             │             │
+    Restitution     Judicial       Divorce
+                   Separation
+         │             │             │
+     Come Back    Live Apart     Marriage Ends
+         │             │             │
+     Marriage      Marriage       Marriage
+     Continues     Continues       Dissolved
+```
+
+🧠 **Hindi Memory:**
+
+> 9 — Wapas aao.  
+> 10 — Alag raho.  
+> 13 — Shaadi khatam karo.
+
+(Section 9 aims to bring spouses together, Section 10 allows them to live apart and Section 13 deals with ending the marriage.)
+
+These are different options. A couple does not have to use them one after another.
+
+---
+
+# Practical Example — Rahul and Priya
+
+Rahul and Priya are legally married.
+
+Rahul treats Priya cruelly. Compare three different situations:
+
+Priya has three possible situations:
+
+| Situation A | Situation B | Situation C |
+|---|---|---|
+| Rahul stops sharing married life without a good reason. Priya wants him to return. | Priya wants to live apart but stay married. | Priya wants to end the marriage and can prove a legal ground. |
+| Restitution | Judicial Separation | Divorce |
+| Section 9 | Section 10 | Section 13 |
+
+## Important Legal Terms
+
+| Term | Simple Meaning | Hindi |
+|---|---|---|
+| Judicial separation | The court allows spouses to live apart but they stay married | Court ki anumati se alag rehna |
+| Decree | Formal order of a court | Court ka adesh |
+| Cohabitation | Living together as spouses | Pati-patni ki tarah saath rehna |
+| Dissolution | Legally ending the marriage | Shaadi ka kanooni ant |
+| Rescind | Cancel an existing order | Adesh radd karna |
+| Reconciliation | Restoration of the relationship | Sulah karna |
+| Desertion | Leaving a spouse without good reason and meeting the other legal tests | Bina uchit wajah saath chhodna |
+| Repudiation | Rejection of marriage | Shaadi ko asweekar karna |
+| Condonation | Forgiving the wrong and accepting the spouse back into married life | Maaf karke rishta dobara sweekar karna |
+| Renunciation | Giving up worldly life | Sansaar ka tyag |
+
+---
+
+# Actual Examination Answer — 10 Marks
+
+**Word count: 428 words, excluding headings and list numbers.**
+
+## 1. Meaning and Effect
+
+Under Section 10 of the Hindu Marriage Act, 1955, a court can grant judicial separation.
+
+The petitioner (the person who applies) no longer has to cohabit (live as a spouse) with the other person. They remain married.
+
+Divorce ends the marriage.
+
+## 2. Differences
+
+1. **Status:** After separation, they are still spouses. After divorce, they are not.
+
+2. **Remarriage:** Neither can remarry during judicial separation. After divorce, they can remarry once the appeal conditions in Section 15 are met.
+
+3. **Reconciliation:** Under Section 10(2), either spouse may ask the court to rescind (cancel) the separation order if fair and reasonable. Making up does not undo a final divorce.
+
+## 3. Common Grounds Under Section 13(1)
+
+Either spouse may ask for judicial separation or divorce on the following grounds:
+
+1. **Adultery:** After marriage, a spouse willingly has sexual intercourse with someone else.
+
+2. **Cruelty:** A spouse treats the petitioner cruelly, physically or mentally, after marriage.
+
+3. **Desertion:** A spouse abandons the other without good reason and without consent or against the other’s wishes. It must last at least two continuous years immediately before filing. Deliberate neglect also counts.
+
+4. **Conversion:** The other spouse changes religion and stops being Hindu.
+
+5. **Mental condition:** The other spouse is incurably of unsound mind. Alternatively, the mental disorder is of such a kind and severity that the petitioner cannot reasonably be expected to live with them.
+
+6. **Disease:** A communicable venereal disease (a sexually transmitted disease that can spread).
+
+7. **Renunciation:** The spouse gives up worldly life and joins a religious order.
+
+8. **Presumed death:** Ask those who normally hear from the spouse. Have they had no news of the person being alive for at least seven years?
+
+## 4. Additional Grounds for a Wife — Section 13(2)
+
+1. Certain marriages before the Act where another wife is still alive when the petition is filed.
+
+2. The husband's rape, sodomy or bestiality after marriage.
+
+3. The couple do not live together again for at least a year after a qualifying order awards the wife maintenance while living apart.
+
+4. She married before 15 and rejected the marriage after turning 15 but before 18. It does not matter whether the marriage was consummated.
+
+## 5. Which Grounds Are Excluded?
+
+Section 10 leaves out Section 13(1A). That rule concerns divorce after a judicial separation or restitution order. At least one year must pass without reunion after the order.
+
+Section 13B separately allows divorce by mutual consent.
+
+Under Section 13A, a court cannot grant separation **instead of divorce** if the divorce claim rests on conversion, renunciation or presumed death.
+
+A spouse can still ask **directly** for separation under Section 10 on any of those three grounds.
+
+## 6. Conclusion
+
+Judicial separation allows the couple to live apart but stay married.
+
+Divorce needs a separate court order. It is never automatic.
+
+---
+
+# Detailed Understanding — Section 10
+
+## A. Section 10(1) — Application for Judicial Separation
+
+Either spouse may ask the court for judicial separation.
+
+Section 10 uses grounds listed in Section 13.
+
+```text
+                 SECTION 10
+             Judicial Separation
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+      Section 13(1)           Section 13(2)
+          │                       │
+     Common Grounds          Special Grounds
+          │                       │
+     Husband or Wife             Wife
+          │                       │
+       8 Grounds              4 Grounds
+```
+
+**Learn the common grounds once. Then learn which extra rules apply only to divorce.**
+
+Most of the same material will be reused in Section 2.10 — Divorce.
+
+---
+
+## B. Section 10(2) — Effect and Cancellation of Judicial Separation
+
+After a court grants judicial separation:
+
+1. The person who applied no longer has to live with the other spouse.
+2. The marriage continues.
+3. Neither party can marry another person.
+4. Reconciliation remains possible.
+5. Either spouse can ask the court to cancel the order.
+6. The court may cancel it if doing so is fair and reasonable.
+
+## Illustration — Reconciliation
+
+Rahul and Priya obtain judicial separation.
+
+A few months later, they settle their differences and decide to live together again.
+
+```text
+             Judicial Separation
+                      ↓
+             Living Separately
+                      ↓
+                Reconciliation
+                      ↓
+          Application to the Court
+                      ↓
+              Section 10(2)
+                      ↓
+          Decree May Be Cancelled
+```
+
+They do not need another wedding. Their marriage never ended.
+
+🧠 **Hindi Memory:**
+
+> Shaadi khatam nahi hui, sirf saath rehne ki majboori khatam hui.
+
+(The marriage continues, but the duty to live together is on hold.)
+
+---
+
+# C. Eight Common Grounds of Judicial Separation and Divorce ⭐
+
+## Master Table — Section 13(1)
+
+| No. | Ground | Section |
+|---:|---|---|
+| 1 | Adultery | 13(1)(i) |
+| 2 | Cruelty | 13(1)(ia) |
+| 3 | Desertion | 13(1)(ib) |
+| 4 | Conversion | 13(1)(ii) |
+| 5 | Mental disorder or incurable unsoundness of mind | 13(1)(iii) |
+| — | Leprosy — Removed | Former 13(1)(iv) |
+| 6 | Communicable venereal disease | 13(1)(v) |
+| 7 | Renunciation | 13(1)(vi) |
+| 8 | Presumed death | 13(1)(vii) |
+
+### Important Amendment
+
+The **Personal Laws (Amendment) Act, 2019** removed leprosy as a ground for divorce.
+
+Use the current eight grounds, not the old list of nine.
+
+---
+
+# Memory Trick for Eight Grounds
+
+## ACD — CM — VRP
+
+Learn the eight grounds in three groups.
+
+```text
+              GROUNDS OF DIVORCE
+            AND JUDICIAL SEPARATION
+                       │
+         ┌─────────────┼─────────────┐
+         │             │             │
+        ACD           CM            VRP
+         │             │             │
+      Adultery     Conversion     Venereal Disease
+      Cruelty      Mental         Renunciation
+      Desertion    Disorder       Presumed Death
+```
+
+| Group | Ground | Hindi Meaning |
+|---|---|---|
+| **A** | Adultery | Vivaah ke bahar sharirik sambandh |
+| **C** | Cruelty | Atyachaar |
+| **D** | Desertion | Saath chhodna |
+| **C** | Conversion | Dharm parivartan |
+| **M** | Mental disorder | Nirdharit gambhir mansik sthiti |
+| **V** | Venereal disease | Sankramak yaun rog |
+| **R** | Renunciation | Sansaar ka tyag |
+| **P** | Presumed death | Saat saal se zinda hone ki khabar nahi |
+
+We will reuse this exact mnemonic in our divorce chapter.
+
+---
+
+# 1. Adultery — Section 13(1)(i)
+
+**Adultery** means a married person willingly has sexual intercourse with someone other than their spouse.
+
+### Illustration
+
+Rahul is married to Priya. He willingly has sexual intercourse with another person.
+
+```text
+              Rahul + Priya
+              Valid Marriage
+                    ↓
+          Rahul Commits Adultery
+                    ↓
+             Section 13(1)(i)
+                    ↓
+        ┌───────────┴───────────┐
+        │                       │
+ Judicial Separation         Divorce
+```
+
+**Important:** Adultery can still be a reason for judicial separation or divorce even though the old criminal law on adultery no longer applies.
+
+See [Adultery · November 2022](#a2-10c).
+
+---
+
+# 2. Cruelty — Section 13(1)(ia)
+
+Cruelty may be physical or mental.
+
+| Physical Cruelty | Mental Cruelty |
+|---|---|
+| Physical assault | Persistent humiliation |
+| Causing bodily injury | Serious and sustained abusive conduct |
+| Physical violence | Conduct causing serious mental suffering |
+| Threats accompanied by physical aggression | Serious threats and intimidation |
+
+An ordinary argument between spouses does not by itself prove legal cruelty.
+
+### Illustration
+
+Rahul repeatedly assaults and humiliates Priya.
+
+Priya wants to live apart for now. She does not want a divorce.
+
+```text
+              Repeated Cruelty
+                     ↓
+               Section 13(1)(ia)
+                     ↓
+        Priya Chooses Judicial Separation
+                     ↓
+                 Section 10
+```
+
+---
+
+# 3. Desertion — Section 13(1)(ib) ⭐
+
+**Desertion** means one spouse abandons the other without a reasonable cause and without the other’s consent, or against the other’s wishes.
+
+## Essential Conditions
+
+1. Actual separation.
+2. An intention to stop living together as spouses for good.
+3. No reasonable cause for leaving.
+4. No consent from the other spouse, or separation against that spouse’s wishes.
+5. At least two continuous years of desertion immediately before the petition is filed.
+
+### Important Latin Term
+
+**Animus deserendi** (intention to desert) means intending to bring married life together to an end.
+
+- **Animus:** Intention.
+- **Deserendi:** To abandon.
+
+## Remember — Two Years
+
+```text
+           Unjustified Abandonment
+                      ↓
+              Intention to Desert
+                      ↓
+          Continuous Period of 2 Years
+                      ↓
+              Petition May Be Filed
+```
+
+## Desertion vs. Restitution
+
+Compare the time limits in Sections 9 and 13.
+
+| Section 9 | Section 13(1)(ib) |
+|---|---|
+| Restitution | Desertion |
+| Seeks reunion | Supports separation or divorce |
+| Withdrawal without reasonable excuse | Desertion satisfying statutory requirements |
+| Section 9 does not require a two-year wait | At least two continuous years just before filing |
+
+**Do not confuse these two provisions.**
+
+---
+
+# 4. Conversion — Section 13(1)(ii)
+
+The other spouse must change religion and stop being Hindu. This is the ground of **conversion**.
+
+### Illustration
+
+Rahul and Priya marry under Hindu Law.
+
+Rahul subsequently converts to Christianity.
+
+```text
+               Hindu Marriage
+                     ↓
+             Rahul Converts
+                     ↓
+           Ceases to Be Hindu
+                     ↓
+         Priya May Seek Relief
+```
+
+Conversion alone does not end the marriage.
+
+If Priya wants judicial separation or divorce, she must ask the court.
+
+---
+
+# 5. Mental Disorder — Section 13(1)(iii)
+
+A spouse may ask for judicial separation or divorce if the other spouse:
+
+1. Has incurable unsoundness of mind, **or**
+2. Has a mental disorder all the time or from time to time. Its nature and severity must make it unreasonable to expect the petitioner to live with that spouse.
+
+A diagnosis alone does not prove either ground.
+
+### Compare [2.4 · Capacity at marriage](#essentials) and [2.9 · Annulment](#void)
+
+| Section 5(ii) and Section 12 | Section 13(1)(iii) |
+|---|---|
+| Was the person mentally capable of marrying on the wedding day? | Can the spouses reasonably be expected to live together? Check the exact test above. |
+| Voidable marriage | Judicial separation or divorce |
+| Annulment | Separation or dissolution |
+
+---
+
+# 6. Venereal Disease — Section 13(1)(v)
+
+Venereal disease means a sexually transmitted disease.
+
+The disease must be **communicable** (able to spread to another person).
+
+If the disease cannot spread, it does not meet this particular test.
+
+---
+
+# 7. Renunciation — Section 13(1)(vi)
+
+**Renunciation** means giving up worldly life and joining a religious order.
+
+### Illustration
+
+Rahul formally renounces worldly life and enters a religious order.
+
+Priya may seek judicial separation or divorce.
+
+```text
+             Religious Activities
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+     Regular Worship        Formal Renunciation
+     and Meditation         into Religious Order
+          │                       │
+     Not Sufficient         Statutory Ground
+```
+
+Praying more often, visiting temples or meditating does not by itself meet this test.
+
+---
+
+# 8. Presumed Death — Section 13(1)(vii)
+
+Ask those who would normally hear from the missing spouse. Has there been no news of that person being alive for at least seven years? If so, the other spouse can ask for judicial separation or divorce.
+
+```text
+               Spouse Missing
+                     ↓
+           No News of Being Alive
+                     ↓
+              7 Years or More
+                     ↓
+          Section 13(1)(vii)
+                     ↓
+          Matrimonial Relief Possible
+```
+
+**Important:** Even after seven years, the marriage does not end automatically on this ground.
+
+---
+
+# D. Four Additional Grounds Available to a Wife
+
+## Section 13(2)
+
+A wife can also use these grounds to ask for judicial separation under Section 10.
+
+| Ground | Section | Simple Explanation |
+|---|---|---|
+| Certain marriages before the Act | 13(2)(i) | Another wife must still be alive when the petition is filed |
+| Rape, sodomy or bestiality | 13(2)(ii) | The husband committed one of these acts after marriage |
+| Maintenance order | 13(2)(iii) | At least a year without living together again after a qualifying maintenance order |
+| Rejecting a child marriage | 13(2)(iv) | She married before 15 and rejected it after turning 15 but before 18 |
+
+## Memory Trick — BRMR
+
+| Letter | Meaning |
+|---|---|
+| **B** | Bigamy — specified historical marriages |
+| **R** | Rape and specified acts |
+| **M** | Maintenance order |
+| **R** | Repudiation |
+
+```text
+                WIFE'S GROUNDS
+                       │
+         ┌────────┬────┴────┬────────┐
+         B        R         M        R
+         │        │         │        │
+       Bigamy    Rape   Maintenance Repudiation
+```
+
+The first ground concerns old marriages. For a second marriage today, check whether the first marriage still exists and the first spouse is alive. Apply Sections 5(i), 11 and 17.
+
+See [2.10A · Summer 2025 Q4](#a2-10a) for a full answer on the grounds only a wife can use.
+
+---
+
+# E. Judicial Separation vs. Divorce ⭐⭐⭐
+
+**Winter 2024 Q4 — Directly Asked**
+
+Use the same point of comparison in each row.
+
+| Basis | Judicial Separation | Divorce |
+|---|---|---|
+| Section | 10 | 13 |
+| Meaning | Court permission to live apart | Legal end of the marriage |
+| Marriage | Continues | Ends |
+| Marital status | Husband and wife | Former spouses |
+| Cohabitation | The petitioner need not live with the other spouse | The duty ends with the marriage |
+| Remarriage | Not allowed | Allowed once Section 15 is satisfied |
+| Effect | The couple can live apart but stay married | The marriage ends |
+| Reconciliation | They can resume the same marriage | Making up does not restore a marriage after final divorce |
+| Cancellation | Either spouse may ask the court to cancel the order under Section 10(2) | Section 10(2) cannot cancel a final divorce |
+| Grounds | Section 13(1) and, for a wife, Section 13(2) | Additional grounds and procedures also apply |
+| Mutual consent | No separate route like Section 13B | The couple can apply together under Section 13B |
+| Later divorce | Possible after at least a year without reunion after the order | The marriage has already ended |
+
+---
+
+# Best Visual Illustration — Same Couple, Different Outcomes
+
+```text
+                   Rahul + Priya
+                   Valid Marriage
+                         │
+                 Cruelty Established
+                         │
+           ┌─────────────┴─────────────┐
+           │                           │
+     Judicial Separation            Divorce
+         Section 10                Section 13
+           │                           │
+      Live Separately            Marriage Ends
+           │                           │
+     Marriage Continues         Former Spouses
+           │                           │
+      Cannot Remarry             May Remarry
+                                Under Section 15
+```
+
+🧠 **Hindi Memory:**
+
+> Judicial separation mein ghar alag hota hai, rishta nahi.  
+> Divorce mein kanooni rishta bhi khatam ho jaata hai.
+
+(Judicial separation means living apart but staying married. Divorce ends the marriage.)
+
+---
+
+# F. What Grounds Are Not Considered for Judicial Separation? ⭐⭐⭐
+
+**Winter 2024 Q4: What did the spouse ask the court for?**
+
+A request for separation and a request for divorce raise different questions.
+
+## 1. Grounds Not Incorporated into Section 10
+
+For a direct request for separation, Section 10 uses:
+
+- Section 13(1) — Common grounds.
+- Section 13(2) — Additional grounds for a wife.
+
+It does not use Section 13(1A).
+
+| Provision | Ground |
+|---|---|
+| 13(1A)(i) | The spouses do not live together again for at least one year after a judicial separation order |
+| 13(1A)(ii) | They do not resume married life for at least one year after a restitution order |
+| 13B | Divorce by mutual consent — separate statutory route |
+
+Both grounds allow a spouse to seek divorce. Neither is a separate ground to ask for judicial separation under Section 10.
+
+---
+
+## 2. Section 13A — Alternative Relief in Divorce Proceedings
+
+Now suppose a spouse asks for divorce, not separation.
+
+If the court thinks it fair, it may give the couple judicial separation instead of divorce.
+
+Section 13A does **not** allow this switch if the spouse seeks divorce on any of these three grounds:
+
+| Ground | Section |
+|---|---|
+| Conversion | 13(1)(ii) |
+| Renunciation | 13(1)(vi) |
+| Presumed death | 13(1)(vii) |
+
+## Memory Trick — CRP
+
+```text
+          SECTION 13A EXCEPTIONS
+                    │
+          ┌─────────┼─────────┐
+          C         R         P
+          │         │         │
+      Conversion Renunciation Presumed
+                               Death
+```
+
+### Most Important Distinction
+
+| Direct Judicial Separation Petition | Alternative Relief in Divorce Petition |
+|---|---|
+| Section 10 | Section 13A |
+| A spouse can apply for separation on conversion. | The court cannot switch a conversion-based divorce claim to separation. |
+| A spouse can apply for separation on renunciation. | The court cannot make that switch on renunciation. |
+| A spouse can apply for separation on presumed death. | The court cannot make that switch on presumed death. |
+
+## Practical Example
+
+Rahul converts to another religion and ceases to be Hindu.
+
+### Situation A — Priya Directly Seeks Judicial Separation
+
+```text
+            Rahul Converts
+                  ↓
+        Priya Files Section 10
+                  ↓
+      Judicial Separation Available
+```
+
+### Situation B — Priya Seeks Divorce on Conversion Alone
+
+```text
+             Rahul Converts
+                   ↓
+        Priya Files Divorce Petition
+                   ↓
+          Section 13A Exception
+                   ↓
+        Court Cannot Substitute
+          Judicial Separation
+           Under Section 13A
+```
+
+**All three are grounds for a direct request for separation under Section 10.**
+
+Section 13A limits the court’s power to give something different from what the spouse requested.
+
+---
+
+# G. Judicial Separation Leading to Divorce
+
+## Section 13(1A)(i)
+
+The court grants judicial separation. If the couple do not resume married life for **one year or more** after that order, either spouse may apply for divorce.
+
+```text
+         Judicial Separation Granted
+                    ↓
+          One Year or More Passes
+                    ↓
+         No Resumption of Cohabitation
+                    ↓
+             Section 13(1A)(i)
+                    ↓
+        Either Party May Seek Divorce
+```
+
+## Compare the two orders · [2.6](#restitution) and [2.8](#separation)
+
+| Provision | Initial Decree | Requirement |
+|---|---|---|
+| Section 13(1A)(i) | Judicial Separation — Section 10 | No resumption for one year or more |
+| Section 13(1A)(ii) | Restitution — Section 9 | No restitution for one year or more |
+
+```text
+        SECTION 9                 SECTION 10
+        Restitution          Judicial Separation
+             │                       │
+       No Restitution          No Resumption
+             │                       │
+             └───────────┬───────────┘
+                         │
+                  1 Year or More
+                         ↓
+                   Section 13(1A)
+                         ↓
+                 Divorce Petition
+```
+
+**Neither order becomes a divorce automatically.** The court must still check Section 23 and the other conditions.
+
+---
+
+# Landmark Case — Dastane v. Dastane (1975) ⭐
+
+**Supreme Court | AIR 1975 SC 1534**
+
+We need one directly relevant judgment for judicial separation and cruelty.
+
+- **Facts:** A husband sought judicial separation for cruelty. He had later forgiven his wife and resumed married life.
+- **Judgment:** The Supreme Court found cruelty but refused separation. He had condoned it, and no later conduct revived it.
+- **Principle:** Use the civil test: is the allegation more likely true than not? Condonation means forgiveness and restoring the marital relationship.
+
+> **Memory Trick:** *Zulm saabit, par maafi ke baad rishta bahaal.* (Cruelty was proved, but the couple had reconciled.)  
+> **Golden Line:** Proving cruelty does not guarantee relief if it was condoned and never revived.
+
+## Case Flowchart
+
+```text
+          Husband Alleges Cruelty
+                     ↓
+          Seeks Judicial Separation
+                     ↓
+             Cruelty Established
+                     ↓
+          Husband Had Condoned It
+                     ↓
+             No Revival Proved
+                     ↓
+                Relief Refused
+```
+
+**Old law:** The Court decided this case before the 1976 amendment. Use it for cruelty, condonation (forgiving and accepting the spouse back) and proof in a civil case. Use today’s Act for the current grounds.
+
+[Verified Supreme Court Judgment — Dastane v. Dastane](https://indiankanoon.org/doc/198827109/)
+
+## Case Reuse Strategy
+
+| Topic | Reusable? |
+|---|:---:|
+| Judicial separation | ✅ |
+| Cruelty | ✅ |
+| Divorce based on cruelty | ✅ With appropriate qualification |
+| Condonation | ✅ |
+| Standard of proof | ✅ |
+| Restitution's constitutional validity | ❌ |
+
+### Can We Reuse Saroj Rani?
+
+Yes, but only for the relevant connection.
+
+| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) |
+|---|---|
+| Judicial separation and cruelty | Restitution of conjugal rights |
+| Condonation (forgiveness and reunion) | No reunion after the court order |
+| Civil standard of proof | Divorce under Section 13(1A)(ii) |
+| 1975 | 1984 |
+
+Use **Dastane** for judicial separation and cruelty. Use **Saroj Rani** to compare the two ways to apply for divorce under Section 13(1A).
+
+**Golden line:** Judicial separation changes whether spouses have to live together. Divorce changes whether they are married.
+
+**Exam tip:** For Winter 2024 Q4, ask whether the spouse filed for separation (§10) or divorce (§13A may apply). Conversion, renunciation and presumed death can all support a direct §10 claim.
+
+**30-second revision:** §10 uses §§13(1) and 13(2). Section 13(1A) allows a later divorce petition. Under §13B, both must agree to divorce. Separation alone never permits remarriage.
+
+[← 2.7A](#a2-7a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.8A · Separation · short note](#separation-short)
+
+---
+
+<a id="separation-short"></a>
+
+# 2.8A — Judicial Separation
+
+**Sony Notes: Page 18 | 5 Marks**
+
+| Examination | Original Question |
+|---|---|
+| Summer 2024 Q1(c) | Judicial Separation |
+
+## What does this question mean?
+
+How can a court allow a couple to live apart and still remain married?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+**Word count: 189 words, excluding headings and list numbers.**
+
+## 1. Meaning
+
+Under Section 10 of the Hindu Marriage Act, 1955, a court can allow spouses to live apart without ending their marriage. This is **judicial separation**.
+
+It is different from simply choosing to live apart.
+
+## 2. Grounds
+
+Either spouse may apply on a ground in Section 13(1).
+
+These include adultery, cruelty and desertion for at least two continuous years just before filing. Add conversion, a mental disorder meeting the legal test, communicable venereal disease and religious renunciation. For presumed death, those who would normally hear from the spouse have heard nothing of them being alive for at least seven years.
+
+Section 13(2) gives a wife extra grounds. One example is a qualifying maintenance order followed by at least a year without living together again.
+
+## 3. Effects
+
+1. The petitioner (person applying) need not live with the other spouse.
+2. Both remain married. Neither can remarry.
+3. Either can ask the court to cancel the order if fair and reasonable.
+
+## 4. Illustration and Conclusion
+
+Priya gets a separation order because of cruelty.
+
+She can live apart but stays married.
+
+After at least one year without reunion following the order, either spouse may apply for divorce under Section 13(1A)(i).
+
+Divorce is not automatic.
+
+---
+
+## Visual Illustration — Five Marks
+
+```text
+              Cruelty Established
+                      ↓
+             Section 10 Decree
+                      ↓
+              Live Separately
+                      ↓
+             Marriage Continues
+                      ↓
+             Cannot Remarry
+```
+
+### Golden Line
+
+> Judicial separation means the spouses need not live together, but they stay married.
+
+### Hindi Memory
+
+> Alag reh sakte hain, doosri shaadi nahi kar sakte.
+
+(They may live separately but cannot remarry.)
+
+### Examination Tip
+
+For five marks, focus on:
+
+1. Section 10.
+2. Grounds.
+3. Marriage continues.
+4. Cancellation under Section 10(2).
+5. When a spouse can apply for divorce after a year.
+
+### ⚡ 30-Second Revision — 2.8A
+
+| Topic | Remember |
+|---|---|
+| Judicial separation | Section 10 |
+| Application | 10(1) |
+| Effects and cancellation | 10(2) |
+| Common grounds | 13(1) |
+| Wife's grounds | 13(2) |
+| Marriage | Continues |
+| Remarriage | Not allowed |
+| Future divorce | 13(1A)(i) |
+
+---
+
+# Master Numbers to Remember ⭐
+
+Keep these time limits separate.
+
+| Number | Meaning |
+|---|---|
+| **1 year** | Non-restitution after Section 9 decree |
+| **1 year** | Non-resumption after Section 10 decree |
+| **1 year** | Section 12(2): for some annulment claims. Check which date starts the year. |
+| **2 years** | Desertion |
+| **3 generations** | Maternal sapinda |
+| **5 generations** | Paternal sapinda |
+| **7 years** | Presumed death ground |
+| **15–18 years** | Repudiation of specified child marriage |
+| **18–21 years** | Bride and bridegroom's minimum marriage ages |
+
+### Memory Trick
+
+> **1 — Decree, 2 — Desertion, 3–5 — Sapinda, 7 — Missing.**
+
+---
+
+# Examination Strategy — All Three PYQs
+
+| Examination | What to Emphasise |
+|---|---|
+| Winter 2024 Q4 — 10 marks | Comparison table, common grounds, Section 13(1A), Section 13A exceptions |
+| November 2023 Q3 — 10 marks | Eight common grounds, four additional grounds, [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) case |
+| Summer 2024 Q1(c) — 5 marks | Meaning, grounds, effects, cancellation and one-year rule |
+
+---
+
+# ⚡ Master 30-Second Revision — 2.8
+
+| Topic | Remember |
+|---|---|
+| Judicial Separation | Section 10 |
+| Direct application | 10(1) |
+| Cancellation | 10(2) |
+| Divorce | Section 13 |
+| Common grounds | ACD–CM–VRP |
+| Wife's grounds | BRMR |
+| Alternative relief | 13A |
+| Exceptions to alternative relief | CRP |
+| Mutual consent divorce | 13B |
+| Remarriage | Section 15 |
+| Desertion | 2 years |
+| Missing spouse | 7 years |
+| Divorce after separation order | At least one year without living together again |
+| Landmark case | [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane), 1975 |
+| Reusable case | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj), 1984 |
+
+## Master Hindi Memory Story
+
+> 9 mein wapas aao.  
+> 10 mein alag raho.  
+> 11 mein shaadi invalid.  
+> 12 mein shaadi cancel karwao.  
+> 13 mein talaaq le lo.  
+> 13A mein court doosra relief de sakti hai.  
+> 13B mein dono ki marzi.  
+> 15 mein dobara shaadi.
+
+**English key:** §9 aims at reunion. §10 allows separation. §11 confirms a marriage was void. §12 lets the court cancel it. §13 deals with divorce. §13A sometimes allows separation instead. §13B needs both spouses to keep agreeing. §15 covers remarriage.
+
+[← 2.8](#separation) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.9 · Void vs. voidable](#void)
 
 <a id="void"></a>
 
@@ -1497,1721 +3590,9 @@ See [Section 16 and succession](#a2-14) for the full answer.
 
 **Exam tip:** Start with the legal effect. Give 145 and IMFP, then the special time limits and the Yamunabai decision.
 
----
-
-<a id="restitution"></a>
-
-# 2.6–2.7 — Restitution of Conjugal Rights ⭐
-## Defences and Constitutional Validity
-
-**Hindu Marriage Act, 1955 | Section 9 | Sony Notes: Page 17 | 10 Marks**
-
-## Original Previous Year Questions
-
-| Examination | Original Question | Marks |
-|---|---|---:|
-| Summer 2025 Q2 | What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | 10 |
-| Summer 2024 Q3 | Discuss constitutional validity of Section 9 of Hindu Marriage Act. | 10 |
-
-Both questions and their marks have been verified against the original examination scans.
-
-**One master answer covers both questions.**
-
-Both summer papers asked about Section 9, so learn it once for both questions.
+[← 2.8A](#separation-short) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.10 · Grounds for divorce](#a2-10)
 
 ---
-
-# What does this question mean?
-
-The examiner wants to know:
-
-1. What does each spouse have a right to expect from the other?
-2. What happens if one spouse leaves the other without a reasonable excuse?
-3. Can the spouse who wants to live together ask the court for help?
-4. How can the wife defend herself against the claim?
-5. Does this provision violate Fundamental Rights?
-6. What has the Supreme Court decided?
-
----
-
-# First Understand the Concept
-
-## Meaning of Restitution of Conjugal Rights
-
-| Word | English Meaning | Hindi Meaning |
-|---|---|---|
-| Restitution | Restoration | Wapas laana |
-| Conjugal | Relating to marriage | Vivaah se sambandhit |
-| Rights | Legal entitlements | Adhikar |
-| Conjugal rights | Each spouse’s right to the other’s company | Pati-patni ke saath rehne aur saath paane ka adhikar |
-
-### Simple Definition
-
-One spouse stops sharing married life without a good reason. The other can ask the court to help them resume married life. This remedy is called **restitution of conjugal rights**.
-
-### Practical Example
-
-Rahul and Priya are legally married.
-
-Priya leaves without a reasonable excuse and refuses to live with Rahul as his wife.
-
-Rahul wants to continue the marriage.
-
-```text
-             Rahul + Priya
-             Valid Marriage
-                    ↓
-         Priya Withdraws from
-          Marital Companionship
-                    ↓
-          No Reasonable Excuse
-                    ↓
-         Rahul Approaches Court
-                    ↓
-                Section 9
-                    ↓
-        Court May Grant Restitution
-```
-
-Reverse the facts. If Rahul leaves without a reasonable excuse, Priya can also apply.
-
-**Section 9 is available to both husband and wife.**
-
----
-
-# Actual Examination Answer — 10 Marks
-
-**Word count: 422 words, excluding headings.**
-
-## 1. Meaning and Object
-
-**Conjugal rights** mean the right of a husband and wife to each other’s company. **Restitution** means restoring what was lost.
-
-Section 9 of the Hindu Marriage Act, 1955 applies when one spouse withdraws without a reasonable excuse. Either spouse facing that situation may ask the court to restore married life.
-
-## 2. Conditions and Procedure
-
-1. **Valid marriage:** The two people must be legally married.
-
-2. **Withdrawal:** The petitioner (the spouse filing the case) must prove that the other spouse stopped sharing married life. Different addresses alone are not enough.
-
-3. **Jurisdiction (which court):** Apply to the district court. If a Family Court has the power to hear the case, apply there.
-
-4. **Burden of proof:** Under the Explanation to Section 9, the spouse who withdrew must prove the reason for leaving was reasonable.
-
-5. **What the court checks:** Are the facts true? Does any law prevent the order? Under Section 23 the court must check that the petitioner is not using their own wrongdoing to win the case. It must try to help the couple settle where possible.
-
-## 3. Defences
-
-A wife may show that she left because of cruelty, violence or a genuine fear for her safety.
-
-She may also show that her husband threw her out. That challenges his claim that she chose to leave.
-
-A husband can rely on the same protections.
-
-## 4. Constitutional Validity
-
-The question was whether Section 9 violated equality (Article 14) or personal liberty, dignity and privacy (Article 21).
-
-### A. T. Sareetha v. T. Venkata Subbaiah (1983)
-
-- **Facts:** A husband asked the court to order his wife to return. She challenged Section 9.
-- **Judgment:** The Andhra Pradesh High Court struck down Section 9 under Articles 14 and 21 and stopped his petition.
-- **Principle:** The court said the law was unfair and interfered with privacy and bodily autonomy (control over one’s own body).
-
-> **Memory Trick:** *Sareetha mein privacy ke liye naa.* (In Sareetha, the court said no to protect privacy.)  
-> **Golden Line:** This was the High Court’s view. The Supreme Court later upheld Section 9.
-
-### B. Harvinder Kaur v. Harmander Singh Choudhry (1983)
-
-- **Facts:** A wife appealed against an order to resume married life with her husband.
-- **Judgment:** The Delhi High Court upheld Section 9 and dismissed her appeal.
-- **Principle:** The aim is to restore companionship. A court cannot force sexual relations.
-
-> **Memory Trick:** *Saath ka aadesh, zabardasti nahin.* (An order to live together does not allow force.)  
-> **Golden Line:** Harvinder upheld Section 9 by distinguishing companionship from forced intimacy.
-
-### C. Saroj Rani v. Sudarshan Kumar Chadha (1984)
-
-- **Facts:** The wife obtained a Section 9 order by consent. The couple did not reunite, and the husband sought divorce.
-- **Judgment:** The Supreme Court upheld Section 9 under Articles 14 and 21 and confirmed the divorce.
-- **Principle:** The aim is reconciliation, not forced intimacy. Under Order XXI Rule 32 CPC, deliberate disobedience despite a chance to comply may lead to attachment of property, not physical force.
-
-> **Memory Trick:** *Sulha ka mauka, zabardasti nahin.* (A chance to reconcile, not a licence to force.)  
-> **Golden Line:** The Supreme Court upheld restitution, not forced intimacy.
-
-## 5. Conclusion
-
-Section 9 gives spouses a civil remedy to restore companionship. It does not allow forced intimacy. A spouse who has a good reason to live apart can defend the case.
-
----
-
-# Detailed Understanding — Section 9
-
-## A. Essential Conditions
-
-Check these five conditions:
-
-### Memory Trick — VWRCN
-
-| Letter | Condition | Meaning |
-|---|---|---|
-| **V** | Valid marriage | A legally recognised marriage exists. |
-| **W** | Withdrawal | One spouse has stopped sharing married life. |
-| **R** | No reasonable excuse | The spouse had no good reason to withdraw. |
-| **C** | Court satisfied | The court finds that the facts in the petition are true. |
-| **N** | No legal bar | No legal rule stops the court from granting the order. |
-
-```text
-                Valid Marriage
-                      ↓
-         Withdrawal from Companionship
-                      ↓
-          No Reasonable Excuse
-                      ↓
-              Court Satisfied
-                      ↓
-                No Legal Bar
-                      ↓
-           Restitution May Be Granted
-```
-
-🧠 **Hindi Memory:**
-
-> Shaadi valid hai, saathi chala gaya, wajah nahi hai, court santusht hai, kanooni rukawat nahi hai.
-
-(A valid marriage, withdrawal without a good reason, facts the court accepts and no legal bar.)
-
----
-
-# B. What Is Withdrawal from Society?
-
-Here, the word **society** does not mean the general public.
-
-It means the other spouse’s company and the married life they share.
-
-## Important Distinction
-
-| Living Separately | Withdrawal from Society |
-|---|---|
-| Physical separation | Withdrawal from marital companionship |
-| May be temporary | Depends on intention and conduct |
-| The couple may work or study in different cities | One spouse may refuse to share married life without a good reason |
-| Different addresses alone do not prove withdrawal | The other spouse may be able to apply under Section 9 |
-
-## Illustration — Same Couple, Different Situations
-
-| Situation | Legal Position |
-|---|---|
-| Priya works in Mumbai and Rahul in Nagpur. They both agreed to this. | Different addresses alone do not prove withdrawal. |
-| Priya stays with her parents during medical treatment. | She may have a good reason to live apart. |
-| Priya leaves because Rahul hits her. | The violence may justify her leaving. |
-| Priya refuses to share married life without a good reason. | Section 9 may apply. |
-| Rahul throws Priya out of the house. | Rahul cannot simply blame Priya for living separately. |
-
-```text
-             Spouses Living Apart
-                      │
-         ┌────────────┴─────────────┐
-         │                          │
-   Employment, Safety        Unjustified Withdrawal
-   or Other Valid Cause      from Married Life
-         │                          │
-  Restitution May Be         Restitution May Be
-        Refused                   Granted
-```
-
-### Golden Concept
-
-> A couple can live in different cities and still share married life. The court asks why they live apart.
-
-🧠 **Hindi:**
-
-> Door rehna aur rishta chhodna alag baatein hain.
-
-(Living apart is different from withdrawing from the marriage.)
-
----
-
-# C. Burden of Proof — Very Important ⭐
-
-**Burden of proof** answers the question: who must prove this fact in court?
-
-Section 9 gives each spouse a different fact to prove.
-
-| Petitioner | Respondent who withdrew |
-|---|---|
-| Spouse who files the case | Spouse who is said to have withdrawn |
-| Must prove the marriage and the other spouse’s withdrawal | If withdrawal is shown, must prove a reasonable excuse |
-| Example: Rahul | Example: Priya |
-
-## Illustration
-
-Rahul tells the court that Priya has stopped sharing married life with him.
-
-Priya says she left because Rahul repeatedly hit her.
-
-```text
-              Rahul Files Petition
-                       ↓
-           Rahul Establishes Marriage
-                 and Withdrawal
-                       ↓
-             Priya Claims Cruelty
-                       ↓
-             Priya Proves Excuse
-                       ↓
-          Court May Refuse Restitution
-```
-
-| Question | Who must prove it? |
-|---|---|
-| Was there a valid marriage? | Petitioner, if disputed |
-| Did the other spouse withdraw? | Petitioner |
-| Was there a reasonable excuse? | Spouse who withdrew |
-
-🧠 **Memory Trick:**
-
-> Jo court gaya, woh withdrawal prove karega.  
-> Jo alag hua, woh apni wajah prove karega.
-
-(Whoever files the case must prove withdrawal. The spouse who withdrew must prove a good reason.)
-
----
-
-<a id="defences"></a>
-
-# 2.7 — Defences Available to a Wife Against Restitution
-
-**Sony Notes: Page 17**
-
-None of the six papers asks this as a separate question. Use the defences in the Summer 2025 answer.
-
-Filing a case does not give a husband the right to force his wife to return.
-
-She can answer the claim in these ways:
-
-## 1. Cruelty
-
-If her husband treats her cruelly, physically or mentally, she may have a good reason to live apart.
-
-**Example:** Rahul regularly assaults and threatens Priya.
-
-## 2. Apprehension of Danger
-
-**Apprehension** means a reasonable fear that someone may harm her.
-
-If going home would put her life or safety at risk, the court may refuse the husband’s request.
-
-## 3. Expulsion from Matrimonial Home
-
-If he forced her to leave, he cannot simply say she chose to withdraw from married life.
-
-## 4. Conduct of the Husband
-
-Serious misconduct or repeated humiliation may make it unreasonable to expect her to live with him. She must show the court what happened.
-
-## 5. Absence of a Valid Marriage
-
-Was there a valid marriage at all? If it was void (invalid from the start), the claim for restitution as spouses may fail.
-
-**Reuse from Section 2.9:** Yamunabai — the first marriage still existed, so the second was void.
-
-## 6. Taking Advantage of His Own Wrong — Section 23(1)(a)
-
-A person cannot use their own wrongdoing as the reason the court should help them.
-
-### Illustration
-
-Rahul hits Priya and throws her out of their home.
-
-He then goes to court and says Priya deserted him.
-
-```text
-             Rahul Assaults Priya
-                       ↓
-            Forces Her Out of House
-                       ↓
-              Files Section 9 Case
-                       ↓
-          Section 23(1)(a) Considered
-                       ↓
-          Cannot Take Advantage of
-                 His Own Wrong
-```
-
-Before deciding the case, the court must ask who actually caused the separation.
-
-### Memory Trick — CARE
-
-| Letter | Defence | Hindi |
-|---|---|---|
-| **C** | Cruelty | Atyachaar |
-| **A** | Apprehension of danger | Khatre ka darr |
-| **R** | Reasonable justification | Uchit wajah |
-| **E** | Expulsion | Ghar se nikaalna |
-
-**Important:** These are examples, not the only possible defences. A husband can use the same protections if the facts support him.
-
----
-
-# D. Constitutional Validity of Section 9 ⭐⭐⭐
-
-Both previous papers ask whether Section 9 is constitutional.
-
-Use the rights you learnt in **Constitutional Law I**.
-
-## Why Was Section 9 Challenged?
-
-The objection was simple: a person does not lose fundamental rights by getting married.
-
-Marriage does not take away these rights:
-
-1. Personal liberty.
-2. Privacy.
-3. Human dignity.
-4. Bodily autonomy (control over one’s own body).
-5. Freedom to make intimate personal decisions.
-
-## Fundamental Rights Involved
-
-| Article | Right | Connection with Section 9 |
-|---|---|---|
-| Article 14 | Equality before law | Does the order put unfair or unequal pressure on a spouse? |
-| Article 21 | Life and personal liberty | Can a court tell a person how to live their private life? |
-| Article 21 | Privacy | Should the State interfere in a couple’s intimate decisions? |
-| Article 21 | Human dignity | Can the law force two people to be companions? |
-
-```text
-                  SECTION 9
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-      Article 14              Article 21
-          │                       │
-       Equality             Personal Liberty
-                                  │
-                       ┌──────────┼──────────┐
-                       │          │          │
-                    Privacy    Dignity    Autonomy
-```
-
-## Meaning of Ultra Vires
-
-| Latin Word | Meaning |
-|---|---|
-| Ultra | Beyond |
-| Vires | Powers |
-
-**Ultra vires** means “beyond the power the law gives”.
-
-Here the question is: does Section 9 break a fundamental right and therefore go against the Constitution?
-
----
-
-# E. Arguments For and Against Section 9
-
-| Arguments Against Section 9 | Arguments Supporting Section 9 |
-|---|---|
-| The order may limit personal freedom. | It aims to preserve the marriage. |
-| It may pressure someone into intimate decisions. | It gives the couple a chance to settle their differences. |
-| It may interfere with privacy. | Either spouse can apply. |
-| A possible loss of control over property may put pressure on a spouse. | A spouse can show a good reason for living apart. |
-| The law may appear equal but affect the two spouses differently. | It does not allow anyone to force a spouse into physical intimacy. |
-
-In **Summer 2024 Q3**, constitutional validity is the whole question. Give both sides of this argument.
-
----
-
-# F. Three Landmark Judgments — Learn Them as One Story
-
-Why learn three cases here?
-
-The two High Courts disagreed. The Supreme Court then settled the issue. The question asks for landmark judgments, so give all three in that order.
-
-## 1. T. Sareetha v. T. Venkata Subbaiah (1983)
-
-**Andhra Pradesh High Court | AIR 1983 AP 356**
-
-- **Facts:** A husband asked the court to order his wife to return. She challenged Section 9.
-- **Judgment:** The Andhra Pradesh High Court struck down Section 9 under Articles 14 and 21 and stopped his petition.
-- **Principle:** The court said the law was unfair and interfered with privacy and bodily autonomy (control over one’s own body).
-
-> **Memory Trick:** *Sareetha mein privacy ke liye naa.* (In Sareetha, the court said no to protect privacy.)  
-> **Golden Line:** This was the High Court’s view. The Supreme Court later upheld Section 9.
-
-```text
-          Husband Seeks Restitution
-                       ↓
-            Wife Challenges Section 9
-                       ↓
-         Andhra Pradesh High Court
-                       ↓
-           Privacy and Liberty Concerns
-                       ↓
-            Section 9 Unconstitutional
-```
-
-This was one High Court’s view. It was **not** the Supreme Court’s answer.
-
-[Verified Judgment — T. Sareetha](https://indiankanoon.org/doc/1987982/)
-
----
-
-## 2. Harvinder Kaur v. Harmander Singh Choudhry (1983)
-
-**Delhi High Court | AIR 1984 Delhi 66**
-
-- **Facts:** A wife appealed against an order to resume married life with her husband.
-- **Judgment:** The Delhi High Court upheld Section 9 and dismissed her appeal.
-- **Principle:** The aim is to restore companionship. A court cannot force sexual relations.
-
-> **Memory Trick:** *Saath ka aadesh, zabardasti nahin.* (An order to live together does not allow force.)  
-> **Golden Line:** Harvinder upheld Section 9 by distinguishing companionship from forced intimacy.
-
-```text
-            Husband Seeks Restitution
-                       ↓
-               Trial Court Grants
-                       ↓
-                  Wife Appeals
-                       ↓
-               Delhi High Court
-                       ↓
-               Section 9 Valid
-```
-
-**Why two years?** The court decided the case in November 1983. The law report published it as AIR 1984 Delhi 66.
-
-[Verified Judgment — Harvinder Kaur](https://indiankanoon.org/doc/191703/)
-
----
-
-## 3. Saroj Rani v. Sudarshan Kumar Chadha (1984) ⭐
-
-**Supreme Court | AIR 1984 SC 1562**
-
-Use this judgment to give the Supreme Court’s answer.
-
-- **Facts:** The wife obtained a Section 9 order by consent. The couple did not reunite, and the husband sought divorce.
-- **Judgment:** The Supreme Court upheld Section 9 under Articles 14 and 21 and confirmed the divorce.
-- **Principle:** Section 9 gives spouses a chance to reconcile. It does not allow physical force.
-
-> **Memory Trick:** *Sulha ka mauka, zabardasti nahin.* (A chance to reconcile, not a licence to force.)  
-> **Golden Line:** The Supreme Court upheld restitution, not forced intimacy.
-
-```text
-           Wife Files Section 9 Petition
-                        ↓
-               Consent Decree Granted
-                        ↓
-            Married Life Does Not Resume
-                        ↓
-               Husband Seeks Divorce
-                        ↓
-                  Supreme Court
-                        ↓
-                Section 9 Upheld
-```
-
-[Verified Supreme Court Judgment — Saroj Rani](https://indiankanoon.org/doc/1382895/)
-
-### Case Reuse Strategy
-
-| Topic | Reusable? |
-|---|:---:|
-| Restitution of conjugal rights | ✅ |
-| Constitutional validity of Section 9 | ✅ |
-| Divorce following non-restitution | ✅ |
-| Taking advantage of one's own wrong | ✅ With factual qualification |
-| Void and voidable marriage | ❌ |
-
----
-
-# Master Case Timeline — Most Important Diagram
-
-```text
-                     1983
-                  T. SAREETHA
-             Andhra Pradesh HC
-                        │
-              UNCONSTITUTIONAL
-                        ↓
-                     1983
-                HARVINDER KAUR
-                   Delhi HC
-                        │
-                  CONSTITUTIONAL
-                        ↓
-                     1984
-                  SAROJ RANI
-                 Supreme Court
-                        │
-                  CONSTITUTIONAL
-```
-
-## Memory Trick — SHS
-
-| Letter | Case | Court | Decision |
-|---|---|---|---|
-| **S** | [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | Andhra Pradesh HC | Invalid |
-| **H** | [Harvinder Kaur](Hindu-Law-Minimum-Cases.md#case-harv) | Delhi HC | Valid |
-| **S** | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Supreme Court | Valid |
-
-### Hindi Memory Story
-
-> Sareetha ne mana kiya.  
-> Harvinder ne haan kaha.  
-> Saroj Rani ne Supreme Court mein haan pakki kar di.
-
-(Sareetha said no, Harvinder said yes, and in Saroj Rani the Supreme Court said yes.)
-
-**Remember: NO → YES → YES.** · [Later challenge](#privacy-challenge)
-
-<a id="privacy-challenge"></a>
-
-### Modern Constitutional Development
-
-**Ojaswa Pathak v. Union of India · a challenge, not a ruling**
-
-- **Petition:** The petitioners questioned whether a court order to resume married life violates equality and privacy.
-- **Status:** The [Supreme Court Observer case tracker](https://www.scobserver.in/cases/ojaswa-pathak-union-of-india-challenge-to-restitution-of-conjugal-rights-case-background/) lists this challenge as pending. Do not quote the petition as a final judgment.
-- **Exam point:** Cite *Saroj Rani* for the Supreme Court decision upholding Section 9.
-
----
-
-# G. Can the Court Physically Force a Spouse to Return?
-
-**No. An order to resume married life is not permission to use force.**
-
-Neither the police nor the court can physically force spouses to live together or have sexual relations.
-
-## Order XXI Rule 32 — Code of Civil Procedure, 1908
-
-A spouse has a chance to follow the order but deliberately refuses. The court may then enforce it by attaching property.
-
-**Attachment of property** means the court can restrict how the person deals with the property to enforce the order.
-
-| Permitted | Not Permitted |
-|---|---|
-| Court decree | Forced physical return |
-| Opportunity for reconciliation | Forced sexual relations |
-| Attachment of property where legal requirements are met | Physical coercion |
-
-```text
-              Section 9 Decree
-                      ↓
-            Opportunity to Comply
-                      ↓
-             Wilful Disobedience
-                      ↓
-          Attachment of Property
-                 May Follow
-
-            NOT Physical Force
-```
-
-### Golden Line
-
-> The court can enforce a civil order in ways the law allows. It cannot supply a spouse’s consent.
-
----
-
-# H. What Happens If the Decree Is Not Followed for One Year?
-
-## Section 13(1A)(ii) — Ground for Divorce
-
-After a Section 9 order, the spouses do not resume married life for **one year or more**. Either spouse may then apply for divorce if the other legal conditions are met.
-
-```text
-           Section 9 Decree Granted
-                       ↓
-            One Year or More Passes
-                       ↓
-            No Restoration of Married Life
-                       ↓
-                Section 13(1A)(ii)
-                       ↓
-          Either Spouse May Seek Divorce
-```
-
-**Important:** The marriage does not end on the anniversary of the order. A spouse must file a separate petition and meet the legal conditions.
-
-### Connection with Saroj Rani
-
-This is why *Saroj Rani* is also useful in the divorce answer.
-
----
-
-# I. Connection with Our Previous and Upcoming Chapters
-
-| Section | Provision | Simple Memory |
-|---|---|---|
-| Section 9 | Restitution | Come back |
-| Section 10 | Judicial separation | Live separately |
-| Section 11 | Void marriage | Invalid from beginning |
-| Section 12 | Voidable marriage | Court may annul |
-| Section 13 | Divorce | End marriage |
-| Section 13B | Mutual consent divorce | Both agree |
-| Section 23 | Conditions for granting relief | Court checks conduct |
-
-## Best Memory Story — Sections 9 to 13
-
-```text
-          SECTION 9 — Come Back
-                     ↓
-       SECTION 10 — Live Separately
-                     ↓
-       SECTION 11 — Already Invalid
-                     ↓
-         SECTION 12 — Annul It
-                     ↓
-          SECTION 13 — Divorce
-```
-
-This order helps you remember the sections. A couple does not have to take these steps in sequence.
-
-🧠 **Hindi Memory:**
-
-> 9 — Wapas aao.  
-> 10 — Alag raho.  
-> 11 — Shaadi shuru se invalid thi.  
-> 12 — Shaadi radd karwao.  
-> 13 — Talaaq le lo.
-
----
-
-# Examination Strategy — Both PYQs
-
-## Summer 2025 Q2 — 10 Marks
-
-Write in this order:
-
-1. Meaning of conjugal rights.
-2. Definition of restitution.
-3. Section 9 and its essential conditions.
-4. Burden of proof.
-5. Defences available to the wife.
-6. Articles 14 and 21.
-7. Three landmark judgments.
-8. Enforcement and conclusion.
-
-## Summer 2024 Q3 — 10 Marks
-
-The focus is specifically on constitutional validity.
-
-1. Brief introduction to Section 9.
-2. Right to equality under Article 14.
-3. Privacy, dignity and liberty under Article 21.
-4. Arguments against constitutionality.
-5. Arguments supporting constitutionality.
-6. T. Sareetha.
-7. Harvinder Kaur.
-8. Saroj Rani.
-9. Constitutional conclusion.
-
-Keep the procedure short. Explain why the High Courts disagreed and why the Supreme Court upheld Section 9.
-
----
-
-# ⚡ Master 30-Second Revision — 2.6–2.7
-
-| Topic | Remember |
-|---|---|
-| Restitution | Restoration |
-| Conjugal rights | Marital companionship |
-| Relevant section | 9 |
-| Who can apply? | Husband or wife |
-| Withdrawal proved by | Petitioner |
-| Reasonable excuse proved by | Withdrawing spouse |
-| Defences | CARE |
-| Constitutional articles | 14 and 21 |
-| Leading cases | SHS |
-| [Sareetha](Hindu-Law-Minimum-Cases.md#case-saree) | Invalid |
-| [Harvinder](Hindu-Law-Minimum-Cases.md#case-harv) | Valid |
-| [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) | Valid |
-| Enforcement | Order XXI Rule 32 CPC |
-| Reconciliation | Section 23 |
-| Divorce after non-restitution | Section 13(1A)(ii) |
-| Period | One year or more |
-| Physical compulsion | Not permitted |
-
-## Master Hindi Memory Trick
-
-> **9 mein wapas aao, wajah hai toh bachao.**  
-> **Sareetha NO, Harvinder YES, Saroj Rani YES.**  
-> **Ek saal tak saath nahi aaye, toh divorce ki arzi laga sakte hain.**
-
-(Section 9 aims to bring spouses back together. A good reason for living apart is a defence. After a year without reunion following the order, either spouse may apply for divorce.)
-
----
-
-<a id="separation"></a>
-
-# 2.8 — Judicial Separation ⭐
-## Grounds and Differences Between Judicial Separation and Divorce
-
-**Hindu Marriage Act, 1955 | Sections 10 and 13 | Sony Notes: Pages 18 and 21**
-
-## Original Previous Year Questions
-
-| Examination | Original Question | Marks |
-|---|---|---:|
-| Winter 2024 Q4 | What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | 10 |
-| November 2023 Q3 | Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | 10 |
-| Summer 2024 Q1(c) | Judicial Separation | 5* |
-
-All three questions have been checked against the original examination scans.
-
-*Five marks inferred. November 2023 examination scheme unconfirmed.*
-
-Two answers:
-
-1. **2.8 — Ten-mark master answer** covering both long questions.
-2. **2.8A — Independent five-mark short note.**
-
----
-
-# What does this question mean?
-
-The examiner wants to know:
-
-1. Can a couple live apart by a court order without getting divorced?
-2. Does that order end the marriage?
-3. Can they marry another person?
-4. What reasons can a spouse give for asking for judicial separation?
-5. Which reasons can a spouse use for either separation or divorce?
-6. Which rules apply only to divorce?
-
----
-
-# First Understand — Section 9 vs. Section 10 vs. Section 13
-
-Remember our previous chapter?
-
-| Section | Provision | Simple Meaning |
-|---|---|---|
-| **9** | Restitution of Conjugal Rights | Come back |
-| **10** | Judicial Separation | Live separately |
-| **13** | Divorce | End the marriage |
-
-```text
-                MARRIAGE DISPUTE
-                       │
-         ┌─────────────┼─────────────┐
-         │             │             │
-     Section 9     Section 10    Section 13
-         │             │             │
-    Restitution     Judicial       Divorce
-                   Separation
-         │             │             │
-     Come Back    Live Apart     Marriage Ends
-         │             │             │
-     Marriage      Marriage       Marriage
-     Continues     Continues       Dissolved
-```
-
-🧠 **Hindi Memory:**
-
-> 9 — Wapas aao.  
-> 10 — Alag raho.  
-> 13 — Shaadi khatam karo.
-
-(Section 9 aims to bring spouses together, Section 10 allows them to live apart and Section 13 deals with ending the marriage.)
-
-These are different options. A couple does not have to use them one after another.
-
----
-
-# Practical Example — Rahul and Priya
-
-Rahul and Priya are legally married.
-
-Rahul treats Priya cruelly. Compare three different situations:
-
-Priya has three possible situations:
-
-| Situation A | Situation B | Situation C |
-|---|---|---|
-| Rahul stops sharing married life without a good reason. Priya wants him to return. | Priya wants to live apart but stay married. | Priya wants to end the marriage and can prove a legal ground. |
-| Restitution | Judicial Separation | Divorce |
-| Section 9 | Section 10 | Section 13 |
-
-## Important Legal Terms
-
-| Term | Simple Meaning | Hindi |
-|---|---|---|
-| Judicial separation | The court allows spouses to live apart but they stay married | Court ki anumati se alag rehna |
-| Decree | Formal order of a court | Court ka adesh |
-| Cohabitation | Living together as spouses | Pati-patni ki tarah saath rehna |
-| Dissolution | Legally ending the marriage | Shaadi ka kanooni ant |
-| Rescind | Cancel an existing order | Adesh radd karna |
-| Reconciliation | Restoration of the relationship | Sulah karna |
-| Desertion | Leaving a spouse without good reason and meeting the other legal tests | Bina uchit wajah saath chhodna |
-| Repudiation | Rejection of marriage | Shaadi ko asweekar karna |
-| Condonation | Forgiving the wrong and accepting the spouse back into married life | Maaf karke rishta dobara sweekar karna |
-| Renunciation | Giving up worldly life | Sansaar ka tyag |
-
----
-
-# Actual Examination Answer — 10 Marks
-
-**Word count: 428 words, excluding headings and list numbers.**
-
-## 1. Meaning and Effect
-
-Under Section 10 of the Hindu Marriage Act, 1955, a court can grant judicial separation.
-
-The petitioner (the person who applies) no longer has to cohabit (live as a spouse) with the other person. They remain married.
-
-Divorce ends the marriage.
-
-## 2. Differences
-
-1. **Status:** After separation, they are still spouses. After divorce, they are not.
-
-2. **Remarriage:** Neither can remarry during judicial separation. After divorce, they can remarry once the appeal conditions in Section 15 are met.
-
-3. **Reconciliation:** Under Section 10(2), either spouse may ask the court to rescind (cancel) the separation order if fair and reasonable. Making up does not undo a final divorce.
-
-## 3. Common Grounds Under Section 13(1)
-
-Either spouse may ask for judicial separation or divorce on the following grounds:
-
-1. **Adultery:** After marriage, a spouse willingly has sexual intercourse with someone else.
-
-2. **Cruelty:** A spouse treats the petitioner cruelly, physically or mentally, after marriage.
-
-3. **Desertion:** A spouse abandons the other without good reason and without consent or against the other’s wishes. It must last at least two continuous years immediately before filing. Deliberate neglect also counts.
-
-4. **Conversion:** The other spouse changes religion and stops being Hindu.
-
-5. **Mental condition:** The other spouse is incurably of unsound mind. Alternatively, the mental disorder is of such a kind and severity that the petitioner cannot reasonably be expected to live with them.
-
-6. **Disease:** A communicable venereal disease (a sexually transmitted disease that can spread).
-
-7. **Renunciation:** The spouse gives up worldly life and joins a religious order.
-
-8. **Presumed death:** Ask those who normally hear from the spouse. Have they had no news of the person being alive for at least seven years?
-
-## 4. Additional Grounds for a Wife — Section 13(2)
-
-1. Certain marriages before the Act where another wife is still alive when the petition is filed.
-
-2. The husband's rape, sodomy or bestiality after marriage.
-
-3. The couple do not live together again for at least a year after a qualifying order awards the wife maintenance while living apart.
-
-4. She married before 15 and rejected the marriage after turning 15 but before 18. It does not matter whether the marriage was consummated.
-
-## 5. Which Grounds Are Excluded?
-
-Section 10 leaves out Section 13(1A). That rule concerns divorce after a judicial separation or restitution order. At least one year must pass without reunion after the order.
-
-Section 13B separately allows divorce by mutual consent.
-
-Under Section 13A, a court cannot grant separation **instead of divorce** if the divorce claim rests on conversion, renunciation or presumed death.
-
-A spouse can still ask **directly** for separation under Section 10 on any of those three grounds.
-
-## 6. Conclusion
-
-Judicial separation allows the couple to live apart but stay married.
-
-Divorce needs a separate court order. It is never automatic.
-
----
-
-# Detailed Understanding — Section 10
-
-## A. Section 10(1) — Application for Judicial Separation
-
-Either spouse may ask the court for judicial separation.
-
-Section 10 uses grounds listed in Section 13.
-
-```text
-                 SECTION 10
-             Judicial Separation
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-      Section 13(1)           Section 13(2)
-          │                       │
-     Common Grounds          Special Grounds
-          │                       │
-     Husband or Wife             Wife
-          │                       │
-       8 Grounds              4 Grounds
-```
-
-**Learn the common grounds once. Then learn which extra rules apply only to divorce.**
-
-Most of the same material will be reused in Section 2.10 — Divorce.
-
----
-
-## B. Section 10(2) — Effect and Cancellation of Judicial Separation
-
-After a court grants judicial separation:
-
-1. The person who applied no longer has to live with the other spouse.
-2. The marriage continues.
-3. Neither party can marry another person.
-4. Reconciliation remains possible.
-5. Either spouse can ask the court to cancel the order.
-6. The court may cancel it if doing so is fair and reasonable.
-
-## Illustration — Reconciliation
-
-Rahul and Priya obtain judicial separation.
-
-A few months later, they settle their differences and decide to live together again.
-
-```text
-             Judicial Separation
-                      ↓
-             Living Separately
-                      ↓
-                Reconciliation
-                      ↓
-          Application to the Court
-                      ↓
-              Section 10(2)
-                      ↓
-          Decree May Be Cancelled
-```
-
-They do not need another wedding. Their marriage never ended.
-
-🧠 **Hindi Memory:**
-
-> Shaadi khatam nahi hui, sirf saath rehne ki majboori khatam hui.
-
-(The marriage continues, but the duty to live together is on hold.)
-
----
-
-# C. Eight Common Grounds of Judicial Separation and Divorce ⭐
-
-## Master Table — Section 13(1)
-
-| No. | Ground | Section |
-|---:|---|---|
-| 1 | Adultery | 13(1)(i) |
-| 2 | Cruelty | 13(1)(ia) |
-| 3 | Desertion | 13(1)(ib) |
-| 4 | Conversion | 13(1)(ii) |
-| 5 | Mental disorder or incurable unsoundness of mind | 13(1)(iii) |
-| — | Leprosy — Removed | Former 13(1)(iv) |
-| 6 | Communicable venereal disease | 13(1)(v) |
-| 7 | Renunciation | 13(1)(vi) |
-| 8 | Presumed death | 13(1)(vii) |
-
-### Important Amendment
-
-The **Personal Laws (Amendment) Act, 2019** removed leprosy as a ground for divorce.
-
-Use the current eight grounds, not the old list of nine.
-
----
-
-# Memory Trick for Eight Grounds
-
-## ACD — CM — VRP
-
-Learn the eight grounds in three groups.
-
-```text
-              GROUNDS OF DIVORCE
-            AND JUDICIAL SEPARATION
-                       │
-         ┌─────────────┼─────────────┐
-         │             │             │
-        ACD           CM            VRP
-         │             │             │
-      Adultery     Conversion     Venereal Disease
-      Cruelty      Mental         Renunciation
-      Desertion    Disorder       Presumed Death
-```
-
-| Group | Ground | Hindi Meaning |
-|---|---|---|
-| **A** | Adultery | Vivaah ke bahar sharirik sambandh |
-| **C** | Cruelty | Atyachaar |
-| **D** | Desertion | Saath chhodna |
-| **C** | Conversion | Dharm parivartan |
-| **M** | Mental disorder | Nirdharit gambhir mansik sthiti |
-| **V** | Venereal disease | Sankramak yaun rog |
-| **R** | Renunciation | Sansaar ka tyag |
-| **P** | Presumed death | Saat saal se zinda hone ki khabar nahi |
-
-We will reuse this exact mnemonic in our divorce chapter.
-
----
-
-# 1. Adultery — Section 13(1)(i)
-
-**Adultery** means a married person willingly has sexual intercourse with someone other than their spouse.
-
-### Illustration
-
-Rahul is married to Priya. He willingly has sexual intercourse with another person.
-
-```text
-              Rahul + Priya
-              Valid Marriage
-                    ↓
-          Rahul Commits Adultery
-                    ↓
-             Section 13(1)(i)
-                    ↓
-        ┌───────────┴───────────┐
-        │                       │
- Judicial Separation         Divorce
-```
-
-**Important:** Adultery can still be a reason for judicial separation or divorce even though the old criminal law on adultery no longer applies.
-
-See [Adultery · November 2022](#a2-10c).
-
----
-
-# 2. Cruelty — Section 13(1)(ia)
-
-Cruelty may be physical or mental.
-
-| Physical Cruelty | Mental Cruelty |
-|---|---|
-| Physical assault | Persistent humiliation |
-| Causing bodily injury | Serious and sustained abusive conduct |
-| Physical violence | Conduct causing serious mental suffering |
-| Threats accompanied by physical aggression | Serious threats and intimidation |
-
-An ordinary argument between spouses does not by itself prove legal cruelty.
-
-### Illustration
-
-Rahul repeatedly assaults and humiliates Priya.
-
-Priya wants to live apart for now. She does not want a divorce.
-
-```text
-              Repeated Cruelty
-                     ↓
-               Section 13(1)(ia)
-                     ↓
-        Priya Chooses Judicial Separation
-                     ↓
-                 Section 10
-```
-
----
-
-# 3. Desertion — Section 13(1)(ib) ⭐
-
-**Desertion** means one spouse abandons the other without a reasonable cause and without the other’s consent, or against the other’s wishes.
-
-## Essential Conditions
-
-1. Actual separation.
-2. An intention to stop living together as spouses for good.
-3. No reasonable cause for leaving.
-4. No consent from the other spouse, or separation against that spouse’s wishes.
-5. At least two continuous years of desertion immediately before the petition is filed.
-
-### Important Latin Term
-
-**Animus deserendi** (intention to desert) means intending to bring married life together to an end.
-
-- **Animus:** Intention.
-- **Deserendi:** To abandon.
-
-## Remember — Two Years
-
-```text
-           Unjustified Abandonment
-                      ↓
-              Intention to Desert
-                      ↓
-          Continuous Period of 2 Years
-                      ↓
-              Petition May Be Filed
-```
-
-## Desertion vs. Restitution
-
-Compare the time limits in Sections 9 and 13.
-
-| Section 9 | Section 13(1)(ib) |
-|---|---|
-| Restitution | Desertion |
-| Seeks reunion | Supports separation or divorce |
-| Withdrawal without reasonable excuse | Desertion satisfying statutory requirements |
-| Section 9 does not require a two-year wait | At least two continuous years just before filing |
-
-**Do not confuse these two provisions.**
-
----
-
-# 4. Conversion — Section 13(1)(ii)
-
-The other spouse must change religion and stop being Hindu. This is the ground of **conversion**.
-
-### Illustration
-
-Rahul and Priya marry under Hindu Law.
-
-Rahul subsequently converts to Christianity.
-
-```text
-               Hindu Marriage
-                     ↓
-             Rahul Converts
-                     ↓
-           Ceases to Be Hindu
-                     ↓
-         Priya May Seek Relief
-```
-
-Conversion alone does not end the marriage.
-
-If Priya wants judicial separation or divorce, she must ask the court.
-
----
-
-# 5. Mental Disorder — Section 13(1)(iii)
-
-A spouse may ask for judicial separation or divorce if the other spouse:
-
-1. Has incurable unsoundness of mind, **or**
-2. Has a mental disorder all the time or from time to time. Its nature and severity must make it unreasonable to expect the petitioner to live with that spouse.
-
-A diagnosis alone does not prove either ground.
-
-### Connection with Our Previous Answer
-
-| Section 5(ii) and Section 12 | Section 13(1)(iii) |
-|---|---|
-| Was the person mentally capable of marrying on the wedding day? | Can the spouses reasonably be expected to live together? Check the exact test above. |
-| Voidable marriage | Judicial separation or divorce |
-| Annulment | Separation or dissolution |
-
----
-
-# 6. Venereal Disease — Section 13(1)(v)
-
-Venereal disease means a sexually transmitted disease.
-
-The disease must be **communicable** (able to spread to another person).
-
-If the disease cannot spread, it does not meet this particular test.
-
----
-
-# 7. Renunciation — Section 13(1)(vi)
-
-**Renunciation** means giving up worldly life and joining a religious order.
-
-### Illustration
-
-Rahul formally renounces worldly life and enters a religious order.
-
-Priya may seek judicial separation or divorce.
-
-```text
-             Religious Activities
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-     Regular Worship        Formal Renunciation
-     and Meditation         into Religious Order
-          │                       │
-     Not Sufficient         Statutory Ground
-```
-
-Praying more often, visiting temples or meditating does not by itself meet this test.
-
----
-
-# 8. Presumed Death — Section 13(1)(vii)
-
-Ask those who would normally hear from the missing spouse. Has there been no news of that person being alive for at least seven years? If so, the other spouse can ask for judicial separation or divorce.
-
-```text
-               Spouse Missing
-                     ↓
-           No News of Being Alive
-                     ↓
-              7 Years or More
-                     ↓
-          Section 13(1)(vii)
-                     ↓
-          Matrimonial Relief Possible
-```
-
-**Important:** Even after seven years, the marriage does not end automatically on this ground.
-
----
-
-# D. Four Additional Grounds Available to a Wife
-
-## Section 13(2)
-
-A wife can also use these grounds to ask for judicial separation under Section 10.
-
-| Ground | Section | Simple Explanation |
-|---|---|---|
-| Certain marriages before the Act | 13(2)(i) | Another wife must still be alive when the petition is filed |
-| Rape, sodomy or bestiality | 13(2)(ii) | The husband committed one of these acts after marriage |
-| Maintenance order | 13(2)(iii) | At least a year without living together again after a qualifying maintenance order |
-| Rejecting a child marriage | 13(2)(iv) | She married before 15 and rejected it after turning 15 but before 18 |
-
-## Memory Trick — BRMR
-
-| Letter | Meaning |
-|---|---|
-| **B** | Bigamy — specified historical marriages |
-| **R** | Rape and specified acts |
-| **M** | Maintenance order |
-| **R** | Repudiation |
-
-```text
-                WIFE'S GROUNDS
-                       │
-         ┌────────┬────┴────┬────────┐
-         B        R         M        R
-         │        │         │        │
-       Bigamy    Rape   Maintenance Repudiation
-```
-
-The first ground concerns old marriages. For a second marriage today, check whether the first marriage still exists and the first spouse is alive. Apply Sections 5(i), 11 and 17.
-
-See [2.10A · Summer 2025 Q4](#a2-10a) for a full answer on the grounds only a wife can use.
-
----
-
-# E. Judicial Separation vs. Divorce ⭐⭐⭐
-
-**Winter 2024 Q4 — Directly Asked**
-
-Use the same point of comparison in each row.
-
-| Basis | Judicial Separation | Divorce |
-|---|---|---|
-| Section | 10 | 13 |
-| Meaning | Court permission to live apart | Legal end of the marriage |
-| Marriage | Continues | Ends |
-| Marital status | Husband and wife | Former spouses |
-| Cohabitation | The petitioner need not live with the other spouse | The duty ends with the marriage |
-| Remarriage | Not allowed | Allowed once Section 15 is satisfied |
-| Effect | The couple can live apart but stay married | The marriage ends |
-| Reconciliation | They can resume the same marriage | Making up does not restore a marriage after final divorce |
-| Cancellation | Either spouse may ask the court to cancel the order under Section 10(2) | Section 10(2) cannot cancel a final divorce |
-| Grounds | Section 13(1) and, for a wife, Section 13(2) | Additional grounds and procedures also apply |
-| Mutual consent | No separate route like Section 13B | The couple can apply together under Section 13B |
-| Later divorce | Possible after at least a year without reunion after the order | The marriage has already ended |
-
----
-
-# Best Visual Illustration — Same Couple, Different Outcomes
-
-```text
-                   Rahul + Priya
-                   Valid Marriage
-                         │
-                 Cruelty Established
-                         │
-           ┌─────────────┴─────────────┐
-           │                           │
-     Judicial Separation            Divorce
-         Section 10                Section 13
-           │                           │
-      Live Separately            Marriage Ends
-           │                           │
-     Marriage Continues         Former Spouses
-           │                           │
-      Cannot Remarry             May Remarry
-                                Under Section 15
-```
-
-🧠 **Hindi Memory:**
-
-> Judicial separation mein ghar alag hota hai, rishta nahi.  
-> Divorce mein kanooni rishta bhi khatam ho jaata hai.
-
-(Judicial separation means living apart but staying married. Divorce ends the marriage.)
-
----
-
-# F. What Grounds Are Not Considered for Judicial Separation? ⭐⭐⭐
-
-**Winter 2024 Q4: What did the spouse ask the court for?**
-
-A request for separation and a request for divorce raise different questions.
-
-## 1. Grounds Not Incorporated into Section 10
-
-For a direct request for separation, Section 10 uses:
-
-- Section 13(1) — Common grounds.
-- Section 13(2) — Additional grounds for a wife.
-
-It does not use Section 13(1A).
-
-| Provision | Ground |
-|---|---|
-| 13(1A)(i) | The spouses do not live together again for at least one year after a judicial separation order |
-| 13(1A)(ii) | They do not resume married life for at least one year after a restitution order |
-| 13B | Divorce by mutual consent — separate statutory route |
-
-Both grounds allow a spouse to seek divorce. Neither is a separate ground to ask for judicial separation under Section 10.
-
----
-
-## 2. Section 13A — Alternative Relief in Divorce Proceedings
-
-Now suppose a spouse asks for divorce, not separation.
-
-If the court thinks it fair, it may give the couple judicial separation instead of divorce.
-
-Section 13A does **not** allow this switch if the spouse seeks divorce on any of these three grounds:
-
-| Ground | Section |
-|---|---|
-| Conversion | 13(1)(ii) |
-| Renunciation | 13(1)(vi) |
-| Presumed death | 13(1)(vii) |
-
-## Memory Trick — CRP
-
-```text
-          SECTION 13A EXCEPTIONS
-                    │
-          ┌─────────┼─────────┐
-          C         R         P
-          │         │         │
-      Conversion Renunciation Presumed
-                               Death
-```
-
-### Most Important Distinction
-
-| Direct Judicial Separation Petition | Alternative Relief in Divorce Petition |
-|---|---|
-| Section 10 | Section 13A |
-| A spouse can apply for separation on conversion. | The court cannot switch a conversion-based divorce claim to separation. |
-| A spouse can apply for separation on renunciation. | The court cannot make that switch on renunciation. |
-| A spouse can apply for separation on presumed death. | The court cannot make that switch on presumed death. |
-
-## Practical Example
-
-Rahul converts to another religion and ceases to be Hindu.
-
-### Situation A — Priya Directly Seeks Judicial Separation
-
-```text
-            Rahul Converts
-                  ↓
-        Priya Files Section 10
-                  ↓
-      Judicial Separation Available
-```
-
-### Situation B — Priya Seeks Divorce on Conversion Alone
-
-```text
-             Rahul Converts
-                   ↓
-        Priya Files Divorce Petition
-                   ↓
-          Section 13A Exception
-                   ↓
-        Court Cannot Substitute
-          Judicial Separation
-           Under Section 13A
-```
-
-**All three are grounds for a direct request for separation under Section 10.**
-
-Section 13A limits the court’s power to give something different from what the spouse requested.
-
----
-
-# G. Judicial Separation Leading to Divorce
-
-## Section 13(1A)(i)
-
-The court grants judicial separation. If the couple do not resume married life for **one year or more** after that order, either spouse may apply for divorce.
-
-```text
-         Judicial Separation Granted
-                    ↓
-          One Year or More Passes
-                    ↓
-         No Resumption of Cohabitation
-                    ↓
-             Section 13(1A)(i)
-                    ↓
-        Either Party May Seek Divorce
-```
-
-## Connection with Previous Chapter
-
-| Provision | Initial Decree | Requirement |
-|---|---|---|
-| Section 13(1A)(i) | Judicial Separation — Section 10 | No resumption for one year or more |
-| Section 13(1A)(ii) | Restitution — Section 9 | No restitution for one year or more |
-
-```text
-        SECTION 9                 SECTION 10
-        Restitution          Judicial Separation
-             │                       │
-       No Restitution          No Resumption
-             │                       │
-             └───────────┬───────────┘
-                         │
-                  1 Year or More
-                         ↓
-                   Section 13(1A)
-                         ↓
-                 Divorce Petition
-```
-
-**Neither order becomes a divorce automatically.** The court must still check Section 23 and the other conditions.
-
----
-
-# Landmark Case — Dastane v. Dastane (1975) ⭐
-
-**Supreme Court | AIR 1975 SC 1534**
-
-We need one directly relevant judgment for judicial separation and cruelty.
-
-- **Facts:** A husband sought judicial separation for cruelty. He had later forgiven his wife and resumed married life.
-- **Judgment:** The Supreme Court found cruelty but refused separation. He had condoned it, and no later conduct revived it.
-- **Principle:** Use the civil test: is the allegation more likely true than not? Condonation means forgiveness and restoring the marital relationship.
-
-> **Memory Trick:** *Zulm saabit, par maafi ke baad rishta bahaal.* (Cruelty was proved, but the couple had reconciled.)  
-> **Golden Line:** Proving cruelty does not guarantee relief if it was condoned and never revived.
-
-## Case Flowchart
-
-```text
-          Husband Alleges Cruelty
-                     ↓
-          Seeks Judicial Separation
-                     ↓
-             Cruelty Established
-                     ↓
-          Husband Had Condoned It
-                     ↓
-             No Revival Proved
-                     ↓
-                Relief Refused
-```
-
-**Old law:** The Court decided this case before the 1976 amendment. Use it for cruelty, condonation (forgiving and accepting the spouse back) and proof in a civil case. Use today’s Act for the current grounds.
-
-[Verified Supreme Court Judgment — Dastane v. Dastane](https://indiankanoon.org/doc/198827109/)
-
-## Case Reuse Strategy
-
-| Topic | Reusable? |
-|---|:---:|
-| Judicial separation | ✅ |
-| Cruelty | ✅ |
-| Divorce based on cruelty | ✅ With appropriate qualification |
-| Condonation | ✅ |
-| Standard of proof | ✅ |
-| Restitution's constitutional validity | ❌ |
-
-### Can We Reuse Saroj Rani?
-
-Yes, but only for the relevant connection.
-
-| [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj) |
-|---|---|
-| Judicial separation and cruelty | Restitution of conjugal rights |
-| Condonation (forgiveness and reunion) | No reunion after the court order |
-| Civil standard of proof | Divorce under Section 13(1A)(ii) |
-| 1975 | 1984 |
-
-Use **Dastane** for judicial separation and cruelty. Use **Saroj Rani** to compare the two ways to apply for divorce under Section 13(1A).
-
-**Golden line:** Judicial separation changes whether spouses have to live together. Divorce changes whether they are married.
-
-**Exam tip:** For Winter 2024 Q4, ask whether the spouse filed for separation (§10) or divorce (§13A may apply). Conversion, renunciation and presumed death can all support a direct §10 claim.
-
-**30-second revision:** §10 uses §§13(1) and 13(2). Section 13(1A) allows a later divorce petition. Under §13B, both must agree to divorce. Separation alone never permits remarriage.
-
----
-
-<a id="separation-short"></a>
-
-# 2.8A — Judicial Separation
-
-**Sony Notes: Page 18 | 5 Marks**
-
-| Examination | Original Question |
-|---|---|
-| Summer 2024 Q1(c) | Judicial Separation |
-
-## What does this question mean?
-
-How can a court allow a couple to live apart and still remain married?
-
----
-
-# Actual Examination Answer — 5 Marks
-
-**Word count: 189 words, excluding headings and list numbers.**
-
-## 1. Meaning
-
-Under Section 10 of the Hindu Marriage Act, 1955, a court can allow spouses to live apart without ending their marriage. This is **judicial separation**.
-
-It is different from simply choosing to live apart.
-
-## 2. Grounds
-
-Either spouse may apply on a ground in Section 13(1).
-
-These include adultery, cruelty and desertion for at least two continuous years just before filing. Add conversion, a mental disorder meeting the legal test, communicable venereal disease and religious renunciation. For presumed death, those who would normally hear from the spouse have heard nothing of them being alive for at least seven years.
-
-Section 13(2) gives a wife extra grounds. One example is a qualifying maintenance order followed by at least a year without living together again.
-
-## 3. Effects
-
-1. The petitioner (person applying) need not live with the other spouse.
-2. Both remain married. Neither can remarry.
-3. Either can ask the court to cancel the order if fair and reasonable.
-
-## 4. Illustration and Conclusion
-
-Priya gets a separation order because of cruelty.
-
-She can live apart but stays married.
-
-After at least one year without reunion following the order, either spouse may apply for divorce under Section 13(1A)(i).
-
-Divorce is not automatic.
-
----
-
-## Visual Illustration — Five Marks
-
-```text
-              Cruelty Established
-                      ↓
-             Section 10 Decree
-                      ↓
-              Live Separately
-                      ↓
-             Marriage Continues
-                      ↓
-             Cannot Remarry
-```
-
-### Golden Line
-
-> Judicial separation means the spouses need not live together, but they stay married.
-
-### Hindi Memory
-
-> Alag reh sakte hain, doosri shaadi nahi kar sakte.
-
-(They may live separately but cannot remarry.)
-
-### Examination Tip
-
-For five marks, focus on:
-
-1. Section 10.
-2. Grounds.
-3. Marriage continues.
-4. Cancellation under Section 10(2).
-5. When a spouse can apply for divorce after a year.
-
-### ⚡ 30-Second Revision — 2.8A
-
-| Topic | Remember |
-|---|---|
-| Judicial separation | Section 10 |
-| Application | 10(1) |
-| Effects and cancellation | 10(2) |
-| Common grounds | 13(1) |
-| Wife's grounds | 13(2) |
-| Marriage | Continues |
-| Remarriage | Not allowed |
-| Future divorce | 13(1A)(i) |
-
----
-
-# Master Numbers to Remember ⭐
-
-Keep these time limits separate.
-
-| Number | Meaning |
-|---|---|
-| **1 year** | Non-restitution after Section 9 decree |
-| **1 year** | Non-resumption after Section 10 decree |
-| **1 year** | Section 12(2): for some annulment claims. Check which date starts the year. |
-| **2 years** | Desertion |
-| **3 generations** | Maternal sapinda |
-| **5 generations** | Paternal sapinda |
-| **7 years** | Presumed death ground |
-| **15–18 years** | Repudiation of specified child marriage |
-| **18–21 years** | Bride and bridegroom's minimum marriage ages |
-
-### Memory Trick
-
-> **1 — Decree, 2 — Desertion, 3–5 — Sapinda, 7 — Missing.**
-
----
-
-# Examination Strategy — All Three PYQs
-
-| Examination | What to Emphasise |
-|---|---|
-| Winter 2024 Q4 — 10 marks | Comparison table, common grounds, Section 13(1A), Section 13A exceptions |
-| November 2023 Q3 — 10 marks | Eight common grounds, four additional grounds, [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) case |
-| Summer 2024 Q1(c) — 5 marks | Meaning, grounds, effects, cancellation and one-year rule |
-
----
-
-# ⚡ Master 30-Second Revision — 2.8
-
-| Topic | Remember |
-|---|---|
-| Judicial Separation | Section 10 |
-| Direct application | 10(1) |
-| Cancellation | 10(2) |
-| Divorce | Section 13 |
-| Common grounds | ACD–CM–VRP |
-| Wife's grounds | BRMR |
-| Alternative relief | 13A |
-| Exceptions to alternative relief | CRP |
-| Mutual consent divorce | 13B |
-| Remarriage | Section 15 |
-| Desertion | 2 years |
-| Missing spouse | 7 years |
-| Divorce after separation order | At least one year without living together again |
-| Landmark case | [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane), 1975 |
-| Reusable case | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj), 1984 |
-
-## Master Hindi Memory Story
-
-> 9 mein wapas aao.  
-> 10 mein alag raho.  
-> 11 mein shaadi invalid.  
-> 12 mein shaadi cancel karwao.  
-> 13 mein talaaq le lo.  
-> 13A mein court doosra relief de sakti hai.  
-> 13B mein dono ki marzi.  
-> 15 mein dobara shaadi.
-
-**English key:** §9 aims at reunion. §10 allows separation. §11 confirms a marriage was void. §12 lets the court cancel it. §13 deals with divorce. §13A sometimes allows separation instead. §13B needs both spouses to keep agreeing. §15 covers remarriage.
 
 # 2.10 — Divorce Under Hindu Marriage Act, 1955 ⭐⭐⭐
 
@@ -3469,6 +3850,8 @@ For a general question on grounds of divorce:
 | Presumed death | Seven years |
 | Leprosy | Removed in 2019 |
 | Reusable case | [Saroj Rani](Hindu-Law-Minimum-Cases.md#case-saroj), 1984 |
+
+[← 2.9](#void) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.10A · Wife’s grounds](#a2-10a)
 
 ---
 
@@ -3736,6 +4119,8 @@ Give each ground, its conditions and an example.
 
 **Exam tip:** Check the wedding date, the year after the maintenance order and the girl’s age when she rejected the marriage.
 
+[← 2.10](#a2-10) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.10B · Mental cruelty](#a2-10b)
+
 <a id="a2-10b"></a>
 
 # 2.10B — Mental Cruelty as a Ground for Divorce ⭐
@@ -3856,7 +4241,7 @@ Both may fall under **Section 13(1)(ia)**.
 
 ## Can We Reuse Dastane v. Dastane?
 
-**Yes.** This is a useful case from our previous chapter.
+**Yes.** See [2.8 · Judicial separation](#separation).
 
 | [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane) (1975) | [Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar) (2007) |
 |---|---|
@@ -3885,6 +4270,8 @@ Define mental cruelty. Give two examples, compare them with everyday arguments a
 | Test | Seriousness and cumulative effect |
 | Main case | [Samar Ghosh](Hindu-Law-Minimum-Cases.md#case-samar), 2007 |
 | Reusable case | [Dastane](Hindu-Law-Minimum-Cases.md#case-dastane), 1975 |
+
+[← 2.10A](#a2-10a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.10C · Adultery](#a2-10c)
 
 ---
 
@@ -4089,321 +4476,7 @@ Keep the two questions separate: can the State punish someone under the old law,
 | **15–18** | Repudiation of specified child marriage |
 | **18–21** | Minimum marriage ages — bride and bridegroom |
 
-<a id="a2-1"></a>
-
-# 2.1 — Marriage and family: evolution and development
-
-**5 marks (inferred)** · Sony p. 10 · related heading(s)
-
-| Previous paper | Question as transcribed |
-| --- | --- |
-| Summer 2025 Q1(b) | (b) Institution of marriage and family-evolution and development |
-
-### What does this question mean?
-
-How did marriage and family life change over time? Do customs still matter today?
-
-## Examination answer · 172 words
-
-**1. Marriage and family.** Marriage gives the couple a legal relationship. Family is wider. It includes people related by birth, marriage or adoption. Family members may have duties to care for and support one another.
-
-**2. Earlier position.** Hindu writers described marriage as a sacrament (sacred union). It helped people perform religious duties, raise children and continue the family. They described eight forms, including Brahma and Gandharva. Customs differed. In joint families, members often shared a home, property and expenses.
-
-**3. Social change.** Education, paid work and migration gave people more choice. Many formed smaller households. Moving out does not, by itself, prove partition (legal division of joint property).
-
-**4. Changes in law.** The Hindu Marriage Act, 1955 requires monogamy (one spouse at a time). It recognises customary ceremonies and allows judicial separation and divorce. Other Acts deal with adoption and maintenance. The 2005 succession reform gave daughters the same rights by birth as sons in Mitakshara coparcenary property.
-
-**Conclusion:** Families can follow recognised customs. Individual members can also go to court to protect their rights.
-
-### Illustration
-
-A couple follow recognised family wedding ceremonies and move away for work. Their wedding tells us they married. It does not tell us who owns the family land.
-
-```text
-Customary rites → test marriage under HMA
-Moving to a new flat → no automatic partition
-```
-
-**Hindi cue:** Ghar badla, hissa zaroori nahi badla. (Moving house need not alter ownership.)
-
-> **Golden line:** A smaller household does not necessarily mean the family has divided its property.
-
-**Exam tip:** Explain how both marriage and family life changed. The eight names alone do not answer the question.
-
-**30-second revision:** Sacred union, changing households, written law, court remedies, equal rights by birth.
-
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Traditional classification](https://indiankanoon.org/doc/1165947/) · [Index](#sheet)
-
-<a id="a2-1a"></a>
-
-# 2.1A — Eight traditional forms of marriage
-
-**5-mark practice** · Sony p. 10 · Syllabus practice, not a separate PYQ
-
-### What does this question mean?
-
-What were the eight traditional forms? Does giving a marriage one of these names make it valid today?
-
-## Examination answer · 171 words
-
-**1. Background.** The Smritis describe eight forms of marriage. They tell us about history. They do not give people eight separate legal ways to marry today.
-
-**2. First four.** In **Brahma**, the family gave the bride to a suitable groom without a price. In **Daiva**, the groom was a priest conducting a sacrifice. In **Arsha**, cattle were a token gift, not a price. **Prajapatya** stressed that the couple should carry out their duties together.
-
-**3. Other four.** **Asura** involved payment for the bride. In **Gandharva**, the couple chose each other. **Rakshasa** described taking a person by force. **Paisacha** described exploiting someone unable to consent. Recording these last two practices did not make force or abuse lawful.
-
-**4. Today’s law.** Check who may marry under Section 5 of the Hindu Marriage Act and which ceremonies Section 7 requires. Under Section 12, force or certain kinds of fraud may let a spouse ask the court to annul (cancel) the marriage. Criminal law applies separately.
-
-**Conclusion:** A traditional name cannot replace a legal condition or a required ceremony.
-
-### Illustration
-
-Two people choose each other and call it a Gandharva marriage. The name does not tell us whether they performed the required ceremonies. Check what they actually did.
-
-```text
-Brahma · Daiva · Arsha · Prajapatya
-Asura · Gandharva · Rakshasa · Paisacha
-Today → eligibility + applicable ceremonies
-```
-
-**Hindi cue:** Naam purana, kanooni kasauti aaj ki. (Historical name, present legal test.)
-
-> **Golden line:** Describing an old practice is not the same as legally allowing it.
-
-**Exam tip:** Pair each name with one feature; never justify force by custom.
-
-**30-second revision:** BDAP and AGRP; then §§5, 7 and 12.
-
-[Traditional classification](https://indiankanoon.org/doc/1165947/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
-
-<a id="a2-2"></a>
-
-# 2.2 — Who comes under the Hindu Marriage Act?
-
-**5-mark practice** · Sony p. 13 · Syllabus practice, not a separate PYQ
-
-### What does this question mean?
-
-Does the Act apply to both people? If it does, what else must they do to marry legally?
-
-## Examination answer · 172 words
-
-**1. Religion.** Section 2 covers Hindus of different traditions, including Virashaivas, Lingayats and followers of the named reform movements. It also applies to Buddhists, Jainas and Sikhs. They do not change their religion because this Act applies.
-
-**2. Children and conversion.** The Act covers a child of two such parents, married or not. If only one parent belongs to these religions, the child must grow up in that parent’s tribe, community, group or family. People who join or return to these religions are also covered.
-
-**3. Other people.** Section 2(1)(c) covers others domiciled in India (with their permanent legal home here) who are not Muslim, Christian, Parsi or Jewish. It does not apply if evidence shows that neither Hindu law nor a related custom would otherwise have governed them on these matters.
-
-**4. Exception.** The Act generally excludes members of Scheduled Tribes under Article 366(25). The Central Government can include them by a notification in the Official Gazette.
-
-**Conclusion:** Check Section 2 for each person. Then check Section 5 for conditions and Section 7 for ceremonies.
-
-### Illustration
-
-Priya is Hindu and Aman is Sikh. The Act may cover them both. That alone does not show they went through a wedding ceremony.
-
-```text
-Each party → §2 coverage → §5 conditions → §7 rites
-§8 registration records; it does not replace rites
-```
-
-**Hindi cue:** Pehle kis par, phir kaise. (First whom the Act covers, then how to marry.)
-
-> **Golden line:** “The Act applies to us” does not mean “we are legally married”.
-
-**Exam tip:** Reuse Unit I’s Perumal Nadar only if conversion is disputed.
-
-**30-second revision:** HBJS, children, change of religion, other people, Scheduled Tribe exception.
-
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Perumal Nadar](https://indiankanoon.org/doc/1421679/) · [Index](#sheet)
-
-<a id="a2-3"></a>
-
-# 2.3 — Important statutory terms
-
-**5-mark practice** · Sony p. 14 · Syllabus practice, not a separate PYQ
-
-### What does this question mean?
-
-Which definitions help decide whether people are too closely related to marry?
-
-## Examination answer · 158 words
-
-**1. Custom or usage.** Under Section 3(a), a place, community, group or family must treat the rule as law. People must follow it in the same way for years without a break. It must be clear, reasonable and consistent with public policy. A family must not have abandoned its custom.
-
-**2. Blood relationships.** Full blood: the same male ancestor and the same wife. Half blood: the same male ancestor but different wives. Uterine blood: the same mother or female ancestor but different husbands.
-
-**3. Sapindas.** Under Section 3(f), count yourself as generation one. Trace direct and shared ancestors within three generations through the mother and five through the father.
-
-**4. Prohibited degrees.** Section 3(g) lists relatives such as direct ancestors, siblings, uncle and niece, aunt and nephew, first cousins and certain relatives by marriage. Include half and uterine blood, adoption and births outside marriage.
-
-**Conclusion:** Check both restrictions. Anyone claiming a customary exception must prove it allows the marriage for both people.
-
-### Illustration
-
-A brother and sister have the same mother but different fathers. They are uterine siblings. The marriage rules treat them as relatives.
-
-```text
-Same mother + different fathers → uterine blood
-Sibling relationship → check §5(iv) prohibition
-```
-
-**Hindi cue:** Maa ek, pita alag. (One mother, different fathers.)
-
-> **Golden line:** Different surnames do not prove that two people are unrelated.
-
-**Exam tip:** Section 3(f) asks you to count generations. Section 3(g) asks you to check a list of relatives.
-
-**30-second revision:** Custom; blood; ancestry; prohibited relationships; adoption.
-
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
-
-<a id="a2-3a"></a>
-
-# 2.3A — Sapinda relationship
-
-**5 marks (inferred)** · Sony p. 14 · related heading(s) · November scheme unprinted
-
-| Previous paper | Question as transcribed |
-| --- | --- |
-| November 2023 Q1(c) | (c) Sapinda Relationship. |
-| November 2022 Q1(a) | (a) Sapinda Relationship |
-
-### What does this question mean?
-
-How do you count generations? When does the law stop two relatives from marrying?
-
-## Examination answer · 153 words
-
-**1. Meaning.** Section 3(f) of the Hindu Marriage Act, 1955 defines sapindas by how closely two people are related through their ancestors. Start with the person whose family tree you are drawing. That person is generation one.
-
-**2. Limits.** Count up to and including generation three through the mother and generation five through the father. Do this separately for each person.
-
-**3. Test.** Is one person a direct ancestor of the other within the limit? Or do they share a direct ancestor who falls within **both** limits? If either answer is yes, they are sapindas. Include adoption and the other relationships in the Explanation to Section 3.
-
-**4. Effect.** Section 5(v) bars marriage between sapindas unless a valid custom permits that marriage for both people. Without this exception, the marriage is void (invalid from the start) under Section 11.
-
-**Conclusion:** Find the ancestor, count both lines and check the custom. Separately check the list of prohibited relatives.
-
-### Illustration
-
-Neha and Ravi share a maternal grandmother. Each counts: self 1, mother 2, grandmother 3. She is within the limit for both of them.
-
-```text
-            Grandmother (3)
-          ┌────────┴────────┐
-      Mother (2)        Mother (2)
-       Neha (1)          Ravi (1)
-```
-
-**Hindi cue:** Khud ek, maa teen, pita paanch. (Self first, maternal limit three, paternal five.)
-
-> **Golden line:** The common ancestor must be within both limits.
-
-**Exam tip:** Write §§3(f), 5(v) and 11 in sequence. Do not start counting at a parent.
-
-**30-second revision:** Self 1; maternal 3; paternal 5; custom of each party.
-
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
-
-<a id="a2-5"></a>
-
-# 2.5 — Registration of a Hindu marriage
-
-**5 marks (inferred)** · Sony p. 16 · related heading(s)
-
-| Previous paper | Question as transcribed |
-| --- | --- |
-| Summer 2024 Q1(b) | (b) Registration of Marriage under Hindu Law |
-| Summer 2025 Q1(d) | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar |
-
-### What does this question mean?
-
-What does registration prove, and how did the Supreme Court strengthen it?
-
-## Examination answer · 181 words
-
-**1. Purpose.** Under Section 8 of the Hindu Marriage Act, registration helps prove a marriage that has already taken place. A State can make rules for entering details in a Hindu Marriage Register. It may require registration in certain cases or areas.
-
-**2. Evidence.** People can inspect the register at reasonable times. The court can accept its entries as evidence. A person can pay the fixed fee for a certified copy of an entry. Under Section 8(5), a missing entry alone does not make a marriage invalid.
-
-### 3. Seema v. Ashwani Kumar (2006)
-
-- **Facts:** A request to transfer a marriage case raised a question: how can spouses prove an unregistered marriage?
-- **Judgment:** The Supreme Court directed governments to provide for compulsory registration for Indian citizens of all religions. Rules should name the officer, record age and marital status, and state the consequences of missing or false entries.
-- **Principle:** A reliable record helps protect spouses and children and can expose child marriage or an earlier marriage.
-
-> **Memory Trick:** *Shaadi ka record, saboot mazboot.* (A marriage record makes proof stronger.)  
-> **Golden Line:** Registration helps prove a marriage; it cannot replace the required ceremonies.
-
-**Conclusion:** Follow the registration rules. Section 7 covers the wedding ceremonies. Section 8 helps prove the marriage. A certificate cannot replace a required ceremony.
-
-### Illustration
-
-The couple perform all the required ceremonies but do not register the marriage. They may struggle to prove it or face a penalty under local law. The missing entry alone does not make it invalid.
-
-```text
-Required rites performed → register the marriage
-Missing entry alone ≠ invalid marriage
-Certificate without required rites ≠ valid marriage
-```
-
-**Hindi cue:** Pehle rasmein, phir record. (Rites first, record afterwards.)
-
-> **Golden line:** Registration records a marriage; it does not perform it.
-
-**Exam tip:** For Maharashtra, check the State Act, especially §§6 and 10. Do not apply its 90-day filing rule to all of India.
-
-**30-second revision:** §8 register, Seema directions, §8(5) missing entry, Dolly Rani on missing ceremonies.
-
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Seema (2006)](https://indiankanoon.org/doc/1037437/) · [Maharashtra Act](https://indiankanoon.org/doc/83443283/) · [Index](#sheet)
-
-<a id="a2-5a"></a>
-
-# 2.5A — Seema v. Ashwani Kumar: case note
-
-**5 marks (inferred)** · Sony p. 16 · related heading(s) · November scheme unprinted
-
-| Previous paper | Question as transcribed |
-| --- | --- |
-| November 2023 Q1(d) | (d) Seema Vs. Aswini Kumar Case. |
-
-### What does this question mean?
-
-What problem did the Court see? What did it ask governments to do?
-
-## Examination answer · 156 words
-
-- **Facts:** Seema’s request to transfer a matrimonial case raised a practical problem. Without a public record, a spouse may struggle to prove the marriage, the couple’s ages or an earlier marriage.
-- **Judgment:** In 2006 the Supreme Court directed governments to make registration compulsory for Indian citizens of every religion in the State where they married. In 2007 it asked them to report what they had done.
-- **Principle:** A marriage record helps protect women and children. It can help uncover a child marriage or show that one spouse was already married.
-
-> **Memory Trick:** *Shaadi ka record, saboot mazboot.* (A marriage record makes proof stronger.)  
-> **Golden Line:** Registration helps prove a marriage; it cannot replace the required ceremonies.
-
-**What must the rules cover?**
-
-1. Publish the draft rules, ask for objections and then announce the final rules officially.
-2. Say which officer can register marriages.
-3. Record each person’s age and marital status.
-4. Explain what happens if someone fails to register or gives false information.
-
-**Conclusion:** An entry helps prove a marriage. It cannot make a Hindu marriage valid if the couple never performed the required ceremonies.
-
-### Illustration
-
-A husband denies the marriage when his wife asks for maintenance. She can show a certified copy of the register entry. If he disputes validity, the court must still check the marriage itself.
-
-```text
-Unrecorded marriage → proof dispute → common procedure
-Record age and status → evidence and safeguards
-```
-
-**Exam tip:** The question paper says Aswini. Use Ashwani, the spelling in the judgment, in your answer.
-
-**30-second revision:** Directions in 2006, follow-up in 2007. Remember age, marital status, registering officer and consequences.
-
-[Seema (2006)](https://indiankanoon.org/doc/1037437/) · [Seema (2007)](https://indiankanoon.org/doc/1558779/) · [Dolly Rani](https://indiankanoon.org/doc/48454477/) · [Index](#sheet)
+[← 2.10B](#a2-10b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.11 · Mutual consent](#a2-11)
 
 <a id="a2-11"></a>
 
@@ -4456,7 +4529,9 @@ Genuine consent + judicial inquiry → decree
 
 **30-second revision:** At least a year apart before filing. Normally 6–18 months after filing. Check settlement and continuing consent.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Amit Kumar](https://indiankanoon.org/doc/159260134/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Amit Kumar](https://indiankanoon.org/doc/159260134/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/) · [Quick sheet](#sheet)
+
+[← 2.10C](#a2-10c) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.12 · Remarriage](#a2-12)
 
 <a id="a2-12"></a>
 
@@ -4497,7 +4572,9 @@ Divorce → no appeal right, time expired unused or appeal dismissed
 
 **30-second revision:** No appeal right; no timely appeal; appeal dismissed.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+
+[← 2.11](#a2-11) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.13 · Jurisdiction](#a2-13)
 
 <a id="a2-13"></a>
 
@@ -4540,7 +4617,9 @@ Wife filing → her current residence also counts
 
 **30-second revision:** Marriage, respondent, last home, wife, special cases.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Family Courts Act](https://indiankanoon.org/doc/373687/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Family Courts Act](https://indiankanoon.org/doc/373687/) · [Quick sheet](#sheet)
+
+[← 2.12](#a2-12) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.14 · Children of invalid marriages](#a2-14)
 
 <a id="a2-14"></a>
 
@@ -4588,7 +4667,9 @@ Parent’s estate → apply succession → qualifying heirs
 
 **30-second revision:** Void: no order needed. Voidable: conceived before the order. Property rights: parents only.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Revanasiddappa](https://indiankanoon.org/doc/30241407/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Revanasiddappa](https://indiankanoon.org/doc/30241407/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Quick sheet](#sheet)
+
+[← 2.13](#a2-13) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.15 · Punishments](#a2-15)
 
 <a id="a2-15"></a>
 
@@ -4629,7 +4710,9 @@ Proved offence → §17 and applicable penal statute
 
 **30-second revision:** 17 bigamy; 18 age and relatives; BNS 82.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNS 2023](https://i4c.mha.gov.in/theme/resources/actRule/BNS%202023.pdf) · [Child Marriage Act](https://indiankanoon.org/doc/790355/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNS 2023](https://i4c.mha.gov.in/theme/resources/actRule/BNS%202023.pdf) · [Child Marriage Act](https://indiankanoon.org/doc/790355/) · [Quick sheet](#sheet)
+
+[← 2.14](#a2-14) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.16 · Privacy](#a2-16)
 
 <a id="a2-16"></a>
 
@@ -4672,7 +4755,9 @@ Publication → separate restriction and narrow exception
 
 **30-second revision:** HMA 22; private; prior permission; publication fine.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Family Courts Act](https://indiankanoon.org/doc/373687/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Family Courts Act](https://indiankanoon.org/doc/373687/) · [Quick sheet](#sheet)
+
+[← 2.15](#a2-15) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.17 · Interim maintenance](#a2-17)
 
 <a id="a2-17"></a>
 
@@ -4718,7 +4803,9 @@ Expenses + monthly support during proceedings
 
 **30-second revision:** Either spouse, not enough income, 60-day target from notice.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Quick sheet](#sheet)
+
+[← 2.16](#a2-16) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.17A · Interim vs. permanent](#a2-17a)
 
 <a id="a2-17a"></a>
 
@@ -4764,7 +4851,9 @@ At or after decree → §25 → lump sum or instalments
 
 **30-second revision:** 24 means and expenses; 25 assets, conduct, change.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Quick sheet](#sheet)
+
+[← 2.17](#a2-17) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.18 · Permanent alimony](#a2-18)
 
 <a id="a2-18"></a>
 
@@ -4810,7 +4899,9 @@ Resources + conduct + circumstances → discretion
 
 **30-second revision:** Either spouse can ask at the decree or later. The court decides. The amount can change.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Sukhdev Singh](https://indiankanoon.org/doc/138104701/) · [Quick sheet](#sheet)
+
+[← 2.17A](#a2-17a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.18A · Wife’s maintenance](#a2-18a)
 
 <a id="a2-18a"></a>
 
@@ -4871,7 +4962,9 @@ Second forum → consider adjustment → no double recovery
 
 **30-second revision:** HAMA 18; HMA 24–25; BNSS 144; DV Act 20; Rajnesh disclosure.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [DV Act §20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [DV Act §20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Quick sheet](#sheet)
+
+[← 2.18](#a2-18) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.19 · Custody](#a2-19)
 
 <a id="a2-19"></a>
 
@@ -4912,7 +5005,9 @@ Changed circumstances → review custody or expenses
 
 **30-second revision:** §26 daily care, financial support, school, child’s wishes and later changes.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Quick sheet](#sheet)
+
+[← 2.18A](#a2-18a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 2.D · Dowry prohibition](#a2-d)
 
 <a id="a2-d"></a>
 
@@ -4962,7 +5057,9 @@ Unrequested present → examine §3 conditions and lists
 
 **30-second revision:** 2 definition; 3 give or take; 4 demand; 5 void; 6 trust; 8B officers.
 
-[Dowry Prohibition Act](https://indiankanoon.org/doc/1763444/) · [1985 Rules](https://indiankanoon.org/doc/115016081/) · [BNS 2023](https://i4c.mha.gov.in/theme/resources/actRule/BNS%202023.pdf) · [Index](#sheet)
+[Dowry Prohibition Act](https://indiankanoon.org/doc/1763444/) · [1985 Rules](https://indiankanoon.org/doc/115016081/) · [BNS 2023](https://i4c.mha.gov.in/theme/resources/actRule/BNS%202023.pdf) · [Quick sheet](#sheet)
+
+[← 2.19](#a2-19) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: Unit III](Hindu-Law-Unit-III.md#a3-1)
 
 <a id="all-cases"></a>
 
@@ -5022,44 +5119,21 @@ Joint petition → Is continuing consent proved?
 
 [HMA](https://indiankanoon.org/doc/590166/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Study index](#sheet)
 
-<a id="a2-7a"></a>
+# Optional revision priorities · not the lesson order
 
-# 2.7A — How a wife can oppose restitution
+| Priority | Section | Topic | Marks |
+|---|---|---|---|
+| 🔴 1 | 2.4 | Essentials of Valid Hindu Marriage | 10 |
+| 🔴 2 | 2.9 | Void and Voidable Marriage | 10 |
+| 🔴 3 | 2.6–2.7 | Restitution of Conjugal Rights | 10 |
+| 🔴 4 | 2.8 | Judicial Separation | 10, 5 |
+| 🔴 5 | 2.10 | Divorce and Grounds | 10, 5 |
+| 🔴 6 | 2.17–2.18 | Maintenance and Permanent Alimony | 10, 5 |
+| 🔴 7 | 2.5 | Registration of Marriage | 5 |
+| 🔴 8 | Additional | Dowry Prohibition | 10 |
+| 🟠 9 | 2.3 | Sapinda Relationship | 5 |
+| 🟠 10 | 2.1 | Traditional Forms and Evolution | 5 |
 
-**5-mark practice** · Sony p. 17 · Syllabus practice, not a separate PYQ
+For normal study, start at [2.1](#a2-1) and read in order. Use this list only for a quick revision pass.
 
-### What does this question mean?
-
-A husband asks the court to restore married life. How can his wife show that his claim is wrong or that she had a good reason to leave?
-
-## Examination answer · 152 words
-
-**1. Starting point.** Under Section 9 of the Hindu Marriage Act, either spouse can ask for restitution of conjugal rights (restoring married life together). A different address alone does not prove the wife has withdrawn.
-
-**2. Challenge the claim.** The husband must prove a valid marriage and withdrawal. The wife can show the marriage was void, they agreed to live apart or he threw her out. She may work in another city but still share married life.
-
-**3. Give a reason.** If she withdrew, she must prove any reasonable excuse she relies on. Violence, repeated humiliation or genuine fear of harm may justify leaving. Explain exactly what happened.
-
-**4. Court’s duty.** The court checks the facts and whether any law prevents the order. Under Section 23(1)(a), a husband cannot use his own wrongdoing to win the case.
-
-**Conclusion:** An order is not automatic. Either spouse can use these protections. The order does not allow physical force.
-
-### Illustration
-
-A nurse works in another district with her spouse’s agreement. She visits regularly and helps pay the bills. Her address alone does not prove she withdrew. If her spouse forced her out, ask who caused the separation.
-
-```text
-Separate addresses → actual withdrawal proved?
-No → address alone is insufficient
-Yes → examine justification and petitioner’s conduct
-```
-
-**Hindi cue:** Door kaam karna, rishta chhodna nahin. (Working away need not mean abandoning the relationship.)
-
-> **Golden line:** The person who files must prove withdrawal. The spouse who withdrew must prove the reason they give for leaving.
-
-**Exam tip:** CARE in 2.7 means cruelty, apprehension (fear), reasonable justification and expulsion (being forced out). This is not the two-year desertion test for divorce.
-
-**30-second revision:** Valid marriage? Withdrawal? Good reason? Who caused it? No physical force.
-
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Saroj Rani](https://indiankanoon.org/doc/1382895/) · [Index](#sheet)
+---

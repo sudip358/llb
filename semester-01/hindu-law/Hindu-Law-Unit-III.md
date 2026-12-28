@@ -1,35 +1,49 @@
-<a id="pyqs"></a>
-
 # Unit III · Joint family, coparcenary and property
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+**Start with [3.1 Joint family](#a3-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| Winter 2024 Q1(c) | 5* | (c) Formation and incidents of Mitakshera Joint Family | [3.1](#a3-1) |
-| Winter 2024 Q7 | 10 | 7. Who is KARTA ? What are his Powers, Functions and Duties ? | [3.6](#a3-6) |
-| Winter 2024 Q9 | 10 | 9. What do you mean by Partition and what Reunion property is liable for partition ? What are various modes of Affecting Partition ? | [3.17](#a3-17) |
-| Summer 2025 Q3 | 10 | 3. Explain doctrine of pious obligation and doctrine of relation back. | [3.15A](#a3-15a), [3.15B](#a3-15b) |
-| Summer 2025 Q8 | 10 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | [3.17A](#a3-17a) |
-| Summer 2024 Q1(d) | 5* | (d) Mitakshara Joint Family – Formation and Incidents | [3.1](#a3-1) |
+<a id="lessons"></a>
 
-**Marks:** 5* is inferred from the compulsory short-note total. Main questions carry 10 marks each. Numbers in the answer column are lesson links, not statutory sections.
+## 17 answers in lesson order
 
-## Questions · continued
+| Topic | Full answers in order |
+| --- | --- |
+| Family and management | [3.1 Joint family](#a3-1) (includes 3.3) · [3.2 Coparcenary](#a3-2) (includes 3.4) · [3.5 Rights of a coparcener](#a3-5) · [3.6 Karta](#a3-6) (includes 3.7–3.8) |
+| Property | [3.9 Legal necessity](#a3-9) · [3.10 Joint vs. separate property](#a3-10) (includes 3.11) · [3.12 Obstructed vs. unobstructed heritage](#a3-12) (includes 3.13) · [3.14 Gains of learning](#a3-14) |
+| Debts and doctrines | [3.15 Debt and pious obligation](#a3-15) · [3.15A Pious obligation](#a3-15a) · [3.15B Relation back](#a3-15b) · [3.16 Avyavaharika debt](#a3-16) |
+| Partition and reunion | [3.17 Partition](#a3-17) · [3.17A HUF and both schools](#a3-17a) · [3.17B Savada problem](#a3-17b) · [3.18 Property excluded from partition](#a3-18) · [3.19 Reunion vs. partial partition](#a3-19) (includes 3.20) |
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| Summer 2024 Q5 | 10 | 5. What do you mean by Debt ? Explain the Doctrine of Pious obligation. | [3.15](#a3-15) |
-| November 2023 Q1(b) | 5* | (b) Right of Coparceners relating to Coparcenary property. | [3.5](#a3-5) |
-| November 2023 Q8 | 10 | 8. What is Debt? Discuss kinds of Liability to pay Debt of a Hindu. Explain 'Doctrine of Pious Obligation'. | [3.15](#a3-15) |
-| November 2022 Q1(d) | 5* | (d) Rights of Coparcener | [3.5](#a3-5) |
-| November 2022 Q9 | 10 | 9. Mr. X is businessman having ancestral property in the village Savada. Yesterday he died due to cardiac arrest, leaving behind a Widow and two sons S1 and S2 and daughter D1. As he died without making any will and hence question before the family members is about shares of the individuals in the Joint Hindu Property and how it will be devolved. Suggest suitable advice to them. | [3.17B](#a3-17b) |
+Letters such as **A** and **B** mark other questions or shorter answers on the same topic. Topics 3.3 and 3.4 are taught in 3.1 and 3.2. The Karta answer covers 3.6–3.8. See the [topic map](#topics) for the other combined lessons.
+
+<a id="pyqs"></a>
+
+## 11 previous questions in lesson order
+
+**No.** is the order to follow. **Paper** keeps the original exam number. Practice-only lessons are not in this table. [Read the original papers in order](Hindu-Law-PYQs.md).
+
+| No. | Lesson | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [3.1](#a3-1) | Winter 2024 Q1(c) | 5* | (c) Formation and incidents of Mitakshera Joint Family |
+| 2 | [3.1](#a3-1) | Summer 2024 Q1(d) | 5* | (d) Mitakshara Joint Family – Formation and Incidents |
+| 3 | [3.5](#a3-5) | November 2023 Q1(b) | 5* | (b) Right of Coparceners relating to Coparcenary property. |
+| 4 | [3.5](#a3-5) | November 2022 Q1(d) | 5* | (d) Rights of Coparcener |
+| 5 | [3.6](#a3-6) | Winter 2024 Q7 | 10 | 7. Who is KARTA ? What are his Powers, Functions and Duties ? |
+| 6 | [3.15](#a3-15) | Summer 2024 Q5 | 10 | 5. What do you mean by Debt ? Explain the Doctrine of Pious obligation. |
+| 7 | [3.15](#a3-15) | November 2023 Q8 | 10 | 8. What is Debt? Discuss kinds of Liability to pay Debt of a Hindu. Explain 'Doctrine of Pious Obligation'. |
+| 8 | [3.15A](#a3-15a), [3.15B](#a3-15b) | Summer 2025 Q3 | 10 | 3. Explain doctrine of pious obligation and doctrine of relation back. |
+| 9 | [3.17](#a3-17) | Winter 2024 Q9 | 10 | 9. What do you mean by Partition and what Reunion property is liable for partition ? What are various modes of Affecting Partition ? |
+| 10 | [3.17A](#a3-17a) | Summer 2025 Q8 | 10 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? |
+| 11 | [3.17B](#a3-17b) | November 2022 Q9 | 10 | 9. Mr. X is businessman having ancestral property in the village Savada. Yesterday he died due to cardiac arrest, leaving behind a Widow and two sons S1 and S2 and daughter D1. As he died without making any will and hence question before the family members is about shares of the individuals in the Joint Hindu Property and how it will be devolved. Suggest suitable advice to them. |
+
+**Marks:** 5\* is inferred from the compulsory short-note total. Main questions carry 10 marks each. Practice topics appear in the notes, not in this list.
 
 **How to read:** Winter and Summer 2024–25 are confirmed CBCS NEP. November 2022 and 2023 do not print the scheme. Transcriptions retain unusual wording. Repeated and integrated answers are counted once per question in the subject tracker. Splits of ten marks are study targets only.
 
 [Summer 2025 Q3](#a3-15a) requires both halves. [Q8](#a3-17a) also appears in Unit I. The [Savada calculation](#a3-17b) is shared with Unit IV. The complete answers are included here so a printed copy works offline.
+
+---
 
 <a id="sheet"></a>
 
@@ -89,13 +103,6 @@
 | 8 | Duties and Liabilities of Manager | 41 | [3.6](#a3-6) |
 | 9 | Legal Necessity | 43 | [3.6](#a3-6), [3.9](#a3-9) |
 | 10 | Joint Family Property or Coparcenary Property | 43 | [3.10](#a3-10), [3.17A](#a3-17a), [3.17B](#a3-17b) |
-
-Printed pages locate the Sony heading, not a page of this PDF. “Related” indicates an overlap rather than an exact printed heading. A study answer can join closely related headings. Practice notes do not add to the previous-paper count.
-
-# Sony printed topic map · continued
-
-| No. | Printed heading | Page | Study answers |
-| --- | --- | --- | --- |
 | 11 | Separate or Self-acquired Property | 45 | [3.10](#a3-10) |
 | 12 | Apratibandha Daya (Unobstructed) | 46 | [3.12](#a3-12) |
 | 13 | Sapratibandha Daya | 46 | [3.12](#a3-12) |
@@ -104,7 +111,7 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 | 16 | Avyavaharika Debt | 50 | [3.15](#a3-15), [3.15A](#a3-15a), [3.16](#a3-16) |
 | 17 | Partition | 51 | [3.17](#a3-17), [3.17A](#a3-17a), [3.17B](#a3-17b) |
 | 18 | Property not included in a Partition | 53 | [3.17](#a3-17), [3.18](#a3-18) |
-| 19 | Re-Union | 55 | [3.17](#a3-17), [3.19](#a3-19), [3.17A](#a3-17a) |
+| 19 | Re-Union | 55 | [3.17](#a3-17), [3.17A](#a3-17a), [3.19](#a3-19) |
 | 20 | Partial Partition | 56 | [3.17](#a3-17), [3.19](#a3-19) |
 
 Printed pages locate the Sony heading, not a page of this PDF. “Related” indicates an overlap rather than an exact printed heading. A study answer can join closely related headings. Practice notes do not add to the previous-paper count.
@@ -132,7 +139,7 @@ Learn the proposition, not a long list of names. For the age of a debt and effec
 
 # 3.1 — Formation and incidents of a Mitakshara joint family
 
-**5 marks (inferred)** · Sony pp. 30, 32, 33, 34 · related heading(s)
+**5 marks (inferred)** · Sony pp. 30, 32, 33, 34 · related heading(s) · **Also covers 3.3 · Incidents**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -173,13 +180,15 @@ Partition rights of the wife require a separate check
 
 **30-second revision:** Family ties create membership. Coparceners share ownership, the Karta manages and eligible coparceners may seek partition.
 
-[Ghamandi Ram](https://indiankanoon.org/doc/1744931/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Index](#sheet)
+[Ghamandi Ram](https://indiankanoon.org/doc/1744931/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
+
+[All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.2 · Coparcenary](#a3-2)
 
 <a id="a3-2"></a>
 
 # 3.2 — Coparcenary after the 2005 reform
 
-**5-mark practice** · Sony pp. 32, 33, 34 · Syllabus practice, not a separate PYQ
+**5-mark practice** · Sony pp. 32, 33, 34 · Syllabus practice, not a separate PYQ · **Also covers 3.4 · Mitakshara**
 
 **Watch:** [Coparcenary under Mitakshara and Dayabhaga](https://www.youtube.com/watch?v=P2mJQ016w1w) · Judiciary By PW · 7:36
 
@@ -222,7 +231,9 @@ Death after reform → separate succession calculation
 
 **30-second revision:** Equal rights by birth and equal liabilities. Check earlier protected transactions. Cite *Vineeta Sharma*.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
+
+[← 3.1](#a3-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.5 · Rights of a coparcener](#a3-5)
 
 <a id="a3-5"></a>
 
@@ -269,13 +280,15 @@ Will → only the maker’s disposable interest
 
 **30-second revision:** Joint possession; challenge; partition; own share by will.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Ghamandi Ram](https://indiankanoon.org/doc/1744931/) · [HSA §30](https://indiankanoon.org/doc/401174/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Ghamandi Ram](https://indiankanoon.org/doc/1744931/) · [HSA §30](https://indiankanoon.org/doc/401174/) · [Quick sheet](#sheet)
+
+[← 3.2](#a3-2) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.6 · Karta](#a3-6)
 
 <a id="a3-6"></a>
 
 # 3.6 — Karta: position, powers, functions and duties
 
-**10 marks** · Sony pp. 38, 41, 43
+**10 marks** · Sony pp. 38, 41, 43 · **Includes 3.7–3.8 · Powers and duties**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -329,7 +342,9 @@ Personal holiday → no family purpose merely from office
 
 **30-second revision:** Represent; collect; maintain; protect; transfer only for justified purposes.
 
-[Manu Gupta](https://indiankanoon.org/doc/44799346/) · [Rani v. Santa Bala](https://indiankanoon.org/doc/719370/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Index](#sheet)
+[Manu Gupta](https://indiankanoon.org/doc/44799346/) · [Rani v. Santa Bala](https://indiankanoon.org/doc/719370/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
+
+[← 3.5](#a3-5) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.9 · Legal necessity](#a3-9)
 
 <a id="a3-9"></a>
 
@@ -375,13 +390,15 @@ Reasonable enquiry → evaluate authority to transfer
 
 **30-second revision:** Why sell? How much was needed? What did the buyer check and prove?
 
-[Rani v. Santa Bala](https://indiankanoon.org/doc/719370/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Index](#sheet)
+[Rani v. Santa Bala](https://indiankanoon.org/doc/719370/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
+
+[← 3.6](#a3-6) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.10 · Joint vs. separate property](#a3-10)
 
 <a id="a3-10"></a>
 
 # 3.10 — Joint property or separate property? The source-of-funds test
 
-**5-mark practice** · Sony pp. 43, 45 · Syllabus practice, not a separate PYQ
+**5-mark practice** · Sony pp. 43, 45 · Syllabus practice, not a separate PYQ · **Includes 3.11 · Separate property**
 
 ### What does this question mean?
 
@@ -422,13 +439,15 @@ Yes → examine evidence of independent purchase
 
 **30-second revision:** Trace the money. Was the joint nucleus (available family fund) sufficient? Check evidence of personal payment or later blending.
 
-[D.S. Lakshmaiah](https://indiankanoon.org/doc/129700/) · [Chander Sen](https://indiankanoon.org/doc/487379/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
+[D.S. Lakshmaiah](https://indiankanoon.org/doc/129700/) · [Chander Sen](https://indiankanoon.org/doc/487379/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Quick sheet](#sheet)
+
+[← 3.9](#a3-9) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.12 · Obstructed vs. unobstructed heritage](#a3-12)
 
 <a id="a3-12"></a>
 
 # 3.12 — Unobstructed and obstructed heritage
 
-**5-mark practice** · Sony p. 46 · Syllabus practice, not a separate PYQ
+**5-mark practice** · Sony p. 46 · Syllabus practice, not a separate PYQ · **Includes 3.13 · Obstructed heritage**
 
 ### What does this question mean?
 
@@ -463,7 +482,9 @@ Father’s separate shop → succession on death, if applicable
 
 **30-second revision:** Apratibandha: a right at birth. Sapratibandha: possible inheritance when the owner dies.
 
-[Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Chander Sen](https://indiankanoon.org/doc/487379/) · [Index](#sheet)
+[Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Chander Sen](https://indiankanoon.org/doc/487379/) · [Quick sheet](#sheet)
+
+[← 3.10](#a3-10) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.14 · Gains of learning](#a3-14)
 
 <a id="a3-14"></a>
 
@@ -502,7 +523,9 @@ Family pays for machine → trace ownership of machine
 
 **30-second revision:** Teaching, fees and support alone do not change title.
 
-[Gains of Learning §3](https://indiankanoon.org/doc/294596/) · [D.S. Lakshmaiah](https://indiankanoon.org/doc/129700/) · [Index](#sheet)
+[Gains of Learning §3](https://indiankanoon.org/doc/294596/) · [D.S. Lakshmaiah](https://indiankanoon.org/doc/129700/) · [Quick sheet](#sheet)
+
+[← 3.12](#a3-12) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.15 · Debt and pious obligation](#a3-15)
 
 <a id="a3-15"></a>
 
@@ -557,7 +580,9 @@ Piety alone? → apply the 2005 cut-off
 
 **30-second revision:** Check the borrower, family property, inherited assets and security. Then check the old religious duty, excluded debts and §6(4).
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Quick sheet](#sheet)
+
+[← 3.14](#a3-14) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.15A · Pious obligation](#a3-15a)
 
 <a id="a3-15a"></a>
 
@@ -600,7 +625,9 @@ New debt → no piety-only recovery
 
 **30-second revision:** Who owed the debt? How did it arise? Check the 2005 change and any separate legal duty to pay.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Quick sheet](#sheet)
+
+[← 3.15](#a3-15) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.15B · Relation back](#a3-15b)
 
 <a id="a3-15b"></a>
 
@@ -643,7 +670,9 @@ Future intestacy → child may qualify as an heir
 
 **30-second revision:** Old law could look back to the husband’s death. HAMA §12 starts at adoption. Section 12(c) protects existing ownership.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
+
+[← 3.15A](#a3-15a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.16 · Avyavaharika debt](#a3-16)
 
 <a id="a3-16"></a>
 
@@ -689,7 +718,9 @@ Unlawful object → examine the historical exclusion
 
 **30-second revision:** Check §6(4) first. Under the old rule, look at the cause of the debt. *Jakati*: carelessness alone was not enough.
 
-[S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
+[S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Quick sheet](#sheet)
+
+[← 3.15B](#a3-15b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.17 · Partition](#a3-17)
 
 <a id="a3-17"></a>
 
@@ -750,94 +781,9 @@ Reunion of shop interests requires fresh proof
 
 **30-second revision:** List assets and debts. Work out shares. Check intention, method and proof of separation, then any reunion.
 
-[Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Index](#sheet)
+[Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
 
-<a id="a3-18"></a>
-
-# 3.18 — Property excluded from division and assets difficult to divide
-
-**5-mark practice** · Sony p. 53 · Syllabus practice, not a separate PYQ
-
-### What does this question mean?
-
-Which assets must the family leave out? What if a joint asset is hard to split?
-
-## Examination answer · 176 words
-
-**1. Title first.** Only assets belonging to the joint family concerned are available for partition (division). Living in the family home or appearing in a household register does not prove ownership of every asset.
-
-**2. Excluded property.** Normally exclude a coparcener’s separate purchases, personal gifts or bequests (gifts by will), a woman’s stridhana (her own property) and personal gains of learning. Anyone claiming a joint nucleus (family funds sufficient for the purchase) or blending (deliberately making separate property joint) must prove the necessary facts. Exclude property held for someone else.
-
-**3. Prior claims.** Before dividing the balance, allow for debts binding on the family property and maintenance (support legally owed). These amounts cover obligations. They do not create extra ownership shares.
-
-**4. Physical difficulty.** Dividing a joint well, passage or single shop may make it useless. Members may share its use or give it to one person who compensates the others. They may also seek a lawful sale and divide the proceeds.
-
-**Conclusion:** Separate ownership keeps an asset out. Difficulty in splitting a joint asset changes how members divide it.
-
-### Illustration
-
-Leave out the sister’s personal jewellery. Several plots may need access to the common well. The well does not become hers alone just because no one can split it.
-
-```text
-Separate title → exclude
-Joint but indivisible → value or arrange use
-```
-
-**Hindi cue:** Haq alag hai ya baantna mushkil hai? (Separate title or just difficult division?)
-
-> **Golden line:** Indivisibility is not the same as exclusive ownership.
-
-**Exam tip:** Give one example of separate property and one joint asset that is hard to divide. Do not exclude the whole house without a reason.
-
-**30-second revision:** Title first, liabilities next, practical allotment last.
-
-[D.S. Lakshmaiah](https://indiankanoon.org/doc/129700/) · [Gains of Learning §3](https://indiankanoon.org/doc/294596/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Index](#sheet)
-
-<a id="a3-19"></a>
-
-# 3.19 — Reunion and partial partition compared
-
-**5-mark practice** · Sony pp. 55, 56 · Syllabus practice, not a separate PYQ
-
-### What does this question mean?
-
-Did some members or property stay joint throughout? Or did separated members agree to become joint again?
-
-## Examination answer · 164 words
-
-**1. Partial partition.** A family may divide some assets but keep others joint. One coparcener (member with joint ownership rights) may separate while others remain joint. Both limits can apply together. Check exactly whom and what the agreement covers, and respect the rights of everyone affected.
-
-**2. Reunion.** Relatives must first have held property jointly and then separated. They must now agree to restore joint family ownership and shared rights. Check which relatives could reunite under the traditional rules of the applicable school of Hindu law. Unrelated buyers cannot create a Hindu joint family by contract.
-
-### 3. Bhagwan Dayal v. Reoti Devi (1961)
-
-- **Facts:** An uncle and his nephews worked together after the family had separated. Had they reunited?
-- **Judgment:** The Supreme Court found no clear agreement to become a joint family again.
-- **Principle:** The family must agree to reunite. Clear conduct can show that agreement, but working together or buying property together is not enough.
-
-> **Memory Trick:** *Saath kaam karna, phir se ek hona nahin.* (Working together is not the same as reuniting.)  
-> **Golden Line:** A common business alone does not prove reunion.
-
-**Conclusion:** Property that stayed joint needs no reunion. For divided property, prove a fresh agreement to reunite.
-
-### Illustration
-
-A and B divide land but keep their house joint. They need no reunion for the house. Collecting rent together does not by itself prove they agreed to hold the divided land jointly again.
-
-```text
-Not divided → continues joint
-Divided → separate → clear intention required for reunion
-```
-
-**Hindi cue:** Jo kabhi baanta hi nahi, use jodna kaisa? (What was never divided need not be reunited.)
-
-> **Golden line:** Find the earlier partition before asking whether there was reunion.
-
-**Exam tip:** Buying one asset together after partition does not automatically make all the old property joint again.
-
-**30-second revision:** Partial: who or what? Reunion: prior division + agreement.
-
-[Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Partition authority](https://indiankanoon.org/doc/39159/) · [Index](#sheet)
+[← 3.16](#a3-16) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.17A · HUF and both schools](#a3-17a)
 
 <a id="a3-17a"></a>
 
@@ -887,7 +833,9 @@ Clear agreement to reunite in estate → reunion possible
 
 **30-second revision:** Who belongs? Who owns? Did they tell the others they wanted to separate? Can they prove reunion?
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Quick sheet](#sheet)
+
+[← 3.17](#a3-17) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.17B · Savada problem](#a3-17b)
 
 <a id="a3-17b"></a>
 
@@ -948,7 +896,100 @@ W, S1, S2, D1 → each 1/5 + 1/20 = 1/4
 
 **30-second revision:** Death after the 2005 reform. Divide into five shares, then split X’s share among four heirs. Check that the final shares total one.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Gurupad](https://indiankanoon.org/doc/1090707/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Gurupad](https://indiankanoon.org/doc/1090707/) · [Quick sheet](#sheet)
+
+[← 3.17A](#a3-17a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.18 · Property excluded from partition](#a3-18)
+
+<a id="a3-18"></a>
+
+# 3.18 — Property excluded from division and assets difficult to divide
+
+**5-mark practice** · Sony p. 53 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+Which assets must the family leave out? What if a joint asset is hard to split?
+
+## Examination answer · 176 words
+
+**1. Title first.** Only assets belonging to the joint family concerned are available for partition (division). Living in the family home or appearing in a household register does not prove ownership of every asset.
+
+**2. Excluded property.** Normally exclude a coparcener’s separate purchases, personal gifts or bequests (gifts by will), a woman’s stridhana (her own property) and personal gains of learning. Anyone claiming a joint nucleus (family funds sufficient for the purchase) or blending (deliberately making separate property joint) must prove the necessary facts. Exclude property held for someone else.
+
+**3. Prior claims.** Before dividing the balance, allow for debts binding on the family property and maintenance (support legally owed). These amounts cover obligations. They do not create extra ownership shares.
+
+**4. Physical difficulty.** Dividing a joint well, passage or single shop may make it useless. Members may share its use or give it to one person who compensates the others. They may also seek a lawful sale and divide the proceeds.
+
+**Conclusion:** Separate ownership keeps an asset out. Difficulty in splitting a joint asset changes how members divide it.
+
+### Illustration
+
+Leave out the sister’s personal jewellery. Several plots may need access to the common well. The well does not become hers alone just because no one can split it.
+
+```text
+Separate title → exclude
+Joint but indivisible → value or arrange use
+```
+
+**Hindi cue:** Haq alag hai ya baantna mushkil hai? (Separate title or just difficult division?)
+
+> **Golden line:** Indivisibility is not the same as exclusive ownership.
+
+**Exam tip:** Give one example of separate property and one joint asset that is hard to divide. Do not exclude the whole house without a reason.
+
+**30-second revision:** Title first, liabilities next, practical allotment last.
+
+[D.S. Lakshmaiah](https://indiankanoon.org/doc/129700/) · [Gains of Learning §3](https://indiankanoon.org/doc/294596/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Quick sheet](#sheet)
+
+[← 3.17B](#a3-17b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 3.19 · Reunion vs. partial partition](#a3-19)
+
+<a id="a3-19"></a>
+
+# 3.19 — Reunion and partial partition compared
+
+**5-mark practice** · Sony pp. 55, 56 · Syllabus practice, not a separate PYQ · **Includes 3.20 · Partial partition**
+
+### What does this question mean?
+
+Did some members or property stay joint throughout? Or did separated members agree to become joint again?
+
+## Examination answer · 164 words
+
+**1. Partial partition.** A family may divide some assets but keep others joint. One coparcener (member with joint ownership rights) may separate while others remain joint. Both limits can apply together. Check exactly whom and what the agreement covers, and respect the rights of everyone affected.
+
+**2. Reunion.** Relatives must first have held property jointly and then separated. They must now agree to restore joint family ownership and shared rights. Check which relatives could reunite under the traditional rules of the applicable school of Hindu law. Unrelated buyers cannot create a Hindu joint family by contract.
+
+### 3. Bhagwan Dayal v. Reoti Devi (1961)
+
+- **Facts:** An uncle and his nephews worked together after the family had separated. Had they reunited?
+- **Judgment:** The Supreme Court found no clear agreement to become a joint family again.
+- **Principle:** The family must agree to reunite. Clear conduct can show that agreement, but working together or buying property together is not enough.
+
+> **Memory Trick:** *Saath kaam karna, phir se ek hona nahin.* (Working together is not the same as reuniting.)  
+> **Golden Line:** A common business alone does not prove reunion.
+
+**Conclusion:** Property that stayed joint needs no reunion. For divided property, prove a fresh agreement to reunite.
+
+### Illustration
+
+A and B divide land but keep their house joint. They need no reunion for the house. Collecting rent together does not by itself prove they agreed to hold the divided land jointly again.
+
+```text
+Not divided → continues joint
+Divided → separate → clear intention required for reunion
+```
+
+**Hindi cue:** Jo kabhi baanta hi nahi, use jodna kaisa? (What was never divided need not be reunited.)
+
+> **Golden line:** Find the earlier partition before asking whether there was reunion.
+
+**Exam tip:** Buying one asset together after partition does not automatically make all the old property joint again.
+
+**30-second revision:** Partial: who or what? Reunion: prior division + agreement.
+
+[Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Partition authority](https://indiankanoon.org/doc/39159/) · [Quick sheet](#sheet)
+
+[← 3.18](#a3-18) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: Unit IV](Hindu-Law-Unit-IV.md#a4-1)
 
 # Savada · calculation sheet
 

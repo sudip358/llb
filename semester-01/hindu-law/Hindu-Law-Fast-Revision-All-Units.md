@@ -21,7 +21,7 @@ The two winter and two summer papers from 2024–25 are confirmed CBCS NEP paper
 
 ### How to use a question
 
-1. Pick a question in the unit table. Follow its **R number**. A question asked in two exams has two entries but may lead to the same revision points.
+1. Read each unit in **R number** order. **No.** counts the questions in this unit. **Paper** keeps the original exam number. Repeated questions can share one cue.
 2. **W** = Winter, **S** = Summer and **N** = November. **Full** opens the complete answer. If a question has several parts, cover all of them.
 3. Some topics appear in two units. Each paper question counts once. Follow the link to the main answer.
 
@@ -33,32 +33,25 @@ The two winter and two summer papers from 2024–25 are confirmed CBCS NEP paper
 
 # Unit I · Sources and schools
 
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2025 Q1(f) | 5* | (f) Custom as a source of Hindu Law | [R1.4](#topic-1-4) |
-| Winter 2025 Q2 | 10 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | [R1.6](#topic-1-6) |
-| Winter 2024 Q1(a) | 5* | (a) Concept of Hindu | [R1.1](#topic-1-1) |
-| Winter 2024 Q2 | 10 | 2. Describe various sources of Hindu Law. | [R1.2](#topic-1-2) |
-| Summer 2025 Q1(a) | 5* | (a) Modern sources of Hindu Law | [R1.3](#topic-1-3) |
-| Summer 2025 Q1(f) | 5* | (f) Dayabhaga school of Hindu Law. | [R1.8](#topic-1-8) |
-| Summer 2025 Q8 | 10 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | [R1.9](#topic-1-9) |
+**Questions in revision order.** Select a cue, or [read the questions in paper order](Hindu-Law-PYQs.md).
 
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+| No. | Cue | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [R1.1](#topic-1-1) | Winter 2024 Q1(a) | 5* | (a) Concept of Hindu |
+| 2 | [R1.2](#topic-1-2) | Winter 2024 Q2 | 10 | 2. Describe various sources of Hindu Law. |
+| 3 | [R1.2](#topic-1-2) | Summer 2024 Q4 | 10 | 4. Describe various sources of Hindu Law. |
+| 4 | [R1.2](#topic-1-2) | November 2022 Q3 | 10 | 3. Describe in detail the sources of Hindu Law. |
+| 5 | [R1.3](#topic-1-3) | Summer 2025 Q1(a) | 5* | (a) Modern sources of Hindu Law |
+| 6 | [R1.4](#topic-1-4) | Winter 2025 Q1(f) | 5* | (f) Custom as a source of Hindu Law |
+| 7 | [R1.5](#topic-1-5) | November 2023 Q2 | 10 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? |
+| 8 | [R1.6](#topic-1-6) | Winter 2025 Q2 | 10 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. |
+| 9 | [R1.6](#topic-1-6) | November 2022 Q2 | 10 | 2. Explain in detail the various schools of Hindu Law. |
+| 10 | [R1.7](#topic-1-7) | November 2023 Q1(a) | 5* | (a) Schools of HINDU LAW. |
+| 11 | [R1.8](#topic-1-8) | Summer 2025 Q1(f) | 5* | (f) Dayabhaga school of Hindu Law. |
+| 12 | [R1.9](#topic-1-9) | Summer 2025 Q8 | 10 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? |
+| 13 | [R1.10](#topic-1-10) | November 2022 Q1(f) | 5* | (f) Doctrine of Factum Valet. |
 
-[Start recall](#topic-1-1) · [Cases](#cases-1) · [30 seconds](#recap-1) · [All units](#fast-index)
-
-## Unit I · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Summer 2024 Q4 | 10 | 4. Describe various sources of Hindu Law. | [R1.2](#topic-1-2) |
-| November 2023 Q1(a) | 5* | (a) Schools of HINDU LAW. | [R1.7](#topic-1-7) |
-| November 2023 Q2 | 10 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | [R1.5](#topic-1-5) |
-| November 2022 Q1(f) | 5* | (f) Doctrine of Factum Valet. | [R1.10](#topic-1-10) |
-| November 2022 Q2 | 10 | 2. Explain in detail the various schools of Hindu Law. | [R1.6](#topic-1-6) |
-| November 2022 Q3 | 10 | 3. Describe in detail the sources of Hindu Law. | [R1.2](#topic-1-2) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers follow this guide, not the exam paper.
 
 Summer 2025 Q8 also belongs to Unit III. It is answered as one integrated question here, not counted again as a new paper option.
 
@@ -247,53 +240,37 @@ Agreement restoring joint estate → possible reunion
 
 # Unit II · Hindu marriage and matrimonial remedies
 
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2025 Q3 | 10 | 3. Write an exhaustive note on the essentials of Hindu Marriage under Hindu Law. | [R2.3](#topic-2-3) |
-| Winter 2025 Q4 | 10 | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. | [R2.5](#topic-2-5) |
-| Winter 2025 Q6 | 10 | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. | [R2.16](#topic-2-16) |
-| Winter 2025 Q9 | 10 | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. | [R2.15](#topic-2-15) |
-| Winter 2024 Q1(b) | 5* | (b) Maintenance pendente lite and permanant alimony | [R2.14](#topic-2-14) |
-| Winter 2024 Q4 | 10 | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? | [R2.8](#topic-2-8) |
-| Winter 2024 Q5 | 10 | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. | [R2.15](#topic-2-15) |
-| Summer 2025 Q1(b) | 5* | (b) Institution of marriage and family-evolution and development | [R2.1](#topic-2-1) |
-| Summer 2025 Q1(c) | 5* | (c) Maintenance Pendente lite and permanent alimony | [R2.14](#topic-2-14) |
+**Questions in revision order.** Select a cue, or [read the questions in paper order](Hindu-Law-PYQs.md).
 
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+| No. | Cue | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [R2.1](#topic-2-1) | Summer 2025 Q1(b) | 5* | (b) Institution of marriage and family-evolution and development |
+| 2 | [R2.2](#topic-2-2) | November 2023 Q1(c) | 5* | (c) Sapinda Relationship. |
+| 3 | [R2.2](#topic-2-2) | November 2022 Q1(a) | 5* | (a) Sapinda Relationship |
+| 4 | [R2.3](#topic-2-3) | Winter 2025 Q3 | 10 | 3. Write an exhaustive note on the essentials of Hindu Marriage under Hindu Law. |
+| 5 | [R2.4](#topic-2-4) | Summer 2025 Q1(d) | 5* | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar |
+| 6 | [R2.4](#topic-2-4) | Summer 2024 Q1(b) | 5* | (b) Registration of Marriage under Hindu Law |
+| 7 | [R2.4](#topic-2-4) | November 2023 Q1(d) | 5* | (d) Seema Vs. Aswini Kumar Case. |
+| 8 | [R2.5](#topic-2-5) | Winter 2025 Q4 | 10 | 4. Describe in detail about void and voidable marriages under the Hindu Marriage Act, 1955. |
+| 9 | [R2.6](#topic-2-6) | Summer 2025 Q2 | 10 | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. |
+| 10 | [R2.6](#topic-2-6) | Summer 2024 Q3 | 10 | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. |
+| 11 | [R2.7](#topic-2-7) | Summer 2024 Q1(c) | 5* | (c) Judicial Separation |
+| 12 | [R2.8](#topic-2-8) | Winter 2024 Q4 | 10 | 4. What is the difference between divorce and judicial separation ? What are common grounds for both ? What grounds are not considered for judicial separation ? |
+| 13 | [R2.8](#topic-2-8) | November 2023 Q3 | 10 | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. |
+| 14 | [R2.9](#topic-2-9) | November 2022 Q5 | 10 | 5. Explain different grounds of Divorce available under Hindu Marriage Act, 1955. |
+| 15 | [R2.10](#topic-2-10) | Summer 2025 Q4 | 10 | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. |
+| 16 | [R2.11](#topic-2-11) | Summer 2025 Q1(e) | 5* | (e) Mental Cruelty as a ground for divorce |
+| 17 | [R2.12](#topic-2-12) | November 2022 Q1(c) | 5* | (c) Adultery |
+| 18 | [R2.13](#topic-2-13) | November 2023 Q1(e) | 5* | (e) Maintenance Pendente lite. |
+| 19 | [R2.13](#topic-2-13) | November 2022 Q1(b) | 5* | (b) Maintenance Pendentelite |
+| 20 | [R2.14](#topic-2-14) | Winter 2024 Q1(b) | 5* | (b) Maintenance pendente lite and permanant alimony |
+| 21 | [R2.14](#topic-2-14) | Summer 2025 Q1(c) | 5* | (c) Maintenance Pendente lite and permanent alimony |
+| 22 | [R2.15](#topic-2-15) | Winter 2025 Q9 | 10 | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. |
+| 23 | [R2.15](#topic-2-15) | Winter 2024 Q5 | 10 | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. |
+| 24 | [R2.16](#topic-2-16) | Winter 2025 Q6 | 10 | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. |
+| 25 | [R2.16](#topic-2-16) | November 2023 Q4 | 10 | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. |
 
-[Start recall](#topic-2-1) · [Cases](#cases-2) · [30 seconds](#recap-2) · [All units](#fast-index)
-
-## Unit II · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Summer 2025 Q1(d) | 5* | (d) Provisions for Registration of a Hindu marriage in the light of guidelines laid down in Seema vs Ashwani Kumar | [R2.4](#topic-2-4) |
-| Summer 2025 Q1(e) | 5* | (e) Mental Cruelty as a ground for divorce | [R2.11](#topic-2-11) |
-| Summer 2025 Q2 | 10 | 2. What do you mean by the term ‘conjugal rights’ ? What are the provisions for their restitution in the Hindu Marriage Act ? Is this provision ultra-vires the Constitution of India ? Discuss with the help of landmark judgements. | [R2.6](#topic-2-6) |
-| Summer 2025 Q4 | 10 | 4. Discuss special grounds for divorce available to a Hindu wife under the Hindu Marriage Act. | [R2.10](#topic-2-10) |
-| Summer 2024 Q1(b) | 5* | (b) Registration of Marriage under Hindu Law | [R2.4](#topic-2-4) |
-| Summer 2024 Q1(c) | 5* | (c) Judicial Separation | [R2.7](#topic-2-7) |
-| Summer 2024 Q3 | 10 | 3. Discuss constitutional validity of Section 9 of Hindu Marriage Act. | [R2.6](#topic-2-6) |
-| November 2023 Q1(c) | 5* | (c) Sapinda Relationship. | [R2.2](#topic-2-2) |
-| November 2023 Q1(d) | 5* | (d) Seema Vs. Aswini Kumar Case. | [R2.4](#topic-2-4) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
-
-[Start recall](#topic-2-1) · [Cases](#cases-2) · [30 seconds](#recap-2) · [All units](#fast-index)
-
-## Unit II · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| November 2023 Q1(e) | 5* | (e) Maintenance Pendente lite. | [R2.13](#topic-2-13) |
-| November 2023 Q3 | 10 | 3. Explain various grounds on which a decree of Judicial separation can be obtained by Petitioner. | [R2.8](#topic-2-8) |
-| November 2023 Q4 | 10 | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. | [R2.16](#topic-2-16) |
-| November 2022 Q1(a) | 5* | (a) Sapinda Relationship | [R2.2](#topic-2-2) |
-| November 2022 Q1(b) | 5* | (b) Maintenance Pendentelite | [R2.13](#topic-2-13) |
-| November 2022 Q1(c) | 5* | (c) Adultery | [R2.12](#topic-2-12) |
-| November 2022 Q5 | 10 | 5. Explain different grounds of Divorce available under Hindu Marriage Act, 1955. | [R2.9](#topic-2-9) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers follow this guide, not the exam paper.
 
 The two dowry questions have no independent Sony heading. The two winter wife-maintenance questions also map to Unit V. Each paper option is counted once.
 
@@ -586,29 +563,22 @@ Separate issue → facts supporting cruelty or death?
 
 # Unit III · Joint family, coparcenary and property
 
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2024 Q1(c) | 5* | (c) Formation and incidents of Mitakshera Joint Family | [R3.1](#topic-3-1) |
-| Winter 2024 Q7 | 10 | 7. Who is KARTA ? What are his Powers, Functions and Duties ? | [R3.3](#topic-3-3) |
-| Winter 2024 Q9 | 10 | 9. What do you mean by Partition and what Reunion property is liable for partition ? What are various modes of Affecting Partition ? | [R3.6](#topic-3-6) |
-| Summer 2025 Q3 | 10† | 3. Explain doctrine of pious obligation and doctrine of relation back. | [R3.5](#topic-3-5) |
-| Summer 2024 Q1(d) | 5* | (d) Mitakshara Joint Family – Formation and Incidents | [R3.1](#topic-3-1) |
+**Questions in revision order.** Select a cue, or [read the questions in paper order](Hindu-Law-PYQs.md).
 
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+| No. | Cue | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [R3.1](#topic-3-1) | Winter 2024 Q1(c) | 5* | (c) Formation and incidents of Mitakshera Joint Family |
+| 2 | [R3.1](#topic-3-1) | Summer 2024 Q1(d) | 5* | (d) Mitakshara Joint Family – Formation and Incidents |
+| 3 | [R3.2](#topic-3-2) | November 2023 Q1(b) | 5* | (b) Right of Coparceners relating to Coparcenary property. |
+| 4 | [R3.2](#topic-3-2) | November 2022 Q1(d) | 5* | (d) Rights of Coparcener |
+| 5 | [R3.3](#topic-3-3) | Winter 2024 Q7 | 10 | 7. Who is KARTA ? What are his Powers, Functions and Duties ? |
+| 6 | [R3.4](#topic-3-4) | Summer 2024 Q5 | 10 | 5. What do you mean by Debt ? Explain the Doctrine of Pious obligation. |
+| 7 | [R3.4](#topic-3-4) | November 2023 Q8 | 10 | 8. What is Debt? Discuss kinds of Liability to pay Debt of a Hindu. Explain 'Doctrine of Pious Obligation'. |
+| 8 | [R3.5](#topic-3-5) | Summer 2025 Q3 | 10† | 3. Explain doctrine of pious obligation and doctrine of relation back. |
+| 9 | [R3.6](#topic-3-6) | Winter 2024 Q9 | 10 | 9. What do you mean by Partition and what Reunion property is liable for partition ? What are various modes of Affecting Partition ? |
+| 10 | [R3.7](#topic-3-7) | November 2022 Q9 | 10 | 9. Mr. X is businessman having ancestral property in the village Savada. Yesterday he died due to cardiac arrest, leaving behind a Widow and two sons S1 and S2 and daughter D1. As he died without making any will and hence question before the family members is about shares of the individuals in the Joint Hindu Property and how it will be devolved. Suggest suitable advice to them. |
 
-[Start recall](#topic-3-1) · [Cases](#cases-3) · [30 seconds](#recap-3) · [All units](#fast-index)
-
-## Unit III · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Summer 2024 Q5 | 10 | 5. What do you mean by Debt ? Explain the Doctrine of Pious obligation. | [R3.4](#topic-3-4) |
-| November 2023 Q1(b) | 5* | (b) Right of Coparceners relating to Coparcenary property. | [R3.2](#topic-3-2) |
-| November 2023 Q8 | 10 | 8. What is Debt? Discuss kinds of Liability to pay Debt of a Hindu. Explain 'Doctrine of Pious Obligation'. | [R3.4](#topic-3-4) |
-| November 2022 Q1(d) | 5* | (d) Rights of Coparcener | [R3.2](#topic-3-2) |
-| November 2022 Q9 | 10 | 9. Mr. X is businessman having ancestral property in the village Savada. Yesterday he died due to cardiac arrest, leaving behind a Widow and two sons S1 and S2 and daughter D1. As he died without making any will and hence question before the family members is about shares of the individuals in the Joint Hindu Property and how it will be devolved. Suggest suitable advice to them. | [R3.7](#topic-3-7) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers follow this guide, not the exam paper.
 
 Summer 2025 Q8 is in Unit I. For that question open with the HUF, contrast the two schools, then add partition and reunion. The Savada problem is integrated, not two five-mark notes.
 
@@ -751,28 +721,21 @@ Each       1/5 + 1/20 = 1/4      Check: 4 × 1/4 = 1
 
 # Unit IV · Inheritance and succession
 
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2025 Q1(a) | 5* | (a) Disqualifications from inheritance under Hindu Law | [R4.6](#topic-4-6) |
-| Winter 2025 Q1(e) | 5* | (e) Gifts and Will | [R4.4](#topic-4-4) |
-| Winter 2024 Q1(d) | 5* | (d) Gifts and Wills | [R4.4](#topic-4-4) |
-| Winter 2024 Q6 | 10 | 6. Explain Rules of succession to the property of a Hindu Male who dies intestate. | [R4.1](#topic-4-1) |
-| Summer 2025 Q5 | 10† | 5. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ? | [R4.2](#topic-4-2) |
+**Questions in revision order.** Select a cue, or [read the questions in paper order](Hindu-Law-PYQs.md).
 
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+| No. | Cue | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [R4.1](#topic-4-1) | Winter 2024 Q6 | 10 | 6. Explain Rules of succession to the property of a Hindu Male who dies intestate. |
+| 2 | [R4.1](#topic-4-1) | Summer 2024 Q6 | 10 | 6. How property of Hindu Male is devolved according to Hindu Succession Act. |
+| 3 | [R4.2](#topic-4-2) | Summer 2025 Q5 | 10† | 5. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ? |
+| 4 | [R4.3](#topic-4-3) | November 2022 Q8 | 10 | 8. A Hindu Widow inherits property from her husband in 2002 and adopts a son in 2010. Can the adopted boy inherit the property? Explain the concept of inheritance considering the above given facts. |
+| 5 | [R4.4](#topic-4-4) | Winter 2025 Q1(e) | 5* | (e) Gifts and Will |
+| 6 | [R4.4](#topic-4-4) | Winter 2024 Q1(d) | 5* | (d) Gifts and Wills |
+| 7 | [R4.4](#topic-4-4) | Summer 2024 Q1(e) | 5* | (e) Gifts and Wills |
+| 8 | [R4.5](#topic-4-5) | November 2023 Q5 | 10 | 5. What are the Disqualifications from Inheritance under Hindu Succession Act, 1956? |
+| 9 | [R4.6](#topic-4-6) | Winter 2025 Q1(a) | 5* | (a) Disqualifications from inheritance under Hindu Law |
 
-[Start recall](#topic-4-1) · [Cases](#cases-4) · [30 seconds](#recap-4) · [All units](#fast-index)
-
-## Unit IV · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Summer 2024 Q1(e) | 5* | (e) Gifts and Wills | [R4.4](#topic-4-4) |
-| Summer 2024 Q6 | 10 | 6. How property of Hindu Male is devolved according to Hindu Succession Act. | [R4.1](#topic-4-1) |
-| November 2023 Q5 | 10 | 5. What are the Disqualifications from Inheritance under Hindu Succession Act, 1956? | [R4.5](#topic-4-5) |
-| November 2022 Q8 | 10 | 8. A Hindu Widow inherits property from her husband in 2002 and adopts a son in 2010. Can the adopted boy inherit the property? Explain the concept of inheritance considering the above given facts. | [R4.3](#topic-4-3) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers follow this guide, not the exam paper.
 
 The Savada calculation is in Unit III. This unit handles both limbs of Summer 2025 Q5. Winter 2025 Q5 in Unit VI asks for State and central amendments, not female intestacy.
 
@@ -905,37 +868,30 @@ No qualified heir left? → §29, subject to estate obligations
 
 # Unit V · Guardianship, adoption and maintenance
 
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2025 Q1(b) | 5* | (b) Various forms of Adoption | [R5.8](#topic-5-8) |
-| Winter 2025 Q1(c) | 5* | (c) Kinds of Guardian | [R5.1](#topic-5-1) |
-| Winter 2024 Q1(e) | 5* | (e) Powers and Duties of Natural Guardians | [R5.3](#topic-5-3) |
-| Winter 2024 Q3 | 10 | 3. Discuss essential requisites of a valid adoption under the Hindu Adoption and Maintenance Act. | [R5.6](#topic-5-6) |
-| Summer 2025 Q6 | 10 | 6. Who are natural and testamentary guardians of a Hindu minor ? Discuss their rights and obligations. | [R5.4](#topic-5-4) |
-| Summer 2025 Q7 | 10 | 7. Explain the concept of Adoption—who may give and take in adoption. | [R5.7](#topic-5-7) |
-| Summer 2025 Q9 | 10† | 9. Write notes on the following :   (i) Maintenance of a widowed daughter-in-law   (ii) “Dependents” under Hindu Adoptions and Maintenance Act | [R5.12](#topic-5-12) |
-| Summer 2024 Q1(a) | 5* | (a) Maintenance of dependants | [R5.14](#topic-5-14) |
-| Summer 2024 Q1(f) | 5* | (f) Powers and Duties of Testamentary Guardians. | [R5.5](#topic-5-5) |
+**Questions in revision order.** Select a cue, or [read the questions in paper order](Hindu-Law-PYQs.md).
 
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+| No. | Cue | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [R5.1](#topic-5-1) | Winter 2025 Q1(c) | 5* | (c) Kinds of Guardian |
+| 2 | [R5.2](#topic-5-2) | Summer 2024 Q8 | 10 | 8. What are various kinds of Guardians ? Explain the powers and Duties of Natural Guardian. |
+| 3 | [R5.2](#topic-5-2) | November 2023 Q6 | 10 | 6. Explain various kinds of Guardians, their Powers and Duties under Hindu Minority and Guardianship Act, 1956. |
+| 4 | [R5.3](#topic-5-3) | Winter 2024 Q1(e) | 5* | (e) Powers and Duties of Natural Guardians |
+| 5 | [R5.4](#topic-5-4) | Summer 2025 Q6 | 10 | 6. Who are natural and testamentary guardians of a Hindu minor ? Discuss their rights and obligations. |
+| 6 | [R5.5](#topic-5-5) | Summer 2024 Q1(f) | 5* | (f) Powers and Duties of Testamentary Guardians. |
+| 7 | [R5.6](#topic-5-6) | Winter 2024 Q3 | 10 | 3. Discuss essential requisites of a valid adoption under the Hindu Adoption and Maintenance Act. |
+| 8 | [R5.6](#topic-5-6) | Summer 2024 Q2 | 10 | 2. What are conditions of a valid adoption under Hindu Adoption and Maintenance Act, 1956 ? |
+| 9 | [R5.6](#topic-5-6) | November 2022 Q4 | 10 | 4. What are the requisites of valid adoption? Explain. |
+| 10 | [R5.7](#topic-5-7) | Summer 2025 Q7 | 10 | 7. Explain the concept of Adoption—who may give and take in adoption. |
+| 11 | [R5.8](#topic-5-8) | Winter 2025 Q1(b) | 5* | (b) Various forms of Adoption |
+| 12 | [R5.9](#topic-5-9) | November 2023 Q1(f) | 5* | (f) Capacity of Hindu Female to take in Adoption. |
+| 13 | [R5.10](#topic-5-10) | November 2023 Q9 | 10 | 9. A Hindu male of 40 years age adopts a daughter of Age 20 years, while he has a daughter's daughter living at the time of adoption. Is the adoption valid? Justify your answer with the help of Legal provisions. |
+| 14 | [R5.11](#topic-5-11) | Summer 2024 Q7 | 10 | 7. Explain the concept of maintenance. In which circumstances wife is entitled to maintenance by residing separate from Husband. |
+| 15 | [R5.11](#topic-5-11) | November 2022 Q6 | 10 | 6. Describe in detail the provisions relating to maintenance of wife under Hindu Adoption and Maintenance Act, 1956. |
+| 16 | [R5.12](#topic-5-12) | Summer 2025 Q9 | 10† | 9. Write notes on the following :   (i) Maintenance of a widowed daughter-in-law   (ii) “Dependents” under Hindu Adoptions and Maintenance Act |
+| 17 | [R5.13](#topic-5-13) | November 2022 Q1(e) | 5* | (e) Dependents |
+| 18 | [R5.14](#topic-5-14) | Summer 2024 Q1(a) | 5* | (a) Maintenance of dependants |
 
-[Start recall](#topic-5-1) · [Cases](#cases-5) · [30 seconds](#recap-5) · [All units](#fast-index)
-
-## Unit V · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Summer 2024 Q2 | 10 | 2. What are conditions of a valid adoption under Hindu Adoption and Maintenance Act, 1956 ? | [R5.6](#topic-5-6) |
-| Summer 2024 Q7 | 10 | 7. Explain the concept of maintenance. In which circumstances wife is entitled to maintenance by residing separate from Husband. | [R5.11](#topic-5-11) |
-| Summer 2024 Q8 | 10 | 8. What are various kinds of Guardians ? Explain the powers and Duties of Natural Guardian. | [R5.2](#topic-5-2) |
-| November 2023 Q1(f) | 5* | (f) Capacity of Hindu Female to take in Adoption. | [R5.9](#topic-5-9) |
-| November 2023 Q6 | 10 | 6. Explain various kinds of Guardians, their Powers and Duties under Hindu Minority and Guardianship Act, 1956. | [R5.2](#topic-5-2) |
-| November 2023 Q9 | 10 | 9. A Hindu male of 40 years age adopts a daughter of Age 20 years, while he has a daughter's daughter living at the time of adoption. Is the adoption valid? Justify your answer with the help of Legal provisions. | [R5.10](#topic-5-10) |
-| November 2022 Q1(e) | 5* | (e) Dependents | [R5.13](#topic-5-13) |
-| November 2022 Q4 | 10 | 4. What are the requisites of valid adoption? Explain. | [R5.6](#topic-5-6) |
-| November 2022 Q6 | 10 | 6. Describe in detail the provisions relating to maintenance of wife under Hindu Adoption and Maintenance Act, 1956. | [R5.11](#topic-5-11) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers follow this guide, not the exam paper.
 
 For the winter multi-Act maintenance essays see Unit II. The pious-obligation and relation-back pair appears in Unit III; the 2002/2010 inheritance problem is in Unit IV.
 
@@ -1191,28 +1147,21 @@ Who received property? → contribution + statutory limit
 
 # Unit VI · Family Courts, reform and dispute resolution
 
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2025 Q1(d) | 5* | (d) Role of Conciliation in family disputes | [R6.3](#topic-6-3) |
-| Winter 2025 Q5 | 10 | 5. Discuss recent State and Central Amendments to the Hindu Succession Act. | [R6.6](#topic-6-6) |
-| Winter 2025 Q7 | 10 | 7. Examine the need for a Uniform Civil Code in India. Discuss various challenges in its implementation. | [R6.5](#topic-6-5) |
-| Winter 2025 Q8 | 10 | 8. Write salient features of the Family Courts Act, 1984. | [R6.1](#topic-6-1) |
-| Winter 2024 Q1(f) | 5* | (f) Role of NGO and LOK-ADALAT in Disputes relating to Marriage and Divorce. | [R6.4](#topic-6-4) |
+**Questions in revision order.** Select a cue, or [read the questions in paper order](Hindu-Law-PYQs.md).
 
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+| No. | Cue | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [R6.1](#topic-6-1) | Winter 2025 Q8 | 10 | 8. Write salient features of the Family Courts Act, 1984. |
+| 2 | [R6.1](#topic-6-1) | Winter 2024 Q8 | 10 | 8. Write a detailed note on Salient Features of Family Court Act, 1984. |
+| 3 | [R6.2](#topic-6-2) | November 2022 Q7 | 10 | 7. What are the special features of Family Courts Act, 1984? Under which Section of the Act, Family Court law jurisdiction? Elaborate it. |
+| 4 | [R6.3](#topic-6-3) | Winter 2025 Q1(d) | 5* | (d) Role of Conciliation in family disputes |
+| 5 | [R6.4](#topic-6-4) | Winter 2024 Q1(f) | 5* | (f) Role of NGO and LOK-ADALAT in Disputes relating to Marriage and Divorce. |
+| 6 | [R6.5](#topic-6-5) | Winter 2025 Q7 | 10 | 7. Examine the need for a Uniform Civil Code in India. Discuss various challenges in its implementation. |
+| 7 | [R6.5](#topic-6-5) | Summer 2024 Q9 | 10 | 9. Write an exhaustive note on need for Uniform Civil Code in India. |
+| 8 | [R6.5](#topic-6-5) | November 2023 Q7 | 10 | 7. Write an exhaustive note on Uniform Civil Code and its need in Indian Society. |
+| 9 | [R6.6](#topic-6-6) | Winter 2025 Q5 | 10 | 5. Discuss recent State and Central Amendments to the Hindu Succession Act. |
 
-[Start recall](#topic-6-1) · [Cases](#cases-6) · [30 seconds](#recap-6) · [All units](#fast-index)
-
-## Unit VI · previous questions, continued
-
-| Paper | Marks | Question as transcribed | Cue |
-| --- | --- | --- | --- |
-| Winter 2024 Q8 | 10 | 8. Write a detailed note on Salient Features of Family Court Act, 1984. | [R6.1](#topic-6-1) |
-| Summer 2024 Q9 | 10 | 9. Write an exhaustive note on need for Uniform Civil Code in India. | [R6.5](#topic-6-5) |
-| November 2023 Q7 | 10 | 7. Write an exhaustive note on Uniform Civil Code and its need in Indian Society. | [R6.5](#topic-6-5) |
-| November 2022 Q7 | 10 | 7. What are the special features of Family Courts Act, 1984? Under which Section of the Act, Family Court law jurisdiction? Elaborate it. | [R6.2](#topic-6-2) |
-
-**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers are revision cues, not sections.
+**5\*** = inferred from the compulsory short-note total. **10†** = two distinct notes or limbs sharing ten marks; prepare five each, not a printed individual split. Other main questions carry ten marks each. R numbers follow this guide, not the exam paper.
 
 For Summer 2025 Q5, use both the central reform and female succession notes in Unit IV. Do not substitute the State comparison essay for that second limb.
 

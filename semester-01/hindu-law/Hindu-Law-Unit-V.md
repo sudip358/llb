@@ -1,51 +1,63 @@
-<a id="pyqs"></a>
-
 # Unit V · Guardianship, adoption and maintenance
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+**Start with [5.1.1 Kinds of guardian](#a5-1-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| Winter 2025 Q1(b) | 5* | (b) Various forms of Adoption | [5.2.1B](#a5-2-1b) |
-| Winter 2025 Q1(c) | 5* | (c) Kinds of Guardian | [5.1.1](#a5-1-1) |
-| Winter 2025 Q9 | 10 | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. | [5.2.3C](#a5-2-3c) |
-| Winter 2024 Q1(e) | 5* | (e) Powers and Duties of Natural Guardians | [5.1.3](#a5-1-3) |
-| Winter 2024 Q3 | 10 | 3. Discuss essential requisites of a valid adoption under the Hindu Adoption and Maintenance Act. | [5.2.1](#a5-2-1) |
-| Winter 2024 Q5 | 10 | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. | [5.2.3C](#a5-2-3c) |
-| Summer 2025 Q3 | 10 | 3. Explain doctrine of pious obligation and doctrine of relation back. | [5.2.2A](#a5-2-2a), [5.2.2B](#a5-2-2b) |
-| Summer 2025 Q6 | 10 | 6. Who are natural and testamentary guardians of a Hindu minor ? Discuss their rights and obligations. | [5.1.4](#a5-1-4) |
+<a id="lessons"></a>
 
-**Marks:** 5* is inferred from the compulsory short-note total. Main questions carry 10 marks each. Numbers in the answer column are lesson links, not statutory sections.
+## 25 answers in lesson order
 
-## Questions · continued
+| Topic | Full answers in order |
+| --- | --- |
+| Ch. 1 · Guardians | [5.1.1 Kinds of guardian](#a5-1-1) · [5.1.2 Guardians and their powers](#a5-1-2) · [5.1.3 Natural guardian](#a5-1-3) |
+| Ch. 1 · Other guardians | [5.1.4 Natural vs. testamentary](#a5-1-4) · [5.1.4A Testamentary guardian](#a5-1-4a) · [5.1.5 De facto guardian](#a5-1-5) |
+| Ch. 2 · Adoption | [5.2.1 Valid adoption](#a5-2-1) · [5.2.1A Giving and taking in adoption](#a5-2-1a) · [5.2.1B Forms of adoption](#a5-2-1b) · [5.2.1C Female adopter](#a5-2-1c) · [5.2.1D 40/20 adoption problem](#a5-2-1d) |
+| Ch. 2 · Effects | [5.2.2 Effects of adoption](#a5-2-2) · [5.2.2A Pious obligation](#a5-2-2a) · [5.2.2B Relation back](#a5-2-2b) · [5.2.2C Widow and adoption](#a5-2-2c) |
+| Ch. 2 · Maintenance | [5.2.3 Wife living separately](#a5-2-3) · [5.2.3A Widowed daughter-in-law](#a5-2-3a) · [5.2.3B Children and parents](#a5-2-3b) · [5.2.3C Wife’s maintenance](#a5-2-3c) |
+| Ch. 2 · Dependants | [5.2.4 Who is a dependant?](#a5-2-4) · [5.2.4A Maintenance of dependants](#a5-2-4a) · [5.2.5 Amount of maintenance](#a5-2-5) |
+| Ch. 2 · Other remedies | [5.2.6 Debts and transfers](#a5-2-6) · [5.2.7 Summary maintenance](#a5-2-7) · [5.2.8 Overlapping remedies](#a5-2-8) |
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| Summer 2025 Q7 | 10 | 7. Explain the concept of Adoption—who may give and take in adoption. | [5.2.1A](#a5-2-1a) |
-| Summer 2025 Q9 | 10 | 9. Write notes on the following :   (i) Maintenance of a widowed daughter-in-law   (ii) “Dependents” under Hindu Adoptions and Maintenance Act | [5.2.3A](#a5-2-3a), [5.2.4](#a5-2-4) |
-| Summer 2024 Q1(a) | 5* | (a) Maintenance of dependants | [5.2.4A](#a5-2-4a) |
-| Summer 2024 Q1(f) | 5* | (f) Powers and Duties of Testamentary Guardians. | [5.1.4A](#a5-1-4a) |
-| Summer 2024 Q2 | 10 | 2. What are conditions of a valid adoption under Hindu Adoption and Maintenance Act, 1956 ? | [5.2.1](#a5-2-1) |
-| Summer 2024 Q7 | 10 | 7. Explain the concept of maintenance. In which circumstances wife is entitled to maintenance by residing separate from Husband. | [5.2.3](#a5-2-3) |
-| Summer 2024 Q8 | 10 | 8. What are various kinds of Guardians ? Explain the powers and Duties of Natural Guardian. | [5.1.2](#a5-1-2) |
-| November 2023 Q1(f) | 5* | (f) Capacity of Hindu Female to take in Adoption. | [5.2.1C](#a5-2-1c) |
+Letters such as **A** and **B** mark other questions or shorter answers on the same topic. Read Chapter 1 (guardianship) before Chapter 2 (adoption and maintenance). For a two-part question, open both lesson links.
 
-## Questions · continued
+<a id="pyqs"></a>
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| November 2023 Q6 | 10 | 6. Explain various kinds of Guardians, their Powers and Duties under Hindu Minority and Guardianship Act, 1956. | [5.1.2](#a5-1-2) |
-| November 2023 Q9 | 10 | 9. A Hindu male of 40 years age adopts a daughter of Age 20 years, while he has a daughter's daughter living at the time of adoption. Is the adoption valid? Justify your answer with the help of Legal provisions. | [5.2.1D](#a5-2-1d) |
-| November 2022 Q1(e) | 5* | (e) Dependents | [5.2.4](#a5-2-4) |
-| November 2022 Q4 | 10 | 4. What are the requisites of valid adoption? Explain. | [5.2.1](#a5-2-1) |
-| November 2022 Q6 | 10 | 6. Describe in detail the provisions relating to maintenance of wife under Hindu Adoption and Maintenance Act, 1956. | [5.2.3](#a5-2-3) |
-| November 2022 Q8 | 10 | 8. A Hindu Widow inherits property from her husband in 2002 and adopts a son in 2010. Can the adopted boy inherit the property? Explain the concept of inheritance considering the above given facts. | [5.2.2C](#a5-2-2c) |
+## 22 previous questions in lesson order
+
+**No.** is the order to follow. **Paper** keeps the original exam number. Practice-only lessons are not in this table. [Read the original papers in order](Hindu-Law-PYQs.md).
+
+| No. | Lesson | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [5.1.1](#a5-1-1) | Winter 2025 Q1(c) | 5* | (c) Kinds of Guardian |
+| 2 | [5.1.2](#a5-1-2) | Summer 2024 Q8 | 10 | 8. What are various kinds of Guardians ? Explain the powers and Duties of Natural Guardian. |
+| 3 | [5.1.2](#a5-1-2) | November 2023 Q6 | 10 | 6. Explain various kinds of Guardians, their Powers and Duties under Hindu Minority and Guardianship Act, 1956. |
+| 4 | [5.1.3](#a5-1-3) | Winter 2024 Q1(e) | 5* | (e) Powers and Duties of Natural Guardians |
+| 5 | [5.1.4](#a5-1-4) | Summer 2025 Q6 | 10 | 6. Who are natural and testamentary guardians of a Hindu minor ? Discuss their rights and obligations. |
+| 6 | [5.1.4A](#a5-1-4a) | Summer 2024 Q1(f) | 5* | (f) Powers and Duties of Testamentary Guardians. |
+| 7 | [5.2.1](#a5-2-1) | Winter 2024 Q3 | 10 | 3. Discuss essential requisites of a valid adoption under the Hindu Adoption and Maintenance Act. |
+| 8 | [5.2.1](#a5-2-1) | Summer 2024 Q2 | 10 | 2. What are conditions of a valid adoption under Hindu Adoption and Maintenance Act, 1956 ? |
+| 9 | [5.2.1](#a5-2-1) | November 2022 Q4 | 10 | 4. What are the requisites of valid adoption? Explain. |
+| 10 | [5.2.1A](#a5-2-1a) | Summer 2025 Q7 | 10 | 7. Explain the concept of Adoption—who may give and take in adoption. |
+| 11 | [5.2.1B](#a5-2-1b) | Winter 2025 Q1(b) | 5* | (b) Various forms of Adoption |
+| 12 | [5.2.1C](#a5-2-1c) | November 2023 Q1(f) | 5* | (f) Capacity of Hindu Female to take in Adoption. |
+| 13 | [5.2.1D](#a5-2-1d) | November 2023 Q9 | 10 | 9. A Hindu male of 40 years age adopts a daughter of Age 20 years, while he has a daughter's daughter living at the time of adoption. Is the adoption valid? Justify your answer with the help of Legal provisions. |
+| 14 | [5.2.2A](#a5-2-2a), [5.2.2B](#a5-2-2b) | Summer 2025 Q3 | 10 | 3. Explain doctrine of pious obligation and doctrine of relation back. |
+| 15 | [5.2.2C](#a5-2-2c) | November 2022 Q8 | 10 | 8. A Hindu Widow inherits property from her husband in 2002 and adopts a son in 2010. Can the adopted boy inherit the property? Explain the concept of inheritance considering the above given facts. |
+| 16 | [5.2.3](#a5-2-3) | Summer 2024 Q7 | 10 | 7. Explain the concept of maintenance. In which circumstances wife is entitled to maintenance by residing separate from Husband. |
+| 17 | [5.2.3](#a5-2-3) | November 2022 Q6 | 10 | 6. Describe in detail the provisions relating to maintenance of wife under Hindu Adoption and Maintenance Act, 1956. |
+| 18 | [5.2.3A](#a5-2-3a), [5.2.4](#a5-2-4) | Summer 2025 Q9 | 10 | 9. Write notes on the following :   (i) Maintenance of a widowed daughter-in-law   (ii) “Dependents” under Hindu Adoptions and Maintenance Act |
+| 19 | [5.2.3C](#a5-2-3c) | Winter 2025 Q9 | 10 | 9. Describe various legal provisions under which a Hindu wife is entitled to maintenance. |
+| 20 | [5.2.3C](#a5-2-3c) | Winter 2024 Q5 | 10 | 5. Describe Relevant Legal Provisions available to a Hindu Wife to claim Maintenance. |
+| 21 | [5.2.4](#a5-2-4) | November 2022 Q1(e) | 5* | (e) Dependents |
+| 22 | [5.2.4A](#a5-2-4a) | Summer 2024 Q1(a) | 5* | (a) Maintenance of dependants |
+
+**Marks:** 5\* is inferred from the compulsory short-note total. Main questions carry 10 marks each. Practice topics appear in the notes, not in this list.
 
 **How to read:** Winter and Summer 2024–25 are confirmed CBCS NEP. November 2022 and 2023 do not print the scheme. Transcriptions retain unusual wording. Repeated and integrated answers are counted once per question in the subject tracker. Splits of ten marks are study targets only.
 
 Summer 2025 [Q3](#a5-2-2a) and [Q9](#a5-2-3a) each require both parts. The bank prints one total per question. Answer IDs use 5.chapter.topic; letters distinguish separate exam versions. A cross-unit question appears here for offline revision without adding a second tracker row.
+
+---
 
 <a id="sheet"></a>
 
@@ -177,7 +189,9 @@ Actual care alone → no disposal power
 
 **30-second revision:** Under 18; person or property; source of power; welfare.
 
-[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Index](#sheet)
+[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Quick sheet](#sheet)
+
+[All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.1.2 · Guardians and their powers](#a5-1-2)
 
 <a id="a5-1-2"></a>
 
@@ -236,7 +250,9 @@ Sell house → permission first → necessity or clear benefit
 
 **30-second revision:** §4 kinds; §§6–7 parents; §8 permission; §9 will; §§11–13 limits and welfare.
 
-[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Githa Hariharan](https://indiankanoon.org/doc/1241462/) · [Index](#sheet)
+[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Githa Hariharan](https://indiankanoon.org/doc/1241462/) · [Quick sheet](#sheet)
+
+[← 5.1.1](#a5-1-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.1.3 · Natural guardian](#a5-1-3)
 
 <a id="a5-1-3"></a>
 
@@ -281,7 +297,9 @@ If not, ends more than 1 year after 18? → permission
 
 **30-second revision:** Benefit; permission; voidable; no personal promise; welfare.
 
-[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Index](#sheet)
+[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
+
+[← 5.1.2](#a5-1-2) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.1.4 · Natural vs. testamentary](#a5-1-4)
 
 <a id="a5-1-4"></a>
 
@@ -335,7 +353,9 @@ Effective appointment → Act + will + welfare
 
 **30-second revision:** Eligibility; timing; revival; §8 limits; paramount welfare.
 
-[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Githa Hariharan](https://indiankanoon.org/doc/1241462/) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Index](#sheet)
+[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Githa Hariharan](https://indiankanoon.org/doc/1241462/) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Quick sheet](#sheet)
+
+[← 5.1.3](#a5-1-3) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.1.4A · Testamentary guardian](#a5-1-4a)
 
 <a id="a5-1-4a"></a>
 
@@ -380,7 +400,9 @@ Authority limited by both Act and will
 
 **30-second revision:** §9 appointment; §8 limits; §13 welfare.
 
-[Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Index](#sheet)
+[Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Quick sheet](#sheet)
+
+[← 5.1.4](#a5-1-4) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.1.5 · De facto guardian](#a5-1-5)
 
 <a id="a5-1-5"></a>
 
@@ -428,7 +450,9 @@ Mere factual manager → §11 no authority from care alone
 
 **30-second revision:** Actual care ≠ authority; §§8, 11, 12, 13.
 
-[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Madhegowda](https://indiankanoon.org/doc/336626/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Index](#sheet)
+[Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Madhegowda](https://indiankanoon.org/doc/336626/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
+
+[← 5.1.4A](#a5-1-4a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.1 · Valid adoption](#a5-2-1)
 
 <a id="a5-2-1"></a>
 
@@ -490,7 +514,9 @@ Other conditions 11 → effects 12 only if valid
 
 **30-second revision:** 5 void; 6 checklist; 7–9 adults; 10 child; 11 process.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Lakshman Singh](https://indiankanoon.org/doc/1008889/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Lakshman Singh](https://indiankanoon.org/doc/1008889/) · [Quick sheet](#sheet)
+
+[← 5.1.5](#a5-1-5) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.1A · Giving and taking in adoption](#a5-2-1a)
 
 <a id="a5-2-1a"></a>
 
@@ -542,7 +568,9 @@ Both sides + eligible child → actual transfer
 
 **30-second revision:** Mother and father equal; guardian needs permission; adoption is not a private sale.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Quick sheet](#sheet)
+
+[← 5.2.1](#a5-2-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.1B · Forms of adoption](#a5-2-1b)
 
 <a id="a5-2-1b"></a>
 
@@ -588,7 +616,9 @@ Care alone ≠ adoption
 
 **30-second revision:** Dattaka widespread; Kritrima Mithila; statutory compliance now.
 
-[Brijendra Singh](https://indiankanoon.org/doc/452836/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [JJ Act §56](https://indiankanoon.org/doc/14737599/) · [Shabnam Hashmi](https://indiankanoon.org/doc/105818923/) · [Index](#sheet)
+[Brijendra Singh](https://indiankanoon.org/doc/452836/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [JJ Act §56](https://indiankanoon.org/doc/14737599/) · [Shabnam Hashmi](https://indiankanoon.org/doc/105818923/) · [Quick sheet](#sheet)
+
+[← 5.2.1A](#a5-2-1a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.1C · Female adopter](#a5-2-1c)
 
 <a id="a5-2-1c"></a>
 
@@ -631,7 +661,9 @@ Consent cannot cure the missing year
 
 **30-second revision:** Adult; sound mind; husband’s consent or exception; §11.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
+
+[← 5.2.1B](#a5-2-1b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.1D · 40/20 adoption problem](#a5-2-1d)
 
 <a id="a5-2-1d"></a>
 
@@ -683,7 +715,9 @@ Daughter’s daughter ≠ son’s daughter: no bar by itself
 
 **30-second revision:** §10(iv) age; §11(ii) precise relative; §11(iii) gap; §5 void.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Quick sheet](#sheet)
+
+[← 5.2.1C](#a5-2-1c) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.2 · Effects of adoption](#a5-2-2)
 
 <a id="a5-2-2"></a>
 
@@ -725,7 +759,9 @@ Do not divest earlier owners
 
 **30-second revision:** Birth-family marriage limits remain. The child and others keep existing property rights. A valid adoption is final.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
+
+[← 5.2.1D](#a5-2-1d) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.2A · Pious obligation](#a5-2-2a)
 
 <a id="a5-2-2a"></a>
 
@@ -768,7 +804,9 @@ New debt → no piety-only recovery
 
 **30-second revision:** Who owed the debt? How did it arise? Check the 2005 change and any separate legal duty to pay.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Quick sheet](#sheet)
+
+[← 5.2.2](#a5-2-2) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.2B · Relation back](#a5-2-2b)
 
 <a id="a5-2-2b"></a>
 
@@ -811,7 +849,9 @@ Future intestacy → child may qualify as an heir
 
 **30-second revision:** Old law could look back to the husband’s death. HAMA §12 starts at adoption. Section 12(c) protects existing ownership.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
+
+[← 5.2.2A](#a5-2-2a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.2C · Widow and adoption](#a5-2-2c)
 
 <a id="a5-2-2c"></a>
 
@@ -869,7 +909,9 @@ No reopening of 2002 → later death: test will or intestacy
 
 **30-second revision:** HSA 14; HAMA 12(c) and 13; HSA 15–16; two estates.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
+
+[← 5.2.2B](#a5-2-2b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.3 · Wife living separately](#a5-2-3)
 
 <a id="a5-2-3"></a>
 
@@ -925,7 +967,9 @@ Check §18(3) bars → assess amount under §23
 
 **30-second revision:** Desertion, cruelty, another living wife, concubine, husband’s conversion or another good reason. Then check §18(3).
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Tulasamma](https://indiankanoon.org/doc/485394/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Tulasamma](https://indiankanoon.org/doc/485394/) · [Quick sheet](#sheet)
+
+[← 5.2.2C](#a5-2-2c) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.3A · Widowed daughter-in-law](#a5-2-3a)
 
 <a id="a5-2-3a"></a>
 
@@ -971,7 +1015,9 @@ Remarriage → §19 obligation ends
 
 **30-second revision:** Need; other sources; property in possession; no share; remarriage.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
+
+[← 5.2.3](#a5-2-3) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.3B · Children and parents](#a5-2-3b)
 
 <a id="a5-2-3b"></a>
 
@@ -1018,7 +1064,9 @@ Aged or infirm parent without means → §20(3)
 
 **30-second revision:** Child; unmarried daughter; parent; childless stepmother; right forum.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Quick sheet](#sheet)
+
+[← 5.2.3A](#a5-2-3a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.3C · Wife’s maintenance](#a5-2-3c)
 
 <a id="a5-2-3c"></a>
 
@@ -1079,7 +1127,9 @@ Second forum → consider adjustment → no double recovery
 
 **30-second revision:** HAMA 18; HMA 24–25; BNSS 144; DV Act 20; Rajnesh disclosure.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [DV Act §20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Index](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [DV Act §20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Quick sheet](#sheet)
+
+[← 5.2.3B](#a5-2-3b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.4 · Who is a dependant?](#a5-2-4)
 
 <a id="a5-2-4"></a>
 
@@ -1128,7 +1178,9 @@ How much? → §23
 
 **30-second revision:** Parents; widow; specified descendants; widowed relatives; outside-marriage children.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
+
+[← 5.2.3C](#a5-2-3c) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.4A · Maintenance of dependants](#a5-2-4a)
 
 <a id="a5-2-4a"></a>
 
@@ -1173,7 +1225,9 @@ Shares 6:3 → contribution 2:1 → §23 amount
 
 **30-second revision:** List, no share, estate, proportion, exception.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
+
+[← 5.2.4](#a5-2-4) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.5 · Amount of maintenance](#a5-2-5)
 
 <a id="a5-2-5"></a>
 
@@ -1214,7 +1268,9 @@ Material change → consider §25 variation
 
 **30-second revision:** 23 factors; 24 status; 25 changes.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Quick sheet](#sheet)
+
+[← 5.2.4A](#a5-2-4a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.6 · Debts and transfers](#a5-2-6)
 
 <a id="a5-2-6"></a>
 
@@ -1256,7 +1312,9 @@ Paid without notice → protected under §28
 
 **30-second revision:** 26 debts; 27 charge; 28 transferee.
 
-[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Index](#sheet)
+[Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
+
+[← 5.2.5](#a5-2-5) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.7 · Summary maintenance](#a5-2-7)
 
 <a id="a5-2-7"></a>
 
@@ -1297,7 +1355,9 @@ Sufficient means + neglect + eligible claimant → possible order
 
 **30-second revision:** 125 then, 144 now; eligibility, need, neglect and disclosure.
 
-[BNSS §144](https://indiankanoon.org/doc/82660350/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Index](#sheet)
+[BNSS §144](https://indiankanoon.org/doc/82660350/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Quick sheet](#sheet)
+
+[← 5.2.6](#a5-2-6) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.8 · Overlapping remedies](#a5-2-8)
 
 <a id="a5-2-8"></a>
 
@@ -1350,7 +1410,9 @@ Existing order needs change? → approach proper forum
 
 **30-second revision:** Disclose earlier orders, adjust overlapping amounts, check the start date and choose the right court.
 
-[Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Index](#sheet)
+[Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
+
+[← 5.2.7](#a5-2-7) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: Unit VI](Hindu-Law-Unit-VI.md#a6-1-1)
 
 # Whose authority? Compare three sales
 

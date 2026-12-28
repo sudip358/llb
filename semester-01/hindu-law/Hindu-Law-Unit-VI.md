@@ -1,34 +1,48 @@
-<a id="pyqs"></a>
-
 # Unit VI · Family Courts, reform and dispute resolution
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+**Start with [6.1.1 Family Courts Act](#a6-1-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| Winter 2025 Q1(d) | 5* | (d) Role of Conciliation in family disputes | [6.1.3](#a6-1-3) |
-| Winter 2025 Q5 | 10 | 5. Discuss recent State and Central Amendments to the Hindu Succession Act. | [6.2.1](#a6-2-1) |
-| Winter 2025 Q7 | 10 | 7. Examine the need for a Uniform Civil Code in India. Discuss various challenges in its implementation. | [6.1.5](#a6-1-5) |
-| Winter 2025 Q8 | 10 | 8. Write salient features of the Family Courts Act, 1984. | [6.1.1](#a6-1-1) |
-| Winter 2024 Q1(f) | 5* | (f) Role of NGO and LOK-ADALAT in Disputes relating to Marriage and Divorce. | [6.2.3](#a6-2-3) |
+<a id="lessons"></a>
 
-**Marks:** 5* is inferred from the compulsory short-note total. Main questions carry 10 marks each. Numbers in the answer column are lesson links, not statutory sections.
+## 11 answers in lesson order
 
-## Questions · continued
+| Topic | Full answers in order |
+| --- | --- |
+| Ch. 1 · Family Courts | [6.1.1 Family Courts Act](#a6-1-1) · [6.1.2 Jurisdiction](#a6-1-2) · [6.1.3 Conciliation](#a6-1-3) |
+| Ch. 1 · Procedure and UCC | [6.1.3A Procedure and privacy](#a6-1-3a) · [6.1.4 Appeal and revision](#a6-1-4) · [6.1.5 Uniform Civil Code](#a6-1-5) |
+| Ch. 2 · Reforms | [6.2.1 State and Central reforms](#a6-2-1) · [6.2.1A 2005 amendment](#a6-2-1a) · [6.2.1B Female succession](#a6-2-1b) |
+| Ch. 2 · Settlement | [6.2.2 Lok Adalat](#a6-2-2) · [6.2.3 NGOs and Lok Adalats](#a6-2-3) |
 
-| Paper | Marks | Repository transcription | Answer |
-| --- | --- | --- | --- |
-| Winter 2024 Q8 | 10 | 8. Write a detailed note on Salient Features of Family Court Act, 1984. | [6.1.1](#a6-1-1) |
-| Summer 2025 Q5 | 10 | 5. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ? | [6.2.1A](#a6-2-1a), [6.2.1B](#a6-2-1b) |
-| Summer 2024 Q9 | 10 | 9. Write an exhaustive note on need for Uniform Civil Code in India. | [6.1.5](#a6-1-5) |
-| November 2023 Q7 | 10 | 7. Write an exhaustive note on Uniform Civil Code and its need in Indian Society. | [6.1.5](#a6-1-5) |
-| November 2022 Q7 | 10 | 7. What are the special features of Family Courts Act, 1984? Under which Section of the Act, Family Court law jurisdiction? Elaborate it. | [6.1.2](#a6-1-2) |
+Letters such as **A** and **B** mark other questions or shorter answers on the same topic. Chapter 1 covers Family Courts and the Uniform Civil Code. Chapter 2 covers reforms and settlements.
+
+<a id="pyqs"></a>
+
+## 10 previous questions in lesson order
+
+**No.** is the order to follow. **Paper** keeps the original exam number. Practice-only lessons are not in this table. [Read the original papers in order](Hindu-Law-PYQs.md).
+
+| No. | Lesson | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [6.1.1](#a6-1-1) | Winter 2025 Q8 | 10 | 8. Write salient features of the Family Courts Act, 1984. |
+| 2 | [6.1.1](#a6-1-1) | Winter 2024 Q8 | 10 | 8. Write a detailed note on Salient Features of Family Court Act, 1984. |
+| 3 | [6.1.2](#a6-1-2) | November 2022 Q7 | 10 | 7. What are the special features of Family Courts Act, 1984? Under which Section of the Act, Family Court law jurisdiction? Elaborate it. |
+| 4 | [6.1.3](#a6-1-3) | Winter 2025 Q1(d) | 5* | (d) Role of Conciliation in family disputes |
+| 5 | [6.1.5](#a6-1-5) | Winter 2025 Q7 | 10 | 7. Examine the need for a Uniform Civil Code in India. Discuss various challenges in its implementation. |
+| 6 | [6.1.5](#a6-1-5) | Summer 2024 Q9 | 10 | 9. Write an exhaustive note on need for Uniform Civil Code in India. |
+| 7 | [6.1.5](#a6-1-5) | November 2023 Q7 | 10 | 7. Write an exhaustive note on Uniform Civil Code and its need in Indian Society. |
+| 8 | [6.2.1](#a6-2-1) | Winter 2025 Q5 | 10 | 5. Discuss recent State and Central Amendments to the Hindu Succession Act. |
+| 9 | [6.2.1A](#a6-2-1a), [6.2.1B](#a6-2-1b) | Summer 2025 Q5 | 10 | 5. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ? |
+| 10 | [6.2.3](#a6-2-3) | Winter 2024 Q1(f) | 5* | (f) Role of NGO and LOK-ADALAT in Disputes relating to Marriage and Divorce. |
+
+**Marks:** 5\* is inferred from the compulsory short-note total. Main questions carry 10 marks each. Practice topics appear in the notes, not in this list.
 
 **How to read:** Winter and Summer 2024–25 are confirmed CBCS NEP. November 2022 and 2023 do not print the scheme. Transcriptions retain unusual wording. Repeated and integrated answers are counted once per question in the subject tracker. Splits of ten marks are study targets only.
 
 **Choose the right route:** Q8 in both winter papers asks about the entire Act. November 2022 Q7 also requires all seven heads of the Explanation to Section 7(1). For Summer 2025 Q5 use **both** 6.2.1A and 6.2.1B. These reproduce the Unit IV pair for offline study, not a second paper occurrence.
+
+---
 
 <a id="sheet"></a>
 
@@ -159,7 +173,9 @@ Reasoned order → enforcement
 
 **30-second revision:** 3 sets up, 4 appoints, 7 lists, 8 transfers, 9 helps settlement. Sections 10–18 cover procedure. Section 19 covers challenges.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Index](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
+
+[All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.2 · Jurisdiction](#a6-1-2)
 
 <a id="a6-1-2"></a>
 
@@ -235,7 +251,9 @@ Then check for any other statutory grant
 
 **30-second revision:** Four marriage categories, legitimacy, support and children. Add §7(2), §8 and Abdul Jaleel.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [Index](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [Quick sheet](#sheet)
+
+[← 6.1.1](#a6-1-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.3 · Conciliation](#a6-1-3)
 
 <a id="a6-1-3"></a>
 
@@ -282,7 +300,9 @@ Unsafe → protect first
 
 **30-second revision:** Help, do not force. Try early, pause if needed, keep people safe and decide what remains.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+
+[← 6.1.2](#a6-1-2) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.3A · Procedure and privacy](#a6-1-3a)
 
 <a id="a6-1-3a"></a>
 
@@ -324,7 +344,9 @@ Other evidence → welfare finding → reasons
 
 **30-second revision:** 10 procedure, 11 privacy, 12 experts, 13 lawyers, 14–16 evidence, 17–18 decision and enforcement.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Index](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
+
+[← 6.1.3](#a6-1-3) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.4 · Appeal and revision](#a6-1-4)
 
 <a id="a6-1-4"></a>
 
@@ -367,7 +389,9 @@ Other final contested decision → test §19(1)
 
 **30-second revision:** 19(1) appeal, (2) exceptions, (3) time, (4) limited check, (5) other routes barred, (6) number of judges.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Bombay HC Full Bench](https://indiankanoon.org/doc/70905829/) · [Index](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Bombay HC Full Bench](https://indiankanoon.org/doc/70905829/) · [Quick sheet](#sheet)
+
+[← 6.1.3A](#a6-1-3a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.5 · Uniform Civil Code](#a6-1-5)
 
 <a id="a6-1-5"></a>
 
@@ -432,7 +456,9 @@ Consultation → legislation → fair implementation
 
 **30-second revision:** 44 sets the goal, 37 guides lawmakers, 14–15 protect equality, 21 protects freedom, 25 protects faith. In Sarla Mudgal, conversion did not end the first marriage.
 
-[Article 44](https://indiankanoon.org/doc/1406604/) · [Article 37](https://indiankanoon.org/doc/76375/) · [Constitution](https://indiankanoon.org/doc/237570/) · [Sarla Mudgal](https://indiankanoon.org/doc/733037/) · [PIB · Uttarakhand](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2096679) · [Index](#sheet)
+[Article 44](https://indiankanoon.org/doc/1406604/) · [Article 37](https://indiankanoon.org/doc/76375/) · [Constitution](https://indiankanoon.org/doc/237570/) · [Sarla Mudgal](https://indiankanoon.org/doc/733037/) · [PIB · Uttarakhand](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2096679) · [Quick sheet](#sheet)
+
+[← 6.1.4](#a6-1-4) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.2.1 · State and Central reforms](#a6-2-1)
 
 <a id="a6-2-1"></a>
 
@@ -495,7 +521,9 @@ Existing coparcenary? → test saved transactions
 
 **30-second revision:** State examples, Maharashtra §§29-A to 29-C, central §6, protected transactions, deleted sections, Vineeta.
 
-[Maharashtra 1994 Act](https://prsindia.org/files/bills_acts/acts_states/maharashtra/1994/1994MH40.pdf) · [State reform background](https://indiankanoon.org/doc/1833078/) · [Kerala 1975 Act](https://indiankanoon.org/doc/137210085/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Index](#sheet)
+[Maharashtra 1994 Act](https://prsindia.org/files/bills_acts/acts_states/maharashtra/1994/1994MH40.pdf) · [State reform background](https://indiankanoon.org/doc/1833078/) · [Kerala 1975 Act](https://indiankanoon.org/doc/137210085/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
+
+[← 6.1.5](#a6-1-5) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.2.1A · 2005 amendment](#a6-2-1a)
 
 <a id="a6-2-1a"></a>
 
@@ -540,7 +568,9 @@ A married daughter asks to divide existing coparcenary property. Under the new S
 
 **30-second revision:** 6 replaced; 23 and 24 omitted; new Schedule; 30 clarified.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
+
+[← 6.2.1](#a6-2-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.2.1B · Female succession](#a6-2-1b)
 
 <a id="a6-2-1b"></a>
 
@@ -586,7 +616,9 @@ Other property → apply §15(1)
 
 **30-second revision:** §15 ranks heirs; §16 divides shares. For §15(2), rule out surviving children and children of any predeceased son or daughter.
 
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/) · [Index](#sheet)
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/) · [Quick sheet](#sheet)
+
+[← 6.2.1A](#a6-2-1a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.2.2 · Lok Adalat](#a6-2-2)
 
 <a id="a6-2-2"></a>
 
@@ -635,7 +667,9 @@ No agreement → ordinary court route
 
 **30-second revision:** 19 sets up, 20 sends cases, 21 makes the award binding. No agreement, no imposed result.
 
-[Legal Services Authorities Act §19](https://indiankanoon.org/doc/17104795/) · [LSAA §20](https://indiankanoon.org/doc/74943406/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Jalour Singh](https://indiankanoon.org/doc/483834/) · [Index](#sheet)
+[Legal Services Authorities Act §19](https://indiankanoon.org/doc/17104795/) · [LSAA §20](https://indiankanoon.org/doc/74943406/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Jalour Singh](https://indiankanoon.org/doc/483834/) · [Quick sheet](#sheet)
+
+[← 6.2.1B](#a6-2-1b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.2.3 · NGOs and Lok Adalats](#a6-2-3)
 
 <a id="a6-2-3"></a>
 
@@ -679,7 +713,9 @@ Divorce petition → competent court only
 
 **30-second revision:** NGO support, voluntary settlement, Regulation 10(2), court order for divorce.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Legal Services Authorities Act §19](https://indiankanoon.org/doc/17104795/) · [LSAA §20](https://indiankanoon.org/doc/74943406/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Index](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Legal Services Authorities Act §19](https://indiankanoon.org/doc/17104795/) · [LSAA §20](https://indiankanoon.org/doc/74943406/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+
+[← 6.2.2](#a6-2-2) · [All lessons](#lessons) · [Questions](#pyqs) · [All six units](README.md#study-start)
 
 # How to choose the right forum
 

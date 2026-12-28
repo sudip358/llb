@@ -1,33 +1,45 @@
 # Hindu Law · Unit I · Sources and schools
 
-**RTMNU · Semester I · Study edition: 1.1–1.9, including short notes**
+**RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[One-page revision](#sheet) · [Videos](#videos) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
+**Start with [1.1 Nature of Hindu Law](#nature)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Cases](#unit-cases) · [Subject guide](README.md)
 
-[Schools · 10 marks](#schools) · [Migration](#migration) · [Schools · 5 marks](#schools-short) · [Dayabhaga · 5 marks](#dayabhaga)
+<a id="lessons"></a>
 
-[Nature](#nature) · [Concept of Hindu](#concept) · [Application](#application) · [Factum Valet](#factum-valet) · [Unit cases](#unit-cases)
+## 12 answers in lesson order
 
-## Previous questions · 13 entries
+| Topic | Full answers in order |
+| --- | --- |
+| Basics | [1.1 Nature of Hindu Law](#nature) · [1.2 Who is a Hindu?](#concept) |
+| Sources and custom | [1.3 Sources](#sources) · [1.3A Modern sources](#modern) · [1.4–1.5 Customs](#custom) ([validity](#validity)) · [1.4A Custom · short note](#custom-short) |
+| Schools and property | [1.6–1.7 Schools](#schools) ([migration](#migration)) · [1.6A Schools · short note](#schools-short) · [1.6B Dayabhaga](#dayabhaga) · [1.7A HUF, partition and reunion](#a1-7a) |
+| Application and maxim | [1.8 Application](#application) · [1.9 Factum Valet](#factum-valet) |
 
-Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 marks are inferred. Q8 is integrated below; its shared mapping does not count twice.
+Letters such as **A** and **B** mark other questions or shorter answers on the same topic. Lessons 1.1 and 1.8 are practice topics, so the first past question is 1.2. Summer 2025 Q8 is shared with Unit III and counts once.
 
-| Paper | Question | Marks | Coverage |
-|---|---|---|---|
-| Winter 2025 Q1(f) | (f) Custom as a source of Hindu Law | 5 inferred | [1.4A](#custom-short) |
-| Winter 2025 Q2 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 total | [1.6–1.7](#schools) |
-| Winter 2024 Q1(a) | (a) Concept of Hindu | 5 inferred | [1.2](#concept) |
-| Winter 2024 Q2 | 2. Describe various sources of Hindu Law. | 10 total | [1.3](#sources) |
-| Summer 2025 Q1(a) | (a) Modern sources of Hindu Law | 5 inferred | [1.3A](#modern) |
-| Summer 2025 Q1(f) | (f) Dayabhaga school of Hindu Law. | 5 inferred | [1.6B](#dayabhaga) |
-| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | 10 total | [1.7A](#a1-7a) |
-| Summer 2024 Q4 | 4. Describe various sources of Hindu Law. | 10 total | [1.3](#sources) |
-| November 2023 Q1(a) | (a) Schools of HINDU LAW. | 5 inferred | [1.6A](#schools-short) |
-| November 2023 Q2 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | 10 total | [1.4–1.5](#custom) |
-| November 2022 Q1(f) | (f) Doctrine of Factum Valet. | 5 inferred | [1.9](#factum-valet) |
-| November 2022 Q2 | 2. Explain in detail the various schools of Hindu Law. | 10 total | [1.6–1.7](#schools) |
-| November 2022 Q3 | 3. Describe in detail the sources of Hindu Law. | 10 total | [1.3](#sources) |
+<a id="pyqs"></a>
 
+## 13 previous questions in lesson order
+
+**No.** is the order to follow. **Paper** keeps the original exam number. Practice-only lessons are not in this table. [Read the original papers in order](Hindu-Law-PYQs.md).
+
+| No. | Lesson | Paper | Marks | Question |
+| ---: | --- | --- | --- | --- |
+| 1 | [1.2](#concept) | Winter 2024 Q1(a) | 5 inferred | (a) Concept of Hindu |
+| 2 | [1.3](#sources) | Winter 2024 Q2 | 10 total | 2. Describe various sources of Hindu Law. |
+| 3 | [1.3](#sources) | Summer 2024 Q4 | 10 total | 4. Describe various sources of Hindu Law. |
+| 4 | [1.3](#sources) | November 2022 Q3 | 10 total | 3. Describe in detail the sources of Hindu Law. |
+| 5 | [1.3A](#modern) | Summer 2025 Q1(a) | 5 inferred | (a) Modern sources of Hindu Law |
+| 6 | [1.4–1.5](#custom) | November 2023 Q2 | 10 total | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? |
+| 7 | [1.4A](#custom-short) | Winter 2025 Q1(f) | 5 inferred | (f) Custom as a source of Hindu Law |
+| 8 | [1.6–1.7](#schools) | Winter 2025 Q2 | 10 total | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. |
+| 9 | [1.6–1.7](#schools) | November 2022 Q2 | 10 total | 2. Explain in detail the various schools of Hindu Law. |
+| 10 | [1.6A](#schools-short) | November 2023 Q1(a) | 5 inferred | (a) Schools of HINDU LAW. |
+| 11 | [1.6B](#dayabhaga) | Summer 2025 Q1(f) | 5 inferred | (f) Dayabhaga school of Hindu Law. |
+| 12 | [1.7A](#a1-7a) | Summer 2025 Q8 | 10 total | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? |
+| 13 | [1.9](#factum-valet) | November 2022 Q1(f) | 5 inferred | (f) Doctrine of Factum Valet. |
+
+Q1 marks are inferred. November 2022 and 2023 do not state the scheme.
 
 ---
 
@@ -45,7 +57,7 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 
 **Jump to:** [04:00 Shruti and Smriti](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=240s) · [10:30 Modern sources](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=630s)
 
-**First priority:** Start with sources. Both 2024 papers asked the full question. Summer 2025 asked about modern sources. Winter 2025 asked about custom.
+**Revision priority:** Sources. Both 2024 papers asked the full question. Summer 2025 asked about modern sources. Winter 2025 asked about custom.
 
 ```text
                     HINDU LAW
@@ -73,6 +85,479 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 
 **Exam distinction:** [HMA](https://indiankanoon.org/doc/590166/) s. 4 generally replaces old rules on matters the Act covers. But s. 7 allows customary marriage ceremonies and s. 29(2) protects certain rights to divorce by custom. Do not say “custom always wins”.
 
+
+---
+
+<a id="nature"></a>
+
+# 1.1 — Nature of Hindu Law
+
+**Unit I | Sony Notes: Page 1**
+
+## Related topics · practice and past questions
+
+| Examination | Question | Marks | Sony Page |
+|---|---|---:|---:|
+| — | Nature of Hindu Law | Supplementary topic | 1 |
+| Winter 2024 Q1(a) | Concept of Hindu | 5* | 1 |
+| — | [Application of Hindu Law](#application) | Supplementary topic | 7 |
+
+*Five marks inferred. Nature and Application are included in your Sony Notes index but have no separate direct question in our six available papers.*
+
+**Sony Notes: Page 1 | Supplementary five-mark preparation**
+
+## What does this question mean?
+
+Answer four questions:
+
+1. What is Hindu Law?
+2. How did Hindu Law originate?
+3. Is Hindu Law purely religious?
+4. How has it developed into modern law?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Introduction
+
+Hindu Law is a personal law (a law that deals with family life). It covers marriage, divorce, adoption, maintenance (financial support), guardianship and succession (inheritance).
+
+## 2. Religious Origin
+
+Its early rules came from **Dharma** (the duties people should perform and the right way to behave).
+
+Sacred texts, their explanations and long-standing customs helped shape these rules.
+
+## 3. Different Schools
+
+Scholars understood the texts differently. This led to schools such as Mitakshara and Dayabhaga.
+
+For example, the two schools differed on when children got a right in family property.
+
+## 4. Codified Nature
+
+Today, Acts of Parliament set out many of the rules.
+
+- The Hindu Marriage Act, 1955 deals with marriage and divorce.
+- The Hindu Succession Act, 1956 deals with inheritance.
+- Two other Acts of 1956 cover guardianship and adoption and maintenance.
+
+## 5. Role of Courts and Customs
+
+Courts explain these Acts. A custom still matters if the law allows it.
+
+For example, Section 7 of the Hindu Marriage Act allows a couple to follow the customary wedding ceremonies of either person.
+
+## 6. Conclusion
+
+Hindu Law began with religion and custom. Today, a court must apply the law that governs the dispute. Tradition alone is not enough.
+
+---
+
+# Visual Explanation — Development of Hindu Law
+
+```text
+                   DHARMA
+             Religious Duties
+                      ↓
+              Shruti and Smriti
+                      ↓
+           Commentaries and Customs
+                      ↓
+           Different Schools of Law
+                      ↓
+          Legislation and Judgments
+                      ↓
+              Modern Hindu Law
+```
+
+This diagram shows how the law developed. Courts still explain the Acts, and the law still allows some customs.
+
+## Ancient Hindu Law vs. Modern Hindu Law
+
+| Basis | Ancient Hindu Law | Modern Hindu Law |
+|---|---|---|
+| Foundation | Religion and Dharma | Legislation and recognised legal principles |
+| Main sources | Shruti, Smriti and customs | Statutes and judicial decisions |
+| Nature | Religious and customary | Largely codified |
+| Interpretation | Scholars and commentators | Courts |
+| Example | Yajnavalkya Smriti | Hindu Marriage Act, 1955 |
+
+## Illustration
+
+Suppose Rahul and Priya want to get married.
+
+| Traditional Approach | Modern Legal Approach |
+|---|---|
+| Examine traditional marriage ceremonies | Examine statutory marriage conditions |
+| Follow recognised community customs | Apply the Hindu Marriage Act |
+| Religious practices guide conduct | Section 7 recognises applicable customary ceremonies |
+
+## Memory Trick — DRSC
+
+| Letter | Meaning | Hindi |
+|---|---|---|
+| **D** | Dharma | Dharm se shuruaat |
+| **R** | Religious texts | Dharmik granth |
+| **S** | Schools | Alag-alag vichar |
+| **C** | Codification | Likha hua kanoon |
+
+🧠 **Hindi Memory:**
+
+> Dharma se shuru hua, granthon mein likha gaya, scholars ne samjhaya aur Parliament ne kanoon banaya.
+
+(It began with Dharma. Texts recorded it, scholars explained it and Parliament put many rules into written law.)
+
+### Golden Line
+
+> Hindu Law has religious roots. Today, written laws decide many family disputes.
+
+### 30-Second Revision — 1.1
+
+| Topic | Remember |
+|---|---|
+| Nature | Personal law |
+| Origin | Dharma |
+| Ancient sources | SSCC |
+| Modern sources | LJJ |
+| Major schools | Mitakshara and Dayabhaga |
+| Codification | 1955–1956 |
+| Customary ceremonies | Section 7 |
+
+**Case strategy:** This introductory answer does not need a separate case.
+
+**Exam tip:** Show how an old custom still matters today. For example, Section 7 of the Marriage Act allows customary wedding ceremonies.
+
+[All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.2 · Who is a Hindu?](#concept)
+
+---
+
+<a id="concept"></a>
+
+# 1.2 — Who Is a Hindu? ⭐
+## Concept of Hindu
+
+**Sony Notes: Page 1**
+
+| Examination | Original Question | Marks |
+|---|---|---:|
+| Winter 2024 Q1(a) | Concept of Hindu | 5* |
+
+## What does this question mean?
+
+This is a question about the law, not just about whom a person worships.
+
+Explain these four points:
+
+1. Who comes under Hindu personal law?
+2. Does Hindu Law apply to Buddhists, Sikhs and Jains?
+3. Can someone become Hindu by changing religion?
+4. What happens when only one parent is Hindu?
+
+---
+
+# Actual Examination Answer — 5 Marks
+
+## 1. Meaning
+
+The Hindu Marriage Act, 1955 uses “Hindu” in a wider sense than religion alone.
+
+**Section 2** tells us who comes under the Act.
+
+## 2. Hindus by Religion
+
+It covers Hindus by religion, including Virashaivas, Lingayats and followers of the Brahmo, Prarthana and Arya Samaj.
+
+It also covers Buddhists, Jainas and Sikhs. They keep their own religious identities.
+
+## 3. Hindus by Birth and Conversion
+
+The Act covers a child if both parents belong to these religions.
+
+If only one parent does, the child must grow up in that parent’s tribe, community, group or family.
+
+It also covers people who join or return to these religions.
+
+## 4. Other Persons and Exceptions
+
+Section 2(1)(c) covers some others domiciled in India (with their permanent legal home here). It has exceptions.
+
+Scheduled Tribe members are generally outside the Act unless the Central Government notifies otherwise in the Official Gazette.
+
+## 5. Landmark Case — Perumal Nadar v. Ponnuswami (1970)
+
+- **Facts:** A son claimed family property. His father disputed the mother’s conversion from Christianity to Hinduism.
+- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
+- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
+
+> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
+> **Golden Line:** A person’s actions can show a genuine change of faith.
+
+## 6. Conclusion
+
+Check the law, birth, upbringing and any change of religion.
+
+---
+
+# Detailed Understanding — Section 2
+
+## A. Persons Covered Under Hindu Law
+
+```text
+            PERSONS COVERED BY HMA
+                       │
+       ┌───────────────┼────────────────┐
+       │               │                │
+   By Religion      By Birth       By Conversion
+       │               │                │
+     Hindu         Both Parents       Convert
+     Buddhist      One Parent            or
+     Jain          + Upbringing       Reconvert
+     Sikh
+                       │
+             Other Persons Under
+                Section 2(1)(c)
+```
+
+## B. Hindu by Religion — Section 2(1)(a)
+
+The Act covers people who follow any form of Hinduism.
+
+This includes:
+
+1. Virashaiva.
+2. Lingayat.
+3. Brahmo Samaj.
+4. Prarthana Samaj.
+5. Arya Samaj.
+
+## C. Other Religions Covered — Section 2(1)(b)
+
+### Memory Trick — HBJS
+
+| Letter | Religion |
+|---|---|
+| **H** | Hindu |
+| **B** | Buddhist |
+| **J** | Jain |
+| **S** | Sikh |
+
+**Important:** The Act also applies to Buddhists, Jains and Sikhs. This does not change their religion.
+
+Write “the Act applies to them”, not “they become Hindu by religion”.
+
+---
+
+# D. Hindu by Birth — Most Important Illustration
+
+## Situation 1 — Both Parents Are Hindu
+
+```text
+        Hindu Father + Hindu Mother
+                     │
+                   Child
+                     ↓
+          Covered Under Section 2
+```
+
+It does not matter whether the child’s parents were married. You still have to check the Act’s exceptions.
+
+---
+
+## Situation 2 — Father Hindu, Mother Christian
+
+```text
+      Hindu Father + Christian Mother
+                       │
+                     Child
+                       │
+       ┌───────────────┴──────────────┐
+       │                              │
+ Brought Up in Hindu          Brought Up Solely
+ Family or Community           as a Christian
+       │                              │
+   Covered Under               Not Automatically
+   the Explanation             Covered by This Rule
+```
+
+If only one parent belongs to one of these religions, ask how the child was brought up.
+
+---
+
+## Situation 3 — Mother Hindu, Father Muslim
+
+```text
+       Muslim Father + Hindu Mother
+                       │
+                     Child
+                       ↓
+           Brought Up as Member of
+             Mother's Hindu Family
+                       ↓
+           Covered Under Section 2
+```
+
+The same test applies whether the Hindu parent is the father or the mother.
+
+---
+
+## Situation 4 — Parents Belong to Different Covered Religions
+
+```text
+         Sikh Father + Jain Mother
+                      │
+                    Child
+                      ↓
+           Both Parents Belong to
+             Covered Religions
+                      ↓
+              Act Applicable
+```
+
+## Master Comparison
+
+| Father | Mother | Upbringing | Application |
+|---|---|---|---|
+| Hindu | Hindu | — | ✅ Covered |
+| Hindu | Sikh | — | ✅ Covered |
+| Buddhist | Jain | — | ✅ Covered |
+| Hindu | Christian | Hindu family | ✅ Covered |
+| Hindu | Christian | Christian family only | Not automatically covered under the one-parent rule |
+| Muslim | Hindu | Hindu family | ✅ Covered |
+
+*These examples assume that no other exception in the Act applies.*
+
+🧠 **Hindi Memory:**
+
+> Dono covered hain toh birth ka rule. Ek covered hai toh parvarish bhi dekho.
+
+(If both parents belong to these religions, check birth. If only one does, check upbringing too.)
+
+---
+
+# E. Hindu by Conversion and Reconversion
+
+## 1. Conversion
+
+**Conversion** means changing from one religion to another.
+
+**Example:** A Christian genuinely adopts Hinduism.
+
+## 2. Reconversion
+
+**Reconversion** means going back to a religion a person followed earlier.
+
+**Example:** A Hindu changes religion and later returns to Hinduism.
+
+```text
+           CONVERSION             RECONVERSION
+
+            Christian                 Hindu
+                ↓                       ↓
+              Hindu                 Christian
+                                        ↓
+                                      Hindu
+```
+
+## Essential Considerations
+
+1. Did the person genuinely intend to change religion?
+2. Did the person’s actions show that intention?
+3. What evidence shows that the person actually accepted the new faith?
+4. A statement alone may not be enough if the intention was not genuine.
+5. Check whether any law requires the person to take other steps.
+
+---
+
+# Landmark Case — Perumal Nadar v. Ponnuswami (1970) ⭐
+
+**Citation: AIR 1971 SC 2352**
+
+**Issue:** Is a formal purification ceremony always necessary?
+
+- **Facts:** Perumal married Annapazham, who came from a Christian family, by Hindu rites. When their son claimed family property, Perumal disputed her conversion.
+- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
+- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
+
+> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
+> **Golden Line:** A person’s actions can show a genuine change of faith.
+
+## Case Flowchart
+
+```text
+          Woman from Christian Family
+                       ↓
+              Adopts Hinduism
+                       ↓
+           Marriage According to
+                Hindu Rites
+                       ↓
+           Son Claims Property
+                       ↓
+           Conversion Challenged
+                       ↓
+               Supreme Court
+                       ↓
+       Genuine Intention + Clear Conduct
+                       ↓
+            Conversion Recognised
+```
+
+🧠 **Memory Trick — IC**
+
+| Letter | Meaning |
+|---|---|
+| **I** | Intention |
+| **C** | Conduct |
+
+### Case Reuse Strategy
+
+| Topic | Reuse |
+|---|---|
+| Concept of Hindu | ✅ |
+| Who is a Hindu? | ✅ |
+| Application of Hindu Law | ✅ |
+| Conversion and reconversion | ✅ |
+| Hindu marriage involving conversion | ✅ Where conversion is disputed |
+| General divorce grounds | ❌ |
+
+**Only one new case to memorise for this group of questions.**
+
+[Verified Supreme Court Judgment — Perumal Nadar v. Ponnuswami](https://indiankanoon.org/doc/1421679/)
+
+---
+
+## Golden Line — 1.2
+
+> Hindu personal law can apply to someone who is not Hindu by religion.
+
+## Examination Strategy
+
+For a five-mark question on **Concept of Hindu**, write:
+
+1. Meaning and Section 2.
+2. HBJS.
+3. Birth and upbringing.
+4. Conversion and reconversion.
+5. Scheduled Tribe exception.
+6. Perumal Nadar case.
+7. Conclusion.
+
+## ⚡ 30-Second Revision — 1.2
+
+| Topic | Remember |
+|---|---|
+| Relevant provision | Section 2, HMA |
+| Religions | HBJS |
+| Both qualifying parents | Birth |
+| One qualifying parent | Birth + upbringing |
+| Conversion | Intention + Conduct |
+| Exception | Scheduled Tribes |
+| Case | [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) (1970) |
+| Case memory | Christian woman → Hindu marriage → Property |
+
+[← 1.1](#nature) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.3 · Sources](#sources)
 
 ---
 
@@ -371,6 +856,7 @@ These four Acts will be useful throughout the entire Hindu Law subject.
 
 Shruti = heard; Smriti = remembered. Commentaries explain, customs come from practice. Modern sources: legislation, judgments and fairness. Marriage Act: 1955; the other three major Acts: 1956.
 
+[← 1.2](#concept) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.3A · Modern sources](#modern)
 
 ---
 
@@ -478,7 +964,7 @@ Legislature makes the law. Courts interpret it. Justice, equity and good conscie
 | Remaining three major Acts | 1956 |
 | Customary marriage ceremonies | Section 7, Hindu Marriage Act |
 
-
+[← 1.3](#sources) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.4–1.5 · Custom and its validity](#custom)
 
 ---
 
@@ -493,8 +979,8 @@ Legislature makes the law. Courts interpret it. Justice, equity and good conscie
 
 | Examination | Original question — PYQ transcription | Marks |
 |---|---|---:|
-| Winter 2025 Q1(f) | Custom as a source of Hindu Law | 5* |
 | November 2023 Q2 | What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | 10 |
+| Winter 2025 Q1(f) | Custom as a source of Hindu Law | 5* |
 
 *Five marks inferred. November 2023 examination scheme unconfirmed.*
 
@@ -894,6 +1380,8 @@ We will reuse this concept in **Unit II — Hindu Marriage Act.**
 
 **30-second revision:** Who follows it: a place, community or family? Is it continuous, clear and reasonable? Start with Section 4. Give a different example under Sections 5, 7 and 29(2).
 
+[← 1.3A](#modern) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.4A · Custom · short note](#custom-short)
+
 ---
 
 <a id="custom-short"></a>
@@ -1015,6 +1503,8 @@ A couple marry using the bride’s recognised community ceremony. Section 7 allo
 | Central principle | Custom must be proved |
 
 **Legal source:** [Hindu Marriage Act, 1955 — Sections 3, 4, 5, 7 and 29](https://indiankanoon.org/doc/590166/)
+
+[← 1.4–1.5](#custom) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.6–1.7 · Schools and migration](#schools)
 
 ---
 
@@ -1603,6 +2093,8 @@ Effective date: **9 September 2005.**
 
 **30-second revision:** Right by birth or on death? Changing share or fixed share? Moving usually does not change personal law. For a daughter’s Mitakshara rights, add amended Section 6.
 
+[← 1.4A](#custom-short) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.6A · Schools · short note](#schools-short)
+
 ---
 
 <a id="schools-short"></a>
@@ -1686,6 +2178,8 @@ Remember the difference: birth under Mitakshara, inheritance under Dayabhaga.
 | Modern position | Section 6 — 2005 |
 
 **Exam tip:** This five-mark answer does not need a separate case. If you discuss a daughter’s rights today, you can add Vineeta Sharma.
+
+[← 1.6–1.7](#schools) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.6B · Dayabhaga](#dayabhaga)
 
 ---
 
@@ -1827,482 +2321,61 @@ The main point is simple: heirs can use property together even though each owns 
 | Main case | [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) (2020) |
 | Supporting migration case | [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) (1967) |
 
----
-
-<a id="nature"></a>
-
-# 1.1, 1.2 and 1.8 — Nature, Concept and Application of Hindu Law
-
-**Unit I | Sony Notes: Pages 1 and 7**
-
-## Previous Year Questions
-
-| Examination | Question | Marks | Sony Page |
-|---|---|---:|---:|
-| Winter 2024 Q1(a) | Concept of Hindu | 5* | 1 |
-| — | Nature of Hindu Law | Supplementary topic | 1 |
-| — | Application of Hindu Law | Supplementary topic | 7 |
-
-*Five marks inferred. Nature and Application are included in your Sony Notes index but have no separate direct question in our six available papers.*
-
-Use these three short notes to cover all three headings in the printed index.
+[← 1.6A](#schools-short) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.7A · HUF, partition and reunion](#a1-7a)
 
 ---
 
-# 1.1 — Nature of Hindu Law
+<a id="a1-7a"></a>
 
-**Sony Notes: Page 1 | Supplementary five-mark preparation**
+# 1.7A — One family, two schools: property, partition and reunion
 
-## What does this question mean?
+**10 marks** · Sony pp. 6, 30, 43, 51, 55 · related heading(s)
 
-Answer four questions:
+| Previous paper | Question as transcribed |
+| --- | --- |
+| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? |
 
-1. What is Hindu Law?
-2. How did Hindu Law originate?
-3. Is Hindu Law purely religious?
-4. How has it developed into modern law?
+### What does this question mean?
 
----
+Who belongs to the family? Who owns the property? How can they divide it and later become joint owners again?
 
-# Actual Examination Answer — 5 Marks
+## Examination answer · 389 words
 
-## 1. Introduction
+**1. Hindu undivided family.** A Hindu joint family exists because of family ties. It includes direct descendants (children, grandchildren and so on), spouses and people who join through a valid adoption. The family need not own property. A **coparcenary** is a smaller group within the family whose members have special rights in joint property. A wife joins the family by marriage. Marriage alone does not make her a coparcener.
 
-Hindu Law is a personal law (a law that deals with family life). It covers marriage, divorce, adoption, maintenance (financial support), guardianship and succession (inheritance).
+**2. Who owns the property?** The family may own a house together, or one member may own it alone. If a member buys it with personal earnings, it does not automatically belong to the family. Ask who paid, who bought it and whether the owner clearly chose to share it as family property.
 
-## 2. Religious Origin
+**3. Mitakshara.** A coparcener has a right by birth in existing coparcenary property. Under amended Section 6 of the Hindu Succession Act, a coparcener’s daughter has the same rights and responsibilities as a son. Before partition, no one can point to a particular room as their own. The size of each share can change. Children do not get a birthright in everything a parent owns.
 
-Its early rules came from **Dharma** (the duties people should perform and the right way to behave).
+**4. Dayabhaga.** Traditionally, children had no birthright in their father’s property. When he died, each heir got a fixed share. The heirs could live together or manage the property together and still keep their separate shares. Today, check the succession law to find the heirs and their shares.
 
-Sacred texts, their explanations and long-standing customs helped shape these rules.
+**5. Partition (division).** A Mitakshara coparcener who can demand partition must make that decision clear to the people affected. A private wish is not enough. The legal separation can happen before anyone physically divides the land. The family can use an agreement, a valid family settlement or a court case. List the property, provide for debts the family must pay and give each person their share. Follow the rules on registration and proof. Under Dayabhaga, the shares are usually fixed already. Partition lets each person take separate possession.
 
-## 3. Different Schools
+**6. Reunion.** People who took part in the earlier partition may agree to hold property jointly again. They must clearly show that intention. They can say so directly, or their conduct must leave no other reasonable explanation. Living or eating together alone is not enough.
 
-Scholars understood the texts differently. This led to schools such as Mitakshara and Dayabhaga.
+**Conclusion:** A family member need not be an owner. Partition separates rights in property. Reunion requires proof that the separated members agreed to share those rights again.
 
-For example, the two schools differed on when children got a right in family property.
+### Illustration
 
-## 4. Codified Nature
-
-Today, Acts of Parliament set out many of the rules.
-
-- The Hindu Marriage Act, 1955 deals with marriage and divorce.
-- The Hindu Succession Act, 1956 deals with inheritance.
-- Two other Acts of 1956 cover guardianship and adoption and maintenance.
-
-## 5. Role of Courts and Customs
-
-Courts explain these Acts. A custom still matters if the law allows it.
-
-For example, Section 7 of the Hindu Marriage Act allows a couple to follow the customary wedding ceremonies of either person.
-
-## 6. Conclusion
-
-Hindu Law began with religion and custom. Today, a court must apply the law that governs the dispute. Tradition alone is not enough.
-
----
-
-# Visual Explanation — Development of Hindu Law
+Two brothers divide a field. They still live in the same house to care for their mother. Sharing the house does not make the field joint property again.
 
 ```text
-                   DHARMA
-             Religious Duties
-                      ↓
-              Shruti and Smriti
-                      ↓
-           Commentaries and Customs
-                      ↓
-           Different Schools of Law
-                      ↓
-          Legislation and Judgments
-                      ↓
-              Modern Hindu Law
+Partition → separate holdings
+Same address alone → still separate
+Clear agreement to reunite in estate → reunion possible
 ```
 
-This diagram shows how the law developed. Courts still explain the Acts, and the law still allows some customs.
+**Hindi cue:** Saath rehna aur hissa jodna alag hai. (Living together differs from pooling ownership again.)
 
-## Ancient Hindu Law vs. Modern Hindu Law
+> **Golden line:** Ask who owns the interest, not who holds the keys.
 
-| Basis | Ancient Hindu Law | Modern Hindu Law |
-|---|---|---|
-| Foundation | Religion and Dharma | Legislation and recognised legal principles |
-| Main sources | Shruti, Smriti and customs | Statutes and judicial decisions |
-| Nature | Religious and customary | Largely codified |
-| Interpretation | Scholars and commentators | Courts |
-| Example | Yajnavalkya Smriti | Hindu Marriage Act, 1955 |
+**Exam tip:** Cover all four parts: the family, both schools, partition and reunion.
 
-## Illustration
+**30-second revision:** Who belongs? Who owns? Did they tell the others they wanted to separate? Can they prove reunion?
 
-Suppose Rahul and Priya want to get married.
+[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Quick sheet](#sheet)
 
-| Traditional Approach | Modern Legal Approach |
-|---|---|
-| Examine traditional marriage ceremonies | Examine statutory marriage conditions |
-| Follow recognised community customs | Apply the Hindu Marriage Act |
-| Religious practices guide conduct | Section 7 recognises applicable customary ceremonies |
-
-## Memory Trick — DRSC
-
-| Letter | Meaning | Hindi |
-|---|---|---|
-| **D** | Dharma | Dharm se shuruaat |
-| **R** | Religious texts | Dharmik granth |
-| **S** | Schools | Alag-alag vichar |
-| **C** | Codification | Likha hua kanoon |
-
-🧠 **Hindi Memory:**
-
-> Dharma se shuru hua, granthon mein likha gaya, scholars ne samjhaya aur Parliament ne kanoon banaya.
-
-(It began with Dharma. Texts recorded it, scholars explained it and Parliament put many rules into written law.)
-
-### Golden Line
-
-> Hindu Law has religious roots. Today, written laws decide many family disputes.
-
-### 30-Second Revision — 1.1
-
-| Topic | Remember |
-|---|---|
-| Nature | Personal law |
-| Origin | Dharma |
-| Ancient sources | SSCC |
-| Modern sources | LJJ |
-| Major schools | Mitakshara and Dayabhaga |
-| Codification | 1955–1956 |
-| Customary ceremonies | Section 7 |
-
-**Case strategy:** This introductory answer does not need a separate case.
-
-**Exam tip:** Show how an old custom still matters today. For example, Section 7 of the Marriage Act allows customary wedding ceremonies.
-
----
-
-<a id="concept"></a>
-
-# 1.2 — Who Is a Hindu? ⭐
-## Concept of Hindu
-
-**Sony Notes: Page 1**
-
-| Examination | Original Question | Marks |
-|---|---|---:|
-| Winter 2024 Q1(a) | Concept of Hindu | 5* |
-
-## What does this question mean?
-
-This is a question about the law, not just about whom a person worships.
-
-Explain these four points:
-
-1. Who comes under Hindu personal law?
-2. Does Hindu Law apply to Buddhists, Sikhs and Jains?
-3. Can someone become Hindu by changing religion?
-4. What happens when only one parent is Hindu?
-
----
-
-# Actual Examination Answer — 5 Marks
-
-## 1. Meaning
-
-The Hindu Marriage Act, 1955 uses “Hindu” in a wider sense than religion alone.
-
-**Section 2** tells us who comes under the Act.
-
-## 2. Hindus by Religion
-
-It covers Hindus by religion, including Virashaivas, Lingayats and followers of the Brahmo, Prarthana and Arya Samaj.
-
-It also covers Buddhists, Jainas and Sikhs. They keep their own religious identities.
-
-## 3. Hindus by Birth and Conversion
-
-The Act covers a child if both parents belong to these religions.
-
-If only one parent does, the child must grow up in that parent’s tribe, community, group or family.
-
-It also covers people who join or return to these religions.
-
-## 4. Other Persons and Exceptions
-
-Section 2(1)(c) covers some others domiciled in India (with their permanent legal home here). It has exceptions.
-
-Scheduled Tribe members are generally outside the Act unless the Central Government notifies otherwise in the Official Gazette.
-
-## 5. Landmark Case — Perumal Nadar v. Ponnuswami (1970)
-
-- **Facts:** A son claimed family property. His father disputed the mother’s conversion from Christianity to Hinduism.
-- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
-- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
-
-> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
-> **Golden Line:** A person’s actions can show a genuine change of faith.
-
-## 6. Conclusion
-
-Check the law, birth, upbringing and any change of religion.
-
----
-
-# Detailed Understanding — Section 2
-
-## A. Persons Covered Under Hindu Law
-
-```text
-            PERSONS COVERED BY HMA
-                       │
-       ┌───────────────┼────────────────┐
-       │               │                │
-   By Religion      By Birth       By Conversion
-       │               │                │
-     Hindu         Both Parents       Convert
-     Buddhist      One Parent            or
-     Jain          + Upbringing       Reconvert
-     Sikh
-                       │
-             Other Persons Under
-                Section 2(1)(c)
-```
-
-## B. Hindu by Religion — Section 2(1)(a)
-
-The Act covers people who follow any form of Hinduism.
-
-This includes:
-
-1. Virashaiva.
-2. Lingayat.
-3. Brahmo Samaj.
-4. Prarthana Samaj.
-5. Arya Samaj.
-
-## C. Other Religions Covered — Section 2(1)(b)
-
-### Memory Trick — HBJS
-
-| Letter | Religion |
-|---|---|
-| **H** | Hindu |
-| **B** | Buddhist |
-| **J** | Jain |
-| **S** | Sikh |
-
-**Important:** The Act also applies to Buddhists, Jains and Sikhs. This does not change their religion.
-
-Write “the Act applies to them”, not “they become Hindu by religion”.
-
----
-
-# D. Hindu by Birth — Most Important Illustration
-
-## Situation 1 — Both Parents Are Hindu
-
-```text
-        Hindu Father + Hindu Mother
-                     │
-                   Child
-                     ↓
-          Covered Under Section 2
-```
-
-It does not matter whether the child’s parents were married. You still have to check the Act’s exceptions.
-
----
-
-## Situation 2 — Father Hindu, Mother Christian
-
-```text
-      Hindu Father + Christian Mother
-                       │
-                     Child
-                       │
-       ┌───────────────┴──────────────┐
-       │                              │
- Brought Up in Hindu          Brought Up Solely
- Family or Community           as a Christian
-       │                              │
-   Covered Under               Not Automatically
-   the Explanation             Covered by This Rule
-```
-
-If only one parent belongs to one of these religions, ask how the child was brought up.
-
----
-
-## Situation 3 — Mother Hindu, Father Muslim
-
-```text
-       Muslim Father + Hindu Mother
-                       │
-                     Child
-                       ↓
-           Brought Up as Member of
-             Mother's Hindu Family
-                       ↓
-           Covered Under Section 2
-```
-
-The same test applies whether the Hindu parent is the father or the mother.
-
----
-
-## Situation 4 — Parents Belong to Different Covered Religions
-
-```text
-         Sikh Father + Jain Mother
-                      │
-                    Child
-                      ↓
-           Both Parents Belong to
-             Covered Religions
-                      ↓
-              Act Applicable
-```
-
-## Master Comparison
-
-| Father | Mother | Upbringing | Application |
-|---|---|---|---|
-| Hindu | Hindu | — | ✅ Covered |
-| Hindu | Sikh | — | ✅ Covered |
-| Buddhist | Jain | — | ✅ Covered |
-| Hindu | Christian | Hindu family | ✅ Covered |
-| Hindu | Christian | Christian family only | Not automatically covered under the one-parent rule |
-| Muslim | Hindu | Hindu family | ✅ Covered |
-
-*These examples assume that no other exception in the Act applies.*
-
-🧠 **Hindi Memory:**
-
-> Dono covered hain toh birth ka rule. Ek covered hai toh parvarish bhi dekho.
-
-(If both parents belong to these religions, check birth. If only one does, check upbringing too.)
-
----
-
-# E. Hindu by Conversion and Reconversion
-
-## 1. Conversion
-
-**Conversion** means changing from one religion to another.
-
-**Example:** A Christian genuinely adopts Hinduism.
-
-## 2. Reconversion
-
-**Reconversion** means going back to a religion a person followed earlier.
-
-**Example:** A Hindu changes religion and later returns to Hinduism.
-
-```text
-           CONVERSION             RECONVERSION
-
-            Christian                 Hindu
-                ↓                       ↓
-              Hindu                 Christian
-                                        ↓
-                                      Hindu
-```
-
-## Essential Considerations
-
-1. Did the person genuinely intend to change religion?
-2. Did the person’s actions show that intention?
-3. What evidence shows that the person actually accepted the new faith?
-4. A statement alone may not be enough if the intention was not genuine.
-5. Check whether any law requires the person to take other steps.
-
----
-
-# Landmark Case — Perumal Nadar v. Ponnuswami (1970) ⭐
-
-**Citation: AIR 1971 SC 2352**
-
-**Issue:** Is a formal purification ceremony always necessary?
-
-- **Facts:** Perumal married Annapazham, who came from a Christian family, by Hindu rites. When their son claimed family property, Perumal disputed her conversion.
-- **Judgment:** The Supreme Court accepted her conversion without insisting on a purification ceremony.
-- **Principle:** Genuine intention, shown by clear conduct, can prove conversion. A statement alone is not enough.
-
-> **Memory Trick:** *Iraada bhi, vyavahar bhi.* (Both intention and conduct matter.)  
-> **Golden Line:** A person’s actions can show a genuine change of faith.
-
-## Case Flowchart
-
-```text
-          Woman from Christian Family
-                       ↓
-              Adopts Hinduism
-                       ↓
-           Marriage According to
-                Hindu Rites
-                       ↓
-           Son Claims Property
-                       ↓
-           Conversion Challenged
-                       ↓
-               Supreme Court
-                       ↓
-       Genuine Intention + Clear Conduct
-                       ↓
-            Conversion Recognised
-```
-
-🧠 **Memory Trick — IC**
-
-| Letter | Meaning |
-|---|---|
-| **I** | Intention |
-| **C** | Conduct |
-
-### Case Reuse Strategy
-
-| Topic | Reuse |
-|---|---|
-| Concept of Hindu | ✅ |
-| Who is a Hindu? | ✅ |
-| Application of Hindu Law | ✅ |
-| Conversion and reconversion | ✅ |
-| Hindu marriage involving conversion | ✅ Where conversion is disputed |
-| General divorce grounds | ❌ |
-
-**Only one new case to memorise for this group of questions.**
-
-[Verified Supreme Court Judgment — Perumal Nadar v. Ponnuswami](https://indiankanoon.org/doc/1421679/)
-
----
-
-## Golden Line — 1.2
-
-> Hindu personal law can apply to someone who is not Hindu by religion.
-
-## Examination Strategy
-
-For a five-mark question on **Concept of Hindu**, write:
-
-1. Meaning and Section 2.
-2. HBJS.
-3. Birth and upbringing.
-4. Conversion and reconversion.
-5. Scheduled Tribe exception.
-6. Perumal Nadar case.
-7. Conclusion.
-
-## ⚡ 30-Second Revision — 1.2
-
-| Topic | Remember |
-|---|---|
-| Relevant provision | Section 2, HMA |
-| Religions | HBJS |
-| Both qualifying parents | Birth |
-| One qualifying parent | Birth + upbringing |
-| Conversion | Intention + Conduct |
-| Exception | Scheduled Tribes |
-| Case | [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) (1970) |
-| Case memory | Christian woman → Hindu marriage → Property |
-
----
+[← 1.6B](#dayabhaga) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.8 · Application](#application)
 
 <a id="application"></a>
 
@@ -2312,7 +2385,7 @@ For a five-mark question on **Concept of Hindu**, write:
 
 ## What does this question mean?
 
-The two questions overlap, but start your answers differently.
+Compare this with [1.2 · Who is a Hindu?](#concept). Start the two answers differently.
 
 | Who is a Hindu? | Application of Hindu Law |
 |---|---|
@@ -2501,32 +2574,7 @@ Each Act has its own wording and exceptions. Read the section in the Act that de
 
 **Exam tip:** Name the Act. The law that applies to a family dispute does not by itself tell you a person’s religion.
 
----
-
-<a id="unit-cases"></a>
-
-# Unit I — Case Law Index
-
-Choose a case name for the short facts, judgment, principle and memory trick. Learn a case once and reuse it only where the same rule applies.
-
-| Case | Year | Memory | Applicable Sections |
-|---|---:|---|---|
-| [Yamanaji H. Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | 2002 | Divorce deed | 1.3, 1.4, 1.5 |
-| [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) | 2020 | Daughter's birthright | 1.6, 1.7 and Units III, IV and VI |
-| [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) | 1970 | Conversion | 1.2, 1.8 |
-| [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) | 1967 | Migration | 1.7 — Supporting case |
-| [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) | 1954 | Directory custom | 1.9 |
-
-
-## One fact and one rule to write
-
-| Lesson | What mattered | How to use it |
-|---|---|---|
-| [Custom](#custom) | Wife disputed a divorce deed | Yamanaji: The Court sent it back for proof. State the custom and prove it was followed. |
-| [Schools](#schools) | Father died before the reform | Vineeta Sharma: His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. |
-| [Concept](#concept) | Mother’s conversion disputed | Perumal Nadar: Intention and clear conduct can prove conversion without a formal purification ceremony. |
-| [Migration](#migration) | Family living elsewhere | Hirabai Chauhan: The Bombay school applied. Moving alone does not change a family’s law. |
-| [Factum valet](#factum-valet) | A distant relative was adopted | Hem Singh: The adoption stood. A preference is not a ban. Mandatory rules still apply. |
+[← 1.7A](#a1-7a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 1.9 · Factum Valet](#factum-valet)
 
 ---
 
@@ -2885,6 +2933,35 @@ Use **Hem Singh** when the question is about ignoring a guideline.
 
 [Legal source — Hindu Adoptions and Maintenance Act, 1956](https://indiankanoon.org/doc/946025/)
 
+[← 1.8](#application) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: Unit II](Hindu-Law-Unit-II-Draft.md#a2-1)
+
+---
+
+<a id="unit-cases"></a>
+
+# Unit I — Case Law Index
+
+Choose a case name for the short facts, judgment, principle and memory trick. Learn a case once and reuse it only where the same rule applies.
+
+| Case | Year | Memory | Applicable Sections |
+|---|---:|---|---|
+| [Yamanaji H. Jadhav](Hindu-Law-Minimum-Cases.md#case-cases1) | 2002 | Divorce deed | 1.3, 1.4, 1.5 |
+| [Vineeta Sharma](Hindu-Law-Minimum-Cases.md#case-vs) | 2020 | Daughter's birthright | 1.6, 1.7 and Units III, IV and VI |
+| [Perumal Nadar](Hindu-Law-Minimum-Cases.md#case-per) | 1970 | Conversion | 1.2, 1.8 |
+| [Hirabai Chauhan](Hindu-Law-Minimum-Cases.md#case-hira) | 1967 | Migration | 1.7 — Supporting case |
+| [Hem Singh](Hindu-Law-Minimum-Cases.md#case-hem) | 1954 | Directory custom | 1.9 |
+
+
+## One fact and one rule to write
+
+| Lesson | What mattered | How to use it |
+|---|---|---|
+| [Custom](#custom) | Wife disputed a divorce deed | Yamanaji: The Court sent it back for proof. State the custom and prove it was followed. |
+| [Schools](#schools) | Father died before the reform | Vineeta Sharma: His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. |
+| [Concept](#concept) | Mother’s conversion disputed | Perumal Nadar: Intention and clear conduct can prove conversion without a formal purification ceremony. |
+| [Migration](#migration) | Family living elsewhere | Hirabai Chauhan: The Bombay school applied. Moving alone does not change a family’s law. |
+| [Factum valet](#factum-valet) | A distant relative was adopted | Hem Singh: The adoption stood. A preference is not a ban. Mandatory rules still apply. |
+
 ---
 
 # Unit I — Final Case Law Strategy
@@ -2908,56 +2985,6 @@ We have now prepared all nine Sony Notes topics using **five selected judgments*
 > **Hirabai:** Jagah badalne se kanoon apne aap nahin badalta.
 
 **English key:** Prove the divorce custom; remember the daughter’s equal birthright, conversion shown by conduct, the historical adoption preference and the effect of migration. The five names cover different issues.
-
-<a id="a1-7a"></a>
-
-# 1.7A — One family, two schools: property, partition and reunion
-
-**10 marks** · Sony pp. 6, 30, 43, 51, 55 · related heading(s)
-
-| Previous paper | Question as transcribed |
-| --- | --- |
-| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? |
-
-### What does this question mean?
-
-Who belongs to the family? Who owns the property? How can they divide it and later become joint owners again?
-
-## Examination answer · 389 words
-
-**1. Hindu undivided family.** A Hindu joint family exists because of family ties. It includes direct descendants (children, grandchildren and so on), spouses and people who join through a valid adoption. The family need not own property. A **coparcenary** is a smaller group within the family whose members have special rights in joint property. A wife joins the family by marriage. Marriage alone does not make her a coparcener.
-
-**2. Who owns the property?** The family may own a house together, or one member may own it alone. If a member buys it with personal earnings, it does not automatically belong to the family. Ask who paid, who bought it and whether the owner clearly chose to share it as family property.
-
-**3. Mitakshara.** A coparcener has a right by birth in existing coparcenary property. Under amended Section 6 of the Hindu Succession Act, a coparcener’s daughter has the same rights and responsibilities as a son. Before partition, no one can point to a particular room as their own. The size of each share can change. Children do not get a birthright in everything a parent owns.
-
-**4. Dayabhaga.** Traditionally, children had no birthright in their father’s property. When he died, each heir got a fixed share. The heirs could live together or manage the property together and still keep their separate shares. Today, check the succession law to find the heirs and their shares.
-
-**5. Partition (division).** A Mitakshara coparcener who can demand partition must make that decision clear to the people affected. A private wish is not enough. The legal separation can happen before anyone physically divides the land. The family can use an agreement, a valid family settlement or a court case. List the property, provide for debts the family must pay and give each person their share. Follow the rules on registration and proof. Under Dayabhaga, the shares are usually fixed already. Partition lets each person take separate possession.
-
-**6. Reunion.** People who took part in the earlier partition may agree to hold property jointly again. They must clearly show that intention. They can say so directly, or their conduct must leave no other reasonable explanation. Living or eating together alone is not enough.
-
-**Conclusion:** A family member need not be an owner. Partition separates rights in property. Reunion requires proof that the separated members agreed to share those rights again.
-
-### Illustration
-
-Two brothers divide a field. They still live in the same house to care for their mother. Sharing the house does not make the field joint property again.
-
-```text
-Partition → separate holdings
-Same address alone → still separate
-Clear agreement to reunite in estate → reunion possible
-```
-
-**Hindi cue:** Saath rehna aur hissa jodna alag hai. (Living together differs from pooling ownership again.)
-
-> **Golden line:** Ask who owns the interest, not who holds the keys.
-
-**Exam tip:** Cover all four parts: the family, both schools, partition and reunion.
-
-**30-second revision:** Who belongs? Who owns? Did they tell the others they wanted to separate? Can they prove reunion?
-
-[Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Index](#sheet)
 
 # Unit I · Answer selection and cross-check
 
