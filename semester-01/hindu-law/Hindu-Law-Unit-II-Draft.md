@@ -1,6 +1,6 @@
 # Family Law I · Unit II · Hindu Marriage Act, 1955
 
-**RTMNU · Semester I · All 19 printed headings** · [Quick sheet](#sheet) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Validity cases](#cases) · [All cases](#all-cases) · [Restitution](#restitution) · [Defences](#defences)
+**RTMNU · Semester I · All 19 printed headings** · [Quick sheet](#sheet) · [Videos](#videos) · [2.4 Essentials](#essentials) · [Section chart](#sections) · [Case](#dolly) · [Recap](#recap) · [Sony topic checklist](#checklist) · [2.9 Void vs. voidable](#void) · [Validity cases](#cases) · [All cases](#all-cases) · [Restitution](#restitution) · [Defences](#defences)
 
 ## 23 mapped question entries
 
@@ -46,6 +46,15 @@ The 21 primary entries and two Unit V cross-references are kept distinct. Novemb
 <a id="sheet"></a>
 
 # Unit II · One-page revision · marriage and remedies
+
+<a id="videos"></a>
+
+### YouTube revision
+
+| Watch on YouTube | Channel · time | Matching notes |
+| --- | --- | --- |
+| [Hindu Marriage Act section story](https://www.youtube.com/watch?v=4NwZauL17so) | Studease · 14:56 | [Section chart](#sections) · [2.4 Essentials](#essentials) · [2.9 Void vs. voidable](#void) |
+| [Divorce grounds under §13](https://www.youtube.com/watch?v=D9YcLcfOEP4) | Law Success · 2:05 | [2.10 Divorce](#a2-10) · [2.10A Wife’s grounds](#a2-10a) |
 
 **Winter 2025 Q3 · 10 marks · Sony p. 15**
 
@@ -3366,6 +3375,8 @@ Mutual consent is a separate statutory route.
 | Examination | Original Question |
 |---|---|
 | November 2022 Q5 | Explain different grounds of Divorce available under Hindu Marriage Act, 1955. |
+
+**Watch:** [Remember the grounds for divorce under §13](https://www.youtube.com/watch?v=D9YcLcfOEP4) · Law Success · 2:05
 
 ## What does this question mean?
 

@@ -4,7 +4,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
 
 | Paper | Marks | Repository transcription | Answer |
 | --- | --- | --- | --- |
@@ -33,6 +33,14 @@
 <a id="sheet"></a>
 
 # One-page revision · Unit VI
+
+<a id="videos"></a>
+
+### YouTube revision
+
+| Watch on YouTube | Channel · time | Matching notes |
+| --- | --- | --- |
+| [Family Courts and UCC](https://www.youtube.com/watch?v=G-48XaY6vs0) | Law with Venkatesh · 18:27 | [6.1.1 Family Courts](#a6-1-1) · [6.1.5 UCC](#a6-1-5) |
 
 **Repeat on the four NEP papers:** Family Courts features appear in both winters. UCC is a long question in Winter 2025 and Summer 2024. Check the verb: “need” requires reasons; “challenges” also requires an answer to objections.
 
@@ -105,6 +113,8 @@ Learn the provision first. Reuse **Vineeta** from property law and **Sarla Mudga
 | --- | --- |
 | Winter 2025 Q8 | 8. Write salient features of the Family Courts Act, 1984. |
 | Winter 2024 Q8 | 8. Write a detailed note on Salient Features of Family Court Act, 1984. |
+
+**Watch:** [Family Courts and the need for a Uniform Civil Code](https://www.youtube.com/watch?v=G-48XaY6vs0) · Law with Venkatesh · 18:27
 
 ### What does this question mean?
 
@@ -365,6 +375,8 @@ Other final contested decision → test §19(1)
 | Winter 2025 Q7 | 7. Examine the need for a Uniform Civil Code in India. Discuss various challenges in its implementation. |
 | Summer 2024 Q9 | 9. Write an exhaustive note on need for Uniform Civil Code in India. |
 | November 2023 Q7 | 7. Write an exhaustive note on Uniform Civil Code and its need in Indian Society. |
+
+**Video revision:** [Family Courts and the UCC](#videos)
 
 ### What does this question mean?
 

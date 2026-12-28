@@ -8,6 +8,8 @@ RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
 
 **84 paper options · 91 numbered Sony topics · 328 pages of unit notes.** The four separate revision books add 100 pages. Read the [six papers in Markdown](Hindu-Law-PYQs.md) for question wording. Use the [answer map](Hindu-Law-PYQ-Answer-Map.md) to jump from any question to its full answer, fast revision cue and page numbers.
 
+[YouTube videos by chapter](#youtube) · [Printable QR card](Hindu-Law-YouTube-Recall.pdf)
+
 ### Two printable downloads
 
 1. **[One-page revision sheets · 6 pages](Hindu-Law-Quick-Sheets.pdf)** — one sheet per unit, in order. Footer numbers are the original unit-book pages.
@@ -44,6 +46,27 @@ The “Sheet” number refers to the **unit PDF**. “Fast recap” refers to th
 - **Question count:** one row per paper option, including the two dowry essays without separate Sony headings. Seven options are taught in two unit books but counted only once. [How the totals reconcile](Hindu-Law-PYQ-Answer-Map.md#verified).
 - **Coverage basis:** all six transcribed papers, including the two November reprints. Only the four confirmed CBCS NEP papers are used for recurrence. These frequencies are not predictions. Sony numbers are printed topic starts, not pages in the study PDFs.
 - **Question source:** use the searchable Markdown bank first. The [original PDFs](Previous-Year-Papers/README.md) remain available for unclear wording, layout or verification.
+
+<a id="youtube"></a>
+
+## YouTube videos by chapter
+
+**Short on time?** The divorce trick (II) and heirs story (IV) take **5:11** together. Add the Hindu Marriage Act story (II) for a **20:07** review. The other five videos explain the topics listed below.
+
+| Unit | Watch on YouTube | Channel | Length | Matching notes |
+| --- | --- | --- | --- | --- |
+| [I](Hindu-Law-Unit-I-Draft.md#videos) | [Ancient and modern sources](https://www.youtube.com/watch?v=ffe3E4MJ-kA) | Priya Jain | 13:06 | [1.3 Sources](Hindu-Law-Unit-I-Draft.md#sources) · [1.3A Modern sources](Hindu-Law-Unit-I-Draft.md#modern) |
+| [II](Hindu-Law-Unit-II-Draft.md#videos) | [Hindu Marriage Act section story](https://www.youtube.com/watch?v=4NwZauL17so) | Studease | 14:56 | [Section chart](Hindu-Law-Unit-II-Draft.md#sections) · [2.4 Essentials](Hindu-Law-Unit-II-Draft.md#essentials) · [2.9 Void vs. voidable](Hindu-Law-Unit-II-Draft.md#void) |
+| [II](Hindu-Law-Unit-II-Draft.md#videos) | [Divorce grounds under §13](https://www.youtube.com/watch?v=D9YcLcfOEP4) | Law Success | 2:05 | [2.10 Divorce](Hindu-Law-Unit-II-Draft.md#a2-10) · [2.10A Wife’s grounds](Hindu-Law-Unit-II-Draft.md#a2-10a) |
+| [III](Hindu-Law-Unit-III.md#videos) | [Coparcenary and joint family](https://www.youtube.com/watch?v=P2mJQ016w1w) | Judiciary By PW | 7:36 | [3.1 Joint family](Hindu-Law-Unit-III.md#a3-1) · [3.2 Coparcenary](Hindu-Law-Unit-III.md#a3-2) |
+| [IV](Hindu-Law-Unit-IV.md#videos) | [Class I and II heirs](https://www.youtube.com/watch?v=iDr6MG_hVk0) | Law Vidhya | 3:06 | [4.6 Male succession](Hindu-Law-Unit-IV.md#a4-6) · [4.7 Later heirs](Hindu-Law-Unit-IV.md#a4-7) |
+| [V](Hindu-Law-Unit-V.md#videos) | [Ch. 1 · Guardianship](https://www.youtube.com/watch?v=b7SaZYRsnyk) | Learn with Manasi | 10:56 | [5.1.2 Powers](Hindu-Law-Unit-V.md#a5-1-2) · [5.1.4 Comparison](Hindu-Law-Unit-V.md#a5-1-4) |
+| [V](Hindu-Law-Unit-V.md#videos) | [Ch. 2 · Adoption and maintenance](https://www.youtube.com/watch?v=Z86JSFVU3Qo) | Learn with Manasi | 20:57 | [5.2.1 Adoption](Hindu-Law-Unit-V.md#a5-2-1) · [5.2.3 Maintenance](Hindu-Law-Unit-V.md#a5-2-3) |
+| [VI](Hindu-Law-Unit-VI.md#videos) | [Family Courts and UCC](https://www.youtube.com/watch?v=G-48XaY6vs0) | Law with Venkatesh | 18:27 | [6.1.1 Family Courts](Hindu-Law-Unit-VI.md#a6-1-1) · [6.1.5 UCC](Hindu-Law-Unit-VI.md#a6-1-5) |
+
+**Unit I shortcuts:** [04:00 Shruti and Smriti](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=240s) · [10:30 Modern sources](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=630s).
+
+[Print the one-page video card with QR codes](Hindu-Law-YouTube-Recall.pdf) · [Check the sections and amendments](Hindu-Law-Section-Memory-and-Amendments.md#timeline)
 
 ## Sony printed index and unit links
 

@@ -4,7 +4,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
 
 | Paper | Marks | Repository transcription | Answer |
 | --- | --- | --- | --- |
@@ -50,6 +50,15 @@ Summer 2025 [Q3](#a5-2-2a) and [Q9](#a5-2-3a) each require both parts. The bank 
 <a id="sheet"></a>
 
 # One-page revision · Unit V
+
+<a id="videos"></a>
+
+### YouTube revision
+
+| Watch on YouTube | Channel · time | Matching notes |
+| --- | --- | --- |
+| [Ch. 1 · Guardianship](https://www.youtube.com/watch?v=b7SaZYRsnyk) | Learn with Manasi · 10:56 | [5.1.2 Powers](#a5-1-2) · [5.1.4 Comparison](#a5-1-4) |
+| [Ch. 2 · Adoption and maintenance](https://www.youtube.com/watch?v=Z86JSFVU3Qo) | Learn with Manasi · 20:57 | [5.2.1 Adoption](#a5-2-1) · [5.2.3 Maintenance](#a5-2-3) |
 
 **Paper pattern:** Guardian questions occur in both summer and both winter NEP papers. Adoption is a repeated long question but the command changes: validity, persons giving and taking, or application to facts. Select the correct answer rather than writing the same list every time.
 
@@ -283,6 +292,8 @@ If not, ends more than 1 year after 18? → permission
 | --- | --- |
 | Summer 2025 Q6 | 6. Who are natural and testamentary guardians of a Hindu minor ? Discuss their rights and obligations. |
 
+**Watch:** [Hindu Minority and Guardianship Act, 1956](https://www.youtube.com/watch?v=b7SaZYRsnyk) · Learn with Manasi · 10:56
+
 ### What does this question mean?
 
 How do the two appointments arise, when do they operate and what obligations accompany them?
@@ -428,6 +439,8 @@ Mere factual manager → §11 no authority from care alone
 | Winter 2024 Q3 | 3. Discuss essential requisites of a valid adoption under the Hindu Adoption and Maintenance Act. |
 | Summer 2024 Q2 | 2. What are conditions of a valid adoption under Hindu Adoption and Maintenance Act, 1956 ? |
 | November 2022 Q4 | 4. What are the requisites of valid adoption? Explain. |
+
+**Watch:** [Hindu Adoptions and Maintenance Act, 1956](https://www.youtube.com/watch?v=Z86JSFVU3Qo) · Learn with Manasi · 20:57
 
 ### What does this question mean?
 
@@ -864,6 +877,8 @@ No reopening of 2002 → later death: test will or intestacy
 | --- | --- |
 | Summer 2024 Q7 | 7. Explain the concept of maintenance. In which circumstances wife is entitled to maintenance by residing separate from Husband. |
 | November 2022 Q6 | 6. Describe in detail the provisions relating to maintenance of wife under Hindu Adoption and Maintenance Act, 1956. |
+
+**Video revision:** [Adoption and maintenance](#videos)
 
 ### What does this question mean?
 

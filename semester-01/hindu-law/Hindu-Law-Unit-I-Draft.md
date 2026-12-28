@@ -2,7 +2,7 @@
 
 **RTMNU · Semester I · Study edition: 1.1–1.9, including short notes**
 
-[One-page revision](#sheet) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
+[One-page revision](#sheet) · [Videos](#videos) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
 
 [Schools · 10 marks](#schools) · [Migration](#migration) · [Schools · 5 marks](#schools-short) · [Dayabhaga · 5 marks](#dayabhaga)
 
@@ -34,6 +34,16 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 <a id="sheet"></a>
 
 # Unit I · One-page revision
+
+<a id="videos"></a>
+
+### YouTube revision
+
+| Watch on YouTube | Channel · time | Matching notes |
+| --- | --- | --- |
+| [Ancient and modern sources](https://www.youtube.com/watch?v=ffe3E4MJ-kA) | Priya Jain · 13:06 | [1.3 Sources](#sources) · [1.3A Modern sources](#modern) |
+
+**Jump to:** [04:00 Shruti and Smriti](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=240s) · [10:30 Modern sources](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=630s)
 
 **First priority:** Sources appeared in each confirmed 2024–25 paper. Both 2024 papers asked the full question. In 2025, Summer asked modern sources and Winter asked custom.
 
@@ -82,6 +92,8 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 | November 2023 Q2 | What are various sources of Hindu Law? To what extent does custom still continue to be an important source of Hindu Law? |
 
 **November 2023 Q2:** Use the [combined answer on sources and custom](#custom) for both parts.
+
+**Watch:** [Sources of Hindu Law](https://www.youtube.com/watch?v=ffe3E4MJ-kA) · Priya Jain · 13:06 · [Shruti and Smriti at 04:00](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=240s)
 
 ## What does this question mean?
 
@@ -369,6 +381,8 @@ Shruti = heard; Smriti = remembered. Commentaries explain, customs come from pra
 | Examination | Question | Marks | Sony heading |
 |---|---|---|---|
 | Summer 2025 Q1(a) | Modern sources of Hindu Law | 5 (inferred) | Sources, p. 3 (related) |
+
+**Watch:** [Modern sources of Hindu law · start at 10:30](https://www.youtube.com/watch?v=ffe3E4MJ-kA&t=630s) · Priya Jain
 
 ## What does this question mean?
 

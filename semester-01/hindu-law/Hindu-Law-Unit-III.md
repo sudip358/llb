@@ -4,7 +4,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
 
 | Paper | Marks | Repository transcription | Answer |
 | --- | --- | --- | --- |
@@ -34,6 +34,14 @@
 <a id="sheet"></a>
 
 # One-page revision · Unit III
+
+<a id="videos"></a>
+
+### YouTube revision
+
+| Watch on YouTube | Channel · time | Matching notes |
+| --- | --- | --- |
+| [Coparcenary and joint family](https://www.youtube.com/watch?v=P2mJQ016w1w) | Judiciary By PW · 7:36 | [3.1 Joint family](#a3-1) · [3.2 Coparcenary](#a3-2) |
 
 **Repeated in the confirmed papers:** formation and incidents appeared in both 2024 papers. Summer 2024 tested debt; Summer 2025 paired pious obligation with relation back. For a property problem, start with the title, not the arithmetic.
 
@@ -172,6 +180,8 @@ Partition rights of the wife require a separate check
 # 3.2 — Coparcenary after the 2005 reform
 
 **5-mark practice** · Sony pp. 32, 33, 34 · Syllabus practice, not a separate PYQ
+
+**Watch:** [Coparcenary under Mitakshara and Dayabhaga](https://www.youtube.com/watch?v=P2mJQ016w1w) · Judiciary By PW · 7:36
 
 ### What does this question mean?
 

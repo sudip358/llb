@@ -4,7 +4,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-[Quick sheet](#sheet) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
+[Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Case map](#cases) · [All papers](Hindu-Law-PYQs.md) · [Subject guide](README.md)
 
 | Paper | Marks | Repository transcription | Answer |
 | --- | --- | --- | --- |
@@ -33,6 +33,14 @@ Summer 2025 Q5 needs [4.4A](#a4-4a) and [4.9](#a4-9). Use [4.9A](#a4-9a) for the
 <a id="sheet"></a>
 
 # One-page revision · Unit IV
+
+<a id="videos"></a>
+
+### YouTube revision
+
+| Watch on YouTube | Channel · time | Matching notes |
+| --- | --- | --- |
+| [Class I and II heirs](https://www.youtube.com/watch?v=iDr6MG_hVk0) | Law Vidhya · 3:06 | [4.6 Male succession](#a4-6) · [4.7 Later heirs](#a4-7) |
 
 **Repeated in the confirmed papers:** gifts and wills appeared in both winter papers and Summer 2024. Both 2024 papers asked about a male estate. Summer 2025 combined the 2005 reform with female intestacy.
 
@@ -387,6 +395,8 @@ Yes → follow will | No → applicable intestacy rules
 | --- | --- |
 | Winter 2024 Q6 | 6. Explain Rules of succession to the property of a Hindu Male who dies intestate. |
 | Summer 2024 Q6 | 6. How property of Hindu Male is devolved according to Hindu Succession Act. |
+
+**Watch:** [Class I and Class II heirs: the family photo trick](https://www.youtube.com/watch?v=iDr6MG_hVk0) · Law Vidhya · 3:06
 
 ### What does this question mean?
 
