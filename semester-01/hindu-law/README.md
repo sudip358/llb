@@ -2,6 +2,38 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.4
 
+<a id="study-start"></a>
+
+## Study edition · all six units
+
+**84 paper options · 91 numbered Sony topics · 328 pages of unit notes.** The four separate revision books add 100 pages. Read the [six papers in Markdown](Hindu-Law-PYQs.md) for question wording. Use the [answer map](Hindu-Law-PYQ-Answer-Map.md) to jump from any question to its full answer, fast revision cue and page numbers.
+
+| Start here | Markdown | Printable PDF | What to open first |
+|---|---|---|---|
+| 1. Question and topic map | [All questions](Hindu-Law-PYQ-Answer-Map.md) | [23 pages](Hindu-Law-PYQ-Answer-Map.pdf) | [Repeated questions by marks](Hindu-Law-PYQ-Answer-Map.md#repeats) · [Practice choices](Hindu-Law-PYQ-Answer-Map.md#plan) · [Mixed questions](Hindu-Law-PYQ-Answer-Map.md#shared) |
+| 2. Fast revision | [All six units](Hindu-Law-Fast-Revision-All-Units.md) | [46 pages](Hindu-Law-Fast-Revision-All-Units.pdf) | 59 grouped topics, original prompts and six 30-second recaps. These are answer cues, not full essays. |
+| 3. Sections and amendments | [Memory guide](Hindu-Law-Section-Memory-and-Amendments.md) | [22 pages](Hindu-Law-Section-Memory-and-Amendments.pdf) | [Amendments](Hindu-Law-Section-Memory-and-Amendments.md#timeline) · [Cover-and-recall chart](Hindu-Law-Section-Memory-and-Amendments.md#memtest) |
+| 4. Case law | [Twelve core judgments](Hindu-Law-Minimum-Cases.md) | [9 pages](Hindu-Law-Minimum-Cases.pdf) | [Section 9 controversy](Hindu-Law-Minimum-Cases.md#shs) · [Recall chart](Hindu-Law-Minimum-Cases.md#test) · 20 optional decisions for specific issues. |
+
+### Full answers and quick-sheet pages
+
+| Unit · full Markdown | Unit PDF | Topics | Primary options | Sheet | Fast recap |
+| --- | --- | --- | --- | --- | --- |
+| [I · Sources and schools](Hindu-Law-Unit-I-Draft.md) | [65 pp.](Hindu-Law-Unit-I-Draft.pdf) | 9 | 13 | [p. 2](Hindu-Law-Unit-I-Draft.md#sheet) | [p. 8](Hindu-Law-Fast-Revision-All-Units.md#recap-1) |
+| [II · Hindu marriage and matrimonial remedies](Hindu-Law-Unit-II-Draft.md) | [126 pp.](Hindu-Law-Unit-II-Draft.pdf) | 19 | 25 | [p. 3](Hindu-Law-Unit-II-Draft.md#sheet) | [p. 19](Hindu-Law-Fast-Revision-All-Units.md#recap-2) |
+| [III · Joint family, coparcenary and property](Hindu-Law-Unit-III.md) | [30 pp.](Hindu-Law-Unit-III.pdf) | 20 | 10 | [p. 3](Hindu-Law-Unit-III.md#sheet) | [p. 25](Hindu-Law-Fast-Revision-All-Units.md#recap-3) |
+| [IV · Inheritance and succession](Hindu-Law-Unit-IV.md) | [40 pp.](Hindu-Law-Unit-IV.pdf) | 22 | 9 | [p. 3](Hindu-Law-Unit-IV.md#sheet) | [p. 31](Hindu-Law-Fast-Revision-All-Units.md#recap-4) |
+| [V · Guardianship, adoption and maintenance](Hindu-Law-Unit-V.md) | [43 pp.](Hindu-Law-Unit-V.pdf) | 13 | 18 | [p. 4](Hindu-Law-Unit-V.md#sheet) | [p. 40](Hindu-Law-Fast-Revision-All-Units.md#recap-5) |
+| [VI · Family Courts, reform and dispute resolution](Hindu-Law-Unit-VI.md) | [24 pp.](Hindu-Law-Unit-VI.pdf) | 8 | 9 | [p. 3](Hindu-Law-Unit-VI.md#sheet) | [p. 46](Hindu-Law-Fast-Revision-All-Units.md#recap-6) |
+
+The “Sheet” number refers to the **unit PDF**. “Fast recap” refers to the separate **fast-revision PDF**. The links open the corresponding text. Unit I and II retain `Draft` in their filenames so earlier links keep working; both units have complete study editions.
+
+- **Question count:** one row per paper option, including the two dowry essays without separate Sony headings. Seven options are taught in two unit books but counted only once. [How the totals reconcile](Hindu-Law-PYQ-Answer-Map.md#verified).
+- **Coverage basis:** all six transcribed papers, including the two November reprints. Only the four confirmed CBCS NEP papers are used for recurrence. These frequencies are not predictions. Sony numbers are printed topic starts, not pages in the study PDFs.
+- **Question source:** use the searchable Markdown bank first. The [original PDFs](Previous-Year-Papers/README.md) remain available for unclear wording, layout or verification.
+
+## Sony printed index and unit links
+
 **[Sony Notes index · 6 units · 91 topics](Hindu-Law-Printed-Index.md)**
 
 Use this order, topic numbering and printed page references for revision and previous-year questions.
