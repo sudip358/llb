@@ -888,6 +888,12 @@ Merely claiming that a custom exists is insufficient. The person relying upon it
 
 [Verified Supreme Court Judgment — Yamanaji H. Jadhav v. Nirmala](https://indiankanoon.org/doc/1641482/)
 
+**Golden line:** A practice must first be proved as law and then shown to survive the statute.
+
+**Exam tip:** For November 2023 Q2, first identify all ancient and modern sources. Spend the second part on the extent to which a proved custom survives codification.
+
+**30-second revision:** Local, community or family. Check continuity, certainty and reasonableness. Section 4 overrides unless saved. Use Sections 5, 7 and 29(2) for distinct examples.
+
 ---
 
 <a id="custom-short"></a>
@@ -1615,6 +1621,12 @@ A daughter's Mitakshara coparcenary right arises by birth and does not depend up
 
 [Verified Supreme Court judgment — Vineeta Sharma v. Rakesh Sharma](https://indiankanoon.org/doc/67965481/)
 
+**Golden line:** The source of a property right matters more than the family’s current address.
+
+**Exam tip:** In Winter 2025 Q2, add the migration rule even after completing the comparison. In November 2022 Q2, expand the two traditions and branches instead.
+
+**30-second revision:** Birth versus succession, fluctuating versus defined shares, original law generally continues after migration. Apply amended Section 6 to a Mitakshara daughter.
+
 ---
 
 <a id="schools-short"></a>
@@ -1985,6 +1997,8 @@ Suppose Rahul and Priya want to get married.
 | Customary ceremonies | Section 7 |
 
 **Case strategy:** No separate judgment is necessary for this introductory answer.
+
+**Exam tip:** For the nature of Hindu law, explain how an older source operates under a modern Act. For example, Section 7 of the Marriage Act recognises customary ceremonies.
 
 ---
 
@@ -2525,6 +2539,8 @@ The detailed wording and exceptions must be checked under the particular Act gov
 
 [Legal source — Hindu Marriage Act, 1955, Section 2](https://indiankanoon.org/doc/590166/)
 
+**Exam tip:** Name the specific Act. Never define a person’s religion solely by the legislation that applies to a particular family dispute.
+
 ---
 
 <a id="unit-cases"></a>
@@ -2536,11 +2552,21 @@ We are keeping the number of judgments as low as possible.
 | Case | Year | Memory | Applicable Sections |
 |---|---:|---|---|
 | Yamanaji H. Jadhav | 2002 | Divorce deed | 1.3, 1.4, 1.5 |
-| Vineeta Sharma | 2020 | Daughter's birthright | 1.6, 1.7 and future Units III–IV |
+| Vineeta Sharma | 2020 | Daughter's birthright | 1.6, 1.7 and Units III, IV and VI |
 | Perumal Nadar | 1970 | Conversion | 1.2, 1.8 |
 | Hirabai Chauhan | 1967 | Migration | 1.7 — Supporting case |
 | Hem Singh | 1954 | Directory custom | 1.9 |
 
+
+## One fact and one rule to write
+
+| Lesson | What mattered | How to use it |
+|---|---|---|
+| [Custom](#custom) | A divorce deed was relied on. | Yamanaji: plead and prove the custom. Remand was not approval of the deed. |
+| [Schools](#schools) | The father had died before the change. | Vineeta: his survival on 9 September 2005 is not required. Check saved dealings. |
+| [Concept](#concept) | A woman originally Christian married by Hindu rites. | Perumal: clear conduct can establish genuine conversion; a ceremony alone is not the test. |
+| [Migration](#migration) | Family origin and practice were examined. | Hirabai: residence alone was not decisive. |
+| [Factum valet](#factum-valet) | A nearer relative had not been preferred. | Hem Singh: a directory preference differs from a legal prohibition. |
 
 ---
 
@@ -2939,6 +2965,8 @@ We have now prepared all nine Sony Notes topics using **five selected judgments*
 > **Perumal** mein conversion ka sawaal aaya.  
 > **Hem Singh** ne door ke rishtedaar ko adopt karne ka principle samjhaya.  
 > **Hirabai** mein migration ka sawaal aaya.
+
+**English key:** Prove the divorce custom; remember the daughter’s equal birthright, conversion shown by conduct, the historical adoption preference and the effect of migration. The five names cover different issues.
 
 <a id="a1-7a"></a>
 

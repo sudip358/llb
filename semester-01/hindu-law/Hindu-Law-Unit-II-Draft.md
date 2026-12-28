@@ -36,6 +36,13 @@ The 21 primary entries and two Unit V cross-references are kept distinct. Novemb
 
 [Dowry prohibition](#a2-d): Winter 2025 Q6 and November 2023 Q4, 10 marks each. No separate Sony heading. [Multi-Act maintenance](#a2-18a) covers both general wife questions; see also Unit V.
 
+| Additional PYQ | Marks | Transcription | Answer |
+| --- | --- | --- | --- |
+| Winter 2025 Q6 | 10 total | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. | [2.D](#a2-d) |
+| November 2023 Q4 | 10 total | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. | [2.D](#a2-d) |
+
+**Total here:** 23 mapped entries plus these two additional questions. The two wife-maintenance cross-references already belong to the mapped set.
+
 <a id="sheet"></a>
 
 # Unit II · One-page revision · marriage and remedies
@@ -88,13 +95,13 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 
 | Lesson | Topic | Printed page |
 |---:|:---|---:|
-| [2.1](#a2-1) | Traditional Forms of Hindu Marriage in India | 10 |
+| [2.1A](#a2-1a) | Traditional Forms of Hindu Marriage in India · [evolution](#a2-1) | 10 |
 | [2.2](#a2-2) | Application of Hindu Marriage Act, 1955 | 13 |
 | [2.3](#a2-3) | Some Important Terms | 14 |
 | [2.4](#essentials) | Essentials of a Valid Hindu Marriage | 15 |
 | [2.5](#a2-5) | Registration of Hindu Marriage | 16 |
 | [2.6](#restitution) | Restitution of Conjugal Rights | 17 |
-| [2.7](#defences) | Defences by Wife to a petition of Conjugal Rights | 17 |
+| [2.7](#defences) | Defences by Wife to a petition of Conjugal Rights · [practice](#a2-7a) | 17 |
 | [2.8](#separation) | Judicial Separation | 18 |
 | [2.9](#void) | Void and Voidable Marriage | 19 |
 | [2.10](#a2-10) | Divorce | 21 |
@@ -105,7 +112,7 @@ Start with the parties, check the five conditions, then distinguish the ceremony
 | [2.15](#a2-15) | Punishment | 26 |
 | [2.16](#a2-16) | Proceedings in Camera | 26 |
 | [2.17](#a2-17) | Maintenance Pendente-Lite | 27 |
-| [2.17A](#a2-17a) | Permanent Alimony | 27 |
+| [2.18](#a2-18) | Permanent Alimony · [compare interim relief](#a2-17a) | 27 |
 | [2.19](#a2-19) | Custody of Children | 29 |
 
 ---
@@ -3110,6 +3117,12 @@ Yes, but only for the relevant connection.
 
 For a dedicated judicial separation question, **Dastane is the stronger primary case**. Saroj Rani remains useful for comparing the two routes under Section 13(1A).
 
+**Golden line:** Judicial separation changes the spouses’ duty to live together; divorce changes their marital status.
+
+**Exam tip:** For Winter 2024 Q4 distinguish a direct Section 10 petition from alternative relief under Section 13A. Do not remove conversion, renunciation and absence for seven years from the direct grounds.
+
+**30-second revision:** Section 10 borrows Sections 13(1) and 13(2). Section 13(1A) is a later divorce route. Section 13B is mutual consent divorce. A separation decree alone never permits remarriage.
+
 ---
 
 <a id="separation-short"></a>
@@ -3275,6 +3288,8 @@ We have now covered several important time periods across Unit II.
 > 13A mein court doosra relief de sakti hai.  
 > 13B mein dono ki marzi.  
 > 15 mein dobara shaadi.
+
+**English key:** Section 9 seeks companionship; 10 allows separation; 11 declares nullity; 12 permits annulment; 13 governs divorce; 13A allows limited substitution; 13B needs continuing agreement; 15 governs remarriage after divorce.
 
 # 2.10 — Divorce Under Hindu Marriage Act, 1955 ⭐⭐⭐
 
@@ -5097,3 +5112,45 @@ Joint petition → Is continuing consent proved?
 **Age:** 21 for the groom, 18 for the bride. The 15–18 repudiation window is a different question. **Adultery:** do not write that the former IPC punishment still applies. **Bigamy:** use BNS §82 for conduct under the new law. **Dowry death:** §80, not the bare demand provision. **Procedure:** old CrPC §125 corresponds to BNSS §144; preserve old citations when explaining old judgments and check transitional savings.
 
 [HMA](https://indiankanoon.org/doc/590166/) · [Sureshta Devi](https://indiankanoon.org/doc/965482/) · [Amardeep Singh](https://indiankanoon.org/doc/79830357/) · [Study index](#sheet)
+
+<a id="a2-7a"></a>
+
+# 2.7A — How a wife can oppose restitution
+
+**5-mark practice** · Sony p. 17 · Syllabus practice, not a separate PYQ
+
+### What does this question mean?
+
+If the husband asks the court to restore married companionship, which facts can justify the wife’s refusal or defeat the petition?
+
+## Examination answer · 180 words
+
+**1. Starting point.** Section 9 of the Hindu Marriage Act permits either aggrieved spouse to seek restitution of conjugal rights (restoring marital companionship). Living at a separate address is not by itself proof that the wife has withdrawn from the relationship.
+
+**2. Dispute the allegation.** The husband must establish the relationship and withdrawal. The wife can show that there is no valid marriage, that the separation was mutually arranged, or that the husband expelled her. A posting away from home with continued contact may contradict the claim of withdrawal.
+
+**3. Reasonable excuse.** If withdrawal is shown and a question of justification arises, the person who withdrew must prove the reasonable excuse. Assault, serious humiliation or a genuine fear of injury may justify living apart. Specific facts matter more than a general accusation.
+
+**4. Court’s duty.** The court must be satisfied that the allegations are true and no legal ground bars relief. Under Section 23(1)(a), a petitioner cannot use his own wrong to obtain restitution.
+
+**Conclusion:** A decree is not automatic. These protections operate for either spouse and the remedy does not authorise physical compulsion.
+
+### Illustration
+
+A nurse works in a different district by agreement, visits regularly and continues to contribute to the household. Her address alone does not prove withdrawal. Change the facts to forced expulsion and the petitioner’s conduct becomes central.
+
+```text
+Separate addresses → actual withdrawal proved?
+No → address alone is insufficient
+Yes → examine justification and petitioner’s conduct
+```
+
+**Hindi cue:** Door kaam karna, rishta chhodna nahin. (Working away need not mean abandoning the relationship.)
+
+> **Golden line:** The petitioner establishes withdrawal; the withdrawing party establishes a disputed reasonable excuse.
+
+**Exam tip:** Use CARE from 2.7: cruelty, apprehension, reasonable justification and expulsion. Do not confuse this defence with two years of desertion for divorce.
+
+**30-second revision:** Marriage, withdrawal, excuse, own wrong, no physical enforcement.
+
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Saroj Rani](https://indiankanoon.org/doc/1382895/) · [Index](#sheet)
