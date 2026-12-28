@@ -42,6 +42,12 @@ All 22 printed headings. [Male intestacy](Hindu-Law-Unit-IV.md#a4-6) · [2005 ch
 
 Both chapters and all 13 topics. [Natural and testamentary guardians](Hindu-Law-Unit-V.md#a5-1-4) · [Valid adoption](Hindu-Law-Unit-V.md#a5-2-1) · [40/20 problem](Hindu-Law-Unit-V.md#a5-2-1d) · [Wife living apart](Hindu-Law-Unit-V.md#a5-2-3) · [Widowed daughter-in-law](Hindu-Law-Unit-V.md#a5-2-3a) and [dependants](Hindu-Law-Unit-V.md#a5-2-4). The mixed questions also have both limbs here.
 
+## Unit VI · Family Courts, reform and dispute resolution
+
+[Study notes](Hindu-Law-Unit-VI.md) · [PDF](Hindu-Law-Unit-VI.pdf) · [Questions](Hindu-Law-Unit-VI.md#pyqs) · [One-page sheet](Hindu-Law-Unit-VI.md#sheet) · [Cases](Hindu-Law-Unit-VI.md#cases)
+
+All eight topics and ten linked questions. [Family Courts](Hindu-Law-Unit-VI.md#a6-1-1) · [Jurisdiction](Hindu-Law-Unit-VI.md#a6-1-2) · [Conciliation](Hindu-Law-Unit-VI.md#a6-1-3) · [UCC](Hindu-Law-Unit-VI.md#a6-1-5) · [Maharashtra and central succession reforms](Hindu-Law-Unit-VI.md#a6-2-1) · [NGOs and Lok Adalats](Hindu-Law-Unit-VI.md#a6-2-3). Summer 2025 Q5 is also in Unit IV and is counted once.
+
 ## Previous-year papers
 
 **[Read all 84 questions and short-note options](Hindu-Law-PYQs.md)** · [Individual PDFs](Previous-Year-Papers/README.md)
