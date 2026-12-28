@@ -1,8 +1,10 @@
 # Hindu Law · Unit I · Sources and schools
 
-**RTMNU · Semester I · Working draft: 1.3–1.5, including short notes**
+**RTMNU · Semester I · Working draft: 1.3–1.7, including short notes**
 
 [One-page revision](#sheet) · [Sources · 10 marks](#sources) · [Modern sources · 5 marks](#modern) · [Custom](#custom) · [Validity](#validity) · [5-mark custom](#custom-short)
+
+[Schools · 10 marks](#schools) · [Migration](#migration) · [Schools · 5 marks](#schools-short) · [Dayabhaga · 5 marks](#dayabhaga)
 
 ## Previous questions · 13 entries
 
@@ -11,17 +13,17 @@ Repository transcriptions. November 2022 and 2023 schemes are unconfirmed. Q1 ma
 | Paper | Question | Marks | Coverage |
 |---|---|---|---|
 | Winter 2025 Q1(f) | (f) Custom as a source of Hindu Law | 5 inferred | Draft 1.4A |
-| Winter 2025 Q2 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 total | Open |
+| Winter 2025 Q2 | 2. Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 total | Draft 1.6–1.7 |
 | Winter 2024 Q1(a) | (a) Concept of Hindu | 5 inferred | Open |
 | Winter 2024 Q2 | 2. Describe various sources of Hindu Law. | 10 total | Draft 1.3 |
 | Summer 2025 Q1(a) | (a) Modern sources of Hindu Law | 5 inferred | Draft 1.3A |
-| Summer 2025 Q1(f) | (f) Dayabhaga school of Hindu Law. | 5 inferred | Open |
-| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | 10 total | Open: I + III, property, partition and reunion |
+| Summer 2025 Q1(f) | (f) Dayabhaga school of Hindu Law. | 5 inferred | Draft 1.6B |
+| Summer 2025 Q8 | 8. What do you mean by a Hindu undivided family ? What are the rules for holding family property in both schools of Hindu law ? How are partition and reunion of property effected ? | 10 total | Partial: Unit III pending |
 | Summer 2024 Q4 | 4. Describe various sources of Hindu Law. | 10 total | Draft 1.3 |
-| November 2023 Q1(a) | (a) Schools of HINDU LAW. | 5 inferred | Open |
+| November 2023 Q1(a) | (a) Schools of HINDU LAW. | 5 inferred | Draft 1.6A |
 | November 2023 Q2 | 2. What are various sources of Hindu Law? To what extent 'Custom' still continues to be important source of Hindu Law? | 10 total | Draft 1.4–1.5 |
 | November 2022 Q1(f) | (f) Doctrine of Factum Valet. | 5 inferred | Open |
-| November 2022 Q2 | 2. Explain in detail the various schools of Hindu Law. | 10 total | Open |
+| November 2022 Q2 | 2. Explain in detail the various schools of Hindu Law. | 10 total | Draft 1.6–1.7 |
 | November 2022 Q3 | 3. Describe in detail the sources of Hindu Law. | 10 total | Draft 1.3 |
 
 
@@ -1004,3 +1006,833 @@ A community follows recognised customary marriage ceremonies. The Hindu Marriage
 | Central principle | Custom must be proved |
 
 **Legal source:** [Hindu Marriage Act, 1955 — Sections 3, 4, 5, 7 and 29](https://indiankanoon.org/doc/590166/)
+
+---
+
+<a id="schools"></a>
+
+# 1.6–1.7 — Schools of Hindu Law
+## Mitakshara vs. Dayabhaga and Effect of Migration ⭐
+
+**Sony Notes: Page 6 | Unit I**
+
+This is one of the most important topics because it also forms the foundation of **Unit III — Joint Hindu Family and Coparcenary** and **Unit IV — Inheritance and Succession**.
+
+## Previous Year Questions
+
+| Examination | Original Question — PYQ Transcription | Marks |
+|---|---|---:|
+| Winter 2025 Q2 | Explain the distinction between the Mitakshara School and the Dayabhaga School of Hindu Law. Also, discuss the effect of migration from one school to another school. | 10 |
+| November 2022 Q2 | Explain in detail the various schools of Hindu Law. | 10 |
+| November 2023 Q1(a) | Schools of HINDU LAW. | 5* |
+| Summer 2025 Q1(f) | Dayabhaga school of Hindu Law. | 5* |
+| Summer 2025 Q8 | What do you mean by a Hindu undivided family? What are the rules for holding family property in both schools of Hindu law? How are partition and reunion of property effected? | 10 |
+
+*Five marks inferred. November 2022 and 2023 schemes unconfirmed. Summer 2025 Q8 overlaps with Unit III and will remain open until partition and reunion are covered.*
+
+---
+
+## What does this question mean?
+
+Compare when property rights arise, what each person owns and whether a move changes the applicable law. For Winter 2025 Q2, answer the migration part separately.
+
+# First Understand the Concept
+
+Before memorising the answer, understand why these two schools exist.
+
+## What is a School of Hindu Law?
+
+Here, school does not mean an educational institution.
+
+It means a **particular system of interpreting and applying Hindu Law.**
+
+Different scholars interpreted ancient Hindu legal texts differently. These interpretations became popular in different geographical regions.
+
+```text
+               Ancient Hindu Law
+                       │
+             Different Interpretations
+                       │
+           ┌───────────┴───────────┐
+           │                       │
+     Vijnaneshwara            Jimutavahana
+           │                       │
+      MITAKSHARA               DAYABHAGA
+           │                       │
+     Most of India          Bengal and parts
+                                of Assam
+```
+
+## Terms You Must Understand First
+
+| Term | Simple Meaning |
+|---|---|
+| **Ancestral property** | Property received through ancestors, subject to the applicable legal rules |
+| **Self-acquired property** | Property acquired independently, such as through one's own earnings |
+| **Coparcener** | A person having a joint ownership interest in coparcenary property |
+| **Coparcenary** | A narrower body of joint family members having legally recognised rights in coparcenary property |
+| **Partition** | Division or separation of joint property interests |
+| **Succession** | Transfer of property rights following death |
+| **Survivorship** | Passing of an interest to surviving coparceners under the traditional rule |
+| **Migration** | Moving from one geographical region to another |
+| **Intestate** | Dying without a valid will |
+
+**Important:** Not every inherited property automatically becomes Mitakshara coparcenary property.
+
+---
+
+# 1.6–1.7 — Actual Examination Answer
+## Schools of Hindu Law and Effect of Migration — 10 Marks
+
+**Answer length: Approximately 400 words**
+
+## 1. Introduction
+
+A school of Hindu Law is a tradition of interpreting Hindu legal texts.
+
+Scholars interpreted the same texts differently, so different rules developed in different regions, especially concerning joint property and inheritance.
+
+There are two principal schools of Hindu Law:
+
+1. Mitakshara School.
+2. Dayabhaga School.
+
+## 2. Mitakshara School
+
+Mitakshara was written by **Vijnaneshwara** as a commentary on the Yajnavalkya Smriti.
+
+It traditionally prevailed in most parts of India.
+
+Its four principal regional branches are:
+
+1. Benares School.
+2. Mithila School.
+3. Bombay School.
+4. Madras School.
+
+## 3. Dayabhaga School
+
+Dayabhaga was written by **Jimutavahana**.
+
+It traditionally prevailed mainly in Bengal and parts of Assam.
+
+It gives particular importance to succession after the owner's death.
+
+## 4. Difference Between Mitakshara and Dayabhaga
+
+A coparcener is a person who has a joint ownership interest in coparcenary property. Not every member of a joint Hindu family is necessarily a coparcener.
+
+| Basis | Mitakshara | Dayabhaga |
+|---|---|---|
+| Author | Vijnaneshwara | Jimutavahana |
+| Geographical area | Most parts of India | Bengal and parts of Assam |
+| Acquisition of rights | A qualifying coparcener acquires an interest by birth | No ownership in father's property merely by birth |
+| Share | Generally fluctuates before partition | Definite shares upon inheritance |
+| Ownership | Community of ownership | Individual ownership of defined shares |
+| Possession | Unity of possession | Joint possession despite defined shares |
+| Father's power | Cannot ordinarily dispose of the entire coparcenary estate as his own | Generally has wider control over property he owns |
+| Partition | Coparcener can generally demand partition | Children cannot demand partition of living father's own property merely by birth |
+| Traditional devolution | Survivorship was important | Succession was central |
+
+## 5. Effect of Migration
+
+Migration means moving from one region to another.
+
+A family moving from Bengal to Maharashtra does not automatically adopt the Bombay School.
+
+The following principles apply:
+
+1. **Presumption of original law:** Once its origin is established, the family is generally presumed to retain its original personal law.
+2. **Change of residence:** Mere residence in another region does not automatically change the school.
+3. **Adoption of new law:** The presumption may be rebutted (disproved) by evidence that the family adopted the law of the new place.
+4. **Burden of proof:** The person claiming such a change must establish it through sufficient evidence.
+
+## 6. Present Legal Position
+
+Under amended Section 6 of the Hindu Succession Act, 1956, a daughter of a Mitakshara coparcener is a coparcener by birth like a son.
+
+For deaths after the amendment commenced, a deceased coparcener's interest passes by succession under Section 6(3), not survivorship.
+
+## 7. Landmark Case — Vineeta Sharma v. Rakesh Sharma (2020)
+
+**Facts:** Courts differed on whether the father had to be alive on 9 September 2005 for his daughter to claim coparcenary rights.
+
+**Judgment:** The Supreme Court held that the father need not have been alive on that date.
+
+**Principle:** The daughter's right arises by birth, subject to statutory savings (protection of specified earlier transactions).
+
+## 8. Conclusion
+
+The two schools differ principally regarding when ownership rights arise. However, statutory Hindu Law prevails wherever it governs the matter.
+
+---
+
+# Visual Understanding — Most Important Part
+
+## 1. Mitakshara School — Right by Birth
+
+Suppose Ram is a father and the family possesses Mitakshara coparcenary property.
+
+Ram has two sons and one daughter.
+
+```text
+                      RAM
+                    (Father)
+                       │
+             Coparcenary Property
+                       │
+          ┌────────────┼────────────┐
+          │            │            │
+        Rahul        Mohan        Priya
+         Son          Son        Daughter
+          │            │            │
+       By Birth     By Birth     By Birth
+```
+
+Under amended Mitakshara law:
+
+- Rahul has coparcenary rights.
+- Mohan has coparcenary rights.
+- Priya also has equal coparcenary rights.
+- They do not need to wait for their father's death to acquire these birthrights.
+
+### Hindi Explanation
+
+> Mitakshara mein coparcenary property ka adhikar janam se milta hai.
+
+(In Mitakshara, rights in coparcenary property arise by birth.)
+
+---
+
+## 2. Dayabhaga School — Right Through Succession
+
+Suppose Ram owns property under the traditional Dayabhaga system.
+
+```text
+                  RAM — Alive
+                       │
+                Owns His Property
+                       │
+          ┌────────────┼────────────┐
+          │            │            │
+        Rahul        Mohan        Priya
+          │            │            │
+        No Ownership Merely by Birth
+                       │
+                 Father's Death
+                       ↓
+                Succession Opens
+                       ↓
+               Heirs Obtain Shares
+```
+
+Under Dayabhaga:
+
+1. Children do not acquire ownership merely by birth.
+2. The father retains control over property he owns.
+3. Inheritance opens upon death.
+4. Heirs obtain definite shares according to the applicable succession law.
+
+### Hindi Explanation
+
+> Dayabhaga mein pita ki property mein sirf janam lene se hissa nahi milta. Inheritance pita ki death ke baad khulti hai.
+
+(Under Dayabhaga, birth alone does not give a share in the father's property. Inheritance opens after his death.)
+
+---
+
+# 3. Side-by-Side Family Tree
+
+**This is the diagram I recommend drawing in the examination.**
+
+```text
+         MITAKSHARA                  DAYABHAGA
+     Coparcenary Property          Father's Property
+
+           Father                      Father
+             │                           │
+        ┌────┴────┐                 ┌────┴────┐
+        │         │                 │         │
+       Son     Daughter            Son     Daughter
+        │         │                 │         │
+        └────┬────┘                 └────┬────┘
+             │                           │
+        Right by Birth           No Right by Birth
+                                         │
+                                   Father's Death
+                                         ↓
+                                      Inheritance
+```
+
+### Simplest Memory Trick
+
+| Mitakshara | Dayabhaga |
+|---|---|
+| **BIRTH** | **DEATH** |
+| Janam | Mrityu |
+| Birthright in coparcenary property | Inheritance on death |
+
+**D = Dayabhaga = Death.**
+
+This is a memory shortcut for the central traditional distinction, not a rule that every property owned by a Mitakshara father belongs to his children.
+
+---
+
+# 4. Understand Through Property Distribution
+
+## Example A — Mitakshara
+
+Suppose a joint family consists only of:
+
+- Ram — Father.
+- Rahul — Son.
+- Mohan — Son.
+- Priya — Daughter.
+
+Assume the family has ₹40 lakh of Mitakshara coparcenary property, all four are coparceners, and there are no other persons entitled to a share on partition.
+
+### At Partition
+
+```text
+           Coparcenary Property
+                  ₹40 Lakh
+                     │
+       ┌─────────┬───┴─────┬─────────┐
+       │         │         │         │
+      Ram      Rahul     Mohan     Priya
+     Father     Son       Son     Daughter
+       │         │         │         │
+      ₹10L      ₹10L      ₹10L      ₹10L
+```
+
+Each receives an equal share in this simplified example.
+
+## Example B — Dayabhaga
+
+Suppose Ram owns ₹30 lakh and dies intestate (without making a valid will), leaving only two sons and one daughter as his Class I heirs.
+
+```text
+             Ram's Property
+                ₹30 Lakh
+                   │
+              Ram Dies
+                   ↓
+           Succession Opens
+                   │
+         ┌─────────┼─────────┐
+         │         │         │
+       Rahul     Mohan     Priya
+        Son       Son     Daughter
+         │         │         │
+        ₹10L      ₹10L      ₹10L
+```
+
+Here, the equal inheritance follows the Hindu Succession Act, 1956.
+
+**Key difference:** In the first example, the children already have coparcenary rights before the father's death. In the second, their inheritance rights arise upon death.
+
+---
+
+# 5. Fluctuating Share vs. Definite Share
+
+This is another important distinction.
+
+## Mitakshara — Fluctuating Share
+
+Fluctuating means a share that may increase or decrease.
+
+Suppose a simplified coparcenary initially consists of a father and one son.
+
+```text
+             Before Another Birth
+
+                  ₹60 Lakh
+                     │
+              ┌──────┴──────┐
+              │             │
+            Father          Son
+             ₹30L           ₹30L
+```
+
+Another child becomes a coparcener by birth.
+
+```text
+              After Another Birth
+
+                  ₹60 Lakh
+                     │
+          ┌──────────┼──────────┐
+          │          │          │
+        Father      Son      Daughter
+         ₹20L       ₹20L       ₹20L
+```
+
+These amounts illustrate what each would receive if partition occurred at the respective stage, assuming no other claimants.
+
+The individual interest changes because the number of coparceners changes.
+
+## Dayabhaga — Definite Share
+
+Suppose two heirs inherit a house in equal shares.
+
+Even if they continue living together, each owns a definite half-share.
+
+```text
+               Inherited House
+                      │
+             ┌────────┴────────┐
+             │                 │
+          Rahul              Mohan
+           50%                50%
+```
+
+The subsequent birth of Rahul's child does not automatically reduce Mohan's existing share.
+
+🧠 **Memory:**
+
+> Mitakshara — Hissa badal sakta hai.  
+> Dayabhaga — Inheritance ke baad hissa tay hota hai.
+
+(Mitakshara shares may fluctuate; Dayabhaga inherited shares are defined.)
+
+---
+
+# 6. Sub-Schools of Mitakshara
+
+## Memory Trick — BBMM
+
+| Letter | School | Region |
+|---|---|---|
+| **B** | Benares | Traditionally much of Northern India |
+| **B** | Bombay | Maharashtra and other western regions |
+| **M** | Mithila | Traditionally parts of Bihar |
+| **M** | Madras | Traditionally Southern India |
+
+```text
+                   MITAKSHARA
+                        │
+         ┌─────────┬────┴────┬─────────┐
+         │         │         │         │
+      Benares    Bombay    Mithila   Madras
+         B         B         M         M
+```
+
+Some textbooks separately identify the Punjab school or regional customary tradition. The four principal branches above are also identified by the Supreme Court in *Vineeta Sharma*.
+
+---
+
+<a id="migration"></a>
+
+# 7. Effect of Migration ⭐
+
+**Specifically asked in Winter 2025 Q2. Do not skip this portion.**
+
+## Meaning
+
+Migration means a Hindu family shifting from a region governed by one school of Hindu Law to another region governed by a different school.
+
+## General Rule
+
+A change of geographical location does not automatically result in a change of personal law.
+
+The family is generally presumed to carry its original personal law with it.
+
+## Illustration
+
+Suppose a Bengali Hindu family governed by Dayabhaga moves from Kolkata to Nagpur.
+
+```text
+                   KOLKATA
+                      │
+                 Dayabhaga
+                      │
+                   Migration
+                      ↓
+                    NAGPUR
+                      │
+            Mitakshara Region
+                      │
+           Has the Family Adopted
+            the New Personal Law?
+                      │
+           ┌──────────┴──────────┐
+           NO                    YES
+           │                      │
+      Original Law          New Law May Apply
+        Continues           If Properly Proved
+```
+
+## Important Principles
+
+| Principle | Explanation |
+|---|---|
+| Original law | Generally continues after migration |
+| Mere residence | Insufficient to establish a change |
+| Presumption | Original personal law continues unless rebutted |
+| Evidence | Family conduct and established practices may be relevant |
+| Burden of proof | On the person asserting a change |
+| Statutory law | Applicable legislation prevails |
+
+🧠 **Hindi Memory:**
+
+> Jagah badalne se apne aap kanoon nahi badalta.
+
+(Changing residence does not automatically change personal law.)
+
+---
+
+## Supporting Case — Smt. Hirabai Chauhan v. Mst. Bhagirathibai (1967)
+
+### Facts
+
+A dispute arose concerning which school of Hindu Law governed a family of Maharashtrian origin living in another region.
+
+### Judgment
+
+The Madhya Pradesh High Court examined the family's origin, language, customs and conduct. It concluded that the Bombay School of Hindu Law applied.
+
+### Principle
+
+A family's geographical residence alone is not necessarily decisive. Its origin and evidence concerning the applicable personal law must be examined.
+
+```text
+         Maharashtrian Origin
+                  ↓
+          Family Migrates
+                  ↓
+       Court Examines Evidence
+                  ↓
+          Bombay School Applied
+```
+
+🧠 **Memory:** Hirabai → Migration → Original law.
+
+**Priority:** Supporting case for the migration-specific question. You do not need to introduce it in every answer on schools.
+
+[Verified judgment — Hirabai Chauhan v. Bhagirathibai](https://indiankanoon.org/doc/1086996/)
+
+---
+
+# 8. Traditional Law vs. Modern Hindu Law ⭐
+
+This distinction is particularly important. Do not write outdated legal rules as though they are still universally applicable.
+
+| Basis | Traditional Mitakshara Law | After the 2005 Amendment |
+|---|---|---|
+| Coparcenary membership | Traditionally male-line coparceners | Daughters also become coparceners by birth |
+| Daughter's position | Traditionally excluded from coparcenary by birth | Same coparcenary rights and liabilities as sons |
+| Right to demand partition | Traditionally available to qualifying male coparceners | Daughters also have this right |
+| Devolution on death | Survivorship historically important | Section 6(3) provides succession rather than survivorship for covered deaths |
+
+## Important Section — Section 6
+
+**Hindu Succession Act, 1956**
+
+Amended by the **Hindu Succession (Amendment) Act, 2005**.
+
+Effective date: **9 September 2005.**
+
+```text
+            Hindu Succession Act
+                     1956
+                       ↓
+              Amendment in 2005
+                       ↓
+             Amended Section 6
+                       ↓
+          ┌────────────┴────────────┐
+          │                         │
+         Son                     Daughter
+          │                         │
+          └────────────┬────────────┘
+                       ↓
+          Equal Coparcenary Rights
+```
+
+---
+
+# 9. Landmark Case — Vineeta Sharma v. Rakesh Sharma (2020) ⭐
+
+**This is a priority case because we can reuse it in multiple units.**
+
+## Facts
+
+1. The Hindu Succession Act was amended in 2005.
+2. Daughters were given equal coparcenary rights by birth.
+3. Different courts expressed conflicting views regarding these rights.
+4. The question arose whether the father must have been alive on 9 September 2005.
+
+## Judgment
+
+The Supreme Court held that:
+
+1. A daughter is a coparcener by birth in the same manner as a son.
+2. A daughter born before the amendment can claim the statutory rights from 9 September 2005.
+3. It is not necessary for the father to have been alive on 9 September 2005.
+4. Legally protected dispositions and partitions before 20 December 2004 remain subject to statutory savings.
+
+## Principle
+
+A daughter's Mitakshara coparcenary right arises by birth and does not depend upon her father being alive on the date of the amendment.
+
+## Visual Memory
+
+```text
+            Father Dies in 2000
+                     ↓
+             Daughter Survives
+                     ↓
+               2005 Amendment
+                     ↓
+       Can She Claim Coparcenary Rights?
+                     ↓
+                    YES
+          Subject to Statutory Savings
+```
+
+🧠 **Hindi Memory:**
+
+> Beti ka adhikar janam se hai, pita ke zinda hone se nahi.
+
+(A daughter's right arises by birth, not from the father being alive.)
+
+## Case Reuse Strategy
+
+| Topic | Can We Reuse Vineeta Sharma? |
+|---|:---:|
+| Mitakshara School — modern position | ✅ |
+| Mitakshara vs. Dayabhaga | ✅ |
+| Hindu Joint Family | ✅ |
+| Coparcenary | ✅ |
+| Rights of daughters | ✅ |
+| Partition | ✅ |
+| Hindu Succession Amendment, 2005 | ✅ |
+| Migration between schools | ❌ |
+
+**Remember this case properly. It will reduce our memorisation burden in Units III and IV.**
+
+[Verified Supreme Court judgment — Vineeta Sharma v. Rakesh Sharma](https://indiankanoon.org/doc/67965481/)
+
+---
+
+<a id="schools-short"></a>
+
+# 1.6A — Schools of Hindu Law
+## Actual Examination Answer — 5 Marks
+
+| Examination | Question | Sony Page | Marks |
+|---|---|---:|---:|
+| November 2023 Q1(a) | Schools of HINDU LAW. | 6 | 5* |
+
+## What does this question mean?
+
+Explain the two main schools of Hindu Law, their founders and their principal differences.
+
+## 1. Introduction
+
+Schools of Hindu law developed because scholars interpreted ancient texts differently.
+
+The two principal schools are Mitakshara and Dayabhaga. Their main difference concerns when children acquire an interest in family property.
+
+## 2. Mitakshara School
+
+Mitakshara was written by Vijnaneshwara as a commentary on Yajnavalkya Smriti.
+
+It traditionally prevailed in most of India.
+
+Its principal branches include Benares, Mithila, Bombay and Madras.
+
+A coparcener has an interest by birth in coparcenary property. Before partition, the exact share may change.
+
+## 3. Dayabhaga School
+
+Dayabhaga was written by Jimutavahana and traditionally prevailed mainly in Bengal and parts of Assam.
+
+A child acquires no ownership in the father's property merely by birth.
+
+On inheritance, heirs take definite shares, although they may continue to possess the property jointly.
+
+## 4. Illustration
+
+A child cannot demand a share of a living father's own property under Dayabhaga merely by being born.
+
+## 5. Present Legal Position
+
+Today, Section 6 of the Hindu Succession Act, 1956 recognises daughters as Mitakshara coparceners by birth on the same footing as sons.
+
+## 6. Conclusion
+
+Thus, the traditional distinction is birth under Mitakshara and succession under Dayabhaga.
+
+### Visual Explanation
+
+```text
+             Schools of Hindu Law
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+      Mitakshara              Dayabhaga
+          │                       │
+     Vijnaneshwara           Jimutavahana
+          │                       │
+         Birth                   Death
+```
+
+### Golden Line
+
+> Mitakshara recognises birthright in coparcenary property, whereas Dayabhaga traditionally recognises succession upon death.
+
+**Hindi:** *Janam ya viraasat?* (Birthright or inheritance?)
+
+### 30-Second Revision — 1.6A
+
+| Topic | Remember |
+|---|---|
+| Mitakshara | Vijnaneshwara |
+| Dayabhaga | Jimutavahana |
+| Mitakshara property | Birthright |
+| Dayabhaga property | Succession |
+| Four branches | BBMM |
+| Modern position | Section 6 — 2005 |
+
+**Exam tip:** A separate case is not essential for this general five-mark note. Mention Vineeta Sharma if you have time and discuss the modern position.
+
+---
+
+<a id="dayabhaga"></a>
+
+# 1.6B — Dayabhaga School of Hindu Law
+## Actual Examination Answer — 5 Marks
+
+| Examination | Question | Sony Page | Marks |
+|---|---|---:|---:|
+| Summer 2025 Q1(f) | Dayabhaga school of Hindu Law. | 6 | 5* |
+
+## What does this question mean?
+
+The examiner wants the author, geographical application and important characteristics of the Dayabhaga School.
+
+## 1. Introduction
+
+Dayabhaga is one of the two principal schools of Hindu law.
+
+Jimutavahana wrote the Dayabhaga, which traditionally governed Hindus mainly in Bengal and parts of Assam.
+
+## 2. No Right by Birth
+
+A son or daughter does not acquire an ownership interest in the father's property merely by birth.
+
+The father generally retains control over property he owns during his lifetime.
+
+## 3. Right by Succession
+
+When the father dies, his property passes according to the applicable rules of succession.
+
+## 4. Definite Share
+
+If several heirs inherit together, each receives a definite share. They may continue to live together and possess the property jointly without physically dividing it.
+
+## 5. Partition
+
+An heir may generally seek partition to separate that share.
+
+A child cannot demand partition of the father's own property during his lifetime simply on the ground of birth.
+
+## 6. Illustration
+
+Two heirs may inherit a house in equal shares. Each owns half even before separate rooms are allotted.
+
+## 7. Conclusion
+
+Modern succession is governed by the Hindu Succession Act, 1956 wherever it applies.
+
+The distinctive feature of Dayabhaga is separate ownership of defined shares despite common possession.
+
+### Visual Explanation
+
+```text
+               Father's Property
+                       ↓
+                 Father's Death
+                       ↓
+                   Succession
+                       ↓
+              ┌────────┴────────┐
+              │                 │
+            Heir A            Heir B
+              │                 │
+          Definite Share    Definite Share
+```
+
+### Memory Trick — DDD
+
+| Letter | Meaning |
+|---|---|
+| **D** | Dayabhaga |
+| **D** | Death — succession opens |
+| **D** | Definite share |
+
+🧠 **Hindi Memory:**
+
+> Dayabhaga mein death ke baad definite hissa.
+
+(In Dayabhaga, inheritance opens on death and shares are defined.)
+
+### Golden Line
+
+> Under Dayabhaga, heirs may have unity of possession without community of ownership.
+
+**Exam tip:** Explain definite shares separately from joint possession.
+
+### 30-Second Revision — 1.6B
+
+| Topic | Remember |
+|---|---|
+| Author | Jimutavahana |
+| Region | Bengal and parts of Assam |
+| Birthright | No |
+| Inheritance | On death |
+| Share | Definite |
+| Possession | May remain joint |
+| Memory | DDD |
+
+---
+
+# Examination Strategy
+
+| Question Asked | What to Write |
+|---|---|
+| Explain schools of Hindu Law — 10 marks | Meaning + both schools + BBMM + differences + illustration + modern position |
+| Distinguish schools and explain migration — 10 marks | Comparison table + migration rules + migration illustration + relevant case |
+| Schools of Hindu Law — 5 marks | Separate 1.6A answer |
+| Dayabhaga School — 5 marks | Separate 1.6B answer |
+| Family property under both schools | Birthright vs. succession + ownership + shares + partition |
+| Effect of 2005 Amendment | Section 6 + Vineeta Sharma |
+
+---
+
+# ⚡ Master 30-Second Revision — 1.6–1.7
+
+| Topic | Mitakshara | Dayabhaga |
+|---|---|---|
+| Author | Vijnaneshwara | Jimutavahana |
+| Region | Most of India | Bengal and parts of Assam |
+| Rights | Birth | Succession on death |
+| Shares | Fluctuating | Definite |
+| Ownership | Joint | Defined individual shares |
+| Possession | Joint | May remain joint |
+| Partition | Birthright in coparcenary property | After acquiring ownership |
+| Memory | Birth | DDD |
+
+### Important Legal Points
+
+| Topic | Remember |
+|---|---|
+| Mitakshara branches | BBMM |
+| Migration | Original personal law generally continues |
+| Main legislation | Hindu Succession Act, 1956 |
+| Important section | Section 6 |
+| Amendment | 2005 |
+| Amendment effective date | 9 September 2005 |
+| Main case | Vineeta Sharma (2020) |
+| Supporting migration case | Hirabai Chauhan (1967) |
