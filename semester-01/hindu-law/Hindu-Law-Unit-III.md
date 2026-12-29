@@ -1762,42 +1762,185 @@ Partition separates the rights of coparceners in joint family property, whereas 
 
 ### What does this question mean?
 
-Who belongs to the family? Who owns the property? How can they divide it and later become joint owners again?
+The examiner wants four things:
 
-## Examination answer · 389 words
+| Topic | Simple meaning |
+|---|---|
+| Hindu Undivided Family | Who belongs to the family? |
+| Both schools of Hindu law | How does ownership differ between Mitakshara and Dayabhaga? |
+| Partition | How can family property be divided? |
+| Reunion | How can separated members become joint again? |
 
-**1. Hindu undivided family.** A Hindu joint family exists because of family ties. It includes direct descendants (children, grandchildren and so on), spouses and people who join through a valid adoption. The family need not own property. A **coparcenary** is a smaller group within the family whose members have special rights in joint property. A wife joins the family by marriage. Marriage alone does not make her a coparcener.
+**You have already studied most of this question.** Reuse the answers from 3.1 and 3.17. The main additional topic is the comparison between both schools.
 
-**2. Who owns the property?** The family may own a house together, or one member may own it alone. If a member buys it with personal earnings, it does not automatically belong to the family. Ask who paid, who bought it and whether the owner clearly chose to share it as family property.
+## Examination answer · 444 words including the illustration and case
 
-**3. Mitakshara.** A coparcener has a right by birth in existing coparcenary property. Under amended Section 6 of the Hindu Succession Act, a coparcener’s daughter has the same rights and responsibilities as a son. Before partition, no one can point to a particular room as their own. The size of each share can change. Children do not get a birthright in everything a parent owns.
+### 1. Meaning of a Hindu Undivided Family (HUF)
 
-**4. Dayabhaga.** Traditionally, children had no birthright in their father’s property. When he died, each heir got a fixed share. The heirs could live together or manage the property together and still keep their separate shares. Today, check the succession law to find the heirs and their shares.
+A **Hindu Undivided Family** includes the descendants of a common ancestor and their spouses who remain joint under Hindu law. Membership arises through birth, marriage or valid adoption, not merely by agreement.
 
-**5. Partition (division).** A Mitakshara coparcener who can demand partition must make that decision clear to the people affected. A private wish is not enough. The legal separation can happen before anyone physically divides the land. The family can use an agreement, a valid family settlement or a court case. List the property, provide for debts the family must pay and give each person their share. Follow the rules on registration and proof. Under Dayabhaga, the shares are usually fixed already. Partition lets each person take separate possession.
+1. **An HUF can exist without joint property.**
+2. **Coparcenary** means the smaller group with special rights in joint property. Marriage makes a wife a family member, not a coparcener in her husband’s family.
+3. **Separate property:** A house bought with personal earnings does not automatically become family property.
 
-**6. Reunion.** People who took part in the earlier partition may agree to hold property jointly again. They must clearly show that intention. They can say so directly, or their conduct must leave no other reasonable explanation. Living or eating together alone is not enough.
+### 2. Rules for Holding Property Under Both Schools
 
-**Conclusion:** A family member need not be an owner. Partition separates rights in property. Reunion requires proof that the separated members agreed to share those rights again.
+| Basis | Mitakshara | Dayabhaga |
+|---|---|---|
+| **When rights arise** | A coparcener acquires an interest by birth in existing coparcenary property. | Children have no birthright. The father controls his property during his lifetime. Heirs inherit on his death. |
+| **Ownership** | Coparceners jointly own the property. | Each heir owns a definite share. |
+| **Size of share** | A birth can change the shares before partition. | A later birth does not reduce an heir’s share. |
+| **Possession** | All coparceners have a right to joint possession. | Heirs may use the property together despite having fixed shares. |
+| **Partition** | It fixes the separating coparcener’s share. | It gives separate possession of an already defined share. |
 
-### Illustration
+Under [Section 6 of the Hindu Succession Act, 1956](https://indiankanoon.org/doc/1883337/), as amended in 2005, a Mitakshara coparcener’s daughter has the same rights and liabilities as a son, including the right to demand partition.
 
-Two brothers divide a field. They still live in the same house to care for their mother. Sharing the house does not make the field joint property again.
+If a Mitakshara coparcener dies after the amendment, their share passes by will or, without a will, under inheritance rules. It does not automatically pass to the surviving coparceners.
+
+### 3. How Is Partition Effected?
+
+1. **Declaration:** An adult Mitakshara coparcener may separate by clearly communicating that decision to the others, without their consent. This is **severance of status** (legal separation).
+
+2. **Agreement:** Members may divide property through a family settlement. A deed that itself divides immovable property normally requires registration.
+
+3. **Court:** In a partition suit, the court determines shares and can order physical division.
+
+4. **Actual division:** After providing for binding family debts and maintenance, specific assets are allotted to each person. This is called **division by metes and bounds**.
+
+### 4. How Is Reunion Effected?
+
+Members who previously separated must agree to restore their joint family status and hold property jointly again.
+
+They may say so expressly, or their conduct must clearly prove that agreement.
+
+### 5. Illustration
+
+Brothers Raj and Ravi divide their field but continue living together to care for their mother. Sharing a home does not make the field joint again.
 
 ```text
-              ONE HOME
-      Mother and both brothers
+       One family field
+              ↓
+          Partition
+       ┌──────┴──────┐
+   Raj’s plot    Ravi’s plot
 
-       FIELD AFTER PARTITION
-┌───────────────┬───────────────┐
-│   Brother A   │   Brother B   │
-│   His plot    │   His plot    │
-└───────────────┴───────────────┘
+    Sharing a home alone
+    → No reunion proved
 
-   One roof alone does not prove
-   reunion. Look for an agreement
-   to hold the property jointly.
+    Agreement to restore
+    joint family ownership
+    → Reunion
 ```
+
+### 6. Landmark Case — A. Raghavamma v. A. Chenchamma (1963)
+
+**Court:** Supreme Court of India
+
+- **Facts:** The family relied on a grandfather’s will to show that he intended to separate.
+- **Judgment:** The Court found no proof that his grandson or the grandson’s guardian knew of this decision before the grandfather died.
+- **Principle:** A decision to separate must reach those affected. Their consent is not necessary.
+
+[Read the judgment](https://indiankanoon.org/doc/388201/)
+
+### 7. Conclusion
+
+Partition separates property rights. Reunion restores joint status by agreement, not merely by living together.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Mitakshara vs Dayabhaga — Remember This Story
+
+Suppose Ram has a son, Raj, and a daughter, Priya.
+
+```text
+                  RAM
+                   │
+          ┌────────┴────────┐
+         Raj              Priya
+         Son             Daughter
+```
+
+#### Mitakshara School
+
+```text
+      Existing coparcenary
+             property
+                │
+       ┌────────┴────────┐
+      Raj              Priya
+       │                 │
+       ↓                 ↓
+  Birthright        Birthright
+       │                 │
+       └────────┬────────┘
+                ↓
+      Both can demand
+           partition
+```
+
+**Hindi:** *Paida hote hi haq milta hai.*
+
+**Meaning:** Rights arise by birth in existing coparcenary property.
+
+#### Dayabhaga School
+
+```text
+       Father's property
+                │
+        Father is alive
+                ↓
+     Children have no
+          birthright
+                │
+         Father dies
+                ↓
+      Succession takes place
+                ↓
+       Heirs receive their
+        definite shares
+```
+
+**Hindi:** *Pitaji ke jaane ke baad virasat milti hai.*
+
+**Meaning:** Inheritance takes place after the father's death, subject to the applicable succession law.
+
+### 2. Remember the Entire Answer — H-M-D-P-R
+
+| Letter | Topic | Hindi cue |
+|---|---|---|
+| **H** | Hindu Undivided Family | Parivaar |
+| **M** | Mitakshara | Janam se haq |
+| **D** | Dayabhaga | Mrityu ke baad virasat |
+| **P** | Partition | Sampatti baantna |
+| **R** | Reunion | Dobara sampatti jodna |
+
+### 3. Partition vs Reunion
+
+| Partition | Reunion |
+|---|---|
+| Separation | Coming together again |
+| Separates property rights | Restores joint ownership |
+| Unilateral separation is possible under Mitakshara | Mutual agreement is necessary |
+| Previous partition is not required | Previous partition is compulsory |
+
+### ⭐ Golden Line for Examination
+
+> Under Mitakshara law, rights in coparcenary property arise by birth, whereas under Dayabhaga law, rights arise through inheritance after the owner's death.
+
+### Examination Strategy
+
+Reuse your previously learned answers:
+
+| Portion | Already studied in |
+|---|---|
+| Hindu Joint Family | 3.1 |
+| Mitakshara and Dayabhaga | Unit I — Schools of Hindu Law |
+| Partition and Reunion | 3.17 |
+| Raghavamma case | 3.17 |
+
+**No new case needs to be memorised for this answer.**
 
 **Hindi cue:** Saath rehna aur hissa jodna alag hai. (Living together differs from pooling ownership again.)
 
@@ -1805,7 +1948,15 @@ Two brothers divide a field. They still live in the same house to care for their
 
 **Exam tip:** Cover all four parts: the family, both schools, partition and reunion.
 
-**30-second revision:** Who belongs? Who owns? Did they tell the others they wanted to separate? Can they prove reunion?
+### 30-Second Revision
+
+- **HUF:** Family relationship, not merely an agreement.
+- **Mitakshara:** Birthright and fluctuating shares.
+- **Dayabhaga:** Inheritance and definite shares.
+- **Section 6:** Equal coparcenary rights of daughters.
+- **Partition:** Separation of property rights.
+- **Reunion:** Previous partition + mutual agreement.
+- **Case:** Raghavamma v. Chenchamma (1963).
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Quick sheet](#sheet)
 
