@@ -2281,41 +2281,187 @@ A parent hands a watch to a daughter, who accepts it as a gift. Delivery works f
 | Winter 2024 Q1(d) | (d) Gifts and Wills |
 | Summer 2024 Q1(e) | (e) Gifts and Wills |
 
+**Most frequently repeated topic in Chapter 4 — three appearances.**
+
+One common answer covers all three questions.
+
 ### What does this question mean?
 
-When does ownership pass, what must each document contain and who can cancel it?
+Suppose Ram owns a house worth ₹50 lakh. He wants to give it to his daughter Priya.
 
-## Examination answer · 180 words
+He has two options:
 
-**1. Meaning.** Under Section 122 of the Transfer of Property Act, a donor (giver) voluntarily transfers existing property without consideration (anything in return). The donee (recipient) or someone acting for them accepts it. Under Section 2(h) of the Indian Succession Act, a will states who should receive property after the maker dies.
+| Gift | Will |
+|---|---|
+| Ram gives the house to Priya during his lifetime. | Ram declares that Priya will receive the house after his death. |
+| Priya becomes the owner immediately upon completion of the gift. | Ram remains the owner during his lifetime. |
+| **Daan** | **Vasiyat** |
 
-**2. Time.** A completed gift transfers rights immediately. Someone must accept it while the donor is alive and legally able to give. A will takes effect on death. The beneficiary need not accept during the maker’s lifetime.
+The main difference is **when ownership passes.**
 
-**3. Form.** A gift of land or buildings requires a registered deed signed by or for the donor. At least two witnesses must attest it (sign as witnesses). Delivery can also complete a gift of movable property. An ordinary will needs a proper signature or mark and at least two attesting witnesses. Registration is generally optional.
+## Examination answer · 198 words including the case
 
-**4. Revocation.** A capable testator (will maker) can generally change or cancel a will. A donor normally cannot undo a completed gift merely by changing their mind.
+### 1. Gift — Transfer of Property Act, 1882
 
-**Conclusion:** Ask whether the recipient gains rights now or only after death.
+1. **Section 122:** A gift is a voluntary transfer of existing property by a **donor** (giver) to a **donee** (recipient) without consideration (anything in return).
 
-### Illustration
+2. The donee or someone acting on their behalf must accept while the donor is alive and capable of giving.
 
-Asha gives her son a flat today through a valid registered gift. He acquires ownership now. If she instead leaves him the flat by will, she remains the owner during her lifetime.
+3. **Section 123:** A gift of land or a house requires a registered deed signed by or for the donor and attested by at least two witnesses. Movable property may also be gifted by delivery.
+
+4. **Section 126:** A change of mind cannot undo a completed gift.
+
+### 2. Will — Indian Succession Act, 1925
+
+1. **Section 2(h):** A will declares how the **testator** (maker) wants property distributed after death. Section 30 of the Hindu Succession Act, 1956 permits Hindus to make wills.
+
+2. **Sections 59 and 62:** An adult of sound mind may make, change or revoke a will.
+
+3. **Section 63:** An ordinary will requires a proper signature or mark and at least two attesting witnesses. Registration is optional.
+
+### 3. Landmark Case — Renikuntla Rajamma v. K. Sarwanamma (2014)
+
+**Court:** Supreme Court of India
+
+- **Facts:** A woman gifted property but retained its use for life.
+- **Judgment:** The Supreme Court upheld the gift because the registered deed transferred ownership and the recipient accepted it.
+- **Principle:** Ownership can pass before physical possession.
+
+[Read the judgment](https://indiankanoon.org/doc/11608427/)
+
+### 4. Conclusion
+
+A gift transfers ownership during life; a will operates on death.
+
+---
+
+## Visual Illustration — Gift vs Will
 
 ```text
- Asha wants her son to own the flat
-                 │
-        ┌────────┴────────┐
- REGISTERED GIFT         WILL
-   Accepted now       Made today
-        ↓                 ↓
-   Son owns now     Asha owns now
-        │                 │
- Transfer already  Can change will
-     complete      during her life
-                          ↓
-                     Takes effect
-                       on death
+ Ram’s ₹50 lakh house
+          │
+ ┌────────┴─────────┐
+ GIFT              WILL
+ Deed signed,      Valid
+ witnessed,        will
+ registered         │
+ + accepted         │
+   ↓                ↓
+ Priya owns    Ram owns
+ it now         it now
+   ↓                ↓
+ No simple     Can vary
+ change of     or revoke
+ mind          if capable
+                    ↓
+               Ram dies
+                    ↓
+             Priya gets
+             the house*
 ```
+
+*Assuming the will remains valid and Ram still owns the house at death.*
+
+---
+
+## Difference Between Gift and Will
+
+You can also draw this comparison table in the examination.
+
+| Basis | Gift | Will |
+|---|---|---|
+| Meaning | Voluntary transfer without consideration | Declaration of how property should pass after death |
+| Governing law | Transfer of Property Act, 1882 | Indian Succession Act, 1925 |
+| Definition | Section 122 | Section 2(h) |
+| Person making it | Donor | Testator |
+| Person receiving it | Donee | Beneficiary or legatee |
+| Effective time | During lifetime | After death |
+| Acceptance | Compulsory | Not required during the testator's lifetime |
+| Registration | Compulsory for immovable property | Generally optional |
+| Witnesses | At least two for an immovable-property gift deed | At least two for an ordinary will |
+| Revocation | Only on recognised legal grounds | Can be revoked by a competent testator |
+| Ownership | Passes upon completion | Remains with the testator during life |
+
+### Important Concept — Ownership vs Possession
+
+Suppose Ram executes a valid registered gift deed in favour of Priya, which she accepts, but reserves his right to live in the house until his death.
+
+```text
+        HOUSE
+    ┌─────┴──────┐
+ Ownership    Right to
+              live here
+    ↓            ↓
+   Priya        Ram
+ From today   For life
+```
+
+The gift can still be valid.
+
+**This is the principle established in the Renikuntla Rajamma case.**
+
+Physical possession and legal ownership are not always the same.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember Gift — 122, 123, 126
+
+| Section | Provision | Hindi trick |
+|---|---|---|
+| **122** | Definition and acceptance | Daan diya, sweekar kiya |
+| **123** | Mode of transfer | Daan kaise diya? |
+| **126** | Revocation | Daan kab wapas milega? |
+
+**Memory sentence:**
+
+*122 mein diya, 123 mein register kiya, 126 mein wapas lene ka niyam dekha.*
+
+(Define and accept the gift, follow the required transfer procedure, then check the rules for cancellation.)
+
+### 2. Remember Will — 59, 62, 63
+
+| Section | Provision | Hindi trick |
+|---|---|---|
+| **2(h)** | Definition | Vasiyat kya hai? |
+| **59** | Capacity | Vasiyat kaun bana sakta hai? |
+| **62** | Revocation | Vasiyat badal sakte hain |
+| **63** | Execution | Signature aur do gawah |
+
+**Additional section:** Section 30 of the Hindu Succession Act, 1956 — Testamentary succession (succession through a will).
+
+### 3. Important Legal Terms
+
+| Term | Simple meaning |
+|---|---|
+| Donor | Person giving the gift |
+| Donee | Person receiving the gift |
+| Testator | Person making a will |
+| Legatee | Person receiving a benefit under a will |
+| Consideration | Something given in exchange |
+| Attestation | Signing as a witness |
+| Revocation | Cancellation |
+| Inter vivos | Between living persons |
+| Testamentary | Relating to a will |
+
+### 4. Common Examination Mistakes
+
+| ❌ Incorrect | ✅ Correct |
+|---|---|
+| Every gift requires registration. | Movable property may also be gifted by delivery. |
+| A will must be registered. | Registration is generally optional. |
+| A completed gift can always be cancelled. | Cancellation requires recognised legal grounds. |
+| A will immediately transfers ownership. | A will operates after death. |
+| A gift of a house always requires immediate physical possession. | Ownership may pass while the donor retains lifetime use. |
+
+### ⭐ Golden Line for Examination
+
+> A gift is a transfer of property inter vivos (between living persons), whereas a will is a testamentary disposition that takes effect only after the death of the testator.
+
+**Hindi:** *Daan abhi, vasiyat maut ke baad.*
+
+(Gift now, will after death.)
 
 **Hindi cue:** Daan abhi, vasiyat baad mein. (Gift now, will after death.)
 
@@ -2323,9 +2469,18 @@ Asha gives her son a flat today through a valid registered gift. He acquires own
 
 **Exam tip:** Compare meaning, timing, form and cancellation side by side. Some gifts need no registration.
 
-**30-second revision:** Timing, acceptance, registration, revocation.
+### 30-Second Revision
 
-[Transfer of Property Act](https://indiankanoon.org/doc/515323/) · [TPA §123](https://indiankanoon.org/doc/1158507/) · [Indian Succession Act](https://indiankanoon.org/doc/1450343/) · [ISA §63](https://indiankanoon.org/doc/1673132/) · [Registration Act §18](https://indiankanoon.org/doc/1632042/) · [Quick sheet](#sheet)
+- **Gift:** Sections 122, 123 and 126.
+- **Will:** Sections 2(h), 59, 62 and 63.
+- **Hindu Succession Act:** Section 30.
+- **Gift:** Acceptance compulsory.
+- **Will:** Registration optional.
+- **Witnesses:** Two for an ordinary will and an immovable-property gift deed.
+- **Case:** Renikuntla Rajamma (2014).
+- **Main difference:** Transfer during life versus transfer after death.
+
+[Transfer of Property Act](https://indiankanoon.org/doc/515323/) · [Section 123 quoted in Atmaram](https://indiankanoon.org/doc/1158507/) · [Indian Succession Act](https://indiankanoon.org/doc/1450343/) · [Indian Succession Act, Section 63](https://indiankanoon.org/doc/1673132/) · [Registration Act, Section 18](https://indiankanoon.org/doc/1632042/) · [Quick sheet](#sheet)
 
 [← 4.21](#a4-21) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 4.22 · Gift to an unborn person](#a4-22)
 
