@@ -155,41 +155,190 @@ Use one relevant authority where it clarifies the issue. The age problem turns o
 
 ### What does this question mean?
 
-Who may look after a minor, and where does each person get authority?
+Suppose a ten-year-old child named Raj owns a house inherited from his grandfather.
 
-## Examination answer · 176 words
+Raj is too young to independently manage his legal and financial affairs.
 
-**1. Meaning.** Section 4 of the Hindu Minority and Guardianship Act, 1956 defines a minor (someone under eighteen). A guardian may look after the child, manage the child’s property or do both. Custody (daily care) does not necessarily include power over property.
+- Who will look after Raj?
+- Who will manage his property?
+- Who can legally represent him?
+- Can his uncle or aunt sell his property?
 
-**2. Natural guardian.** Sections 6 and 7 give certain parents authority directly by law. The child’s welfare comes first, even when the law names one parent first.
+The person legally responsible for looking after the child, his property or both is known as a **guardian**.
 
-**3. Testamentary guardian.** Under Section 9, an eligible parent may name a guardian by will. The Act decides when the appointment starts. The guardian must also follow any limits in the will.
+## Examination answer · 198 words including the four category labels and case
 
-**4. Court and statutory guardians.** Under the Guardians and Wards Act, 1890, a court with jurisdiction may appoint or formally recognise a guardian. Section 4 also covers anyone whom a Court of Wards law authorises to act.
+### 1. Meaning of Guardian
 
-**5. De facto guardian.** A de facto guardian (someone who actually provides care) may lack legal authority. Under Section 11, care alone gives no right to transfer the child’s property.
+Under **Section 4 of the Hindu Minority and Guardianship Act, 1956**, a minor is someone under eighteen.
 
-**Conclusion:** Ask who gave the guardian authority and what best protects the child.
+A guardian looks after the minor, manages the minor’s property, or does both.
 
-### Illustration
+### 2. Four Kinds of Guardians Under Section 4(b)
 
-An aunt feeds a child and takes the child to school. That alone gives her no right to sell the field the child inherited.
+#### A. Natural Guardian — Sections 6 and 7
+
+A parent’s authority comes directly from law. Section 7 covers the adoptive parents of a minor son.
+
+#### B. Testamentary Guardian — Section 9
+
+An eligible parent names a guardian by will. The appointment operates after death, subject to legal restrictions.
+
+#### C. Court-Appointed Guardian
+
+Under Section 7 of the Guardians and Wards Act, 1890, a court may appoint or formally recognise a guardian.
+
+#### D. Guardian Under a Court of Wards Law
+
+A special law empowers someone to manage a minor’s estate (property).
+
+### 3. De Facto Guardian — Section 11
+
+A **de facto guardian** provides care in practice.
+
+An aunt who raises her niece cannot sell the niece’s land on that basis alone.
+
+### 4. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
+
+**Court:** Supreme Court of India
+
+- **Facts:** When a mother applied for a bond for her son, the RBI asked for the father’s signature or a guardianship certificate.
+- **Judgment:** In Section 6, “after him” can mean the father’s absence, not just his death.
+- **Principle:** A mother may act if the father is unwilling or unable to care for the child.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
+
+### 5. Conclusion
+
+Under Section 13, the child’s welfare comes first.
+
+---
+
+## Visual Illustration — Kinds of Guardian
 
 ```text
-        AUNT CARES FOR CHILD
-     What does care alone show?
-                 │
-        ┌────────┴────────┐
- Meals and school   Sale of field
-        ↓                 ↓
- Day-to-day care     No authority
-                   from care alone
+ GUARDIAN · Section 4
+      ┌────┴─────┐
+   Care of    Care of
+    child     property
+      └────┬─────┘
+        Or both
 
-   Check the source of authority:
-  Law       Will       Court order
-   │         │              │
-Natural  Testamentary   Appointed
+ Source of authority
+ ├─ Natural guardian
+ │  Law · Sections 6–7
+ ├─ Testamentary
+ │  Will · Section 9
+ ├─ Court-appointed
+ │  Court order
+ └─ Court of Wards
+    Special law
 ```
+
+**Separate category for discussion:** A de facto guardian provides actual care but does not acquire legal powers over the child's property merely through that care.
+
+---
+
+## Understand All Five Categories Through One Family
+
+Suppose Raj is ten years old.
+
+| Type | Example | Source of authority |
+|---|---|---|
+| **Natural guardian** | Raj's eligible father or mother | Law |
+| **Testamentary guardian** | An eligible parent appoints Raj's uncle through a will | Will |
+| **Court-appointed guardian** | Court appoints Raj's grandmother | Court order |
+| **Court of Wards guardian** | A person authorised under a special law manages Raj's estate | Special legislation |
+| **De facto guardian** | Raj's aunt actually looks after him without formal authority | Actual care, not automatic legal authority |
+
+### Important Distinction — De Facto Guardian
+
+Suppose Raj's aunt has been taking care of him for five years.
+
+```text
+     RAJ’S AUNT
+    Cares for Raj
+          │
+ ┌────────┴───────┐
+ Food and      Selling
+ schooling     his house
+    ↓              ↓
+ Daily care    No power
+               from care
+               alone
+               Section 11
+```
+
+Even a natural guardian ordinarily requires prior court permission under Section 8 to sell a minor's separate immovable property.
+
+**Taking care of a child does not automatically give someone the right to sell the child's property.**
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember the Types — N-T-C-W + D
+
+| Letter | Guardian | Hindi memory trick |
+|---|---|---|
+| **N** | Natural | Maa-Baap |
+| **T** | Testamentary | Vasiyat se |
+| **C** | Court-appointed | Court ke order se |
+| **W** | Court of Wards | Khaas kanoon se |
+| **D** | De facto | Asal mein dekhbhal karne wala |
+
+**Memory story:**
+
+*Maa-Baap ne vasiyat likhi, court ne guardian banaya, khaas kanoon ne adhikar diya, aur mausi ne dekhbhal ki.*
+
+(Parents, a will, a court order, special legislation and actual caregiving.)
+
+Remember: **Four expressly listed categories under Section 4(b), plus de facto guardianship discussed separately under Section 11.**
+
+### 2. Remember the Important Sections of HMGA
+
+| Section | Provision | Hindi trick |
+|---|---|---|
+| **4** | Definition of minor and guardian | Guardian kaun? |
+| **6** | Natural guardian | Maa-Baap |
+| **7** | Adopted son's natural guardian | Godh liya beta |
+| **8** | Powers of natural guardian | Kya kar sakte hain? |
+| **9** | Testamentary guardian | Vasiyat |
+| **10** | Minor cannot act as guardian of property | Bachcha property guardian nahi |
+| **11** | De facto guardian | Sirf dekhbhal se adhikar nahi |
+| **12** | Minor's undivided joint family interest | Joint family property |
+| **13** | Welfare of minor | Bachche ki bhalai |
+
+Learn this table once. It will help you answer all six guardianship questions.
+
+### 3. Natural Guardian vs Testamentary Guardian
+
+| Basis | Natural Guardian | Testamentary Guardian |
+|---|---|---|
+| Section | 6 and 7 | 9 |
+| Appointment | By operation of law | By will |
+| Example | Father or mother | Uncle appointed by an eligible parent |
+| When authority arises | As provided by law | After the relevant parent's death, subject to statutory conditions |
+| Powers | Subject to the Act | Subject to the Act and the will |
+| Main consideration | Welfare of minor | Welfare of minor |
+
+### 4. Case Memory Trick
+
+**Githa Hariharan v. RBI (1999)**
+
+*Bank mein maa gayi, bank ne papa ko bulaya, Supreme Court ne maa ka adhikar samjhaya.*
+
+(The mother approached the bank, the bank asked for the father, and the Supreme Court explained the mother's rights.)
+
+We can reuse this case throughout the natural guardianship questions.
+
+### ⭐ Golden Line for Examination
+
+> The welfare of the minor is the paramount consideration in matters of guardianship.
+
+**Paramount consideration = The most important consideration.**
+
+**Hindi:** *Sabse pehle bachche ki bhalai.*
 
 **Hindi cue:** Dekhne wala zaroori nahi bech sake. (A caregiver is not necessarily entitled to sell.)
 
@@ -197,7 +346,15 @@ Natural  Testamentary   Appointed
 
 **Exam tip:** List guardians under law, by will, by court order and under a Court of Wards law. Then contrast a caregiver who has no such authority.
 
-**30-second revision:** Under 18; person or property; source of power; welfare.
+### 30-Second Revision
+
+- **Act:** Hindu Minority and Guardianship Act, 1956.
+- **Minor:** Below 18 years.
+- **Definition:** Section 4.
+- **Types:** N-T-C-W.
+- **De facto guardian:** Section 11.
+- **Welfare:** Section 13.
+- **Case:** Githa Hariharan v. RBI (1999).
 
 [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Quick sheet](#sheet)
 
