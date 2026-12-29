@@ -219,12 +219,34 @@ How did marriage and family life change over time? Do customs still matter today
 
 ### Illustration
 
-A couple follow recognised family wedding ceremonies and move away for work. Their wedding tells us they married. It does not tell us who owns the family land.
+**Two homes, one field**
+
+Ravi and Asha marry under the Hindu Marriage Act, 1955, following their customary wedding rites. They live with Ravi’s parents in Nagpur, where the family owns a field. Asha gets a job in Pune, so the couple move there.
 
 ```text
-Customary rites → test marriage under HMA
-Moving to a new flat → no automatic partition
+          BEFORE: ONE HOME
+            ___________
+           /           \
+          /_____________\
+          |    Nagpur   |
+          |   Parents   |
+          | Ravi & Asha |
+          |_____________|
+
+          AFTER: TWO HOMES
+  ___________         ___________
+ /           \       /           \
+/_____________\     /_____________\
+|    Nagpur   |     |     Pune    |
+|   Parents   |     | Ravi & Asha |
+|_____________|     |_____________|
+
+┌─────────────────────────────────┐
+│  One field, still jointly owned │
+└─────────────────────────────────┘
 ```
+
+**Did the move divide the land?** No. The family still owns the field together. Moving out alone does not prove **partition** (division of joint family property).
 
 **Hindi cue:** Ghar badla, hissa zaroori nahi badla. (Moving house need not alter ownership.)
 
