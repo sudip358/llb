@@ -1702,46 +1702,100 @@ What has to be proved about the adopter, giver, child and act of adoption?
 **Priya signs a deed to adopt Aman.** Under the Hindu Adoptions and Maintenance Act, 1956 (HAMA), use four checks. A deed alone is not enough.
 
 ```text
-                 VALID ADOPTION · Section 6
-     Who takes? Who gives? Which child? What happened?
-                             ↓
-                1. WHO TAKES? · Sections 7–8
-  ├─ Hindu man or woman, 18 or over, of sound mind
-  └─ Living spouse normally consents. If several
-     wives are living, check each wife separately.
-                             ↓
-                 2. WHO GIVES? · Section 9
-  ├─ Either birth parent, normally with the other’s
-  │  consent if both are alive
-  └─ Guardian in specified cases → court approval first
-                             ↓
-                3. WHICH CHILD? · Section 10
-  ├─ Hindu and not already adopted
-  └─ Unmarried and under 15 unless a valid custom
-     permits an exception to that particular rule
-                             ↓
-                 4. WHAT ELSE? · Section 11
-       Check for living Hindu descendants, including
-               those adopted into the family.
-              ┌──────────────┴──────────────┐
-              ↓                             ↓
-        ADOPTING A SON             ADOPTING A DAUGHTER
-      No son, son’s son               No daughter or
-      or son’s son’s son              son’s daughter
-              └──────────────┬──────────────┘
-  ├─ Man adopting a girl or woman adopting a boy?
-  │  Adopter must be at least 21 years older.
-  ├─ No simultaneous adoption by two or more people.
-  └─ Actually give and take the child with the intent
-     to make the child part of the adoptive family.
-                             ↓
-        PRIYA SIGNED, BUT NO ONE GAVE OR TOOK AMAN.
-     Section 5 → VOID. A deed cannot replace that act.
+              VALID ADOPTION
+                 Section 6
+                     │
+                     ▼
+          1. WHO CAN ADOPT?
+              Sections 7–8
+          ├─ Hindu male or female
+          ├─ Minimum 18 years
+          ├─ Sound mind
+          └─ Spouse’s consent*
+                     │
+                     ▼
+       2. WHO CAN GIVE THE CHILD?
+                Section 9
+          ├─ Father*
+          ├─ Mother*
+          └─ Guardian (in specified cases
+             with prior court permission)
+                     │
+                     ▼
+         3. WHO CAN BE ADOPTED?
+                Section 10
+          ├─ Hindu
+          ├─ Below 15 years**
+          ├─ Unmarried**
+          └─ Not previously adopted
+                     │
+                     ▼
+          4. OTHER CONDITIONS
+                Section 11
+                     │
+        ┌────────────┴────────────┐
+        ▼                         ▼
+   ADOPTING A SON          ADOPTING A DAUGHTER
+   Must not have           Must not have
+   a living Hindu:         a living Hindu:
+   • Son                   • Daughter
+   • Son’s son             • Son’s daughter
+   • Son’s son’s son
+        └────────────┬────────────┘
+                     ▼
+          AT LEAST 21 YEARS OLDER
+          ├─ Man adopting a girl
+          └─ Woman adopting a boy
+                     │
+                     ▼
+          Actual giving and taking
+          No simultaneous adoption
+                     │
+                     ▼
+          All conditions satisfied?
+             ┌───────┴───────┐
+             ▼               ▼
+            YES              NO
+           VALID            VOID
+                          Section 5
 ```
 
-**Consent exceptions:** Complete and final renunciation of worldly life, ceasing to be Hindu, or a competent court’s declaration of unsound mind. *Ghisalal:* being present is not proof of consent.
+**Exceptions**
 
-**Proof, not a substitute:** A registered deed signed by giver and taker creates a presumption in court that can be disproved (Section 16). The fire ceremony is optional. Giving and taking are not.
+**\* Consent:** A living spouse’s consent is normally required. If a man has several living wives, check each wife’s consent separately. If both birth parents are alive, either normally needs the other’s consent to give the child in adoption. Consent is not required from someone who has:
+
+1. Completely and finally renounced worldly life.
+2. Ceased to be Hindu.
+3. Been declared of unsound mind by a competent court.
+
+*Ghisalal:* Being present is not proof of consent.
+
+**\*\* Age and marriage:** A valid custom may permit adoption of a married person or someone aged 15 or above. An exception to one rule does not remove the other or reduce the 21-year age gap.
+
+**Section 11:** The two lists include relatives by legitimate blood relationship or adoption. Giving and taking must show the intention to transfer the child into the adoptive family. Two or more people cannot adopt the same child at the same time.
+
+**Priya and Aman:** Priya signed, but nobody gave or took Aman. The adoption is **void under Section 5**. The fire ceremony is optional. Giving and taking are not.
+
+**Section 16:** A registered deed signed by the giver and taker raises a presumption in court that can be disproved. It cannot replace a missing legal step.
+
+**Memory trick — T G C O**
+
+| Letter | Meaning | Section |
+|---|---|---|
+| **T** | Taker (who adopts) | 7–8 |
+| **G** | Giver (who gives) | 9 |
+| **C** | Child (who is adopted) | 10 |
+| **O** | Other conditions | 11 |
+
+**Roman Hindi:** *Kaun lega? Kaun dega? Kisko lega? Kaise lega?*
+
+(Who takes? Who gives? Who is adopted? How is adoption completed?)
+
+**Remember the numbers: 18 – 15 – 21**
+
+- **18** — Minimum age of the adopter.
+- **15** — The child must ordinarily be below this age.
+- **21** — Minimum age difference in an opposite-sex adoption.
 
 ## Examination answer · 394 words
 
