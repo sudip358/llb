@@ -410,29 +410,30 @@ Let us continue with the same family from our previous answer.
 Ram, Raj and Priya are coparceners. Their family owns a mango orchard.
 
 ```text
-     Ram ────┬──── Sita
-             │
-       ┌─────┴─────┐
-       Raj       Priya
+ Ram ─────┬───── Sita
+          │
+    ┌─────┴─────┐
+   Raj        Priya
 
-    Joint Family Orchard
-   ─────────────────────
-     🌳 🌳 🌳 🌳 🌳
-     🌳 🌳 🌳 🌳 🌳
-     🌳 🌳 🌳 🌳 🌳
-   ──────────┬──────────
-             ↓
-       Priya's Rights
-             │
-      ┌──────┴──────┐
-      ↓             ↓
-    Before        After
-  Partition     Partition
-      ↓             ↓
-   Jointly      Exclusive
-  enjoy the     right over
-   orchard     her allotted
- with others      portion
+ Joint Family Orchard
+ ───────────────────
+   🌳 🌳 🌳 🌳 🌳
+   🌳 🌳 🌳 🌳 🌳
+   🌳 🌳 🌳 🌳 🌳
+ ─────────┬─────────
+          ↓
+    Priya's Rights
+          │
+    ┌─────┴─────┐
+    ↓           ↓
+  Before      After
+ Partition  Partition
+    ↓           ↓
+ Jointly    Exclusive
+ enjoy the  right over
+ orchard    her
+ with       allotted
+ others     portion
 ```
 
 | What Priya wants to do | Is it allowed? |
@@ -465,20 +466,22 @@ Remember this simple Hindi story:
 
 **“Janam se haq mila, saath mein istemaal kiya, galat bikri ko challenge kiya, bantwara maanga, hisaab liya aur vasiyat banayi.”**
 
-| No. | Hindi cue | Legal right |
-|---|---|---|
-| 1 | Janam se haq mila | Right by birth |
-| 2 | Saath mein istemaal kiya | Joint possession and enjoyment |
-| 3 | Galat bikri ko challenge kiya | Challenge unauthorised transfer |
-| 4 | Bantwara maanga | Right to partition |
-| 5 | Hisaab liya | Right to accounts |
-| 6 | Vasiyat banayi | Right to make a will |
+| Hindi cue | Legal right |
+|---|---|
+| 1. Janam se haq mila | Right by birth |
+| 2. Saath mein istemaal kiya | Joint possession and enjoyment |
+| 3. Galat bikri ko challenge kiya | Challenge unauthorised transfer |
+| 4. Bantwara maanga | Right to partition |
+| 5. Hisaab liya | Right to accounts |
+| 6. Vasiyat banayi | Right to make a will |
 
 ### Difference between the previous and current question
 
 You don't need to memorise two completely different answers.
 
-| Point | 3.1 – Joint Family | 3.5 – Rights of Coparcener |
+**3.1 – Joint Family** · **3.5 – Rights of Coparcener**
+
+| Point | 3.1 | 3.5 |
 |---|:---:|:---:|
 | Formation by birth, marriage and adoption | ✅ | — |
 | Right by birth | ✅ | ✅ |
