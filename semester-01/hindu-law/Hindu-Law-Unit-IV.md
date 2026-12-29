@@ -687,48 +687,11 @@ Suppose a Hindu man dies without making a will.
 
 The answer lies mainly in **Sections 8 to 13 of the Hindu Succession Act, 1956.**
 
+<a id="male-succession-tree"></a>
+
 **One-tree revision · 4.6**
 
-```text
-           Man dies without a will · take only his net estate
-             CLASS I (§10) · Stop here if anyone qualifies.
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-           ONE SHARE EACH                   ONE SHARE PER BRANCH
-     Mother, each living son and       Late daughter → children split.
-      daughter; eligible widows          Late son → widow(s) as one,
-      together take one share.         each child and qualifying late
-                                        son’s branch split his share.
-
-                                    ▼
-                       No Class I → CLASS II (§11)
-          Father first. Otherwise check Entries II–IX in order.
-            First eligible entry shares equally. No Class II?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-            AGNATES FIRST                     ONLY IF NO AGNATE
-           All links male                  Cognates: a female link
-
-                                    ▼
-           Within each: fewer steps up, then down. Ties share.
-         No qualified heir → Government with liabilities (§29).
-```
-
-## Examination answer · 464 words including the distribution table and case
-
-### 1. Meaning of Intestate Succession
-
-Under **Section 3(1)(g) of the Hindu Succession Act, 1956**, a Hindu man dies **intestate** in respect of property not covered by an effective will. The Act decides who inherits that property.
-
-First identify what belonged to him after paying legally binding debts. If he held an undivided interest in Mitakshara coparcenary property, calculate his share under **Section 6**.
-
-Only his share passes to his heirs, not the entire family property.
-
-### 2. Order of Succession — Sections 8 and 9
-
-The Schedule (the Act’s list of heirs) divides certain relatives into two classes. Follow this order:
+Use only X’s own share after debts. Each example starts afresh. Stop at the first eligible group.
 
 ```text
                   X dies without a will
@@ -736,7 +699,11 @@ The Schedule (the Act’s list of heirs) divides certain relatives into two clas
                             │
                             ▼
                 GROUP 1 — Class I (§10)
-             Divide into four equal shares
+       One share per living son, daughter and mother.
+       All qualifying widows together take one share.
+       Each qualifying late child’s branch takes one share.
+
+          Example A: Four shares of ₹2 lakh each
                             │
       ┌─────────────┬───────┴──────┬───────────────┐
     Widow         Mother        Daughter     Late daughter
@@ -747,6 +714,19 @@ The Schedule (the Act’s list of heirs) divides certain relatives into two clas
                                        ₹1 lakh           ₹1 lakh
 
        Father gets ₹0 because Class I heirs survive.
+
+       Example B: Replace the late daughter with a late son.
+       Keep the other three shares unchanged. Suppose his
+       only branch members are his widow and one child.
+                            │
+                  Late son’s ₹2 lakh
+                  ┌─────────┴─────────┐
+               His widow           His child
+                ₹1 lakh             ₹1 lakh
+
+       In general, split his share into equal portions:
+       his widow(s) together, each surviving child and
+       each qualifying branch of his predeceased sons.
 
               ONLY IF no Class I heir qualifies
                             ▼
@@ -763,7 +743,17 @@ The Schedule (the Act’s list of heirs) divides certain relatives into two clas
                Brother              Sister
                ₹4 lakh              ₹4 lakh
 
-          If none, check Entries III to IX in order.
+      Also check the son’s daughter’s children in Entry II.
+      If Entry II is empty, try III to IX in order:
+        III   Daughter’s grandchildren listed in Entry III
+        IV    Children of brothers and sisters
+        V     Father’s parents
+        VI    Father’s widow and brother’s widow
+        VII   Father’s brother and sister
+        VIII  Mother’s parents
+        IX    Mother’s brother and sister
+      Always check Class I first, even for a relative
+      whose name also appears in Class II.
        Share equally in the first eligible entry. STOP.
 
              ONLY IF no Class II heir qualifies
@@ -801,6 +791,22 @@ The Schedule (the Act’s list of heirs) divides certain relatives into two clas
    In Groups 3 and 4, compare relatives within that group:
    fewer steps up first, then fewer down; equal ranks share.
 ```
+
+## Examination answer · 464 words including the distribution table and case
+
+### 1. Meaning of Intestate Succession
+
+Under **Section 3(1)(g) of the Hindu Succession Act, 1956**, a Hindu man dies **intestate** in respect of property not covered by an effective will. The Act decides who inherits that property.
+
+First identify what belonged to him after paying legally binding debts. If he held an undivided interest in Mitakshara coparcenary property, calculate his share under **Section 6**.
+
+Only his share passes to his heirs, not the entire family property.
+
+### 2. Order of Succession — Sections 8 and 9
+
+The Schedule (the Act’s list of heirs) divides certain relatives into two classes. Follow this order:
+
+[See the full ₹8 lakh family tree and all four groups.](#male-succession-tree)
 
 **Even one eligible heir in an earlier group excludes everyone in the later groups.**
 
