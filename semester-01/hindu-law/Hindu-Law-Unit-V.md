@@ -1332,28 +1332,74 @@ Can a will displace the surviving parent or give a guardian extra powers over pr
 **Neha’s appointment by will has taken effect.** The will allows her to collect rent but forbids selling Raj’s separate house. What is she responsible for?
 
 ```text
-           NEHA · TESTAMENTARY GUARDIAN
-            Section 9(5) · Act + will
-                         │
-          ┌──────────────┴──────────────┐
-          ↓                             ↓
-    CARE OF RAJ                   RAJ’S PROPERTY
-  If appointed for care         If appointed for it
-          ↓                             ↓
-  POWERS · MAY arrange           POWER · MAY collect rent
-  school and treatment          and arrange repairs
-          ↓                             ↓
-  DUTIES · MUST ensure            DUTY · MUST keep accounts
-  safety, food, shelter,        and preserve the house
-  education and health          for Raj, not herself
-          │                             │
-          └──────────────┬──────────────┘
-                         ↓
-   CANNOT claim custody from a property role alone.
-   No sale under this will. If the will allowed it,
-   Section 8 still requires COURT PERMISSION FIRST.
-
-   Section 13 · Raj’s welfare comes first.
+                   TESTAMENTARY GUARDIAN
+        Named in a will to act after a parent dies
+                             │
+        1. WHO CAN APPOINT A TESTAMENTARY GUARDIAN?
+    A Hindu parent entitled to act as natural guardian
+                             │
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+   CHILD BORN IN MARRIAGE      CHILD BORN OUTSIDE MARRIAGE
+    Father · Section 9(1)         Mother · Section 9(4)
+  OR mother · Section 9(3)
+ if widowed or if the father
+ has lost his right to act.
+                             ↓
+        2. WHO ACTS FOR RAJ, AGE 10? · Section 9(2)
+          Ram’s will names Amit. Ram dies first.
+        Priya, Raj’s mother, acts. Amit must wait.
+                             ↓
+          Priya dies while Raj is still a minor.
+            Did she appoint a guardian by will?
+                             │
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+             NO                   YES · Priya named Neha
+    Ram’s choice revives       Priya’s choice takes effect
+        Amit can act                  Neha can act
+                                            │
+                             ┌──────────────┘
+                             ↓
+        3. NEHA’S ROLE · Section 9(5) · Act + will
+         Care, property or both? Priya chose BOTH.
+       Neha has a natural guardian’s powers within
+             the limits of the Act and will.
+                             │
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+      POWERS · NEHA MAY            DUTIES · NEHA MUST
+                     ── CARE OF RAJ ──
+  Choose a school           → Ensure Raj gets an education
+  Arrange treatment         → Protect his health
+  Arrange daily care        → Ensure food, shelter & safety
+             ── RAJ’S OWN HOUSE · ₹50 LAKH ──
+  Collect rent              → Account for every rupee
+  Pay tax and fix leaks     → Preserve the house
+  Defend Raj’s title        → Protect his ownership
+                             ↓
+                  4. WHAT NEHA CANNOT DO
+  ├─ Claim custody if appointed only for property.
+  ├─ Manage the house if appointed only for care.
+  ├─ Use Raj’s rent for herself or make him personally
+  │  liable for a debt by her promise.
+  └─ Take over Raj’s undivided joint-family share
+     managed by an adult family member · Section 12.
+                             ↓
+               5. CAN NEHA SELL RAJ’S HOUSE?
+  ├─ Priya’s will forbids it → NO sale under this will.
+  └─ If the will allowed sale → COURT PERMISSION FIRST.
+     Section 8(2) · The same rule applies to:
+     • Gift, exchange or other transfer
+     • Mortgage or charge (security for a debt)
+     • Lease over 5 years OR ending after Raj turns 19
+     Section 8(4) · Necessity OR clear benefit to Raj.
+                             ↓
+              6. WHEN DOES THE AUTHORITY END?
+       For Raj: at 18. For a minor girl: on marriage
+ under Section 9(6). This does not permit child marriage.
+                             ↓
+          Section 13 · Raj’s welfare comes first.
 ```
 
 **Check the appointment first.** Under Section 9(2), if the father dies before the mother, his appointment waits. It revives if she dies without appointing a guardian by will. A will may limit a guardian’s powers but cannot cancel the Act’s safeguards. [Compare the two guardians](#a5-1-4) · [Duties by section](#guardian-duty-sections).
