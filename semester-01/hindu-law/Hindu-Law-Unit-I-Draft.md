@@ -115,6 +115,27 @@ Answer four questions:
 3. Is Hindu Law purely religious?
 4. How has it developed into modern law?
 
+**One-tree revision · 1.1**
+
+**Rahul and Priya want to marry.** Their families insist on tradition. Which rules can a family choose, and which must everyone follow?
+
+```text
+       HINDU MARRIAGE ACT
+   Two questions at a wedding
+                │
+       ┌────────┴─────────┐
+       ↓                  ↓
+    CUSTOM             STATUTE
+ How to marry?     Who can marry?
+       ↓                  ↓
+   Section 7        Section 5(i)
+       ↓                  ↓
+ Either side’s    Neither may have
+customary rites    a living spouse
+```
+
+**Remember:** Hindu law grew from religious texts, customs and different schools. Section 7 recognises customary rites. A custom cannot override the one-spouse rule in Section 5(i).
+
 ---
 
 # Actual Examination Answer — 5 Marks
@@ -269,6 +290,26 @@ Explain these four points:
 2. Does Hindu Law apply to Buddhists, Sikhs and Jains?
 3. Can someone become Hindu by changing religion?
 4. What happens when only one parent is Hindu?
+
+**One-tree revision · 1.2**
+
+**Neha’s mother is Hindu and her father is Christian.** Does the Hindu Marriage Act cover Neha through her mother? Compare two possible upbringings.
+
+```text
+        ONE HINDU PARENT
+Section 2 · How was Neha raised?
+                │
+       ┌────────┴────────┐
+       ↓                 ↓
+ Member of her    Not brought up
+mother’s Hindu   in that parent’s
+    family        group or family
+       ↓                 ↓
+  This route        This route
+  covers Neha     does not apply
+```
+
+**One parent:** check upbringing. **Two parents belonging to the listed religions:** no separate upbringing test under that clause. Check conversion and statutory exceptions separately.
 
 ---
 
@@ -603,6 +644,28 @@ The examiner wants to know:
 3. How has Hindu Law developed in modern times?
 4. How do customs, laws passed by the legislature and court decisions help us decide a dispute?
 
+**One-tree revision · 1.3**
+
+**Priya is told that an old family rule settles her share in a joint farm.** Trace the sources before deciding whether the rule still applies.
+
+```text
+   WHERE DOES THE RULE COME FROM?
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+     ANCIENT             MODERN
+ Shruti, Smriti     Acts and binding
+        │               judgments
+        ↓                   ↓
+  Commentaries,       If a real gap
+ digests, custom         remains
+        ↓                   ↓
+   Explain the       Justice, equity
+traditional rule   and good conscience
+```
+
+**Apply it:** In an existing Mitakshara coparcenary, amended Section 6 gives a daughter the same birthright as a son. A contrary family practice cannot take it away.
+
 ---
 
 # Actual Examination Answer — 10 Marks
@@ -904,6 +967,27 @@ Shruti = heard; Smriti = remembered. Commentaries explain, customs come from pra
 
 Who makes Hindu law today? What do judges do? When can they decide a case on the basis of fairness?
 
+**One-tree revision · 1.3A**
+
+**An uncle wants to exclude Priya from the joint farm because she married.** Which modern source actually decides her right?
+
+```text
+                 PRIYA’S CLAIM
+          Modern sources of Hindu law
+                       │
+       ┌───────────────┼────────────────┐
+       ↓               ↓                ↓
+  LEGISLATION      PRECEDENT        FAIRNESS
+Succession Act   Supreme Court   No binding rule
+   Section 6    Vineeta Sharma    on the point?
+       ↓               ↓                ↓
+ Daughter has   Father need not  May fill a gap,
+ equal rights   have been alive   not override
+                on 9 Sept 2005      a statute
+```
+
+**Result:** Marriage alone does not end Priya’s birthright in Mitakshara coparcenary property. Under *Vineeta Sharma*, her father need not have been alive on 9 September 2005. Check protected earlier transactions.
+
 ## Actual Examination Answer — 5 Marks
 
 ### 1. Introduction
@@ -1040,6 +1124,31 @@ The examiner wants to know:
 3. When does a custom become legally valid?
 4. Can a custom override written law?
 5. Does custom still matter after codification (putting rules into written law)?
+
+**One-tree revision · 1.4–1.5**
+
+**Raj produces a signed paper and says a village custom ended his marriage.** Under the Hindu Marriage Act, the paper alone does not answer the question.
+
+```text
+          CUSTOMARY DIVORCE
+Section 29(2) protects a valid custom
+                  ↓
+         What can Raj prove?
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+ Continuous use     Only a signed deed
+ for a long time             │
+Clear, fair rule             │
+        ↓                    ↓
+ Required steps        No proof of a
+   also proved        binding custom
+        ↓                    ↓
+Divorce may stand      Deed alone is
+                        not enough
+```
+
+**Section 3(a):** A custom may belong to a place, community or family. It must have the force of law and respect public policy. A family custom must not have been discontinued.
 
 ---
 
@@ -1483,6 +1592,29 @@ We will reuse this concept in **Unit II — Hindu Marriage Act.**
 
 What is a custom? Who follows it? When does it become law? Does it still matter today?
 
+**One-tree revision · 1.4A**
+
+**Priya says seven steps were not part of her wedding.** Compare two sets of customary ceremonies under Section 7. Assume all other conditions are met.
+
+```text
+     WERE SEVEN STEPS REQUIRED?
+       Saptapadi = seven steps
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+       YES                  NO
+ Stopped at six       Other required
+        │             rites completed
+        ↓                    ↓
+  Required rite       No seventh step
+   incomplete             needed
+        ↓                    ↓
+  Not complete      Marriage can stand
+under those rites
+```
+
+**Exam point:** Prove which custom applied. A valid rite of either party can govern the ceremony. Seven steps are not compulsory at every Hindu wedding.
+
 # Actual Examination Answer — 5 Marks
 
 ## 1. Meaning
@@ -1626,6 +1758,27 @@ These two schools help you understand **Unit III — Joint Hindu Family and Copa
 ## What does this question mean?
 
 When do children get property rights? What share does each person own? Does the law change if the family moves? In Winter 2025 Q2, give migration its own heading.
+
+**One-tree revision · 1.6–1.7**
+
+**Ram moves to another state with his family.** Does moving change when his children acquire property rights? Compare the traditional rules first.
+
+```text
+      ONE FAMILY · TWO SCHOOLS
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   MITAKSHARA           DAYABHAGA
+ Existing joint     Father’s property
+coparcenary asset    during his life
+        ↓                   ↓
+ Right by birth       No birthright
+        ↓                   ↓
+Share can change     Defined shares
+before partition     on inheritance
+```
+
+**Migration:** Start with the family’s original school. A new address alone does not prove adoption of another school. Apply current statutes first, including equal rights for daughters under Section 6.
 
 # First Understand the Concept
 
@@ -2196,6 +2349,26 @@ Effective date: **9 September 2005.**
 
 Who wrote about each school? How do the two schools differ on property rights?
 
+**One-tree revision · 1.6A**
+
+**Raj asks for a share while his father is alive.** The answer depends on the school and the kind of property.
+
+```text
+    WHEN DOES RAJ GET A RIGHT?
+                 │
+        ┌────────┴────────┐
+        ↓                 ↓
+   MITAKSHARA         DAYABHAGA
+  Vijnaneshwara     Jimutavahana
+        ↓                 ↓
+Joint coparcenary   Father’s own
+    property          property
+        ↓                 ↓
+    By birth        On succession
+```
+
+**Do not mix them up:** Raj has no automatic birthright in his father’s separate purchases under either school. Today, amended Section 6 treats daughters and sons equally in a Mitakshara coparcenary.
+
 ## 1. Introduction
 
 A school of Hindu law is a way of explaining the ancient texts. Scholars did not always agree on their meaning.
@@ -2294,6 +2467,26 @@ Remember the difference: birth under Mitakshara, inheritance under Dayabhaga.
 ## What does this question mean?
 
 Who wrote Dayabhaga? Where did people follow it? When do children get a share?
+
+**One-tree revision · 1.6B**
+
+**Ram owns a field under traditional Dayabhaga law.** Suppose Raj and Amit later inherit it in equal shares. Can they still farm it together?
+
+```text
+      DAYABHAGA · JIMUTAVAHANA
+        One field, two stages
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+  RAM IS ALIVE       AFTER INHERITANCE
+        ↓                    ↓
+He owns the field     Each owns half
+        ↓                    ↓
+Sons cannot force    May farm jointly
+division by birth   or divide the land
+```
+
+**Remember:** A defined share does not require a fence. The brothers may own half each before they physically divide the field. Modern inheritance follows the applicable statute.
 
 ## 1. Introduction
 
@@ -2453,6 +2646,28 @@ The main point is simple: heirs can use property together even though each owns 
 
 Who belongs to the family? Who owns the property? How can they divide it and later become joint owners again?
 
+**One-tree revision · 1.7A**
+
+**Raj and Amit divide a farm, then move back into one house to look after their mother.** Did they reunite in law?
+
+```text
+            AFTER PARTITION
+    What did the brothers agree to?
+                   │
+         ┌─────────┴──────────┐
+         ↓                    ↓
+   SHARE A HOME      RESTORE JOINT TITLE
+   Same kitchen        Clear agreement
+         ↓                    ↓
+  Separate title        Hold the farm
+   and accounts         jointly again
+         ↓                    ↓
+    No reunion            Can prove
+on that fact alone         reunion
+```
+
+**For the full question:** Family membership is wider than ownership. Compare Mitakshara birthrights with Dayabhaga succession. Partition separates rights. Reunion requires proof of an intention to restore joint status.
+
 ## Examination answer · 389 words
 
 **1. Hindu undivided family.** A Hindu joint family exists because of family ties. It includes direct descendants (children, grandchildren and so on), spouses and people who join through a valid adoption. The family need not own property. A **coparcenary** is a smaller group within the family whose members have special rights in joint property. A wife joins the family by marriage. Marriage alone does not make her a coparcener.
@@ -2517,6 +2732,24 @@ Compare this with [1.2 · Who is a Hindu?](#concept). Start the two answers diff
 | Birth and conversion | Inclusion, exclusion and exceptions |
 
 You can use most of the same sections and the same case in both answers.
+
+**One-tree revision · 1.8**
+
+**Simran is Sikh. Does Hindu personal law apply to her dispute?** First choose the Act. Then check that Act’s coverage and exceptions.
+
+```text
+          WHICH APPLICATION SECTION?
+                 2 · 2 · 3 · 2
+                       │
+    ┌───────────┬──────┴─────┬─────────────┐
+    ↓           ↓            ↓             ↓
+MARRIAGE   SUCCESSION  GUARDIANSHIP  ADOPTION AND
+1955 Act    1956 Act     1956 Act     MAINTENANCE
+    ↓           ↓            ↓             ↓
+Section 2   Section 2    Section 3     Section 2
+```
+
+**Example:** Section 2 of the Hindu Marriage Act covers Sikhs without changing their religion. Check both parties. A Scheduled Tribe member is generally excluded unless the Central Government notifies otherwise.
 
 ---
 
@@ -2725,6 +2958,28 @@ Suppose someone has already done something but did not follow a traditional rule
 3. What if the rule was compulsory?
 
 First ask: was the rule **directory (only advice)** or **mandatory (compulsory)**?
+
+**One-tree revision · 1.9**
+
+**Ram adopts a child.** Which omission can the doctrine of Factum Valet excuse? Compare a family preference with a compulsory legal step.
+
+```text
+         THE ADOPTION IS OVER
+          What did Ram skip?
+                   │
+         ┌─────────┴──────────┐
+         ↓                    ↓
+   A PREFERENCE        A REQUIRED STEP
+  Chose a distant     No actual giving
+     relative            and taking
+         ↓                    ↓
+All legal steps met    Section 11(vi)
+         │                 not met
+         ↓                    ↓
+     May stand         Cannot be cured
+```
+
+**Remember:** A completed act may survive a missed guideline. It cannot excuse missing the actual giving and taking required by Section 11(vi) of the Hindu Adoptions and Maintenance Act.
 
 ---
 

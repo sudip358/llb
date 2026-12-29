@@ -134,6 +134,26 @@ Learn the provision first. Reuse **Vineeta** from property law and **Sarla Mudga
 
 Who sets up a Family Court? What disputes can it hear? How does it help a family settle, and what if they cannot agree?
 
+**One-tree revision · 6.1.1**
+
+**Meera and Ravi agree on school fees but disagree on where their daughter should live.** What can a Family Court do when only part of a dispute is settled?
+
+```text
+          FAMILY COURT · SECTION 7
+  Section 9 · Try settlement where possible
+                      │
+          ┌───────────┴───────────┐
+          ↓                       ↓
+     FEES AGREED          CUSTODY DISPUTED
+   Check the terms        Hear both parents
+and child’s interests   and consider welfare
+          ↓                       ↓
+Record an appropriate     Judge can decide
+     arrangement        the unresolved issue
+```
+
+**Remember:** A Family Court can help parties agree and make enforceable decisions. Under Section 3 the State sets it up by notification after consulting the High Court.
+
 ## Examination answer · 409 words
 
 **1. Purpose.** The Family Courts Act, 1984 creates special courts for marriage and family disputes. These courts aim to settle cases quickly. They try conciliation (helping both sides reach an agreement). A Family Court is more than a counselling centre. If talks fail, the judge can make a decision that both sides must follow.
@@ -205,6 +225,25 @@ Meera and Ravi agree on school fees but disagree on where their daughter should 
 2. Which section gives it power to hear a case?
 
 3. What can it hear, and what happens to cases already filed?
+
+**One-tree revision · 6.1.2**
+
+**Two families dispute ownership.** Former spouses disagree about a flat. Two brothers disagree about family land. Does being related give the Family Court jurisdiction?
+
+```text
+      SECTION 7 · WHO IS IN DISPUTE?
+                     │
+          ┌──────────┴───────────┐
+          ↓                      ↓
+   FORMER SPOUSES          TWO BROTHERS
+   Property of one      Ordinary partition
+   or both spouses        of family land
+          ↓                      ↓
+Can fit the marriage     Not covered just
+ property provision    because they are kin
+```
+
+**Section 7 gives the court power. Section 8 excludes other courts for covered matters in that area.** Identify the parties and the legal claim before choosing the court.
 
 ## Examination answer · 417 words
 
@@ -290,6 +329,25 @@ other legal basis for jurisdiction.
 
 Who helps the family reach an agreement? Can the court still decide an issue if they disagree?
 
+**One-tree revision · 6.1.3**
+
+**A counsellor helps two parents discuss visits and financial support.** They agree about holidays but not money. Does the whole attempt fail?
+
+```text
+       CONCILIATION · SECTION 9
+       One dispute, two results
+                   │
+         ┌─────────┴─────────┐
+         ↓                   ↓
+  HOLIDAY VISITS      MONTHLY SUPPORT
+Voluntary agreement    No agreement
+         ↓                   ↓
+ Court checks the     Judge considers
+  child’s welfare     means and needs
+```
+
+**Partial settlement still helps.** The counsellor cannot impose terms. Where there are threats or violence, put safety first. Settlement need not mean living together again.
+
 ## Examination answer · 168 words
 
 **1. Meaning.** In conciliation, a neutral person helps both sides identify what they disagree about and find a possible solution. The parties decide whether to accept it. The conciliator cannot decide for them.
@@ -342,6 +400,25 @@ Can the parents talk safely?
 ### What does this question mean?
 
 Can a judge change the usual procedure and still give both sides a fair hearing?
+
+**One-tree revision · 6.1.3A**
+
+**A parent gives the Family Court a report about Neha’s attendance at school.** The other parent says the dates are wrong. Can the judge read it?
+
+```text
+        A DISPUTED SCHOOL REPORT
+                    │
+         ┌──────────┴──────────┐
+         ↓                     ↓
+    SECTION 14           FAIR HEARING
+May receive useful    Allow both sides to
+     material         question the dates
+         ↓                     ↓
+Report can be read     Check reliability
+                     before relying on it
+```
+
+**Admission is not proof.** Under Section 11, the Family Court must sit in private if either party asks. For Hindu Marriage Act proceedings, Section 22 requires privacy even without a request.
 
 ## Examination answer · 182 words
 
@@ -397,6 +474,25 @@ A parent gives the judge a counsellor’s report on school attendance. The judge
 ### What does this question mean?
 
 Which decisions can a person challenge in the High Court? How does an appeal differ from revision?
+
+**One-tree revision · 6.1.4**
+
+**Ravi wants the High Court to check a Family Court order.** Read the order first. The remedy depends on the type of order.
+
+```text
+       SECTION 19 · WHAT KIND OF ORDER?
+                       │
+       ┌───────────────┼───────────────┐
+       ↓               ↓               ↓
+   CONTESTED        CONSENT     SUMMARY SUPPORT
+  Final civil    Both parties  Final Chapter IX
+   judgment         agreed     order under CrPC
+       ↓               ↓               ↓
+Ordinary appeal   No ordinary  Limited revision
+generally open      appeal       Section 19(4)
+```
+
+**Before counting days:** CrPC means the Code of Criminal Procedure. A temporary procedural step is not ordinarily appealable. Section 19(3) states 30 days. Section 28(4) of the Hindu Marriage Act states 90 days for appeals under it. Check the applicable law.
 
 ## Examination answer · 176 words
 
@@ -460,6 +556,25 @@ Identify the Family Court order
 1. Why have common rules for family rights?
 
 2. How can India protect equality, personal freedom and different traditions at the same time?
+
+**One-tree revision · 6.1.5**
+
+**Two couples follow different wedding ceremonies.** Suppose a proposed common law lets either spouse claim support on the same terms. Must the ceremonies be made identical?
+
+```text
+            UNIFORM CIVIL CODE
+    Article 44 · A constitutional goal
+                     │
+          ┌──────────┴───────────┐
+          ↓                      ↓
+ COMMON CIVIL RIGHT    DIFFERENT CEREMONIES
+  Same support rule    Traditions may differ
+          ↓                      ↓
+Can promote equality    Consult communities
+ and predictability     and protect freedom
+```
+
+**No.** The example separates a civil right from the ritual. Under Article 37, Article 44 guides lawmakers but is not independently enforceable in court. Discuss equality, religious freedom, diversity and implementation.
 
 ## Examination answer · 405 words
 
@@ -536,6 +651,27 @@ Two couples celebrate their weddings differently. A proposed law gives each spou
 
 3. Which earlier transfers and partitions remain protected?
 
+**One-tree revision · 6.2.1**
+
+**Lata married in 1992.** Her father was a Mitakshara coparcener in Maharashtra. The farm remains joint. Why does the date of the law matter?
+
+```text
+     ONE DAUGHTER · TWO REFORMS
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   MAHARASHTRA         CENTRAL LAW
+  22 June 1994      9 September 2005
+        ↓                   ↓
+ Married before     Section 6 has no
+the State change    such marriage bar
+        ↓                   ↓
+  Old exclusion     Marriage alone no
+ applied to Lata   longer excludes her
+```
+
+**From 9 September 2005:** Amended Section 6 does not exclude Lata because she married earlier. Protected dealings before 20 December 2004 still matter. Do not confuse the earlier right to inherit as a Class I daughter with equal coparcenary rights by birth.
+
 ## Examination answer · 425 words
 
 **1. Two different rights.** Under the original Hindu Succession Act, 1956, a daughter was already a Class I heir. She could inherit when a Hindu man died intestate (without a valid will). But that did not make her a Mitakshara coparcener (someone with a right by birth in joint property). The amendments addressed this difference.
@@ -606,6 +742,25 @@ Lata married in 1992. After 2005, she asks to divide existing Mitakshara coparce
 
 How did the 2005 reform change joint family rights, inheritance and earlier restrictions?
 
+**One-tree revision · 6.2.1A**
+
+**Priya and Raj are children of a Mitakshara coparcener.** Their father dies after the 2005 amendment. What belongs to Priya already, and what may she inherit later?
+
+```text
+       9 SEPTEMBER 2005 · SECTION 6
+                     │
+          ┌──────────┴───────────┐
+          ↓                      ↓
+   RIGHT BY BIRTH         FATHER’S DEATH
+Priya stands equally     Find his share by
+      with Raj           assumed partition
+          ↓                      ↓
+   She can demand      Only his share passes
+      partition        by will or succession
+```
+
+**Do not divide Priya’s own interest again.** For the wider amendment question, add the change to pious obligation and the removal of Sections 4(2), 23 and 24.
+
 ## Examination answer · 179 words
 
 **1. Equality.** The Hindu Succession (Amendment) Act, 2005 took effect on 9 September 2005. The new Section 6 makes a Mitakshara coparcener’s daughter a coparcener by birth (a joint owner with birthrights). She has the same rights and liabilities as a son. She may demand partition (division) and leave her share by will.
@@ -668,6 +823,26 @@ Existing Mitakshara coparcenary
 
 Who inherits her earnings if she dies without a will? Can inherited property go to different heirs?
 
+**One-tree revision · 6.2.1B**
+
+**Priya dies without a will.** Her husband died earlier. She leaves no child or child of a predeceased child. Both her father’s and her husband’s heirs are available.
+
+```text
+     TWO ASSETS · WHO INHERITS?
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+    ₹10 LAKH            ₹20 LAKH
+Saved from salary    Land inherited
+        │            from her mother
+        ↓                   ↓
+  Section 15(1)     Section 15(2)(a)
+        ↓                   ↓
+ Husband’s heirs     Father’s heirs
+```
+
+**Without children or qualifying grandchildren:** The husband’s heirs take ₹10 lakh and the father’s heirs take ₹20 lakh. **With one daughter as the only first-group heir:** she takes all ₹30 lakh. The source exception no longer applies. Use Section 16 to distribute the estate.
+
 ## Examination answer · 174 words
 
 **1. Ordinary order.** If a Hindu woman dies intestate (without an effective will), Section 15(1) puts her husband, sons and daughters first. Include the children of any predeceased son or daughter (one who died before her). Next come her husband’s heirs, then her mother and father together, then her father’s heirs and finally her mother’s heirs.
@@ -723,6 +898,26 @@ CHANGE ONE FACT: DAUGHTER SURVIVES
 ### What does this question mean?
 
 What makes a Lok Adalat settlement binding? Can it decide a case if one side says no?
+
+**One-tree revision · 6.2.2**
+
+**Amit and Ravi have a pending loan dispute for ₹30,000.** An ordinary Lok Adalat helps them discuss payment. Can it choose the terms for them?
+
+```text
+          ORDINARY LOK ADALAT
+    Sections 19–21 · Do both agree?
+                   │
+         ┌─────────┴─────────┐
+         ↓                   ↓
+        YES                 NO
+  Three payments     They dispute who
+ of ₹10,000 agreed    owes the money
+         ↓                   ↓
+Lawful award binds   Send pending case
+   both parties        back to court
+```
+
+**Settlement, not a forced decision.** A valid award is enforceable like a decree and has no ordinary appeal. If the dispute was never filed, the parties may go to court. Divorce matters and non-compoundable offences are excluded.
 
 ## Examination answer · 195 words
 
@@ -788,6 +983,26 @@ Dates for payment  Liability still
 ### What does this question mean?
 
 How can an NGO help a couple? What can a Lok Adalat settle? Who can actually grant the divorce?
+
+**One-tree revision · 6.2.3**
+
+**Rekha needs safety advice, payment of overdue maintenance and a divorce.** Who can help with each part? Assume the separate money claim is eligible for settlement.
+
+```text
+            THREE REQUESTS · THREE ROLES
+                          │
+        ┌─────────────────┼────────────────────┐
+        ↓                 ↓                    ↓
+       NGO           LOK ADALAT              COURT
+   Safety plan     Separate money      Divorce petition
+  and legal aid      claim only                │
+        ↓                 ↓                    ↓
+ Supports Rekha     Can record a     Checks legal grounds
+without coercion  lawful settlement      and can grant
+                                           a decree
+```
+
+**Do not refer the divorce itself to an ordinary Lok Adalat.** Regulation 10(2) excludes it. A money settlement or an NGO letter cannot end the marriage.
 
 ## Examination answer · 176 words
 

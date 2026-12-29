@@ -205,6 +205,27 @@ After someone files a case, check [mutual consent](#a2-11), [appeals and remarri
 
 How did marriage and family life change over time? Do customs still matter today?
 
+**One-tree revision · 2.1**
+
+**Rahul and Priya marry with their community’s customary rites and move out for work.** What changes, and what stays the same?
+
+```text
+    ONE WEDDING · TWO QUESTIONS
+                 │
+        ┌────────┴─────────┐
+        ↓                  ↓
+    MARRIAGE            FAMILY
+Traditional rites     New address
+        ↓                  ↓
+  Section 7 can      Separate home
+ recognise them        for work
+        ↓                  ↓
+ Section 5 still    Not proof of a
+ sets conditions    legal partition
+```
+
+**Then and now:** Marriage was traditionally a sacred union. Modern law regulates it and allows separation and divorce. A family can include relatives by birth, marriage or adoption.
+
 ## Examination answer · 172 words
 
 **1. Marriage and family.** Marriage gives the couple a legal relationship. Family is wider. It includes people related by birth, marriage or adoption. Family members may have duties to care for and support one another.
@@ -270,6 +291,25 @@ Ravi and Asha marry under the Hindu Marriage Act, 1955, following their customar
 
 What were the eight traditional forms? Does giving a marriage one of these names make it valid today?
 
+**One-tree revision · 2.1A**
+
+**Rahul and Priya chose each other.** Which of the eight traditional names fits their story? Does the name itself make them married today?
+
+```text
+                 EIGHT HISTORICAL FORMS
+                Recall them in four pairs
+                            │
+       ┌──────────────┬─────┴───────┬────────────┐
+       ↓              ↓             ↓            ↓
+    Brahma          Arsha         Asura      Rakshasa
+     Daiva       Prajapatya     Gandharva    Paisacha
+       ↓              ↓             ↓            ↓
+Suitable groom  Cattle token   Payment or    Force or
+   or priest       or duty    mutual choice    abuse
+```
+
+**Gandharva** describes their choice. Today, check Sections 5 and 7 of the Hindu Marriage Act. A traditional label neither proves a valid ceremony nor excuses force or abuse.
+
 ## Examination answer · 171 words
 
 **1. Background.** The Smritis describe eight forms of marriage. They tell us about history. They do not give people eight separate legal ways to marry today.
@@ -328,6 +368,25 @@ TRADITIONAL NAMES
 
 Does the Act apply to both people? If it does, what else must they do to marry legally?
 
+**One-tree revision · 2.2**
+
+**Simran is Sikh and Raj is Hindu.** Can they marry under the Hindu Marriage Act without Simran changing her religion? Assume no statutory exclusion applies.
+
+```text
+       TWO PEOPLE · SECTION 2
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+     SIMRAN                 RAJ
+      Sikh                 Hindu
+        ↓                    ↓
+ Section 2(1)(b)      Section 2(1)(a)
+        ↓                    ↓
+Covered as a Sikh   Covered as a Hindu
+```
+
+**Yes.** Coverage is only the first check. Both must meet Section 5 and perform the applicable ceremonies under Section 7. Check the Scheduled Tribe exception separately.
+
 ## Examination answer · 172 words
 
 **1. Religion.** Section 2 covers Hindus of different traditions, including Virashaivas, Lingayats and followers of the named reform movements. It also applies to Buddhists, Jainas and Sikhs. They do not change their religion because this Act applies.
@@ -379,6 +438,27 @@ Priya is Hindu and Aman is Sikh. The Act may cover them both. That alone does no
 ### What does this question mean?
 
 Which definitions help decide whether people are too closely related to marry?
+
+**One-tree revision · 2.3**
+
+**Rahul and Priya are children of two brothers.** Their families say only the rule about sapindas matters. Check both restrictions independently.
+
+```text
+            FIRST COUSINS
+       Two relationship tests
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+  Section 3(g)         Section 3(f)
+  Their fathers      Same grandfather
+  are brothers      within both limits
+        ↓                    ↓
+Prohibited degree        Sapindas
+        ↓                    ↓
+  Section 5(iv)        Section 5(v)
+```
+
+**Result:** Unless a valid custom governing each party permits this marriage, Section 11 makes it void. Family consent alone cannot remove either bar.
 
 ## Examination answer · 158 words
 
@@ -435,6 +515,27 @@ a valid custom permits it for both.
 ### What does this question mean?
 
 How do you count generations? When does the law stop two relatives from marrying?
+
+**One-tree revision · 2.3A**
+
+**How far back should Priya count?** Section 3(f) counts Priya herself as generation 1. Compare the two paths up her family tree.
+
+```text
+         PRIYA = GENERATION 1
+                   │
+       ┌───────────┴───────────┐
+       ↓                       ↓
+ MOTHER’S SIDE           FATHER’S SIDE
+  2 · Mother              2 · Father
+       ↓                       ↓
+3 · Grandparent         3 · Grandparent
+       │             4 · Great-grandparent
+       │          5 · Great-great-grandparent
+       ↓                       ↓
+   Stop at 3               Stop at 5
+```
+
+**Count 3 through the mother and 5 through the father, including yourself.** Repeat for the other person. The common direct ancestor must fall within both limits. If they are sapindas, check the custom exception under Section 5(v) and the separate prohibited-relationship rule.
 
 ## Examination answer · 153 words
 
@@ -495,6 +596,28 @@ The examiner wants to know:
 4. Which ceremonies are necessary?
 5. Is a marriage certificate enough on its own?
 6. What happens if someone breaks a rule?
+
+**One-tree revision · 2.4**
+
+**Rahul and Priya have a marriage certificate.** Does that settle whether they are married? Ask three different questions under the Hindu Marriage Act.
+
+```text
+       WHAT MAKES THE MARRIAGE VALID?
+                      │
+       ┌──────────────┼─────────────┐
+       ↓              ↓             ↓
+   Section 5      Section 7     Section 8
+     WHO?           HOW?         PROOF?
+       ↓              ↓             ↓
+ Spouse, age,     Customary     Register
+ capacity and     rites of    the marriage
+    kinship     either party        │
+       ↓              ↓             ↓
+Check all five  Perform them  A record, not
+  conditions                   a ceremony
+```
+
+**Dolly Rani:** Registration under Section 8 cannot replace Section 7 ceremonies. Check minimum ages (groom 21, bride 18), capacity, no living spouse, prohibited degrees and sapinda limits. Not every breach has the same effect.
 
 ---
 
@@ -1098,6 +1221,27 @@ This table shows why different mistakes have different legal results.
 
 What does registration prove, and how did the Supreme Court strengthen it?
 
+**One-tree revision · 2.5**
+
+**Compare two couples.** Assume the first satisfies every condition and performs all required rites. The second gets a certificate without performing any required rite.
+
+```text
+       REGISTRATION OR CEREMONY?
+                   │
+         ┌─────────┴──────────┐
+         ↓                    ↓
+   RAJ AND PRIYA        AMIT AND NEHA
+  Rites completed     Certificate only
+ No register entry    No required rites
+         ↓                    ↓
+   Section 8(5)           Section 7
+         ↓                    ↓
+  Omission alone      The paper cannot
+does not invalidate   create a marriage
+```
+
+**Section 8 helps prove a marriage.** Comply with the applicable registration rules even though omission alone does not invalidate a properly solemnised marriage.
+
 ## Examination answer · 181 words
 
 **1. Purpose.** Under Section 8 of the Hindu Marriage Act, registration helps prove a marriage that has already taken place. A State can make rules for entering details in a Hindu Marriage Register. It may require registration in certain cases or areas.
@@ -1162,6 +1306,25 @@ The couple perform all the required ceremonies but do not register the marriage.
 ### What does this question mean?
 
 What problem did the Court see? What did it ask governments to do?
+
+**One-tree revision · 2.5A**
+
+**Seema’s case raised a practical problem:** how do you prove a marriage when one spouse denies it? Remember what the Supreme Court directed and why.
+
+```text
+                  SEEMA · 2006 AND 2007
+                            │
+       ┌────────────────────┼────────────────────┐
+       ↓                    ↓                    ↓
+  THE PROBLEM         THE DIRECTION          THE LIMIT
+A spouse denies    Governments to make    A record helps
+ the marriage    registration compulsory  prove the facts
+       ↓                    ↓                    ↓
+Harder to prove      Record age and       Cannot replace
+ age or status       marital status       required rites
+```
+
+**Use in the exam:** The 2006 directions covered Indian citizens of all religions. In 2007 the Court asked about compliance. Registration helps protect spouses and children.
 
 ## Examination answer · 156 words
 
@@ -1242,6 +1405,28 @@ The examiner wants to know:
 4. How can the wife defend herself against the claim?
 5. Does this provision violate Fundamental Rights?
 6. What has the Supreme Court decided?
+
+**One-tree revision · 2.6–2.7**
+
+**Rahul asks the court to restore married life with Priya.** Assume a valid marriage. Can he show she withdrew, and can she explain why?
+
+```text
+                  SECTION 9 · RESTITUTION
+          Did Priya withdraw without good reason?
+                             │
+         ┌───────────────────┼──────────────────┐
+         ↓                   ↓                  ↓
+   NO WITHDRAWAL        GOOD REASON      NO GOOD REASON
+Agreed work posting   Violence proved   Withdrawal proved
+         ↓                   ↓                  ↓
+  Different homes    Reasonable excuse   No other legal
+alone prove little      for leaving       bar to relief
+         ↓                   ↓                  ↓
+  No withdrawal,     Court can refuse    Court may order
+     no order           the request        restitution
+```
+
+**Remember the burden:** Rahul proves withdrawal. Priya proves any reasonable excuse she relies on. In *Saroj Rani*, the Supreme Court upheld Section 9. An order does not authorise physical or sexual force.
 
 ---
 
@@ -1975,6 +2160,25 @@ Keep the procedure short. Explain why the High Courts disagreed and why the Supr
 
 A husband asks the court to restore married life. How can his wife show that his claim is wrong or that she had a good reason to leave?
 
+**One-tree revision · 2.7A**
+
+**Priya works as a nurse in another district.** Rahul asks for an order under Section 9. Compare two ways she can answer his claim.
+
+```text
+     WHY DOES PRIYA LIVE APART?
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   THEY AGREED        SHE FLED HARM
+ She visits and    Threats and injury
+ shares expenses       are proved
+        ↓                   ↓
+Dispute the fact    Show a reasonable
+  of withdrawal      excuse to leave
+```
+
+**Section 23:** Rahul cannot use his own wrongdoing to obtain relief. A separate address and withdrawal from married life are not the same thing.
+
 ## Examination answer · 152 words
 
 **1. Starting point.** Under Section 9 of the Hindu Marriage Act, either spouse can ask for restitution of conjugal rights (restoring married life together). A different address alone does not prove the wife has withdrawn.
@@ -2054,6 +2258,27 @@ The examiner wants to know:
 4. What reasons can a spouse give for asking for judicial separation?
 5. Which reasons can a spouse use for either separation or divorce?
 6. Which rules apply only to divorce?
+
+**One-tree revision · 2.8**
+
+**Priya proves cruelty.** She can ask for time apart without ending the marriage, or ask for divorce. Compare the orders, not just the reasons for them.
+
+```text
+        ONE GROUND · TWO ORDERS
+                   │
+         ┌─────────┴──────────┐
+         ↓                    ↓
+    SECTION 10           SECTION 13
+Judicial separation        Divorce
+         ↓                    ↓
+  May live apart         Decree ends
+   Still married        the marriage
+         ↓                    ↓
+   No remarriage      Check Section 15
+                      before remarriage
+```
+
+**Common ground, different effect:** Section 10 uses Section 13(1) and, for a wife, Section 13(2). Section 13(1A) concerns later divorce. For conversion, renunciation or presumed death, Section 13A bars substituting separation for divorce, not a direct Section 10 petition.
 
 ---
 
@@ -2851,6 +3076,25 @@ Use **Dastane** for judicial separation and cruelty. Use **Saroj Rani** to compa
 
 How can a court allow a couple to live apart and still remain married?
 
+**One-tree revision · 2.8A**
+
+**Rahul and Priya have a judicial separation decree.** What can they do if they reconcile? What if they stay apart?
+
+```text
+      SECTION 10 · STILL MARRIED
+                   │
+         ┌─────────┴─────────┐
+         ↓                   ↓
+  THEY RECONCILE      NO COHABITATION
+ Either can apply    At least one year
+         │           after the decree
+         ↓                   ↓
+ Court may cancel    Either may apply
+the decree if fair      for divorce
+```
+
+**Section 13(1A)(i):** A year without resuming married life can give a ground to apply. It does not automatically turn separation into divorce.
+
 ---
 
 # Actual Examination Answer — 5 Marks
@@ -3029,6 +3273,27 @@ The examiner wants to know:
 3. What reasons does the law give for each result?
 4. What are the differences between them?
 5. What happens to the spouses and children?
+
+**One-tree revision · 2.9**
+
+**Compare two weddings under the Hindu Marriage Act.** Assume the required ceremonies took place. Does the problem make the marriage invalid immediately?
+
+```text
+          VOID OR VOIDABLE?
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+      RAHUL               PRIYA
+ Already legally    Consent obtained
+     married            by force
+        ↓                   ↓
+   Section 11          Section 12
+        ↓                   ↓
+ Second marriage     Marriage stands
+void from day one    until annulled
+```
+
+**Section 11:** void from the start. **Section 12:** valid until annulled. For force, apply within one year after it ends. Freely living together as spouses after the force ended can bar that petition. The two examples are separate marriages.
 
 ---
 
@@ -3788,6 +4053,25 @@ The examiner wants to know:
 4. What if the couple do not reunite after a court order?
 5. What if both of them want a divorce?
 
+**One-tree revision · 2.10**
+
+**Rahul and Priya want to know whether they can end their marriage.** First identify the legal reason for the petition. These are alternatives, not steps everyone must take.
+
+```text
+                DIVORCE · WHICH SECTION?
+                            │
+       ┌──────────────┬─────┴───────┬─────────────┐
+       ↓              ↓             ↓             ↓
+     13(1)         13(1A)         13(2)          13B
+ Either spouse  Prior decree    Wife only   Both spouses
+       ↓              ↓             ↓             ↓
+  Cruelty or     No reunion   Four special  Joint filing
+another ground  for at least     grounds     and ongoing
+                  one year                     consent
+```
+
+**Remember the periods:** Desertion requires at least two continuous years immediately before filing. Section 13(1A) counts from a separation or restitution decree. Mutual consent requires at least one year living separately. Only the decree ends the marriage.
+
 ---
 
 # Actual Examination Answer — 10 Marks
@@ -3986,6 +4270,28 @@ For a general question on grounds of divorce:
 Focus on the four extra grounds a Hindu wife can use.
 
 Mention Section 13(1) briefly, then explain Section 13(2).
+
+**One-tree revision · 2.10A**
+
+**Which extra ground can a wife use?** Under Section 13(2), any one of these four may support her petition. They are not four conditions she must prove together.
+
+```text
+                WIFE’S SPECIAL GROUNDS
+           Section 13(2) · Four alternatives
+                           │
+      ┌──────────────┬─────┴───────┬─────────────┐
+      ↓              ↓             ↓             ↓
+ (i) BIGAMY      (ii) RAPE    (iii) ORDER   (iv) REJECT
+ Qualifying    Or sodomy or   Qualifying      Married
+pre-Act case    bestiality    maintenance    before 15
+      │              │           order           │
+      ↓              ↓             ↓             ↓
+ Other wife     By husband    No reunion    Rejected at
+ still alive  after marriage  for 1 year    15 or later
+  at filing                     or more    but before 18
+```
+
+**Example:** Priya received a maintenance decree under Section 18 of the Hindu Adoptions and Maintenance Act while living apart. If married life did not resume for at least a year after it, she may apply under clause (iii). She need not prove two years of desertion as well.
 
 ---
 
@@ -4247,6 +4553,27 @@ Give each ground, its conditions and an example.
 2. When can emotional harm amount to cruelty?
 3. How do courts distinguish ordinary arguments from mental cruelty?
 
+**One-tree revision · 2.10B**
+
+**Priya says Rahul’s conduct made it unreasonable to expect her to keep living with him.** Does she need to prove physical injury?
+
+```text
+               MENTAL CRUELTY
+              Section 13(1)(ia)
+                      │
+          ┌───────────┴───────────┐
+          ↓                       ↓
+  ONE MINOR QUARREL     REPEATED HUMILIATION
+Ordinary disagreement      Sustained abuse
+          ↓                       ↓
+   No serious harm         Serious mental
+        shown              suffering shown
+          ↓                       ↓
+ Usually not enough       May prove cruelty
+```
+
+**No physical injury is necessary.** Under *Samar Ghosh*, look at the whole marriage and the effect of the conduct. The examples are not a fixed checklist.
+
 ---
 
 # Actual Examination Answer — 5 Marks
@@ -4407,6 +4734,24 @@ The examiner wants to understand:
 2. Is adultery a ground for divorce?
 3. Is it still a criminal offence under the former adultery provision?
 4. What did the Supreme Court decide?
+
+**One-tree revision · 2.10C**
+
+**Priya proves that Rahul voluntarily had sexual intercourse with another person after marriage.** Separate the divorce question from the criminal question.
+
+```text
+      ADULTERY · TWO CONSEQUENCES
+                   │
+        ┌──────────┴──────────┐
+        ↓                     ↓
+ MATRIMONIAL LAW        CRIMINAL LAW
+Section 13(1)(i)   Former IPC Section 497
+        ↓                     ↓
+ Priya may seek        Struck down in
+    a divorce           Joseph Shine
+```
+
+**The distinction:** Removing the criminal offence did not remove the divorce ground. Friendship or suspicion alone is not proof of adultery.
 
 ---
 
@@ -4613,6 +4958,27 @@ Keep the two questions separate: can the State punish someone under the old law,
 
 How long must the couple live apart before filing? Which wait can the court shorten? Can either spouse change their mind?
 
+**One-tree revision · 2.11**
+
+**Rahul and Priya have lived separately for 14 months.** They cannot live together and freely agree to divorce. They file a joint petition. What happens next?
+
+```text
+           SECTION 13B · AFTER FILING
+                        │
+           ┌────────────┴────────────┐
+           ↓                         ↓
+   BOTH STILL AGREE            ONE WITHDRAWS
+     Second motion             Consent ends
+normally in 6–18 months      before the decree
+           ↓                         ↓
+ Court checks consent          No continuing
+ and legal conditions         mutual consent
+           ↓                         ↓
+   May grant divorce      No Section 13B divorce
+```
+
+**Which wait can change?** On a proper request, the court may waive the six-month wait after filing. That does not waive the initial year of separation or the need for consent until the decree.
+
 ## Examination answer · 368 words
 
 **1. Meaning.** Section 13B of the Hindu Marriage Act, 1955 lets both spouses ask the court for divorce together. Neither has to prove cruelty or adultery. Both must genuinely want the marriage to end. A private agreement alone does not make them divorced.
@@ -4682,6 +5048,26 @@ A couple have lived apart for two years and settled everything. They can ask to 
 
 Can a person remarry as soon as the judge grants a divorce?
 
+**One-tree revision · 2.12**
+
+**Priya wants to remarry.** Her lawyer asks for the latest court order. What does it say?
+
+```text
+     SECTION 15 · FREE TO REMARRY?
+                   │
+     ┌─────────────┼────────────────┐
+     ↓             ↓                ↓
+ JUDICIAL       DIVORCE          DIVORCE
+SEPARATION  APPEAL PENDING  APPEAL DISMISSED
+     ↓             ↓                ↓
+ Marriage     Appeal not       Section 15
+ continues    yet decided     condition met
+     ↓             ↓                ↓
+    No           Wait          May remarry
+```
+
+**Two other routes:** There is no right of appeal, or the time to appeal expired without an appeal. Check for any stay and the conditions of the new marriage. There is no universal six-month wait after divorce.
+
 ## Examination answer · 157 words
 
 **1. Start with the order.** Section 15 of the Hindu Marriage Act applies after a court grants a divorce. Living apart, filing a divorce case or getting judicial separation under Section 10 does not end the marriage.
@@ -4737,6 +5123,24 @@ Priya’s orders
 
 In which district can a spouse file a marriage case? Which court should hear it?
 
+**One-tree revision · 2.13**
+
+**Priya married Rahul in Pune.** They last lived together in Wardha. Priya now lives in Nagpur and files the petition. Which places can she choose?
+
+```text
+    SECTION 19 · WHERE TO FILE?
+                 │
+     ┌───────────┼────────────┐
+     ↓           ↓            ↓
+   PUNE       WARDHA       NAGPUR
+     ↓           ↓            ↓
+  Wedding   Last shared  Wife lives
+took place   home was     here when
+   here        here       she files
+```
+
+**One valid connection is enough.** The respondent’s residence is another usual option. File in the competent Family Court where one has jurisdiction. The wife’s extra choice does not automatically extend to the husband.
+
 ## Examination answer · 167 words
 
 **1. Which court?** Section 19 of the Hindu Marriage Act helps choose the district. Jurisdiction means the legal power to hear a case. If a Family Court has that power in the area, file there under Sections 7 and 8 of the Family Courts Act.
@@ -4789,6 +5193,26 @@ Where can the wife file? · §19
 ### What does this question mean?
 
 Does a problem with the parents’ marriage affect the child’s status? Whose property can the child inherit?
+
+**One-tree revision · 2.14**
+
+**Neha is a child protected by Section 16.** Her father dies with an interest in a joint farm. Does she acquire the whole family’s property by birth?
+
+```text
+        NEHA’S PROPERTY RIGHTS
+             Section 16(3)
+                   │
+        ┌──────────┴──────────┐
+        ↓                     ↓
+FATHER’S INTEREST   OTHER MEMBERS’ SHARES
+ First calculate       Belong to those
+  his own share        family members
+        ↓                     ↓
+Neha may inherit       No independent
+ from his estate     birthright in them
+```
+
+**Revanasiddappa:** Identify the parent’s property first. For a void marriage, a nullity decree is not essential to the child’s protection. For an annulled voidable marriage, check conception before the decree and Section 16(2).
 
 ## Examination answer · 185 words
 
@@ -4851,6 +5275,25 @@ A father dies leaving his own flat and a share in joint family property. Work ou
 
 Is the marriage valid? Can the person also be punished? Answer these separately.
 
+**One-tree revision · 2.15**
+
+**Rahul and Neha, both Hindu, go through a wedding while his first wife is alive and their marriage continues.** Assume both marriages are proved and no criminal-law exception applies. Ask two separate questions.
+
+```text
+      SECOND MARRIAGE · SPOUSE ALIVE
+                     │
+          ┌──────────┴──────────┐
+          ↓                     ↓
+      VALIDITY             PUNISHMENT
+Sections 5(i) and 11     Section 17 and
+          │              BNS Section 82
+          ↓                     ↓
+   Second marriage      Prove the offence
+ void from the start   and any concealment
+```
+
+**Section 82 of the Bharatiya Nyaya Sanhita (BNS):** The basic bigamy offence carries up to seven years and a fine. Concealing the first marriage from the new spouse can raise the maximum to ten years and a fine. Section 18 separately covers age and kinship breaches.
+
 ## Examination answer · 165 words
 
 **1. Bigamy.** Section 17 covers a second marriage between Hindus while one is still legally married to a living spouse. The Act refers to former IPC Sections 494 and 495. Under the new criminal law, check Section 82 of the Bharatiya Nyaya Sanhita, 2023 and its exceptions.
@@ -4905,6 +5348,25 @@ Someone accuses Rahul of bigamy. Was his first marriage still valid? Was his fir
 ### What does this question mean?
 
 Can the public attend a marriage case? Can someone publish what happened in court?
+
+**One-tree revision · 2.16**
+
+**A witness hears Priya’s divorce case in private.** Can the witness publish an account of the hearing?
+
+```text
+   SECTION 22 · HINDU MARRIAGE ACT
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   ATTENDANCE          PUBLICATION
+Hearing in camera   Witness wants to
+        │           post the details
+        ↓                   ↓
+  Closed to the     Being present is
+ general public      not permission
+```
+
+**No.** A High Court or Supreme Court judgment may be published with that court’s prior permission. Section 22 requires privacy even without a request from either spouse.
 
 ## Examination answer · 169 words
 
@@ -4967,6 +5429,26 @@ A witness cannot post the evidence.
 
 What if a spouse cannot afford living expenses or legal fees while the case is going on?
 
+**One-tree revision · 2.17**
+
+**Raj works only occasionally and cannot afford to defend a pending marriage case.** Can a husband ask for help under Section 24?
+
+```text
+              DURING THE CASE
+      Is Raj’s own income sufficient?
+                     │
+          ┌──────────┴──────────┐
+          ↓                     ↓
+         NO                    YES
+ Shows income, needs   Enough for support
+  and case expenses    and necessary costs
+          ↓                     ↓
+ Monthly support and    Section 24 income
+legal costs possible      test not met
+```
+
+**Either spouse may apply.** The court considers both incomes. Where possible, it should decide within 60 days after the other spouse receives notice. This is a target, not a guarantee.
+
 ## Examination answer · 157 words
 
 **1. Meaning.** Pendente lite means “while the case is going on”. Section 24 of the Hindu Marriage Act helps a spouse who might otherwise have to give up a case for lack of money.
@@ -5026,6 +5508,28 @@ A husband gets work only occasionally. He cannot afford to defend the case. He c
 
 Who can get help during the case? What can the court award when it makes the order or later?
 
+**One-tree revision · 2.17A**
+
+**Priya needs money to contest a divorce case and may need help afterwards.** Which provision should she use at each stage?
+
+```text
+         WHEN IS SUPPORT NEEDED?
+                    │
+         ┌──────────┴──────────┐
+         ↓                     ↓
+    SECTION 24            SECTION 25
+  While the case         At the decree
+    is pending             or later
+         ↓                     ↓
+Insufficient income   Court weighs means,
+         │             conduct and needs
+         ↓                     ↓
+  Monthly support       One payment or
+ and case expenses     periodic support
+```
+
+**Either spouse can apply.** An interim order does not automatically become permanent alimony. A court can change a Section 25 order when circumstances change.
+
 ## Examination answer · 164 words
 
 **1. Interim support.** Under Section 24 of the Hindu Marriage Act, either spouse can apply during the case if their own income is not enough. The court checks both incomes. It can award necessary case expenses and reasonable monthly support.
@@ -5078,6 +5582,27 @@ During the case, ask who can afford the expenses. At the decree, ask what future
 ### What does this question mean?
 
 If a court says the marriage was void, can it still order one person to support the other?
+
+**One-tree revision · 2.18**
+
+**A court declares Priya’s marriage void.** Does this automatically end every chance of receiving financial support?
+
+```text
+             SUKHDEV SINGH · 2025
+           Which stage of the case?
+                       │
+           ┌───────────┴────────────┐
+           ↓                        ↓
+   VALIDITY DISPUTED         NULLITY DECREE
+  Case still pending     Marriage declared void
+           ↓                        ↓
+      Section 24               Section 25
+           ↓                        ↓
+    Interim help if       May seek longer-term
+income is insufficient      financial support
+```
+
+**No automatic bar and no automatic award.** The court considers the circumstances and conduct. A later change, including remarriage, may justify varying or cancelling the order.
 
 ## Examination answer · 175 words
 
@@ -5143,6 +5668,29 @@ A court declares Rahul’s second marriage void. It can still hear an applicatio
 ### What does this question mean?
 
 Is the wife asking for support during marriage, during a case or after an order? Has she faced neglect or domestic violence?
+
+**One-tree revision · 2.18A**
+
+**Priya lives apart because of cruelty.** She needs support now and has a marriage case pending. Match each request to its purpose rather than adding up possible awards.
+
+```text
+       WHICH SUPPORT DOES PRIYA NEED?
+                      │
+      ┌───────────────┼────────────────┐
+      ↓               ↓                ↓
+  MARRIAGE          CASE            DECREE
+  CONTINUES        PENDING         OR LATER
+      ↓               ↓                ↓
+ Hindu wife     Either spouse    Either spouse
+ Section 18      Section 24       Section 25
+    HAMA             HMA              HMA
+      ↓               ↓                ↓
+Support while   Interim help      Longer-term
+living apart   and case costs  support possible
+if justified
+```
+
+**HAMA** (Hindu Adoptions and Maintenance Act) covers the wife under Section 18. **HMA** (Hindu Marriage Act) covers interim help under Section 24 and longer-term support under Section 25. For neglect, check Section 144 of the Bharatiya Nagarik Suraksha Sanhita (BNSS). For domestic violence, check Section 20 of the Domestic Violence Act. Disclose previous orders so overlapping amounts can be adjusted.
 
 ## Examination answer · 414 words
 
@@ -5212,6 +5760,23 @@ Priya already gets monthly support under a Magistrate’s order. She tells the c
 
 What can the court do for a child while the parents’ case is going on and after it ends?
 
+**One-tree revision · 2.19**
+
+**Neha’s parents are divorcing during her exams.** A move could interrupt school. What can the court arrange under Section 26?
+
+```text
+       NEHA’S WELFARE FIRST
+                 │
+     ┌───────────┼─────────────┐
+     ↓           ↓             ↓
+  CUSTODY   MAINTENANCE    EDUCATION
+     ↓           ↓             ↓
+ Safe home  Daily costs   School fees
+and visits  and health   and stability
+```
+
+**Ask what helps Neha.** Consider her wishes where possible. A higher salary alone does not decide custody. The court can revise arrangements if her needs change.
+
 ## Examination answer · 157 words
 
 **1. What can the court decide?** Under Section 26 of the Hindu Marriage Act, a court hearing a case under the Act can make temporary orders about minor children. Its final order can also cover custody (daily care), maintenance (financial support) and education.
@@ -5277,6 +5842,29 @@ Moving home during exams would disrupt a child’s studies. The court can recons
 ### What does this question mean?
 
 How is a wedding present different from dowry? What can the law do about a demand?
+
+**One-tree revision · 2.D**
+
+**At Priya’s wedding, her aunt offers her a shawl. The groom’s family demands a car from her parents.** Does calling both items “gifts” change the result?
+
+```text
+            PRESENT OR DOWRY?
+      Look for the link to marriage
+                    │
+         ┌──────────┴───────────┐
+         ↓                      ↓
+  SHAWL FOR PRIYA       CAR FOR THE GROOM
+   Freely given           Demanded as a
+     No demand        condition of marriage
+         ↓                      ↓
+  Properly listed        Priya’s parents
+  wedding present         refuse to pay
+         ↓                      ↓
+   Section 3(2)        Section 4 can apply
+exception can apply   even without payment
+```
+
+**Section 4:** Demanding the car can be an offence even if no one pays. Each spouse keeps a list of presents received and both sign each list. For gifts to the groom from the bride’s side, also check custom and whether the value is excessive for the giver’s means.
 
 ## Examination answer · 380 words
 

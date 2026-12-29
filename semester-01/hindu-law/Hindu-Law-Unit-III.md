@@ -157,6 +157,25 @@ The examiner is asking you two things:
 
 Here, **incidents means features**, not events or accidents.
 
+**One-tree revision · 3.1**
+
+**Ram and Sita have a son, Raj, and a daughter, Priya.** All four belong to one Mitakshara joint family. Who has coparcenary rights in its joint orchard?
+
+```text
+             RAM’S JOINT FAMILY
+          Who has a right by birth?
+                      │
+     ┌──────────┬─────┴─────┬───────────┐
+     ↓          ↓           ↓           ↓
+    RAM       SITA         RAJ        PRIYA
+  Father      Wife         Son      Daughter
+     ↓          ↓           ↓           ↓
+Coparcener  Member by  Coparcener  Coparcener
+            marriage
+```
+
+**The family is the wider group.** Under amended Section 6, Priya has the same birthright as Raj. Sita does not become a coparcener by marriage, but she may still receive a share at a qualifying partition. A joint family can exist without joint property.
+
 ## Examination answer · 358 words including the illustration and case
 
 ### 1. Introduction
@@ -303,6 +322,24 @@ The Mitakshara Joint Family is based on family relationships, joint ownership an
 
 What rights did daughters gain in 2005? Which property and earlier transactions fall outside the rule?
 
+**One-tree revision · 3.2**
+
+**Priya married and moved away.** The family still holds its Mitakshara farm jointly. Ram also has a separate bank deposit from his salary. Are both assets hers by birth?
+
+```text
+     PRIYA’S RIGHTS · SECTION 6
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   JOINT FARM         RAM’S DEPOSIT
+Coparcenary asset   Separate earnings
+        ↓                   ↓
+Birthright equal      No birthright
+to her brother’s     in the deposit
+```
+
+**Vineeta Sharma:** Her father need not have been alive on 9 September 2005. Check earlier dealings protected by law, including qualifying partitions before 20 December 2004.
+
 ## Examination answer · 165 words
 
 **1. Meaning.** A Mitakshara coparcenary is a group of family members who share ownership under special rules. Traditionally, it included the male holder and three generations of male descendants below him. A family tree showing only men now leaves out daughters who also have rights.
@@ -370,6 +407,24 @@ The family says the daughter has no claim because her father died in 2002. His d
 In the previous answer, we studied how a joint family is formed. Now, the examiner wants to know what rights a coparcener has over joint family property.
 
 Simply put, **what can a coparcener legally do with the family property?**
+
+**One-tree revision · 3.5**
+
+**Priya wants to pick mangoes, fence off a row for herself and challenge a sale.** She and Raj are coparceners in the undivided family orchard.
+
+```text
+                WHAT MAY PRIYA DO?
+                         │
+        ┌────────────────┼──────────────────┐
+        ↓                ↓                  ↓
+  USE THE FARM     CLAIM ONE ROW     QUESTION A SALE
+Joint possession  No division yet  No proper authority
+        ↓                ↓                  ↓
+  May share in     Cannot choose      May challenge
+  its enjoyment    a row as hers      the transfer
+```
+
+**Before division:** Priya owns an interest, not a particular row. She can demand partition, ask for accounts at partition and leave her own interest by will under Sections 6(2) and 30.
 
 ## Examination answer · 315 words including the illustration and case
 
@@ -543,6 +598,24 @@ The examiner is asking four things:
 | Powers | What can the Karta legally do? |
 | Functions | What work does the Karta perform? |
 | Duties | What responsibilities must the Karta fulfil? |
+
+**One-tree revision · 3.6**
+
+**Ram, the Karta, wants to mortgage part of the joint orchard.** He offers it as security for a loan. Compare two reasons for borrowing.
+
+```text
+       MANAGEMENT OR PERSONAL USE?
+                    │
+         ┌──────────┴──────────┐
+         ↓                     ↓
+  PRIYA’S SURGERY        RAM’S HOLIDAY
+Urgent family need      Private expense
+         ↓                     ↓
+Reasonable mortgage   Office alone gives
+may bind the family    no such authority
+```
+
+**The Karta manages, but does not own everything.** Check legal necessity, benefit to the estate or an indispensable family duty. An eligible senior daughter can also be Karta.
 
 ## Examination answer · 437 words including the illustration and case
 
@@ -752,6 +825,27 @@ Use **Manu Gupta** for this particular question because it directly deals with t
 
 What must a buyer prove if a family member did not agree to the Karta’s sale?
 
+**One-tree revision · 3.9**
+
+**A buyer wants to purchase part of the family farm.** Ram says he needs money for urgent treatment. What should the buyer check before paying?
+
+```text
+         THE DEED SAYS “NECESSITY”
+       What else can the buyer show?
+                     │
+          ┌──────────┴───────────┐
+          ↓                      ↓
+  HOSPITAL RECORDS        ONLY RAM’S WORD
+ Checks the bill and      No other proof
+other available funds       or enquiry
+          ↓                      ↓
+   Real need and a       A sentence in the
+ proportionate sale       deed alone will
+  can support title     not establish need
+```
+
+**Buyer’s test:** Prove actual necessity or honest, reasonable enquiries giving good grounds to believe it existed. Ask why this much land had to be sold.
+
 ## Examination answer · 168 words
 
 **1. Rule.** Legal necessity means a real financial pressure on family property or a duty a careful manager would reasonably meet. The family need not face financial ruin. Unpaid land revenue, maintenance (support for dependants), medical expenses or a debt the family must pay may qualify.
@@ -815,6 +909,26 @@ A buyer checks the hospital estimate, the bank’s demands and several valuation
 
 Does living in a joint family prove that a member’s purchase belongs to everyone?
 
+**One-tree revision · 3.10**
+
+**Raj buys a shop for ₹6 lakh in his own name.** The family claims it belongs to everyone. Which records help answer the question?
+
+```text
+     WHERE DID THE ₹6 LAKH COME FROM?
+                     │
+          ┌──────────┴───────────┐
+          ↓                      ↓
+    JOINT ORCHARD          RAJ’S SALARY
+Family had sufficient     Pay records and
+   surplus income       personal bank trail
+          ↓                      ↓
+  Check the link to      Evidence supports
+  the purchase and      separate ownership
+  Raj’s explanation
+```
+
+**Who must prove it?** The claimant must first show sufficient family funds capable of financing the purchase. The burden may then shift. Living together alone does not make the shop joint.
+
 ## Examination answer · 181 words
 
 **1. Joint property.** Joint property may include assets the coparceners (joint owners) already hold, income from them and purchases with family money. A coparcener may also choose blending (giving up sole ownership to make an asset joint). Letting relatives use the asset does not by itself prove that choice.
@@ -871,6 +985,25 @@ Arun’s family owns barren land. His salary records show how he paid for a flat
 
 Does a person get a right at birth or only when the owner dies?
 
+**One-tree revision · 3.12**
+
+**Priya looks at two assets while Ram is alive.** Why can she claim an interest in the joint farm now, but not in his separate shop?
+
+```text
+       WHAT STARTS THE RIGHT?
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+  UNOBSTRUCTED         OBSTRUCTED
+Mitakshara joint     Ram’s separate
+coparcenary farm          shop
+        ↓                   ↓
+A right by birth    During his life,
+ already exists    only an expectation
+```
+
+**At Ram’s death:** Check what he still owned, any valid will and the succession rules. Being a likely heir does not give Priya a present share in the shop.
+
 ## Examination answer · 181 words
 
 **1. Unobstructed heritage.** Apratibandha daya (a right arising by birth) applies to property in an existing Mitakshara coparcenary (family ownership group). The child need not wait for the present holder to die. Under amended Section 6 of the Hindu Succession Act, a coparcener’s daughter has the same birthright as a son.
@@ -921,6 +1054,29 @@ The same family uses the farm and shop. The daughter may share the farm from bir
 ### What does this question mean?
 
 If the family pays for someone’s training, does it own that person’s later earnings?
+
+**One-tree revision · 3.14**
+
+**The family pays Meera’s medical tuition.** It also buys a diagnostic machine for the clinic. Are both the doctor’s earnings and the machine joint property?
+
+```text
+         GAINS OF LEARNING ACT, 1930
+          What did the family fund?
+                      │
+          ┌───────────┴───────────┐
+          ↓                       ↓
+      EDUCATION               EQUIPMENT
+    Paid tuition          Bought a machine
+          ↓                       ↓
+      Section 3            Check title and
+          │               actual investment
+          ↓                       ↓
+Her professional fees      The machine may
+   remain hers on       belong to the family
+     these facts
+```
+
+**Training is not ownership.** Paying for Meera’s education alone gives the family no share in her later earnings. Trace the money used to buy the actual asset separately.
 
 ## Examination answer · 165 words
 
@@ -986,6 +1142,30 @@ The examiner wants to know:
 4. How did the law change in 2005?
 
 **The entire concept revolves around whether children are responsible for their ancestors' debts.**
+
+**One-tree revision · 3.15**
+
+**Ram borrows ₹5 lakh for himself in 2020.** The bank asks his son Raj to pay. What connects Raj to the debt? Compare three alternatives.
+
+```text
+            RAM’S ₹5 LAKH LOAN
+        Why is the bank asking Raj?
+                     │
+      ┌──────────────┼─────────────────┐
+      ↓              ↓                 ↓
+  SON ONLY       GUARANTOR           HEIR
+ No promise    Raj signed a      Raj received
+   by Raj     valid guarantee    estate assets
+      ↓              ↓                 ↓
+Section 6(4)  Check its terms   Check the claim
+      │              │          and net estate
+      ↓              ↓                 ↓
+No liability   May owe under   Estate liability,
+ just as son   the guarantee     not unlimited
+                                 personal debt
+```
+
+**Ask who borrowed and why.** A valid family loan or security may bind particular property. Ending recovery based on pious obligation alone does not cancel a loan, a mortgage or a guarantee.
 
 ## Examination answer · 439 words including the illustration and case
 
@@ -1234,6 +1414,28 @@ Why did the old law make some descendants pay an ancestor’s debts? When can th
 
 **Summer 2025 Q3 carries 10 marks in total.** Prepare 3.15A and 3.15B for 5 marks each.
 
+**One-tree revision · 3.15A**
+
+**The lender relies only on the old religious duty to pay a father’s debts.** Change just the date Ram borrowed. Raj did not sign the loan.
+
+```text
+          PIOUS OBLIGATION
+   Section 6(4) · 9 September 2005
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+ BEFORE THE DATE       ON OR AFTER
+  Loan in 2003        Loan in 2020
+        ↓                   ↓
+Earlier claim may   Family tie alone
+  be preserved        is not enough
+        ↓                   ↓
+  Check old law      No recovery on
+ and time limits    that ground alone
+```
+
+**A 2020 loan:** Raj does not owe it just because he is Ram’s son. For an earlier creditor claim, also check whether the son, grandson or great-grandson was born or adopted before the change. Earlier transfers in respect of those debts have their own saving.
+
 ## Examination answer · 194 words
 
 ### 1. Meaning
@@ -1321,6 +1523,24 @@ Suppose:
 **Can Aman claim the property that Sita had already inherited before his adoption?**
 
 This is the concept of **Relation Back**.
+
+**One-tree revision · 3.15B**
+
+**Ram dies in 2018. Sita inherits his house and validly adopts Aman in 2022.** Can Aman take a share as if he had already been adopted in 2018?
+
+```text
+         TWO DATES · ONE HOUSE
+                   │
+        ┌──────────┴──────────┐
+        ↓                     ↓
+      2018                  2022
+    Ram dies          Sita adopts Aman
+        ↓                     ↓
+The house becomes   Aman becomes her son
+ Sita’s property        from adoption
+```
+
+**No reopening of 2018.** Section 12(c) protects ownership already vested. Aman may later inherit what Sita leaves, depending on her will or the succession rules. Use *Sawan Ram* for the family relationship.
 
 ## Examination answer · 196 words
 
@@ -1471,6 +1691,28 @@ The child may inherit later but cannot reopen an earlier inheritance merely thro
 
 Which debts could descendants refuse to pay under the old rule, and why?
 
+**One-tree revision · 3.16**
+
+**Assume an older creditor claim survives the 2005 change.** Does a loss caused by carelessness make the debt immoral?
+
+```text
+         HOW DID THE DEBT BEGIN?
+                    │
+         ┌──────────┴──────────┐
+         ↓                     ↓
+ILLEGAL OR IMMORAL        NEGLIGENCE
+ Wrongful purpose     Careless management
+proved at the start      caused a loss
+         ↓                     ↓
+ Avyavaharika debt        Not immoral
+         │            on that fact alone
+         ↓                     ↓
+  Old pious duty      Check other limits
+  does not apply       on the old claim
+```
+
+**Jakati:** Negligence alone did not make the debt immoral. Check the date first. For a new debt, Section 6(4) prevents recovery solely on pious obligation.
+
 ## Examination answer · 177 words
 
 **1. Meaning.** Under the old law, an avyavaharika debt was a debt arising from illegal or immoral conduct. The test concerned how the debt began. A business might lose money even though the transaction was lawful and honest.
@@ -1536,6 +1778,26 @@ The wording in the question paper is slightly confusing. Prepare these four thin
 | Property liable for partition | Which properties can be divided? |
 | Modes of partition | How can property be divided? |
 | Reunion | Can separated family members become joint again? |
+
+**One-tree revision · 3.17**
+
+**Raj and Priya are the only two people entitled to equal shares.** They agree to divide the ₹10 lakh field but keep the ₹6 lakh orchard joint. What changes?
+
+```text
+      PARTIAL PARTITION · ₹16 LAKH
+                    │
+         ┌──────────┴──────────┐
+         ↓                     ↓
+ FIELD · ₹10 LAKH      ORCHARD · ₹6 LAKH
+  Divided equally    Left out by agreement
+         ↓                     ↓
+ Raj gets ₹5 lakh     Still held jointly
+Priya gets ₹5 lakh             │
+         ↓                     ↓
+  Separate shares      No reunion needed
+```
+
+**Two different acts:** A clear decision to separate must be communicated. Physical division can follow later. To reunite divided property, those eligible must agree to restore joint ownership. Sharing a home alone is not enough.
 
 ## Examination answer · 567 words including the illustration and case
 
@@ -1773,6 +2035,26 @@ The examiner wants four things:
 
 **You have already studied most of this question.** Reuse the answers from 3.1 and 3.17. The main additional topic is the comparison between both schools.
 
+**One-tree revision · 3.17A**
+
+**Raj and Ravi live with their mother.** They divide their field but keep one home. Trace ownership before and after division instead of counting who lives there.
+
+```text
+       HINDU UNDIVIDED FAMILY
+ How do the brothers hold the field?
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+   MITAKSHARA            DAYABHAGA
+Joint coparcenary     Defined shares
+interest by birth      on succession
+        ↓                    ↓
+ Partition fixes    Partition may give
+ separate shares    separate possession
+```
+
+**After partition:** Sharing a home to care for their mother does not reunite the field. The brothers must agree to hold it jointly again. Family membership alone does not establish ownership.
+
 ## Examination answer · 444 words including the illustration and case
 
 ### 1. Meaning of a Hindu Undivided Family (HUF)
@@ -1980,6 +2262,31 @@ Simply put, a father dies without making a will. How will his ancestral property
 
 However, simply writing 25% each is not enough. You must explain the calculation in two stages.
 
+**One-tree revision · 3.17B**
+
+**Savada: X dies without a will after the 2005 reform.** Assume a net ₹1 crore Mitakshara estate, no other branches and a share for W at the assumed partition. W is the widow, S1 and S2 the sons, D1 the daughter.
+
+```text
+      X · ₹100 LAKH JOINT PROPERTY
+   Section 6 · Five shares of ₹20 lakh
+                    ↓
+    Only X’s ₹20 lakh passes to four
+      Sections 8–10 · ₹5 lakh each
+                    │
+    ┌──────────┬────┴─────┬──────────┐
+    ↓          ↓          ↓          ↓
+    W         S1         S2         D1
+  Widow       Son        Son     Daughter
+    ↓          ↓          ↓          ↓
+₹20 lakh   ₹20 lakh   ₹20 lakh   ₹20 lakh
++ ₹5 lakh  + ₹5 lakh  + ₹5 lakh  + ₹5 lakh
+    ↓          ↓          ↓          ↓
+₹25 lakh   ₹25 lakh   ₹25 lakh   ₹25 lakh
+   25%        25%        25%        25%
+```
+
+**Each gets ₹20 lakh + ₹5 lakh = ₹25 lakh (25%).** Only X’s ₹20 lakh passes by inheritance. The four final shares total ₹1 crore. W’s partition share does not make her a coparcener.
+
 ## Examination answer · 452 words including the distribution table and case
 
 ### 1. Facts
@@ -2184,6 +2491,26 @@ She receives a partition share even though she is not a coparcener. These are tw
 
 Which assets must the family leave out? What if a joint asset is hard to split?
 
+**One-tree revision · 3.18**
+
+**Raj and Priya list three assets before partition.** Do they leave out an asset because it belongs to someone else, or because it is hard to cut in two?
+
+```text
+       WHAT CAN THE FAMILY DIVIDE?
+                    │
+      ┌─────────────┼──────────────┐
+      ↓             ↓              ↓
+PRIYA’S GIFT   JOINT FIELD    JOINT WELL
+ Hers alone   Family owned   Cannot split
+      │             │          usefully
+      ↓             ↓              ↓
+ Exclude it    Divide the   Arrange shared
+                net value    use or a fair
+                              adjustment
+```
+
+**Ownership first:** A well can be joint even if it cannot be cut in half. Allow for binding family debts and maintenance before sharing the balance.
+
 ## Examination answer · 176 words
 
 **1. Title first.** Only assets belonging to the joint family concerned are available for partition (division). Living in the family home or appearing in a household register does not prove ownership of every asset.
@@ -2236,6 +2563,27 @@ Leave out the sister’s personal jewellery. Several plots may need access to th
 ### What does this question mean?
 
 Did some members or property stay joint throughout? Or did separated members agree to become joint again?
+
+**One-tree revision · 3.19**
+
+**Raj and Ravi divided their field but kept the orchard joint.** Later they start working together again. Does either asset need a reunion?
+
+```text
+     SAME BROTHERS · TWO ASSETS
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+     ORCHARD               FIELD
+  Never divided       Already divided
+        ↓                    ↓
+Still joint after   Work together again
+partial partition            │
+        ↓                    ↓
+No reunion needed   No reunion without
+                     a clear agreement
+```
+
+**Bhagwan Dayal:** A shared business alone does not restore joint status. Look for an express agreement or conduct that clearly proves the intention to reunite.
 
 ## Examination answer · 164 words
 
