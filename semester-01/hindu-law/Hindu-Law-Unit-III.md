@@ -972,56 +972,247 @@ The family pays Meera’s medical tuition from joint funds. That alone does not 
 | Summer 2024 Q5 | 5. What do you mean by Debt ? Explain the Doctrine of Pious obligation. |
 | November 2023 Q8 | 8. What is Debt? Discuss kinds of Liability to pay Debt of a Hindu. Explain 'Doctrine of Pious Obligation'. |
 
+**Prepare one combined answer for both questions.**
+
 ### What does this question mean?
 
-Who must repay the loan? Which property can the lender claim against? Why does the loan date matter?
+Suppose your father takes a loan of ₹5 lakh and fails to repay it.
 
-## Examination answer · 408 words
+The examiner wants to know:
 
-**1. Meaning.** A debt is a duty to pay a sum that can be worked out. First ask who agreed to pay. Then ask whether the creditor (person owed money) can claim against joint family property. Finally, check whether an older rule about descendants still applies.
+1. Are you legally responsible for repaying your father's loan?
+2. Can the bank recover money from your ancestral property?
+3. What happens if your father borrowed money for an illegal purpose?
+4. How did the law change in 2005?
 
-**2. Personal liability.** A person who borrows for personal use normally owes the money under the loan agreement. Living with the borrower does not make a relative liable. A relative may separately agree to borrow jointly or give a valid guarantee (promise to pay if the borrower defaults).
+**The entire concept revolves around whether children are responsible for their ancestors' debts.**
 
-**3. Family liability.** The Karta (family manager) may borrow for legal necessity, to benefit family property or for another authorised family purpose. A loan to save the family farm differs from unauthorised borrowing for a risky personal investment. The creditor must prove a right to recover from family property.
+## Examination answer · 439 words including the illustration and case
 
-**4. Liability through property.** A legal representative (person handling the deceased’s estate) may have to pay enforceable debts from property received. This does not create unlimited personal liability. A valid mortgage (using immovable property as security) may allow recovery from that property regardless of family ties.
+### 1. Meaning of Debt
 
-**5. Traditional pious obligation.** Under older Mitakshara law, a son, grandson or great-grandson could have to pay certain debts of a paternal ancestor. The claim extended only to property the old rule made available for repayment. The religious aim was to free the ancestor from the consequences of leaving lawful debts unpaid. This duty differed from liability for a loan taken for family necessity.
+A **debt** is a legal duty to pay a fixed or calculable sum of money.
 
-**6. Exclusion.** The old duty excluded an avyavaharika debt (one arising from illegality or immorality). A poor business decision alone did not necessarily make a debt immoral.
+- **Debtor:** The person who owes the money.
+- **Creditor:** The person entitled to receive the money.
 
-**7. Position after 2005.** Section 6(4) of the Hindu Succession Act changed the rule on 9 September 2005. For a debt taken on or after that day, pious obligation alone is not enough. A lender cannot make a son, grandson or great-grandson pay on that basis alone.
+### 2. Kinds of Liability to Pay a Hindu's Debts
 
-**8. Earlier debts.** The proviso (exception) protects certain rights of creditors and certain transfers made in connection with earlier debts. These include transfers made to repay those debts. For the creditor’s claim, check when each descendant was born or adopted. The Explanation covers only those born or adopted before 9 September 2005. Also check the old law and the time limit for suing.
+#### 1. Personal Liability
 
-**Conclusion:** A creditor today needs a legal basis, such as a contract, security, estate liability or a binding family transaction. Family ties alone are not enough.
+The borrower must repay a personal loan. Living with the borrower does not make a relative liable.
 
-### Illustration
+#### 2. Joint Family Liability
 
-A father takes an unsecured personal loan in 2020. Neither his daughter nor his son signs. The creditor cannot collect from them on religious duty alone. A valid guarantee could give the creditor a separate claim.
+If the Karta (family manager) borrows for legal necessity or the benefit of family property, the creditor may recover the debt from joint family property.
+
+An example is borrowing to save the family orchard from flooding.
+
+#### 3. Liability Through Inheritance
+
+If the borrower dies, the creditor may recover a valid debt from the deceased's estate (property left behind).
+
+An heir is generally liable only up to the value of the property inherited.
+
+#### 4. Liability Under a Guarantee
+
+A guarantor promises to pay if the borrower defaults. Liability arises from that promise.
+
+#### 5. Secured Debt
+
+A valid mortgage allows the creditor to seek recovery against the property given as security.
+
+### 3. Doctrine of Pious Obligation
+
+**Pious obligation means a religious duty.**
+
+Under traditional Mitakshara law, a son, grandson or great-grandson could be required to repay certain debts of his father, paternal grandfather or paternal great-grandfather.
+
+#### Essential Features
+
+1. **Purpose:** Repayment was believed to free the ancestor from the sin of leaving lawful debts unpaid.
+
+2. **Extent of liability:** This duty could apply even during the father's lifetime. It covered the descendant's share in joint family property, not his self-acquired property.
+
+3. **Effect of partition:** Partition (division of property) did not automatically end this duty for debts incurred before partition.
+
+4. **Exception:** The duty did not cover **Avyavaharika debts** (debts arising from illegal or immoral conduct). A loan to pay a bribe is an example. An honest business loss is different.
+
+### 4. Position After the 2005 Amendment
+
+Under **Section 6(4) of the Hindu Succession Act, 1956**, as amended in 2005:
+
+1. **Debts incurred on or after 9 September 2005:** A court cannot enforce repayment against a son, grandson or great-grandson solely on the ground of pious obligation.
+
+2. **Earlier debts:** For debts incurred before that date, the law preserves certain creditor rights and related property transfers. This exception allows claims only against descendants born or adopted before 9 September 2005.
+
+### 5. Illustration
+
+Ram borrows ₹5 lakh for personal use in 2020. His son Raj is neither a co-borrower nor a guarantor.
+
+The bank cannot demand payment from Raj merely because he is Ram's son.
+
+#### Visual Illustration
 
 ```text
-   Father’s personal loan · 2020
-┌─────────────────────────────────┐
-│      BORROWER        Father     │
-│   SON             No signature  │
-│   DAUGHTER        No signature  │
-└─────────────────────────────────┘
-                 ↓
-   No claim against the children
-      on religious duty alone.
+     Ram (Father)
+          ↓
+  Takes ₹5 lakh loan
+          ↓
+    Fails to repay
+          ↓
+ Bank approaches Raj
+          ↓
+ When was loan taken?
+          │
+  ┌───────┘
+  ├─ 2004
+  │ Before 2005
+  │ Old doctrine
+  │ may apply
+  │ if conditions
+  │ are satisfied
+  │
+  └─ 2020
+     After 2005
+          ↓
 
-     A valid guarantee would be
-     a separate reason to pay.
+  Pious obligation
+  alone cannot
+  create liability
+          ↓
+      Was Raj a
+      guarantor?
+          │
+    ┌─────┴─────┐
+    ↓           ↓
+   YES          NO
+    ↓           ↓
+May have  No liability
+ to repay    merely
+             as son
 ```
+
+### 6. Landmark Case — S.M. Jakati v. S.M. Borkar (1958)
+
+**Court:** Supreme Court of India  
+**Citation:** AIR 1959 SC 282
+
+- **Facts:** A bank director was ordered to pay ₹15,100 because he had negligently managed the bank's funds. His sons challenged the sale of joint family property.
+- **Judgment:** The Supreme Court upheld the sale, including the sons' shares.
+- **Principle:** Negligence alone did not make the debt Avyavaharika. The court examined how the debt arose.
+
+[Read the judgment](https://indiankanoon.org/doc/981621/)
+
+**Remember:** This judgment relates to the law before the 2005 amendment.
+
+### 7. Conclusion
+
+The 2005 amendment ended recovery on religious duty alone for new debts. It did not cancel valid loans or guarantees.
+
+---
+
+## Understanding Avyavaharika Debt
+
+This is an important term that you can also use in a separate short-note answer.
+
+| Vyavaharika debt | Avyavaharika debt |
+|---|---|
+| Lawful debt | Illegal or immoral debt |
+| Loan for medical treatment | Loan for paying a bribe |
+| Loan for lawful business | Loan for an illegal business |
+| Loan for education | Loan expressly taken to commit a crime |
+| Old doctrine could apply | Old doctrine did not apply |
+
+**Memory trick:** *Vyavahar sahi toh karz sahi, vyavahar galat toh karz galat.*
+
+(The purpose for which the debt arose determines its character.)
+
+---
+
+## Before 2005 vs. After 2005
+
+| Before 9 September 2005 | On or after 9 September 2005 |
+|---|---|
+| **Pious obligation**<br>Recognised under traditional law | Cannot independently create liability |
+| **Son's liability**<br>Possible under the old rules | No automatic liability |
+| **Grandson's liability**<br>Possible | No automatic liability |
+| **Great-grandson's liability**<br>Possible | No automatic liability |
+| **Immoral debts**<br>Excluded from the doctrine | Doctrine itself cannot be relied on for new debts |
+| **Valid guarantee**<br>Enforceable | Enforceable |
+| **Liability through inherited property**<br>Possible | Still possible |
+
+The relevant date is **when the debt was incurred**, not simply when the father died or when the creditor approached the court.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Five Kinds of Liability — PJIGS
+
+| Liability | Hindi cue |
+|---|---|
+| **P** · Personal | Khud ka karz |
+| **J** · Joint family | Parivaar ka karz |
+| **I** · Inheritance | Virasat mein mili sampatti |
+| **G** · Guarantee | Zimmedari li thi |
+| **S** · Secured | Girvi rakhi sampatti |
+
+### 2. Remember the Three Generations
+
+```text
+          Father
+             ↓
+          Son
+             ↓
+         Grandson
+             ↓
+      Great-grandson
+```
+
+**Beta → Pota → Parpota**
+
+(Son → Grandson → Great-grandson)
+
+### 3. Remember the Amendment
+
+**“2005 ke baad, sirf beta hone se baap ka karz nahi chukana.”**
+
+(For debts incurred from the amendment date, being someone's son alone does not make you responsible for repayment.)
+
+### 4. Connect With the Previous Questions
+
+| Question | Concept |
+|---|---|
+| 3.1 – Joint Family | Who belongs to the family? |
+| 3.5 – Coparcenary | Who has rights over the property? |
+| 3.6 – Karta | Who manages the property? |
+| 3.15 – Debt | Who is responsible for repayment? |
+
+#### ⭐ Golden Line for Examination
+
+> The abolition of pious obligation for new debts does not mean the abolition of valid debts.
+
+**Hindi:** *Dharmik zimmedari hati hai, karz khatam nahi hua.*
+
+**Earlier debts:** The old law and the time limit for suing must still be checked. A loan taken for family necessity and a valid guarantee are separate grounds for recovery.
 
 **Hindi cue:** Karz kisne liya, kab liya, kisliye liya? (Who borrowed, when and for what?)
 
-> **Golden line:** Ending pious obligation did not cancel valid loans.
-
 **Exam tip:** For November 2023, explain each kind of liability before pious obligation. For Summer 2024, focus on the meaning of debt and the 2005 change.
 
-**30-second revision:** Check the borrower, family property, inherited assets and security. Then check the old religious duty, excluded debts and §6(4).
+### 30-Second Revision
+
+- **Debt:** Legal obligation to pay money.
+- **Liability:** PJIGS.
+- **Pious obligation:** Religious duty to repay an ancestor's lawful debts.
+- **Three generations:** Son, grandson and great-grandson.
+- **Exception:** Avyavaharika debt.
+- **Section:** 6(4), Hindu Succession Act, 1956.
+- **Effective date:** 9 September 2005.
+- **Case:** S.M. Jakati v. S.M. Borkar (1958).
+
+[Section 6(4) – Bare Act](https://indiankanoon.org/doc/126846715/)
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [S.M. Jakati](https://indiankanoon.org/doc/981621/) · [Quick sheet](#sheet)
 
