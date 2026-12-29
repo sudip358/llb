@@ -1087,54 +1087,71 @@ If she leaves **no surviving son, daughter or child of a predeceased son or daug
 
 #### Family tree — Sections 15 and 16
 
-Read each property separately. The two ₹12 lakh examples are alternatives, not two payments.
+Check Section 15(2) first. Otherwise, stop at the first group with eligible heirs. The two ₹12 lakh examples are alternatives, not two payments.
 
 ```text
-            Hindu woman dies without a will
-                           │
-         Any living son, daughter or child of
-        a son or daughter who died before her?
-             ┌─────────────┴─────────────┐
-            YES                         NO
-             ▼                           ▼
-      Group 1 shares             Check the source
-        (example A)               (B or C below)
+             Hindu Woman (Dies without Will)
+                         │
+                         ▼
+              GROUP 1 -- First Priority
+                         │
+       ┌─────────────────┼─────────────────┐
+    Husband             Son          Daughter (dead)
+    ₹4 lakh           ₹4 lakh              │
+                                  ┌────────┴────────┐
+                               Child 1           Child 2
+                               ₹2 lakh           ₹2 lakh
 
-                 A. Mother (₹12 lakh)
-                           │
-       ┌───────────────────┼───────────────────┐
-    Husband               Son            Late daughter
-    ₹4 lakh             ₹4 lakh          ₹4 lakh share
-                                               │
-                                        ┌──────┴──────┐
-                                     Child 1       Child 2
-                                     ₹2 lakh       ₹2 lakh
+                 If NO eligible heir
+                         │
+                         ▼
+              GROUP 2 -- Husband's Heirs
+                         │
+              As per husband's succession
+                         │
+                 If NO eligible heir
+                         │
+                         ▼
+              GROUP 3 -- Her Parents
+                         │
+                ┌────────┴────────┐
+              Mother            Father
+              ₹6 lakh           ₹6 lakh
+                         │
+                 If NO eligible heir
+                         │
+                         ▼
+              GROUP 4 -- Father's Heirs
+                         │
+               As per father's succession
+                         │
+                 If NO eligible heir
+                         │
+                         ▼
+              GROUP 5 -- Mother's Heirs
+                         │
+               As per mother's succession
+                         │
+                 If NO eligible heir
+                         │
+                         ▼
+                  Government (Escheat)
+```
 
-                 B. Inherited Property
-                           │
-             ┌─────────────┴─────────────┐
-    From Father/Mother            From Husband or
-             │                     Father-in-law
-             ▼                           ▼
-      Father’s Heirs              Husband’s Heirs
+**Two Special Exceptions -- Section 15(2)**
 
-                 C. All other property
-           Stop at the first eligible group.
-                           ▼
-                      1. Husband
-                       ↓ If none
-                  2. Husband’s heirs
-                       ↓ If none
-       3. Her parents (₹12 lakh if both inherit)
-             ┌─────────────┴─────────────┐
-          Mother                      Father
-          ₹6 lakh                     ₹6 lakh
-               ↓ If neither is eligible
-                   4. Father’s heirs
-                       ↓ If none
-                   5. Mother’s heirs
-             ↓ If no eligible heir at all
-           Government (escheat, Section 29)
+When there is no surviving son, daughter or child of a predeceased son or daughter:
+
+```text
+              Inherited Property
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+   From Father/Mother      From Husband/
+                            Father-in-law
+          │                       │
+          ▼                       ▼
+    Father's Heirs          Husband's Heirs
 ```
 
 **Whose heirs?** Imagine the husband, father or mother died without a will immediately after her. Apply that person’s succession rules to identify the heirs.
