@@ -533,60 +533,210 @@ You don't need to memorise two completely different answers.
 
 ### What does this question mean?
 
-Who acts for the family? When must other members honour the Karta’s decisions? How can they protect their rights?
+In the previous two answers, we studied the joint family and the rights of coparceners. Now, we are studying **the person who manages that family.**
 
-## Examination answer · 415 words
+The examiner is asking four things:
 
-**1. Meaning and position.** The Karta manages a Hindu joint family and acts on its behalf. Family law gives the Karta this role, not an ordinary employment contract. The Karta can decide most day-to-day matters but cannot treat family property as personal property.
+| Question | Simple meaning |
+|---|---|
+| Who is Karta? | Who manages the family? |
+| Powers | What can the Karta legally do? |
+| Functions | What work does the Karta perform? |
+| Duties | What responsibilities must the Karta fulfil? |
 
-**2. Eligibility.** Normally the most senior capable coparcener (a member with joint ownership rights) acts as Karta. Another capable coparcener may act with the necessary agreement or when circumstances justify it. Daughters now have equal coparcenary rights. The family cannot reject an otherwise eligible senior daughter simply because she is a woman.
+## Examination answer · 437 words including the illustration and case
 
-### 3. Manu Gupta v. Sujata Sharma (Delhi High Court, 2023)
+### 1. Meaning and Position of the Karta
 
-- **Facts:** A senior daughter’s right to manage the Hindu joint family as its Karta was challenged.
-- **Judgment:** The Delhi High Court held that Sujata could represent the family as its Karta (manager).
-- **Principle:** A senior coparcener cannot be disqualified just because she is a woman. Marriage alone does not make a spouse a coparcener.
+The **Karta** is the head and manager of a Hindu joint family. The Karta looks after family property, controls income and represents the family in dealings with others.
 
-> **Memory Trick:** *Beti bhi Karta ban sakti hai.* (A daughter can also be Karta.)  
-> **Golden Line:** An eligible daughter can manage the family, not just share its property.
+This position arises from family status, not an employment contract.
 
-**4. Management and income.** The Karta collects rent, pays land revenue, protects property and organises farming. The Karta uses family income to meet members’ needs. School fees, illness or financial dependence may justify spending more on one member. Equal ownership does not require equal monthly spending.
+### 2. Who Can Become Karta?
 
-**5. Representation.** The Karta represents the family in court, collects debts and may settle disputes in good faith. In an existing family business, the Karta may make routine contracts and borrow for legitimate family needs. If the Karta starts an unrelated risky venture, the family is not automatically responsible.
+1. Normally, the oldest capable adult **coparcener** (a member with joint ownership rights) acts as Karta.
+2. A younger coparcener may take over by agreement or if the senior member steps down or cannot manage.
+3. Under **Section 6 of the Hindu Succession Act, 1956**, as amended in 2005, a coparcener’s daughter has the same birthright as a son. The Delhi High Court has recognised that an eligible senior daughter can become Karta. Marriage alone does not make a wife a coparcener in her husband’s family.
 
-**6. Alienation (transfer).** Can the Karta sell or mortgage family property without everyone’s consent? There must be legal authority. This may come from legal necessity, benefit to the property or an indispensable duty (one the family must perform). A hospital emergency or saving the family farm may justify a sale. The amount sold must fit the need. Personal luxury does not qualify.
+### 3. Powers of the Karta
 
-**7. Duties and liabilities.** The Karta must support entitled members, protect minors and manage honestly without diverting family assets. At partition (division), the Karta must account for the joint assets still available. Normally, this does not mean explaining every household expense over many years. Fraud, misuse of funds or taking family property for personal use may justify a closer check.
+#### 1. Power of Management
 
-**8. Remedies.** Other coparceners may demand partition or challenge a transfer the Karta had no power to make. The result depends on what the Karta could lawfully do and what the evidence shows.
+The Karta can make ordinary decisions without seeking permission for every expense.
 
-**Conclusion:** The Karta has more freedom to manage property than to sell it. Ask how the family needed or benefited from the transaction.
+#### 2. Control Over Income
 
-### Illustration
+The Karta can spend family income according to need. Equal ownership does not require equal monthly spending.
 
-Asha mortgages one field to pay for emergency surgery. The need may justify the mortgage. If she mortgages it for a personal holiday instead, her position as Karta alone cannot justify it.
+#### 3. Power of Representation
+
+The Karta may file or defend cases on behalf of the family and settle disputes in good faith.
+
+#### 4. Power to Enter into Contracts and Borrow Money
+
+The Karta may sign contracts and borrow for genuine family needs or routine family business.
+
+The family is not automatically liable for a loan taken for the Karta’s personal business.
+
+#### 5. Power of Alienation (Sale or Transfer)
+
+Even without everyone’s consent, the Karta may sell or mortgage joint property if the transaction is justified by one of these grounds:
+
+| Ground | Example |
+|---|---|
+| **Legal necessity** | Meeting an urgent medical expense. |
+| **Benefit of the estate** | Repairing an irrigation canal to save the family’s crops. |
+| **Indispensable duties** (essential family obligations) | Paying reasonable funeral expenses. |
+
+### 4. Functions of the Karta
+
+1. Collect rent, recover debts and pay taxes.
+2. Supervise farming, repairs and the family business.
+3. Arrange education, medical treatment and family ceremonies.
+
+### 5. Duties of the Karta
+
+#### 1. Duty of Maintenance
+
+Provide food, clothing and shelter to entitled family members.
+
+#### 2. Duty to Protect Property
+
+Safeguard joint property and the interests of minors.
+
+#### 3. Duty to Act Honestly
+
+Never divert family money for personal gain.
+
+#### 4. Duty to Render Accounts
+
+At partition (division of property), disclose all joint assets.
+
+Normally, the Karta need not explain every past household expense unless there is evidence of fraud or misuse.
+
+### 6. Illustration
+
+Ram, the Karta, mortgages part of the family orchard (uses it as security for a loan).
+
+Paying for Priya’s emergency surgery may justify the mortgage. Paying for Ram’s holiday does not. The other coparceners can challenge an unauthorised mortgage.
+
+#### Visual Illustration
 
 ```text
-          Asha, the Karta
-    One family field as security
-                 ↓
-    Why does she need the loan?
-                 │
-        ┌────────┴────────┐
-    Emergency          Her own
-     surgery           holiday
-        ↓                 ↓
-  Real need may     Being Karta is
- justify mortgage     not enough
+Ram (Karta) ─┬─ Sita
+             │
+      ┌──────┴────┐
+     Raj        Priya
+
+ Joint Family Orchard
+   🌳 🌳 🌳 🌳 🌳
+   🌳 🌳 🌳 🌳 🌳
+          │
+ Ram mortgages land
+          │
+   For what purpose?
+          │
+    ┌─────┴─────┐
+    ↓           ↓
+ Priya's      Ram's
+ surgery     holiday
+    ↓           ↓
+  Legal      Personal
+ necessity   benefit
+    ↓           ↓
+  May be      Can be
+ justified  challenged
 ```
 
-**Hindi cue:** Prabandhak hai, akela malik nahi. (Manager, not sole owner.)
+### 7. Landmark Case — Manu Gupta v. Sujata Sharma (2023)
 
-> **Golden line:** The power to manage property does not include an unlimited power to sell it.
+**Court:** Delhi High Court
+
+- **Facts:** After the previous Karta died, Sujata, a married daughter and the eldest coparcener, claimed the position. Manu objected.
+- **Judgment:** The Delhi High Court declared Sujata the Karta to represent the family before the authority dealing with its property.
+- **Principle:** An eligible senior daughter cannot be excluded merely because she is a woman.
+
+[Read the judgment](https://indiankanoon.org/doc/44799346/)
+
+### 8. Conclusion
+
+The Karta manages joint property for the benefit of the family and cannot treat it as personal property.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Powers — M I R C A
+
+| Letter | Power |
+|---|---|
+| **M** | Management |
+| **I** | Income |
+| **R** | Representation |
+| **C** | Contracts and borrowing |
+| **A** | Alienation |
+
+**Hindi story:** *Ghar sambhala, income sambhali, court gaya, contract kiya aur zarurat padne par property bechi.*
+
+(Managed the family, handled income, represented it in court, entered into contracts and sold property when legally justified.)
+
+### 2. Grounds for Alienation — LBI
+
+This is a particularly important part of the answer.
+
+| Ground | Hindi cue |
+|---|---|
+| **L** · Legal necessity | Zarurat |
+| **B** · Benefit of estate | Sampatti ka fayda |
+| **I** · Indispensable duties | Zaroori kartavya |
+
+**Remember:** *Zarurat, Fayda aur Kartavya.*
+
+(Necessity, benefit and duty.)
+
+### 3. Duties — MPHA
+
+| Letter | Duty |
+|---|---|
+| **M** | Maintenance |
+| **P** | Protection |
+| **H** | Honesty |
+| **A** | Accounts |
+
+---
+
+### Can we reuse Vineeta Sharma's case here?
+
+Yes, but understand the difference:
+
+| Case | What it establishes |
+|---|---|
+| **Vineeta Sharma (2020)** | A daughter has equal coparcenary rights by birth. |
+| **Manu Gupta (2023)** | An eligible senior daughter can become Karta. |
+
+Use **Manu Gupta** for this particular question because it directly deals with the position of Karta.
+
+### ⭐ Golden Line for Examination
+
+> The Karta is the manager of joint family property, not its absolute owner. The power to manage does not include an unlimited power to sell.
+
+**Hindi:** *Karta ghar ka manager hai, akela malik nahi.*
+
+**Limits and remedies:** The amount sold must fit the need. Other coparceners may demand partition or challenge a transfer the Karta had no power to make.
+
+**Hindi cue:** *Beti bhi Karta ban sakti hai.* (A daughter can also be Karta.)
 
 **Exam tip:** First explain who can act as Karta. Then describe the powers, duties and remedies for misuse.
 
-**30-second revision:** Represent; collect; maintain; protect; transfer only for justified purposes.
+### 30-Second Revision
+
+- **Karta:** Head and manager of the joint family.
+- **Eligibility:** Senior-most capable adult coparcener.
+- **Powers:** MIRCA.
+- **Alienation:** LBI.
+- **Duties:** MPHA.
+- **Amendment:** 2005 — equal coparcenary rights.
+- **Case:** Manu Gupta v. Sujata Sharma (2023).
 
 [Manu Gupta](https://indiankanoon.org/doc/44799346/) · [Rani v. Santa Bala](https://indiankanoon.org/doc/719370/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
 
