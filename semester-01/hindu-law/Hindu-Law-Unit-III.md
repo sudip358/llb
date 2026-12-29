@@ -1974,69 +1974,201 @@ Reuse your previously learned answers:
 
 ### What does this question mean?
 
-What was X’s share just before death? What does each survivor receive separately from partition and inheritance?
+Simply put, a father dies without making a will. How will his ancestral property be distributed among his wife and three children?
 
-## Examination answer · 417 words
+**Final answer: Everyone receives 25% each**, assuming the usual Mitakshara rules and no other entitled heirs.
 
-**1. Facts and assumptions.** X, a businessman with ancestral property in Savada, dies of cardiac arrest. He dies intestate (without a will), leaving his widow W, sons S1 and S2 and daughter D1. In the 2022 paper, “yesterday” means a death after 9 September 2005. Assume an intact Mitakshara coparcenary (joint ownership group), no earlier protected partition and no other heirs or branches. Deduct liabilities first. Apply the usual rule giving a wife a share when her husband and children divide the property.
+However, simply writing 25% each is not enough. You must explain the calculation in two stages.
 
-**2. Issue.** Each survivor may receive property in two ways. First find each person’s own share on the assumed division. Then add what each inherits from X. The whole family property did not belong to X alone.
+## Examination answer · 452 words including the distribution table and case
 
-**3. Applicable provisions.** Under Section 6 of the Hindu Succession Act, D1 is a coparcener just like S1 and S2. Use a notional partition (calculate shares as if the family divided the property immediately before X died). Marriage alone did not make W a coparcener. But the assumed partition rule gives her a share at this stage too.
+### 1. Facts
 
-**4. First calculation.** Divide the net property into five equal shares. X, W, S1, S2 and D1 each get one-fifth. Only X’s one-fifth passes by intestate succession (inheritance without a will). Neither his occupation nor the cause of death changes the shares.
-
-**5. Second calculation.** Under Sections 8, 9 and 10 and the Schedule, W and the three children are Class I heirs (first in line). Divide X’s one-fifth equally among the four. Each inherits one-fourth of one-fifth, or one-twentieth of the whole. Each already has one-fifth, or four-twentieths. Adding one-twentieth gives each five-twentieths, or one-fourth. Together their four shares account for all the property.
-
-### 6. Gurupad Khandappa Magdum v. Hirabai (1978)
-
-- **Facts:** The trial court counted only what Hirabai inherited from her husband. It left out her own partition share.
-- **Judgment:** The Supreme Court counted both shares. She got 1/4 at the assumed partition plus 1/24 by inheritance, making 7/24 in all.
-- **Principle:** First find the widow’s own share. Then add what she inherits from the husband’s share.
-
-> **Memory Trick:** *Pehle apna hissa, phir pati se virasat.* (First her own share, then inheritance from her husband.)  
-> **Golden Line:** Remember the two steps, not a fixed fraction for every widow.
-
-**Apply it here:** This case used the older law. Count D1 as an equal coparcener under the 2005 amendment.
-
-**7. Advice.** Check the ownership records, any partition document and the complete family tree. If X’s mother survived him, she too would be a Class I heir. This would change how the heirs divide X’s share. Calculate inheritance of any separate property independently.
-
-**Conclusion:** W, S1, S2 and D1 each receive one-fourth on these facts. D1 shares equally with her brothers at both stages.
-
-### Illustration
-
-Suppose ₹1 crore remains after paying debts. Each of the five gets ₹20 lakh at the first stage. Divide X’s ₹20 lakh among the four heirs. Each adds ₹5 lakh to ₹20 lakh and receives ₹25 lakh in all.
+Mr. X, a Hindu businessman with ancestral property in Savada, died **intestate** (without making a will). He left his widow W, two sons S1 and S2, and a daughter D1.
 
 ```text
-             X ──┬── W
-                 │
-          ┌──────┼──────┐
-         S1     S2      D1
-
-1. EXAMPLE: ₹100 LAKH NET
-   Five equal shares of 1/5
-┌──────┬──────┬──────┬──────┬─────┐
-│  X   │  W   │  S1  │  S2  │ D1  │
-│  20  │  20  │  20  │  20  │ 20  │
-└──┬───┴──────┴──────┴──────┴─────┘
-   │
-2. Split only X’s ₹20 lakh
-   ├─ W    20 + 5 = 25
-   ├─ S1   20 + 5 = 25
-   ├─ S2   20 + 5 = 25
-   └─ D1   20 + 5 = 25
-
-Each: 1/5 + 1/20 = 1/4
-Check: 4 × ₹25 lakh = ₹1 crore
+       X (died) ── W (widow)
+                │
+         ┌──────┼──────┐
+         S1     S2     D1
+         Son    Son    Daughter
 ```
 
-**Hindi cue:** Pehle X ka hissa nikalo, phir wahi baanto. (First isolate X’s share; divide only that share.)
+Assume the property remained undivided Mitakshara joint family property, X died after 9 September 2005, and there were no other heirs or family branches entitled to a share.
 
-> **Golden line:** The widow’s own partition share is not a birthright. Add her inheritance to it rather than replacing it.
+### 2. Legal Issues
+
+1. What was X’s own share immediately before his death?
+2. Does W receive a share even though she is not a coparcener?
+3. Does D1 receive as much as her brothers?
+
+### 3. Relevant Provisions of the Hindu Succession Act, 1956
+
+1. **[Section 6(1)](https://indiankanoon.org/doc/1883337/):** After the 2005 amendment, a daughter is a coparcener (a joint owner by birth) just like a son.
+
+2. **Section 6(3):** Find X’s interest by a **notional partition**. This means calculating shares as if the family divided the property immediately before he died. No actual division of land is necessary.
+
+3. **[Sections 8, 9 and 10](https://indiankanoon.org/doc/685111/) and the Schedule:** The widow, sons and daughter are **Class I heirs** (first in line to inherit). Here, they inherit X’s share equally.
+
+### 4. Application and Calculation
+
+#### Step 1 — Divide the joint property among five people
+
+Count X because the law assumes the division took place **before his death**.
+
+W did not become a coparcener by marriage. However, under the Mitakshara rule applicable here, a wife receives a share equal to a child’s when her husband and children divide the property.
+
+Therefore, X, W, S1, S2 and D1 each receive **1/5** for this calculation.
+
+#### Step 2 — Divide only X’s share among four heirs
+
+The other four keep their own shares. Only X’s one-fifth passes by inheritance.
+
+Each heir inherits:
+
+**1/5 ÷ 4 = 1/20** of the whole property.
+
+#### Step 3 — Add the two shares
+
+Each survivor receives:
+
+**1/5 + 1/20 = 4/20 + 1/20 = 1/4**
+
+Suppose the property is worth ₹1 crore after paying family debts.
+
+#### Visual Illustration
+
+```text
+              ₹1 CRORE
+              ₹100 lakh
+                  │
+        NOTIONAL PARTITION
+                  │
+    ┌─────┬───────┼───────┬─────┐
+    ↓     ↓       ↓       ↓     ↓
+    X     W       S1      S2    D1
+    20    20      20      20    20
+    │       (Figures in ₹ lakh)
+    ↓
+  X DIES
+    │
+  ₹20 lakh
+    │
+    ├── W  → ₹5 lakh
+    ├── S1 → ₹5 lakh
+    ├── S2 → ₹5 lakh
+    └── D1 → ₹5 lakh
+```
+
+#### Final Distribution
+
+| Member | Own share | From X | Total |
+|---|---:|---:|---:|
+| Widow W | ₹20 lakh | ₹5 lakh | **₹25 lakh** |
+| Son S1 | ₹20 lakh | ₹5 lakh | **₹25 lakh** |
+| Son S2 | ₹20 lakh | ₹5 lakh | **₹25 lakh** |
+| Daughter D1 | ₹20 lakh | ₹5 lakh | **₹25 lakh** |
+| **Total** | **₹80 lakh** | **₹20 lakh** | **₹1 crore** |
+
+### 5. Landmark Case — Gurupad Khandappa Magdum v. Hirabai Khandappa Magdum (1978)
+
+**Court:** Supreme Court of India
+
+- **Facts:** The trial court counted only what Hirabai inherited from her husband and ignored her own partition share.
+- **Judgment:** The Supreme Court upheld her total share of 7/24, comprising 1/4 at partition and 1/24 by inheritance.
+- **Principle:** Add the widow’s own partition share to what she inherits from her husband.
+
+**Application:** This case arose under the earlier law. Use its method, not its fraction. In Savada, the amended law counts D1 equally with S1 and S2.
+
+[Read the judgment](https://indiankanoon.org/doc/1090707/)
+
+### 6. Advice and Conclusion
+
+Check the title records, any earlier partition deed and the family tree. If X’s mother survived him, she would also inherit as a Class I heir.
+
+If the family cannot agree on division, a person entitled to partition may file a civil suit.
+
+On the given facts, **W, S1, S2 and D1 each receive one-fourth (25%)**. D1 shares equally with her brothers at both stages.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember the Formula — 5 → 4 → 25
+
+```text
+      5 family members
+              ↓
+      ₹100 lakh ÷ 5
+              ↓
+        ₹20 lakh each
+              ↓
+         Father dies
+              ↓
+       ₹20 lakh ÷ 4
+              ↓
+         ₹5 lakh extra
+              ↓
+       ₹20 + ₹5 lakh
+              ↓
+        ₹25 LAKH EACH
+```
+
+**Hindi:** *Pehle paanch mein baanto, phir Papa ka hissa chaar mein baanto.*
+
+**Meaning:** First divide among five people, then distribute only the father's share among four heirs.
+
+### 2. Remember the Sections — 6, 8, 9, 10
+
+| Section | Purpose | Hindi memory trick |
+|---|---|---|
+| **6** | Coparcenary rights and notional partition | Pehle hissa nikalo |
+| **8** | General rules of male intestate succession | Waris pehchano |
+| **9** | Order of succession | Pehle Class I ko bulao |
+| **10** | Distribution among Class I heirs | Sabka hissa baanto |
+
+### 3. Why Does the Widow Receive Two Shares?
+
+This is the most important concept in this problem.
+
+| First entitlement | Second entitlement |
+|---|---|
+| As wife at notional partition | As widow through inheritance |
+| ₹20 lakh | ₹5 lakh |
+| Her own partition share | Her share from her husband's property |
+
+**Total = ₹25 lakh**
+
+She receives a partition share even though she is not a coparcener. These are two different legal concepts.
+
+### 4. Common Examination Mistakes
+
+| ❌ Incorrect | ✅ Correct |
+|---|---|
+| Divide everything directly among four without explanation | Show both calculation stages |
+| Exclude the daughter | Include her equally with sons |
+| Treat the wife as a coparcener | Explain her separate partition entitlement |
+| Distribute the entire property as X's inheritance | Distribute only X's 1/5 share |
+| Apply the 7/24 fraction from Gurupad directly | Apply the principle of the judgment |
+
+### ⭐ Golden Line for Examination
+
+> The widow is entitled to her own share at the notional partition in addition to the share inherited from her deceased husband.
+
+**Hindi:** *Pehle apna hissa, phir pati se virasat.*
 
 **Exam tip:** State your assumptions. Count the daughter equally with the sons at partition as well as at inheritance.
 
-**30-second revision:** Death after the 2005 reform. Divide into five shares, then split X’s share among four heirs. Check that the final shares total one.
+### 30-Second Revision
+
+- **Act:** Hindu Succession Act, 1956.
+- **Amendment:** 2005.
+- **Sections:** 6, 8, 9 and 10.
+- **First division:** 1/5 each.
+- **Inheritance:** 1/20 each.
+- **Final share:** 1/5 + 1/20 = 1/4.
+- **Case:** Gurupad v. Hirabai (1978).
+- **Result:** Widow, two sons and daughter receive 25% each.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Gurupad](https://indiankanoon.org/doc/1090707/) · [Quick sheet](#sheet)
 
