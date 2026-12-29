@@ -1085,6 +1085,61 @@ If she leaves **no surviving son, daughter or child of a predeceased son or daug
 1. Property inherited from either parent goes to **her father’s heirs**.
 2. Property inherited from her husband or father-in-law goes to **her husband’s heirs**.
 
+#### Family tree — Sections 15 and 16
+
+Read each property separately. The two ₹12 lakh examples are alternatives, not two payments.
+
+```text
+          Hindu woman dies without a will
+                        │
+       Any living son, daughter or child
+       of a son or daughter who died first?
+                        │
+       ┌────────────────┴────────────────┐
+      YES                                NO
+       │                                 │
+  Group 1 shares                 Check the source
+  Example: ₹12 lakh              of the property ↓
+       │
+       ├── Husband       ₹4 lakh
+       ├── Son           ₹4 lakh
+       └── Daughter died before her
+           │  Her share: ₹4 lakh
+           ├── Child 1   ₹2 lakh
+           └── Child 2   ₹2 lakh
+
+  NO → Where did the property come from?
+       │
+       ├── Inherited from either parent
+       │   └── Father’s heirs
+       │
+       ├── Inherited from husband or his father
+       │   └── Husband’s heirs
+       │
+       └── All other property
+           │  Stop at the first eligible group.
+           │
+           1. Husband alone, if eligible
+           ↓  Otherwise
+           2. Husband’s heirs
+           ↓  If none
+           3. Her parents together
+              ├── Mother ₹6 lakh  (if both
+              └── Father ₹6 lakh   inherit)
+           ↓  If neither is eligible
+           4. Father’s heirs
+           ↓  If none
+           5. Mother’s heirs
+           ↓  If no eligible heir at all
+              Government (escheat, Section 29)
+```
+
+**Whose heirs?** Imagine the husband, father or mother died without a will immediately after her. Apply that person’s succession rules to identify the heirs.
+
+**English memory trick:** Children and husband first, then his family, her parents, Dad’s family and Mum’s family.
+
+**Hinglish memory trick:** Pehle bachche aur pati, phir sasural, phir maa-baap, phir papa ka parivaar, phir mummy ka parivaar.
+
 ### 4. Landmark Case — Bhagat Ram v. Teja Singh (1999)
 
 **Court:** Supreme Court of India
