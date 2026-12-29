@@ -699,46 +699,43 @@ Use only X’s own property after debts. For joint property, first calculate X�
 
 ```text
               X dies without a will
-                 ₹8 lakh to share
+                 Estate: ₹8 lakh
+                        │
+        Who was alive when X died?
+                        │
+     ┌───────────┬──────┴─────┬────────────┐
+   X’s wife   X’s mother    X’s son    X’s daughter
+   ₹2 lakh     ₹2 lakh      ₹2 lakh      ₹2 lakh
+                               │            │
+                           His wife     Her husband
+                           and kids      and kids
+                          ₹0 from X     ₹0 from X
+
+     Now change ONE fact: a child died before X.
+     Keep the other three ₹2 lakh shares unchanged.
+                        │
+          ┌─────────────┴─────────────┐
+     Daughter died                Son died
+       before X                   before X
+          │                           │
+    Her ₹2 lakh goes to         His ₹2 lakh goes to
+          │                           │
+    ┌─────┴─────┐               ┌─────┴─────┐
+  Child 1     Child 2        His widow   His child
+  ₹1 lakh     ₹1 lakh         ₹1 lakh     ₹1 lakh
+          │                           │
+   Her husband: ₹0           His widow shares
+   He is not X’s heir.       with his children.
+
+     What if the child died AFTER X instead?
                         │
                         ▼
-           1. ANY CLASS I HEIR? (§10)
-           ┌────────────┴────────────┐
-          YES                        NO
-     Divide here. STOP.         Go to step 2.
+        The child already inherited ₹2 lakh.
+       It now belongs to that child’s estate.
+     Their spouse may inherit from them, not X.
 
-        Count shares, not heads.
-        • Mother: one share
-        • Widow: one share (all widows together)
-        • Each living son or daughter: one share
-        • Each eligible branch of a son or
-          daughter who died before X: one share
-
-        Example: ₹8 lakh ÷ 4 = ₹2 lakh each
-                        │
-     ┌───────────┬──────┴────┬──────────────┐
-   Widow       Mother     Daughter     Late daughter
-  ₹2 lakh     ₹2 lakh     ₹2 lakh      ₹2 lakh branch
-                                            │
-                                     ┌──────┴──────┐
-                                  Child A       Child B
-                                  ₹1 lakh       ₹1 lakh
-
-    Five people receive money, but we counted FOUR
-    shares. The two children split their mother’s
-    share. X’s father gets ₹0. STOP.
-
-    What if that fourth branch was a late son’s?
-    Keep the other three shares unchanged.
-
-                Same ₹2 lakh branch
-              ┌─────────┴─────────┐
-           His widow         His only child
-            ₹1 lakh             ₹1 lakh
-
-    His widow(s) together get one portion, each
-    living child gets one, and each eligible branch
-    of his own late sons gets one. STOP.
+     ANY Class I heir? Divide here and STOP.
+     X’s father, brother and sister get ₹0.
 
     ─────── ONLY IF NO CLASS I HEIR ───────
                         ▼
@@ -801,6 +798,18 @@ Use only X’s own property after debts. For joint property, first calculate X�
              GOVERNMENT (§29: escheat)
          Takes the estate with its liabilities.
 ```
+
+**How to read the family tree:** X is the father. The first row assumes his wife, mother, son and daughter are his only Class I heirs. The two branches below are alternative examples. “Before X” means before X died. A child who dies after X need not have received the money yet to have inherited it.
+
+**If the family changes, count again (§10):**
+
+- Each living son, each living daughter (married or unmarried) and X’s mother get one share each. X’s eligible widows together get one share. If X’s wife died before him, do not reserve a share for her.
+- A child who died before X contributes one share only if an eligible branch survives. A late daughter’s living children split her branch equally. Her husband gets nothing from X. If she leaves only her husband, count no branch: the other three heirs get **⅓ each**, not ₹2 lakh each.
+- A late son’s widow or widows together count as one portion, each surviving child as one, and each qualifying branch of his own predeceased sons as one. If only his widow survives in that branch, she gets its entire share. If no eligible branch survives, recount the shares.
+- If both children died before X, check **both branches independently**. If both families shown above survive, the widow and mother of X still get ₹2 lakh each. Each of the four people at the ends of the two branches gets ₹1 lakh. The daughter’s husband still gets nothing from X.
+- For a deeper branch, check the Schedule before ruling it out. For example, if X’s son and that son’s son both died before X, the grandson’s widow and children are also listed in Class I. A child conceived when X died and later born alive counts as living at his death (§20).
+
+**Do not confuse the two husbands:** The daughter’s husband is X’s **son-in-law**. He is not a Class I heir of X. If the daughter herself dies without a will, her own husband is in her first group under the general rule in [4.9](#a4-9), subject to the inherited-property exceptions.
 
 **Two checks before you divide:** For great-grandchildren, check [Class I in the Schedule](https://indiankanoon.org/doc/685111/) before using Class II entries II or III. Some appear in both. For siblings, those sharing only the same mother are excluded from the Schedule’s brother and sister entries. Full blood takes priority over half blood only when the relationship is otherwise the same (§18).
 
