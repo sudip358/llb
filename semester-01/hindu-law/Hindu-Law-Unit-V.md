@@ -2623,48 +2623,79 @@ Did a son automatically become a borrower? How did 9 September 2005 change the e
 
 **One-tree revision · 5.2.2A**
 
-**Raj’s father borrowed in 2018.** Raj neither borrowed nor guaranteed the loan. Is being the son enough to make him pay?
+**Ram defaults on a ₹10 lakh loan.** Compare two possible borrowing dates: 2004 and 2018. Raj did not borrow the money. In the 2018 example, the only fact that changes is whether Raj gave a valid guarantee.
 
 ```text
-                 PIOUS OBLIGATION
-    An old religious duty to pay certain debts
-   of a father, grandfather or great-grandfather
-                         │
-                         ▼
-                1. WHO WAS COVERED?
-         Son, grandson and great-grandson
-      Illegal or immoral debts were excluded.
-                         │
-                         ▼
-            2. WHEN WAS THE DEBT TAKEN?
-        Hindu Succession Act · Section 6(4)
-                         │
-            ┌────────────┴────────────┐
-            ▼                         ▼
-    BEFORE 9 SEPT 2005     ON OR AFTER 9 SEPT 2005
- Earlier creditor rights    No recovery based only
-and transfers may survive    on pious obligation.
-   under the old rules.
-            └────────────┬────────────┘
-                         │
-                         ▼
-         3. RAJ’S FATHER BORROWED IN 2018
-  Raj need not pay merely because he is the son.
+                  PIOUS OBLIGATION
+            Religious duty to repay debts
+             Hindu Succession Act, 1956
+                    Section 6(4)
+                          │
+                          ▼
+                   RAM (Borrower)
+                    Loan ₹10 lakh
+                          │
+                          ▼
+                WHO WAS RESPONSIBLE?
+                          │
+                      Raj (Son)
+                          │
+                          ▼
+                   Aman (Grandson)
+                          │
+                          ▼
+               Aryan (Great-grandson)
+                          │
+                          ▼
+              WHEN WAS THE LOAN TAKEN?
+                          │
+            ┌─────────────┴─────────────┐
+            ▼                           ▼
+         BEFORE                    ON OR AFTER
+       9 Sept 2005                 9 Sept 2005
+            │                           │
+            ▼                           ▼
+         OLD LAW                     NEW LAW
+      Example: 2004               Example: 2018
+            │                           │
+            ▼                           ▼
+     Nature of debt?            Pious obligation
+            │                       abolished
+     ┌──────┴──────┐                    │
+     ▼             ▼                    ▼
+  LAWFUL      ILLEGAL OR          No liability
+   DEBT         IMMORAL          merely because
+     │             │             of relationship
+     ▼             ▼                    │
+    MAY           NOT                   ▼
+ BE LIABLE      LIABLE           Did Raj give a
+ under old                         guarantee?
+   rules                                │
+                                 ┌──────┴──────┐
+                                 ▼             ▼
+                                YES           NO
+                                 │             │
+                                 ▼             ▼
+                              Liable      No personal
+                               under       liability
+                             guarantee  on these facts
 ```
 
-**Earlier debt:** For a saved creditor claim, the descendant must have been born or adopted before 9 September 2005. Do not turn that condition into a rule for every earlier transfer. A separate guarantee or claim against inherited property must be tested separately.
+**Important:** For a debt incurred before **9 September 2005**, the creditor can rely on the old rule only against a descendant born or adopted before that date. The law also protects qualifying transfers of property made for such debts. Claims against inherited property are separate.
 
-**Memory trick — Debt → Date → Duty**
+**Memory trick — 3–2–1**
 
 | Recall | What to remember |
 |---|---|
-| **Debt** | How did it arise? Immoral and illegal debts were excluded. |
-| **Date** | Use the date of the loan, not the date of the suit. |
-| **Duty** | Is there another legal reason to pay? |
+| **3** | Son, grandson, great-grandson. |
+| **2** | Illegal and immoral debts excluded. |
+| **1** | Cut-off date: 9 September 2005. |
 
-**Roman Hindi:** *Karz kab liya? Sirf beta hona kaafi nahi.* (When was the loan taken? Being the son alone is not enough.)
+**Roman Hindi:** *Baap ka karz, sirf beta hone se chukana zaroori nahi.* (Being a son alone does not make him liable for his father’s debt.)
 
-**9 September 2005** is the dividing date. *Jakati:* negligence did not by itself make that debt immoral. For Summer 2025 Q3, also write relation back.
+**Check the borrowing date, not the date of the suit.** For the 2018 loan, Raj is not personally liable simply because he is Ram’s son. If he guaranteed the loan, his liability comes from the guarantee, not from pious obligation.
+
+*Jakati:* negligence did not by itself make that debt immoral. For Summer 2025 Q3, also write relation back.
 
 ## Examination answer · 185 words
 
