@@ -2,7 +2,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-**Start with [5.1.1 Kinds of guardian](#a5-1-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
+**Start with [5.1.1 Kinds of guardian](#a5-1-1)** · [Past questions](#pyqs) · [Cases to learn](#reusable-cases) · [Quick sheet](#sheet) · [Final recall](#recall-5) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
 
 <a id="lessons"></a>
 
@@ -55,13 +55,33 @@ Letters such as **A** and **B** mark other questions or shorter answers on the s
 
 **How to read:** Winter and Summer 2024–25 are confirmed CBCS NEP. November 2022 and 2023 do not print the scheme. Transcriptions retain unusual wording. Repeated and integrated answers are counted once per question in the subject tracker. Splits of ten marks are study targets only.
 
-Summer 2025 [Q3](#a5-2-2a) and [Q9](#a5-2-3a) each require both parts. The bank prints one total per question. Answer IDs use 5.chapter.topic; letters distinguish separate exam versions. A cross-unit question appears here for offline revision without adding a second tracker row.
+For Summer 2025 Q3, write [pious obligation](#a5-2-2a) and [relation back](#a5-2-2b). For Q9, write [widowed daughter-in-law](#a5-2-3a) and [dependants](#a5-2-4). The bank prints one total per question. Answer IDs use 5.chapter.topic; letters distinguish separate exam versions. A cross-unit question appears here for offline revision without adding a second tracker row.
+
+<a id="reusable-cases"></a>
+
+## Which cases should I learn?
+
+**Five cases for Unit 5.** Reuse the same case when a question asks about the same rule. The [full case table](#cases) is for reference, not a second list to memorise.
+
+| Case or provision | Memory cue | Where to use it | Point to write |
+|---|---|---|---|
+| [Githa Hariharan (1999)](https://indiankanoon.org/doc/1241462/) | Mother applies for a bond | [Kinds](#a5-1-1) · [Powers](#a5-1-2) · [Short note](#a5-1-3) · [Comparison](#a5-1-4) | “After” in Section 6 can mean absence from care, not only death. Use Section 9 itself for an appointment by will. |
+| [Ghisalal (2011)](https://indiankanoon.org/doc/1460063/) | Wife attends the ceremony | [Valid adoption](#a5-2-1) · [Giving and taking](#a5-2-1a) | Mere presence is not proof of the wife’s consent. |
+| [Jakati (1958)](https://indiankanoon.org/doc/981621/) | Managing director’s negligence | [Unit 3](Hindu-Law-Unit-III.md#a3-15) → [Pious obligation](#a5-2-2a) | Negligence did not make this debt immoral. Apply Section 6(4) of the Hindu Succession Act for the 2005 change. |
+| [Sawan Ram (1967)](https://indiankanoon.org/doc/102512/) | Widow adopts a son | [Unit 4](Hindu-Law-Unit-IV.md#a4-9a) → [Relation back](#a5-2-2b) · [Widow problem](#a5-2-2c) | The child joins the late husband’s family too. Section 12(c) protects ownership that already passed. |
+| [Rajnesh (2020)](https://indiankanoon.org/doc/117541087/) | Earlier maintenance order | [Unit 2](Hindu-Law-Unit-II-Draft.md#a2-18a) → [Wife’s remedies](#a5-2-3c) · [Adjustment](#a5-2-8) | Disclose earlier orders. Consider adjustment for the same expense. |
+
+**Use the Act directly:** [40/20 age problem](#a5-2-1d) → Sections 10 and 11. [Who qualifies?](#a5-2-4) → Section 21. [Who pays?](#a5-2-4a) → Section 22. These are different questions under the Hindu Adoptions and Maintenance Act.
+
+[First lesson](#a5-1-1) · [Adoption](#a5-2-1) · [Maintenance](#a5-2-3) · [Final recall](#recall-5)
 
 ---
 
 <a id="sheet"></a>
 
 # One-page revision · Unit V
+
+**Act names:** HMGA = Hindu Minority and Guardianship Act, 1956. HAMA = Hindu Adoptions and Maintenance Act, 1956. HMA = Hindu Marriage Act, 1955. HSA = Hindu Succession Act, 1956. BNSS = Bharatiya Nagarik Suraksha Sanhita, 2023. CrPC = Code of Criminal Procedure, 1973. DV Act = Protection of Women from Domestic Violence Act, 2005.
 
 <a id="videos"></a>
 
@@ -82,22 +102,22 @@ Support → claimant + statutory source + available fund
 
 | Ask | Act and sections | Exam cue |
 |---|---|---|
-| Natural or testamentary? | HMGA §§6–9 | Does the law or a will give authority? The mother may act if the father takes no part in care. |
-| Sale of land | HMGA §§8, 11, 12 | A natural guardian needs court permission first for separate land. Care alone gives no power to sell. Check joint-family land separately. |
-| Child’s welfare | HMGA §13; §6 | Welfare comes first. A child under five usually lives with the mother, but there are exceptions. |
-| Adoption | HAMA §§5–11 | §6 lists the tests. Check who adopts (§§7–8), who gives (§9), the child (§10) and how the adoption takes place (§11). |
-| Two age tests | HAMA §§10 and 11 | The child must usually be under 15. An adopter of the opposite sex must be at least 21 years older. |
-| Effects | HAMA §§12–17 | Adoption takes effect on its date. Existing property rights remain protected. Evidence can rebut the presumption that a recorded adoption followed the law. |
-| Wife and widow | HAMA §§18–19 | A husband must support his wife. A widow must meet extra conditions to claim from her father-in-law. |
-| Children and parents | HAMA §20 | An unmarried daughter who cannot support herself may claim even after turning 18. |
-| Dependants | HAMA §§21–28 | Who qualifies? Who inherited what? Check the amount, any security for payment and later transfers. |
-| Summary route | CrPC §125 / BNSS §144 | This is a separate way to claim support. Tell the court about earlier orders. |
+| Natural or testamentary? | HMGA Sections 6–9 | Does the law or a will give authority? The mother may act if the father takes no part in care. |
+| Sale of land | HMGA Sections 8, 11, 12 | A natural guardian needs court permission first for separate land. Care alone gives no power to sell. Check joint-family land separately. |
+| Child’s welfare | HMGA Section 13; Section 6 | Welfare comes first. A child under five usually lives with the mother, but there are exceptions. |
+| Adoption | HAMA Sections 5–11 | Section 6 lists the tests. Check who adopts (Sections 7–8), who gives (Section 9), the child (Section 10) and how the adoption takes place (Section 11). |
+| Two age tests | HAMA Sections 10 and 11 | The child must usually be under 15. An adopter of the opposite sex must be at least 21 years older. |
+| Effects | HAMA Sections 12–17 | Adoption takes effect on its date. Existing property rights remain protected. Evidence can rebut the presumption that a recorded adoption followed the law. |
+| Wife and widow | HAMA Sections 18–19 | A husband must support his wife. A widow must meet extra conditions to claim from her father-in-law. |
+| Children and parents | HAMA Section 20 | An unmarried daughter who cannot support herself may claim even after turning 18. |
+| Dependants | HAMA Sections 21–28 | Who qualifies? Who inherited what? Check the amount, any security for payment and later transfers. |
+| Summary route | CrPC Section 125 / BNSS Section 144 | This is a separate way to claim support. Tell the court about earlier orders. |
 
-**Cases:** [Githa](Hindu-Law-Minimum-Cases.md#case-gita) — a mother can act if the father is absent from care. [Ghisalal](Hindu-Law-Minimum-Cases.md#case-cons) — attendance alone is not consent. [Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj) — disclose earlier awards and avoid double payment.
+**Cases:** [Short list](#reusable-cases) · [Jakati](#a5-2-2a) — test the debt. [Sawan Ram](#a5-2-2c) — family status and existing ownership are separate. [Githa](Hindu-Law-Minimum-Cases.md#case-gita) — a mother can act if the father is absent from care. [Ghisalal](Hindu-Law-Minimum-Cases.md#case-cons) — attendance alone is not consent. [Rajnesh](Hindu-Law-Minimum-Cases.md#case-raj) — disclose earlier awards and avoid double payment.
 
 **Hindi:** *Kaun dega, kaun lega, kisko, kaise?* (Who gives, who takes, which child, how?)
 
-**Exam distinction:** HAMA §11(ii) names a son’s daughter, not a daughter’s daughter. Check the age gap separately. A gap of only 20 years defeats this adoption.
+**Exam distinction:** HAMA Section 11(ii) names a son’s daughter, not a daughter’s daughter. Check the age gap separately. A gap of only 20 years defeats this adoption.
 
 [Question index](#pyqs) · [Topic index](#topics) · [Case law](#cases)
 
@@ -127,18 +147,21 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 # Cases · one fact and one rule
 
+**Reference only:** Start with [the short case list](#reusable-cases). Use the other judgments only when the facts call for them.
+
 Use one relevant authority where it clarifies the issue. The age problem turns on the statute, not on remembering nine decisions. Distinguish the Hindu Minority and Guardianship Act (HMGA) from the Hindu Adoptions and Maintenance Act (HAMA).
 
 | Case · open its short note | Facts | Judgment and rule |
 | --- | --- | --- |
 | [Githa Hariharan (1999)](Hindu-Law-Minimum-Cases.md#case-gita) | Mother applied for a bond | She may act when the father takes no part in the child’s care, even if he is alive. 5.1.2. |
 | [Madhegowda (2001)](Hindu-Law-Minimum-Cases.md#case-de) | Relative sold a minor’s land | The sale failed. Looking after a child is not legal authority to sell the child’s land. 5.1.5. |
-| [Sri Narayan Bal (1996)](Hindu-Law-Minimum-Cases.md#case-alien) | Child had a share in joint land | No separate §8 permission was needed for that undivided interest. The manager still needs lawful grounds. 5.1.2. |
+| [Sri Narayan Bal (1996)](Hindu-Law-Minimum-Cases.md#case-alien) | Child had a share in joint land | No separate Section 8 permission was needed for that undivided interest. The manager still needs lawful grounds. 5.1.2. |
 | [Ghisalal (2011)](Hindu-Law-Minimum-Cases.md#case-cons) | Wife attended the adoption | Her presence alone did not prove consent. 5.2.1. |
-| [Lakshman Singh Kothari (1961)](Hindu-Law-Minimum-Cases.md#case-give) | Was the child actually handed over? | The adoption failed for lack of proof. Today, apply HAMA §11(vi). 5.2.1. |
+| [Lakshman Singh Kothari (1961)](Hindu-Law-Minimum-Cases.md#case-give) | Was the child actually handed over? | The adoption failed for lack of proof. Today, apply HAMA Section 11(vi). 5.2.1. |
 | [Shabnam Hashmi (2014)](Hindu-Law-Minimum-Cases.md#case-legal) | Adoption across religions | The Juvenile Justice route is open regardless of religion. The Court did not declare a fundamental right to adopt. 5.2.1B. |
+| [S. M. Jakati (1958)](Hindu-Law-Minimum-Cases.md#case-avy) | Managing director’s negligence | The debt was not immoral on these facts. For the date rule apply Section 6(4) of the Hindu Succession Act. [5.2.2A](#a5-2-2a). |
 | [Sawan Ram (1967)](Hindu-Law-Minimum-Cases.md#case-relation) | Widow adopted a son | He joined the adoptive family. Adoption did not take away property someone already owned. 5.2.2C. |
-| [Abhilasha (2020)](Hindu-Law-Minimum-Cases.md#case-hmaint) | Adult unmarried daughter sought support | Her old §125 claim failed. She could still apply under HAMA §20(3). 5.2.3B. |
+| [Abhilasha (2020)](Hindu-Law-Minimum-Cases.md#case-hmaint) | Adult unmarried daughter sought support | Her old Section 125 claim failed. She could still apply under HAMA Section 20(3). 5.2.3B. |
 | [Rajnesh (2020)](Hindu-Law-Minimum-Cases.md#case-raj) | Several maintenance claims | Disclose earlier orders and consider adjustment. Do not pay twice for the same need. 5.2.8. |
 
 [Back to the questions](#pyqs)
@@ -147,7 +170,7 @@ Use one relevant authority where it clarifies the issue. The age problem turns o
 
 # 5.1.1 — Who is a guardian? The different kinds
 
-**5 marks (inferred)** · Sony pp. 90, 91, 92
+**5 marks (inferred)** · Sony pp. 90, 91, 92 · **Study question 1**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -187,7 +210,7 @@ Eligible    Parent’s     Appointed   Manager under
 
 **Care is different from legal authority.** An aunt may look after Raj in practice, but Section 11 does not let her sell his house merely because she cares for him. Raj’s welfare comes first.
 
-## Examination answer · 198 words including the four category labels and case
+## Examination answer · 179 words
 
 ### 1. Meaning of Guardian
 
@@ -219,19 +242,17 @@ A **de facto guardian** provides care in practice.
 
 An aunt who raises her niece cannot sell the niece’s land on that basis alone.
 
-### 4. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
-
-**Court:** Supreme Court of India
+### 4. Githa Hariharan v. Reserve Bank of India (1999) — Supreme Court
 
 - **Facts:** When a mother applied for a bond for her son, the RBI asked for the father’s signature or a guardianship certificate.
 - **Judgment:** In Section 6, “after him” can mean the father’s absence, not just his death.
 - **Principle:** A mother may act if the father is unwilling or unable to care for the child.
 
-[Read the judgment](https://indiankanoon.org/doc/1241462/)
-
 ### 5. Conclusion
 
 Under Section 13, the child’s welfare comes first.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
 
 ---
 
@@ -385,7 +406,7 @@ We can reuse this case throughout the natural guardianship questions.
 
 # 5.1.2 — Kinds of guardians and powers of the natural guardian
 
-**10 marks** · Sony pp. 90, 91, 92 · November scheme unprinted
+**10 marks** · Sony pp. 90, 91, 92 · November scheme unprinted · **Study questions 2–3**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -427,7 +448,7 @@ Routine care for    Transfer title      Give the house
 
 **Permission is not automatic.** The court needs necessity or a clear advantage to Raj. A transfer against Section 8 is voidable, meaning Raj can challenge it. It is not automatically void.
 
-## Examination answer · 431 words including the case
+## Examination answer · 431 words
 
 ### 1. Meaning of Guardian
 
@@ -485,19 +506,17 @@ A transfer violating Section 8 is **voidable** (the minor or someone claiming th
 
 3. **Loyalty:** Avoid conflicts of interest. A guardian manages the child’s property but does not own it.
 
-### 6. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
-
-**Court:** Supreme Court of India
+### 6. Githa Hariharan v. Reserve Bank of India (1999) — Supreme Court
 
 - **Facts:** The RBI asked for the father’s signature or a guardianship certificate when a mother applied for a bond for her son.
 - **Judgment:** The Court held that “after him” can mean the father’s absence, not merely his death.
 - **Principle:** A mother may act as natural guardian when the father is unable or unwilling to care for the child.
 
-[Read the judgment](https://indiankanoon.org/doc/1241462/)
-
 ### 7. Conclusion
 
 Under Section 13, the minor’s welfare is the paramount consideration (the most important factor).
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
 
 ---
 
@@ -747,7 +766,7 @@ The High Court's jurisdiction is preserved.
 
 # 5.1.3 — Powers and duties of a natural guardian
 
-**5 marks (inferred)** · Sony p. 91 · related heading(s)
+**5 marks (inferred)** · Sony p. 91 · related heading(s) · **Study question 4**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -786,7 +805,7 @@ Term exceeds 5    Past age 19     is exceeded
 
 **Either test is enough:** more than five years, or ending after age 19. A five-year lease from age 14 to 19 crosses neither limit. The guardian must still act for Raj’s benefit and comply with any other restrictions.
 
-## Examination answer · 191 words including the case
+## Examination answer · 191 words
 
 ### 1. Meaning
 
@@ -811,19 +830,17 @@ The guardian must:
 - Keep proper accounts.
 - Avoid personal gain.
 
-### 4. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
-
-**Court:** Supreme Court of India
+### 4. Githa Hariharan v. Reserve Bank of India (1999) — Supreme Court
 
 - **Facts:** The RBI questioned a mother’s application for her son’s bond.
 - **Judgment:** The Court held that “after him” includes the father’s absence, not just death.
 - **Principle:** A mother may act when the father cannot or will not provide care.
 
-[Read the judgment](https://indiankanoon.org/doc/1241462/)
-
 ### 5. Conclusion
 
 Under Section 13, the child’s welfare comes first.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
 
 ---
 
@@ -930,7 +947,7 @@ Use the same memory tricks from the previous question.
 
 (A guardian is responsible for the property but does not own it.)
 
-**Hindi cue:** Paanch saal ya baalig hone ke ek saal se aage. (Check both lease limits.)
+**Hindi cue:** Paanch saal se zyada ya unnees ke baad. (More than five years or ending after age nineteen, assuming majority at eighteen.)
 
 > **Golden line:** Check both the length of the lease and the child’s age when it ends.
 
@@ -958,7 +975,7 @@ Use the same memory tricks from the previous question.
 
 # 5.1.4 — Natural and testamentary guardians compared
 
-**10 marks** · Sony pp. 90, 91
+**10 marks** · Sony pp. 90, 91 · **Study question 5**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1010,7 +1027,7 @@ Ram’s choice revives   Priya’s choice operates
 
 **Natural guardian:** authority comes from law. **Testamentary guardian:** authority comes from a will when it takes effect. The child’s welfare remains the first consideration under Section 13.
 
-## Examination answer · 424 words including the case
+## Examination answer · 424 words
 
 ### 1. Meaning
 
@@ -1066,19 +1083,17 @@ Under Section 9(6), a testamentary guardian’s authority over a minor girl ends
 
 5. **Safeguard:** The court may grant permission only for necessity or clear benefit to the minor. A transfer violating Section 8 is **voidable** (the minor can challenge it).
 
-### 5. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
-
-**Court:** Supreme Court of India
+### 5. Githa Hariharan v. Reserve Bank of India (1999) — Supreme Court
 
 - **Facts:** A mother applied for a bond for her son. The RBI asked for the father’s signature or a guardianship certificate.
 - **Judgment:** The Court held that “after him” in Section 6 can mean the father’s absence, not only his death.
 - **Principle:** A mother may act if the living father cannot or will not care for the child.
 
-[Read the judgment](https://indiankanoon.org/doc/1241462/)
-
 ### 6. Conclusion
 
 Under Section 13, the minor’s welfare comes first. Appointment as guardian does not transfer ownership of the child’s property.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
 
 ---
 
@@ -1254,6 +1269,8 @@ We have now used this case for:
 
 **Exam tip:** Explain when the father’s choice takes effect again, not just how the two guardians differ.
 
+**Memory trick:** Maa zinda, pita ki pasand rukti hai. (If the eligible mother survives, the father’s nomination waits.)
+
 ### 30-Second Revision
 
 - **Natural guardian:** Sections 6–7.
@@ -1274,7 +1291,7 @@ We have now used this case for:
 
 # 5.1.4A — Testamentary guardian: powers and duties
 
-**5 marks (inferred)** · Sony p. 91
+**5 marks (inferred)** · Sony p. 91 · **Study question 6**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1303,15 +1320,23 @@ Use the rent for Raj    No power to sell
 
 **Change one fact:** Even if the will allowed a sale, it could not remove Section 8’s requirement of prior court permission. A parent can restrict a guardian’s powers, not cancel the Act’s safeguards.
 
-## Examination answer · 193 words
+## Examination answer · 184 words
 
-**1. Meaning.** Under Section 9 of the Hindu Minority and Guardianship Act, an eligible parent may name a testamentary guardian (guardian chosen by will). The guardian may care for the child, manage property or do both. The appointment excludes the child’s undivided share in joint-family property.
+### 1. Meaning
 
-**2. When does the choice take effect?** If the father dies first, his choice waits. It takes effect again if the mother dies without naming a guardian by will. An eligible widow can name one. So can an eligible mother if the father has lost his right to act. Section 9(4) separately covers mothers of children born outside marriage.
+Under Section 9 of the Hindu Minority and Guardianship Act, an eligible parent may name a testamentary guardian (guardian chosen by will). The guardian may care for the child, manage property or do both. The appointment excludes the child’s undivided share in joint-family property.
 
-**3. Powers.** The guardian has a natural guardian’s powers subject to the Act and the will. Section 8 requires prior court permission for dealings such as selling the child’s separate land. A will may impose further limits but cannot remove this safeguard.
+### 2. When does the choice take effect?
 
-**4. Duties.** Provide care, schooling and treatment. Protect the child’s money and avoid personal gain. Section 13 puts welfare first. Under Section 9(6), this guardian’s rights end when a minor girl marries. That does not authorise child marriage.
+If the father dies first, his choice waits. It takes effect again if the mother dies without naming a guardian by will. An eligible widow can name one. So can an eligible mother if the father has lost his right to act. Section 9(4) separately covers mothers of children born outside marriage.
+
+### 3. Powers
+
+The guardian has a natural guardian’s powers subject to the Act and the will. Section 8 requires prior court permission for dealings such as selling the child’s separate land. A will may impose further limits but cannot remove this safeguard.
+
+### 4. Duties
+
+Provide care, schooling and treatment. Protect the child’s money and avoid personal gain. Section 13 puts welfare first. Under Section 9(6), this guardian’s rights end when a minor girl marries. That does not authorise child marriage.
 
 **Conclusion:** A guardian takes responsibility for the property, not ownership of it.
 
@@ -1338,13 +1363,15 @@ A will lets an aunt collect rent but expressly forbids a sale. Naming her as gua
          safeguards either.
 ```
 
-**Hindi cue:** Vasiyat se zimmedari, maaliki nahi. (A will gives responsibility, not ownership.)
+### Recall · outside the exam answer
 
-> **Golden line:** Read the will and the Act together.
+**Memory trick:** Vasiyat se zimmedari, maaliki nahi. (A will gives responsibility, not ownership.)
+
+**Golden line:** Read the will and the Act together.
 
 **Exam tip:** Say when the father’s choice can take effect again. Section 9(6) does not permit child marriage.
 
-**30-second revision:** §9 appointment; §8 limits; §13 welfare.
+**30-second revision:** Section 9 appointment; Section 8 limits; Section 13 welfare.
 
 [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Quick sheet](#sheet)
 
@@ -1379,22 +1406,23 @@ means actual carer     no power to sell
 
 **Do not confuse Sections 8 and 11.** A natural guardian may exceed an existing power. A person acting only as a carer has no power to transfer the property in the first place.
 
-## Examination answer · 178 words
+## Examination answer · 188 words
 
-**1. Meaning.** A de facto guardian (guardian in practice) looks after a child without necessarily having legal authority. A relative may arrange meals, schooling and daily care in this way. A de jure guardian (guardian in law) has legal authority to act for the child.
+### 1. Meaning
 
-**2. Prohibition.** Under Section 11, care alone gives no power to sell or otherwise deal with the minor’s property. Even a plan to spend the money on the child cannot supply that missing authority.
+A de facto guardian (guardian in practice) looks after a child without necessarily having legal authority. A relative may arrange meals, schooling and daily care in this way. A de jure guardian (guardian in law) has legal authority to act for the child.
 
-### 3. Madhegowda v. Ankegowda (2001)
+### 2. Prohibition
 
-- **Facts:** An elder sister sold property that included her minor sister’s share without legal authority.
-- **Judgment:** The Supreme Court held that the sale could not transfer the minor’s share.
-- **Principle:** Section 11 bars a person from selling a minor’s property merely because that person looks after the child. Such a transfer is void.
+Under Section 11 of the Hindu Minority and Guardianship Act, 1956, care alone gives no power to sell or otherwise deal with the minor’s property. Even a plan to spend the money on the child cannot supply that missing authority.
 
-> **Memory Trick:** *Dekhrekh ka matlab bechne ka haq nahin.* (Care does not give a right to sell.)  
-> **Golden Line:** A de facto guardian (someone acting as a guardian) cannot sell just because they provide care.
+### 3. Illustration and distinction
 
-**4. Related limit.** Section 12 deals separately with a child’s undivided interest (share in joint-family property not yet divided). If an adult family member manages it, check that manager’s powers separately.
+Raj’s elder sister manages his meals and fees. She is neither his legal guardian nor otherwise authorised to transfer his land. A sale made solely as caregiver cannot convey his interest. By contrast, a natural guardian has legal powers, but an unauthorised sale of the minor’s separate land under Section 8 is voidable (open to challenge by the minor).
+
+### 4. Related limit
+
+Section 12 deals separately with a child’s undivided interest (share in joint-family property not yet divided). If an adult family member manages it, check that manager’s powers separately.
 
 **Conclusion:** First ask whether the person had legal authority. Only then ask whether the transaction benefited the child.
 
@@ -1409,7 +1437,7 @@ An older sister cares for a child and pays the school fees. This does not make h
    Older sister    Natural guardian
  only a caregiver   no court leave
         ↓                 ↓
-       §11                §8
+   Section 11         Section 8
   Care gives no      Sale can be
   power of sale       set aside
         └────────┬────────┘
@@ -1418,13 +1446,29 @@ An older sister cares for a child and pays the school fees. This does not make h
       are different problems.
 ```
 
-**Hindi cue:** Dekh-rekh se bechne ka adhikar nahi. (Care does not confer a power of sale.)
+### Recall · outside the exam answer
 
-> **Golden line:** Did the seller lack authority altogether, or only the required permission?
+**Memory trick:** Dekh-rekh se bechne ka adhikar nahi. (Care does not confer a power of sale.)
+
+**Golden line:** Did the seller lack authority altogether, or only the required permission?
 
 **Exam tip:** A Karta (joint-family manager) may have independent powers. Section 11 does not automatically invalidate every act of a Karta.
 
-**30-second revision:** Actual care ≠ authority; §§8, 11, 12, 13.
+**30-second revision:** Actual care ≠ authority; Sections 8, 11, 12, 13.
+
+<details>
+<summary>Optional case for reference · Madhegowda v. Ankegowda (2001)</summary>
+
+**Madhegowda v. Ankegowda (2001) — Supreme Court**
+
+- **Facts:** An elder sister sold property that included her minor sister’s share without legal authority.
+- **Judgment:** The Supreme Court held that the sale could not transfer the minor’s share.
+- **Principle:** Section 11 bars a person from selling a minor’s property merely because that person looks after the child. Such a transfer is void.
+
+> **Memory Trick:** *Dekhrekh ka matlab bechne ka haq nahin.* (Care does not give a right to sell.)  
+> **Golden Line:** A de facto guardian (someone acting as a guardian) cannot sell just because they provide care.
+
+</details>
 
 [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Madhegowda](https://indiankanoon.org/doc/336626/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
 
@@ -1434,7 +1478,7 @@ An older sister cares for a child and pays the school fees. This does not make h
 
 # 5.2.1 — Valid adoption: the complete statutory test
 
-**10 marks** · Sony p. 93 · November scheme unprinted
+**10 marks** · Sony p. 93 · November scheme unprinted · **Study questions 7–9**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1450,59 +1494,75 @@ What has to be proved about the adopter, giver, child and act of adoption?
 
 **One-tree revision · 5.2.1**
 
-**Priya signs an adoption deed for Aman.** The document looks complete, but no one actually gives or takes the child. Test the adoption under the Hindu Adoptions and Maintenance Act.
+Priya signs a deed to adopt Aman. The adults and child qualify, but no one actually gives or takes Aman.
 
 ```text
-                SECTION 6 · FOUR CHECKS
-                           │
-      ┌─────────────┬──────┴──────┬─────────────┐
-      ↓             ↓             ↓             ↓
-   ADOPTER        GIVER         CHILD       ADOPTION
-Sections 7–8    Section 9    Section 10    Section 11
-      ↓             ↓             ↓             ↓
-Capacity and   The person     The child  Conditions met
-   consent    has authority   qualifies    and actual
-                                            transfer
+             PRIYA WANTS TO ADOPT AMAN
+                         │
+       ┌───────────┬─────┴─────┬───────────┐
+       ↓           ↓           ↓           ↓
+    Adopter      Giver       Child      Transfer
+ Sections 7–8  Section 9  Section 10   Section 11
+       ↓           ↓           ↓           ↓
+   Eligible   Authorised   Eligible    Never done
+                                           ↓
+                                    Section 5: VOID
 ```
 
-**Result:** A deed alone cannot replace actual giving and taking with the intention to transfer the child into the adoptive family. Failure of a compulsory condition makes the adoption void under Section 5.
+**Result:** A document can help prove adoption, but it cannot substitute for the actual giving and taking of the child.
 
-## Examination answer · 442 words
+## Examination answer · 394 words
 
-**1. Meaning and effect.** Adoption makes the child legally the son or daughter of the adoptive parent. Under Section 5 of the Hindu Adoptions and Maintenance Act, 1956, an adoption that breaks Chapter II is void (legally ineffective). Section 6 sets four tests. Check who can lawfully adopt, who can give the child, whether the child qualifies and whether the parties meet all other conditions.
+### 1. Introduction
 
-**2. Adopter — Sections 7 and 8.** A Hindu man or woman aged eighteen or more and of sound mind may adopt a son or daughter. A living spouse must normally agree. Consent is unnecessary if the spouse has completely and finally renounced worldly life or ceased to be Hindu. The third exception requires a competent court to declare the spouse of unsound mind. If a man has several living wives, each must consent unless an exception applies to her.
+Adoption creates a legal relationship between a parent and a child. The child becomes the son or daughter of the adoptive parent from the date of a valid adoption.
 
-**3. Giver — Section 9.** The father and mother have equal rights to give the child in adoption. If both live, either normally needs the other’s consent, subject to the same exceptions. A guardian may act only in cases Section 9 permits and with prior court permission. The court checks the child’s welfare and considers the child’s wishes according to age and understanding.
+Under Section 5 of the **Hindu Adoptions and Maintenance Act, 1956**, an adoption that violates Chapter II is void (has no legal effect). Section 6 requires four conditions.
 
-**4. Child — Section 10.** The child must be Hindu and must not have been adopted before. The child must normally be unmarried and under fifteen. A party relying on a custom must prove that it applies and permits the particular exception. A custom allowing adoption at fifteen or older does not by itself remove the marriage restriction.
+### 2. Who can adopt? — Sections 7 and 8
 
-**5. Existing children.** To adopt a son, the adopter must have no living Hindu son, son’s son or son’s son’s son. To adopt a daughter, the adopter must have no living Hindu daughter or son’s daughter. The Act counts both legitimate blood relationships and relationships created by adoption.
+1. A Hindu man or woman must be at least 18 years old and of sound mind.
+2. A living spouse must normally consent. Marriage does not prevent a woman from adopting in her own right.
+3. Consent is unnecessary if the spouse has completely and finally renounced worldly life, ceased to be Hindu, or been declared of unsound mind by a competent court.
+4. If a man has several living wives, each must consent unless an exception applies to her.
 
-**6. Other conditions under Section 11.** A man adopting a girl or a woman adopting a boy must be at least twenty-one years older. Two or more people cannot adopt the same child at the same time. The parties or their authorised representatives must actually give and take the child. They must intend to transfer the child into the adoptive family. Datta homam (a religious fire ceremony) is optional.
+### 3. Who can give the child? — Section 9
 
-### 7. Ghisalal v. Dhapubai (2011)
+1. The father and mother have equal rights. If both are alive, either normally needs the other’s consent, subject to the same three exceptions.
+2. A guardian can act only in specified circumstances, such as the death of both parents, and must first obtain court permission. The court considers the child’s welfare and wishes according to age and understanding.
 
-- **Facts:** A wife attended an adoption ceremony. Did her presence mean that she had agreed to the adoption?
-- **Judgment:** The Supreme Court held the adoption invalid. Her required consent had not been obtained.
-- **Principle:** Where Section 7 requires the wife’s consent, standing silently at the ceremony does not prove that she agreed.
+### 4. Who can be adopted? — Section 10
 
-> **Memory Trick:** *Maujood thi, par haan kab kahi?* (She was there, but did she agree?)  
-> **Golden Line:** Presence alone is not proof of consent.
+1. The child must be Hindu and must not have been adopted before.
+2. The child must normally be unmarried and below 15. A proved custom can permit an exception to either restriction. Permission for one does not remove the other.
 
-**Conclusion:** Every applicable condition must be met. Registering a document cannot make a prohibited adoption valid.
+### 5. Other conditions — Section 11
+
+1. **Adopting a son:** The adopter must have no living Hindu son, son’s son or son’s son’s son.
+2. **Adopting a daughter:** The adopter must have no living Hindu daughter or son’s daughter. Both lists include legitimate blood relationships and adoption.
+3. **Age gap:** A man adopting a girl or a woman adopting a boy must be at least 21 years older.
+4. **No simultaneous adoption:** Two or more people cannot adopt the same child at the same time.
+5. **Actual transfer:** The child must actually be given and taken with the intention of transferring the child into the adoptive family. Datta homam (a religious fire ceremony) is optional.
+
+### 6. Ghisalal v. Dhapubai (2011) — Supreme Court
+
+- **Facts:** The wife attended the adoption ceremony, but her consent was disputed.
+- **Judgment:** The Court held the adoption invalid because her required consent was not proved.
+- **Principle:** Mere presence does not establish consent.
+
+**Conclusion:** A registered deed signed by giver and taker raises a rebuttable presumption under Section 16 when produced in court. It cannot cure a missing compulsory condition.
 
 ### Illustration
 
 A person legally able to adopt signs a deed (formal document). Nobody actually gives or takes the child. The deed cannot replace this step.
 
 ```text
-       HAMA · §6 CHECKLIST
+    HAMA · Section 6 CHECKLIST
   Adopter      Giver      Child
-   §§7–8         §9        §10
+Sections 7–8  Section 9  Section 10
      └───────────┼──────────┘
                  ↓
-   §11 · Did the authorised giver
+Section 11 · Did the authorised giver
       actually give the child
   and the adopter take the child?
 
@@ -1513,13 +1573,31 @@ A person legally able to adopt signs a deed (formal document). Nobody actually g
    No valid adoption under HAMA.
 ```
 
-**Hindi cue:** Lene wala, dene wala, bachcha, shartein. (Adopter, giver, child, conditions.)
+### Section memory trick
 
-> **Golden line:** Failure of one mandatory condition can defeat the entire adoption.
+| Section | Remember |
+|---|---|
+| 5 | Invalid adoption is void. |
+| 6 | Four requirements. |
+| 7 and 8 | Who may take a child in adoption? |
+| 9 | Who can give the child? |
+| 10 | Which child qualifies? |
+| 11 | Other conditions, including actual giving and taking. |
+| 12 | Effects of adoption. |
+| 16 | Evidence, not a cure for a missing condition. |
+
+> **Memory Trick:** *Maujood thi, par haan kab kahi?* (She was there, but did she agree?)  
+> **Golden Line:** Presence alone is not proof of consent.
+
+### Recall · outside the exam answer
+
+**Memory trick:** Lene wala, dene wala, bachcha, shartein. (Adopter, giver, child, conditions.)
+
+**Golden line:** Failure of one mandatory condition can defeat the entire adoption.
 
 **Exam tip:** List the relatives separately for a son and a daughter. Write “son’s daughter”, not “daughter’s daughter”.
 
-**30-second revision:** 5 void; 6 checklist; 7–9 adults; 10 child; 11 process.
+**30-second revision:** Section 5: void. Section 6: checklist. Sections 7–8: adopter. Section 9: giver. Section 10: child. Section 11: conditions. Section 16: proof.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Lakshman Singh](https://indiankanoon.org/doc/1008889/) · [Quick sheet](#sheet)
 
@@ -1529,7 +1607,7 @@ A person legally able to adopt signs a deed (formal document). Nobody actually g
 
 # 5.2.1A — Who may give and who may take in adoption?
 
-**10 marks** · Sony p. 93 · related heading(s)
+**10 marks** · Sony p. 93 · related heading(s) · **Study question 10**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1558,23 +1636,38 @@ permission for Aman      spousal consent
 
 **A family relationship is not enough.** If both parents are alive and entitled to act, either can give the child with the other’s consent unless an exception applies. For a guardian, the court checks welfare and the child’s wishes where appropriate.
 
-## Examination answer · 406 words
+## Examination answer · 400 words
 
-**1. Concept.** Adoption creates a legal relationship between parent and child. Sections 6 to 9 of the Hindu Adoptions and Maintenance Act, 1956 require two separate checks. Does the person taking the child have capacity (legal ability) to adopt? Does the person giving the child have authority to do so? The adopter’s willingness cannot replace the giver’s authority.
+### 1. Meaning of adoption
 
-**2. Hindu male — Section 7.** A Hindu man aged eighteen or more and of sound mind may adopt a son or daughter. His living wife must normally consent. She need not consent if she has completely and finally renounced worldly life or ceased to be Hindu. The third exception requires a competent court to declare her of unsound mind. If several wives are alive, each must agree unless an exception applies to her.
+Adoption makes a child the legal son or daughter of the adoptive parent. Under Section 12 of the Hindu Adoptions and Maintenance Act, 1956, this relationship begins on the date of a valid adoption.
 
-**3. Hindu female — Section 8.** A Hindu woman aged eighteen or more and of sound mind may adopt in her own right. Marriage does not take away this power under current law. If her husband is alive, he must normally consent. The same three exceptions apply to him. A widow does not need her late husband’s permission.
+Section 6 requires authority on **both sides**. A person who wants to adopt may qualify even though the person offering the child has no power to do so.
 
-**4. Father and mother — Section 9.** The child’s father and mother have equal rights to give the child in adoption. If both live, either normally needs the other’s consent. The same exceptions apply to final renunciation, ceasing to be Hindu and a court declaration of unsound mind. Here “father” and “mother” do not include adoptive parents.
+### 2. Who may take a child in adoption?
 
-**5. Guardian.** A guardian may act if both parents have died, finally renounced worldly life or abandoned the child. The rule also covers cases where a competent court has declared both of unsound mind or nobody knows the child’s parentage. The guardian must first obtain court permission, even to adopt the child personally. The court must scrutinise such a request carefully.
+1. **Hindu man — Section 7:** An adult Hindu man (18 or older) of sound mind may adopt a son or daughter. His living wife must normally consent. If he has several living wives, each must consent unless an exception applies to her.
+2. **Hindu woman — Section 8:** An adult Hindu woman of sound mind may adopt in her own right. She may be unmarried, married, divorced or widowed. If her husband is living, she normally needs his consent. A widow does not need permission from her late husband’s relatives.
+3. **Exceptions:** The spouse has completely and finally renounced worldly life, ceased to be Hindu, or been declared of unsound mind by a competent court. Living separately is not itself an exception.
 
-**6. Judicial safeguards.** The court must be satisfied that adoption will benefit the child. It considers the child’s wishes in light of age and understanding. It also checks for improper payments, rewards or promises. Nobody may use adoption to buy or sell a child.
+### 3. Who may give a child in adoption? — Section 9
 
-**7. Completion.** The child must independently qualify under Section 10. Under Section 11, the parties must actually give and take the child intending to transfer family membership. Check which living descendants prevent adoption. An adopter of the opposite sex must be at least twenty-one years older than the child.
+1. **Father or mother:** Both have equal rights. If both live, either normally requires the other’s consent. The same three exceptions apply. Here, father and mother do not include adoptive parents.
+2. **Guardian:** A guardian may act where both parents have died, completely and finally renounced the world, abandoned the child or been declared of unsound mind by a competent court. Unknown parentage is also covered.
+3. **Prior court permission:** The guardian must apply to the city civil court or district court where the child ordinarily lives. Permission is necessary even if the guardian wishes to adopt the child personally.
+4. **Child’s welfare:** The court considers the child’s wishes according to age and understanding. It checks for payments, rewards and promises connected with the adoption, except what the court may sanction.
 
-**Conclusion:** Both sides need legal authority before the child can legally join the new family.
+### 4. Completion
+
+The child must qualify under Section 10. Section 11 requires actual giving and taking with the intention of transferring the child into the adoptive family. The other conditions, including the 21-year gap for an opposite-sex adoption, must also be satisfied.
+
+### 5. Ghisalal v. Dhapubai (2011) — Supreme Court
+
+- **Facts:** The wife was present when her husband adopted a child.
+- **Judgment:** The Court found that her required consent had not been obtained and held the adoption invalid.
+- **Principle:** Silence or mere attendance does not prove consent.
+
+**Conclusion:** A qualified adopter needs an authorised giver. Neither side can replace the other’s legal authority.
 
 ### Illustration
 
@@ -1584,7 +1677,8 @@ A grandmother cares for an orphan and finds someone willing to adopt. Being the 
       An orphan needs a family
                  │
         ┌────────┴────────┐
-   GIVING · §9      TAKING · §§7–8
+      GIVING            TAKING
+    Section 9        Sections 7–8
    Grandmother         Adopter
         ↓                 ↓
  Must qualify as    Check capacity
@@ -1598,13 +1692,17 @@ A grandmother cares for an orphan and finds someone willing to adopt. Being the 
       Actual giving and taking
 ```
 
-**Hindi cue:** Dono taraf adhikar dekho. (Verify authority on both sides.)
+> **Reuse [Ghisalal](#a5-2-1):** *Maujood thi, par haan kab kahi?* (She was there, but did she agree?)
 
-> **Golden line:** Even a qualified adopter needs someone legally entitled to give the child.
+### Recall · outside the exam answer
+
+**Memory trick:** Dono taraf adhikar dekho. (Verify authority on both sides.)
+
+**Golden line:** Even a qualified adopter needs someone legally entitled to give the child.
 
 **Exam tip:** Focus on Sections 7–9 here. Give the full list of conditions for the child when asked about validity.
 
-**30-second revision:** Mother and father equal; guardian needs permission; adoption is not a private sale.
+**30-second revision:** Sections 7–8: who may take. Section 9: who may give. Guardian: prior permission. Welfare, wishes and no improper payment.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Quick sheet](#sheet)
 
@@ -1614,7 +1712,7 @@ A grandmother cares for an orphan and finds someone willing to adopt. Being the 
 
 # 5.2.1B — Various forms of adoption: history and modern routes
 
-**5 marks (inferred)** · Sony p. 93 · related heading(s)
+**5 marks (inferred)** · Sony p. 93 · related heading(s) · **Study question 11**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1642,17 +1740,25 @@ into a new family    of the relationship
 
 **Today:** Care alone is not adoption. Check Sections 6–11 of the Hindu Adoptions and Maintenance Act for that route. The Juvenile Justice law provides a separate statutory route.
 
-## Examination answer · 172 words
+## Examination answer · 182 words
 
-**1. Historical background.** Classical Hindu texts described several ways a person could become a son. Two important forms of adoption survived in traditional practice: Dattaka and Kritrima. Neither allows families to ignore today’s compulsory legal rules.
+### 1. Meaning
 
-**2. Dattaka.** Many communities recognised this form. One family gave the child and another received the child into its household. Traditionally, this continued the family line and allowed the son to perform religious duties.
+Adoption creates a legal parent–child relationship. Traditional Hindu law recognised different forms. Two important forms were Dattaka and Kritrima.
 
-**3. Kritrima.** People practised this form mainly in Mithila and nearby areas. It stressed choosing a son and accepting the new relationship. Local rules differed from those of Dattaka.
+### 2. Traditional forms
 
-**4. Present law.** Sections 6–11 of the Hindu Adoptions and Maintenance Act, 1956 allow adoption of sons and daughters. A custom matters only where the Act allows it. The Juvenile Justice law offers a separate route regardless of religion. It covers orphaned, abandoned and surrendered children, as well as eligible adoptions by relatives.
+1. **Dattaka (given son):** The birth family gave a son and the adoptive family accepted him. The practice helped continue the family line and provided someone to perform religious duties. It was widely recognised.
+2. **Kritrima (chosen son):** This form was associated mainly with Mithila. It emphasised the adopter’s choice and the person’s acceptance of the new relationship. The local requirements differed from Dattaka.
 
-**Conclusion:** Historical forms explain past practice. Neither guardianship nor foster care (care by another household) by itself makes someone a legal parent by adoption.
+### 3. Present law
+
+1. **Hindu Adoptions and Maintenance Act, 1956:** Sections 6–11 allow adoption of a son or daughter. The adults, child and actual giving and taking must satisfy the Act. A traditional label cannot excuse a compulsory condition.
+2. **Juvenile Justice Act, 2015:** Section 56 provides a separate route for orphaned, abandoned and surrendered children. It also covers eligible relative adoptions irrespective of religion, subject to the Act and adoption regulations.
+
+**Illustration:** An aunt pays Aman’s school fees and brings him up. Care alone does not make her his adoptive mother.
+
+**Conclusion:** Historical forms explain tradition. Today a legal adoption must follow the applicable law.
 
 ### Illustration
 
@@ -1676,15 +1782,19 @@ A relative takes a child home and pays school fees. That alone proves neither ad
  Fees alone give no adopted status.
 ```
 
-**Hindi cue:** Purane roop alag, aaj ki shartein alag. (Historical forms differ from current requirements.)
+**Memory:** Dattaka = *Diya* (given); Kritrima = *Chuna* (chosen).
 
-> **Golden line:** Caring for a child does not by itself make someone an adoptive parent.
+### Recall · outside the exam answer
+
+**Memory trick:** Purane roop alag, aaj ki shartein alag. (Historical forms differ from current requirements.)
+
+**Golden line:** Caring for a child does not by itself make someone an adoptive parent.
 
 **Exam tip:** Name both traditional forms, then explain the two modern routes. Check the separate Juvenile Justice rules for adoption across countries.
 
 **30-second revision:** Dattaka widespread; Kritrima Mithila; statutory compliance now.
 
-[Brijendra Singh](https://indiankanoon.org/doc/452836/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [JJ Act §56](https://indiankanoon.org/doc/14737599/) · [Shabnam Hashmi](https://indiankanoon.org/doc/105818923/) · [Quick sheet](#sheet)
+[Brijendra Singh](https://indiankanoon.org/doc/452836/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [JJ Act Section 56](https://indiankanoon.org/doc/14737599/) · [Shabnam Hashmi](https://indiankanoon.org/doc/105818923/) · [Quick sheet](#sheet)
 
 [← 5.2.1A](#a5-2-1a) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.1C · Female adopter](#a5-2-1c)
 
@@ -1692,7 +1802,7 @@ A relative takes a child home and pays school fees. That alone proves neither ad
 
 # 5.2.1C — Capacity of a Hindu woman to adopt
 
-**5 marks (inferred)** · Sony p. 93 · related heading(s) · November scheme unprinted
+**5 marks (inferred)** · Sony p. 93 · related heading(s) · November scheme unprinted · **Study question 12**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1718,17 +1828,29 @@ Husband consents       Need 21 years
 Capacity test met   Age-gap test fails
 ```
 
-**Result:** The gap is 20 years, but Section 11(iv) requires at least 21. A married woman can adopt. Her living husband’s consent is normally needed, but it cannot cure the age gap.
+**Result:** The gap is 20 years, but Section 11(iv) requires at least 21. A married woman can adopt. Her living husband’s consent is normally needed, but it cannot cure the age gap. For comparison, a 31-year-old woman adopting a ten-year-old meets the 21-year gap. That does not establish the other conditions.
 
-## Examination answer · 176 words
+## Examination answer · 187 words
 
-**1. Section 8.** The Hindu Adoptions and Maintenance Act, 1956 allows an adult Hindu woman of sound mind to adopt a son or daughter. Here an adult is someone aged 18 or more. The 2010 amendment changed Section 8. An unmarried woman or widow can adopt in her own right if the other conditions are met.
+### 1. Capacity — Section 8
 
-**2. Living husband.** A living husband must normally agree. His consent is unnecessary if he has completely and finally renounced worldly life or ceased to be Hindu. The third exception requires a competent court to declare him of unsound mind. Disagreement, living apart or a private doctor’s opinion alone does not establish an exception.
+Under Section 8 of the Hindu Adoptions and Maintenance Act, 1956, as amended in 2010, a Hindu woman aged at least 18 and of sound mind may adopt a son or daughter in her own right.
 
-**3. Further conditions.** The giver must have authority under Section 9 and the child must qualify under Section 10. Under Section 11, a woman adopting a boy must be at least twenty-one years older. Check whether any living descendant prevents adoption. The parties must actually give and take the child.
+### 2. Marital status and consent
 
-**Conclusion:** Marriage does not remove a woman’s capacity (legal ability) to adopt. Her husband’s consent is a separate question.
+1. An unmarried woman, widow or divorcee need not obtain a spouse’s consent if she has no present husband.
+2. A married woman normally needs her living husband’s consent.
+3. Consent is unnecessary if he has completely and finally renounced the world, ceased to be Hindu or been declared of unsound mind by a competent court. Separation alone is insufficient.
+
+### 3. Other conditions
+
+1. Section 9 requires an authorised giver. The child must qualify under Section 10.
+2. Section 11 requires actual giving and taking. Check the restrictions concerning existing children and descendants.
+3. If she adopts a boy, Section 11(iv) requires her to be at least 21 years older.
+
+**Illustration:** Priya is 30 and Raj is 10. Her husband agrees. The gap is only 20 years, so the adoption fails. A woman aged 31 adopting a ten-year-old would meet only this age-gap test; other conditions remain.
+
+**Conclusion:** Capacity to adopt and validity of a particular adoption are separate questions.
 
 ### Illustration
 
@@ -1745,17 +1867,19 @@ Required ├─────────────────────┤ 2
                               ↑
                       Missing year
 
-      §11(iv): age gap fails.
+   Section 11(iv): age gap fails.
   Consent cannot change the ages.
 ```
 
-**Hindi cue:** Kshamata aur sahmati dono dekho. (Check capacity and consent separately.)
+### Recall · outside the exam answer
 
-> **Golden line:** Marriage is not an absolute bar under the amended Section 8.
+**Memory trick:** Kshamata aur sahmati dono dekho. (Check capacity and consent separately.)
+
+**Golden line:** Marriage is not an absolute bar under the amended Section 8.
 
 **Exam tip:** Use the law after the 2010 amendment. Section 8 concerns taking a child; Section 9 concerns giving one.
 
-**30-second revision:** Adult; sound mind; husband’s consent or exception; §11.
+**30-second revision:** Adult; sound mind; husband’s consent or exception; Section 11.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
 
@@ -1765,7 +1889,7 @@ Required ├─────────────────────┤ 2
 
 # 5.2.1D — Problem: adopter aged 40, proposed daughter aged 20
 
-**10 marks** · Sony p. 93 · related heading(s) · November scheme unprinted
+**10 marks** · Sony p. 93 · related heading(s) · November scheme unprinted · **Study question 13**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1797,30 +1921,46 @@ Fails ordinary    Gap fails even     No bar from
 
 **Invalid:** The gap is 20 years. Section 11(iii) requires at least 21, even if a custom permits adopting an adult. A living Hindu daughter or son’s daughter would create a separate bar. Do not assume that the man’s daughter is alive merely because her daughter is alive.
 
-## Examination answer · 428 words
+## Examination answer · 400 words
 
-**1. Material facts.** A forty-year-old Hindu man wants to adopt a twenty-year-old woman as his daughter. His daughter’s daughter is alive. We do not know whether his own daughter or his wife is alive. The question also says nothing about the young woman’s marital status or any relevant custom. We cannot assume these facts.
+### 1. Facts and issue
 
-**2. Governing rules.** Assume the Hindu Adoptions and Maintenance Act applies. Under Section 5, an adoption that breaks Chapter II is void (has no legal effect). Section 6 requires a person legally able to adopt and someone authorised to give the child. The person being adopted must qualify, and the parties must meet every other legal condition. Passing one test cannot make up for failing another.
+A Hindu man aged 40 adopts a woman aged 20 as his daughter. His daughter’s daughter is alive. The question is whether the adoption meets the Hindu Adoptions and Maintenance Act, 1956.
 
-**3. Adopter.** At forty, the man is an adult. Section 7 also requires him to be of sound mind. If his wife is alive, she must normally agree unless a statutory exception applies. The facts do not show that he failed to obtain necessary consent. We should therefore check consent but not assume it makes this adoption invalid.
+**The adoption is void.** The age difference alone defeats the adoption. The woman’s own age presents a separate difficulty. The granddaughter mentioned in the question is not by herself a bar.
 
-**4. Age of the proposed daughter.** Section 10(iv) normally requires the person being adopted to be under fifteen. At twenty, she fails that test. Anyone relying on a custom allowing adoption at her age must raise it and prove it applies. The question gives no such custom. Section 10 also requires her to be Hindu and not previously adopted. She must normally be unmarried unless a relevant custom permits otherwise. We can decide this case without assuming whether she is married.
+### 2. General requirements — Sections 5–7
 
-**5. Age difference.** Under Section 11(iii), a man adopting a female must be at least twenty-one years older. Here, 40 − 20 = 20 years. He falls short by one year. Even a proved custom allowing adoption at twenty under Section 10 cannot change the separate age-gap rule.
+1. Section 5 makes an adoption contrary to Chapter II void (legally ineffective). Section 6 requires a qualified adopter, an authorised giver, an eligible child and compliance with the remaining conditions.
+2. At 40 the man is an adult. Under Section 7 he must also be of sound mind. If he has a living wife, he normally needs her consent. The problem gives no facts from which to find a breach of this rule.
 
-**6. Existing relative.** Section 11(ii) bars adoption of a daughter if the man already has a living Hindu daughter or son’s daughter. The rule covers legitimate blood relationships and adoption. Here the granddaughter is his daughter’s child, not his son’s child. She alone does not prevent adoption. His own Hindu daughter would prevent it if she were alive.
+### 3. Is the woman eligible? — Section 10(iv)
 
-**7. Remedy and consequence.** Neither registering a deed (formal record) nor actually giving and taking the child can change the age gap. Under Section 5, a void adoption creates no rights in the adoptive family. It does not take away existing rights in the birth family.
+1. A person must normally be **below 15** to be adopted. The proposed daughter is already 20. No applicable custom permitting adoption at this age is stated.
+2. She must also be Hindu and not previously adopted. She must normally be unmarried unless an applicable custom permits otherwise. The question does not disclose her marital status. We must not assume she is married.
 
-**Decision:** The adoption is invalid because the age gap is only twenty years. Her own age is a second obstacle unless someone proves the required custom.
+### 4. Is the age gap sufficient? — Section 11(iii)
+
+1. A male adopting a female must be at least **21 years older** than her. Here, 40 − 20 = 20 years. The adopter falls short by one year.
+2. Even if a valid custom allows adoption at 20, it only answers Section 10(iv). It cannot reduce the compulsory gap under Section 11(iii).
+
+### 5. Which granddaughter matters? — Section 11(ii)
+
+1. A person cannot adopt a daughter while having a living Hindu daughter or **son’s daughter**, whether by legitimate blood relationship or adoption.
+2. The man has a **daughter’s daughter**. She is not included in this list. The granddaughter may survive her mother. We cannot assume that her mother is still alive. If his own Hindu daughter is living, she creates a separate bar.
+
+### 6. Legal effect and conclusion
+
+When a registered document recording the adoption and signed by the giver and taker is produced in court, Section 16 creates a presumption of compliance. That presumption can be disproved. Here the stated ages themselves prove failure of a compulsory condition.
+
+Under Section 5(2), this adoption creates no rights in the adoptive family and takes away no rights in the birth family. A registered deed cannot cure the defective age gap. Even if the man were 41, only the gap would be satisfied. The woman’s own age would still require a proved custom.
 
 ### Illustration
 
 If the man were forty-one, only the age gap would pass. A living Hindu son’s daughter would create a separate bar. A living granddaughter does not prove that her mother is still alive.
 
 ```text
-       Man aged 40 · §11(ii)
+    Man aged 40 · Section 11(ii)
                  │
         ┌────────┴────────┐
    His daughter        His son
@@ -1833,10 +1973,10 @@ If the man were forty-one, only the age gap would pass. A living Hindu son’s d
  grandchild alone      adoption
 
 PROPOSED DAUGHTER: AGE 20
-§10: normally under 15.
+Section 10: normally under 15.
 No age custom is proved here.
 
-§11(iii): minimum gap is 21.
+Section 11(iii): minimum gap is 21.
 40 − 20 = 20  →  Fails
 41 − 20 = 21  →  Gap alone passes
 
@@ -1844,13 +1984,27 @@ A living Hindu daughter of his own
 would also bar this adoption.
 ```
 
-**Hindi cue:** Umar do baar dekho, rishta sahi padho. (Check age twice and read the relationship exactly.)
+### Check the age gap separately
 
-> **Golden line:** The statute says son’s daughter, not every granddaughter.
+| Particular | Age |
+|---|---:|
+| Adoptive father | 40 years |
+| Proposed daughter | 20 years |
+| Actual difference | 20 years |
+| Required difference | 21 years |
+| Shortfall | 1 year |
 
-**Exam tip:** Cite §11(iii) when a man adopts a female. Separate what the question tells you from facts you would need to check.
+**Exam tip for this problem:** The statutory provisions directly decide it. A custom under Section 10 does not change Section 11(iii).
 
-**30-second revision:** §10(iv) age; §11(ii) precise relative; §11(iii) gap; §5 void.
+### Recall · outside the exam answer
+
+**Memory trick:** Umar do baar dekho, rishta sahi padho. (Check age twice and read the relationship exactly.)
+
+**Golden line:** The statute says son’s daughter, not every granddaughter.
+
+**Exam tip:** Cite Section 11(iii) when a man adopts a female. Separate what the question tells you from facts you would need to check.
+
+**30-second revision:** Section 10(iv) age; Section 11(ii) precise relative; Section 11(iii) gap; Section 5 void.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Ghisalal](https://indiankanoon.org/doc/1460063/) · [Quick sheet](#sheet)
 
@@ -1884,15 +2038,23 @@ the adoption date  attached to it    legally theirs
 
 **Two limits:** Birth-family marriage restrictions continue. Section 15 does not allow anyone to cancel a valid adoption or the child to give up that status and return to the birth family.
 
-## Examination answer · 170 words
+## Examination answer · 171 words
 
-**1. Family status.** Under Section 12, the law treats the child as the adoptive parent’s child for all purposes from the adoption date. Legal ties with the adoptive family normally replace those with the birth family.
+### 1. Family status
 
-**2. Three safeguards.** The child still cannot marry anyone whom the birth-family rules barred the child from marrying. Property already vested in the child (legally belonging to the child) remains theirs. Duties attached to it, including maintenance (financial support), continue. Adoption cannot take away property rights that another person already held before adoption.
+Under Section 12 of the Hindu Adoptions and Maintenance Act, 1956, the law treats the child as the adoptive parent’s child for all purposes from the adoption date. Legal ties with the adoptive family normally replace those with the birth family.
 
-**3. Parents’ property.** Under Section 13, adoptive parents may still transfer their property during life or leave it by will unless they agreed otherwise. Section 14 identifies the adoptive mother and explains when a later spouse becomes a stepparent.
+### 2. Three safeguards
 
-**4. Finality.** Under Section 15, neither the adoptive parent nor anyone else can cancel a valid adoption. The child cannot give up this status and legally rejoin the birth family by choice.
+The child still cannot marry anyone whom the birth-family rules barred the child from marrying. Property already vested in the child (legally belonging to the child) remains theirs. Duties attached to it, including maintenance (financial support), continue. Adoption cannot take away property rights that another person already held before adoption.
+
+### 3. Parents’ property
+
+Under Section 13, adoptive parents may still transfer their property during life or leave it by will unless they agreed otherwise. Section 14 identifies the adoptive mother and explains when a later spouse becomes a stepparent.
+
+### 4. Finality
+
+Under Section 15, neither the adoptive parent nor anyone else can cancel a valid adoption. The child cannot give up this status and legally rejoin the birth family by choice.
 
 **Conclusion:** Adoption changes legal family ties from its date but protects existing property rights.
 
@@ -1907,7 +2069,7 @@ A child owns land before adoption. The child keeps the land after adoption and m
 │     Land + existing duties    │
 └───────────────────────────────┘
                  ↓
-        Valid adoption · §12
+    Valid adoption · Section 12
           New family ties
                  ↓
            AFTER ADOPTION
@@ -1919,11 +2081,13 @@ A child owns land before adoption. The child keeps the land after adoption and m
  Earlier owners keep their rights.
 ```
 
-**Hindi cue:** Naya parivaar, pehle ka pakka haq surakshit. (New family, existing vested rights protected.)
+### Recall · outside the exam answer
 
-> **Golden line:** Proving that an adoption was never valid is different from cancelling a valid adoption.
+**Memory trick:** Naya parivaar, pehle ka pakka haq surakshit. (New family, existing vested rights protected.)
 
-**Exam tip:** Give all three safeguards in §12 before explaining §§13–15.
+**Golden line:** Proving that an adoption was never valid is different from cancelling a valid adoption.
+
+**Exam tip:** Give all three safeguards in Section 12 before explaining Sections 13–15.
 
 **30-second revision:** Birth-family marriage limits remain. The child and others keep existing property rights. A valid adoption is final.
 
@@ -1935,19 +2099,21 @@ A child owns land before adoption. The child keeps the land after adoption and m
 
 # 5.2.2A — Pious obligation: first half of the combined question
 
-**5 marks (inferred, part 1 of 2)** · Sony pp. 48, 50 · related heading(s)
+**5 marks (inferred, part 1 of 2)** · Sony pp. 48, 50 · related heading(s) · **Study question 14(i)**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Summer 2025 Q3 | 3. Explain doctrine of pious obligation and doctrine of relation back. |
 
+**Summer 2025 Q3:** Write this and [relation back](#a5-2-2b) together for the 10-mark answer.
+
 ### What does this question mean?
 
-Why did the old law make some descendants pay an ancestor’s debts? When can that rule still apply?
+Did a son automatically become a borrower? How did 9 September 2005 change the earlier rule?
 
 **One-tree revision · 5.2.2A**
 
-**Ravi’s father borrowed in 2018.** The lender asks Ravi to pay. He neither borrowed nor guaranteed the loan. Does an old religious duty make him liable?
+**Raj’s father borrowed in 2018.** The lender asks Raj to pay. He neither borrowed nor guaranteed the loan. Does an old religious duty make him liable?
 
 ```text
                PIOUS OBLIGATION
@@ -1966,21 +2132,32 @@ Old limits still apply    No recovery solely
                            on the family tie
 ```
 
-**Ravi’s answer: no.** For debts from 9 September 2005, Section 6(4) bars recovery on this duty alone. For an earlier creditor claim, also check whether the descendant was born or adopted before the change. A guarantee or a claim against inherited assets is a different question.
+**Raj’s answer: no.** For debts from 9 September 2005, Section 6(4) bars recovery on this duty alone. For an earlier creditor claim, also check whether the descendant was born or adopted before the change. A guarantee or a claim against inherited assets is a different question.
 
-## Examination answer · 166 words
+## Examination answer · 185 words
 
-**1. Earlier law.** Under traditional Mitakshara law, pious obligation (a religious duty to repay certain debts) applied to a son, grandson or great-grandson. It concerned debts owed by an ancestor on the father’s side. Repayment was meant to free the ancestor from the consequences of unpaid debts. It did not mean every descendant had agreed to borrow.
+### 1. Meaning and limit
 
-**2. Limitation.** The duty excluded avyavaharika debts (debts arising from illegal or immoral conduct). Check how the debt arose. A business failure alone did not prove immorality.
+Under traditional Mitakshara law, a son, grandson or great-grandson had a religious duty to discharge certain unpaid debts of his father, grandfather or great-grandfather. This was called **pious obligation**. Its purpose was to relieve the ancestor of the spiritual consequences of unpaid debts.
 
-**3. Amendment.** Section 6(4) of the Hindu Succession Act bars recovery on this duty alone for debts incurred from 9 September 2005. For earlier debts, the proviso (exception) preserves qualifying creditor rights and alienations (property transfers) connected with those debts. The protected creditor claim covers only descendants born or adopted before that date.
+An **avyavaharika debt** (one arising from immoral or illegal conduct) was excluded. The court examined how the debt arose.
 
-**Conclusion:** A child need not repay a recent parental loan merely because of family ties. Check any guarantee (promise to pay on default) or claim against property inherited from the borrower separately.
+### 2. S. M. Jakati v. S. M. Borkar — Supreme Court, 1958 (AIR 1959 SC 282)
+
+- **Facts:** A father incurred liability through negligence as a managing director. His sons challenged the sale of family property.
+- **Judgment:** The Court rejected the challenge. Negligence on these facts did not make the debt immoral.
+- **Principle:** A financial loss does not by itself establish immorality.
+
+### 3. Present law — Section 6(4), Hindu Succession Act
+
+1. For debts incurred on or after **9 September 2005**, creditors cannot recover from descendants solely on pious obligation.
+2. For debts contracted earlier, the proviso preserves qualifying creditor rights and transfers made in respect of those debts under the old rules. The saved creditor claim concerns descendants born or adopted before that date.
+
+**Conclusion:** Raj need not repay his father’s 2018 loan merely because he is his son. A guarantee or claim against inherited assets is a separate matter.
 
 ### Illustration
 
-Ravi never guaranteed his father’s 2018 loan. The lender cannot make Ravi pay simply because he is the borrower’s son.
+Raj never guaranteed his father’s 2018 loan. The lender cannot make Raj pay simply because he is the borrower’s son.
 
 ```text
            9 SEP 2005
@@ -1988,16 +2165,20 @@ Ravi never guaranteed his father’s 2018 loan. The lender cannot make Ravi pay 
 Earlier debts  │   2018 loan
 ───────────────┼────────●───────
                │        │
-Check saved    │  Ravi gave no
+Check saved    │  Raj gave no
 rights and     │  guarantee.
 old defences   │        ↓
                │  Being a son
                │  is not enough.
 ```
 
-**Hindi cue:** Sirf beta hona kaafi nahi. (Being a son alone is insufficient.)
+> **Remember Jakati:** *Nuksaan hua, par karz anaitik nahin tha.* (There was a loss, but the debt was not immoral.) Use Section 6(4), not the old judgment, for a new debt.
 
-> **Golden line:** Check the date of the debt, not the date of suit alone.
+### Recall · outside the exam answer
+
+**Memory trick:** Sirf beta hona kaafi nahi. (Being a son alone is insufficient.)
+
+**Golden line:** Check the date of the debt, not the date of suit alone.
 
 **Exam tip:** Continue with 5.2.2B. The two explanations together answer Summer 2025 Q3.
 
@@ -2011,11 +2192,13 @@ old defences   │        ↓
 
 # 5.2.2B — Doctrine of relation back: second half of the combined question
 
-**5 marks (inferred, part 2 of 2)** · Sony p. 96 · related heading(s)
+**5 marks (inferred, part 2 of 2)** · Sony p. 96 · related heading(s) · **Study question 14(ii)**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Summer 2025 Q3 | 3. Explain doctrine of pious obligation and doctrine of relation back. |
+
+**Summer 2025 Q3:** This is the second part, after [pious obligation](#a5-2-2a).
 
 ### What does this question mean?
 
@@ -2040,15 +2223,23 @@ to the husband’s death   from adoption in 2010
 
 **Section 12(c):** The adoption cannot undo ownership that already passed. Raj may later inherit from Priya. That would be a new succession, not a reopening of the first one.
 
-## Examination answer · 168 words
+## Examination answer · 190 words
 
-**1. Historical meaning.** Under the old law, a widow might adopt a son years after her husband died. Relation back was a legal fiction (an assumption the law treated as true). The law could treat the son as having joined the family when the husband died. This continued the family line and could, within limits, affect inheritances between death and adoption.
+### 1. Traditional rule
 
-**2. Today’s law.** Section 12 of the Hindu Adoptions and Maintenance Act, 1956 gives a clear starting date. The child becomes the adoptive parent’s child for all purposes on the adoption date. The new family ties replace birth-family ties, except where the Act keeps them.
+Under older Hindu law, a widow might adopt a son several years after her husband died. The doctrine of **relation back** treated the son, for certain purposes, as having entered the family when the husband died. This legal fiction (an assumption made by law) could affect property that passed between the death and the adoption.
 
-**3. Protection of vested property.** Section 12(c) prevents adoption from taking away an estate already vested in someone (property already legally theirs). The child may still inherit later in the adoptive family. Under clause (b), the child keeps property already owned, along with duties attached to it.
+### 2. Present rule — Section 12
 
-**Conclusion:** Adoption under the Act creates family ties from that date. It does not generally undo earlier inheritances.
+Under the Hindu Adoptions and Maintenance Act, 1956, the child joins the adoptive family **from the adoption date**. The new family ties generally replace the birth-family ties, subject to three safeguards:
+
+1. **Section 12(a):** The child cannot marry someone whom the birth-family rules prohibited the child from marrying.
+2. **Section 12(b):** Property already owned by the child remains with the child, along with any obligations attached to it.
+3. **Section 12(c):** The adoption cannot divest another person (take away property already legally theirs).
+
+### 3. Illustration and conclusion
+
+Priya inherited a house in 2002 and adopted Raj in 2010. Raj became her son in 2010. He cannot reopen the 2002 inheritance. If Priya later dies without a will, Raj may inherit what she then owns under Sections 15 and 16 of the Hindu Succession Act. That is a new succession, not relation back.
 
 ### Illustration
 
@@ -2066,13 +2257,22 @@ A widow inherits property in 2002 and adopts a child in 2010. She keeps the prop
    the child may inherit.
 ```
 
-**Hindi cue:** Naya rishta, purana haq surakshit. (New relationship, vested rights protected.)
+### Summer 2025 Q3 · keep both dates straight
 
-> **Golden line:** Adoption gives the child a place in the family without taking away someone else’s existing property.
+| Doctrine | Date to check | Result |
+|---|---|---|
+| [Pious obligation](#a5-2-2a) | Date of borrowing | From 9 September 2005, being a descendant alone does not make the debt recoverable. |
+| [Relation back](#a5-2-2b) | Date of adoption | The child joins the family then. Existing ownership stays protected. |
+
+### Recall · outside the exam answer
+
+**Memory trick:** Naya rishta, purana haq surakshit. (New relationship, vested rights protected.)
+
+**Golden line:** Adoption gives the child a place in the family without taking away someone else’s existing property.
 
 **Exam tip:** Read with 5.2.2A. Apply the distinction to the widow problem immediately following.
 
-**30-second revision:** Old law could look back to the husband’s death. HAMA §12 starts at adoption. Section 12(c) protects existing ownership.
+**30-second revision:** Old law could look back to the husband’s death. HAMA Section 12 starts at adoption. Section 12(c) protects existing ownership.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
 
@@ -2082,7 +2282,7 @@ A widow inherits property in 2002 and adopts a child in 2010. She keeps the prop
 
 # 5.2.2C — Widow inherits in 2002 and adopts in 2010
 
-**10 marks** · Sony pp. 68, 69, 96 · related heading(s) · November scheme unprinted
+**10 marks** · Sony pp. 68, 69, 96 · related heading(s) · November scheme unprinted · **Study question 15**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -2097,44 +2297,61 @@ Can adoption change who inherited from the husband in 2002? Can the son later in
 **The widow inherited in 2002 and adopted a son in 2010.** For illustration, call them Priya and Raj and value her property at ₹12 lakh. Assume a valid adoption.
 
 ```text
-             PRIYA’S ₹12 LAKH
-           What is Raj claiming?
-                     │
-         ┌───────────┴───────────┐
-         ↓                       ↓
-      IN 2010            LATER INHERITANCE
-   A share just        Priya dies intestate
-because of adoption       still owning it
-         ↓                       ↓
-No immediate share    If Raj alone qualifies
-    Raj gets ₹0         in the first group,
-                         he gets ₹12 lakh
+         2002 · PRIYA INHERITS ₹12 LAKH
+                         ↓
+             2010 · PRIYA ADOPTS RAJ
+                         ↓
+         Section 12(c) · Raj gets ₹0 now
+                         │
+         Priya later dies without a will
+              still owning ₹12 lakh
+                         │
+            ┌────────────┴─────────────┐
+            ↓                          ↓
+   Raj is the only heir       Only Raj and a daughter
+   in the first group         qualify in that group
+            ↓                          ↓
+     Raj ₹12 lakh                ₹6 lakh each
+         100%                       50% each
 ```
 
 **Keep the events separate:** Section 12(c) protects Priya’s existing ownership. Sections 15–16 of the Hindu Succession Act govern her later intestacy. A valid sale removes the asset from her estate. A valid will controls what it covers.
 
-## Examination answer · 398 words
+## Examination answer · 418 words
 
-**1. Facts.** A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. Assume the adoption was valid and the property vested in her (became hers by law). Nothing says she has died, made a will or transferred the property.
+### 1. Facts
 
-**2. Issues.** Who owned the property when the husband died? Could the adoption change that ownership eight years later? A separate question arises if the widow dies: can the adopted son inherit from her?
+A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. Assume the adoption was valid and the property vested in her (became hers by law). Nothing says she has died, made a will or transferred the property.
 
-**3. Title in 2002.** Section 14(1) of the Hindu Succession Act, 1956 generally gives a Hindu woman full ownership of property she possesses through ordinary inheritance. The widow owned her share outright from her husband’s death. Nothing suggests a new grant limiting her rights under Section 14(2). If others also inherited, their shares did not become hers.
+### 2. Issues
 
-**4. Adoption in 2010.** Under Section 12 of the Hindu Adoptions and Maintenance Act, the boy became her son from the adoption date. Clause (c) prevents divesting (taking away ownership that someone already acquired). The son cannot ask to divide his father’s estate again as if the adoption happened before 2002. Adoption alone also gives him no immediate share in his mother’s separate property.
+Who owned the property when the husband died? Could the adoption change that ownership eight years later? A separate question arises if the widow dies: can the adopted son inherit from her?
 
-**5. Can the widow still sell the property?** Under Section 13 of the adoption law, she can transfer her property unless an agreement says otherwise. She can sell it or give it away during her life. She may also leave it by will. Her son cannot inherit an asset she lawfully gave someone else.
+### 3. Title in 2002
 
-**6. If she later dies intestate.** If no effective will covers the property, apply Section 15(1)(a) with Section 16. The adopted son inherits alongside any other eligible heirs in the first entry. Section 15(2)(b) sometimes sends property inherited from a husband to his heirs. This requires that no son, daughter or child of a predeceased son or daughter survives the widow. If her adopted son survives her, that exception cannot apply.
+Section 14(1) of the Hindu Succession Act, 1956 generally gives a Hindu woman full ownership of property she possesses through ordinary inheritance. The widow owned her share outright from her husband’s death. Nothing suggests a new grant limiting her rights under Section 14(2). If others also inherited, their shares did not become hers.
 
-### 7. Sawan Ram v. Kalawanti (1967)
+### 4. Adoption in 2010
 
-- **Facts:** A widow adopted a boy. Was he also the son of her late husband?
-- **Judgment:** The Supreme Court said yes. The boy became the adopted son of her late husband as well.
+Under Section 12 of the Hindu Adoptions and Maintenance Act, the boy became her son from the adoption date. Clause (c) prevents divesting (taking away ownership that someone already acquired). The son cannot ask to divide his father’s estate again as if the adoption happened before 2002. Adoption alone also gives him no immediate share in his mother’s separate property.
+
+### 5. Can the widow still sell the property?
+
+Under Section 13 of the adoption law, she can transfer her property unless an agreement says otherwise. She can sell it or give it away during her life. She may also leave it by will. Her son cannot inherit an asset she lawfully gave someone else.
+
+### 6. If she later dies intestate
+
+If no effective will covers the property, apply Section 15(1)(a) with Section 16. The adopted son inherits alongside any other eligible heirs in the first entry. Section 15(2)(b) sometimes sends property inherited from a husband to his heirs. This requires that no son, daughter or child of a predeceased son or daughter survives the widow. If her adopted son survives her, that exception cannot apply.
+
+### 7. Sawan Ram v. Kala Wanti (1967) — Supreme Court
+
+- **Facts:** Bhagwani, a widow, adopted Deep Chand. His place in her late husband’s family was disputed.
+- **Judgment:** The Supreme Court held that Deep Chand became the son of her late husband as well.
 - **Principle:** Adoption creates family ties. Under Section 12(c) of the Hindu Adoptions and Maintenance Act, it does not take away property another person already owns.
 
-> **Memory Trick:** *Naya rishta, purana haq barkaraar.* (New family ties do not erase earlier rights.)  
-> **Golden Line:** Adoption changes family status without reopening ownership already settled.
+### 8. Illustration
+
+Suppose Priya still owns property worth ₹12 lakh when she dies without a will. If Raj is her only first-group heir, he takes all ₹12 lakh. If Raj and one daughter are the only first-group heirs, each takes ₹6 lakh.
 
 **Conclusion:** The 2010 adoption leaves the 2002 inheritance intact. The son may later inherit from his mother in his own right.
 
@@ -2160,9 +2377,14 @@ Suppose the widow dies without a will and still owns the property. If her son al
                       that asset
 ```
 
-**Hindi cue:** Abhi hissa nahi, baad mein viraasat mumkin. (No immediate share; inheritance may arise later.)
+> **Memory Trick:** *Naya rishta, purana haq barkaraar.* (New family ties do not erase earlier rights.)  
+> **Golden Line:** Adoption changes family status without reopening ownership already settled.
 
-> **Golden line:** Name the owner and the date: the husband’s estate in 2002 or the widow’s estate later?
+### Recall · outside the exam answer
+
+**Memory trick:** Abhi hissa nahi, baad mein viraasat mumkin. (No immediate share; inheritance may arise later.)
+
+**Golden line:** Name the owner and the date: the husband’s estate in 2002 or the widow’s estate later?
 
 **Exam tip:** The adoption date is not the widow’s death date. Avoid assuming a future event has occurred.
 
@@ -2176,7 +2398,7 @@ Suppose the widow dies without a will and still owns the property. If her son al
 
 # 5.2.3 — Maintenance of a wife and her right to live separately
 
-**10 marks** · Sony pp. 97, 100 · related heading(s) · November scheme unprinted
+**10 marks** · Sony pp. 97, 100 · related heading(s) · November scheme unprinted · **Study questions 16–17**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -2209,29 +2431,42 @@ reasonable fear of harm   Hindu by conversion
 
 **On Priya’s facts:** Leaving to escape harm can be justified. Check desertion, deliberate neglect and other statutory grounds separately. Section 18(3) also lists unchastity as a bar to separate residence and maintenance.
 
-## Examination answer · 406 words
+## Examination answer · 396 words
 
-**1. Meaning.** Maintenance means more than money for food. Under Section 3(b) of the Hindu Adoptions and Maintenance Act, 1956, it includes food, clothing, housing, education, medical care and treatment. For an unmarried daughter, it also includes reasonable expenses connected with her marriage.
+### 1. Meaning of maintenance
 
-**2. General right.** Subject to the Act, Section 18(1) gives a Hindu wife a right to maintenance from her husband during her lifetime. It covers marriages before and after the Act came into force. The marriage must still exist. After divorce, a former spouse must look to the laws that apply after the marriage ends.
+Maintenance means providing the necessities of life, not merely giving money for food. Under Section 3(b) of the Hindu Adoptions and Maintenance Act, 1956, it includes food, clothing, residence, education, medical attendance and treatment. For an unmarried daughter it also includes reasonable marriage expenses.
 
-**3. Desertion.** A wife may live apart if her husband deserts her (abandons her without reasonable cause and without her consent or against her wishes). Deliberately neglecting her also counts. Unlike a divorce claim based on desertion, she need not wait two years to claim maintenance.
+### 2. Wife’s right — Section 18(1)
 
-**4. Cruelty.** She may live apart if his cruelty gives her reasonable grounds to fear harm from living with him. Threats, injuries or repeated abuse may explain why she fears for her safety. An ordinary disagreement does not necessarily justify living apart.
+A Hindu wife is entitled to maintenance from her husband during her lifetime, subject to the Act. The marriage may have taken place before or after the Act commenced. Section 18 applies while the marriage continues. A divorced woman must rely on remedies available after divorce.
 
-**5. Other relationships.** She may live apart if her husband has another living wife. The Act also mentions a concubine (a woman in an ongoing sexual relationship with him outside marriage). He may keep her in the same house as his wife, or regularly live with her elsewhere. Suspicion alone does not prove either situation.
+### 3. When may she live separately? — Section 18(2)
 
-**6. Conversion and other justifying causes.** She may live apart if her husband changes religion and ceases to be Hindu. The court may also accept another sufficient reason for living separately. In 2019, Parliament removed leprosy as a separate ground. It no longer appears in the current list.
+1. **Desertion — clause (a):** The husband abandons her without reasonable cause and without her consent or against her wishes. Wilful neglect also counts. She need not wait for the two-year period applicable to divorce for desertion.
+2. **Cruelty — clause (b):** His conduct creates a reasonable fear that living with him will be harmful or injurious. Repeated assaults or serious threats may justify leaving.
+3. **Another wife — clause (d):** The husband has another wife living. This ground does not itself validate a prohibited second marriage.
+4. **Concubine — clause (e):** He keeps a concubine (a woman with whom he has a continuing sexual relationship outside marriage) in the same house as his wife, or habitually lives with her elsewhere.
+5. **Husband’s conversion — clause (f):** He ceases to be Hindu by converting to another religion.
+6. **Other sufficient cause — clause (g):** Another serious reason may justify separate residence. The court considers the facts of the particular case.
 
-**7. Restrictions.** Section 18(3) sets two limits. A wife cannot claim separate residence and support under this section if she is unchaste (sexually unfaithful) or converts out of Hinduism. Compare the effects: his conversion may justify her living apart. Her conversion can defeat this claim.
+Former clause (c), relating to leprosy, was removed in 2019. It is not a current independent ground.
 
-**8. Amount.** Under Section 23, the court considers both parties’ social position and the wife’s reasonable needs. It checks why she lives apart, what she owns and earns, and how many people are entitled to support. Section 25 allows a change in the amount if circumstances change significantly.
+### 4. When can she lose this claim? — Section 18(3)
 
-**Conclusion:** A wife with a recognised reason to live apart may keep her right to support. First decide whether she qualifies. The law does not fix a percentage of her husband’s income.
+A wife cannot demand separate residence and maintenance under this section if she is unchaste (sexually unfaithful) or ceases to be Hindu by conversion. The husband’s conversion and the wife’s conversion therefore have different effects.
+
+### 5. Amount and variation — Sections 23 and 25
+
+The court considers the parties’ position, her reasonable needs, justification for living apart, property, income and the number of people entitled to maintenance. A small income does not automatically decide her claim. The court compares her resources with her reasonable needs. It can examine evidence of rent, medical expenses, living costs and what each side earns. There is no universal salary percentage. A material change in circumstances can justify revising the amount.
+
+**Illustration:** Priya leaves after repeated assaults. Her husband cannot defeat her claim merely by saying that she left the house.
+
+**Conclusion:** The reason for living separately matters more than the fact of separation alone.
 
 ### Illustration
 
-Priya leaves home after repeated assaults. If she proves reasonable fear of injury, her husband cannot defeat her §18 claim simply by saying she left.
+Priya leaves home after repeated assaults. If she proves reasonable fear of injury, her husband cannot defeat her Section 18 claim simply by saying she left.
 
 ```text
           Assaults at home
@@ -2247,17 +2482,30 @@ Priya leaves home after repeated assaults. If she proves reasonable fear of inju
  may be justified   another ground
         └────────┬────────┘
                  ↓
-      Check §18(3) bars before
-    assessing support under §23.
+   Check Section 18(3) bars before
+assessing support under Section 23.
 ```
 
-**Hindi cue:** Alag rehne ki wajah dekho. (Examine why she lives apart.)
+### Remember the six grounds · D–C–W–C–C–O
 
-> **Golden line:** The reason for separation can preserve the right to maintenance.
+**D**esertion · **C**ruelty · another **W**ife · **C**oncubine · **C**onversion of the husband · **O**ther just cause.
 
-**Exam tip:** For HAMA, start with §§3(b), 18 and 23. Compare different Acts only if the question asks about several ways to claim support.
+| Who ceases to be Hindu by conversion? | Effect on separate residence and maintenance |
+|---|---|
+| Husband | The wife may live separately and claim support under Section 18(2)(f). |
+| Wife | Section 18(3) bars this claim. |
 
-**30-second revision:** Desertion, cruelty, another living wife, concubine, husband’s conversion or another good reason. Then check §18(3).
+**Compare:** [Wife’s rights under four different laws](#a5-2-3c).
+
+### Recall · outside the exam answer
+
+**Memory trick:** Alag rehne ki wajah dekho. (Examine why she lives apart.)
+
+**Golden line:** The reason for separation can preserve the right to maintenance.
+
+**Exam tip:** For HAMA, start with Sections 3(b), 18 and 23. Compare different Acts only if the question asks about several ways to claim support.
+
+**30-second revision:** Desertion, cruelty, another living wife, concubine, husband’s conversion or another good reason. Then check Section 18(3).
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Tulasamma](https://indiankanoon.org/doc/485394/) · [Quick sheet](#sheet)
 
@@ -2267,11 +2515,13 @@ Priya leaves home after repeated assaults. If she proves reasonable fear of inju
 
 # 5.2.3A — Widowed daughter-in-law: maintenance from father-in-law
 
-**5 marks (inferred, part 1 of 2)** · Sony p. 97 · related heading(s)
+**5 marks (inferred, part 1 of 2)** · Sony p. 97 · related heading(s) · **Study question 18(i)**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Summer 2025 Q9 | 9. Write notes on the following :   (i) Maintenance of a widowed daughter-in-law   (ii) “Dependents” under Hindu Adoptions and Maintenance Act |
+
+**Summer 2025 Q9:** Write this and [the nine categories of dependants](#a5-2-4) together.
 
 ### What does this question mean?
 
@@ -2296,21 +2546,31 @@ Pension alone does not    Check his means from
 
 **The duty is limited.** Need alone is not enough. Look for means from the qualifying property in his possession. The obligation ends if Meera remarries.
 
-## Examination answer · 173 words
+## Examination answer · 187 words
 
-**1. Rule.** A Hindu widow may ask her father-in-law for maintenance (financial support). Section 19 of the Hindu Adoptions and Maintenance Act, 1956 sets the conditions. The father-in-law does not automatically take over his son’s duty when his son dies.
+### 1. Rule
 
-**2. What can she use first?** Check her earnings and property. If she has no property, check her husband’s estate (what he left) and support from her father or mother. Also check her son or daughter and either child’s estate. She can claim only what these sources cannot cover.
+A Hindu widow may ask her father-in-law for maintenance (financial support). Section 19 of the Hindu Adoptions and Maintenance Act, 1956 sets the conditions. The father-in-law does not automatically take over his son’s duty when his son dies.
 
-**3. Where must the money come from?** Under Section 19(2), the father-in-law must have the means to pay from coparcenary property in his possession. This is joint property in which certain family members have rights by birth. She must not have received a share from it. His salary alone is not enough.
+### 2. What can she use first?
 
-**4. Duration.** The father-in-law’s duty ends if the widow remarries.
+Check her earnings and property. If she has no property, check her husband’s estate (what he left) and support from her father or mother. Also check her son or daughter and either child’s estate. She can claim only what these sources cannot cover.
+
+### 3. Where must the money come from?
+
+Under Section 19(2), the father-in-law must have the means to pay from coparcenary property in his possession. This is joint property in which certain family members have rights by birth. She must not have received a share from it. His salary or private pension alone is not enough.
+
+### 4. Duration
+
+The father-in-law’s duty ends if the widow remarries.
+
+**Illustration:** Meera receives no support from the other sources. If her father-in-law holds qualifying family farmland, the court examines the income available from it.
 
 **Conclusion:** Show what the widow needs, why other sources fall short and which joint property qualifies. A claim against heirs after a death follows different rules.
 
 ### Illustration
 
-A father-in-law receives a private pension but holds no qualifying coparcenary property. The widow’s need alone cannot make him pay from that pension under §19(2).
+A father-in-law receives a private pension but holds no qualifying coparcenary property. The widow’s need alone cannot make him pay from that pension under Section 19(2).
 
 ```text
     Widow cannot meet her needs
@@ -2323,14 +2583,16 @@ A father-in-law receives a private pension but holds no qualifying coparcenary p
 │  Qualifying joint property   NO │
 └─────────────────────────────────┘
                  ↓
-      §19(2): no claim against
+   Section 19(2): no claim against
         that pension alone.
      Remarriage ends this duty.
 ```
 
-**Hindi cue:** Zaroorat aur sahi sampatti, dono chahiye. (Both need and a qualifying fund matter.)
+### Recall · outside the exam answer
 
-> **Golden line:** Under Section 19, check both the widow’s need and the father-in-law’s joint property.
+**Memory trick:** Zaroorat aur sahi sampatti, dono chahiye. (Both need and a qualifying fund matter.)
+
+**Golden line:** Under Section 19, check both the widow’s need and the father-in-law’s joint property.
 
 **Exam tip:** Pair this with 5.2.4 for Summer 2025 Q9. State that the widow must not have received a share of the qualifying property.
 
@@ -2370,13 +2632,55 @@ May claim from    May claim to the   Check unmet needs
 
 **Section 20(3):** Rita’s claim does not fail merely because she is an adult. An aged or infirm parent can also qualify, including a childless stepmother.
 
-## Examination answer · 169 words
+## Examination answer · 170 words
 
-**1. Section 20.** During life, a Hindu must support children born within or outside marriage and aged or infirm parents (parents weakened by illness or disability). A minor child (under eighteen) may claim from either parent. Section 20 includes a childless stepmother as a parent.
+### 1. Section 20
 
-**2. Extended obligation.** Under Section 20(3), an unmarried daughter may claim even after turning eighteen. She must show that her earnings or property cannot support her. An aged or infirm parent must meet the same test. Under Section 3(b), maintenance also covers an unmarried daughter’s reasonable marriage expenses.
+Under Section 20 of the Hindu Adoptions and Maintenance Act, 1956, a Hindu during life must support children born within or outside marriage and aged or infirm parents (parents weakened by illness or disability). A minor child (under eighteen) may claim from either parent. Section 20 includes a childless stepmother as a parent.
 
-### 3. Abhilasha v. Parkash (2020)
+### 2. Extended obligation
+
+Under Section 20(3), an unmarried daughter may claim even after turning eighteen. She must show that her earnings or property cannot support her. An aged or infirm parent must meet the same test. Under Section 3(b), maintenance also covers an unmarried daughter’s reasonable marriage expenses.
+
+### 3. Illustration
+
+Rita turns eighteen, remains unmarried and has no income or assets to meet her basic needs. Her father argues that every duty ended on her birthday. Section 20(3) allows her to establish a continuing maintenance claim. She must show the shortfall. A separate summary claim under criminal procedure has different conditions for adult children.
+
+**Conclusion:** Check who is claiming, their age and means, and which law applies before deciding that support ends.
+
+### Illustration
+
+Rita is twenty, unmarried and unable to support herself. Turning eighteen did not by itself end her right to claim under HAMA Section 20(3).
+
+```text
+RITA
+  ├─ Under 18 · Section 20(2)
+  │  Claim as a minor
+  │
+  └─ Now 20 · Section 20(3)
+     Unmarried?              Yes
+     No means of support?    Yes
+              ↓
+     She may still claim.
+
+Section 20(3) also covers an aged or
+infirm parent without means.
+```
+
+### Recall · outside the exam answer
+
+**Memory trick:** Umar ke saath kanooni raasta bhi dekho. (Check the legal route as well as age.)
+
+**Golden line:** Turning eighteen does not end every right to maintenance under personal law.
+
+**Exam tip:** Support under Section 20(3) of the Hindu Adoptions and Maintenance Act is not automatic eligibility for an adult under Section 144 of the BNSS.
+
+**30-second revision:** Child; unmarried daughter; parent; childless stepmother; right forum.
+
+<details>
+<summary>Optional case for reference · Abhilasha v. Parkash (2020)</summary>
+
+**Abhilasha v. Parkash (2020) — Supreme Court**
 
 - **Facts:** An unmarried daughter asked for maintenance after turning eighteen under the former Section 125 CrPC.
 - **Judgment:** The Supreme Court dismissed her appeal but left her free to apply under Section 20(3) of the Hindu Adoptions and Maintenance Act.
@@ -2385,34 +2689,7 @@ May claim from    May claim to the   Check unmet needs
 > **Memory Trick:** *Haq hai toh sahi dhaara chuno.* (Choose the right section for the claim.)  
 > **Golden Line:** A right under Section 20(3) does not automatically give relief under the old Section 125.
 
-**Conclusion:** Check who is claiming, their age and means, and which law applies before deciding that support ends.
-
-### Illustration
-
-Rita is twenty, unmarried and unable to support herself. Turning eighteen did not by itself end her right to claim under HAMA §20(3).
-
-```text
-RITA
-  ├─ Under 18 · §20(2)
-  │  Claim as a minor
-  │
-  └─ Now 20 · §20(3)
-     Unmarried?              Yes
-     No means of support?    Yes
-              ↓
-     She may still claim.
-
-§20(3) also covers an aged or
-infirm parent without means.
-```
-
-**Hindi cue:** Umar ke saath kanooni raasta bhi dekho. (Check the legal route as well as age.)
-
-> **Golden line:** Turning eighteen does not end every right to maintenance under personal law.
-
-**Exam tip:** Abhilasha does not mean that every adult daughter automatically qualifies for support under the BNSS.
-
-**30-second revision:** Child; unmarried daughter; parent; childless stepmother; right forum.
+</details>
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Quick sheet](#sheet)
 
@@ -2422,7 +2699,7 @@ infirm parent without means.
 
 # 5.2.3C — Maintenance of a Hindu wife across different statutes
 
-**10 marks** · Sony pp. 97, 102, 27 · related heading(s)
+**10 marks** · Sony pp. 97, 102, 27 · related heading(s) · **Study questions 19–20**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -2431,64 +2708,77 @@ infirm parent without means.
 
 ### What does this question mean?
 
-Is the wife asking for support during marriage, during a case or after an order? Has she faced neglect or domestic violence?
+1. Which law applies during marriage, during a court case, or after a decree?
+2. What if the wife faces neglect or violence?
+3. Can two courts award money for the same expense?
 
 **One-tree revision · 5.2.3C**
 
-**Priya already receives monthly support under a Magistrate’s order.** She now needs money for a marriage case. Which law fits each request?
+**Priya already receives monthly support under a Magistrate’s order.** She now needs money for a marriage case. Which law fits each request? Numbers in the tree are section numbers.
 
 ```text
-              ONE WIFE · DIFFERENT CLAIMS
-                           │
-        ┌──────────────────┼───────────────────┐
-        ↓                  ↓                   ↓
-ONGOING MARRIAGE     PENDING CASE       DECREE OR LATER
-   Section 18         Section 24          Section 25
-  Adoptions and   Hindu Marriage Act  Hindu Marriage Act
- Maintenance Act           │                   │
-        ↓                  ↓                   ↓
- Wife’s support     Interim support       Longer-term
-                    and legal costs         support
+                    WHAT DOES PRIYA NEED?
+                              │
+      ┌───────────┬───────────┼───────────┬───────────┐
+      ↓           ↓           ↓           ↓           ↓
+  Marriage     Pending      Decree      Neglect    Violence
+  continues     case       or later    or refusal   losses
+      ↓           ↓           ↓           ↓           ↓
+   HAMA 18     HMA 24      HMA 25     BNSS 144   DV Act 20
+      ↓           ↓           ↓           ↓           ↓
+   Support    Costs and   Longer-term   Summary    Monetary
+              support       support      relief     relief
+      └───────────┴───────────┼───────────┴───────────┘
+                              ↓
+       Disclose earlier orders. Adjust any overlap.
 ```
 
 **Disclose the earlier order.** Section 24 covers help during the case. Section 25 covers help at the decree or later. For neglect, check Section 144 of the Bharatiya Nagarik Suraksha Sanhita. For domestic violence, check Section 20 of the Domestic Violence Act. Courts consider overlap before fixing any extra amount.
 
-## Examination answer · 414 words
+## Examination answer · 403 words
 
-**1. Meaning.** Maintenance means support for basic needs such as food, clothes, housing and medical care. The law a wife should use depends on what happened and when she needs help.
+### 1. Meaning
 
-**2. During marriage — Section 18 HAMA.** A Hindu wife can claim support from her husband during her lifetime while the marriage continues. Living apart may be justified by desertion, deliberate neglect or cruelty that makes her reasonably fear harm. Other grounds include another living wife, his conversion out of Hinduism or another good reason.
+Maintenance provides financial support for needs such as food, clothing, housing and medical care. A Hindu wife may have more than one legal remedy. The correct provision depends on her marital status, the proceedings and the reason she needs support.
 
-The Act also mentions a concubine (a woman in a continuing sexual relationship with the husband outside marriage). He keeps her in the same house as his wife or regularly lives with her elsewhere. Under Section 18(3), unchastity or the wife’s conversion out of Hinduism bars this separate residence and support claim.
+### 2. During marriage — Section 18, Hindu Adoptions and Maintenance Act, 1956
 
-**3. While the case continues.** Section 24 of the Hindu Marriage Act helps either spouse whose income is not enough. The court checks both incomes. It can order monthly support and necessary legal expenses so that the spouse can take part in the case.
+1. While the marriage continues, the husband must maintain his wife subject to the Act. She can live separately for desertion, wilful neglect, cruelty creating reasonable fear of harm, another living wife, the husband’s conversion out of Hinduism or another justifying cause.
+2. His keeping a concubine in her house or habitually living with one elsewhere is also a ground. Section 18(3) bars this separate claim for unchastity or the wife’s conversion out of Hinduism. Section 23 guides the amount.
 
-**4. At the decree or later.** Under Section 25, either spouse may ask for permanent alimony (longer-term support). The court considers both parties’ finances, property, conduct and other facts. It can award a single sum or regular payments. It may change the order if circumstances change.
+### 3. During a marriage case — Section 24, Hindu Marriage Act, 1955
 
-**5. A quicker remedy.** Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 corresponds to former Section 125 CrPC. A husband has enough money but neglects or refuses to support a wife who cannot support herself. A Magistrate may order him to pay. This includes a divorced wife who has not remarried. Interim support is possible. Check the legal restrictions and whether the old law still governs an earlier case.
+Either spouse may apply for **maintenance pendente lite** (support while the case is pending) if independent income is insufficient for support and necessary case expenses. The court considers both incomes. It may order monthly support and litigation expenses. A wife need not be completely without income.
 
-**6. Domestic violence.** Section 20 of the Protection of Women from Domestic Violence Act, 2005 covers financial relief. A Magistrate may award money for losses caused by the violence. This can include maintenance for the woman and her children. A residence order protects housing separately.
+### 4. At the decree or later — Section 25, Hindu Marriage Act
 
-### 7. Rajnesh v. Neha (2020)
+Either spouse may seek **permanent alimony** (longer-term support) as a lump sum or regular payments. The court considers income, property, conduct and other circumstances. Changed circumstances or remarriage can justify varying or cancelling the order on application.
 
-- **Facts:** A wife and child sought maintenance. The dispute showed how delays and overlapping claims could cause unfairness.
-- **Judgment:** The Supreme Court required financial disclosure. Parties must reveal earlier claims and orders so the court can consider adjusting the amount.
-- **Principle:** Different laws may offer support, but the same need should not be paid for twice.
+### 5. Neglect or refusal — Section 144, BNSS
 
-> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
-> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
+For new proceedings from 1 July 2024, Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 corresponds to former Section 125 of the Code of Criminal Procedure. Saved older proceedings continue under the old law. If a husband with sufficient means neglects or refuses to maintain a wife unable to maintain herself, she may obtain monthly or interim support. This includes a divorced wife who has not remarried. During marriage, check Section 144(4): living in adultery, refusing to live with the husband without sufficient reason, or separating by mutual consent can bar this remedy.
 
-**Conclusion:** Choose the right section and prove the facts it requires. Disclose earlier orders so the court can set a fair amount.
+### 6. Domestic violence — Section 20
+
+Under the Protection of Women from Domestic Violence Act, 2005, a Magistrate may award monetary relief for losses from domestic violence, including maintenance for the woman and her children. Sections 17 and 19 deal separately with residence.
+
+### 7. Rajnesh v. Neha (2020) — Supreme Court
+
+- **Facts:** A wife and child claimed maintenance. Delay and overlapping remedies raised practical difficulties.
+- **Judgment:** The Court directed financial disclosure, disclosure of earlier orders and consideration of adjustment. Maintenance should ordinarily run from the application date.
+- **Principle:** Different remedies can coexist without double recovery for the same need.
+
+**Conclusion:** Priya may seek litigation expenses despite an existing maintenance order. She must disclose it so the court can assess any unmet need.
 
 ### Illustration
 
-Priya already gets monthly support under a Magistrate’s order. She tells the court when she applies under §24. The court checks whether she needs any extra help.
+Priya already gets monthly support under a Magistrate’s order. She tells the court when she applies under Section 24 of the Hindu Marriage Act. The court checks whether she needs any extra help.
 
 ```text
 ●  Magistrate orders support.
 │  Priya already receives it.
 │
-●  Priya also applies under §24.
+●  Priya applies under HMA Section 24.
    She discloses the first order.
       Is any need still unmet?
                  │
@@ -2499,15 +2789,32 @@ Priya already gets monthly support under a Magistrate’s order. She tells the c
     extra help    for the same need
 ```
 
-**Hindi cue:** Raaste alag, ek hi kharche ka dohra bhugtan nahi. (Different routes do not justify duplicate payment.)
+### Remember 18 → 24 → 25 → 144 → 20
 
-> **Golden line:** First name the law. Then explain what the applicant must prove under it.
+| Situation | Provision |
+|---|---|
+| During marriage | HAMA Section 18 |
+| During matrimonial proceedings | HMA Section 24 |
+| At the decree or later | HMA Section 25 |
+| Neglect or refusal | BNSS Section 144 |
+| Domestic violence | DV Act Section 20 |
 
-**Exam tip:** For a general question about a wife’s maintenance, cover all four Acts. For HAMA alone, focus on §§18 and 23.
+**If asked about separate residence under HAMA alone**, use [Section 18 and its grounds](#a5-2-3).
+
+> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
+> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
+
+### Recall · outside the exam answer
+
+**Memory trick:** Raaste alag, ek hi kharche ka dohra bhugtan nahi. (Different routes do not justify duplicate payment.)
+
+**Golden line:** First name the law. Then explain what the applicant must prove under it.
+
+**Exam tip:** For a general question about a wife’s maintenance, cover all four Acts. For HAMA alone, focus on Sections 18 and 23.
 
 **30-second revision:** HAMA 18; HMA 24–25; BNSS 144; DV Act 20; Rajnesh disclosure.
 
-[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [DV Act §20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Quick sheet](#sheet)
+[Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS Section 144](https://indiankanoon.org/doc/82660350/) · [DV Act Section 20](https://indiankanoon.org/doc/485875/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Quick sheet](#sheet)
 
 [← 5.2.3B](#a5-2-3b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.4 · Who is a dependant?](#a5-2-4)
 
@@ -2515,16 +2822,18 @@ Priya already gets monthly support under a Magistrate’s order. She tells the c
 
 # 5.2.4 — Who are dependants under Section 21?
 
-**5 marks (inferred; also Q9 ii)** · Sony p. 99 · related heading(s) · November scheme unprinted
+**5 marks (inferred; also Q9 ii)** · Sony p. 99 · related heading(s) · November scheme unprinted · **Study questions 18(ii) & 21**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Summer 2025 Q9 | 9. Write notes on the following :   (i) Maintenance of a widowed daughter-in-law   (ii) “Dependents” under Hindu Adoptions and Maintenance Act |
 | November 2022 Q1(e) | (e) Dependents |
 
+**Two uses:** For Summer 2025 Q9 add this after [the widow’s claim](#a5-2-3a). For November 2022 Q1(e), write this part alone.
+
 ### What does this question mean?
 
-Which relatives does the Act count as dependants after a Hindu dies?
+Who qualifies after a Hindu dies? For this part, explain the list before discussing who pays.
 
 **One-tree revision · 5.2.4**
 
@@ -2546,43 +2855,57 @@ and her resources     create this right
 
 **Two checks:** Section 21 identifies qualifying relatives. Section 22 asks whether a dependant received a share of the estate and who inherited the property. Being a dependant is not the same as being an heir.
 
-## Examination answer · 182 words
+## Examination answer · 186 words
 
-**1. Meaning.** Section 21 of the Hindu Adoptions and Maintenance Act lists who counts as a dependant after a Hindu dies. A relative must fit a listed category. Need alone is not enough.
+### 1. Meaning
 
-**2. Immediate family.** The list names the deceased’s father, mother and widow. The widow qualifies until she remarries. It also includes a son under eighteen and an unmarried daughter.
+Section 21 of the Hindu Adoptions and Maintenance Act, 1956 lists the dependants of a deceased Hindu. Financial need alone is insufficient. A predeceased relative is one who died before that Hindu.
 
-**3. Descendants.** The list includes children of a predeceased son (one who died before the deceased). It also includes children of that son’s own predeceased son. Grandsons and great-grandsons qualify while minors, granddaughters and great-granddaughters while unmarried. Check support from their parents’ estates (assets left at death). For great-grandchildren, also check their paternal grandparents’ estates.
+### 2. Nine categories
 
-**4. Widowed relatives.** The list includes a widowed daughter, a son’s widow and the widow of a predeceased son’s son. Check each woman’s other sources of support. The son’s and grandson’s widows qualify only until remarriage.
+1. Father.
+2. Mother.
+3. Widow, until remarriage.
+4. A minor son, grandson through a predeceased son, or great-grandson through two predeceased sons in that line. Each qualifies only while a minor.
+5. An unmarried daughter, granddaughter or great-granddaughter in the corresponding branches, while unmarried.
+6. Widowed daughter, subject to the support conditions below.
+7. Son’s widow or widow of a predeceased son’s son, until remarriage and subject to available support.
+8. Minor son born outside marriage.
+9. Unmarried daughter born outside marriage.
 
-**5. Children born outside marriage.** Section 21 expressly includes a minor son and an unmarried daughter born outside marriage.
+### 3. Limits
 
-**Conclusion:** Section 21 identifies dependants. Section 22 decides who must support them from the estate.
+- For grandchildren, check both parents’ estates. For great-grandchildren, also check the paternal grandparents’ estates.
+- For the widows in categories 6 and 7, check the husband’s estate, children and their estates. For a widowed daughter also check her father-in-law, his father and their estates. For a grandson’s widow also check her father-in-law’s estate.
+- They qualify only to the extent that the specified sources fall short.
+
+**Conclusion:** Ram’s mother is listed; his cousin is not. Section 22 determines who must provide support.
 
 ### Illustration
 
 A cousin cannot qualify on need alone. A mother is on the list, but Section 22 still decides whether she can claim from the estate.
 
 ```text
-   Is the relative listed in §21?
+Is the relative listed in Section 21?
                  │
         ┌────────┴────────┐
       COUSIN            MOTHER
         ↓                 ↓
-  No. Need alone    Yes. Check §22
-  is not enough.   before an award.
+ No. Need alone    Yes. Section 22
+ is not enough.    tests the claim.
 
    Did she take an estate share?
      Who inherited the estate?
-   If eligible, assess under §23.
+If eligible, assess under Section 23.
 ```
 
-**Hindi cue:** Naam soochi mein, phir haq ki jaanch. (Check the list first, then the entitlement.)
+### Recall · outside the exam answer
 
-> **Golden line:** A dependant need not inherit. An heir need not pay from personal savings merely because they inherit.
+**Memory trick:** Naam soochi mein, phir haq ki jaanch. (Check the list first, then the entitlement.)
 
-**Exam tip:** Write both halves for Summer 2025 Q9. The November 2022 short note stands alone.
+**Golden line:** A dependant need not inherit. An heir need not pay from personal savings merely because they inherit.
+
+**Exam tip:** For Summer 2025 Q9, write this after 5.2.3A. For November 2022 Q1(e), this is the entire answer; you do not need to repeat the father-in-law question.
 
 **30-second revision:** Parents; widow; specified descendants; widowed relatives; outside-marriage children.
 
@@ -2594,7 +2917,7 @@ A cousin cannot qualify on need alone. A mother is on the list, but Section 22 s
 
 # 5.2.4A — Maintenance of dependants from the inherited estate
 
-**5 marks (inferred)** · Sony pp. 99, 100
+**5 marks (inferred)** · Sony pp. 99, 100 · **Study question 22**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -2606,7 +2929,7 @@ Who must support a dependant? Does one heir have to pay the whole amount?
 
 **One-tree revision · 5.2.4A**
 
-**Raj and Priya take ₹9 lakh under Ram’s will.** Geeta, Ram’s dependent mother, gets no share. Suppose the court fixes ₹9,000 monthly maintenance, with no exception affecting either beneficiary.
+**Ram’s adult children Raj and Priya take ₹9 lakh under Ram’s will.** Their grandmother Geeta, Ram’s dependent mother, gets no share. Suppose the court fixes ₹9,000 monthly maintenance, with no exception affecting either beneficiary.
 
 ```text
        SECTION 22 · DIVIDE BY VALUE
@@ -2624,17 +2947,27 @@ Two-thirds of estate   One-third of estate
 
 **Check:** ₹6,000 + ₹3,000 = ₹9,000. This is an example, not a fixed rate. Liability comes from the estate. Section 22(4) protects a beneficiary who is also a dependant in the circumstances it specifies.
 
-## Examination answer · 171 words
+## Examination answer · 189 words
 
-**1. Eligibility.** Section 21 lists the dependants of a Hindu who has died. They include parents and certain widowed, minor and unmarried relatives. Each must meet the conditions for their category.
+### 1. Eligibility
 
-**2. Section 22.** Heirs must maintain qualifying dependants from the estate (property the deceased left), subject to the Act. A dependant who received no share by will or intestate succession (inheritance without a will) may claim against those who took the estate. They do not owe unlimited support from personal savings.
+Section 21 of the Hindu Adoptions and Maintenance Act lists dependants. They include parents and certain widowed, minor and unmarried relatives. Each must meet the conditions for their category.
 
-**3. Contribution.** Each person pays in proportion to the value received. Section 22(4) protects a person who inherits but is also a dependant. They need not contribute if payment would leave them less than the maintenance they could receive.
+### 2. Section 22
 
-**4. Amount.** Under Section 23, the court checks the estate after debts and anything the will provides. It considers family ties, past relations with the deceased, reasonable needs, property, income and other dependants.
+Heirs must maintain qualifying dependants from the estate (property the deceased left), subject to the Act. A dependant who received no share by will or intestate succession (inheritance without a will) may claim against those who took the estate. This is not unlimited personal liability.
 
-**Conclusion:** Identify the dependant and each person’s inheritance. The court sets the amount and may revise it if circumstances change significantly.
+### 3. Contribution
+
+Each person pays in proportion to the value received. Section 22(4) protects a person who inherits but is also a dependant. They are exempt if their share is below their own maintenance entitlement or if contributing would reduce it below that level.
+
+### 4. Amount
+
+Under Section 23, the court checks the estate after debts and anything the will provides. It considers family ties, past relations with the deceased, reasonable needs, property, income and other dependants.
+
+**Illustration:** Raj takes ₹6 lakh and Priya ₹3 lakh. If the court fixes ₹9,000 monthly for their eligible grandmother, Raj contributes ₹6,000 and Priya ₹3,000, assuming neither is exempt.
+
+**Conclusion:** Liability follows the estate. Section 25 allows revision after a material change.
 
 ### Illustration
 
@@ -2651,17 +2984,19 @@ CONTRIBUTION TO MAINTENANCE
 A  ●●  Two parts   (2/3)
 B  ●   One part    (1/3)
 
-§23 sets the amount. Check the
-§22(4) safeguard for dependants.
+Section 23 sets the amount. Check the
+Section 22(4) safeguard for dependants.
 ```
 
-**Hindi cue:** Jitna hissa, utna anupaat. (Liability follows the value received.)
+### Recall · outside the exam answer
 
-> **Golden line:** Maintenance comes from the inherited estate, not automatically from every relative’s pocket.
+**Memory trick:** Jitna hissa, utna anupaat. (Liability follows the value received.)
 
-**Exam tip:** Explain when §22(4) protects an heir who is also a dependant.
+**Golden line:** Maintenance comes from the inherited estate, not automatically from every relative’s pocket.
 
-**30-second revision:** List, no share, estate, proportion, exception.
+**Exam tip:** Explain when Section 22(4) protects an heir who is also a dependant.
+
+**30-second revision:** Section 21 identifies the relative. Section 22 checks the estate and shares. Section 23 fixes the amount. Section 25 permits revision.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Quick sheet](#sheet)
 
@@ -2696,15 +3031,23 @@ eligible claimants        the amount
 
 **Hindu Adoptions and Maintenance Act:** There is no fixed percentage. For a dependant claiming from an estate, also look at debts, the net estate, the will and the relationship. A later variation requires a material change in circumstances.
 
-## Examination answer · 177 words
+## Examination answer · 176 words
 
-**1. Discretion.** Section 23 lets the court decide whether to award maintenance (financial support) and how much to award. It must weigh the factors the Act lists. No single salary percentage applies to every family.
+### 1. Discretion
 
-**2. Wife, children and parents.** The court considers the parties’ social position and the claimant’s reasonable needs. It asks why the claimant lives apart, where relevant. It also checks property, income from all sources and how many people have a right to support.
+Section 23 of the Hindu Adoptions and Maintenance Act, 1956 lets the court decide whether to award maintenance (financial support) and how much to award. It must weigh the factors the Act lists. No single salary percentage applies to every family.
 
-**3. Estate dependants.** The court checks the estate (property left after death), deducts debts and considers what the will provides. It examines how closely the claimant was related to the deceased and how they got along. It also weighs needs, resources and the number of dependants.
+### 2. Wife, children and parents
 
-**4. Other conditions.** Section 24 bars maintenance under this chapter if the claimant ceases to be Hindu by conversion. Under Section 25, a significant change in circumstances may justify changing an amount fixed by agreement or decree (court order).
+The court considers the parties’ social position and the claimant’s reasonable needs. It asks why the claimant lives apart, where relevant. It also checks property, income from all sources and how many people have a right to support.
+
+### 3. Estate dependants
+
+The court checks the estate (property left after death), deducts debts and considers what the will provides. It examines how closely the claimant was related to the deceased and how they got along. It also weighs needs, resources and the number of dependants.
+
+### 4. Other conditions
+
+Section 24 bars maintenance under this chapter if the claimant ceases to be Hindu by conversion. Under Section 25, a significant change in circumstances may justify changing an amount fixed by agreement or decree (court order).
 
 **Conclusion:** First establish the right to support. Then compare evidence of needs, resources, later changes and existing orders.
 
@@ -2713,12 +3056,12 @@ eligible claimants        the amount
 A child needs costly medical treatment after the court awards maintenance. Treatment bills may justify changing the amount of the earlier award.
 
 ```text
-●  Earlier order · §23
+●  Earlier order · Section 23
 │  Needs, means and other claims
 │
 ●  Later · Costly treatment
    Show the bills and new needs.
-     Material change under §25?
+ Material change under Section 25?
                  │
         ┌────────┴────────┐
        YES                NO
@@ -2726,11 +3069,13 @@ A child needs costly medical treatment after the court awards maintenance. Treat
     the amount      is not enough
 ```
 
-**Hindi cue:** Pehle haq, phir rakam. (First entitlement, then amount.)
+### Recall · outside the exam answer
 
-> **Golden line:** There is no automatic percentage applicable to every family.
+**Memory trick:** Pehle haq, phir rakam. (First entitlement, then amount.)
 
-**Exam tip:** Name the Act. HAMA §24 concerns conversion. HMA §24 concerns support and legal expenses while a matrimonial case is pending.
+**Golden line:** There is no automatic percentage applicable to every family.
+
+**Exam tip:** Name the Act. HAMA Section 24 concerns conversion. HMA Section 24 concerns support and legal expenses while a matrimonial case is pending.
 
 **30-second revision:** 23 factors; 24 status; 25 changes.
 
@@ -2767,15 +3112,23 @@ without notice       payment          this claim
 
 **Before transfer:** Section 26 generally gives debts priority, subject to Section 27. A maintenance claim does not automatically create a charge (a legal claim against particular property).
 
-## Examination answer · 157 words
+## Examination answer · 161 words
 
-**1. Priority.** Under Section 26, debts the deceased incurred or owed generally come before dependants’ maintenance claims, subject to Section 27. Deduct enforceable debts before working out how much of the estate (property left at death) remains.
+### 1. Priority
 
-**2. Charge.** A charge (a legal right to secure payment from particular property) does not arise automatically under Section 27. A will, decree (court order), agreement or another valid legal method may create one.
+Under Section 26 of the Hindu Adoptions and Maintenance Act, 1956, debts the deceased incurred or owed generally come before dependants’ maintenance claims, subject to Section 27. Deduct enforceable debts before working out how much of the estate (property left at death) remains.
 
-**3. Transfer.** Under Section 28, a dependant may enforce the right against a transferee (new holder) who had notice of it. The same applies to anyone who received the property free. A buyer who gave consideration (something of value) without notice is protected.
+### 2. Charge
 
-**4. Distinction.** A buyer who had notice cannot rely on having paid the price. Someone who received a gift cannot rely on having no notice of the claim.
+A charge (a legal right to secure payment from particular property) does not arise automatically under Section 27. A will, decree (court order), agreement or another valid legal method may create one.
+
+### 3. Transfer
+
+Under Section 28, a dependant may enforce the right against a transferee (new holder) who had notice of it. The same applies to anyone who received the property free. A buyer who gave consideration (something of value) without notice is protected.
+
+### 4. Distinction
+
+A buyer who had notice cannot rely on having paid the price. Someone who received a gift cannot rely on having no notice of the claim.
 
 **Conclusion:** Check for a charge. Then ask what the new holder gave in return and whether they had notice.
 
@@ -2784,7 +3137,7 @@ without notice       payment          this claim
 An heir gives land to a friend. A dependant may enforce the right against that friend. Section 28 protects a buyer who paid for the land without notice of the right.
 
 ```text
-Heir transfers the land · §28
+Heir transfers the land · Section 28
 │
 ├─ Gift to a friend
 │  Claim may follow the land,
@@ -2794,12 +3147,14 @@ Heir transfers the land · §28
 │  Claim may follow the land.
 │
 └─ Buyer paid without notice
-   Buyer protected under §28.
+   Buyer protected under Section 28.
 ```
 
-**Hindi cue:** Muft mila ya khabar thi? (Was it free, or did the recipient have notice?)
+### Recall · outside the exam answer
 
-> **Golden line:** A buyer needs both payment of value and absence of notice for protection.
+**Memory trick:** Muft mila ya khabar thi? (Was it free, or did the recipient have notice?)
+
+**Golden line:** A buyer needs both payment of value and absence of notice for protection.
 
 **Exam tip:** Check whether the order actually secures payment against particular property. Not every maintenance order does.
 
@@ -2838,21 +3193,29 @@ Criminal Procedure   Bharatiya Nagarik
 
 **Priya may qualify.** Section 144 of the Bharatiya Nagarik Suraksha Sanhita replaces the former Section 125 route for new cases. It includes a divorced wife who has not remarried. Do not reject her solely because Section 18 of the Hindu Adoptions and Maintenance Act requires a continuing marriage.
 
-## Examination answer · 183 words
+## Examination answer · 179 words
 
-**1. Purpose.** Summary maintenance (a quicker way to obtain support) helps people meet basic needs. Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 corresponds to former Section 125 of the Code of Criminal Procedure. Cite the old section for earlier judgments and saved proceedings (cases still governed by the old law).
+### 1. Purpose
 
-**2. Conditions.** A person with enough means must have neglected or refused to support someone unable to support themselves. A wife, qualifying child, father or mother may claim. “Wife” includes a divorced wife who has not remarried.
+Summary maintenance (a quicker way to obtain support) helps people meet basic needs. Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 corresponds to former Section 125 of the Code of Criminal Procedure. Cite the old section for earlier judgments and saved proceedings (cases still governed by the old law).
 
-**3. Children.** Minor children may qualify. For an adult child other than a married daughter, check whether physical or mental abnormality or injury prevents self-support. Personal law may offer another remedy.
+### 2. Conditions
 
-**4. Relief.** The court may order monthly support, temporary support during the case and case expenses. For a wife, check the legal bars. Is she living in adultery? Is she refusing without good reason to live with her husband? Did they agree to live apart?
+A person with enough means must have neglected or refused to support someone unable to support themselves. A wife, qualifying child, father or mother may claim. “Wife” includes a divorced wife who has not remarried.
+
+### 3. Children
+
+Minor children may qualify. For an adult child other than a married daughter, check whether physical or mental abnormality or injury prevents self-support. Personal law may offer another remedy.
+
+### 4. Relief
+
+The court may order monthly support, temporary support during the case and case expenses. For a wife, check the legal bars. Is she living in adultery? Is she refusing without good reason to live with her husband? Did they agree to live apart?
 
 **Conclusion:** Tell the court about earlier awards. Show what needs they do not cover instead of claiming twice for the same expense.
 
 ### Illustration
 
-A divorced wife who has not remarried may qualify here. By contrast, a wife claiming under HAMA §18 must still be married.
+A divorced wife who has not remarried may qualify here. By contrast, a wife claiming under HAMA Section 18 must still be married.
 
 ```text
            Divorced wife
@@ -2860,7 +3223,8 @@ A divorced wife who has not remarried may qualify here. By contrast, a wife clai
         Which route is open?
                  │
         ┌────────┴────────┐
-     HAMA §18         BNSS §144
+       HAMA              BNSS
+    Section 18        Section 144
         ↓                 ↓
     Requires a     She may qualify
     continuing       if the other
@@ -2868,18 +3232,20 @@ A divorced wife who has not remarried may qualify here. By contrast, a wife clai
 
   Check means, neglect or refusal
  and inability to support herself.
-   Earlier provision: CrPC §125.
+Earlier provision: CrPC Section 125.
 ```
 
-**Hindi cue:** Number badla, madad ka maksad yaad rakho. (The number changed; remember the protective purpose.)
+### Recall · outside the exam answer
 
-> **Golden line:** A claim based on neglect differs from a claim for support during a marriage case.
+**Memory trick:** Number badla, madad ka maksad yaad rakho. (The number changed; remember the protective purpose.)
 
-**Exam tip:** Write CrPC §125 and BNSS §144. Keep the original CrPC citation when explaining older decisions.
+**Golden line:** A claim based on neglect differs from a claim for support during a marriage case.
+
+**Exam tip:** Write CrPC Section 125 and BNSS Section 144. Keep the original CrPC citation when explaining older decisions.
 
 **30-second revision:** 125 then, 144 now; eligibility, need, neglect and disclosure.
 
-[BNSS §144](https://indiankanoon.org/doc/82660350/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Quick sheet](#sheet)
+[BNSS Section 144](https://indiankanoon.org/doc/82660350/) · [Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Quick sheet](#sheet)
 
 [← 5.2.6](#a5-2-6) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 5.2.8 · Overlapping remedies](#a5-2-8)
 
@@ -2913,27 +3279,21 @@ to avoid double pay   and ability to pay
 
 **Example only:** If the court accepts a total monthly need of ₹9,000 and credits the full ₹6,000, the difference is ₹3,000. No top-up is automatic. Seek a change to an existing order in the proper proceeding.
 
-## Examination answer · 186 words
+## Examination answer · 173 words
 
-**1. Problem.** Several laws may allow members of the same family to claim maintenance (financial support). For each claim, ask which law gives the right, which court can hear it and how much is needed. An earlier order matters but does not automatically rule out another claim.
+### 1. Problem
 
-### 2. Rajnesh v. Neha (2020)
+Several laws may allow members of the same family to claim maintenance (financial support). For each claim, ask which law gives the right, which court can hear it and how much is needed. An earlier order matters but does not automatically rule out another claim.
+
+### 2. Rajnesh v. Neha (2020) — Supreme Court
 
 - **Facts:** A wife and child sought maintenance. The dispute showed how delays and overlapping claims could cause unfairness.
 - **Judgment:** The Supreme Court required financial disclosure and details of earlier claims. It directed courts to consider adjustment and normally award maintenance from the application date.
 - **Principle:** Tell the next court about earlier orders. To change an existing order, apply in the proper proceeding.
 
-> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
-> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
+### 3. Illustration
 
-### 3. Abhilasha v. Parkash (2020)
-
-- **Facts:** An unmarried daughter asked for maintenance after turning eighteen under the former Section 125 CrPC.
-- **Judgment:** The Supreme Court dismissed her appeal but left her free to apply under Section 20(3) of the Hindu Adoptions and Maintenance Act.
-- **Principle:** An unmarried adult daughter who cannot support herself may claim under that Act. A different remedy has its own conditions.
-
-> **Memory Trick:** *Haq hai toh sahi dhaara chuno.* (Choose the right section for the claim.)  
-> **Golden Line:** A right under Section 20(3) does not automatically give relief under the old Section 125.
+Priya discloses ₹6,000 monthly under the first order. The second court assesses total monthly needs at ₹9,000. If it fully credits the existing ₹6,000, a further ₹3,000 could address the shortfall. The result depends on evidence. This is an adjustment example, not an automatic entitlement to the difference.
 
 **Conclusion:** Apply under the right law, disclose earlier claims and financial records, and show which needs remain unmet.
 
@@ -2957,15 +3317,34 @@ An earlier order covers rent. New medical bills arise later. Show the next court
      apply to the proper court.
 ```
 
-**Hindi cue:** Sab batao, dohra paisa nahi. (Disclose everything; no duplicate recovery.)
+> **Memory Trick:** *Purana order dikhao, dohra paisa nahin.* (Show the earlier order and avoid double payment.)  
+> **Golden Line:** Disclose earlier maintenance orders so the court can adjust the amount.
 
-> **Golden line:** Two legal grounds do not justify paying twice for the same expense.
+### Recall · outside the exam answer
 
-**Exam tip:** Reuse Rajnesh for wife’s maintenance and Abhilasha for an unmarried adult daughter.
+**Memory trick:** Sab batao, dohra paisa nahi. (Disclose everything; no duplicate recovery.)
+
+**Golden line:** Two legal grounds do not justify paying twice for the same expense.
+
+**Exam tip:** Use Rajnesh for disclosure and adjustment. Name the statute separately when discussing a child’s eligibility.
 
 **30-second revision:** Disclose earlier orders, adjust overlapping amounts, check the start date and choose the right court.
 
-[Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
+<details>
+<summary>Optional case for reference · Abhilasha v. Parkash (2020)</summary>
+
+**Abhilasha v. Parkash (2020) — Supreme Court**
+
+- **Facts:** An unmarried daughter asked for maintenance after turning eighteen under the former Section 125 CrPC.
+- **Judgment:** The Supreme Court dismissed her appeal but left her free to apply under Section 20(3) of the Hindu Adoptions and Maintenance Act.
+- **Principle:** An unmarried adult daughter who cannot support herself may claim under that Act. A different remedy has its own conditions.
+
+> **Memory Trick:** *Haq hai toh sahi dhaara chuno.* (Choose the right section for the claim.)  
+> **Golden Line:** A right under Section 20(3) does not automatically give relief under the old Section 125.
+
+</details>
+
+[Rajnesh](https://indiankanoon.org/doc/117541087/) · [Abhilasha](https://indiankanoon.org/doc/150712885/) · [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [BNSS Section 144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
 
 [← 5.2.7](#a5-2-7) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: Unit VI](Hindu-Law-Unit-VI.md#a6-1-1)
 
@@ -2975,9 +3354,9 @@ Kavya is under eighteen and lives with her mother and aunt. Her family owns some
 
 | Change one fact | Provision | Consequence |
 |---|---|---|
-| Kavya’s natural guardian wants to sell her separate plot | HMGA §8 | The guardian must first show the court a necessity or clear benefit to Kavya and obtain permission. A sale that breaks §8 is voidable: Kavya or someone claiming through her may have it set aside. |
-| Kavya’s aunt sells the plot simply because she cares for Kavya | HMGA §11 | Care alone gives the aunt no authority to sell. Unlike a natural guardian who forgot to seek permission, she has no legal power on these facts. |
-| An adult family member manages joint land in which Kavya has an undivided share | HMGA §§6, 12 | Courts generally do not appoint a separate guardian for that share. The High Court retains that power. Check separately whether the manager could act and whether the sale was legally necessary. |
+| Kavya’s natural guardian wants to sell her separate plot | HMGA Section 8 | The guardian must first show the court a necessity or clear benefit to Kavya and obtain permission. A sale that breaks Section 8 is voidable: Kavya or someone claiming through her may have it set aside. |
+| Kavya’s aunt sells the plot simply because she cares for Kavya | HMGA Section 11 | Care alone gives the aunt no authority to sell. Unlike a natural guardian who forgot to seek permission, she has no legal power on these facts. |
+| An adult family member manages joint land in which Kavya has an undivided share | HMGA Sections 6, 12 | Courts generally do not appoint a separate guardian for that share. The High Court retains that power. Check separately whether the manager could act and whether the sale was legally necessary. |
 
 **Sri Narayan Bal v. Sridhar Sutar (1996)**
 
@@ -3004,7 +3383,7 @@ Over five years?
          One YES is enough.
 ```
 
-**More statutory safeguards:** A minor cannot act as guardian of another minor’s property (§10). Under the Guardians and Wards Act, the court puts the child’s welfare first and supervises the guardian it appoints. HMGA §9(4) covers a mother’s power to appoint a guardian for minor children born outside marriage. Some online copies wrongly drop “il” from “illegitimate”, reversing the meaning.
+**More statutory safeguards:** A minor cannot act as guardian of another minor’s property (Section 10). Under the Guardians and Wards Act, the court puts the child’s welfare first and supervises the guardian it appoints. HMGA Section 9(4) covers a mother’s power to appoint a guardian for minor children born outside marriage. Some online copies wrongly drop “il” from “illegitimate”, reversing the meaning.
 
 [Judgment](https://indiankanoon.org/doc/122752/) · [Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf)
 
@@ -3013,7 +3392,7 @@ Over five years?
 **November 2023 Q9 · 10 marks**
 
 ```text
-       Man aged 40 · §11(ii)
+    Man aged 40 · Section 11(ii)
                  │
         ┌────────┴────────┐
    His daughter        His son
@@ -3031,20 +3410,20 @@ Over five years?
 
 | Question | Rule | Result on stated facts |
 |---|---|---|
-| Does this granddaughter prevent adoption? | §11(ii): a living Hindu daughter or son’s daughter | She is the child of his daughter, not his son. She alone does not prevent adoption. We do not know whether his daughter is alive. |
-| Does the proposed daughter meet the usual age limit? | §10(iv): under 15 unless a proved custom allows otherwise | No. She is 20, and the question gives no such custom. |
-| Is the age gap enough? | §11(iii): a man adopting a female must be at least 21 years older | 40 − 20 = 20 years. Even a custom under §10 cannot excuse the missing year. |
-| What if someone produces a registered adoption record? | §16: if the giver and taker signed it, the court presumes compliance unless evidence proves otherwise | The ages prove that the gap is too small. That defeats the presumption. |
+| Does this granddaughter prevent adoption? | Section 11(ii): a living Hindu daughter or son’s daughter | She is the child of his daughter, not his son. She alone does not prevent adoption. We do not know whether his daughter is alive. |
+| Does the proposed daughter meet the usual age limit? | Section 10(iv): under 15 unless a proved custom allows otherwise | No. She is 20, and the question gives no such custom. |
+| Is the age gap enough? | Section 11(iii): a man adopting a female must be at least 21 years older | 40 − 20 = 20 years. Even a custom under Section 10 cannot excuse the missing year. |
+| What if someone produces a registered adoption record? | Section 16: if the giver and taker signed it, the court presumes compliance unless evidence proves otherwise | The ages prove that the gap is too small. That defeats the presumption. |
 
 ### Test the proposed solution by changing one fact at a time
 
 1. **41 and 20:** The gap is now 21 years. She is still over the usual age limit. Prove a custom allowing adoption at 20 and check every other condition.
 2. **40 and 14:** Both age tests now pass. Still check who may give the child, any required spousal consent and which living descendants might prevent adoption. The parties must actually give and take the child.
-3. **Son’s daughter living:** A living Hindu son’s daughter who meets §11(ii) would independently prevent him from adopting a daughter.
+3. **Son’s daughter living:** A living Hindu son’s daughter who meets Section 11(ii) would independently prevent him from adopting a daughter.
 
 **Do not confuse the lists:** To adopt a son, check for a living Hindu son, son’s son or son’s son’s son. To adopt a daughter, check for a living Hindu daughter or son’s daughter. Count the listed relatives by legitimate blood relationship or adoption. Do not extend the bar to every child of the same sex in the family.
 
-[Full answer](#a5-2-1d) · [HAMA §§10–11](https://indiankanoon.org/doc/946025/)
+[Full answer](#a5-2-1d) · [HAMA Sections 10–11](https://indiankanoon.org/doc/946025/)
 
 # Adoption · evidence, family consequences and other routes
 
@@ -3076,13 +3455,13 @@ Over five years?
 
 **Today:** Section 56 of the Juvenile Justice Act treats HAMA adoptions separately. An inter-country adoption (adoption across countries) must follow the legal procedure. A private document cannot replace it.
 
-**Current forum distinction:** Under §61 of the amended Juvenile Justice law, the District Magistrate issues adoption orders. Under HAMA §9, a guardian who wants to give a child in adoption must first obtain court permission. These are different decisions.
+**Current forum distinction:** Under Section 61 of the amended Juvenile Justice law, the District Magistrate issues adoption orders. Under HAMA Section 9, a guardian who wants to give a child in adoption must first obtain court permission. These are different decisions.
 
-[Giving and taking](https://indiankanoon.org/doc/1008889/) · [Shabnam Hashmi](https://indiankanoon.org/doc/105818923/) · [JJ §56](https://indiankanoon.org/doc/14737599/) · [Bombay HC · forum](https://indiankanoon.org/doc/68692011/)
+[Giving and taking](https://indiankanoon.org/doc/1008889/) · [Shabnam Hashmi](https://indiankanoon.org/doc/105818923/) · [JJ Section 56](https://indiankanoon.org/doc/14737599/) · [Bombay HC · forum](https://indiankanoon.org/doc/68692011/)
 
 # Section 21 · all nine entries, with conditions
 
-Section 21 of the Hindu Adoptions and Maintenance Act, 1956 lists the dependants of a **deceased** Hindu. Someone who relied on the deceased for money may still fall outside this list. Check §22 separately to decide who must pay.
+Section 21 of the Hindu Adoptions and Maintenance Act, 1956 lists the dependants of a **deceased** Hindu. Someone who relied on the deceased for money may still fall outside this list. Check Section 22 separately to decide who must pay.
 
 | Clause | Person | Qualification to remember |
 |---|---|---|
@@ -3096,10 +3475,58 @@ Section 21 of the Hindu Adoptions and Maintenance Act, 1956 lists the dependants
 | (viii) | Son born outside marriage | Only while under 18. |
 | (ix) | Daughter born outside marriage | While unmarried. |
 
-**Who pays?** A dependant who received no share by will or intestacy (inheritance without a will) may claim from those who inherited. Each contributes in proportion to the value received. Under §22(4), a recipient who is also a dependant need not contribute if that would leave less than their own maintenance entitlement.
+**Who pays?** A dependant who received no share by will or intestacy (inheritance without a will) may claim from those who inherited. Each contributes in proportion to the value received. Under Section 22(4), a recipient who is also a dependant need not contribute if that would leave less than their own maintenance entitlement.
 
-**No double counting:** The same widow may have two different claims. Under §19, ask what qualifying joint-family property her living father-in-law holds and whether she received a share. Under §§21–22, ask what the deceased left and who inherited it.
+**No double counting:** The same widow may have two different claims. Under Section 19, ask what qualifying joint-family property her living father-in-law holds and whether she received a share. Under Sections 21–22, ask what the deceased left and who inherited it.
 
 **Hindi:** *Pehle 21 mein naam, phir 22 mein zimmedar, 23 mein rakam.* (Find the category at 21, liability at 22, amount at 23.)
 
 [Act text](https://indiankanoon.org/doc/946025/) · [Widowed daughter-in-law](#a5-2-3a) · [Estate liability](#a5-2-4a)
+
+---
+
+<a id="recall-5"></a>
+
+## Unit 5 · Write the right answer for the wording
+
+| If the paper asks… | Start here | What makes this answer different? |
+|---|---|---|
+| Kinds of guardian | HMGA Section 4(b) | Four recognised categories. A caregiver does not get sale powers just by providing care. |
+| Natural guardian | HMGA Sections 6–8, 13 | Management is not ownership. For a lease, check both duration and end age. |
+| Guardian by will | HMGA Section 9 | If the mother survives, the father’s choice waits. Check the mother’s will and the child’s welfare. |
+| Valid adoption | HAMA Sections 5–11 | Adopter, giver, child, other conditions. Actual giving and taking matters. Section 16 is about evidence. |
+| Who can give or take? | HAMA Sections 7–9 | Name both adults’ powers, exceptions and the guardian’s prior permission. |
+| Age problem | HAMA Sections 10 and 11 | Under 15 unless a custom permits otherwise. Opposite-sex age gap at least 21. His daughter’s daughter is not his son’s daughter. |
+| Debts and relation back | HSA Section 6(4); HAMA Section 12 | Date of borrowing for debt. Date of adoption for family status. Write both. |
+| Widow inherits, then adopts | HSA Sections 14–16; HAMA Sections 12–13 | Existing title is protected. A later inheritance from the widow is a separate event. |
+| Wife lives apart | HAMA Section 18 | Grounds in subsection (2), bars in subsection (3), amount under Section 23. |
+| Wife’s remedies generally | HAMA 18; HMA 24–25; BNSS 144; DV Act 20 | Name the law and stage. Disclose earlier orders. |
+| Widowed daughter-in-law | HAMA Section 19 | Her shortfall plus qualifying coparcenary property. Remarriage ends the duty. |
+| Dependants vs maintenance of dependants | HAMA Sections 21–23 | Section 21 lists. Section 22 says who pays. Section 23 fixes how much. |
+
+**Two numbers, four meanings:** HAMA Section 24 concerns conversion; HMA Section 24 concerns interim support. HAMA Section 25 changes the amount after a material change; HMA Section 25 concerns permanent alimony.
+
+*Pehle rishta, phir shart, phir nateeja.* (Identify the relationship, check the condition, then state the result.)
+
+### Unit 5 · section memory chart
+
+**HMGA** = Hindu Minority and Guardianship Act, 1956. **HAMA** = Hindu Adoptions and Maintenance Act, 1956. **HMA** = Hindu Marriage Act, 1955. **HSA** = Hindu Succession Act, 1956.
+
+| Act | Section | What it covers |
+|---|---|---|
+| HMGA | 4 | Definitions and kinds of guardian |
+| HMGA | 6–7 | Natural guardian and adopted minor son |
+| HMGA | 8–9 | Powers and restrictions; appointment by will |
+| HMGA | 11–13 | Actual caregiver, undivided joint interest, welfare first |
+| HAMA | 5–6 | Void adoption and the four requirements |
+| HAMA | 7–9 | Male and female adopters; who may give the child |
+| HAMA | 10–11 | Child’s eligibility and additional conditions |
+| HAMA | 12–13 | Effects of adoption and disposal of property |
+| HAMA | 14–15 | Who is the adoptive mother? Can a valid adoption be cancelled? |
+| HAMA | 16–17 | Registered adoption document and prohibited payments |
+| HAMA | 18–20 | Wife, widowed daughter-in-law, children and aged or infirm parents |
+| HAMA | 21–23 | Dependants, estate liability and amount |
+| HAMA | 24–25 | Conversion of claimant; variation after a material change |
+| HAMA | 26–28 | Debts, charges and transfers |
+
+[Past questions](#pyqs) · [Cases to learn](#reusable-cases) · [All lessons](#lessons) · [Continue to Unit 6](Hindu-Law-Unit-VI.md#pyqs)

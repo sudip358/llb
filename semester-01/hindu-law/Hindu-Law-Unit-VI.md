@@ -2,7 +2,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-**Start with [6.1.1 Family Courts Act](#a6-1-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
+**Start with [6.1.1 Family Courts Act](#a6-1-1)** · [Past questions](#pyqs) · [Cases to learn](#reusable-cases) · [Quick sheet](#sheet) · [Final recall](#recall-6) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
 
 <a id="lessons"></a>
 
@@ -40,13 +40,31 @@ Letters such as **A** and **B** mark other questions or shorter answers on the s
 
 **How to read:** Winter and Summer 2024–25 are confirmed CBCS NEP. November 2022 and 2023 do not print the scheme. Transcriptions retain unusual wording. Repeated and integrated answers are counted once per question in the subject tracker. Splits of ten marks are study targets only.
 
-**Choose the right route:** Q8 in both winter papers asks about the entire Act. November 2022 Q7 also requires all seven heads of the Explanation to Section 7(1). For Summer 2025 Q5 use **both** 6.2.1A and 6.2.1B. These reproduce the Unit IV pair for offline study, not a second paper occurrence.
+**Choose the right route:** Q8 in both winter papers asks about the entire Act. November 2022 Q7 also requires all seven heads of the Explanation to Section 7(1). For Summer 2025 Q5 use **both** [6.2.1A](#a6-2-1a) and [6.2.1B](#a6-2-1b). The same question appears in Unit IV. Count it only once.
+
+<a id="reusable-cases"></a>
+
+## Which cases should I learn?
+
+**Three cases for Unit 6.** Match the judgment to the question. The [full case table](#cases) includes extra authorities for reference.
+
+| Case or provision | Memory cue | Where to use it | Point to write |
+|---|---|---|---|
+| [K.A. Abdul Jaleel (2003)](https://indiankanoon.org/doc/1490050/) | Property dispute after divorce | [Family Courts](#a6-1-1) · [Jurisdiction](#a6-1-2) | Divorce does not automatically remove jurisdiction over a dispute between former spouses about their property. |
+| [Sarla Mudgal (1995)](https://indiankanoon.org/doc/733037/) | Conversion to remarry | [Marriage rule](Hindu-Law-Minimum-Cases.md#case-goyal) → [Uniform Civil Code](#a6-1-5) | Conversion did not dissolve the first Hindu marriage. The Court’s observations did not enact a national code. |
+| [Vineeta Sharma (2020)](https://indiankanoon.org/doc/67965481/) | Father died before the reform | [Unit 3](Hindu-Law-Unit-III.md#a3-5) → [State and central changes](#a6-2-1) · [2005 short answer](#a6-2-1a) | A daughter’s birthright does not require her father to have been alive on 9 September 2005. Check protected earlier transactions. |
+
+**Use the law directly:** [Conciliation](#a6-1-3) → Family Courts Act, Section 9. [Woman dying without a will](#a6-2-1b) → Hindu Succession Act, Sections 15–16. [NGO and ordinary Lok Adalat](#a6-2-3) → distinguish a separate eligible payment claim from a divorce matter under Regulation 10(2).
+
+[First lesson](#a6-1-1) · [Uniform Civil Code](#a6-1-5) · [Succession](#a6-2-1) · [Final recall](#recall-6)
 
 ---
 
 <a id="sheet"></a>
 
 # One-page revision · Unit VI
+
+**Act names:** FCA = Family Courts Act, 1984. HMA = Hindu Marriage Act, 1955. HSA = Hindu Succession Act, 1956. LSAA = Legal Services Authorities Act, 1987. UCC = Uniform Civil Code.
 
 <a id="videos"></a>
 
@@ -67,14 +85,14 @@ Ordinary Lok Adalat → eligible settlement, no divorce
 
 | Question | Anchor | What to remember |
 |---|---|---|
-| Who sets it up? | FCA §§3–6 | State consults the High Court. Both must agree on judges. |
-| What can it hear? | §§7–8 | Seven civil categories, quicker maintenance claims and transfer of pending cases. |
-| Can it settle? | §9 | Try if suitable. Never force agreement. |
-| How does it decide? | §§10–18 | Privacy, experts, evidence, reasons and how to enforce the order. |
-| Challenge an order? | §19 | Appeal or a limited check by the High Court? First identify the law and order. |
+| Who sets it up? | FCA Sections 3–6 | State consults the High Court. Both must agree on judges. |
+| What can it hear? | Sections 7–8 | Seven civil categories, quicker maintenance claims and transfer of pending cases. |
+| Can it settle? | Section 9 | Try if suitable. Never force agreement. |
+| How does it decide? | Sections 10–18 | Privacy, experts, evidence, reasons and how to enforce the order. |
+| Challenge an order? | Section 19 | Appeal or a limited check by the High Court? First identify the law and order. |
 | Common civil rights | Arts. 44, 37 | A goal for lawmakers. Article 44 alone does not change family law. |
-| Daughter’s rights | Maharashtra §29-A; HSA §6 | Compare the State law of 1994 with the central law of 2005. |
-| Lok Adalat | LSAA §§19–21 | Helps people settle. Regulation 10(2) excludes divorce. |
+| Daughter’s rights | Maharashtra Section 29-A; HSA Section 6 | Compare the State law of 1994 with the central law of 2005. |
+| Lok Adalat | LSAA Sections 19–21 | Helps people settle. Regulation 10(2) excludes divorce. |
 
 **Reuse:** [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) for equal rights by birth. [Sarla Mudgal](Hindu-Law-Minimum-Cases.md#case-goyal): changing religion is not divorce. [Abdul Jaleel](Hindu-Law-Minimum-Cases.md#case-km): a Family Court can hear certain property disputes even after divorce.
 
@@ -105,12 +123,14 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 # Cases · one fact and one rule
 
+**Reference only:** Start with [the short case list](#reusable-cases). Use the other judgments only when the facts call for them.
+
 Learn the provision first. Reuse **Vineeta** from property law and **Sarla Mudgal** for subsisting marriage. For a short note on conciliation, Section 9 plus a family example is enough. The Bombay Full Bench decision is a local qualification, not another nationwide deadline.
 
 | Case · open its short note | Facts | Judgment and rule |
 | --- | --- | --- |
 | [K.A. Abdul Jaleel v. T.A. Shahida (2003)](Hindu-Law-Minimum-Cases.md#case-km) | Divorced spouses disputed property | A Family Court could hear this property dispute even after divorce. Not every inheritance case qualifies. 6.1.1–2. |
-| [Shivram Dodanna Shetty v. Sharmila Shivram Shetty (Bombay HC, 2016)](Hindu-Law-Minimum-Cases.md#case-bombay) | Two appeal deadlines | For this Hindu Marriage Act appeal, the Bombay High Court applied 90 days under §28(4), not 30 days under FCA §19(3). 6.1.4. |
+| [Shivram Dodanna Shetty v. Sharmila Shivram Shetty (Bombay HC, 2016)](Hindu-Law-Minimum-Cases.md#case-bombay) | Two appeal deadlines | For this Hindu Marriage Act appeal, the Bombay High Court applied 90 days under Section 28(4), not 30 days under FCA Section 19(3). 6.1.4. |
 | [Sarla Mudgal v. Union of India (1995)](Hindu-Law-Minimum-Cases.md#case-goyal) | Husband converted to remarry | Conversion did not end the first marriage. The Court’s comments did not create a UCC. 6.1.5. |
 | [Vineeta Sharma v. Rakesh Sharma (2020)](Hindu-Law-Minimum-Cases.md#case-vs) | Father died before the reform | His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. 6.2.1 and 6.2.1A. |
 | [State of Punjab v. Jalour Singh (2008)](Hindu-Law-Minimum-Cases.md#case-jal) | Compensation imposed without consent | The order was set aside. An ordinary Lok Adalat needs agreement. Use the regulation for the separate divorce bar. 6.2.2–3. |
@@ -121,7 +141,7 @@ Learn the provision first. Reuse **Vineeta** from property law and **Sarla Mudga
 
 # 6.1.1 — Salient features of the Family Courts Act, 1984
 
-**10 marks** · Sony pp. 104, 106, 108, 111
+**10 marks** · Sony pp. 104, 106, 108, 111 · **Study questions 1–2**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -154,25 +174,45 @@ Record an appropriate     Judge can decide
 
 **Remember:** A Family Court can help parties agree and make enforceable decisions. Under Section 3 the State sets it up by notification after consulting the High Court.
 
-## Examination answer · 409 words
+## Examination answer · 416 words
 
-**1. Purpose.** The Family Courts Act, 1984 creates special courts for marriage and family disputes. These courts aim to settle cases quickly. They try conciliation (helping both sides reach an agreement). A Family Court is more than a counselling centre. If talks fail, the judge can make a decision that both sides must follow.
+### 1. Object of the Act
 
-**2. Who sets it up? Section 3.** The State Government consults the High Court and issues a notification. It must set up a Family Court for every area that includes a city or town with over ten lakh people (one million). It may set up courts elsewhere too. It states which area each court serves.
+The Family Courts Act, 1984 creates special courts for family and marriage disputes. Its two main aims are **conciliation** (helping parties reach an agreement) and **speedy settlement**. A Family Court also has judicial powers. If settlement fails, it can decide the case and enforce its decision.
 
-**3. Judges and helpers — Sections 4–6.** The State appoints judges with the High Court’s agreement. It looks for people skilled in counselling and settlement who can help protect marriages and children’s welfare. Women get preference. Counsellors and social welfare groups can help the court.
+### 2. Establishment — Section 3
 
-**4. Jurisdiction (what it can hear) — Sections 7–8.** The court handles disputes about marriage, marital status, the spouses’ property and protective orders connected with marriage. It also deals with legitimacy, maintenance, guardianship of the child’s person, custody and visits. It can hear certain quicker maintenance claims. In its area it takes over these matters from ordinary courts. Pending cases that meet the Act’s conditions move to it.
+1. The State Government establishes a Family Court by notification after consulting the High Court. The notification specifies the area served.
+2. Establishment is compulsory for an area comprising a city or town with a population **exceeding ten lakh**. The State may establish courts in other areas too.
 
-**5. Settlement — Section 9.** Where suitable, the court first tries to help both sides settle. If agreement seems possible later, the judge may pause the case. Nobody can force a settlement.
+### 3. Judges and assistance — Sections 4–6
 
-**6. Procedure — Sections 10–14.** Civil cases normally follow civil procedure. Summary maintenance claims follow the relevant criminal procedure rules. The judge may adjust the process to help the parties agree or to find the truth. The court can ask medical and welfare experts for help and accept useful material despite technical objections.
+The State appoints judges with the High Court’s concurrence (agreement). Selection emphasises experience in counselling, settlement and child welfare. Women receive preference. Counsellors, welfare organisations and other staff may assist the court.
 
-**7. Privacy and lawyers.** The judge may hear the case in camera (in private) and must do so if either side asks. A party has no automatic right to a lawyer. A legal expert may help the court ensure justice.
+### 4. Jurisdiction — Sections 7 and 8
 
-**8. Decision — Sections 15–19.** The judge may record the main points of testimony and accept formal evidence by affidavit (sworn statement). The judgment must give reasons. Courts can enforce the orders. With some exceptions, either side can appeal to the High Court on facts and law if the decision is not merely an interim step.
+The court hears marriage and divorce cases, questions of marital status, disputes over spouses’ property, protective orders arising from marriage, declarations of legitimacy, maintenance and matters concerning a minor’s personal guardianship, custody and access. It also hears specified summary maintenance claims.
 
-**Conclusion:** A Family Court helps people settle. If talks fail, it can decide the case and enforce its order.
+Within its notified area, ordinary civil courts and Magistrates lose the corresponding powers. Qualifying pending proceedings transfer to the Family Court.
+
+### 5. Settlement — Section 9
+
+The court must first try settlement where the nature and circumstances of the case permit it. It may pause the hearing if an agreement appears possible later. Settlement must be voluntary.
+
+### 6. Special procedure — Sections 10–16
+
+1. **Flexibility:** The court can adapt procedure to help settlement or discover the truth.
+2. **Privacy:** It may conduct proceedings in camera (in private) and must do so if either party asks. Hindu Marriage Act proceedings have their own compulsory privacy rule.
+3. **Assistance:** Medical and welfare experts may help. Representation by a lawyer is not an automatic right. A legal expert can assist the court.
+4. **Evidence:** The judge may receive helpful reports, record the substance of oral evidence and accept formal evidence by affidavit (sworn statement).
+
+### 7. Decision and challenge — Sections 17–20
+
+Judgments must give reasons. Orders are enforceable. Appeals generally lie to the High Court on facts and law against non-interlocutory decisions (not mere procedural steps). Consent decisions and specified summary maintenance orders are exceptions. Section 19 generally allows 30 days and requires at least two High Court judges for an appeal. Some special laws prescribe a different period. The High Court can review qualifying summary maintenance orders through revision (limited scrutiny). Section 20 gives the Act overriding effect over inconsistent provisions.
+
+**Illustration:** The parents agree on fees but dispute custody. The court can record lawful terms and decide custody according to the child’s welfare.
+
+**Conclusion:** A Family Court combines voluntary settlement with enforceable judicial decisions.
 
 ### Illustration
 
@@ -180,7 +220,7 @@ Meera and Ravi agree on school fees but disagree on where their daughter should 
 
 ```text
    Meera and Ravi · Family Court
-    Check jurisdiction under §7
+Check jurisdiction under Section 7
                  │
         ┌────────┴────────┐
    School fees         Custody
@@ -196,15 +236,30 @@ Meera and Ravi agree on school fees but disagree on where their daughter should 
       does not decide custody.
 ```
 
-**Hindi cue:** Pehle samjhauta, zarurat par faisla. (Try agreement first where suitable; decide when needed.)
+### Family Courts Act · section memory trick
 
-> **Golden line:** The court must try to help the family agree where possible. It can still decide the case if they do not agree.
+| Sections | What to remember |
+|---|---|
+| 3–6 | Establishment, judges, welfare organisations and counsellors |
+| 7–8 | Jurisdiction, exclusion and transfer |
+| 9 | Settlement where suitable |
+| 11 | Privacy |
+| 13–14 | Legal representation and evidence |
+| 19–20 | Appeals and revision; overriding effect |
+
+**Compare:** [Section 7 in detail](#a6-1-2) · [When the time limit is 30 or 90 days](#a6-1-4).
+
+### Recall · outside the exam answer
+
+**Memory trick:** Pehle samjhauta, zarurat par faisla. (Try agreement first where suitable; decide when needed.)
+
+**Golden line:** The court must try to help the family agree where possible. It can still decide the case if they do not agree.
 
 **Exam tip:** For either winter paper, explain the whole Act. If the question asks specifically about Section 7, use 6.1.2 for the seven kinds of civil cases.
 
-**30-second revision:** 3 sets up, 4 appoints, 7 lists, 8 transfers, 9 helps settlement. Sections 10–18 cover procedure. Section 19 covers challenges.
+**30-second revision:** Section 3 establishes, 4 appoints, 7 lists, 8 transfers, 9 encourages agreement, 10–18 govern procedure and orders, 19 governs challenges.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [BNSS Section 144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
 
 [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.2 · Jurisdiction](#a6-1-2)
 
@@ -212,7 +267,7 @@ Meera and Ravi agree on school fees but disagree on where their daughter should 
 
 # 6.1.2 — Jurisdiction and special features of Family Courts
 
-**10 marks** · Sony pp. 106, 104 · November scheme unprinted
+**10 marks** · Sony pp. 106, 104 · November scheme unprinted · **Study question 3**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -245,42 +300,51 @@ Can fit the marriage     Not covered just
 
 **Section 7 gives the court power. Section 8 excludes other courts for covered matters in that area.** Identify the parties and the legal claim before choosing the court.
 
-## Examination answer · 417 words
+## Examination answer · 436 words
 
-**1. Which section?** Section 7 of the Family Courts Act, 1984 gives the court jurisdiction (the legal power to hear a case). Section 8 tells us when other courts lose that power. The aim is to settle cases quickly, but the court can also decide a dispute. Being relatives is not enough to bring every disagreement here.
+### 1. Which section?
 
-**2. Special features.** The State consults the High Court before setting up the court. Counsellors and experts help specially selected judges. The judge tries settlement where appropriate, can hear the case privately and may accept useful material. The court gives reasons for its orders and can enforce them.
+Section 7 of the Family Courts Act, 1984 gives the court jurisdiction (the legal power to hear a case). Section 8 tells us when other courts lose that power. The aim is to settle cases quickly, but the court can also decide a dispute. Being relatives is not enough to bring every disagreement here.
 
-**3. Civil cases — Section 7(1).** Read the Explanation to this section. It lists seven types of disputes. For these cases the Family Court acts as the district court or lower civil court for that area:
+### 2. Special features
 
-**A. Marriage remedies:** Between spouses, it can declare a marriage void or annul (cancel) it. It can order restitution of conjugal rights (restoring married life), grant judicial separation or give a divorce.
+The State consults the High Court before setting up the court. Counsellors and experts help specially selected judges. The judge tries settlement where appropriate, can hear the case privately and may accept useful material. The court gives reasons for its orders and can enforce them.
 
-**B. Status:** It can decide whether a marriage is valid or whether a person is legally married.
+### 3. Civil cases — Section 7(1)
 
-**C. Property:** It can hear a dispute between spouses over property that belongs to one or both of them.
+Read the Explanation to this section. It lists seven types of disputes. For these cases the Family Court acts as the district court or lower civil court for that area:
 
-**D. Protection:** When the dispute arises from a marriage, the court can give an order or injunction (a direction to do or stop doing something).
+1. **Marriage remedies — (a):** Between spouses, it can declare a marriage void or annul (cancel) it. It can order restitution of conjugal rights (restoring married life), grant judicial separation or give a divorce.
 
-**E. Legitimacy:** It can declare a person’s legal status at birth.
+2. **Status — (b):** It can decide whether a marriage is valid or whether a person is legally married.
 
-**F. Maintenance:** It can decide civil claims for financial support.
+3. **Property — (c):** It can hear a dispute between spouses over property that belongs to one or both of them.
 
-**G. Minors:** It can decide who looks after a child, who has custody and who may visit. This power does not cover every dispute about a child’s property.
+4. **Protection — (d):** When the dispute arises from a marriage, the court can give an order or injunction (a direction to do or stop doing something).
 
-**4. Other powers — Section 7(2).** It can hear summary maintenance claims like a first-class Magistrate. These came under Chapter IX of the former Criminal Procedure Code. The corresponding BNSS provisions include Section 144. Other laws can give it more powers.
+5. **Legitimacy — (e):** It can decide a claim for a declaration about the legitimacy of a person’s birth.
 
-**5. Section 8.** In the area named in the notification, the ordinary civil courts and Magistrates lose these powers. Pending cases that meet the conditions move to the Family Court.
+6. **Maintenance — (f):** It can decide civil claims for financial support.
 
-### 6. K.A. Abdul Jaleel v. T.A. Shahida (2003)
+7. **Minors — (g):** It can decide who looks after a child, who has custody and who may visit. This power does not cover every dispute about a child’s property.
+
+### 4. Other powers — Section 7(2)
+
+It can hear summary maintenance claims like a first-class Magistrate. The former Code of Criminal Procedure dealt with this in Chapter IX. The corresponding Bharatiya Nagarik Suraksha Sanhita provisions include Section 144. Other laws can give it more powers.
+
+### 5. Section 8
+
+In the area named in the notification, the ordinary civil courts and Magistrates lose these powers. Pending cases that meet the conditions move to the Family Court.
+
+### 6. K.A. Abdul Jaleel v. T.A. Shahida (2003) — Supreme Court
 
 - **Facts:** After divorce, Shahida claimed property she said had been bought with her money and jewellery.
-- **Judgment:** The Supreme Court held that the Family Court could hear her claim. It did not decide who owned the property.
+- **Judgment:** The Supreme Court held that the Family Court could hear her claim. It rejected the objection that divorce had ended the court’s jurisdiction.
 - **Principle:** Divorce alone does not take a property dispute between former spouses outside Section 7 of the Family Courts Act.
 
-> **Memory Trick:** *Shaadi khatam, daava baaki.* (The marriage ended, but the claim remained.)  
-> **Golden Line:** The court’s power to hear the claim is different from proof of ownership.
+**Illustration:** A flat dispute between former spouses may qualify. Two brothers seeking ordinary partition of farmland do not qualify merely because they are brothers.
 
-**Conclusion:** Check who is asking for what and which area the court serves.
+**Conclusion:** Check the parties, subject matter and notified area.
 
 ### Illustration
 
@@ -288,7 +352,7 @@ A divorced couple disagree over who owns a flat bought with the wife’s money. 
 
 ```text
      Two disputes over property
-       §7(1), Explanation (c)
+   Section 7(1), Explanation (c)
                  │
         ┌────────┴────────┐
   Former spouses     Two brothers
@@ -303,15 +367,20 @@ A divorced couple disagree over who owns a flat bought with the wife’s money. 
 other legal basis for jurisdiction.
 ```
 
-**Hindi cue:** Saat mein adhikar, aath mein badlaav. (Seven gives power; eight changes the forum.)
+> **Memory Trick:** *Shaadi khatam, daava baaki.* (The marriage ended, but the claim remained.)  
+> **Golden Line:** The court’s power to hear the claim is different from proof of ownership.
 
-> **Golden line:** Section 7 tells us what a Family Court can hear. Section 8 tells us which other courts can no longer hear those cases.
+### Recall · outside the exam answer
+
+**Memory trick:** Saat mein adhikar, aath mein badlaav. (Seven gives power; eight changes the forum.)
+
+**Golden line:** Section 7 tells us what a Family Court can hear. Section 8 tells us which other courts can no longer hear those cases.
 
 **Exam tip:** Start with the special features. Label (a)–(g) as seven categories in the Explanation to Section 7(1), not seven subsections.
 
-**30-second revision:** Four marriage categories, legitimacy, support and children. Add §7(2), §8 and Abdul Jaleel.
+**30-second revision:** Four marriage categories, legitimacy, support and children. Add Section 7(2), Section 8 and Abdul Jaleel.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [Quick sheet](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [BNSS Section 144](https://indiankanoon.org/doc/82660350/) · [Abdul Jaleel](https://indiankanoon.org/doc/1490050/) · [Quick sheet](#sheet)
 
 [← 6.1.1](#a6-1-1) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.3 · Conciliation](#a6-1-3)
 
@@ -319,7 +388,7 @@ other legal basis for jurisdiction.
 
 # 6.1.3 — Role of conciliation in family disputes
 
-**5 marks (inferred)** · Sony pp. 108, 104 · related heading(s)
+**5 marks (inferred)** · Sony pp. 108, 104 · related heading(s) · **Study question 4**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -348,15 +417,25 @@ Voluntary agreement    No agreement
 
 **Partial settlement still helps.** The counsellor cannot impose terms. Where there are threats or violence, put safety first. Settlement need not mean living together again.
 
-## Examination answer · 168 words
+## Examination answer · 186 words
 
-**1. Meaning.** In conciliation, a neutral person helps both sides identify what they disagree about and find a possible solution. The parties decide whether to accept it. The conciliator cannot decide for them.
+### 1. Meaning
 
-**2. Court’s duty.** Under Section 9 of the Family Courts Act, 1984, the court must first help both sides try to settle if the case allows it. At any stage, the judge may adjourn (pause) the hearing if there is a reasonable chance of agreement.
+In conciliation, a neutral person helps both sides identify what they disagree about and find a possible solution. The parties decide whether to accept it. The conciliator cannot decide for them.
 
-**3. Benefits.** A counsellor can help parents discuss school fees, maintenance and visits even if they are angry with each other. A voluntary settlement can save time, money and further arguments. Even settling one issue helps.
+### 2. Court’s duty
 
-**4. Safeguards.** Settlement need not mean living together again. If there are threats or violence, put safety first. Both sides must agree freely. Protect the children’s welfare. A private agreement cannot remove compulsory legal conditions.
+Under Section 9 of the Family Courts Act, 1984, the court must first help both sides try to settle if the case allows it. At any stage, the judge may adjourn (pause) the hearing if there is a reasonable chance of agreement.
+
+### 3. Benefits
+
+A counsellor can help parents discuss school fees, maintenance and visits even if they are angry with each other. A voluntary settlement can save time, money and further arguments. Even settling one issue helps.
+
+### 4. Safeguards
+
+Settlement need not mean living together again. If there are threats or violence, put safety first. Both sides must agree freely. Protect the children’s welfare. A private agreement cannot remove compulsory legal conditions.
+
+**Illustration:** Meera and Raj agree about holiday visits but disagree about maintenance. The judge checks their child’s welfare and decides the unresolved claim.
 
 **Conclusion:** If talks fail, the judge looks at the evidence and decides what remains. The court must try where suitable, not force agreement.
 
@@ -379,9 +458,11 @@ Can the parents talk safely?
            and income, then rules.
 ```
 
-**Hindi cue:** Baat se hal, dabav se nahin. (Resolve by discussion, not pressure.)
+### Recall · outside the exam answer
 
-> **Golden line:** A failed settlement attempt does not mean a failed case.
+**Memory trick:** Baat se hal, dabav se nahin. (Resolve by discussion, not pressure.)
+
+**Golden line:** A failed settlement attempt does not mean a failed case.
 
 **Exam tip:** Use Section 9 of the Family Courts Act. HMA Section 9 is about restoring married life. HMA Section 23(2) deals with reconciliation and has exceptions.
 
@@ -420,15 +501,23 @@ Report can be read     Check reliability
 
 **Admission is not proof.** Under Section 11, the Family Court must sit in private if either party asks. For Hindu Marriage Act proceedings, Section 22 requires privacy even without a request.
 
-## Examination answer · 182 words
+## Examination answer · 184 words
 
-**1. Start.** Check the court’s power to hear the case. Try settlement under Section 9. Under Section 10, civil cases usually follow civil procedure. Summary maintenance follows criminal procedure. Check whether the former Chapter IX rules still apply to an older case.
+### 1. Start
 
-**2. Procedure and privacy.** The court can adapt its procedure to help the parties settle or find the truth. Under Section 11, it may hear the case privately and must do so if either party asks. Section 22 of the Hindu Marriage Act requires privacy in its own cases.
+Check the court’s power to hear the case. Try settlement under Section 9 of the Family Courts Act, 1984 where suitable. Under Section 10, civil cases usually follow civil procedure. Summary maintenance follows criminal procedure. Check whether the former Chapter IX rules still apply to an older case.
 
-**3. Helpers.** Section 12 allows medical and welfare experts. Under Section 13, a lawyer is not an automatic right. A legal expert may assist as amicus curiae (friend of the court).
+### 2. Procedure and privacy
 
-**4. Evidence.** Section 14 lets judges receive useful material despite technical objections. They still check whether to trust it. Section 15 allows a signed summary of oral evidence. Section 16 allows formal evidence by affidavit (sworn statement). If a party asks, the court must call and question the maker.
+The court can adapt its procedure to help the parties settle or find the truth. Under Section 11, it may hear the case privately and must do so if either party asks. Section 22 of the Hindu Marriage Act requires privacy in its own cases.
+
+### 3. Helpers
+
+Section 12 allows medical and welfare experts. Under Section 13, a lawyer is not an automatic right. A legal expert may assist as amicus curiae (friend of the court).
+
+### 4. Evidence
+
+Section 14 lets judges receive useful material despite technical objections. They still check whether to trust it. Section 15 allows a signed summary of oral evidence. Section 16 allows formal evidence by affidavit (sworn statement). If a party asks, the court must call and question the maker.
 
 **Conclusion:** Sections 17–18 require reasons and allow enforcement. Flexibility is not permission to decide unfairly.
 
@@ -453,15 +542,17 @@ A parent gives the judge a counsellor’s report on school attendance. The judge
       that a parent is unfit.
 ```
 
-**Hindi cue:** Report lena alag, sach maanna alag. (Receiving a report and accepting it as true are different.)
+### Recall · outside the exam answer
 
-> **Golden line:** Section 14 lets the judge receive useful material. The judge must still decide how much to trust it.
+**Memory trick:** Report lena alag, sach maanna alag. (Receiving a report and accepting it as true are different.)
+
+**Golden line:** Section 14 lets the judge receive useful material. The judge must still decide how much to trust it.
 
 **Exam tip:** Give the three steps: try settlement, hear the evidence and make an order the court can enforce.
 
 **30-second revision:** 10 procedure, 11 privacy, 12 experts, 13 lawyers, 14–16 evidence, 17–18 decision and enforcement.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNSS §144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [BNSS Section 144](https://indiankanoon.org/doc/82660350/) · [Quick sheet](#sheet)
 
 [← 6.1.3](#a6-1-3) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.1.4 · Appeal and revision](#a6-1-4)
 
@@ -494,15 +585,23 @@ generally open      appeal       Section 19(4)
 
 **Before counting days:** CrPC means the Code of Criminal Procedure. A temporary procedural step is not ordinarily appealable. Section 19(3) states 30 days. Section 28(4) of the Hindu Marriage Act states 90 days for appeals under it. Check the applicable law.
 
-## Examination answer · 176 words
+## Examination answer · 179 words
 
-**1. Appeal.** Use Section 19(1) of the Family Courts Act, 1984. A person can normally challenge a judgment or order in the High Court on facts and law. The order must not be interlocutory (just a step in the case). At least two judges hear the appeal.
+### 1. Appeal
 
-**2. Exceptions.** Section 19(2) excludes orders or decrees made by consent and summary maintenance orders under former Chapter IX. This does not rule out appeals in every civil maintenance case.
+Use Section 19(1) of the Family Courts Act, 1984. A person can normally challenge a judgment or order in the High Court on facts and law. The order must not be interlocutory (just a step in the case). At least two judges hear the appeal.
 
-**3. Revision (limited check).** For a non-interlocutory summary maintenance order of that kind, Section 19(4) lets the High Court call for the record, even on its own. It checks whether the decision was correct, legal and proper and whether the court followed the procedure. This is not a fresh appeal. Section 19(5) bars other ordinary appeals and revisions.
+### 2. Exceptions
 
-**4. Time.** Section 19(3) says 30 days from the judgment or order. But Hindu Marriage Act Section 28(4) gives 90 days for appeals under it. Section 20 deals with conflicting laws. Sections 21–23 cover rules.
+Section 19(2) excludes orders or decrees made by consent and summary maintenance orders under former Chapter IX. This does not rule out appeals in every civil maintenance case.
+
+### 3. Revision (limited check)
+
+For a non-interlocutory summary maintenance order of that kind, Section 19(4) lets the High Court call for the record, even on its own. It checks whether the decision was correct, legal and proper and whether the court followed the procedure. This is not a fresh appeal. Section 19(5) bars other ordinary appeals and revisions.
+
+### 4. Time
+
+Section 19(3) says 30 days from the judgment or order. Section 28(4) of the Hindu Marriage Act gives 90 days for appeals governed by it, including in Maharashtra from a Family Court. Section 20 deals with conflicting laws. Sections 21–23 cover rules.
 
 **Conclusion:** Identify the Act, order and remedy before counting days.
 
@@ -514,22 +613,24 @@ A spouse wants to challenge a final summary maintenance order. Check revision un
 Identify the Family Court order
 │
 ├─ By consent
-│  No ordinary appeal · §19(2)
+│  No ordinary appeal · Section 19(2)
 │
 ├─ Final summary maintenance order
-│  §19(4): check revision
+│  Section 19(4): check revision
 │  Not an ordinary appeal
 │
 └─ Contested divorce decree
-   Check §19(1) appeal and the
+   Check Section 19(1) appeal and the
    applicable time limit.
 ```
 
-**Hindi cue:** Pehle aadesh pehchano, phir raasta chuno. (Identify the order before choosing a remedy.)
+### Recall · outside the exam answer
 
-> **Golden line:** An appeal can challenge facts and law. Revision is a more limited check.
+**Memory trick:** Pehle aadesh pehchano, phir raasta chuno. (Identify the order before choosing a remedy.)
 
-**Exam tip:** Use the Maharashtra example later in this unit. Do not apply 30 days to every Hindu Marriage Act appeal.
+**Golden line:** An appeal can challenge facts and law. Revision is a more limited check.
+
+**Exam tip:** For an appeal governed by Section 28(4) of the Hindu Marriage Act, the Bombay High Court applies 90 days even when the decree came from a Family Court.
 
 **30-second revision:** 19(1) appeal, (2) exceptions, (3) time, (4) limited check, (5) other routes barred, (6) number of judges.
 
@@ -541,7 +642,7 @@ Identify the Family Court order
 
 # 6.1.5 — Uniform Civil Code: meaning, need and challenges
 
-**10 marks** · Sony p. 113 · November scheme unprinted
+**10 marks** · Sony p. 113 · November scheme unprinted · **Study questions 5–7**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -576,28 +677,40 @@ Can promote equality    Consult communities
 
 **No.** The example separates a civil right from the ritual. Under Article 37, Article 44 guides lawmakers but is not independently enforceable in court. Discuss equality, religious freedom, diversity and implementation.
 
-## Examination answer · 405 words
+## Examination answer · 422 words
 
-**1. Meaning.** A Uniform Civil Code (UCC) would give citizens common rules for family matters, whatever their religion. It could cover marriage, divorce, maintenance (financial support), adoption and succession (inheritance). For example, the law could set the same minimum age for marriage without making everyone use the same wedding ceremony.
+### 1. Meaning
 
-**2. Constitution.** Article 44 asks the State to work towards a UCC throughout India. Under Article 37, this Directive Principle guides lawmakers. It is important for the country, but a person cannot ask a court to enforce Article 44 by itself. Entry 5 of the Concurrent List covers family law. Both Parliament and State legislatures can make laws on these subjects. Check their powers and what happens if two laws conflict.
+A Uniform Civil Code (UCC) would give citizens common rules for family matters, whatever their religion. It could cover marriage, divorce, maintenance (financial support), adoption and succession (inheritance). For example, the law could set the same minimum age for marriage without making everyone use the same wedding ceremony.
 
-**3. Equality and dignity.** Common basic rights could remove unfair differences in divorce, maintenance and inheritance. Articles 14 and 15 support equality and oppose discrimination. Article 21 protects dignity, privacy and personal choice. A rule can apply to everyone and still treat women unfairly. Look at what the rule actually does.
+### 2. Constitution
 
-**4. Easier to know and claim rights.** Couples and children should know who must provide support, even if the spouses follow different religions or one converts. Clear registration rules can reduce disputes about whether a marriage exists. People can have equal rights as citizens without sharing a religion.
+Article 44 asks the State to work towards a UCC throughout India. Under Article 37, this Directive Principle guides lawmakers. It is important for the country, but a person cannot ask a court to enforce Article 44 by itself. Entry 5 of the Concurrent List covers family law. Both Parliament and State legislatures can make laws on these subjects. Article 254 governs inconsistencies between State and central laws on Concurrent List matters.
 
-### 5. Sarla Mudgal v. Union of India (1995)
+### 3. Equality and dignity
+
+Common basic rights could remove unfair differences in divorce, maintenance and inheritance. Articles 14 and 15 support equality and oppose discrimination. Article 21 protects dignity, privacy and personal choice. A rule can apply to everyone and still treat women unfairly. Look at what the rule actually does.
+
+### 4. Easier to know and claim rights
+
+Couples and children should know who must provide support, even if the spouses follow different religions or one converts. Clear registration rules can reduce disputes about whether a marriage exists. People can have equal rights as citizens without sharing a religion.
+
+### 5. Sarla Mudgal v. Union of India (1995) — Supreme Court
 
 - **Facts:** Hindu husbands converted to Islam to marry again without first ending their Hindu marriages.
-- **Judgment:** The Supreme Court said conversion did not end the first marriage. The second marriage was void and the old bigamy law, IPC §494, applied.
+- **Judgment:** The Supreme Court said conversion did not end the first marriage. A second marriage in these circumstances was void and attracted Section 494 of the Indian Penal Code then in force.
 - **Principle:** Changing religion cannot be used to avoid a continuing marriage. The Court’s comments on a Uniform Civil Code did not create one.
 
-> **Memory Trick:** *Dharam badla, shaadi nahin tooti.* (Faith changed; the marriage did not end.)  
-> **Golden Line:** Conversion is not a divorce.
+### 6. Challenges
 
-**6. Challenges.** People follow different customs. Minorities may fear losing their identity. Some communities have special legal protections. Article 25 protects religious freedom within constitutional limits. It also allows social reform and regulation of non-religious activities. Lawmakers must distinguish a matter of faith from a rule that decides someone’s legal rights. Imposing one community’s rules on everyone could damage trust.
+1. **Diversity:** Communities follow different customs. Minorities may fear losing their identity. Tribal communities may have specific legal protections.
+2. **Religious freedom:** Article 25 protects faith within constitutional limits and allows social reform. Distinguish a religious ceremony from the civil rights that follow marriage.
+3. **Practical problems:** People need clear rules about existing marriages, pending litigation and earlier property rights. Registrars need training. Excessive disclosure can harm privacy.
+4. **Trust:** Adopting one community’s rules for everyone without consultation could make the law appear unfair.
 
-**7. How to introduce it.** Listen to women, minorities, tribal communities, family lawyers and the States. Publish a draft, protect existing rights, resolve conflicts between laws and train registration officers. Uttarakhand introduced its code in January 2025. That is a State example, not a code for all of India.
+### 7. How to introduce it
+
+Listen to women, minorities, tribal communities, family lawyers and the States. Publish a draft, protect existing rights, resolve conflicts between laws and train registration officers. Uttarakhand implemented its code on 27 January 2025. That is a State example, not a code for all of India.
 
 **Conclusion:** A UCC should give families equal rights in practice while allowing them to keep lawful customs and ceremonies.
 
@@ -621,9 +734,27 @@ Two couples celebrate their weddings differently. A proposed law gives each spou
   not necessarily the same amount.
 ```
 
-**Hindi cue:** Riwaaz alag, adhikar barabar. (Customs may differ; civil rights should be equal.)
+### Articles to remember
 
-> **Golden line:** Article 44 tells the State what to work towards. It does not itself create a family code.
+| Article | Meaning |
+|---|---|
+| 14 | Equality |
+| 15 | Non-discrimination |
+| 21 | Dignity and privacy |
+| 25 | Religious freedom |
+| 37 | Directive Principles are not directly enforceable. |
+| 44 | Uniform Civil Code |
+
+**Golden line for the conclusion:** Uniformity in civil rights need not require uniformity in religious ceremonies.
+
+> **Memory Trick:** *Dharam badla, shaadi nahin tooti.* (Faith changed; the marriage did not end.)  
+> **Golden Line:** Conversion is not a divorce.
+
+### Recall · outside the exam answer
+
+**Memory trick:** Riwaaz alag, adhikar barabar. (Customs may differ; civil rights should be equal.)
+
+**Golden line:** Article 44 tells the State what to work towards. It does not itself create a family code.
 
 **Exam tip:** In Winter 2025, explain the difficulties and how to address them. For Summer 2024 or November 2023, give examples of equal rights, clear rules and common citizenship.
 
@@ -637,7 +768,7 @@ Two couples celebrate their weddings differently. A proposed law gives each spou
 
 # 6.2.1 — State and Central amendments to Hindu succession
 
-**10 marks** · Sony p. 116
+**10 marks** · Sony p. 116 · **Study question 8**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -672,30 +803,39 @@ the State change    such marriage bar
 
 **From 9 September 2005:** Amended Section 6 does not exclude Lata because she married earlier. Protected dealings before 20 December 2004 still matter. Do not confuse the earlier right to inherit as a Class I daughter with equal coparcenary rights by birth.
 
-## Examination answer · 425 words
+## Examination answer · 438 words
 
-**1. Two different rights.** Under the original Hindu Succession Act, 1956, a daughter was already a Class I heir. She could inherit when a Hindu man died intestate (without a valid will). But that did not make her a Mitakshara coparcener (someone with a right by birth in joint property). The amendments addressed this difference.
+### 1. Two different rights
 
-**2. State laws.** Andhra Pradesh, Tamil Nadu, Karnataka and Maharashtra gave daughters coparcenary rights, each with its own conditions. Kerala took another approach. Its separate law ended rights based only on birth in the families it covered. Instead, each member held a separate share in the common property.
+Under the original Hindu Succession Act, 1956, a daughter was already a Class I heir. She could inherit when a Hindu man died intestate (without a valid will). But that did not make her a Mitakshara coparcener (someone with a right by birth in joint property). The amendments addressed this difference.
 
-**3. Maharashtra.** The Hindu Succession (Maharashtra Amendment) Act, 1994 took effect on 22 June 1994. Section 29-A gave a daughter the same rights and duties as a son. She could claim an equal share at partition and leave her share by will. The State chapter excluded daughters who had married before that date. It protected earlier partitions on its own terms. Section 29-B dealt with her share after death. Section 29-C gave certain people the first chance to buy a share in specified transfers.
+### 2. State laws
 
-**4. Central law.** The Hindu Succession (Amendment) Act, 2005 replaced Section 6 from 9 September 2005. A Mitakshara coparcener’s daughter is a coparcener by birth. She has the same rights and liabilities as a son. She can demand partition and leave her share by will. This section does not exclude daughters who married earlier.
+Andhra Pradesh, Tamil Nadu, Karnataka and Maharashtra gave daughters coparcenary rights, each with its own conditions. Kerala took another approach. Its separate law ended rights based only on birth in the families it covered. Instead, each member held a separate share in the common property.
 
-**5. Death, debts and earlier transfers.** For a death after the amendment took effect, imagine a division just before death (notional partition). The deceased’s share passes by will or inheritance, not automatically to the surviving coparceners. For new debts, a creditor cannot rely only on pious obligation (the old duty to pay an ancestor’s debt). Check the protection for earlier debts. The law also protects qualifying transfers and partitions made before 20 December 2004.
+### 3. Maharashtra
 
-**6. Other changes.** Parliament removed Sections 4(2), 23 and 24. These had protected certain land laws, restricted division of the family home and excluded certain widows who remarried. Parliament added Class I heirs and made Section 30 on wills expressly cover both men and women.
+The Hindu Succession (Maharashtra Amendment) Act, 1994 took effect on 22 June 1994. Section 29-A gave a daughter the same rights and duties as a son. She could claim an equal share at partition and leave her share by will. It excluded daughters married before that date and protected prior partitions. Section 29-B provided for survivorship on her death, but succession applied if she left a child or a predeceased child’s child. Section 29-C gave specified co-heirs the first opportunity to buy a share offered for transfer.
 
-### 7. Vineeta Sharma v. Rakesh Sharma (2020)
+### 4. Central law
 
-- **Facts:** A daughter claimed a share. Her father had died before 9 September 2005.
+The Hindu Succession (Amendment) Act, 2005 replaced Section 6 from 9 September 2005. A Mitakshara coparcener’s daughter is a coparcener by birth. She has the same rights and liabilities as a son. She can demand partition and leave her share by will. This section does not exclude daughters who married earlier.
+
+### 5. Death, debts and earlier transfers
+
+For a death after the amendment took effect, imagine a division just before death (notional partition). The deceased’s share passes by will or inheritance, not automatically to the surviving coparceners. For new debts, a creditor cannot rely only on pious obligation (the old duty to pay an ancestor’s debt). Check the protection for earlier debts. Qualifying dispositions and partitions before **20 December 2004** are protected. A registered partition deed or court decree is the ordinary proof. Bare oral claims are insufficient.
+
+### 6. Other changes
+
+Parliament removed Sections 4(2), 23 and 24. These had protected certain land laws, restricted division of the family home and excluded certain widows who remarried. Parliament added Class I heirs and made Section 30 on wills expressly cover both men and women.
+
+### 7. Vineeta Sharma v. Rakesh Sharma (2020) — Supreme Court
+
+- **Facts:** The Court considered whether a daughter’s claim depended on her father being alive at the reform date.
 - **Judgment:** The Supreme Court said her father did not have to be alive on that date.
 - **Principle:** A daughter is a Mitakshara coparcener by birth, like a son. The law protects specified earlier transfers and partitions.
 
-> **Memory Trick:** *Beti ka haq janam se hai.* (A daughter’s right comes by birth.)  
-> **Golden Line:** The daughter’s birth matters, not whether her father was alive in 2005.
-
-**Conclusion:** Do not use the old Maharashtra marriage restriction to deny a daughter her right under the new central Section 6.
+**Conclusion:** Lata married in 1992. That fact excluded her under the older Maharashtra provision, but does not alone defeat her claim under the amended central Section 6.
 
 ### Illustration
 
@@ -708,7 +848,7 @@ Lata married in 1992. After 2005, she asks to divide existing Mitakshara coparce
 │  Already married: excluded from
 │  that State reform.
 │
-●  9 Sep 2005 · Central §6
+●  9 Sep 2005 · Central Section 6
 │  Marriage in 1992 is not a bar.
 │
 ●  Is the property still joint?
@@ -716,13 +856,28 @@ Lata married in 1992. After 2005, she asks to divide existing Mitakshara coparce
    partitions before dividing.
 ```
 
-**Hindi cue:** Pehle rajya, phir desh; tareekh alag yaad rakh. (States acted first; remember the separate national dates.)
+### Three dates to remember
 
-> **Golden line:** Inheriting after a death and owning a share by birth are different rights. A daughter had the first right under the central Act before she got the second.
+| Date | Meaning |
+|---|---|
+| 22 June 1994 | Maharashtra amendment took effect. |
+| 20 December 2004 | Check for protected transactions **before** this date. |
+| 9 September 2005 | Central amendment took effect. |
+
+**Short version for the mixed question:** [2005 changes](#a6-2-1a) + [succession to a Hindu woman](#a6-2-1b).
+
+> **Memory Trick:** *Beti ka haq janam se hai.* (A daughter’s right comes by birth.)  
+> **Golden Line:** The daughter’s birth matters, not whether her father was alive in 2005.
+
+### Recall · outside the exam answer
+
+**Memory trick:** Pehle rajya, phir desh; tareekh alag yaad rakh. (States acted first; remember the separate national dates.)
+
+**Golden line:** Inheriting after a death and owning a share by birth are different rights. A daughter had the first right under the central Act before she got the second.
 
 **Exam tip:** Give both State and central law. Explain what changed on 22 June 1994 and 9 September 2005 and why 20 December 2004 matters.
 
-**30-second revision:** State examples, Maharashtra §§29-A to 29-C, central §6, protected transactions, deleted sections, Vineeta.
+**30-second revision:** State examples, Maharashtra Sections 29-A to 29-C, central Section 6, protected transactions, deleted sections, Vineeta.
 
 [Maharashtra 1994 Act](https://prsindia.org/files/bills_acts/acts_states/maharashtra/1994/1994MH40.pdf) · [State reform background](https://indiankanoon.org/doc/1833078/) · [Kerala 1975 Act](https://indiankanoon.org/doc/137210085/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
 
@@ -732,11 +887,13 @@ Lata married in 1992. After 2005, she asks to divide existing Mitakshara coparce
 
 # 6.2.1A — The 2005 amendment: first half of Summer 2025 Q5
 
-**5 marks (inferred, part 1 of 2)** · Sony pp. 63, 116 · related heading(s)
+**5 marks (inferred, part 1 of 2)** · Sony pp. 63, 116 · related heading(s) · **Study question 9(i)**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Summer 2025 Q5 | 5. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ? |
+
+**Summer 2025 Q5:** Write both this answer and [the succession rules for a woman](#a6-2-1b).
 
 ### What does this question mean?
 
@@ -761,17 +918,25 @@ Priya stands equally     Find his share by
 
 **Do not divide Priya’s own interest again.** For the wider amendment question, add the change to pious obligation and the removal of Sections 4(2), 23 and 24.
 
-## Examination answer · 179 words
+## Examination answer · 187 words
 
-**1. Equality.** The Hindu Succession (Amendment) Act, 2005 took effect on 9 September 2005. The new Section 6 makes a Mitakshara coparcener’s daughter a coparcener by birth (a joint owner with birthrights). She has the same rights and liabilities as a son. She may demand partition (division) and leave her share by will.
+### 1. Equality
 
-**2. Devolution (who gets the share?).** If a coparcener dies after the change, imagine a division just before death (notional partition). Only the deceased’s share passes by will or inheritance. The others do not take it automatically. Check protected transfers, partitions and gifts by will made before 20 December 2004.
+The Hindu Succession (Amendment) Act, 2005 took effect on 9 September 2005. The new Section 6 makes a Mitakshara coparcener’s daughter a coparcener by birth (a joint owner with birthrights). She has the same rights and liabilities as a son. She may demand partition (division) and leave her share by will.
 
-**3. Debt.** For new debts, creditors cannot rely on pious obligation (religious duty to repay) alone to make descendants pay. Section 6(4) protects certain earlier rights.
+### 2. Devolution (who gets the share?)
 
-**4. Other changes.** Removing Sections 23 and 24 ended special restrictions on dividing the family home and on certain remarried widows inheriting. Parliament also removed Section 4(2), added heirs to the Schedule and expressly included women in Section 30.
+When a coparcener dies after the amendment comes into force, imagine a division just before death (notional partition). Only the deceased’s share passes by will or inheritance. The others do not take it automatically. The amendment protects qualifying transfers, partitions and dispositions by will made before 20 December 2004.
 
-**Conclusion:** A daughter can claim her own share without waiting for a parent to die.
+### 3. Debt
+
+For new debts, creditors cannot rely on pious obligation (religious duty to repay) alone to make descendants pay. Section 6(4) protects certain earlier rights.
+
+### 4. Other changes
+
+Removing Sections 23 and 24 ended special restrictions on dividing the family home and on certain remarried widows inheriting. Parliament also removed Section 4(2), added heirs to the Schedule and expressly included women in Section 30.
+
+**Conclusion:** A daughter was already a Class I heir. The reform made her an equal coparcener. Her father need not have been alive on 9 September 2005.
 
 ### Illustration
 
@@ -784,7 +949,7 @@ Existing Mitakshara coparcenary
 │  Check protected transfers
 │  and partitions first.
 │
-└─ 9 Sep 2005 · Amended §6
+└─ 9 Sep 2005 · Amended Section 6
    Marriage alone is no bar.
 
         Property still joint
@@ -797,9 +962,11 @@ Existing Mitakshara coparcenary
         Same right by birth
 ```
 
-**Hindi cue:** Beti ka haq janam se. (The daughter’s right is by birth.)
+### Recall · outside the exam answer
 
-> **Golden line:** Daughters were already heirs; 2005 also made them equal coparceners under the central rule.
+**Memory trick:** Beti ka haq janam se. (The daughter’s right is by birth.)
+
+**Golden line:** Daughters were already heirs; 2005 also made them equal coparceners under the central rule.
 
 **Exam tip:** This is only the first half. Next write 6.2.1B on who inherits when a Hindu woman dies without a will.
 
@@ -813,11 +980,13 @@ Existing Mitakshara coparcenary
 
 # 6.2.1B — Intestate succession to a Hindu woman: second half of Summer 2025 Q5
 
-**5 marks (inferred, part 2 of 2)** · Sony pp. 69, 68 · related heading(s)
+**5 marks (inferred, part 2 of 2)** · Sony pp. 69, 68 · related heading(s) · **Study question 9(ii)**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Summer 2025 Q5 | 5. What are the significant changes introduced in the Hindu Succession Act, 1956 by the Amendment Act of 2005 ? What are the provisions of succession of property of a Hindu woman dying intestate ? |
+
+**Summer 2025 Q5:** This is the second part, after [the 2005 changes](#a6-2-1a).
 
 ### What does this question mean?
 
@@ -843,17 +1012,32 @@ Saved from salary    Land inherited
 
 **Without children or qualifying grandchildren:** The husband’s heirs take ₹10 lakh and the father’s heirs take ₹20 lakh. **With one daughter as the only first-group heir:** she takes all ₹30 lakh. The source exception no longer applies. Use Section 16 to distribute the estate.
 
-## Examination answer · 174 words
+## Examination answer · 193 words
 
-**1. Ordinary order.** If a Hindu woman dies intestate (without an effective will), Section 15(1) puts her husband, sons and daughters first. Include the children of any predeceased son or daughter (one who died before her). Next come her husband’s heirs, then her mother and father together, then her father’s heirs and finally her mother’s heirs.
+### 1. Ordinary order — Section 15(1)
 
-**2. Distribution.** Under Section 16, stop at the first entry with eligible heirs. They inherit together. Children of a predeceased son or daughter divide the share their parent would have received.
+When a Hindu woman dies intestate (without an effective will), the Hindu Succession Act normally ranks heirs as follows:
 
-**3. Source exceptions.** Section 15(2) applies only if no son, daughter or child of a predeceased son or daughter survives her. Property she inherited from either parent then goes to her father’s heirs. Property she inherited from her husband or father-in-law goes to her husband’s heirs. Other assets follow the ordinary order.
+1. Sons, daughters, children of any predeceased son or daughter, and her husband.
+2. Her husband’s heirs.
+3. Her mother and father together.
+4. Her father’s heirs.
+5. Her mother’s heirs.
 
-**4. Illustration.** A widow leaves no such children or grandchildren. Her salary savings follow Section 15(1). Land she inherited from her mother goes to her father’s heirs.
+### 2. Distribution — Section 16
 
-**Conclusion:** Ask how she acquired each asset before deciding who inherits it.
+Stop at the first eligible entry. Members take together. Children of a son or daughter who died before her divide their parent’s share. Where the Act refers to the husband’s, father’s or mother’s heirs, identify them as if that relative died intestate immediately after her.
+
+### 3. Exceptions — Section 15(2)
+
+If she leaves no son, daughter or child of a predeceased son or daughter:
+
+1. Property inherited from either parent passes to the father’s heirs.
+2. Property inherited from her husband or father-in-law passes to the husband’s heirs.
+
+**Illustration:** Priya, a widow without such descendants, leaves ₹10 lakh in earnings and land worth ₹20 lakh inherited from her mother. Assuming both sets of heirs exist, her husband’s heirs take ₹10 lakh and her father’s heirs take ₹20 lakh. If a daughter alone survives in the first group instead, she takes all ₹30 lakh.
+
+**Conclusion:** Check descendants and the source of each asset before distributing it.
 
 ### Illustration
 
@@ -863,10 +1047,10 @@ Now suppose the widow leaves a daughter. Section 15(2) no longer applies. On the
 NO CHILD OR QUALIFYING GRANDCHILD
 │
 ├─ Salary savings
-│  §15(1): ordinary order
+│  Section 15(1): ordinary order
 │
 └─ Land inherited from mother
-   §15(2)(a): father’s heirs
+   Section 15(2)(a): father’s heirs
 
 CHANGE ONE FACT: DAUGHTER SURVIVES
 
@@ -874,16 +1058,30 @@ CHANGE ONE FACT: DAUGHTER SURVIVES
         └────────┬────────┘
                  ↓
       Daughter gets both here.
-       §15(1)(a), not §15(2).
+Section 15(1)(a), not Section 15(2).
 ```
 
-**Hindi cue:** Kahan se mila, kaun bacha? (What was the source, and who survived?)
+### Section 15(1) · ordinary order
 
-> **Golden line:** Property inherited from the mother can go to the father’s heirs under §15(2)(a).
+| Priority | Who inherits? |
+|---|---|
+| 1 | Husband, sons and daughters, including the children of a predeceased son or daughter in that branch. |
+| 2 | Husband’s heirs. |
+| 3 | Mother and father together. |
+| 4 | Father’s heirs. |
+| 5 | Mother’s heirs. |
+
+**Before using this table:** Check the source exceptions in Section 15(2) if there is no surviving son, daughter or child of a predeceased son or daughter.
+
+### Recall · outside the exam answer
+
+**Memory trick:** Kahan se mila, kaun bacha? (What was the source, and who survived?)
+
+**Golden line:** Property inherited from the mother can go to the father’s heirs under Section 15(2)(a).
 
 **Exam tip:** Write this after 6.2.1A. Do not use the Class I chart for a man’s estate here.
 
-**30-second revision:** §15 ranks heirs; §16 divides shares. For §15(2), rule out surviving children and children of any predeceased son or daughter.
+**30-second revision:** Section 15 ranks heirs; Section 16 divides shares. For Section 15(2), rule out surviving children and children of any predeceased son or daughter.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/) · [Quick sheet](#sheet)
 
@@ -919,22 +1117,23 @@ Lawful award binds   Send pending case
 
 **Settlement, not a forced decision.** A valid award is enforceable like a decree and has no ordinary appeal. If the dispute was never filed, the parties may go to court. Divorce matters and non-compoundable offences are excluded.
 
-## Examination answer · 195 words
+## Examination answer · 170 words
 
-**1. Role.** An ordinary Lok Adalat (people’s court for settlement) helps both sides agree. Sections 19–21 of the Legal Services Authorities Act, 1987 cover its members, cases and awards. Legal services authorities or committees organise it with serving or retired judges and other members.
+### 1. Role
 
-**2. Which disputes?** An eligible case can go there before or after filing in court. It cannot hear divorce matters or non-compoundable offences (crimes the law does not allow the parties to settle privately).
+An ordinary Lok Adalat (people’s court for settlement) helps both sides agree. Sections 19–21 of the Legal Services Authorities Act, 1987 cover its members, cases and awards. Legal services authorities or committees organise it with serving or retired judges and other members.
 
-**3. Effect.** A valid award records the agreement. It has the force of a civil decree or the relevant court order. It binds both sides and there is no ordinary appeal. If talks fail, a pending case goes back to court. If nobody has filed yet, they are advised to go to court.
+### 2. Which disputes?
 
-### 4. State of Punjab v. Jalour Singh (2008)
+An eligible case can go there before or after filing in court. It cannot hear divorce matters or non-compoundable offences (crimes the law does not allow the parties to settle privately).
 
-- **Facts:** A Lok Adalat increased accident compensation without the parties agreeing to that amount.
-- **Judgment:** The Supreme Court set the order aside. It asked the High Court to decide the pending appeal on its merits.
-- **Principle:** An ordinary Lok Adalat can help people settle. It cannot impose its own decision when they disagree.
+### 3. Effect
 
-> **Memory Trick:** *Samjhauta nahin, toh faisla nahin.* (Without agreement, there can be no settlement award.)  
-> **Golden Line:** An ordinary Lok Adalat records agreement; it does not decide a contested claim.
+A valid award records the agreement. It has the force of a civil decree or the relevant court order. It binds both sides and there is no ordinary appeal. If talks fail, a pending case goes back to court. If nobody has filed yet, they are advised to go to court.
+
+### 4. Illustration
+
+Amit and Ravi discuss a ₹30,000 loan. They may agree on a repayment schedule. If Ravi rejects it, the members cannot simply impose the suggested terms. The pending claim returns to court.
 
 **Conclusion:** An ordinary Lok Adalat helps the parties settle. It cannot impose a result.
 
@@ -958,15 +1157,31 @@ Dates for payment  Liability still
       award            process
 ```
 
-**Hindi cue:** Raazi dono, tab faisla likho. (Record a settlement only when both agree.)
+### Recall · outside the exam answer
 
-> **Golden line:** Agreeing to go to a Lok Adalat is not the same as agreeing to a settlement.
+**Memory trick:** Raazi dono, tab faisla likho. (Record a settlement only when both agree.)
+
+**Golden line:** Agreeing to go to a Lok Adalat is not the same as agreeing to a settlement.
 
 **Exam tip:** A Permanent Lok Adalat for public utility services has different powers. This question is about an ordinary Lok Adalat.
 
 **30-second revision:** 19 sets up, 20 sends cases, 21 makes the award binding. No agreement, no imposed result.
 
-[Legal Services Authorities Act §19](https://indiankanoon.org/doc/17104795/) · [LSAA §20](https://indiankanoon.org/doc/74943406/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Jalour Singh](https://indiankanoon.org/doc/483834/) · [Quick sheet](#sheet)
+<details>
+<summary>Optional case for reference · State of Punjab v. Jalour Singh (2008)</summary>
+
+**State of Punjab v. Jalour Singh (2008) — Supreme Court**
+
+- **Facts:** A Lok Adalat increased accident compensation without the parties agreeing to that amount.
+- **Judgment:** The Supreme Court set the order aside. It asked the High Court to decide the pending appeal on its merits.
+- **Principle:** An ordinary Lok Adalat can help people settle. It cannot impose its own decision when they disagree.
+
+> **Memory Trick:** *Samjhauta nahin, toh faisla nahin.* (Without agreement, there can be no settlement award.)  
+> **Golden Line:** An ordinary Lok Adalat records agreement; it does not decide a contested claim.
+
+</details>
+
+[Legal Services Authorities Act Section 19](https://indiankanoon.org/doc/17104795/) · [LSAA Section 20](https://indiankanoon.org/doc/74943406/) · [LSAA Section 21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Jalour Singh](https://indiankanoon.org/doc/483834/) · [Quick sheet](#sheet)
 
 [← 6.2.1B](#a6-2-1b) · [All lessons](#lessons) · [Questions](#pyqs) · [Next: 6.2.3 · NGOs and Lok Adalats](#a6-2-3)
 
@@ -974,7 +1189,7 @@ Dates for payment  Liability still
 
 # 6.2.3 — NGOs and Lok Adalats in marriage and divorce disputes
 
-**5 marks (inferred)** · Sony pp. 117, 119 · related heading(s)
+**5 marks (inferred)** · Sony pp. 117, 119 · related heading(s) · **Study question 10**
 
 | Previous paper | Question as transcribed |
 | --- | --- |
@@ -1004,15 +1219,21 @@ without coercion  lawful settlement      and can grant
 
 **Do not refer the divorce itself to an ordinary Lok Adalat.** Regulation 10(2) excludes it. A money settlement or an NGO letter cannot end the marriage.
 
-## Examination answer · 176 words
+## Examination answer · 193 words
 
-**1. NGO.** A non-governmental organisation can offer counselling, make a safety plan and help someone find shelter or legal aid. It can explain the options and help collect financial records. Under Section 5 of the Family Courts Act, welfare groups can assist as the rules allow. They cannot force a couple to reunite or grant a divorce.
+### 1. NGO
 
-**2. Ordinary Lok Adalat.** Sections 19–21 of the Legal Services Authorities Act let it help parties settle eligible disputes by agreement. For example, the couple may settle a separate maintenance claim if the law allows that claim to go there. A lawful award binds both sides. They can enforce it like a court order. There is no ordinary appeal.
+A non-governmental organisation can offer counselling, make a safety plan and help someone find shelter or legal aid. It can explain the options and help collect financial records. Under Section 5 of the Family Courts Act, welfare groups can assist as the rules allow. They cannot force a couple to reunite or grant a divorce.
 
-**3. Limits.** Regulation 10(2) of the NALSA Lok Adalat Regulations, 2009 excludes divorce matters and non-compoundable offences (crimes the parties cannot settle privately). Settling money issues does not end the marriage. Even if both spouses want a divorce, Section 13B of the Hindu Marriage Act requires a court order.
+### 2. Ordinary Lok Adalat
 
-**Conclusion:** An NGO helps. A Lok Adalat records an agreement. The court decides divorce.
+Sections 19–21 of the Legal Services Authorities Act, 1987 let it help parties settle eligible disputes by agreement. For example, the couple may settle a separate maintenance claim if the law allows that claim to go there. It cannot decide a contested claim on its merits. A lawful award binds both sides. They can enforce it like a court order. There is no ordinary appeal.
+
+### 3. Limits
+
+Regulation 10(2) of the National Legal Services Authority (Lok Adalats) Regulations, 2009 excludes divorce matters and non-compoundable offences (crimes the parties cannot settle privately). Settling money issues does not end the marriage. Even if both spouses want a divorce, Section 13B of the Hindu Marriage Act requires a court order.
+
+**Conclusion:** An NGO supports the couple. An ordinary Lok Adalat records lawful settlements. The competent court grants divorce under the Hindu Marriage Act.
 
 ### Illustration
 
@@ -1036,15 +1257,17 @@ An NGO helps Rekha get legal aid. The couple agree how to pay overdue maintenanc
       cannot grant a divorce.
 ```
 
-**Hindi cue:** Madad NGO ki, sulah razamandi se, talaaq court se. (An NGO helps; parties agree; the court grants statutory divorce.)
+### Recall · outside the exam answer
 
-> **Golden line:** Settling a money claim does not end a marriage.
+**Memory trick:** Madad NGO ki, sulah razamandi se, talaaq court se. (An NGO helps; parties agree; the court grants statutory divorce.)
+
+**Golden line:** Settling a money claim does not end a marriage.
 
 **Exam tip:** Answer both parts of Q1(f). Even if both spouses agree, do not send the divorce case itself to a Lok Adalat.
 
 **30-second revision:** NGO support, voluntary settlement, Regulation 10(2), court order for divorce.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Legal Services Authorities Act §19](https://indiankanoon.org/doc/17104795/) · [LSAA §20](https://indiankanoon.org/doc/74943406/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [Legal Services Authorities Act Section 19](https://indiankanoon.org/doc/17104795/) · [LSAA Section 20](https://indiankanoon.org/doc/74943406/) · [LSAA Section 21](https://indiankanoon.org/doc/139325262/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Quick sheet](#sheet)
 
 [← 6.2.2](#a6-2-2) · [All lessons](#lessons) · [Questions](#pyqs) · [All six units](README.md#study-start)
 
@@ -1085,7 +1308,7 @@ Threats reported: safety first
 
 **Write this distinction:** The couple can agree on payments but still disagree about custody or whether to stay married.
 
-[Family Courts Act](https://indiankanoon.org/doc/373687/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [LSAA §21](https://indiankanoon.org/doc/139325262/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Return to questions](#pyqs)
+[Family Courts Act](https://indiankanoon.org/doc/373687/) · [NALSA regulations](https://indiankanoon.org/doc/139138696/) · [LSAA Section 21](https://indiankanoon.org/doc/139325262/) · [Hindu Marriage Act](https://indiankanoon.org/doc/590166/) · [Return to questions](#pyqs)
 
 # The appeal question: 30 or 90 days?
 
@@ -1094,10 +1317,10 @@ Threats reported: safety first
 ```text
 Which order?
 │
-├─ By consent: no §19 appeal.
+├─ By consent: no Section 19 appeal.
 │
 ├─ Final summary maintenance
-│  Check §19(4) revision instead.
+│  Check Section 19(4) revision instead.
 │
 └─ Other contested final order
    Is an appeal available?
@@ -1105,7 +1328,8 @@ Which order?
     If appealable, check the law
                  │
         ┌────────┴────────┐
-    FCA §19(3)        HMA §28(4)
+       FCA                HMA
+  Section 19(3)      Section 28(4)
      30 days           90 days
    General rule     See Bombay HC
 ```
@@ -1123,9 +1347,9 @@ Which order?
 
 | Provision | Safe answer |
 |---|---|
-| Family Courts Act §19(3) | General rule: 30 days from the judgment or order. |
-| Hindu Marriage Act §28(4) | 90 days from the decree or order for appeals under this Act. Add the Bombay High Court Full Bench ruling. |
-| Family Courts Act §19(4) | A limited check of certain summary maintenance orders, not an appeal. Do not automatically apply either appeal deadline. |
+| Family Courts Act Section 19(3) | General rule: 30 days from the judgment or order. |
+| Hindu Marriage Act Section 28(4) | 90 days from the decree or order for appeals under this Act. Add the Bombay High Court Full Bench ruling. |
+| Family Courts Act Section 19(4) | A limited check of certain summary maintenance orders, not an appeal. Do not automatically apply either appeal deadline. |
 
 **Separate update:** The 2022 amendment confirmed the legal status of Family Courts and certain work they had already done in two States. The dates were 15 February 2019 for Himachal Pradesh and 12 September 2008 for Nagaland. These are not the starting dates for courts across India.
 
@@ -1145,7 +1369,7 @@ Brother says…
 │
 ├─ “She married in 1992.”
 │  Old State rule, not a bar under
-│  amended central §6.
+│  amended central Section 6.
 │
 ├─ “Father died before 2005.”
 │  That alone does not defeat her.
@@ -1204,3 +1428,31 @@ Test it against
 **One-sentence finish:** Families can have equal civil rights without following the same religion or wedding ceremonies.
 
 [Article 44](https://indiankanoon.org/doc/1406604/) · [Article 37](https://indiankanoon.org/doc/76375/) · [Constitution](https://indiankanoon.org/doc/237570/) · [Sarla Mudgal](https://indiankanoon.org/doc/733037/) · [PIB · Uttarakhand](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2096679) · [Return to UCC](#a6-1-5)
+
+---
+
+<a id="recall-6"></a>
+
+## Unit 6 · Final recall
+
+| Topic | What to write | Avoid this mistake |
+|---|---|---|
+| Family Courts Act | Sections 3–6: set-up. Section 7: power. Section 8: exclusion and transfer. Section 9: settlement. Sections 10–18: procedure and decision. Section 19: appeal or revision. | Not every dispute between relatives qualifies. A lawyer is not an automatic right; that is not a total ban. |
+| Conciliation | Try where suitable, protect safety, record agreement, decide unresolved issues. | Settlement does not require reunion. |
+| UCC | Article 44 sets the goal. Article 37 limits direct enforcement. Discuss Articles 14, 15, 21, 25, practical benefits and objections. | A State law is not a national code. Conversion is not divorce. |
+| State and Central amendments | Maharashtra: 22 June 1994. Protected dealings: before 20 December 2004. Central reform: 9 September 2005. | A Class I heir can inherit at death; a coparcener has a birthright. Do not carry forward the old marriage exclusion. |
+| Woman dies intestate | Section 15: children, source and order. Section 16: same entry together, substitution by branch, relative’s heirs at the assumed date. | Do not use the Class I–II order for a man. Property inherited from her mother can go to her father’s heirs. |
+| NGO and ordinary Lok Adalat | An NGO assists. An ordinary Lok Adalat records voluntary settlements of eligible claims. A court grants divorce under the Hindu Marriage Act. | Do not refer the divorce itself or a non-compoundable offence to a Lok Adalat. |
+
+*Sulah marzi se, faisla kanoon se.* (Agreement is voluntary; a judicial decision follows the law.)
+
+### Keep the two Acts separate
+
+| Section | Family Courts Act, 1984 | Hindu Marriage Act, 1955 |
+|---|---|---|
+| 9 | Help the parties settle where suitable. | Restitution of conjugal rights (restoring married life). |
+| 19 | Appeal or limited revision, depending on the order. | Where to present a petition. |
+
+**Appeal period:** Section 19(3) of the Family Courts Act states 30 days. In Maharashtra, check Section 28(4) of the Hindu Marriage Act for appeals governed by it: 90 days. [Compare the two rules](#a6-1-4).
+
+[Past questions](#pyqs) · [Cases to learn](#reusable-cases) · [All lessons](#lessons)
