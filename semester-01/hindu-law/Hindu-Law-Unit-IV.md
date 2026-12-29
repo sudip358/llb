@@ -373,51 +373,116 @@ Only a father and his two children qualify for shares at partition. On paper, ea
 
 ### What does this question mean?
 
-How did the 2005 reform change joint family rights, inheritance and earlier restrictions?
+There are two independent parts.
 
-## Examination answer · 179 words
+| Part | What the examiner wants | Study allocation |
+|---|---|---:|
+| [A](#a4-4a) | What changes were introduced in 2005? | 5 marks |
+| [B](#a4-9) | If a Hindu woman dies without a will, who receives her property? | 5 marks |
 
-**1. Equality.** The Hindu Succession (Amendment) Act, 2005 took effect on 9 September 2005. The new Section 6 makes a Mitakshara coparcener’s daughter a coparcener by birth (a joint owner with birthrights). She has the same rights and liabilities as a son. She may demand partition (division) and leave her share by will.
+**Intestate = Dying without making a valid will.**
 
-**2. Devolution (who gets the share?).** If a coparcener dies after the change, imagine a division just before death (notional partition). Only the deceased’s share passes by will or inheritance. The others do not take it automatically. Check protected transfers, partitions and gifts by will made before 20 December 2004.
+## Examination answer · 197 words
 
-**3. Debt.** For new debts, creditors cannot rely on pious obligation (religious duty to repay) alone to make descendants pay. Section 6(4) protects certain earlier rights.
+### 1. Daughter’s Equal Rights — Section 6
 
-**4. Other changes.** Removing Sections 23 and 24 ended special restrictions on dividing the family home and on certain remarried widows inheriting. Parliament also removed Section 4(2), added heirs to the Schedule and expressly included women in Section 30.
+The Hindu Succession (Amendment) Act, 2005 took effect on **9 September 2005**.
 
-**Conclusion:** A daughter can claim her own share without waiting for a parent to die.
+1. A Mitakshara coparcener’s daughter becomes a **coparcener** (joint owner by birth) with the same rights and liabilities as a son.
+2. Even after marriage, she can demand partition and leave her share by will.
+3. When a coparcener dies, assume partition immediately before death. The deceased’s share passes by will or inheritance, not automatically to surviving coparceners.
 
-### Illustration
+### 2. Other Important Changes
 
-A married daughter asks to divide existing coparcenary property. Under the new Section 6, marriage alone cannot defeat her claim. Check separately whether the law protects any earlier transfer or partition.
+| Provision | Change |
+|---|---|
+| **Section 6(4)** | Creditors cannot recover new debts from descendants solely through **pious obligation** (religious duty to repay). |
+| **Section 23 omitted** | Female heirs need not wait for male heirs to demand partition of the family home. |
+| **Section 24 omitted** | Remarriage no longer disqualifies the widows previously covered by this section. |
+| **Other changes** | Parliament omitted Section 4(2) on certain land laws, included women expressly in Section 30 on wills and added four Class I heirs (first-priority heirs). |
+
+### 3. Landmark Case — Vineeta Sharma v. Rakesh Sharma (2020)
+
+**Court:** Supreme Court of India
+
+- **Facts:** Courts disagreed on whether the father had to be alive on 9 September 2005.
+- **Judgment:** The Court held that the father need not have been alive then.
+- **Principle:** The daughter’s right arises by birth, subject to protected transactions and partitions before 20 December 2004.
+
+[Read the judgment](https://indiankanoon.org/doc/67965481/)
+
+### 4. Conclusion
+
+Daughters can claim partition during their father’s lifetime.
+
+### Visual Illustration
+
+Suppose Ram has a son Raj and a married daughter Priya.
 
 ```text
-Existing Mitakshara coparcenary
-│
-├─ Before 20 Dec 2004
-│  Check protected transfers
-│  and partitions first.
-│
-└─ 9 Sep 2005 · Amended §6
-   Marriage alone is no bar.
-
-        Property still joint
-                 │
-        ┌────────┴────────┐
-     Daughter            Son
-    Birthright        Birthright
-        └────────┬────────┘
-                 ↓
-        Same right by birth
+          RAM
+      ┌────┴─────┐
+     Raj       Priya
+     Son      Married
+              daughter
+      ↓          ↓
+ Coparcener Coparcener
+      └────┬─────┘
+           ↓
+     EQUAL RIGHTS
+       BY BIRTH
+   AMENDED SECTION 6
 ```
+
+Priya's marriage does not take away her birthright in the existing Mitakshara coparcenary property.
+
+### Before and After the 2005 Amendment
+
+| Before 2005 (traditional central position) | After 2005 |
+|---|---|
+| Daughter was not ordinarily a coparcener by birth. | Daughter is a coparcener by birth. |
+| Sons had coparcenary birthrights. | Sons and daughters have equal birthrights. |
+| Special restriction on female heirs demanding partition of the family home. | Restriction removed. |
+| Certain remarried widows were disqualified. | Disqualification removed. |
+| Pious obligation applied to qualifying debts. | Abolished as the sole basis for recovering new debts. |
+
+**Important:** Daughters already had inheritance rights under the 1956 Act. The 2005 amendment additionally gave them equal coparcenary rights under the central law.
+
+[Read the Amendment Act, 2005](https://prsindia.org/files/bills_acts/acts_parliament/2005/the-hindu-succession-(amendment)-act-2005.pdf)
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember the 2005 Amendment — 6, 23, 24, 30
+
+| Section | Hindi memory trick | Meaning |
+|---|---|---|
+| **6** | Beti ko barabar haq | Equal coparcenary rights |
+| **6(4)** | Baap ka karza, beta automatically nahi bharega | No automatic liability solely through pious obligation for new debts |
+| **23** | Beti bhi ghar baant sakti hai | Restriction on partition of dwelling house removed |
+| **24** | Shaadi dobara, haq barkarar | Remarriage disqualification removed |
+| **30** | Aurat bhi will bana sakti hai | Women expressly included in the provision on wills |
+
+### 2. Important Dates
+
+| Date | Importance |
+|---|---|
+| **20 December 2004** | Cut-off for protected earlier transactions and partitions |
+| **9 September 2005** | Amendment came into force |
+| **2020** | Vineeta Sharma judgment |
 
 **Hindi cue:** Beti ka haq janam se. (The daughter’s right is by birth.)
 
-> **Golden line:** Daughters were already heirs; 2005 also made them equal coparceners under the central rule.
+### ⭐ Golden Line for Examination
 
-**Exam tip:** Write 4.9 immediately after this for the female intestacy half.
+> A daughter is not merely an heir but also a coparcener by birth, having the same rights and liabilities as a son.
 
-**30-second revision:** 6 replaced; 23 and 24 omitted; new Schedule; 30 clarified.
+### 30-Second Revision
+
+Section 6 replaced; Sections 4(2), 23 and 24 omitted; Class I expanded; Section 30 clarified.
+
+**Exam tip:** [Continue to Part B — female intestate succession (4.9)](#a4-9) to complete Summer 2025 Q5.
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
 
@@ -753,47 +818,167 @@ maintenance right   life interest
 
 Who inherits her earnings if she dies without a will? Can inherited property go to different heirs?
 
-## Examination answer · 174 words
+[Part A — the 2005 amendment (4.4A)](#a4-4a) · **Part B — succession without a will**
 
-**1. Ordinary order.** If a Hindu woman dies intestate (without an effective will), Section 15(1) puts her husband, sons and daughters first. Include the children of any predeceased son or daughter (one who died before her). Next come her husband’s heirs, then her mother and father together, then her father’s heirs and finally her mother’s heirs.
+## Examination answer · 196 words
 
-**2. Distribution.** Under Section 16, stop at the first entry with eligible heirs. They inherit together. Children of a predeceased son or daughter divide the share their parent would have received.
+### 1. General Order of Succession — Section 15(1)
 
-**3. Source exceptions.** Section 15(2) applies only if no son, daughter or child of a predeceased son or daughter survives her. Property she inherited from either parent then goes to her father’s heirs. Property she inherited from her husband or father-in-law goes to her husband’s heirs. Other assets follow the ordinary order.
+When a Hindu woman dies **intestate** (without a valid will), her property normally passes in this order:
 
-**4. Illustration.** A widow leaves no such children or grandchildren. Her salary savings follow Section 15(1). Land she inherited from her mother goes to her father’s heirs.
+| Priority | Who inherits? |
+|---|---|
+| **First** | Husband, sons, daughters and children of any predeceased son or daughter (one who died before her). |
+| **Second** | Husband’s heirs. |
+| **Third** | Mother and father together. |
+| **Fourth** | Father’s heirs. |
+| **Fifth** | Mother’s heirs. |
 
-**Conclusion:** Ask how she acquired each asset before deciding who inherits it.
+### 2. Distribution — Section 16
 
-### Illustration
+Stop at the first group with eligible heirs. They inherit together. Children of a predeceased son or daughter divide their parent’s share among themselves.
 
-Now suppose the widow leaves a daughter. Section 15(2) no longer applies. On these facts, the daughter inherits both the savings and the land under the first entry.
+To identify her husband’s, father’s or mother’s heirs, assume that person died without a will immediately after her.
+
+### 3. Exceptions — Section 15(2)
+
+If she leaves **no surviving son, daughter or child of a predeceased son or daughter**, check where the property came from:
+
+1. Property inherited from either parent goes to **her father’s heirs**.
+2. Property inherited from her husband or father-in-law goes to **her husband’s heirs**.
+
+### 4. Landmark Case — Bhagat Ram v. Teja Singh (1999)
+
+**Court:** Supreme Court of India
+
+- **Facts:** Santi inherited land from her mother. She died childless. Her late husband’s brother claimed the land.
+- **Judgment:** The Supreme Court held that her sister Indro inherited Santi’s share instead.
+- **Principle:** Section 15(2)(a) directs such property to the father’s heirs, even when inherited from the mother.
+
+[Read the judgment](https://indiankanoon.org/doc/1305083/)
+
+### 5. Conclusion
+
+Identify the surviving relatives and the source of each asset before deciding who inherits.
+
+### Visual Illustration — Understand Section 15
+
+#### Illustration 1 — General Rule
+
+Priya dies without making a will. She leaves behind her husband Ravi, one son and one daughter.
+
+Her self-acquired property is worth ₹30 lakh.
 
 ```text
-NO CHILD OR QUALIFYING GRANDCHILD
-│
-├─ Salary savings
-│  §15(1): ordinary order
-│
-└─ Land inherited from mother
-   §15(2)(a): father’s heirs
-
-CHANGE ONE FACT: DAUGHTER SURVIVES
-
-     Savings        Inherited land
-        └────────┬────────┘
-                 ↓
-      Daughter gets both here.
-       §15(1)(a), not §15(2).
+     PRIYA · ₹30 lakh
+     No valid will
+            │
+  ┌─────────┼────────┐
+Husband   Son   Daughter
+  ₹10L    ₹10L    ₹10L
+  L = lakh
 ```
+
+All three inherit equally under Sections 15(1)(a) and 16.
+
+Her parents receive nothing because eligible heirs from the first category are present.
+
+#### Illustration 2 — Special Rule
+
+Now suppose Priya's husband has already died, and she leaves no children or qualifying grandchildren.
+
+She owns three different properties.
+
+| Property | Source | Who receives it? |
+|---|---|---|
+| ₹10 lakh | Her own salary savings | Husband's heirs, if available |
+| ₹20 lakh | Inherited from her mother | Father's heirs |
+| ₹30 lakh | Inherited from her husband | Husband's heirs |
+
+```text
+PRIYA · No will
+No child or qualifying
+grandchild survives
+          ↓
+Source of each asset
+  ├─ Own salary
+  │  General order
+  │  Section 15(1)
+  ├─ Either parent*
+  │  Father's heirs
+  │  Section 15(2)(a)
+  └─ Husband or
+     father-in-law*
+     Husband's heirs
+     Section 15(2)(b)
+* Inherited from
+```
+
+**The surprising part:** Even property inherited from her **mother** goes to her **father's heirs** under Section 15(2)(a), when the specified descendants are absent.
+
+[Read Section 15](https://indiankanoon.org/doc/1202482/) · [Read Section 16](https://indiankanoon.org/doc/1207692/)
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember Female Succession — Five Steps
+
+```text
+1. Husband + children
+          ↓
+2. Husband's heirs
+          ↓
+3. Mother + father
+          ↓
+4. Father's heirs
+          ↓
+5. Mother's heirs
+```
+
+Move down only if no eligible heir exists in the previous group. Remember the children of a predeceased child in the first group and the special exceptions under Section 15(2).
+
+**Hindi memory story:**
+
+*Pehle pati aur bachche, phir sasural, phir mummy-papa, phir papa ka parivaar, aur aakhir mein mummy ka parivaar.*
+
+| Hindi cue | English meaning |
+|---|---|
+| Pati aur bachche | Husband and children |
+| Sasural | Husband's heirs |
+| Mummy-papa | Mother and father |
+| Papa ka parivaar | Father's heirs |
+| Mummy ka parivaar | Mother's heirs |
+
+### 2. Remember the Exceptions
+
+**“Maayke se aaya toh pita ke vaaris, sasural se aaya toh pati ke vaaris.”**
+
+- Inherited from father or mother → Father's heirs.
+- Inherited from husband or father-in-law → Husband's heirs.
+
+This applies only when the qualifying children and grandchildren are absent.
 
 **Hindi cue:** Kahan se mila, kaun bacha? (What was the source, and who survived?)
 
-> **Golden line:** Property inherited from the mother can go to the father’s heirs under §15(2)(a).
+### ⭐ Golden Line for Examination
 
-**Exam tip:** Combine with 4.4A. Do not use the male Class I chart here.
+> Section 15 determines who inherits, while Section 16 determines how the property is distributed.
 
-**30-second revision:** §15 ranks heirs; §16 divides shares. For §15(2), rule out surviving children and children of any predeceased son or daughter.
+**Exam tip:** Use the female succession rules, not the male Class I chart. [Review Part A](#a4-4a).
+
+### 30-Second Revision
+
+| Remember | Answer |
+|---|---|
+| Amendment | 2005 |
+| Daughter's rights | Section 6 |
+| Pious obligation | Section 6(4) |
+| Sections omitted | 4(2), 23 and 24 |
+| Female succession | Section 15 |
+| Distribution | Section 16 |
+| Equal coparcenary rights case | Vineeta Sharma (2020) |
+| Source of inherited property case | Bhagat Ram (1999) |
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/) · [Quick sheet](#sheet)
 
