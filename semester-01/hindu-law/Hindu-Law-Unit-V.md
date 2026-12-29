@@ -191,24 +191,35 @@ The person legally responsible for looking after the child, his property or both
 
 **One-tree revision · 5.1.1**
 
-**Raj is ten and owns a house.** Four people claim authority to act for him. Where could each person’s legal authority come from?
+**Raj is ten and owns a house.** Who has legal authority to care for him, manage his property or do both?
 
 ```text
-             WHO CAN ACT FOR RAJ?
-       Section 4(b) · Four legal sources
-                       │
-    ┌───────────┬──────┴─────┬─────────────┐
-    ↓           ↓            ↓             ↓
- NATURAL     BY WILL     BY COURT      COURT OF
-    │           │            │           WARDS
-    ↓           ↓            ↓             ↓
-Eligible    Parent’s     Appointed   Manager under
- parent   valid choice  or declared  a special law
-    ↓           ↓            ↓             ↓
- By law     Section 9   Court order    That law
+                    WHO CAN ACT FOR RAJ?
+              Under 18 → Minor · Section 4(a)
+                             ↓
+                 FOUR KINDS · Section 4(b)
+  │
+  ├─ 1. NATURAL → The law · Sections 6–7
+  │     Example: Priya, his eligible mother
+  │
+  ├─ 2. TESTAMENTARY → A will · Section 9
+  │     An eligible parent names Amit.
+  │     He acts only when the will takes effect.
+  │
+  ├─ 3. COURT-APPOINTED → A court order
+  │     The court appoints or recognises Grandma.
+  │
+  └─ 4. COURT OF WARDS → A special law
+        An authorised person manages Raj’s estate.
+                             ↓
+          WHAT IF HIS AUNT SIMPLY LOOKS AFTER HIM?
+    Actual care (de facto) ≠ power to sell · Section 11
+       Githa Hariharan · Mother can act if the father
+       takes no part in care, even while he is alive.
+          Section 13 · Raj’s welfare comes first.
 ```
 
-**Care is different from legal authority.** An aunt may look after Raj in practice, but Section 11 does not let her sell his house merely because she cares for him. Raj’s welfare comes first.
+**Recall:** Law → will → court order → special law. Raj’s aunt can look after him, but care alone does not let her sell his house.
 
 ## Examination answer · 179 words
 
@@ -431,39 +442,73 @@ The answer mainly lies in **Sections 6, 8 and 13 of the Hindu Minority and Guard
 
 **One-tree revision · 5.1.2**
 
-**First list the four kinds.** Then explain what Priya may do, what she must do and which transactions require court permission. Raj’s house belongs to him alone.
+**Raj, aged ten, owns a ₹50 lakh house.** Start with the source of each guardian’s authority. Then show what Priya can and cannot do.
 
 ```text
-        WHO MAY ACT FOR RAJ? · Section 4(b)
-                         │
-     ┌───────────┬───────┴─────┬──────────────┐
-     ↓           ↓             ↓              ↓
-  Natural     By will       By court     Court of Wards
-  The law    Act + will    Court order    Special law
-     │
-   Priya · natural guardian · Sections 6–8
-   Raj is 10 and owns a ₹50 lakh house.
-     │
-     ├─ POWERS · What may she do?
-     │  Arrange care, collect rent, pay tax, repair.
-     ├─ DUTIES · What must she do?
-     │  Ensure food, shelter, schooling and healthcare.
-     │  Protect his house and account for the rent.
-     ├─ CANNOT · Profit from his rent or make him
-     │  personally liable by her promise.
-     └─ COURT PERMISSION FIRST · Section 8(2)
-        Sale, gift, exchange or other transfer;
-        mortgage or charge; lease over 5 years
-        OR ending after Raj’s 19th birthday.
-
-  Section 8(4) · Necessity OR clear benefit to Raj.
-  Section 8(3) · Unauthorised sale? Voidable.
-  Section 13 · Raj’s welfare comes first.
+          1. FOUR KINDS OF GUARDIAN · Section 4(b)
+  │
+  ├─ Natural → The law gives an eligible parent
+  │  authority to care for Raj and protect his assets.
+  ├─ Testamentary → An eligible parent’s will
+  │  sets the role. Follow the Act and the will.
+  ├─ Court-appointed → Follow the order and
+  │  produce accounts if the court directs.
+  └─ Court of Wards → Manage the estate only
+     as the special law allows.
+      Section 11 · Care alone gives no power to sell.
+                             ↓
+              2. WHO IS THE NATURAL GUARDIAN?
+          For a boy or unmarried girl · Section 6
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+     BORN WITHIN MARRIAGE         BORN OUTSIDE MARRIAGE
+     Father, then mother           Mother, then father
+              └──────────────┬──────────────┘
+                  Adopted son · Section 7
+           Adoptive father, then adoptive mother.
+        Under 5? Custody is usually with the mother.
+         Custody and legal authority are different.
+     Section 6(c) names a married minor girl’s husband.
+            This does not permit child marriage.
+        Githa Hariharan: if the father takes no part
+      in care, the mother need not wait for his death.
+     Who cannot act as a natural guardian? · Section 6
+  ├─ A parent who has ceased to be Hindu
+  ├─ A parent who fully and finally renounced the world
+  └─ A stepparent relying only on the marriage
+                             ↓
+        3. PRIYA ACTS FOR RAJ, AGE 10 · Section 8(1)
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+       POWERS · MAY DO               DUTIES · MUST DO
+  Choose a school            Ensure education
+  Arrange treatment          Protect health
+  Collect rent               Keep honest accounts
+  Pay tax and repair         Preserve the house
+  Defend ownership           Protect Raj’s rights
+  Arrange daily care         Provide food and shelter
+                             ↓
+                  4. WHAT PRIYA CANNOT DO
+       Keep Raj’s rent or make him personally liable
+                  by a promise she makes.
+                             ↓
+                5. RAJ’S OWN ₹50 LAKH HOUSE
+           COURT PERMISSION FIRST · Section 8(2)
+  ├─ Sale, gift, exchange or other transfer
+  ├─ Mortgage or charge (security for a debt)
+  └─ Lease over 5 years OR ending after age 19
+                             ↓
+     Section 8(4) · Necessity OR clear benefit to Raj.
+     Section 8(3) · Sale without permission? Voidable.
+    Raj can challenge it. It is not automatically void.
+          Section 13 · Raj’s welfare comes first.
 ```
 
-**Summer 2024 Q8:** List the kinds, then concentrate on the natural guardian. **November 2023 Q6:** Explain the authority and limits of each kind. A person appointed to manage property alone does not automatically get custody. Section 11 gives a caregiver no right to sell merely because they care for Raj.
+**Summer 2024 Q8:** Name the four kinds, then explain the natural guardian’s powers and duties. **November 2023 Q6:** Cover the role and limits of each kind. Managing property alone does not give custody.
 
-**Case to reuse:** *Githa Hariharan* explains the mother’s authority under Section 6, not the lease rules. [Powers and duties side by side](#guardian-powers-duties) · [Which Act supplies each duty?](#guardian-duty-sections)
+**Section 10:** A minor cannot be guardian of another minor’s property.
+
+[Powers and duties side by side](#guardian-powers-duties) · [Which Act supplies each duty?](#guardian-duty-sections)
 
 ## Examination answer · 434 words
 
@@ -798,39 +843,56 @@ You do not need to explain all the kinds of guardians here. Focus mainly on:
 
 **One-tree revision · 5.1.3**
 
-Raj is ten. The house belongs to him alone. Assume Priya, his mother, is legally entitled to act as guardian of both Raj and his property. She may collect the rent. She must keep a record of it and use it for Raj, not herself.
+**Raj, aged ten, owns a ₹50 lakh house.** His mother, Priya, is entitled to act for him and his property. Why can she collect rent but not sell the house on her own?
 
 ```text
-       RAJ, 10 · Owns a ₹50 lakh house
-       Priya is his natural guardian
-                         │
-           ┌─────────────┴─────────────┐
-           ↓                           ↓
-  1. POWERS · MAY DO          2. DUTIES · MUST DO
-     Section 8(1)                  HEALTH
-  Choose a school              Ensure education
-  Arrange treatment            Protect his health
-  Collect rent                 Keep honest accounts
-  Pay taxes and repair         Preserve the house
-  Defend ownership             Protect Raj’s rights
-  Arrange daily care           Provide food and shelter
-
-  3. CANNOT · Keep Raj’s rent for herself or
-     make him personally liable by her promise.
-
-  4. ASK THE COURT FIRST · Section 8(2)
-     ├─ Sale, gift, exchange or other transfer
-     ├─ Mortgage or charge (security for a debt)
-     └─ Lease over 5 years OR past his 19th birthday
-
-  Section 8(4) · Necessity OR clear benefit to Raj.
-  Section 8(3) · Unauthorised sale? Raj can challenge it.
-  Section 13   · Raj’s welfare comes first.
+         1. WHO CAN ACT? · NATURAL GUARDIAN BY LAW
+          For a boy or unmarried girl · Section 6
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+     BORN WITHIN MARRIAGE         BORN OUTSIDE MARRIAGE
+     Father, then mother           Mother, then father
+              └──────────────┬──────────────┘
+                  Adopted son · Section 7
+           Adoptive father, then adoptive mother.
+        Under 5? Custody is usually with the mother.
+         Custody and legal authority are different.
+     Section 6(c) names a married minor girl’s husband.
+            This does not permit child marriage.
+        Githa Hariharan: if the father takes no part
+      in care, the mother need not wait for his death.
+      No right if the parent leaves Hinduism or fully
+      and finally renounces the world under Section 6.
+                             ↓
+        2. PRIYA ACTS FOR RAJ, AGE 10 · Section 8(1)
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+       POWERS · MAY DO               DUTIES · MUST DO
+  Choose a school            Ensure education
+  Arrange treatment          Protect health
+  Collect rent               Keep honest accounts
+  Pay tax and repair         Preserve the house
+  Defend ownership           Protect Raj’s rights
+  Arrange daily care         Provide food and shelter
+                             ↓
+       3. CANNOT · Keep the rent for herself or make
+           Raj personally liable by her promise.
+                             ↓
+                4. RAJ’S OWN ₹50 LAKH HOUSE
+           COURT PERMISSION FIRST · Section 8(2)
+  ├─ Sale, gift, exchange or other transfer
+  ├─ Mortgage or charge (security for a debt)
+  └─ Lease over 5 years OR ending after age 19
+                             ↓
+     Section 8(4) · Necessity OR clear benefit to Raj.
+     Section 8(3) · Sale without permission? Voidable.
+    Raj can challenge it. It is not automatically void.
+          Section 13 · Raj’s welfare comes first.
 ```
 
-**Sections 6–7:** A natural guardian gets authority from law. *Githa Hariharan* explains why a mother need not wait for the father’s death if he is absent from the child’s care.
+**Two lease tests:** Six years from age ten needs permission because the term exceeds five years. Three years from age seventeen also needs permission because it ends at twenty. Either test is enough.
 
-**The short answer needs both halves:** Priya can arrange schooling and must ensure Raj is educated. She may collect rent and must account for it. A sale without required permission is **voidable**, not automatically void. [See the statutory duties](#guardian-duty-sections).
+**Five-mark focus:** Pair each power with a duty. Priya may collect the rent, but she must account for it. [See the statutory duties](#guardian-duty-sections).
 
 ## Examination answer · 175 words
 
@@ -1019,36 +1081,82 @@ You have already studied natural guardians. The main new topic is **Section 9 �
 
 **One-tree revision · 5.1.4**
 
-**Ram names Amit as guardian for Raj in his will. Ram dies first.** Priya survives and is entitled to act. Assume Raj remains a minor and the appointments are valid.
+**Ram names Amit in his will. Ram dies first. Priya survives and is eligible to act.** Raj is ten. Assume he is still a minor when Priya later dies.
 
 ```text
-           RAM DIES · SECTION 9(2)
-       Priya acts as natural guardian
-                      ↓
- When Priya later dies, did she name anyone?
-                      │
-          ┌───────────┴───────────┐
-          ↓                       ↓
-   NO APPOINTMENT          YES, SHE NAMED
-       BY WILL              NEHA BY WILL
-          ↓                       ↓
-Ram’s choice revives   Priya’s choice operates
-          ↓                       ↓
-    Amit can act            Neha can act
-          └───────────┬───────────┘
-     POWERS AND DUTIES · Act + will where applicable
-     ├─ MAY arrange care or manage the house.
-     ├─ MUST protect Raj’s health and education
-     │  if responsible for him personally.
-     ├─ MUST preserve assets and account for rent
-     │  if responsible for the property.
-     ├─ CANNOT use Raj’s money for personal gain.
-     └─ COURT PERMISSION FIRST for a sale.
-        A will cannot waive Section 8.
-     Section 13 · Raj’s welfare comes first.
+             1. WHERE DOES THE POWER COME FROM?
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+       NATURAL GUARDIAN           TESTAMENTARY GUARDIAN
+      Law · Sections 6–7             Will · Section 9
+       Eligible parent         An eligible parent’s choice
+              └──────────────┬──────────────┘
+                             ↓
+                  2. WHO QUALIFIES BY LAW?
+          For a boy or unmarried girl · Section 6
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+     BORN WITHIN MARRIAGE         BORN OUTSIDE MARRIAGE
+     Father, then mother           Mother, then father
+              └──────────────┬──────────────┘
+                  Adopted son · Section 7
+           Adoptive father, then adoptive mother.
+        Under 5? Custody is usually with the mother.
+         Custody and legal authority are different.
+     Section 6(c) names a married minor girl’s husband.
+            This does not permit child marriage.
+        Githa Hariharan: if the father takes no part
+      in care, the mother need not wait for his death.
+       Section 6 · No right after leaving Hinduism or
+         fully and finally renouncing worldly life.
+                             ↓
+          3. WHO CAN APPOINT BY WILL? · Section 9
+  ├─ Within marriage → eligible father, or mother
+  │  if widowed or father has lost his right to act.
+  └─ Outside marriage → eligible mother.
+                             ↓
+              4. WHO ACTS NOW? · Section 9(2)
+           Ram names Amit by will and dies first.
+         Priya, Raj’s mother, acts. Amit must wait.
+       Priya dies → Did she name a guardian by will?
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+          YES · Neha               NO · No appointment
+   Her choice takes effect         Ram’s choice revives
+          Neha acts                     Amit acts
+              └──────────────┬──────────────┘
+                             ↓
+               5. WHAT CAN EACH GUARDIAN DO?
+         Check the role: person, property or both.
+       Section 9(5) · A will may narrow these powers.
+      Property alone does not give a right to custody.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+       POWERS · MAY DO               DUTIES · MUST DO
+  Choose a school            Ensure education
+  Arrange treatment          Protect health
+  Collect rent               Keep honest accounts
+  Pay tax and repair         Preserve the house
+  Defend ownership           Protect Raj’s rights
+  Arrange daily care         Provide food and shelter
+     Neither may keep Raj’s rent or make him personally
+       liable by a promise. Raj still owns the house.
+                             ↓
+                  6. RAJ’S SEPARATE HOUSE
+           COURT PERMISSION FIRST · Section 8(2)
+  ├─ Sale, gift, exchange or other transfer
+  ├─ Mortgage or charge (security for a debt)
+  └─ Lease over 5 years OR ending after age 19
+                             ↓
+     Section 8(4) · Necessity OR clear benefit to Raj.
+     Section 8(3) · Sale without permission? Voidable.
+    Raj can challenge it. It is not automatically void.
+          Section 13 · Raj’s welfare comes first.
 ```
 
-**Natural guardian:** authority comes from law. **Testamentary guardian:** authority comes from a will when it takes effect. The child’s welfare remains the first consideration under Section 13.
+**The difference:** Priya’s authority comes from law. Neha or Amit can act only when a valid appointment takes effect. The will can limit powers, never remove the Act’s safeguards. Property management alone gives no right to custody.
+
+**End of authority:** Raj turns 18. For a minor girl, Section 9(6) ends a testamentary guardian’s authority on her marriage. It does not permit child marriage.
 
 ## Examination answer · 424 words
 
@@ -1329,80 +1437,85 @@ Can a will displace the surviving parent or give a guardian extra powers over pr
 
 **One-tree revision · 5.1.4A**
 
-**Neha’s appointment by will has taken effect.** The will allows her to collect rent but forbids selling Raj’s separate house. What is she responsible for?
+**Raj is ten. His father, Ram, names Amit in his will. His mother, Priya, is eligible to act.** Assume Raj is still a minor when Priya later dies.
 
 ```text
                    TESTAMENTARY GUARDIAN
-        Named in a will to act after a parent dies
+          (Guardian appointed by will) · Section 9
                              │
-        1. WHO CAN APPOINT A TESTAMENTARY GUARDIAN?
-    A Hindu parent entitled to act as natural guardian
-                             │
+                    1. WHO CAN APPOINT?
+     The Hindu parent must qualify as natural guardian.
               ┌──────────────┴──────────────┐
               ↓                             ↓
-   CHILD BORN IN MARRIAGE      CHILD BORN OUTSIDE MARRIAGE
-    Father · Section 9(1)         Mother · Section 9(4)
-  OR mother · Section 9(3)
- if widowed or if the father
- has lost his right to act.
+            FATHER                        MOTHER
+         Section 9(1)                  Section 9(3)
+  Child born within marriage    Widowed or father has lost
+                                     his right to act
+                                       Section 9(4)
+                               Child born outside marriage
                              ↓
-        2. WHO ACTS FOR RAJ, AGE 10? · Section 9(2)
-          Ram’s will names Amit. Ram dies first.
-        Priya, Raj’s mother, acts. Amit must wait.
-                             ↓
-          Priya dies while Raj is still a minor.
-            Did she appoint a guardian by will?
-                             │
+            2. WHO GETS PRIORITY? · Section 9(2)
+      Raj is 10. Ram, his father, names Amit by will.
+  Ram dies first → Priya, Raj’s mother, acts. Amit waits.
+           Priya dies while Raj is still a minor.
+              Did she name a guardian by will?
               ┌──────────────┴──────────────┐
               ↓                             ↓
-             NO                   YES · Priya named Neha
-    Ram’s choice revives       Priya’s choice takes effect
-        Amit can act                  Neha can act
-                                            │
-                             ┌──────────────┘
+     YES · She named Neha         NO · She named no one
+    Priya’s choice applies         Ram’s choice revives
+         NEHA can act                  AMIT can act
+              └──────────────┬──────────────┘
                              ↓
-        3. NEHA’S ROLE · Section 9(5) · Act + will
-         Care, property or both? Priya chose BOTH.
-       Neha has a natural guardian’s powers within
-             the limits of the Act and will.
-                             │
+            3. POWERS AND DUTIES · Section 9(5)
+         The will may cover care, property or both.
+                 Priya chose Neha for both.
               ┌──────────────┴──────────────┐
               ↓                             ↓
-      POWERS · NEHA MAY            DUTIES · NEHA MUST
-                     ── CARE OF RAJ ──
-  Choose a school           → Ensure Raj gets an education
-  Arrange treatment         → Protect his health
-  Arrange daily care        → Ensure food, shelter & safety
-             ── RAJ’S OWN HOUSE · ₹50 LAKH ──
-  Collect rent              → Account for every rupee
-  Pay tax and fix leaks     → Preserve the house
-  Defend Raj’s title        → Protect his ownership
+       POWERS · MAY DO               DUTIES · MUST DO
+  Choose a school            Ensure education
+  Arrange treatment          Protect health
+  Collect rent               Keep honest accounts
+  Pay tax and repair         Preserve the house
+  Defend ownership           Protect Raj’s rights
+  Arrange daily care         Provide food and shelter
+        Neha must follow both the Act and the will.
                              ↓
-                  4. WHAT NEHA CANNOT DO
-  ├─ Claim custody if appointed only for property.
-  ├─ Manage the house if appointed only for care.
-  ├─ Use Raj’s rent for herself or make him personally
-  │  liable for a debt by her promise.
-  └─ Take over Raj’s undivided joint-family share
-     managed by an adult family member · Section 12.
-                             ↓
-               5. CAN NEHA SELL RAJ’S HOUSE?
-  ├─ Priya’s will forbids it → NO sale under this will.
-  └─ If the will allowed sale → COURT PERMISSION FIRST.
-     Section 8(2) · The same rule applies to:
-     • Gift, exchange or other transfer
-     • Mortgage or charge (security for a debt)
-     • Lease over 5 years OR ending after Raj turns 19
+               4. RESTRICTIONS ON RAJ’S HOUSE
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+         NEHA CANNOT              COURT PERMISSION FIRST
+  Keep the rent for herself            Section 8(2)
+       Ignore the will             Sale, gift, exchange
+       Exceed her role              or other transfer
+  Make Raj personally liable        Mortgage or charge
+        by her promise            Lease over 5 years OR
+                                ending after Raj turns 19
+              └──────────────┬──────────────┘
      Section 8(4) · Necessity OR clear benefit to Raj.
+   Priya’s will bans a sale → Neha cannot sell under it.
                              ↓
-              6. WHEN DOES THE AUTHORITY END?
-       For Raj: at 18. For a minor girl: on marriage
- under Section 9(6). This does not permit child marriage.
-                             ↓
-          Section 13 · Raj’s welfare comes first.
+                    5. WHEN DOES IT END?
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+        Raj reaches 18             A minor girl marries
+          (majority)                   Section 9(6)
+              └──────────────┬──────────────┘
+       Section 13 · The child’s welfare comes first.
 ```
 
-**Check the appointment first.** Under Section 9(2), if the father dies before the mother, his appointment waits. It revives if she dies without appointing a guardian by will. A will may limit a guardian’s powers but cannot cancel the Act’s safeguards. [Compare the two guardians](#a5-1-4) · [Duties by section](#guardian-duty-sections).
+**Three rules to remember**
+
+1. **Scope:** A property appointment alone gives no right to custody. A care appointment alone gives no power to sell the house.
+2. **Section 12:** The will does not cover Raj’s undivided share in joint-family property managed by an adult family member.
+3. **Section 9(6):** This rule ends the guardian’s authority. It does not permit child marriage.
+
+**Memory trick · A–P–P–R–E:** Appointment → Priority → Powers and duties → Restrictions → End of guardianship.
+
+*Vasiyat se adhikar milta hai, maaliki nahi.* (A will gives authority, not ownership.)
+
+**Golden line:** A testamentary guardian has the powers of a natural guardian, subject to the restrictions imposed by the Act and the will.
+
+[Compare the two guardians](#a5-1-4) · [Duties by section](#guardian-duty-sections).
 
 ## Examination answer · 184 words
 
@@ -1475,22 +1588,28 @@ Is managing a child’s affairs enough to authorise a sale?
 
 **One-tree revision · 5.1.5**
 
-**Raj’s older sister cares for him and pays his school fees.** She has no other authority. Can she sign a sale deed for his land?
+**Raj’s sister raises him and pays his school fees.** She has no separate legal authority. Can she sell his land to pay for his schooling?
 
 ```text
-        CARE OR LEGAL AUTHORITY?
-                    │
-         ┌──────────┴──────────┐
-         ↓                     ↓
-    DAILY CARE           PROPOSED SALE
-  Looks after Raj    Relies on care alone
-    in practice                │
-         ↓                     ↓
- De facto guardian     Section 11 gives
-means actual carer     no power to sell
+                 WHO SIGNED THE SALE DEED?
+             Raj owns the land in his own name.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+          HIS SISTER               HIS NATURAL GUARDIAN
+       Actual care only           Legal authority exists
+          Section 11                   Section 8(2)
+              ↓                             ↓
+       No power to sell           Needs court permission
+     even for school fees             before selling
+              ↓                             ↓
+         Sale is VOID            No permission? VOIDABLE
+       No title passes          Raj can challenge the sale
+              └──────────────┬──────────────┘
+                             ↓
+        Care alone does not create legal authority.
 ```
 
-**Do not confuse Sections 8 and 11.** A natural guardian may exceed an existing power. A person acting only as a carer has no power to transfer the property in the first place.
+**Separate question:** If an adult manages undivided joint-family property, check Section 12 and the manager’s actual powers. This example concerns Raj’s own land.
 
 ## Examination answer · 188 words
 
@@ -1580,22 +1699,49 @@ What has to be proved about the adopter, giver, child and act of adoption?
 
 **One-tree revision · 5.2.1**
 
-Priya signs a deed to adopt Aman. The adults and child qualify, but no one actually gives or takes Aman.
+**Priya signs a deed to adopt Aman.** Under the Hindu Adoptions and Maintenance Act, 1956 (HAMA), use four checks. A deed alone is not enough.
 
 ```text
-             PRIYA WANTS TO ADOPT AMAN
-                         │
-       ┌───────────┬─────┴─────┬───────────┐
-       ↓           ↓           ↓           ↓
-    Adopter      Giver       Child      Transfer
- Sections 7–8  Section 9  Section 10   Section 11
-       ↓           ↓           ↓           ↓
-   Eligible   Authorised   Eligible    Never done
-                                           ↓
-                                    Section 5: VOID
+                 VALID ADOPTION · Section 6
+     Who takes? Who gives? Which child? What happened?
+                             ↓
+                1. WHO TAKES? · Sections 7–8
+  ├─ Hindu man or woman, 18 or over, of sound mind
+  └─ Living spouse normally consents. If several
+     wives are living, check each wife separately.
+                             ↓
+                 2. WHO GIVES? · Section 9
+  ├─ Either birth parent, normally with the other’s
+  │  consent if both are alive
+  └─ Guardian in specified cases → court approval first
+                             ↓
+                3. WHICH CHILD? · Section 10
+  ├─ Hindu and not already adopted
+  └─ Unmarried and under 15 unless a valid custom
+     permits an exception to that particular rule
+                             ↓
+                 4. WHAT ELSE? · Section 11
+       Check for living Hindu descendants, including
+               those adopted into the family.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+        ADOPTING A SON             ADOPTING A DAUGHTER
+      No son, son’s son               No daughter or
+      or son’s son’s son              son’s daughter
+              └──────────────┬──────────────┘
+  ├─ Man adopting a girl or woman adopting a boy?
+  │  Adopter must be at least 21 years older.
+  ├─ No simultaneous adoption by two or more people.
+  └─ Actually give and take the child with the intent
+     to make the child part of the adoptive family.
+                             ↓
+        PRIYA SIGNED, BUT NO ONE GAVE OR TOOK AMAN.
+     Section 5 → VOID. A deed cannot replace that act.
 ```
 
-**Result:** A document can help prove adoption, but it cannot substitute for the actual giving and taking of the child.
+**Consent exceptions:** Complete and final renunciation of worldly life, ceasing to be Hindu, or a competent court’s declaration of unsound mind. *Ghisalal:* being present is not proof of consent.
+
+**Proof, not a substitute:** A registered deed signed by giver and taker creates a presumption in court that can be disproved (Section 16). The fire ceremony is optional. Giving and taking are not.
 
 ## Examination answer · 394 words
 
@@ -1705,22 +1851,43 @@ Who must agree to the adoption? When may a guardian give the child in adoption?
 
 **One-tree revision · 5.2.1A**
 
-**Aman’s parents have died. His grandmother looks after him.** Another family wants to adopt him. Who can give Aman, and who can take him?
+**Both of Aman’s parents have died. His grandmother cares for him.** Can she give him in adoption to Priya?
 
 ```text
-        TWO SIDES OF ONE ADOPTION
-                    │
-         ┌──────────┴───────────┐
-         ↓                      ↓
-GIVING · SECTION 9    TAKING · SECTIONS 7–8
- Grandmother must      Adult Hindu adopter
-qualify as guardian       of sound mind
-         ↓                      ↓
-Obtain prior court     Check any required
-permission for Aman      spousal consent
+      ADOPTION · A NEW LEGAL PARENT–CHILD RELATIONSHIP
+               Section 6 · Check BOTH sides.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+       1. WHO MAY GIVE?              2. WHO MAY TAKE?
+          Section 9                    Sections 7–8
+              ↓                             ↓
+     Either birth parent            Hindu man or woman
+     Equal right to give        18 or over, of sound mind
+  Normally needs the other’s      Normally needs consent
+     consent if both live         of each living spouse
+              └──────────────┬──────────────┘
+                             ↓
+            WHEN CAN A GUARDIAN GIVE THE CHILD?
+  ├─ Parentage unknown, OR both parents have died,
+  │  abandoned the child, fully and finally renounced
+  │  worldly life, or been declared of unsound mind
+  │  by a competent court.
+  └─ Get court permission BEFORE giving the child,
+     even if the guardian wants to adopt personally.
+                             ↓
+       The court checks welfare, wishes suited to age
+      and understanding, and any unauthorised reward.
+                             ↓
+                     AMAN’S GRANDMOTHER
+      She must qualify as guardian AND get permission.
+       Priya must qualify separately. Sections 10–11:
+      eligible child, family limits and actual giving
+    and taking. Priya must be 21+ years older than Aman.
 ```
 
-**A family relationship is not enough.** If both parents are alive and entitled to act, either can give the child with the other’s consent unless an exception applies. For a guardian, the court checks welfare and the child’s wishes where appropriate.
+**Consent:** The same three exceptions apply to the other parent or spouse: complete and final renunciation, ceasing to be Hindu, or a competent court’s declaration of unsound mind. Separation alone is not enough. *Ghisalal:* silence is not consent.
+
+**Remember:** Being Aman’s grandmother is not enough. Apply to the competent city civil or district court where Aman ordinarily lives.
 
 ## Examination answer · 400 words
 
@@ -1810,21 +1977,34 @@ Which forms did traditional Hindu law recognise? Which laws govern adoption toda
 
 **One-tree revision · 5.2.1B**
 
-**A relative takes Aman home and pays for school.** Did the family complete an adoption or only start caring for him? Separate the historical forms from the law today.
+**Aman’s aunt raises him and pays his school fees.** That proves care. Does it prove adoption?
 
 ```text
-           FORMS OF ADOPTION
-                   │
-        ┌──────────┴──────────┐
-        ↓                     ↓
-     DATTAKA              KRITRIMA
-Traditional form      Mithila tradition
-        ↓                     ↓
-Giving and taking   Choice and acceptance
-into a new family    of the relationship
+                  ADOPTION · THEN AND NOW
+                             ↓
+                    1. TRADITIONAL FORMS
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+     DATTAKA · Given son          KRITRIMA · Chosen son
+      Birth family gives             Adopter chooses
+   Adoptive family accepts        Person accepts the tie
+      Widely recognised          Associated with Mithila
+              └──────────────┬──────────────┘
+                             ↓
+                   2. LEGAL ROUTES TODAY
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+      Hindu adoption law           Juvenile Justice Act
+     HAMA · Sections 6–11               Section 56
+       Son or daughter            Orphaned, abandoned or
+  Eligible adults and child       surrendered children;
+   Actual giving and taking    eligible relative adoptions
+              └──────────────┬──────────────┘
+                             ↓
+         Paying Aman’s fees alone ≠ legal adoption.
 ```
 
-**Today:** Care alone is not adoption. Check Sections 6–11 of the Hindu Adoptions and Maintenance Act for that route. The Juvenile Justice law provides a separate statutory route.
+**Exam distinction:** Dattaka and Kritrima describe historical forms. Today the family must follow the applicable law. The Juvenile Justice route also allows eligible relative adoptions irrespective of religion, subject to its rules.
 
 ## Examination answer · 182 words
 
@@ -1900,21 +2080,34 @@ Is marriage itself a bar? What happens if her husband is living?
 
 **One-tree revision · 5.2.1C**
 
-**Priya, aged 30, wants to adopt Raj, aged 10.** She is Hindu, of sound mind, and her husband agrees. Is consent enough?
+**Priya, aged 30, wants to adopt Raj, aged 10.** Her husband agrees. Does that settle the question?
 
 ```text
-        TWO INDEPENDENT TESTS
-                  │
-        ┌─────────┴──────────┐
-        ↓                    ↓
-    SECTION 8         SECTION 11(iv)
-Adult, sound mind    30 minus 10 = 20
-Husband consents       Need 21 years
-        ↓                    ↓
-Capacity test met   Age-gap test fails
+           CAN PRIYA ADOPT? · TWO DIFFERENT TESTS
+                             ↓
+                1. HER CAPACITY · Section 8
+           Hindu woman, 18 or over, of sound mind
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+      NO CURRENT HUSBAND              LIVING HUSBAND
+  Single, divorced, widowed     Normally needs his consent
+  No spousal consent needed     Separation alone won’t do
+              └──────────────┬──────────────┘
+                             ↓
+           2. ADOPTING THIS BOY · Section 11(iv)
+            She must be at least 21 years older.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+      Priya 30 · Raj 10             Priya 31 · Raj 10
+      30 − 10 = 20 years            31 − 10 = 21 years
+            FAILS                PASSES THE GAP TEST ONLY
+              └──────────────┬──────────────┘
+                             ↓
+            Consent cannot cure a short age gap.
+   Still check giver, child and transfer · Sections 9–11
 ```
 
-**Result:** The gap is 20 years, but Section 11(iv) requires at least 21. A married woman can adopt. Her living husband’s consent is normally needed, but it cannot cure the age gap. For comparison, a 31-year-old woman adopting a ten-year-old meets the 21-year gap. That does not establish the other conditions.
+**When is the living husband’s consent unnecessary?** He has completely and finally renounced worldly life, ceased to be Hindu, or a competent court has declared him of unsound mind. A married woman can adopt in her own right.
 
 ## Examination answer · 187 words
 
@@ -1987,25 +2180,36 @@ Which facts make the adoption invalid? Does Section 11(ii) include a daughter’
 
 **One-tree revision · 5.2.1D**
 
-**November 2023 Q9:** A Hindu man aged 40 adopts a woman aged 20. His daughter’s daughter is alive. Keep the age test, age gap and family relationship separate.
+**November 2023 Q9:** The man is 40, the proposed daughter is 20 and his daughter’s daughter is alive. Test each fact separately.
 
 ```text
-        40-YEAR-OLD MAN · 20-YEAR-OLD WOMAN
-                         │
-       ┌─────────────────┼────────────────┐
-       ↓                 ↓                ↓
-Section 10(iv)    Section 11(iii)  Section 11(ii)
-Already over 15  40 minus 20 = 20    Daughter’s
-       │                 │         daughter alive
-       ↓                 ↓                ↓
- No permitting    Needs at least     Not a son’s
- custom shown        21 years         daughter
-       ↓                 ↓                ↓
-Fails ordinary    Gap fails even     No bar from
-   age rule       with age custom  this fact alone
+                   IS THE ADOPTION VALID?
+          Man aged 40 · Proposed daughter aged 20
+                             ↓
+                1. HER AGE · Section 10(iv)
+               Normally under 15. She is 20.
+          No custom allowing it is stated → FAILS.
+                             ↓
+             2. THEIR AGE GAP · Section 11(iii)
+         40 − 20 = 20 years. At least 21 required.
+           Even a custom allowing adoption at 20
+              cannot reduce this gap → FAILS.
+                             ↓
+          3. WHICH GRANDDAUGHTER? · Section 11(ii)
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+     DAUGHTER’S DAUGHTER              SON’S DAUGHTER
+    Given in the question         Different relationship
+      No bar by herself          Bar if the granddaughter
+                                   is Hindu and living
+              └──────────────┬──────────────┘
+      His own living Hindu daughter would also bar it.
+            We do not know whether she is alive.
+                             ↓
+      Section 5 → VOID. The age gap alone decides it.
 ```
 
-**Invalid:** The gap is 20 years. Section 11(iii) requires at least 21, even if a custom permits adopting an adult. A living Hindu daughter or son’s daughter would create a separate bar. Do not assume that the man’s daughter is alive merely because her daughter is alive.
+**Do not assume missing facts.** Check the adopter’s capacity and any required consent separately. A registered deed cannot fix the gap. If the man were 41, only the gap test would change. A void adoption creates no rights in the adoptive family and takes none away in the birth family.
 
 ## Examination answer · 400 words
 
@@ -2108,21 +2312,30 @@ What changes on adoption and which rights remain protected?
 
 **One-tree revision · 5.2.2**
 
-**Aman already owns a small field when Sita validly adopts him.** Which rights change on the adoption date, and which remain protected?
+**Aman already owns a field when Sita adopts him.** Which family ties change, and who keeps the land?
 
 ```text
-           SECTION 12 · EFFECT OF ADOPTION
-                          │
-        ┌─────────────────┼─────────────────┐
-        ↓                 ↓                 ↓
-   FAMILY TIES      HIS OWN LAND      OTHERS’ LAND
-        ↓                 ↓                 ↓
-  Aman becomes      Aman keeps it     No one loses
- Sita’s son from   with the duties  an estate already
-the adoption date  attached to it    legally theirs
+                VALID ADOPTION · Section 12
+       On the adoption date Aman becomes Sita’s son.
+    New family ties generally replace birth-family ties.
+                             ↓
+                   WHAT STAYS PROTECTED?
+  ├─ 12(a) Marriage → Birth-family restrictions stay.
+  ├─ 12(b) Aman’s field → He keeps it, together
+  │  with duties attached to it, including support.
+  └─ 12(c) Other owners → They keep property
+     that already belonged to them.
+                             ↓
+                     WHAT ELSE FOLLOWS?
+  ├─ Section 13 · Sita may transfer her own assets
+  │  or leave them by will unless agreed otherwise.
+  ├─ Section 14 · Check who is the adoptive mother.
+  │  A widow’s later husband is a stepfather.
+  └─ Section 15 · No one can cancel a valid adoption.
+     Aman cannot give it up to rejoin his birth family.
 ```
 
-**Two limits:** Birth-family marriage restrictions continue. Section 15 does not allow anyone to cancel a valid adoption or the child to give up that status and return to the birth family.
+**Memory:** New family from today. Old marriage restrictions and existing ownership stay protected.
 
 ## Examination answer · 171 words
 
@@ -2199,26 +2412,29 @@ Did a son automatically become a borrower? How did 9 September 2005 change the e
 
 **One-tree revision · 5.2.2A**
 
-**Raj’s father borrowed in 2018.** The lender asks Raj to pay. He neither borrowed nor guaranteed the loan. Does an old religious duty make him liable?
+**Raj’s father borrowed in 2018.** Raj neither took the loan nor guaranteed it. Can the lender collect from him just because he is the son?
 
 ```text
-               PIOUS OBLIGATION
-           When did the debt arise?
-                       │
-           ┌───────────┴───────────┐
-           ↓                       ↓
-  BEFORE 9 SEPT 2005          ON OR AFTER
-           │                  9 SEPT 2005
-           ↓                       ↓
-   Check the saving       Section 6(4) of the
-  for earlier rights     Hindu Succession Act
-     and transfers                 │
-           ↓                       ↓
-Old limits still apply    No recovery solely
-                           on the family tie
+      PIOUS OBLIGATION · A TRADITIONAL RELIGIOUS DUTY
+      Son, grandson or great-grandson → certain debts
+       of a father, grandfather or great-grandfather
+          Illegal or immoral debts were excluded.
+                             ↓
+                  WHEN WAS THE DEBT TAKEN?
+            Hindu Succession Act · Section 6(4)
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+   BEFORE 9 SEPTEMBER 2005        ON OR AFTER THAT DATE
+   Earlier creditor rights        No recovery based only
+  and transfers may survive        on pious obligation
+     under the old rules.        or family relationship.
+              └──────────────┬──────────────┘
+                             ↓
+    2018 → Raj need not pay merely because he is a son.
+  A guarantee or inherited assets raise different issues.
 ```
 
-**Raj’s answer: no.** For debts from 9 September 2005, Section 6(4) bars recovery on this duty alone. For an earlier creditor claim, also check whether the descendant was born or adopted before the change. A guarantee or a claim against inherited assets is a different question.
+**Earlier debt:** For the saved creditor claim, check whether the descendant was born or adopted before 9 September 2005. *Jakati:* negligence did not by itself make that debt immoral.
 
 ## Examination answer · 185 words
 
@@ -2292,22 +2508,30 @@ If a widow adopts a child, can the child take property someone else already inhe
 
 **One-tree revision · 5.2.2B**
 
-**Priya inherited a house in 2002 and adopted Raj in 2010.** A relative says the law treats Raj as her son from 2002. Does the old idea of relation back still decide this?
+**Priya inherited a house in 2002. She adopted Raj in 2010.** Does the law move his adoption back to 2002?
 
 ```text
-              WHICH DATE COUNTS?
-                       │
-           ┌───────────┴───────────┐
-           ↓                       ↓
-     OLD DOCTRINE          SECTION 12 TODAY
-  Could relate status       New family ties
-to the husband’s death   from adoption in 2010
-           ↓                       ↓
-    Historical rule      Priya keeps the house
-                         she inherited in 2002
+             RELATION BACK · WHICH DATE COUNTS?
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+           OLD RULE                 TODAY · Section 12
+    For some purposes, the       A valid adoption creates
+  son’s status could go back     the new family tie from
+   to the husband’s death.        the date of adoption.
+              └──────────────┬──────────────┘
+                             ↓
+          2002 → Priya becomes owner of the house.
+        2010 → Raj becomes her son, not a co-owner.
+                             ↓
+            THREE THINGS ADOPTION DOES NOT UNDO
+  ├─ 12(a) Birth-family marriage restrictions
+  ├─ 12(b) The child’s own assets and attached duties
+  └─ 12(c) Ownership already acquired by anyone else
+                             ↓
+   Priya keeps the house. Raj may inherit from her later.
 ```
 
-**Section 12(c):** The adoption cannot undo ownership that already passed. Raj may later inherit from Priya. That would be a new succession, not a reopening of the first one.
+**For Summer 2025 Q3:** Pious obligation asks **when the debt arose**. Relation back asks **when the new family tie began**. A later inheritance is a new event.
 
 ## Examination answer · 190 words
 
@@ -2380,28 +2604,34 @@ Can adoption change who inherited from the husband in 2002? Can the son later in
 
 **One-tree revision · 5.2.2C**
 
-**The widow inherited in 2002 and adopted a son in 2010.** For illustration, call them Priya and Raj and value her property at ₹12 lakh. Assume a valid adoption.
+**The widow inherited in 2002 and adopted a son in 2010.** Call them Priya and Raj. Assume her share was worth ₹12 lakh and the adoption was valid.
 
 ```text
-         2002 · PRIYA INHERITS ₹12 LAKH
-                         ↓
-             2010 · PRIYA ADOPTS RAJ
-                         ↓
-         Section 12(c) · Raj gets ₹0 now
-                         │
-         Priya later dies without a will
-              still owning ₹12 lakh
-                         │
-            ┌────────────┴─────────────┐
-            ↓                          ↓
-   Raj is the only heir       Only Raj and a daughter
-   in the first group         qualify in that group
-            ↓                          ↓
-     Raj ₹12 lakh                ₹6 lakh each
-         100%                       50% each
+              CAN RAJ INHERIT? · THREE EVENTS
+                             ↓
+         1. 2002 · PRIYA INHERITS FROM HER HUSBAND
+            Hindu Succession Act · Section 14(1)
+        Her ₹12 lakh share belongs to her outright.
+                             ↓
+                 2. 2010 · PRIYA ADOPTS RAJ
+    Hindu Adoptions and Maintenance Act · Section 12(c)
+     Raj becomes her son. No earlier share is reopened.
+       Priya keeps ₹12 lakh. Raj gets ₹0 by adoption.
+                             ↓
+           3. IF PRIYA LATER DIES, WHAT IS LEFT?
+  ├─ Already sold or gifted → Not in her estate
+  ├─ Covered by a valid will → Follow the will
+  └─ Still hers, no will → Succession Act, Sections 15–16
+                             ↓
+     If the full ₹12 lakh remains and there is no will:
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+   ONLY RAJ IN FIRST GROUP      ONLY RAJ AND ONE DAUGHTER
+      Raj gets ₹12 lakh             Each gets ₹6 lakh
+             100%                        50% each
 ```
 
-**Keep the events separate:** Section 12(c) protects Priya’s existing ownership. Sections 15–16 of the Hindu Succession Act govern her later intestacy. A valid sale removes the asset from her estate. A valid will controls what it covers.
+**Answer:** Not in 2010 merely by adoption. Yes, Raj can inherit from Priya later. If he survives her, the childless-widow exception in Section 15(2)(b) does not apply. *Sawan Ram:* family ties arise, but existing owners do not lose their property.
 
 ## Examination answer · 418 words
 
@@ -2499,23 +2729,40 @@ What must a husband provide? When can his wife live apart and still claim suppor
 
 **One-tree revision · 5.2.3**
 
-**Priya moves out after repeated assaults.** Her husband refuses to support her because they no longer live together. Does leaving end her claim?
+**Priya leaves after repeated assaults.** She is still married. Does living apart automatically end her right to maintenance?
 
 ```text
-            HINDU WIFE · SECTION 18
-           The marriage still exists
-                       │
-           ┌───────────┴───────────┐
-           ↓                       ↓
- REASON TO LIVE APART        STATUTORY BAR
-   Cruelty causes a        Wife ceases to be
-reasonable fear of harm   Hindu by conversion
-           ↓                       ↓
- Living apart need not    Section 18(3) bars
-  defeat maintenance      this separate claim
+            WIFE’S MAINTENANCE · HAMA Section 18
+       Section 18(1) · Husband must support his wife
+            during marriage, subject to the Act.
+                             ↓
+         1. WHAT DOES SUPPORT COVER? · Section 3(b)
+    Food, clothing, housing, education and medical care
+                             ↓
+           2. MAY SHE LIVE APART AND STILL CLAIM?
+        Section 18(2) · Look for a justified reason.
+  ├─ (a) Desertion or wilful neglect
+  ├─ (b) Cruelty → reasonable fear of harm
+  ├─ (d) Husband has another wife living
+  ├─ (e) He keeps a concubine in their home or
+  │       habitually lives with her elsewhere
+  ├─ (f) He leaves Hinduism by conversion
+  └─ (g) Another reason that justifies living apart
+                             ↓
+          3. WHAT BARS THIS CLAIM? · Section 18(3)
+         The wife is unchaste (sexually unfaithful)
+           OR she leaves Hinduism by conversion.
+                             ↓
+                    4. APPLY IT TO PRIYA
+        Repeated assaults → reasonable fear of harm.
+        She may live apart and still claim support.
+       Section 23 · Court weighs needs and resources.
+    Section 25 · A material change may alter the amount.
 ```
 
-**On Priya’s facts:** Leaving to escape harm can be justified. Check desertion, deliberate neglect and other statutory grounds separately. Section 18(3) also lists unchastity as a bar to separate residence and maintenance.
+**Do not swap the two:** His conversion may justify living apart. Her conversion bars this separate claim. Former clause (c) on leprosy was removed in 2019.
+
+**Recall:** D–C–W–C–C–O → Desertion, Cruelty, another Wife, Concubine, Conversion, Other just cause.
 
 ## Examination answer · 396 words
 
@@ -2615,22 +2862,35 @@ Must a father-in-law support his son’s widow simply because his son has died?
 
 **One-tree revision · 5.2.3A**
 
-**Meera is widowed and has not remarried.** Assume her own resources and the family sources in Section 19(1) do not meet her needs. What property does her father-in-law hold?
+**Meera’s husband dies.** Must her father-in-law now support her? Section 19 requires more than widowhood.
 
 ```text
-           SECTION 19 · WHICH FUNDS?
-                       │
-           ┌───────────┴────────────┐
-           ↓                        ↓
- PRIVATE PENSION ONLY     COPARCENARY PROPERTY
-  No qualifying joint    He holds property from
- property in his hands   which she got no share
-           ↓                        ↓
-Pension alone does not    Check his means from
-    make him liable       it and her shortfall
+            WIDOWED DAUGHTER-IN-LAW · Section 19
+                             ↓
+                  1. HAS MEERA REMARRIED?
+  ├─ Yes → This duty ends.
+  └─ No → Check what she can obtain first.
+                             ↓
+               2. CAN SHE MEET HER OWN NEEDS?
+              Check her earnings and property.
+          If she has no property, check help from:
+  ├─ Her husband’s estate or her parents
+  └─ Her children or their estates
+                             ↓
+    3. WHAT DOES HER FATHER-IN-LAW HOLD? · Section 19(2)
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+     PRIVATE PENSION ONLY          COPARCENARY PROPERTY
+    No qualifying property      He holds it. She received
+                                     no share in it.
+              ↓                             ↓
+ Pension alone is not enough.    Check his means from it.
+              └──────────────┬──────────────┘
+                             ↓
+          He may be liable only for the shortfall.
 ```
 
-**The duty is limited.** Need alone is not enough. Look for means from the qualifying property in his possession. The obligation ends if Meera remarries.
+**Remember:** Her need → other sources → his qualifying coparcenary property (joint property held by birthright). A claim against those who inherited an estate is a different question under Section 22.
 
 ## Examination answer · 187 words
 
@@ -2700,23 +2960,28 @@ Can a daughter still claim support after eighteen? Which parents may claim?
 
 **One-tree revision · 5.2.3B**
 
-**Rita is 20, unmarried and unable to support herself.** Does turning 18 end every claim? Compare the three family members under Section 20.
+**Rita is 20, unmarried and cannot support herself.** Does maintenance always stop at eighteen?
 
 ```text
-                CHILDREN AND PARENTS
-               Who can claim support?
-                          │
-       ┌──────────────────┼──────────────────┐
-       ↓                  ↓                  ↓
-  MINOR CHILD       RITA · AGE 20     AGED OR INFIRM
-Son or daughter  Unmarried daughter       PARENT
-       ↓                  ↓                  ↓
-May claim from    May claim to the   Check unmet needs
- either parent    extent she cannot    after income
-                   support herself     and property
+                SECTION 20 · WHO MAY CLAIM?
+  │
+  ├─ 1. MINOR CHILD · Under 18
+  │     Son or daughter, born within or outside marriage
+  │     → May claim from either parent.
+  │
+  ├─ 2. UNMARRIED DAUGHTER · Even after 18
+  │     Own income and property insufficient?
+  │     → May claim to the extent of the shortfall.
+  │
+  └─ 3. AGED OR INFIRM PARENT
+        Includes a childless stepmother.
+        Same test: can their own resources support them?
+                             ↓
+   RITA · Age 20 + unmarried + unable to support herself
+            Section 20(3) → She may still claim.
 ```
 
-**Section 20(3):** Rita’s claim does not fail merely because she is an adult. An aged or infirm parent can also qualify, including a childless stepmother.
+**Section 3(b):** Maintenance also includes an unmarried daughter’s reasonable marriage expenses. Do not apply the age limit for a minor child to every claimant.
 
 ## Examination answer · 170 words
 
@@ -2800,26 +3065,39 @@ infirm parent without means.
 
 **One-tree revision · 5.2.3C**
 
-**Priya already receives monthly support under a Magistrate’s order.** She now needs money for a marriage case. Which law fits each request? Numbers in the tree are section numbers.
+**Priya already has a monthly support order.** She needs money to conduct a marriage case. Start with the expense, then choose the law.
 
 ```text
-                    WHAT DOES PRIYA NEED?
-                              │
-      ┌───────────┬───────────┼───────────┬───────────┐
-      ↓           ↓           ↓           ↓           ↓
-  Marriage     Pending      Decree      Neglect    Violence
-  continues     case       or later    or refusal   losses
-      ↓           ↓           ↓           ↓           ↓
-   HAMA 18     HMA 24      HMA 25     BNSS 144   DV Act 20
-      ↓           ↓           ↓           ↓           ↓
-   Support    Costs and   Longer-term   Summary    Monetary
-              support       support      relief     relief
-      └───────────┴───────────┼───────────┴───────────┘
-                              ↓
-       Disclose earlier orders. Adjust any overlap.
+            WIFE’S MAINTENANCE · WHICH LAW FITS?
+  │
+  ├─ 1. MARRIAGE CONTINUES → HAMA Section 18
+  │     A wife may claim support. If living apart,
+  │     check the reason and the statutory bars.
+  │
+  ├─ 2. MARRIAGE CASE PENDING → HMA Section 24
+  │     Either spouse with insufficient income:
+  │     monthly support and necessary case expenses.
+  │
+  ├─ 3. AT THE DECREE OR LATER → HMA Section 25
+  │     Either spouse may seek longer-term support:
+  │     one payment or regular payments.
+  │
+  ├─ 4. NEGLECT OR REFUSAL → BNSS Section 144
+  │     He has means. She cannot maintain herself.
+  │     Includes a divorced wife who has not remarried.
+  │
+  └─ 5. DOMESTIC VIOLENCE → DV Act Section 20
+        Monetary relief for losses, including support
+        for the woman and her children.
+                             ↓
+           PRIYA’S CASE EXPENSES → HMA Section 24
+       Rajnesh v. Neha · Disclose the earlier order.
+   The court checks overlap before fixing extra support.
 ```
 
-**Disclose the earlier order.** Section 24 covers help during the case. Section 25 covers help at the decree or later. For neglect, check Section 144 of the Bharatiya Nagarik Suraksha Sanhita. For domestic violence, check Section 20 of the Domestic Violence Act. Courts consider overlap before fixing any extra amount.
+**Keep the Acts separate:** HAMA = Hindu Adoptions and Maintenance Act. HMA = Hindu Marriage Act. BNSS = Bharatiya Nagarik Suraksha Sanhita. DV Act = Protection of Women from Domestic Violence Act.
+
+**Time matters:** Section 24 helps during the marriage case. Section 25 applies at the decree or later. For summary maintenance, saved older proceedings continue under Section 125 of the Code of Criminal Procedure.
 
 ## Examination answer · 403 words
 
@@ -2923,23 +3201,48 @@ Who qualifies after a Hindu dies? For this part, explain the list before discuss
 
 **One-tree revision · 5.2.4**
 
-**Ram dies. His mother Geeta and his cousin Ravi both need help.** Does financial need alone put a relative on the list of dependants?
+**Ram dies. His mother Geeta and his cousin Ravi both need support.** First ask who is on the statutory list. Only then ask who must pay.
 
 ```text
-      SECTION 21 · WHO IS LISTED?
-                   │
-        ┌──────────┴──────────┐
-        ↓                     ↓
-      GEETA                 RAVI
-  Ram’s mother          Ram’s cousin
-        ↓                     ↓
-   On the list      Not listed as cousin
-        ↓                     ↓
-Check Section 22      Need alone cannot
-and her resources     create this right
+              WHO IS A DEPENDANT? · Section 21
+    Nine categories · Read every relationship from Ram.
+  │
+  ├─ PARENTS AND WIDOW
+  │  1. Father
+  │  2. Mother → Geeta is listed.
+  │  3. Widow, until remarriage
+  │
+  ├─ CHILDREN AND THEIR BRANCHES
+  │  4. Minor son, grandson or great-grandson
+  │  5. Unmarried daughter, granddaughter or
+  │     great-granddaughter
+  │     For grandchildren, go through a son who
+  │     died before Ram. For great-grandchildren,
+  │     Ram’s son and grandson must both have died first.
+  │
+  ├─ WIDOWED RELATIVES
+  │  6. Widowed daughter
+  │  7. Widow of Ram’s son or of his late son’s son,
+  │     until remarriage
+  │
+  └─ CHILDREN BORN OUTSIDE MARRIAGE
+     8. Minor son
+     9. Unmarried daughter
+                             ↓
+     Grandchildren, great-grandchildren and groups 6–7:
+  check other sources of support before allowing a claim.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+        GEETA · Mother                RAVI · Cousin
+  Listed → Check Section 22     Need alone is not enough.
 ```
 
-**Two checks:** Section 21 identifies qualifying relatives. Section 22 asks whether a dependant received a share of the estate and who inherited the property. Being a dependant is not the same as being an heir.
+**Which other sources count?** Only the shortfall can be claimed where these conditions apply.
+
+1. **Grandchildren:** Check both parents’ estates. For great-grandchildren, also check the paternal grandparents’ estates.
+2. **Groups 6 and 7:** Check the husband’s estate, children and their estates. For a widowed daughter, also check her father-in-law, his father and their estates. For a grandson’s widow, also check her father-in-law’s estate.
+
+**Section 21** lists dependants. **Section 22** checks what share, if any, the dependant received and who took the estate. Dependant and heir are not the same thing.
 
 ## Examination answer · 186 words
 
@@ -3015,23 +3318,36 @@ Who must support a dependant? Does one heir have to pay the whole amount?
 
 **One-tree revision · 5.2.4A**
 
-**Ram’s adult children Raj and Priya take ₹9 lakh under Ram’s will.** Their grandmother Geeta, Ram’s dependent mother, gets no share. Suppose the court fixes ₹9,000 monthly maintenance, with no exception affecting either beneficiary.
+**Ram leaves ₹9 lakh by will to his adult children, Raj and Priya.** Geeta, his dependent mother, receives nothing. Assume neither beneficiary is exempt.
 
 ```text
-       SECTION 22 · DIVIDE BY VALUE
-             ₹9,000 each month
-                     │
-          ┌──────────┴──────────┐
-          ↓                     ↓
-         RAJ                  PRIYA
-  Inherited ₹6 lakh     Inherited ₹3 lakh
-          ↓                     ↓
-Two-thirds of estate   One-third of estate
-          ↓                     ↓
-     Pays ₹6,000           Pays ₹3,000
+                1. WHO CLAIMS? · Section 21
+         Geeta is Ram’s mother, a listed dependant.
+                             ↓
+                 2. WHO PAYS? · Section 22
+        Geeta took no share by will or inheritance.
+     Those who took the estate may have to support her
+     from it, in proportion to the value each received.
+                             ↓
+                 3. HOW MUCH? · Section 23
+          Suppose the court awards ₹9,000 a month.
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+             RAJ                          PRIYA
+       Received ₹6 lakh              Received ₹3 lakh
+   Two-thirds of the estate      One-third of the estate
+              ↓                             ↓
+         Pays ₹6,000                   Pays ₹3,000
+              └──────────────┬──────────────┘
+       ₹6,000 + ₹3,000 = ₹9,000 · Not an equal split.
+                             ↓
+           4. CHECK THE EXCEPTION · Section 22(4)
+      A recipient who is also a dependant need not pay
+    if their share is below their own maintenance amount
+           or would fall below it after payment.
 ```
 
-**Check:** ₹6,000 + ₹3,000 = ₹9,000. This is an example, not a fixed rate. Liability comes from the estate. Section 22(4) protects a beneficiary who is also a dependant in the circumstances it specifies.
+**This is an example, not a fixed rate.** The court weighs the net estate, will, family relationship, needs, resources and other claims. Section 25 allows a change if circumstances materially change.
 
 ## Examination answer · 189 words
 
@@ -3100,22 +3416,36 @@ Which facts decide the amount? Why does the answer differ for a dependant of a d
 
 **One-tree revision · 5.2.5**
 
-**A child needs regular treatment after the court fixes maintenance.** Which question belongs to the original decision, and which belongs to a later request?
+**Raj needs regular medical treatment after a maintenance order.** Can the family ask the court to change the amount?
 
 ```text
-            HOW MUCH SUPPORT?
-                    │
-         ┌──────────┴──────────┐
-         ↓                     ↓
-    SECTION 23            SECTION 25
-  Initial amount         Later change
-         ↓                     ↓
- Needs, resources,     New medical bills
- status and other    may justify changing
-eligible claimants        the amount
+        HOW MUCH MAINTENANCE? · NO FIXED PERCENTAGE
+                             ↓
+               1. INITIAL AMOUNT · Section 23
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+    WIFE, CHILD OR PARENT     DEPENDANT OF A DECEASED HINDU
+       Status and needs          Estate less debts, will
+     Income and property        Kinship and past relations
+   Reason for living apart      Needs, income and property
+   Other eligible claimants          Other dependants
+              └──────────────┬──────────────┘
+                             ↓
+                2. ELIGIBILITY · Section 24
+          Conversion out of Hinduism bars a claim
+              under this maintenance chapter.
+                             ↓
+                3. LATER CHANGE · Section 25
+      Raj now needs regular treatment. Show the bills.
+   Is the change significant enough to justify revision?
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+             YES                            NO
+     The court may revise         A new demand by itself
+         the amount.                  is not enough.
 ```
 
-**Hindu Adoptions and Maintenance Act:** There is no fixed percentage. For a dependant claiming from an estate, also look at debts, the net estate, the will and the relationship. A later variation requires a material change in circumstances.
+**Remember:** A material change can justify revising an amount fixed by court order or by agreement. A rise is not automatic.
 
 ## Examination answer · 176 words
 
@@ -3181,22 +3511,31 @@ If an heir transfers property, can a dependant still claim maintenance from it?
 
 **One-tree revision · 5.2.6**
 
-**Geeta has an enforceable right to maintenance from an estate.** Raj transfers its land to Amit. Under Section 28, what did Amit pay and what did he know?
+**Geeta has a right to maintenance from an estate.** Raj transfers its land to Amit. Can Geeta enforce her right against Amit?
 
 ```text
-         CAN GEETA ENFORCE AGAINST AMIT?
-                        │
-       ┌────────────────┼──────────────────┐
-       ↓                ↓                  ↓
-     GIFT       SALE WITH NOTICE  SALE WITHOUT NOTICE
-   Amit paid      Amit knew of      Paid value with
-    nothing       Geeta’s right        no notice
-       ↓                ↓                  ↓
-   Yes, even      Yes, despite     Protected against
-without notice       payment          this claim
+          GEETA’S RIGHT TO SUPPORT FROM THE ESTATE
+                             ↓
+                   1. DEBTS · Section 26
+     Debts generally come first, subject to Section 27.
+                             ↓
+                   2. CHARGE · Section 27
+     A claim does not automatically attach to the land.
+    A will, court order, agreement or other valid method
+      can secure payment against particular property.
+                             ↓
+              3. TRANSFER TO AMIT · Section 28
+       Did Amit give anything of value for the land?
+  │
+  ├─ NO → Gift. Geeta may enforce her right
+  │       even if Amit had no notice of it.
+  │
+  └─ YES → Did Amit have notice of Geeta’s right?
+           ├─ Yes → Geeta may enforce it against Amit.
+           └─ No  → Amit is protected under Section 28.
 ```
 
-**Before transfer:** Section 26 generally gives debts priority, subject to Section 27. A maintenance claim does not automatically create a charge (a legal claim against particular property).
+**Two questions:** Did Amit give value? Did he have notice? Under Section 28, only a buyer for value **without notice** has this protection.
 
 ## Examination answer · 161 words
 
@@ -3262,22 +3601,37 @@ Which section now corresponds to the old CrPC provision in Sony Notes?
 
 **One-tree revision · 5.2.7**
 
-**Priya is divorced and has not remarried.** She cannot maintain herself. Her former husband has sufficient means but refuses support. Which route can she consider?
+**Priya is divorced and has not remarried.** Her former husband can pay but refuses. She cannot support herself.
 
 ```text
-          SUMMARY MAINTENANCE
-       Which procedure governs?
-                   │
-         ┌─────────┴─────────┐
-         ↓                   ↓
- SAVED OLDER CASE     NEW PROCEEDING
-Criminal Procedure   Bharatiya Nagarik
-       Code          Suraksha Sanhita
-         ↓                   ↓
-    Section 125         Section 144
+              SUMMARY MAINTENANCE · WHICH LAW?
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+       SAVED OLDER CASE         NEW CASE FROM 1 JULY 2024
+       CrPC Section 125              BNSS Section 144
+              └──────────────┬──────────────┘
+                             ↓
+                     1. WHO MAY CLAIM?
+  ├─ Wife, including a divorced wife not remarried
+  ├─ Minor child, father or mother
+  └─ Adult child (except a married daughter): check
+     if a physical or mental disability or injury
+     prevents self-support.
+                             ↓
+                   2. WHAT MUST BE SHOWN?
+         The claimant cannot meet their own needs.
+    The person who can pay neglects or refuses support.
+                             ↓
+         3. DURING MARRIAGE · Check Section 144(4)
+   Living in adultery, refusing to live with the husband
+    without sufficient reason or living apart by mutual
+             consent can bar the wife’s claim.
+                             ↓
+       PRIYA → Divorce alone does not bar her claim.
+   Possible relief: monthly or interim support and costs.
 ```
 
-**Priya may qualify.** Section 144 of the Bharatiya Nagarik Suraksha Sanhita replaces the former Section 125 route for new cases. It includes a divorced wife who has not remarried. Do not reject her solely because Section 18 of the Hindu Adoptions and Maintenance Act requires a continuing marriage.
+**Do not confuse the laws:** HAMA Section 18 requires a continuing marriage. BNSS Section 144 includes a divorced wife who has not remarried. Disclose earlier awards so the same expense is not counted twice.
 
 ## Examination answer · 179 words
 
@@ -3347,23 +3701,35 @@ How can courts hear a valid second claim without making someone pay twice for th
 
 **One-tree revision · 5.2.8**
 
-**Priya receives ₹6,000 per month under an earlier order.** She asks another court for support. Show the earlier order and the actual expenses before calculating any difference.
+**Priya receives ₹6,000 per month for rent.** She asks a second court for more support. What does the new claim cover?
 
 ```text
-             RAJNESH v. NEHA
-    What does the second claim cover?
-                    │
-         ┌──────────┴──────────┐
-         ↓                     ↓
-     SAME RENT         NEW MEDICAL COSTS
-  ₹6,000 already          ₹3,000 more
- covers that rent     claimed with bills
-         ↓                     ↓
-Consider adjustment    Court checks need
-to avoid double pay   and ability to pay
+           RAJNESH v. NEHA · SUPREME COURT, 2020
+                             ↓
+                        1. DISCLOSE
+    Show income, assets, liabilities and earlier orders.
+                             ↓
+                   2. COMPARE THE CLAIMS
+              ┌──────────────┴──────────────┐
+              ↓                             ↓
+          SAME RENT                NEW TREATMENT COSTS
+    ₹6,000 already covered      ₹3,000 claimed with bills
+              ↓                             ↓
+     Consider credit for            Check the need and
+      the earlier award.             ability to pay.
+              └──────────────┬──────────────┘
+                             ↓
+                   3. ADJUST ANY OVERLAP
+        If the court accepts a total need of ₹9,000
+        and credits the full ₹6,000 already awarded:
+      ₹9,000 − ₹6,000 = ₹3,000 possible extra support.
+                             ↓
+                         4. TIMING
+     Support normally starts from the application date.
+   To change an existing order, apply in that proceeding.
 ```
 
-**Example only:** If the court accepts a total monthly need of ₹9,000 and credits the full ₹6,000, the difference is ₹3,000. No top-up is automatic. Seek a change to an existing order in the proper proceeding.
+**An earlier award is not an automatic bar.** The second court must consider overlap. The extra ₹3,000 is an illustration, not a guaranteed increase.
 
 ## Examination answer · 173 words
 
