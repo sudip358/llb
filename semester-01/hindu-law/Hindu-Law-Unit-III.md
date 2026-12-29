@@ -363,51 +363,156 @@ The family says the daughter has no claim because her father died in 2002. His d
 | November 2023 Q1(b) | (b) Right of Coparceners relating to Coparcenary property. |
 | November 2022 Q1(d) | (d) Rights of Coparcener |
 
+**Both questions have the same answer.**
+
 ### What does this question mean?
 
-How can a coparcener use and protect joint property? What can the coparcener claim on division or leave by will?
+In the previous answer, we studied how a joint family is formed. Now, the examiner wants to know what rights a coparcener has over joint family property.
 
-## Examination answer · 174 words
+Simply put, **what can a coparcener legally do with the family property?**
 
-**1. Joint enjoyment.** A coparcener (a family member with joint ownership rights) shares possession of the whole undivided property. Each may use it while respecting the others’ equal rights. One cannot simply keep everyone else out of a family field.
+## Examination answer · 315 words including the illustration and case
 
-**2. Participation and protection.** The Karta (family manager) runs daily affairs but does not own everything. Coparceners may question the Karta’s dealings. They may challenge a transfer if no legal necessity, benefit to the family property or other legal authority justifies it.
+### 1. Introduction
 
-**3. Partition.** An eligible coparcener may demand partition (separation of shares). The family must identify what it can divide and give each person the correct share. Accounts may reveal existing assets or improper dealings. A representative acts for a minor, and the court considers whether partition benefits the minor.
+A **coparcener** is a member of a Mitakshara joint family who has a birthright in its coparcenary property.
 
-**4. Making a will.** Under Section 30 of the Hindu Succession Act, a Mitakshara coparcener may leave a share by will (testamentary disposition). The will covers only that person’s interest.
+### 2. Rights of a Coparcener
 
-**Conclusion:** Sons and daughters have equal rights. Neither owns a particular asset merely by holding a share.
+#### 1. Right by Birth
 
-### Illustration
+Under **Section 6 of the Hindu Succession Act, 1956**, as amended in 2005, a coparcener’s daughter has the same birthright as a son.
 
-Meera can ask the family to divide its joint orchard. Until then, she cannot claim the most valuable row of trees as hers alone.
+#### 2. Right to Joint Possession and Enjoyment
+
+Each coparcener has the right to use and enjoy the joint family property without excluding other coparceners.
+
+#### 3. Right to Challenge a Sale
+
+A coparcener can challenge an unauthorised sale or transfer of joint family property made by the Karta (family manager).
+
+#### 4. Right to Partition
+
+Every eligible coparcener has the right to demand partition (division of joint family property) and obtain a separate share.
+
+#### 5. Right to Accounts
+
+At the time of partition, a coparcener can ask the Karta to provide details of joint family assets and explain any missing property.
+
+#### 6. Right to Make a Will
+
+Under **Sections 6(2) and 30 of the Hindu Succession Act, 1956**, a coparcener can transfer their own share through a will.
+
+### 3. Illustration
+
+Let us continue with the same family from our previous answer.
+
+Ram, Raj and Priya are coparceners. Their family owns a mango orchard.
 
 ```text
-           JOINT ORCHARD
-┌───────────────────────────────┐
-│     o  o  o  o  o  o  o  o    │
-│     o  o  o  o  o  o  o  o    │
-│     o  o  o  o  o  o  o  o    │
-└───────────────────────────────┘
-         Each o is a tree.
+     Ram ────┬──── Sita
+             │
+       ┌─────┴─────┐
+       Raj       Priya
 
-    Which row is Meera’s alone?
-                 │
-        ┌────────┴────────┐
- Before division     At partition
-        ↓                 ↓
- No specific row    Check what she
-  is hers alone      is allotted
+    Joint Family Orchard
+   ─────────────────────
+     🌳 🌳 🌳 🌳 🌳
+     🌳 🌳 🌳 🌳 🌳
+     🌳 🌳 🌳 🌳 🌳
+   ──────────┬──────────
+             ↓
+       Priya's Rights
+             │
+      ┌──────┴──────┐
+      ↓             ↓
+    Before        After
+  Partition     Partition
+      ↓             ↓
+   Jointly      Exclusive
+  enjoy the     right over
+   orchard     her allotted
+ with others      portion
 ```
+
+| What Priya wants to do | Is it allowed? |
+|---|---|
+| Enjoy the joint orchard | ✅ Yes |
+| Demand partition | ✅ Yes |
+| Challenge an unauthorised sale | ✅ Yes |
+| Ask for accounts at partition | ✅ Yes |
+| Make a will regarding her own share | ✅ Yes |
+| Claim the entire orchard as her own | ❌ No |
+| Claim a particular row of trees before partition | ❌ No |
+
+### 4. Landmark Case — Vineeta Sharma v. Rakesh Sharma (2020)
+
+**We can reuse the same case from Question 3.1.**
+
+- **Facts:** A daughter claimed her share in coparcenary property. Her father had died before the 2005 amendment.
+- **Judgment:** The Supreme Court held that the father need not have been alive on 9 September 2005 for the daughter to claim her right.
+- **Principle:** Daughters are coparceners by birth and enjoy the same rights and liabilities as sons, subject to legally protected earlier transactions.
+
+### 5. Conclusion
+
+A coparcener enjoys various rights over joint family property, including possession, partition and protection of property. However, no coparcener can claim exclusive ownership over a particular portion before partition.
+
+---
+
+## 🧠 Memory Trick
+
+Remember this simple Hindi story:
+
+**“Janam se haq mila, saath mein istemaal kiya, galat bikri ko challenge kiya, bantwara maanga, hisaab liya aur vasiyat banayi.”**
+
+| No. | Hindi cue | Legal right |
+|---|---|---|
+| 1 | Janam se haq mila | Right by birth |
+| 2 | Saath mein istemaal kiya | Joint possession and enjoyment |
+| 3 | Galat bikri ko challenge kiya | Challenge unauthorised transfer |
+| 4 | Bantwara maanga | Right to partition |
+| 5 | Hisaab liya | Right to accounts |
+| 6 | Vasiyat banayi | Right to make a will |
+
+### Difference between the previous and current question
+
+You don't need to memorise two completely different answers.
+
+| Point | 3.1 – Joint Family | 3.5 – Rights of Coparcener |
+|---|:---:|:---:|
+| Formation by birth, marriage and adoption | ✅ | — |
+| Right by birth | ✅ | ✅ |
+| Joint ownership | ✅ | ✅ |
+| Joint possession | ✅ | ✅ |
+| Fluctuating shares | ✅ | — |
+| Management by Karta | ✅ | — |
+| Right to partition | ✅ | ✅ |
+| Challenge unauthorised sale | — | ✅ |
+| Right to accounts | — | ✅ |
+| Right to make a will | — | ✅ |
+| Vineeta Sharma case | ✅ | ✅ |
+
+**You only need to remember three additional rights: Challenge, Accounts and Will (CAW).**
+
+### ⭐ Golden Line for Examination
+
+> A coparcener has an interest in every part of the joint property but cannot claim exclusive ownership over any particular part before partition.
+
+**Two limits to remember:**
+
+1. A sale may be justified by legal necessity, a benefit to the family property or another lawful ground. The Karta cannot sell simply for personal gain.
+2. A representative seeks partition for a minor. The court checks whether division benefits the minor.
 
 **Hindi cue:** Hissa hai, poora khet nahi. (An interest, not the whole field.)
 
-> **Golden line:** A right in every part is not a right to take every part.
-
 **Exam tip:** Explain how a coparcener uses property, challenges a transfer, seeks partition and leaves a share by will.
 
-**30-second revision:** Joint possession; challenge; partition; own share by will.
+### 30-Second Revision
+
+- **Six rights:** Birth, Possession, Challenge, Partition, Accounts and Will.
+- **Section 6:** Equal coparcenary rights.
+- **Section 30:** Right to make a will.
+- **Case:** Vineeta Sharma (2020).
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Ghamandi Ram](https://indiankanoon.org/doc/1744931/) · [HSA §30](https://indiankanoon.org/doc/401174/) · [Quick sheet](#sheet)
 
