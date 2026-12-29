@@ -698,104 +698,67 @@ The answer lies mainly in **Sections 8 to 13 of the Hindu Succession Act, 1956.*
 Use only X’s own property after debts. For joint property, first calculate X’s share under Section 6. A **branch** is the family taking the share of a child who died before X.
 
 ```text
-              X dies without a will
-                 Estate: ₹8 lakh
-                        │
-        Who was alive when X died?
-                        │
-     ┌───────────┬──────┴─────┬────────────┐
-   X’s wife   X’s mother    X’s son    X’s daughter
+           X dies without a will · ₹8 lakh
+                         │
+                         ▼
+             CLASS I · Any eligible heir?
+                         │
+      ┌───────────┬──────┴─────┬────────────┐
+    Widow       Mother        Son        Daughter
    ₹2 lakh     ₹2 lakh      ₹2 lakh      ₹2 lakh
                                │            │
                            His wife     Her husband
                            and kids      and kids
                           ₹0 from X     ₹0 from X
 
-     Now change ONE fact: a child died before X.
-     Keep the other three ₹2 lakh shares unchanged.
-                        │
-          ┌─────────────┴─────────────┐
-     Daughter died                Son died
-       before X                   before X
-          │                           │
-    Her ₹2 lakh goes to         His ₹2 lakh goes to
-          │                           │
-    ┌─────┴─────┐               ┌─────┴─────┐
-  Child 1     Child 2        His widow   His child
-  ₹1 lakh     ₹1 lakh         ₹1 lakh     ₹1 lakh
-          │                           │
-   Her husband: ₹0           His widow shares
-   He is not X’s heir.       with his children.
+         What if a child died BEFORE X?
+           ┌─────────────┴─────────────┐
+       Late son                  Late daughter
+     ₹2 lakh branch              ₹2 lakh branch
+      ┌────┴────┐                 ┌────┴────┐
+   His widow  His child        Child 1   Child 2
+    ₹1 lakh    ₹1 lakh         ₹1 lakh   ₹1 lakh
+                                Her husband: ₹0
 
-     What if the child died AFTER X instead?
-                        │
-                        ▼
-        The child already inherited ₹2 lakh.
-       It now belongs to that child’s estate.
-     Their spouse may inherit from them, not X.
-
-     ANY Class I heir? Divide here and STOP.
-     X’s father, brother and sister get ₹0.
-
-    ─────── ONLY IF NO CLASS I HEIR ───────
-                        ▼
-          2. CLASS II: IS FATHER ELIGIBLE?
-           ┌────────────┴────────────┐
-          YES                        NO
-    Father takes all.          Try Entry II.
-     ₹8 lakh. STOP.                  │
-                                     ▼
-       If only a full brother and sister qualify:
-              ┌─────────┴─────────┐
-           Brother              Sister
-           ₹4 lakh              ₹4 lakh
-                        STOP.
-
-    Check ONE entry at a time (§§9, 11).
-    First eligible entry shares equally. Then STOP.
-
-      I   Father
+  Child died AFTER X? Their share passes through
+  their own estate. Their spouse may inherit there.
+  Any Class I heir → father gets ₹0. STOP.
+                         │
+                  No Class I heir
+                         ▼
+          CLASS II · First eligible entry wins
+      I   Father → all ₹8 lakh. STOP.
      II   Brother, sister, son’s daughter’s children
-    III   Daughter’s son’s or daughter’s children
+          Only brother and sister? ₹4 lakh each.
+    III   Daughter’s grandchildren not in Class I
      IV   Brother’s or sister’s children
       V   Father’s parents
      VI   Father’s widow and brother’s widow
     VII   Father’s brother and sister
    VIII   Mother’s parents
      IX   Mother’s brother and sister
-
-    ─────── ONLY IF ALL NINE ARE EMPTY ───────
-                        ▼
-              3. ANY AGNATE?
-    All connecting relatives are male.
-    The person inheriting can be a woman.
-
-              X’s paternal grandfather
-              ┌─────────┴─────────┐
-          X’s father        Father’s brother
-              │                   │
-              X              His daughter
-                         Sole agnate: ₹8 lakh. STOP.
-
-    ─────── ONLY IF NO AGNATE ───────
-                        ▼
-              4. ANY COGNATE?
-    At least one connecting relative is female.
-
-              X’s maternal grandfather
-              ┌─────────┴─────────┐
-          X’s mother        Mother’s brother
-              │                   │
-              X                His son
-                         Sole cognate: ₹8 lakh. STOP.
-
-    In step 3 or 4, if several relatives qualify:
-    fewer steps UP wins → if tied, fewer DOWN wins
-    → if still tied, they share (§§12–13).
-
-    ─────── ONLY IF NO HEIR QUALIFIES ───────
-                        ▼
-             GOVERNMENT (§29: escheat)
+  Check Class I first, even for grandchildren.
+  Share equally in the first eligible entry. STOP.
+                         │
+                  No Class II heir
+                         ▼
+     Within agnates or cognates: fewer steps up,
+     then fewer down. Equal ranks share.
+                         │
+                         ▼
+             AGNATES · All links male
+       X → father → his brother → his daughter
+          Sole agnate? All ₹8 lakh. STOP.
+                         │
+                     No agnate
+                         ▼
+          COGNATES · At least one female link
+        X → mother → her brother → his son
+          Sole cognate? All ₹8 lakh. STOP.
+                         │
+                    No cognate
+                         ▼
+             GOVERNMENT · Escheat (§29)
          Takes the estate with its liabilities.
 ```
 
@@ -873,18 +836,6 @@ Within each group, prefer fewer generations up the family tree, then fewer gener
 
 X dies without a will, leaving ₹8 lakh in separate property. His widow, mother and living daughter each receive ₹2 lakh. The two children of his predeceased daughter divide their mother’s ₹2 lakh and receive ₹1 lakh each.
 
-```text
-            X dies without a will (₹8 lakh)
-                           │
-      ┌─────────────┬──────┴──────┬─────────────┐
-    Widow        Mother       Daughter    Late daughter
-   ₹2 lakh       ₹2 lakh       ₹2 lakh   ₹2 lakh branch
-                                                │
-                                         ┌──────┴──────┐
-                                      Child A       Child B
-                                      ₹1 lakh       ₹1 lakh
-```
-
 | Legal heir | Share | Amount |
 |---|---:|---:|
 | Widow | 1/4 | ₹2 lakh |
@@ -920,18 +871,6 @@ Suppose Ram dies leaving behind his wife, mother, father, son and daughter.
 
 He leaves ₹40 lakh of self-acquired property.
 
-```text
-           Ram dies without a will (₹40 lakh)
-                           │
-             Class I heirs share the estate
-                           │
-      ┌─────────────┬──────┴──────┬─────────────┐
-    Wife         Mother          Son        Daughter
-  ₹10 lakh      ₹10 lakh      ₹10 lakh      ₹10 lakh
-
-             Father (Class II) receives ₹0.
-```
-
 | Family member | Class | Amount received |
 |---|---|---:|
 | Wife | Class I | ₹10 lakh |
@@ -952,15 +891,6 @@ This is easier to understand visually.
 
 #### Agnate — Relationship Through Male Links
 
-```text
-                      Grandfather
-                           │
-              ┌────────────┴────────────┐
-            Father               Father's brother
-               │                         │
-               X                     Daughter
-```
-
 **Relationship:** Father's brother's daughter.
 
 The connecting relatives are all male.
@@ -968,15 +898,6 @@ The connecting relatives are all male.
 Therefore, she is an **agnate**, even though she herself is female.
 
 #### Cognate — Relationship Through a Female Link
-
-```text
-                  Maternal grandfather
-                           │
-              ┌────────────┴────────────┐
-            Mother               Mother's brother
-               │                         │
-               X                        Son
-```
 
 **Relationship:** Mother's brother's son.
 
