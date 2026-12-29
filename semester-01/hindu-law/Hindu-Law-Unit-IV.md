@@ -560,46 +560,273 @@ A valid will leaves a house to a friend. It has no residuary clause (a direction
 
 ### What does this question mean?
 
-Which group inherits first? How much goes to each survivor and each eligible family branch?
+Suppose a Hindu man dies without making a will.
 
-## Examination answer · 411 words
+- Who receives his property first?
+- Does his mother receive a share?
+- Does his father receive a share?
+- What happens if his son or daughter has already died?
+- What happens if nobody is available to inherit?
 
-**1. Identify the property.** A Hindu man dies intestate for property that no valid will effectively gives away. First work out his net estate (what he leaves after legally binding debts). He may have an undivided share in Mitakshara joint family property. If so, use the applicable Section 6 to calculate his share first. The other coparceners (members with birthrights in that property) keep their own shares.
+The answer lies mainly in **Sections 8 to 13 of the Hindu Succession Act, 1956.**
 
-**2. Order under Section 8.** Start with Class I in the Schedule (the Act’s list of heirs). If nobody qualifies, check Class II. If neither class has an eligible heir, look for agnates, then cognates. Even one eligible person in an earlier group excludes everyone in later groups.
+## Examination answer · 464 words including the distribution table and case
 
-**3. Class I — Sections 9 and 10.** Class I heirs inherit together, but each person need not receive the same fraction. The widow gets one share. If several widows legally qualify, they divide that one share among them. Give one share each to the mother and every surviving son and daughter. The father belongs to Class II.
+### 1. Meaning of Intestate Succession
 
-**4. Representation.** A predeceased child is a son or daughter who died before the father. Give each eligible branch (relatives taking that child’s place) one share.
+Under **Section 3(1)(g) of the Hindu Succession Act, 1956**, a Hindu man dies **intestate** in respect of property not covered by an effective will. The Act decides who inherits that property.
 
-**Rule 4:** Within a son’s branch, count his widow or widows together as one. Count each surviving son and daughter separately. Include each qualifying branch of his sons who died earlier. Give these units equal portions. Within a daughter’s branch, divide her share equally among her surviving children. For more distant descendants, check the amended Schedule and Rule 4. Not everyone qualifies.
+First identify what belonged to him after paying legally binding debts. If he held an undivided interest in Mitakshara coparcenary property, calculate his share under **Section 6**.
 
-**5. Illustration.** X leaves a widow, his mother, one living daughter and two children of a daughter who died before him. Divide the estate into four shares. His widow, mother and living daughter get one-fourth each. The grandchildren split their mother’s fourth, so each gets one-eighth.
+Only his share passes to his heirs, not the entire family property.
 
-**6. Class II — Sections 9 and 11.** If nobody qualifies in Class I, read Class II in numerical order. The father comes first. Stop at the first entry with eligible heirs. They divide equally and later entries receive nothing.
+### 2. Order of Succession — Sections 8 and 9
 
-**7. Other heirs.** Agnates are relatives by blood or adoption connected only through men. Cognates have at least one woman in the connecting line. Within each group, Sections 12 and 13 favour fewer steps up the family tree, then fewer steps down. Those who tie inherit together.
-
-**Conclusion:** Check legal protections and disqualifications before distributing the estate. Under Section 29, the government takes the property with its obligations only if no heir qualifies.
-
-### Illustration
-
-X leaves ₹8 lakh after debts, all his separate property. His widow, mother and living daughter each get ₹2 lakh. The grandchildren split the remaining ₹2 lakh and get ₹1 lakh each.
+The Schedule (the Act’s list of heirs) divides certain relatives into two classes. Follow this order:
 
 ```text
-X dies without a will · ₹8 lakh
-│
-├─ Widow           1/4 = ₹2 lakh
-├─ Mother          1/4 = ₹2 lakh
-├─ Living daughter 1/4 = ₹2 lakh
-└─ Other daughter died before X
-   Her branch      1/4 = ₹2 lakh
-   │
-   ├─ Child A      1/8 = ₹1 lakh
-   └─ Child B      1/8 = ₹1 lakh
-
-Total: 2 + 2 + 2 + 1 + 1 = 8 lakh
+Hindu male dies
+without a will
+        ↓
+ Class I heirs
+        ↓ None
+ Class II heirs
+        ↓ None
+ Agnates
+        ↓ None
+ Cognates
+        ↓ None
+ Government
+ Section 29
 ```
+
+**Even one eligible heir in an earlier group excludes everyone in the later groups.**
+
+### 3. Distribution Among Class I Heirs — Section 10
+
+Class I heirs inherit together, but they do not necessarily receive equal amounts.
+
+#### A. Widow
+
+She gets one share. If several widows legally qualify, they divide one share among themselves.
+
+#### B. Mother and Children
+
+The mother, each surviving son and each surviving daughter receive one share each. Marriage does not reduce a daughter’s share.
+
+#### C. Predeceased Child
+
+If a son or daughter died before the man, that child’s eligible family branch receives one share collectively.
+
+#### D. Division Within the Branch
+
+A predeceased daughter’s surviving children divide her share equally.
+
+In a predeceased son’s branch, give equal portions to his widow (or widows together), each surviving child and each qualifying branch of his own predeceased sons.
+
+### 4. Class II Heirs — Sections 9 and 11
+
+If no Class I heir qualifies, check Class II in order.
+
+1. The father alone forms the first entry.
+2. The mother, by contrast, belongs to Class I.
+3. The second entry includes brothers and sisters.
+4. Heirs in the first eligible entry share equally and exclude later entries.
+
+### 5. Agnates and Cognates — Sections 3, 12 and 13
+
+- **Agnates** are relatives connected by blood or adoption entirely through male links. Example: X’s father’s brother’s daughter.
+- **Cognates** are relatives connected by blood or adoption through at least one female link. Example: X’s mother’s brother’s son.
+
+Within each group, prefer fewer generations up the family tree, then fewer generations down. Equally ranked heirs inherit together.
+
+### 6. Illustration
+
+X dies without a will, leaving ₹8 lakh in separate property. His widow, mother and living daughter each receive ₹2 lakh. The two children of his predeceased daughter divide their mother’s ₹2 lakh and receive ₹1 lakh each.
+
+```text
+X dies · ₹8 lakh
+├─ Widow        ₹2 lakh
+├─ Mother       ₹2 lakh
+├─ Daughter     ₹2 lakh
+└─ Late daughter's
+   branch       ₹2 lakh
+   ├─ Child A   ₹1 lakh
+   └─ Child B   ₹1 lakh
+```
+
+| Legal heir | Share | Amount |
+|---|---:|---:|
+| Widow | 1/4 | ₹2 lakh |
+| Mother | 1/4 | ₹2 lakh |
+| Living daughter | 1/4 | ₹2 lakh |
+| Grandchild A | 1/8 | ₹1 lakh |
+| Grandchild B | 1/8 | ₹1 lakh |
+| **Total** | **100%** | **₹8 lakh** |
+
+### 7. Landmark Case — Commissioner of Wealth Tax v. Chander Sen (1986)
+
+**Court:** Supreme Court of India
+
+- **Facts:** Chander Sen inherited his father’s business account balance. The tax authorities treated it as joint family property.
+- **Judgment:** The Supreme Court held that Chander Sen inherited the money in his individual capacity.
+- **Principle:** A son’s inheritance under Section 8 does not automatically give his children a birthright in it.
+
+[Read the judgment](https://indiankanoon.org/doc/487379/)
+
+### 8. Conclusion
+
+Under **Section 19**, heirs who inherit together hold separate shares in the property.
+
+Under **Section 29**, if no heir qualifies, the Government takes the estate subject to its liabilities. This is called **escheat** (property passing to the Government because there are no qualified heirs).
+
+---
+
+## Visual Understanding
+
+### 1. Who Gets Priority — Mother or Father?
+
+Suppose Ram dies leaving behind his wife, mother, father, son and daughter.
+
+He leaves ₹40 lakh of self-acquired property.
+
+```text
+ Father ─┬─ Mother
+ Class II│  Class I
+    ₹0   │  ₹10 lakh
+         │
+    Ram ─┬─ Wife
+   (dies)│  Class I
+         │  ₹10 lakh
+     ┌───┴──────┐
+    Son      Daughter
+  Class I    Class I
+  ₹10 lakh   ₹10 lakh
+```
+
+| Family member | Class | Amount received |
+|---|---|---:|
+| Wife | Class I | ₹10 lakh |
+| Mother | Class I | ₹10 lakh |
+| Son | Class I | ₹10 lakh |
+| Daughter | Class I | ₹10 lakh |
+| Father | Class II | ₹0 |
+
+**Why does the father receive nothing?**
+
+Because Class I heirs are available. Class II heirs become eligible only when there are no qualified Class I heirs.
+
+> **Remember: Mother is Class I. Father is Class II.**
+
+### 2. Difference Between Agnates and Cognates
+
+This is easier to understand visually.
+
+#### Agnate — Relationship Through Male Links
+
+```text
+     Grandfather
+      ┌───┴─────┐
+   Father    Father's
+     │       brother
+     │          │
+     X       Daughter
+```
+
+**Relationship:** Father's brother's daughter.
+
+The connecting relatives are all male.
+
+Therefore, she is an **agnate**, even though she herself is female.
+
+#### Cognate — Relationship Through a Female Link
+
+```text
+ Maternal grandfather
+      ┌───┴─────┐
+   Mother    Mother's
+     │       brother
+     │          │
+     X         Son
+```
+
+**Relationship:** Mother's brother's son.
+
+The mother is a female connecting link.
+
+Therefore, he is a **cognate**, even though he himself is male.
+
+| Basis | Agnate | Cognate |
+|---|---|---|
+| Connecting relationship | Entirely through males | At least one female link |
+| Heir can be male or female? | Yes | Yes |
+| Priority under Section 8 | Third | Fourth |
+| Example | Father's brother's daughter | Mother's brother's son |
+
+Always check Class I and Class II first.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Order of Succession — 1, 2, A, C, G
+
+| Letter | Meaning | Hindi cue |
+|---|---|---|
+| **1** | Class I | Pehla group |
+| **2** | Class II | Doosra group |
+| **A** | Agnates | Sirf purush ki kadi |
+| **C** | Cognates | Mahila ki bhi kadi |
+| **G** | Government | Koi nahi toh Sarkar |
+
+**Hindi story:**
+
+*Pehle Class One, phir Class Two, phir Agnate, phir Cognate, aur koi nahi toh Sarkar.*
+
+**English:** First Class I, then Class II, followed by agnates, cognates and finally the Government.
+
+### 2. Remember the Main Class I Heirs — WMSD
+
+| Letter | Meaning |
+|---|---|
+| **W** | Widow |
+| **M** | Mother |
+| **S** | Son |
+| **D** | Daughter |
+
+Additionally, remember the eligible branches of predeceased children.
+
+**Hindi:** *Biwi, Maa, Beta, Beti — sab Class One.*
+
+### 3. Remember the Sections — 8 to 13
+
+| Section | Provision | Hindi memory trick |
+|---|---|---|
+| **8** | General order of succession | Kaun aayega? |
+| **9** | Priority among heirs | Pehle kaun aayega? |
+| **10** | Class I distribution | Pehle group mein baanto |
+| **11** | Class II distribution | Doosre group mein baanto |
+| **12** | Priority among agnates and cognates | Kaun nazdeek hai? |
+| **13** | Calculation of degrees | Rishta gino |
+| **29** | Escheat | Sarkar le jayegi |
+
+### 4. Male vs Female Succession
+
+You just studied female succession in Question 1. Compare both now.
+
+| Basis | Hindu Male | Hindu Female |
+|---|---|---|
+| Main sections | 8–13 | 15–16 |
+| First priority | Widow, mother, children and other Class I heirs | Husband, children and qualifying grandchildren |
+| Second priority | Class II heirs | Husband's heirs |
+| Mother | Class I | Third group under ordinary order |
+| Father | Class II | Third group under ordinary order |
+| Agnates and cognates | Expressly listed in Section 8 | No separate entries under Section 15 |
+| Source of property | Identify deceased's own estate | Special inherited-property exceptions under Section 15(2) |
+
+### ⭐ Golden Line for Examination
+
+> The presence of even one qualified Class I heir excludes all Class II heirs, agnates and cognates from succession.
 
 **Hindi cue:** Pehle shaakha, phir uska bantwara. (Give the branch its share before dividing it internally.)
 
@@ -607,7 +834,18 @@ Total: 2 + 2 + 2 + 1 + 1 = 8 lakh
 
 **Exam tip:** List the four groups in order. Show how children share a deceased parent’s portion. Keep the father in Class II.
 
-**30-second revision:** §8 queue; §9 priority; §10 branches; §11 entries; §§12–13 degrees; §29 government.
+### 30-Second Revision
+
+- **Act:** Hindu Succession Act, 1956.
+- **Sections:** 8–13.
+- **Order:** Class I → Class II → Agnates → Cognates.
+- **Mother:** Class I.
+- **Father:** Class II.
+- **Predeceased child:** Eligible branch receives one collective share.
+- **No eligible heirs:** Section 29 — Escheat.
+- **Case:** Chander Sen (1986).
+
+[Read the Hindu Succession Act](https://indiankanoon.org/doc/685111/)
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Chander Sen](https://indiankanoon.org/doc/487379/) · [Gurupad](https://indiankanoon.org/doc/1090707/) · [Quick sheet](#sheet)
 
