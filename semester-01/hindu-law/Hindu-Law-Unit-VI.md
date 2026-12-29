@@ -980,63 +980,172 @@ Identify the Family Court order
 
 **One-tree revision · 6.1.5**
 
-**Two couples have different wedding ceremonies.** Could the same law give both couples equal maintenance rights without changing their ceremonies?
+**Meaning:** A Uniform Civil Code (UCC) means common civil laws for all citizens, irrespective of their religion, in matters relating to family and personal rights.
+
+It does not necessarily mean that everyone must follow the same religious customs or wedding ceremonies.
 
 ```text
-             UNIFORM CIVIL CODE · UCC
-     Common civil rules, not identical rituals
+                UNIFORM CIVIL CODE
+                        UCC
                          │
                          ▼
-              1. WHAT WOULD IT COVER?
- Marriage, divorce, support, adoption, inheritance
+                    ARTICLE 44
+           State must work towards a UCC
                          │
                          ▼
-        2. WHAT DOES THE CONSTITUTION SAY?
-  ├─ Article 44 → State must work towards a UCC.
-  └─ Article 37 → Courts cannot enforce Article 44
-     by itself. It guides lawmaking.
+                    ARTICLE 37
+            Directive Principle (DPSP)
+             Not enforceable by itself
+                  through courts
                          │
                          ▼
-   3. WHY IS IT NEEDED? WHAT MAKES IT DIFFICULT?
+               WHAT WOULD IT COVER?
+                         │
+        ┌────────────────┘
+        ├─ Marriage
+        ├─ Divorce
+        ├─ Maintenance
+        ├─ Adoption
+        ├─ Succession
+        └────────────────┐
+                         ▼
+                 PRACTICAL EXAMPLE
                          │
             ┌────────────┴────────────┐
             ▼                         ▼
-           NEED                   CHALLENGES
-Equality · Articles 14–15     Faith · Article 25
-  Fair rights for women       Different customs
-   Dignity · Article 21      Privacy · Article 21
-   Clear support duties       Tribal protections
-    Common citizenship    Existing rights and trust
+      HINDU COUPLE              MUSLIM COUPLE
+      Raj and Priya             Ali and Zoya
+            │                         │
+        Saptapadi                   Nikah
+      (Seven steps)          (Marriage ceremony)
+            │                         │
             └────────────┬────────────┘
+                         ▼
+               DIFFERENT CEREMONIES
                          │
                          ▼
-               4. HOW COULD IT WORK?
-   Consult communities. Protect existing rights.
-  Safeguard records. Train registration officers.
+                PROPOSED COMMON LAW
+                         │
+        ┌────────────────┘
+        ├─ Same marriage-age rule
+        ├─ Same divorce rights
+        ├─ Same maintenance rights
+        ├─ Same adoption rules
+        ├─ Same inheritance rules
+        └────────────────┐
+                         ▼
+          SAME RIGHTS, DIFFERENT RITUALS
+                         │
+            ┌────────────┴────────────┐
+            ▼                         ▼
+      NEED FOR UCC               CHALLENGES
+            │                         │
+ ┌──────────┘              ┌──────────┘
+ ├─ Equality               ├─ Religious freedom
+ ├─ Gender justice         ├─ Different customs
+ ├─ National integration   ├─ Minority concerns
+ ├─ Simple laws            ├─ Tribal protections
+ ├─ Legal certainty        ├─ Privacy concerns
+ ├─ Social reform          ├─ Lack of consensus
+ └──────────┐              └──────────┐
+            └────────────┬────────────┘
+                         ▼
+               HOW TO IMPLEMENT IT?
+                         │
+        ┌────────────────┘
+        ├─ Consult communities
+        ├─ Protect religious freedom
+        ├─ Ensure gender equality
+        ├─ Protect existing rights
+        ├─ Safeguard personal data
+        ├─ Create public awareness
+        └────────────────┐
+                         ▼
+                   STATE EXAMPLE
+                    UTTARAKHAND
+                  27 January 2025
                          │
                          ▼
-                  THE TWO COUPLES
-  Same support rule, different lawful ceremonies.
-                         ▼
-    Sarla Mudgal → Conversion is not a divorce.
+            State-level implementation
+            Not a nationwide civil code
 ```
 
-**Sarla Mudgal (1995):** Conversion did not dissolve the first Hindu marriage. The Supreme Court did not enact a UCC.
+**The two couples are an illustration.** The proposed rules above do not describe an existing nationwide UCC. Raj and Priya could have the same right to seek maintenance as Ali and Zoya without having the same wedding ceremony. Equal rights do not necessarily mean identical payments.
 
-**State example:** Uttarakhand implemented its code on 27 January 2025. That is not a nationwide code. Entry 5 of the Concurrent List lets Parliament and State legislatures make family laws. Article 254 deals with conflicts between them.
+**1. Constitutional provisions**
 
-**Memory trick — 44 → 37 → rights**
+| Article | Provision | Simple meaning |
+|---|---|---|
+| **14** | Right to equality | Sab barabar |
+| **15** | Prohibition of discrimination | Bhedbhaav nahi |
+| **21** | Life, dignity and privacy | Izzat aur nijta |
+| **25** | Freedom of religion within constitutional limits | Dharm ki azaadi |
+| **37** | Directive Principles are not directly enforceable in court | Court se directly enforce nahi |
+| **44** | Uniform Civil Code | Sabke liye samaan civil kanoon |
+| **254** | Conflicts between Central and State laws on Concurrent List matters | Dono kanoon mein takraav |
 
-| Recall | What to remember |
+**Articles 44 and 37:** A UCC is a Directive Principle of State Policy (DPSP). The State must work towards it when making laws, but a court cannot enforce Article 44 by itself.
+
+**Entry 5 of the Concurrent List:** Both Parliament and State legislatures can make laws on family matters.
+
+**2. Need for UCC vs challenges**
+
+| Need | Explanation | Challenge |
+|---|---|---|
+| Equality | Common civil rights for citizens | Different religious practices |
+| Gender justice | Remove discrimination against women | Resistance to personal-law reforms |
+| National integration | Promote common citizenship | Fear of losing cultural identity |
+| Simplification | Reduce confusion between different laws | Difficulty drafting common rules |
+| Legal certainty | Make family rights easier to understand | Protecting existing legal rights |
+| Social reform | Remove unfair practices | Balancing reform and religious freedom |
+
+**3. Landmark case — Sarla Mudgal v. Union of India (1995) · Supreme Court**
+
+- **Facts:** Hindu husbands converted to Islam to marry again without legally divorcing their first wives.
+- **Judgment:** The Supreme Court held that conversion did not dissolve the first Hindu marriage. The second marriage in these circumstances was void and attracted Section 494 of the Indian Penal Code (IPC), then in force.
+- **Principle:** A person cannot escape an existing marriage merely by changing religion. The Court also emphasised the importance of a Uniform Civil Code.
+
+**Important:** The Supreme Court did not enact a UCC through this judgment.
+
+**Memory trick:** *Dharm badla, shaadi nahi tooti.* (Religion changed, but the marriage did not end.)
+
+**4. Memory trick — M D M A S**
+
+| Letter | Meaning | Roman Hindi |
+|---|---|---|
+| **M** | Marriage | Shaadi |
+| **D** | Divorce | Talaaq |
+| **M** | Maintenance | Kharcha |
+| **A** | Adoption | Godh lena |
+| **S** | Succession | Viraasat |
+
+**Remember the Articles in pairs**
+
+| Articles | Remember |
 |---|---|
-| **44 · Aim** | Work towards common civil rules. |
-| **37 · Limit** | A directive for lawmakers, not a direct court remedy. |
-| **14–15 · Equality** | Equal treatment and protection against discrimination. |
-| **21 and 25** | Dignity and privacy; freedom of religion within constitutional limits. |
+| **14 and 15** | Equality and non-discrimination |
+| **21 and 25** | Dignity, privacy and religious freedom |
+| **37 and 44** | Directive Principles and the UCC |
 
-**Roman Hindi:** *Riwaaz alag, adhikar barabar.* (Customs may differ while civil rights are equal.)
+**5. Important exam traps**
 
-**Winter 2025 Q7:** Write both need and challenges. A rule that applies to everyone must still be tested for fairness.
+| Question | Answer |
+|---|---|
+| Is the UCC a Fundamental Right? | ❌ No. |
+| Is the UCC a Directive Principle? | ✅ Yes. |
+| Can Article 44 be directly enforced through courts? | ❌ No. |
+| Must everyone follow the same wedding rituals? | ❌ Not necessarily. |
+| Can State legislatures make family laws? | ✅ Yes. |
+| Does equal maintenance entitlement mean identical payment amounts? | ❌ No. Individual circumstances matter. |
+| Did *Sarla Mudgal* implement a UCC? | ❌ No. |
+
+**6. Golden line for examination**
+
+**Uniformity in civil rights does not necessarily require uniformity in religious ceremonies.**
+
+**Roman Hindi:** *Shaadi ka tareeka alag ho sakta hai, lekin kanooni adhikar barabar hone chahiye.* (The method of marriage may differ, but legal rights should be equal.)
+
+**Exam tip:** For Winter 2025 Q7, write both **need and challenges**. For Summer 2024 Q9 and November 2023 Q7, give greater emphasis to the need for a UCC. A rule that applies to everyone must still be tested for fairness.
 
 ## Examination answer · 422 words
 
