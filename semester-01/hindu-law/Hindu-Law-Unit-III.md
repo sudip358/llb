@@ -1528,63 +1528,223 @@ One trader borrows for lawful trade and loses money. Another borrows expressly f
 
 ### What does this question mean?
 
-How can members end joint ownership? What can they divide and how? Can they later become joint again?
+The wording in the question paper is slightly confusing. Prepare these four things:
 
-## Examination answer · 399 words
+| Topic | Simple meaning |
+|---|---|
+| Partition | Dividing joint family property |
+| Property liable for partition | Which properties can be divided? |
+| Modes of partition | How can property be divided? |
+| Reunion | Can separated family members become joint again? |
 
-**1. Meaning.** Partition separates the shares of coparceners (members with joint ownership rights). Under Mitakshara, first ask when a member stopped owning jointly with the others. This is **severance of status**. It can fix the member’s share. Actual division **by metes and bounds** (giving each person a specific part) may come later. A surveyor might then mark out the land.
+## Examination answer · 567 words including the illustration and case
 
-**2. Property available.** Include property proved to be joint, income kept in the family fund and purchases from that fund. Include separate property an owner deliberately made joint. Leave out independently owned assets, including a woman’s own property, and assets belonging to outsiders. Do not divide property already validly partitioned unless the law allows it to be brought back.
+### 1. Meaning of Partition
 
-**3. What comes first?** Set aside enough for family debts, maintenance (support the family owes) and other legal duties. Check who had rights on the date of division. Amended Section 6 of the Hindu Succession Act gives daughters equal coparcenary rights. A wife may also receive a share in certain partitions without being a coparcener.
+Partition means separating the shares of coparceners (family members with joint ownership rights) in joint Hindu family property.
 
-**4. Methods.** The family can divide property by agreement, a family settlement, an arbitrator’s award or a court decree (formal order). The people acting must have legal capacity. An eligible coparcener can separate by clearly telling the others. A clear demand, or filing a partition case and giving notice, can show this decision. A private wish is not enough. A father’s traditional power to divide fairly cannot override equal rights under the Act.
+Under Mitakshara law, partition can take place in two stages:
 
-**5. Allotment and proof.** List and value the assets, calculate shares and allot property. Use money to make up differences in value. The document determines whether registration and stamp duty are necessary. For partitions before 20 December 2004, Section 6(5) ordinarily requires a registered partition deed or court decree. A bare claim of oral partition cannot defeat a daughter’s right. Exceptional cases need strong public records from the time.
+1. **Severance of Status (Legal Separation):** The separating coparcener's share becomes definite, even before anyone physically divides the property.
+2. **Division by Metes and Bounds (Physical Division):** The family allots specific property to each person. For example, it may mark a boundary through a field. This physical division can happen later.
 
-**6. Partial division.** The family may divide only some assets, separate only some members or do both. Identify which members and assets remain joint. Tax law may treat the arrangement differently.
+Under **Section 6 of the Hindu Succession Act, 1956**, as amended in 2005, a daughter has the same right as a son to demand partition.
 
-**7. Reunion.** Members who separated may agree to restore joint family ownership and shared rights. If they prove reunion, they can later divide the reunited property again. Living together alone does not bring separate property into the joint estate.
+### 2. Property Liable for Partition
 
-**Conclusion:** Identify the joint assets, prove separation and calculate shares. Distinguish allotting property from agreeing to hold it jointly again.
+The following properties can be divided:
 
-### Case support · A. Raghavamma v. A. Chenchamma (1963)
+1. **Ancestral property:** Property that retains its character as joint family property.
+2. **Jointly acquired property:** Property purchased with joint family funds, such as a shop bought from the income of a family orchard.
+3. **Blended property:** Separate property that its owner deliberately makes part of the joint family property.
+4. **Reunited property:** Property that separated members bring back into joint family ownership on reunion.
 
-- **Facts:** A family relied on a will to show that one member wanted to separate.
-- **Judgment:** The Supreme Court found no proof that the other member or his guardian knew of the decision before the man died.
-- **Principle:** A clear decision to separate must reach the people affected. Their permission is not essential.
+#### Property Not Liable for Partition
 
-> **Memory Trick:** *Mann ki baat ghar tak pahunchao.* (Let the family know your decision.)  
-> **Golden Line:** Separation needs communication, not everyone’s consent.
+- Independently acquired personal property.
+- Personal gifts and bequests (property received through a will).
+- Stridhana (a woman's own property).
+- Property belonging to outsiders.
 
-### Illustration
+Before dividing the property, adequate provision must be made for binding family debts and maintenance obligations.
 
-Two sisters divide a family shop. Their deed expressly leaves the orchard joint. Neither sister can use the shop deed to claim that they also divided the orchard.
+### 3. Various Modes of Effecting Partition
+
+#### 1. By Declaration
+
+An adult coparcener may clearly communicate a decision to separate. The consent of other coparceners is not necessary.
+
+#### 2. By Mutual Agreement
+
+The members may mutually decide their shares and divide the property through a family settlement.
+
+#### 3. By Partition Deed
+
+The parties may record the division in writing. A deed that itself divides immovable property normally requires registration.
+
+#### 4. By Arbitration
+
+The parties may appoint an independent person called an arbitrator to decide how to divide the property.
+
+#### 5. By Father
+
+Under traditional Mitakshara law, a father has a special power to divide family property fairly among himself and his children, subject to the equal rights of daughters under present law.
+
+#### 6. By Filing a Suit
+
+A coparcener may approach a civil court and file a suit for partition. The court determines the shares and can order actual division.
+
+### 4. Types of Partition
+
+| Complete partition | Partial partition |
+|---|---|
+| All members separate. | Some members may separate. |
+| All joint property is divided. | Only certain properties may be divided. |
+| Joint status ends for everyone. | Joint status may continue among remaining members. |
+
+### 5. Meaning of Reunion
+
+Reunion means that members who previously separated agree to restore their joint family status and hold property jointly again.
+
+#### Essentials of Reunion
+
+1. There must be a previous partition.
+2. The parties must be legally capable of reunion.
+3. There must be an intention to become a joint family again.
+4. There must be an express agreement or clear conduct proving that agreement.
+
+Merely living together or running a business together is not sufficient to establish reunion.
+
+**Property validly reunited can be partitioned again.**
+
+### 6. Illustration
+
+Suppose Raj and Priya are coparceners having joint family land and a mango orchard.
+
+They decide to divide the land but keep the mango orchard joint.
+
+#### Visual Illustration
 
 ```text
-         THE PARTITION DEED
-                 ↓
-           Shop: divided
-┌───────────────┬───────────────┐
-│   Sister A    │   Sister B    │
-└───────────────┴───────────────┘
+ JOINT FAMILY PROPERTY
+   ├─ Land · ₹10 lakh
+   │  DIVIDED
+   │  ├─ Raj   ₹5 lakh
+   │  └─ Priya ₹5 lakh
+   │  Separate shares
+   │
+   └─ Mango Orchard
+      ₹6 lakh
+      NOT DIVIDED
+      Raj + Priya
+      Joint property
 
-        Orchard: still joint
-┌───────────────────────────────┐
-│     o    o    o    o    o     │
-│     Both sisters together     │
-└───────────────────────────────┘
-
-  No dividing line in the orchard.
+   PARTIAL PARTITION
 ```
+
+*Assuming Raj and Priya are the only persons entitled to equal shares in this example.*
+
+#### What Happens if They Reunite?
+
+```text
+   Raj         Priya
+ ₹5 lakh      ₹5 lakh
+    └──────┬─────┘
+           ↓
+ Agreement to reunite
+           ↓
+ Restore joint status
+           ↓
+     Reunited land
+        ₹10 lakh
+           ↓
+  Can be partitioned
+         again
+```
+
+Simply living together again does not automatically reunite their property.
+
+### 7. Landmark Case — A. Raghavamma v. A. Chenchamma (1963)
+
+**Court:** Supreme Court of India
+
+- **Facts:** A family relied on a grandfather's will to prove that he intended to separate from the joint family.
+- **Judgment:** The Supreme Court found no proof that the grandson or his guardian knew of the decision before the grandfather died.
+- **Principle:** The intention to separate must be clearly communicated to the affected persons. Their consent is not necessary.
+
+[Read the judgment](https://indiankanoon.org/doc/388201/)
+
+### 8. Conclusion
+
+Partition separates the rights of coparceners in joint family property, whereas reunion restores their joint status through mutual agreement.
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Property Liable for Partition — AJBR
+
+| Property | Hindi cue |
+|---|---|
+| **A** · Ancestral | Purkhon ki sampatti |
+| **J** · Jointly acquired | Parivaar ke paise se kharidi |
+| **B** · Blended | Apni sampatti parivaar mein milayi |
+| **R** · Reunited | Dobara jodi hui sampatti |
+
+### 2. Six Modes of Partition — Remember This Story
+
+**“Pehle bola, phir samjhauta kiya, kagaz banaya, Panch bulaya, Pitaji ne baanta, nahi maane toh Court gaye.”**
+
+| Hindi cue | Mode |
+|---|---|
+| Pehle bola | Declaration |
+| Samjhauta kiya | Mutual agreement |
+| Kagaz banaya | Partition deed |
+| Panch bulaya | Arbitration |
+| Pitaji ne baanta | Partition by father |
+| Court gaye | Suit for partition |
+
+### 3. Difference Between Partition and Reunion
+
+| Partition | Reunion |
+|---|---|
+| **Meaning**<br>Separation | Coming together again |
+| **Purpose**<br>Divide property | Restore joint ownership |
+| **Previous partition required**<br>No | Yes |
+| **Mutual consent**<br>Not necessary for unilateral severance | Necessary |
+| **Result**<br>Separate interests | Joint interests restored |
+
+### 4. Important Dates
+
+| Date | Importance |
+|---|---|
+| **20 December 2004** | Cut-off for protected earlier partitions under Section 6(5) |
+| **9 September 2005** | Equal coparcenary rights of daughters under the amendment |
+
+**Exam tip:** To defeat a daughter's statutory claim by alleging an earlier partition, a registered partition deed or court decree is ordinarily required. A mere oral assertion is insufficient. Exceptional cases need strong public records from the time.
+
+### ⭐ Golden Line for Examination
+
+> Partition requires communication of intention, whereas reunion requires mutual agreement.
+
+**Hindi:** *Alag hone ke liye batana zaroori hai, dobara judne ke liye dono ka maanna zaroori hai.*
+
+**Case cue:** *Mann ki baat ghar tak pahunchao.* (Let the family know your decision.)
 
 **Hindi cue:** Pehle hissa tay, phir zameen baantna. (Determine shares before dividing the land.)
 
-> **Golden line:** A physical boundary is not the only evidence of separation.
-
 **Exam tip:** The printed wording is unusual. Explain both which assets the family can divide and how separated members can reunite.
 
-**30-second revision:** List assets and debts. Work out shares. Check intention, method and proof of separation, then any reunion.
+### 30-Second Revision
+
+- **Partition:** Division of joint family property.
+- **Two stages:** Legal separation and physical division.
+- **Divisible property:** AJBR.
+- **Six modes:** Declaration, agreement, deed, arbitration, father and suit.
+- **Types:** Complete and partial.
+- **Reunion:** Previous partition + mutual agreement.
+- **Section:** 6 of Hindu Succession Act, 1956.
+- **Case:** Raghavamma v. Chenchamma (1963).
 
 [Raghavamma](https://indiankanoon.org/doc/388201/) · [Bhagwan Dayal](https://indiankanoon.org/doc/1983017/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vineeta Sharma](https://indiankanoon.org/doc/67965481/) · [Quick sheet](#sheet)
 
