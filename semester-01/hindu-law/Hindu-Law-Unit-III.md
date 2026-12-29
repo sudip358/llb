@@ -167,9 +167,22 @@ How does a Hindu joint family form? What rights do its members have?
 A father lives with his wife, son and daughter. The family has Mitakshara coparcenary property. Both children are coparceners by birth. The wife belongs to the family, but marriage alone does not make her a coparcener.
 
 ```text
-Joint family: father + mother + son + daughter
-Coparceners here: father + son + daughter
-Partition rights of the wife require a separate check
+           JOINT FAMILY
+┌─────────────────────────────────┐
+│      Father ───┬─── Mother      │
+│                │                │
+│          ┌─────┴─────┐          │
+│         Son       Daughter      │
+└─────────────────────────────────┘
+
+    COPARCENERS IN THIS EXAMPLE
+┌─────────────────────────────────┐
+│   Father  +  Son  +  Daughter   │
+└─────────────────────────────────┘
+
+    The wife is a family member.
+   She may get a partition share
+    without being a coparcener.
 ```
 
 **Hindi cue:** Parivaar bada, coparcenary chhoti. (The family is the wider circle.)
@@ -218,9 +231,19 @@ What rights did daughters gain in 2005? Which property and earlier transactions 
 The family says the daughter has no claim because her father died in 2002. His death alone does not settle the question. Check what remained joint and whether the law protects an earlier partition.
 
 ```text
-Property joint? → identify coparceners
-Daughter = son → check saved transactions
-Death after reform → separate succession calculation
+●  2002 · Father dies.
+│  This fact alone is not a bar.
+│
+●  9 Sep 2005 · Amended §6
+   Is there coparcenary property?
+    Check any earlier partition
+                 │
+        ┌────────┴────────┐
+ Protected by law    Still joint
+        ↓                 ↓
+  Do not reopen    Daughter has the
+  that division    same birthright
+                       as a son
 ```
 
 **Hindi cue:** Pehle sampatti ka prakaar, phir adhikar. (Classify the property before identifying the right.)
@@ -267,9 +290,21 @@ How can a coparcener use and protect joint property? What can the coparcener cla
 Meera can ask the family to divide its joint orchard. Until then, she cannot claim the most valuable row of trees as hers alone.
 
 ```text
-While joint → use and protect
-Partition → ascertain and allot
-Will → only the maker’s disposable interest
+           JOINT ORCHARD
+┌───────────────────────────────┐
+│     o  o  o  o  o  o  o  o    │
+│     o  o  o  o  o  o  o  o    │
+│     o  o  o  o  o  o  o  o    │
+└───────────────────────────────┘
+         Each o is a tree.
+
+    Which row is Meera’s alone?
+                 │
+        ┌────────┴────────┐
+ Before division     At partition
+        ↓                 ↓
+ No specific row    Check what she
+  is hers alone      is allotted
 ```
 
 **Hindi cue:** Hissa hai, poora khet nahi. (An interest, not the whole field.)
@@ -330,8 +365,17 @@ Who acts for the family? When must other members honour the Karta’s decisions?
 Asha mortgages one field to pay for emergency surgery. The need may justify the mortgage. If she mortgages it for a personal holiday instead, her position as Karta alone cannot justify it.
 
 ```text
-Why borrow? → emergency care → examine necessity
-Personal holiday → no family purpose merely from office
+          Asha, the Karta
+    One family field as security
+                 ↓
+    Why does she need the loan?
+                 │
+        ┌────────┴────────┐
+    Emergency          Her own
+     surgery           holiday
+        ↓                 ↓
+  Real need may     Being Karta is
+ justify mortgage     not enough
 ```
 
 **Hindi cue:** Prabandhak hai, akela malik nahi. (Manager, not sole owner.)
@@ -378,8 +422,23 @@ What must a buyer prove if a family member did not agree to the Karta’s sale?
 A buyer checks the hospital estimate, the bank’s demands and several valuations of the property. These checks carry more weight than a printed statement that the family needed money.
 
 ```text
-Need claimed → check bills, amount and alternatives
-Reasonable enquiry → evaluate authority to transfer
+┌─────────────────────────────────┐
+│           BUYER’S FILE          │
+│    Hospital estimate · Cost?    │
+│    Bank demand · How urgent?    │
+│  Valuations · How much to sell? │
+└─────────────────────────────────┘
+
+      What can the buyer show?
+                 │
+        ┌────────┴────────┐
+      Actual       OR honest checks
+ necessity proved giving reasonable
+                    grounds for it
+        └────────┬────────┘
+                 ↓
+      “Money needed” in a deed
+      is not enough by itself.
 ```
 
 **Hindi cue:** Sirf kagaz par likhna kaafi nahi. (Writing a claim into a deed is not enough.)
@@ -426,9 +485,16 @@ Does living in a joint family prove that a member’s purchase belongs to everyo
 Arun’s family owns barren land. His salary records show how he paid for a flat. The family must show more than ownership of barren land to prove it funded the purchase.
 
 ```text
-Claim of common funds → sufficient net income shown?
-No → claimant still needs proof
-Yes → examine evidence of independent purchase
+   Family land      Arun’s salary
+      Barren         Bank records
+        ↓                 ↓
+  Enough income?     Payments for
+    Not shown          the flat
+        └────────┬────────┘
+     Compare dates and amounts
+                 ↓
+     Owning land does not prove
+   the family paid for the flat.
 ```
 
 **Hindi cue:** Paisa kahan se aaya? (Where did the purchase money come from?)
@@ -470,8 +536,16 @@ Does a person get a right at birth or only when the owner dies?
 The same family uses the farm and shop. The daughter may share the farm from birth but inherit the shop only later.
 
 ```text
-Existing coparcenary farm → birth interest
-Father’s separate shop → succession on death, if applicable
+     A daughter and two assets
+                 │
+        ┌────────┴────────┐
+       FARM              SHOP
+   Coparcenary       Father’s own
+     property          earnings
+        ↓                 ↓
+  Interest from     No birthright
+      birth          May inherit
+                     when he dies
 ```
 
 **Hindi cue:** Janam se ya mrityu ke baad? (By birth or after death?)
@@ -511,8 +585,16 @@ If the family pays for someone’s training, does it own that person’s later e
 The family pays Meera’s medical tuition from joint funds. That alone does not make her fees joint property. Check separately who owns a diagnostic machine bought with family money.
 
 ```text
-Family pays fees → education → personal earnings
-Family pays for machine → trace ownership of machine
+       Family money pays for…
+                 │
+        ┌────────┴────────┐
+     Tuition          A machine
+        ↓                 ↓
+   Meera trains       A separate
+   as a doctor         purchase
+        ↓                 ↓
+   Her earnings    Trace the money
+   are her own      and ownership
 ```
 
 **Hindi cue:** Padhai ka kharcha, kamai ka haq nahi. (Paying for study does not itself confer a right to future earnings.)
@@ -567,9 +649,18 @@ Who must repay the loan? Which property can the lender claim against? Why does t
 A father takes an unsecured personal loan in 2020. Neither his daughter nor his son signs. The creditor cannot collect from them on religious duty alone. A valid guarantee could give the creditor a separate claim.
 
 ```text
-Who signed? → contract or guarantee
-Family purpose? → estate may be bound
-Piety alone? → apply the 2005 cut-off
+   Father’s personal loan · 2020
+┌─────────────────────────────────┐
+│      BORROWER        Father     │
+│   SON             No signature  │
+│   DAUGHTER        No signature  │
+└─────────────────────────────────┘
+                 ↓
+   No claim against the children
+      on religious duty alone.
+
+     A valid guarantee would be
+     a separate reason to pay.
 ```
 
 **Hindi cue:** Karz kisne liya, kab liya, kisliye liya? (Who borrowed, when and for what?)
@@ -613,8 +704,16 @@ Why did the old law make some descendants pay an ancestor’s debts? When can th
 Ravi never guaranteed his father’s 2018 loan. The lender cannot make Ravi pay simply because he is the borrower’s son.
 
 ```text
-Old debt → savings and old defences
-New debt → no piety-only recovery
+           9 SEP 2005
+               │
+Earlier debts  │   2018 loan
+───────────────┼────────●───────
+               │        │
+Check saved    │  Ravi gave no
+rights and     │  guarantee.
+old defences   │        ↓
+               │  Being a son
+               │  is not enough.
 ```
 
 **Hindi cue:** Sirf beta hona kaafi nahi. (Being a son alone is insufficient.)
@@ -658,8 +757,15 @@ If a widow adopts a child, can the child take property someone else already inhe
 A widow inherits property in 2002 and adopts a child in 2010. She keeps the property after adoption. The child may inherit from her when she dies.
 
 ```text
-2002: vested title → 2010: adoption → no divesting
-Future intestacy → child may qualify as an heir
+●  2002 · Widow inherits land.
+│  Owner: widow.
+│
+●  2010 · She adopts a child.
+│  Owner: still the widow.
+│
+●  Later · Widow dies.
+   If she dies without a will,
+   the child may inherit.
 ```
 
 **Hindi cue:** Naya rishta, purana haq surakshit. (New relationship, vested rights protected.)
@@ -706,8 +812,15 @@ Which debts could descendants refuse to pay under the old rule, and why?
 One trader borrows for lawful trade and loses money. Another borrows expressly for an unlawful purpose. Both lose money, but only the second example shows an unlawful purpose from the start.
 
 ```text
-Lawful beginning + negligence ≠ automatic moral taint
-Unlawful object → examine the historical exclusion
+ OLD RULE · Both traders lost money
+   What was the original purpose?
+                 │
+        ┌────────┴────────┐
+   Lawful trade    Unlawful purpose
+        ↓                 ↓
+  A trading loss    Old defence to
+  alone does not   pious obligation
+ show wrongdoing      may apply
 ```
 
 **Hindi cue:** Nuksaan aur galat maksad alag hain. (A loss is different from an unlawful purpose.)
@@ -768,9 +881,20 @@ How can members end joint ownership? What can they divide and how? Can they late
 Two sisters divide a family shop. Their deed expressly leaves the orchard joint. Neither sister can use the shop deed to claim that they also divided the orchard.
 
 ```text
-Inventory → deduct obligations → ascertain shares
-Shop divided | Orchard remains joint
-Reunion of shop interests requires fresh proof
+         THE PARTITION DEED
+                 ↓
+           Shop: divided
+┌───────────────┬───────────────┐
+│   Sister A    │   Sister B    │
+└───────────────┴───────────────┘
+
+        Orchard: still joint
+┌───────────────────────────────┐
+│     o    o    o    o    o     │
+│     Both sisters together     │
+└───────────────────────────────┘
+
+  No dividing line in the orchard.
 ```
 
 **Hindi cue:** Pehle hissa tay, phir zameen baantna. (Determine shares before dividing the land.)
@@ -820,9 +944,18 @@ Who belongs to the family? Who owns the property? How can they divide it and lat
 Two brothers divide a field. They still live in the same house to care for their mother. Sharing the house does not make the field joint property again.
 
 ```text
-Partition → separate holdings
-Same address alone → still separate
-Clear agreement to reunite in estate → reunion possible
+              ONE HOME
+      Mother and both brothers
+
+       FIELD AFTER PARTITION
+┌───────────────┬───────────────┐
+│   Brother A   │   Brother B   │
+│   His plot    │   His plot    │
+└───────────────┴───────────────┘
+
+   One roof alone does not prove
+   reunion. Look for an agreement
+   to hold the property jointly.
 ```
 
 **Hindi cue:** Saath rehna aur hissa jodna alag hai. (Living together differs from pooling ownership again.)
@@ -883,9 +1016,26 @@ What was X’s share just before death? What does each survivor receive separate
 Suppose ₹1 crore remains after paying debts. Each of the five gets ₹20 lakh at the first stage. Divide X’s ₹20 lakh among the four heirs. Each adds ₹5 lakh to ₹20 lakh and receives ₹25 lakh in all.
 
 ```text
-X (1/5) + W (1/5) + S1 (1/5) + S2 (1/5) + D1 (1/5)
-X’s 1/5 → four equal portions of 1/20
-W, S1, S2, D1 → each 1/5 + 1/20 = 1/4
+             X ──┬── W
+                 │
+          ┌──────┼──────┐
+         S1     S2      D1
+
+1. EXAMPLE: ₹100 LAKH NET
+   Five equal shares of 1/5
+┌──────┬──────┬──────┬──────┬─────┐
+│  X   │  W   │  S1  │  S2  │ D1  │
+│  20  │  20  │  20  │  20  │ 20  │
+└──┬───┴──────┴──────┴──────┴─────┘
+   │
+2. Split only X’s ₹20 lakh
+   ├─ W    20 + 5 = 25
+   ├─ S1   20 + 5 = 25
+   ├─ S2   20 + 5 = 25
+   └─ D1   20 + 5 = 25
+
+Each: 1/5 + 1/20 = 1/4
+Check: 4 × ₹25 lakh = ₹1 crore
 ```
 
 **Hindi cue:** Pehle X ka hissa nikalo, phir wahi baanto. (First isolate X’s share; divide only that share.)
@@ -927,8 +1077,18 @@ Which assets must the family leave out? What if a joint asset is hard to split?
 Leave out the sister’s personal jewellery. Several plots may need access to the common well. The well does not become hers alone just because no one can split it.
 
 ```text
-Separate title → exclude
-Joint but indivisible → value or arrange use
+       Sister’s own jewellery
+    ┌─────────────────────────┐
+    │ Not in the joint estate │
+    └─────────────────────────┘
+
+  Plot A       Plot B       Plot C
+     └───────────┼────────────┘
+                 │
+            Common well
+                 ↓
+        Still a joint asset.
+  Arrange access or adjust value.
 ```
 
 **Hindi cue:** Haq alag hai ya baantna mushkil hai? (Separate title or just difficult division?)
@@ -975,8 +1135,18 @@ Did some members or property stay joint throughout? Or did separated members agr
 A and B divide land but keep their house joint. They need no reunion for the house. Collecting rent together does not by itself prove they agreed to hold the divided land jointly again.
 
 ```text
-Not divided → continues joint
-Divided → separate → clear intention required for reunion
+HOUSE              LAND
+┌─────────────┐    ┌──────┬──────┐
+│    A + B    │    │  A   │  B   │
+└─────────────┘    └──────┴──────┘
+ Never divided      Divided
+       ↓                ↓
+ No reunion         Need proof of
+ needed             agreement to
+                    reunite
+
+      Collecting rent together
+     is not enough on its own.
 ```
 
 **Hindi cue:** Jo kabhi baanta hi nahi, use jodna kaisa? (What was never divided need not be reunited.)
@@ -996,16 +1166,26 @@ Divided → separate → clear intention required for reunion
 **Source:** November 2022 Q9. Use the question’s date, not the date you revise. Assume the only four survivors named are the only Class I heirs. Assume net Mitakshara property and the wife’s allotment in the assumed partition. No actual physical division is required to calculate X’s interest.
 
 ```text
-                    X (dies intestate) ── W
-                                      │
-                             ┌────────┼────────┐
-                            S1       S2       D1
+             X ──┬── W
+                 │
+          ┌──────┼──────┐
+         S1     S2      D1
 
-             Step 1 · immediately before X’s death
-              X       W       S1       S2       D1
-             1/5     1/5     1/5      1/5      1/5
-              │
-              └─ Step 2 · only X’s 1/5 passes to four heirs
+1. EXAMPLE: ₹100 LAKH NET
+   Five equal shares of 1/5
+┌──────┬──────┬──────┬──────┬─────┐
+│  X   │  W   │  S1  │  S2  │ D1  │
+│  20  │  20  │  20  │  20  │ 20  │
+└──┬───┴──────┴──────┴──────┴─────┘
+   │
+2. Split only X’s ₹20 lakh
+   ├─ W    20 + 5 = 25
+   ├─ S1   20 + 5 = 25
+   ├─ S2   20 + 5 = 25
+   └─ D1   20 + 5 = 25
+
+Each: 1/5 + 1/20 = 1/4
+Check: 4 × ₹25 lakh = ₹1 crore
 ```
 
 | Survivor | Partition allotment | Inherited from X | Total |

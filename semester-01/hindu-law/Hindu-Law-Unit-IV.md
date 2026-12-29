@@ -169,8 +169,21 @@ How did each school decide who inherited? When must we follow the Act instead?
 A son calls everything ancestral property. Check each asset separately. Did the family own it jointly? Did someone inherit it individually, buy it or receive it under a will? Only then calculate shares.
 
 ```text
-Traditional source of title → death date → governing law
-Classify the estate → identify the heirs
+The son says: “All ancestral.”
+              ↓
+Check one asset at a time
+│
+├─ Held jointly?
+│  Find the deceased’s share.
+│
+├─ Bought with personal funds?
+│  Check for separate ownership.
+│
+└─ Inherited or received by will?
+   Read the terms and the law.
+
+  Use the law at the date of death
+       to identify the heirs.
 ```
 
 **Hindi cue:** Parampara samjho, faisla kanoon se. (Learn the tradition; decide under the governing law.)
@@ -212,8 +225,18 @@ Does this Act govern the person and this particular property?
 The person who died was a Sikh. Section 2 expressly includes Sikhs. Check the property and any special rule before deciding the claim.
 
 ```text
-Person covered? → property covered? → statutory order
-A true exclusion → identify the alternative law
+          Sikh owner dies
+                 ↓
+         §2 includes Sikhs
+                 ↓
+  Check exceptions for the person
+  and the property, including §5.
+  Does the Act govern this asset?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+ Apply its rules    Find which law
+                   applies instead
 ```
 
 **Hindi cue:** Vyakti bhi dekho, sampatti bhi. (Check the person and the property.)
@@ -257,8 +280,23 @@ Under Section 3, which relatives count as heirs, agnates or cognates?
 Your father’s brother’s daughter can be your agnate. Your father and his brother connect you. Your mother’s brother’s son is your cognate because the link includes your mother. Check the Schedule first.
 
 ```text
-X → father → father’s brother → his daughter: agnate
-X → mother → mother’s brother → his son: cognate
+       Paternal grandparents
+                 │
+        ┌────────┴────────┐
+    X’s father     Father’s brother
+        │                 │
+        X            His daughter
+AGNATE: only men connect them.
+
+       Maternal grandparents
+                 │
+        ┌────────┴────────┐
+    X’s mother     Mother’s brother
+        │                 │
+        X              His son
+COGNATE: X’s mother is a link.
+
+Check the Schedule first.
 ```
 
 **Hindi cue:** Beech ki kadi dekho. (Look at the connecting relatives.)
@@ -300,8 +338,15 @@ When a coparcener dies after the 2005 reform, how much property passes to others
 Only a father and his two children qualify for shares at partition. On paper, each gets one-third of the farm. Only the father’s third passes on his death.
 
 ```text
-Joint fund → calculate deceased’s fraction
-Own fraction only → will or intestacy
+   JOINT FARM · ASSUMED DIVISION
+┌───────────┬───────────┬─────────┐
+│  Father   │  Child A  │ Child B │
+│    1/3    │    1/3    │   1/3   │
+└─────┬─────┴───────────┴─────────┘
+      │
+      └─ Only this third passes
+         under his will or the
+         inheritance rules.
 ```
 
 **Hindi cue:** Poora ghar nahi, mritak ka hissa. (Distribute the deceased’s share, not the entire house.)
@@ -347,8 +392,23 @@ How did the 2005 reform change joint family rights, inheritance and earlier rest
 A married daughter asks to divide existing coparcenary property. Under the new Section 6, marriage alone cannot defeat her claim. Check separately whether the law protects any earlier transfer or partition.
 
 ```text
-20 Dec 2004: earlier transactions tested
-9 Sep 2005: reform starts → equal status
+Existing Mitakshara coparcenary
+│
+├─ Before 20 Dec 2004
+│  Check protected transfers
+│  and partitions first.
+│
+└─ 9 Sep 2005 · Amended §6
+   Marriage alone is no bar.
+
+        Property still joint
+                 │
+        ┌────────┴────────┐
+     Daughter            Son
+    Birthright        Birthright
+        └────────┬────────┘
+                 ↓
+        Same right by birth
 ```
 
 **Hindi cue:** Beti ka haq janam se. (The daughter’s right is by birth.)
@@ -390,8 +450,22 @@ What happens if someone leaves no will, or a will covering only some property?
 A valid will leaves a house to a friend. It has no residuary clause (a direction covering everything left over). The law therefore decides who inherits a bank balance the will does not mention.
 
 ```text
-Effective will covers it?
-Yes → follow will | No → applicable intestacy rules
+ ┌───────────────────────────────┐
+ │              WILL             │
+ │ “My house goes to my friend.” │
+ │    No clause for the rest.    │
+ └───────────────────────────────┘
+     Which property is covered?
+                 │
+        ┌────────┴────────┐
+      House          Bank balance
+        │                 │
+  Named in will      Not included
+        ↓                 ↓
+      Friend         Legal heirs
+        └────────┬────────┘
+                 ↓
+         Partial intestacy
 ```
 
 **Hindi cue:** Har vastu alag jaano. (Test each asset separately.)
@@ -448,8 +522,18 @@ Which group inherits first? How much goes to each survivor and each eligible fam
 X leaves ₹8 lakh after debts, all his separate property. His widow, mother and living daughter each get ₹2 lakh. The grandchildren split the remaining ₹2 lakh and get ₹1 lakh each.
 
 ```text
-X → widow 1/4 | mother 1/4 | daughter 1/4 | branch 1/4
-Branch → two children, 1/8 each
+X dies without a will · ₹8 lakh
+│
+├─ Widow           1/4 = ₹2 lakh
+├─ Mother          1/4 = ₹2 lakh
+├─ Living daughter 1/4 = ₹2 lakh
+└─ Other daughter died before X
+   Her branch      1/4 = ₹2 lakh
+   │
+   ├─ Child A      1/8 = ₹1 lakh
+   └─ Child B      1/8 = ₹1 lakh
+
+Total: 2 + 2 + 2 + 1 + 1 = 8 lakh
 ```
 
 **Hindi cue:** Pehle shaakha, phir uska bantwara. (Give the branch its share before dividing it internally.)
@@ -510,9 +594,26 @@ What was X’s share just before death? What does each survivor receive separate
 Suppose ₹1 crore remains after paying debts. Each of the five gets ₹20 lakh at the first stage. Divide X’s ₹20 lakh among the four heirs. Each adds ₹5 lakh to ₹20 lakh and receives ₹25 lakh in all.
 
 ```text
-X (1/5) + W (1/5) + S1 (1/5) + S2 (1/5) + D1 (1/5)
-X’s 1/5 → four equal portions of 1/20
-W, S1, S2, D1 → each 1/5 + 1/20 = 1/4
+             X ──┬── W
+                 │
+          ┌──────┼──────┐
+         S1     S2      D1
+
+1. EXAMPLE: ₹100 LAKH NET
+   Five equal shares of 1/5
+┌──────┬──────┬──────┬──────┬─────┐
+│  X   │  W   │  S1  │  S2  │ D1  │
+│  20  │  20  │  20  │  20  │ 20  │
+└──┬───┴──────┴──────┴──────┴─────┘
+   │
+2. Split only X’s ₹20 lakh
+   ├─ W    20 + 5 = 25
+   ├─ S1   20 + 5 = 25
+   ├─ S2   20 + 5 = 25
+   └─ D1   20 + 5 = 25
+
+Each: 1/5 + 1/20 = 1/4
+Check: 4 × ₹25 lakh = ₹1 crore
 ```
 
 **Hindi cue:** Pehle X ka hissa nikalo, phir wahi baanto. (First isolate X’s share; divide only that share.)
@@ -554,9 +655,20 @@ When no Class I heir survives, do all other relatives divide equally?
 X leaves no Class I heir. His father inherits ahead of his brother. If the father had died earlier, check everyone in entry II before giving the brother the whole estate.
 
 ```text
-Class I empty → father? → yes: entry I
-No father → first non-empty subsequent entry
-No Class II → agnates before cognates
+      X leaves no Class I heir
+                 ↓
+     Class II, entry I: father?
+                 │
+        ┌────────┴────────┐
+      ALIVE          DIED EARLIER
+   and eligible           ↓
+        ↓          Check entry II:
+ Father inherits.  brother and all
+    Stop here.      others there.
+
+   Use the first non-empty entry.
+ If Class II is empty, try agnates
+          before cognates.
 ```
 
 **Hindi cue:** Pehli bhari pankti jeetegi. (The first occupied entry wins.)
@@ -603,8 +715,16 @@ Does a document saying “for life” always prevent full ownership?
 A widow receives land to meet an existing right to maintenance. Compare a stranger’s will giving her land for life for the first time. Section 14(2) may preserve the second limit.
 
 ```text
-Existing right recognised → examine §14(1)
-Independent new restricted grant → examine §14(2)
+  Why did the widow receive land?
+                 │
+        ┌────────┴────────┐
+    To satisfy     Stranger’s will
+   an existing      creates a new
+maintenance right   life interest
+        ↓                 ↓
+      §14(1)            §14(2)
+  Full ownership      The limit
+    may follow        may stand
 ```
 
 **Hindi cue:** Pehle se haq tha ya pehli baar mila? (Existing entitlement or a new grant?)
@@ -650,9 +770,21 @@ Who inherits her earnings if she dies without a will? Can inherited property go 
 Now suppose the widow leaves a daughter. Section 15(2) no longer applies. On these facts, the daughter inherits both the savings and the land under the first entry.
 
 ```text
-Children or represented child’s line? → first entry
-None → qualifying inherited property? → test §15(2)
-Other property → apply §15(1)
+NO CHILD OR QUALIFYING GRANDCHILD
+│
+├─ Salary savings
+│  §15(1): ordinary order
+│
+└─ Land inherited from mother
+   §15(2)(a): father’s heirs
+
+CHANGE ONE FACT: DAUGHTER SURVIVES
+
+     Savings        Inherited land
+        └────────┬────────┘
+                 ↓
+      Daughter gets both here.
+       §15(1)(a), not §15(2).
 ```
 
 **Hindi cue:** Kahan se mila, kaun bacha? (What was the source, and who survived?)
@@ -711,8 +843,21 @@ Can adoption change who inherited from the husband in 2002? Can the son later in
 Suppose the widow dies without a will and still owns the property. If her son alone qualifies in the first entry, he inherits it all. If she sold it lawfully, he cannot inherit that asset.
 
 ```text
-2002: widow acquires title → 2010: son adopted
-No reopening of 2002 → later death: test will or intestacy
+●  2002 · Widow inherits property.
+│
+●  2010 · She adopts a son.
+   Her ownership does not change.
+
+   She later dies without a will
+     Is this asset still hers?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+   Son alone in      She sold it
+ the first entry       lawfully
+        ↓                 ↓
+  He gets it all     Nothing from
+                      that asset
 ```
 
 **Hindi cue:** Abhi hissa nahi, baad mein viraasat mumkin. (No immediate share; inheritance may arise later.)
@@ -754,8 +899,18 @@ How does the Act settle competing claims, uncertain deaths and a sale by one hei
 A brother and sister inherit their father’s shop. If the brother wants to sell his share, check his sister’s right under Section 22 before selling to an outsider.
 
 ```text
-Co-heirs → distinct shares → proposed transfer
-§22 conditions? → preferential opportunity to acquire
+      Father’s shop passes to
+                 │
+        ┌────────┴────────┐
+     Brother            Sister
+        ↓                 ↓
+  Wants to sell     Keeps her own
+    his share           share
+
+    Before a sale to an outsider
+                 ↓
+   If §22 applies, the sister has
+     priority to buy his share.
 ```
 
 **Hindi cue:** Hissa alag, pehla mauka saathi ko. (Separate shares; qualifying co-heirs have priority to buy.)
@@ -814,8 +969,21 @@ Who cannot inherit? Who takes instead? Which older restrictions no longer apply?
 A man dies without a will, leaving his widow and two adult sons. One son murdered him. No other heir or family branch qualifies. The widow and the other son each inherit half his separate property.
 
 ```text
-Identify heirs → remove disqualified son under §25
-Apply §27 → widow 1/2 + eligible son 1/2
+Father dies without a will
+│
+├─ Widow      eligible
+├─ Son A      eligible
+└─ Son B      murdered his father
+              ↓
+              Barred by §25
+
+ §27: treat B as having died first
+   No other heirs in this example
+            Recalculate
+                 │
+        ┌────────┴────────┐
+      Widow             Son A
+       1/2               1/2
 ```
 
 **Hindi cue:** Pehle rok dekho, phir hissa baanto. (Check the exclusion, then divide afresh.)
@@ -863,8 +1031,18 @@ Who does the law prevent from inheriting? Which personal conditions make no diff
 A parent dies without a will. The son is proved to have murdered that parent. The daughter has a disability. Only the son is barred on these facts.
 
 ```text
-Murder → barred | Disability alone → not barred
-Recalculate the remaining shares
+     Parent dies without a will
+                 │
+        ┌────────┴────────┐
+       Son             Daughter
+        │                 │
+ Proved murderer   Has a disability
+        ↓                 ↓
+   §25 bars him      §28: no bar
+                    on that ground
+        └────────┬────────┘
+                 ↓
+  Recalculate with eligible heirs.
 ```
 
 **Hindi cue:** Hatya par rok, bimari par nahi. (Murder excludes; illness alone does not.)
@@ -906,8 +1084,20 @@ When can the government take property left without a will? Which debts must it h
 An unmarried man dies without children. His sister or another relative in the Schedule may still inherit. Check the other branches before concluding that no heir exists.
 
 ```text
-Valid disposition? → if none, search statutory heirs
-No qualified heir proved → government takes subject to debts
+         Unmarried man dies
+        No will, no children
+                 ↓
+    Look for Class I heirs first
+If none, keep checking
+│
+├─ Class II: a sister may qualify.
+│  Check earlier entries first.
+│
+├─ Then agnates, then cognates.
+│
+└─ Proved that no heir qualifies?
+   §29: government takes the asset
+   subject to its debts.
 ```
 
 **Hindi cue:** Koi waaris nahi, tab sarkar. (Government only after all qualified heirs fail.)
@@ -949,8 +1139,17 @@ Can a child born after someone dies without a will still inherit from that perso
 Dividing everything equally between the widow and daughter would leave nothing for the baby. Once born alive, the baby also qualifies for a third.
 
 ```text
-Death: already conceived → later born alive
-Deemed entitled from death → recompute shares
+●  X dies · The baby is already
+│  conceived. Do not split in two.
+│
+●  Baby born alive · §20
+   Count the baby from X’s death.
+
+       X’s separate property
+┌──────────┬────────────┬─────────┐
+│  Widow   │  Daughter  │  Baby   │
+│   1/3    │    1/3     │   1/3   │
+└──────────┴────────────┴─────────┘
 ```
 
 **Hindi cue:** Janam baad mein, haq mrityu se. (Born later, rights relate to death.)
@@ -997,8 +1196,19 @@ Who owns a woman’s personal valuables if relatives hold them for safekeeping?
 Priya receives a necklace expressly meant for her. A relative keeps it in a locker. Holding the key shows who looks after the necklace, not who owns it.
 
 ```text
-Gift intended for Priya → her title
-Safekeeping by another → no automatic transfer
+      Necklace given to Priya
+         ┌───────────────┐
+         │     LOCKER    │
+         │ o─o─o─o─o─o─o │
+         │    Necklace   │
+         └───────────────┘
+      Two different questions
+                 │
+        ┌────────┴────────┐
+ Who has the key?    Who owns it?
+        ↓                 ↓
+   The relative         Priya
+   Safekeeping       Her property
 ```
 
 **Hindi cue:** Chaabi doosre ki, gehna uska nahi. (Holding the key does not make the jewellery yours.)
@@ -1040,9 +1250,18 @@ How did a traditional limited estate differ from ownership under Section 14?
 A widow inherited her husband’s land outright in 2002. It does not automatically return to his family under the old rule. Ask who inherits from her when she dies.
 
 ```text
-Historical limited ownership → restricted power
-Modern qualifying title → full ownership
-Fresh limited grant → examine §14(2)
+●  2002 · Husband dies.
+│  Widow inherits land outright.
+│
+●  During her life: full owner.
+│  Widowhood creates no new limit.
+│
+●  At her death: check her will
+   or the succession rules.
+
+ No automatic return to his family.
+    A fresh grant for life is a
+  different question under §14(2).
 ```
 
 **Hindi cue:** Vidhwa hona, seemit malik hona nahi. (A widow is not necessarily a limited owner.)
@@ -1084,8 +1303,18 @@ How much property can someone leave by will, especially in a joint family?
 A Karta (family manager) leaves the entire family farm to a friend by will. Suppose the Karta can transfer only his own undivided share. The friend cannot take the other family members’ shares under that will.
 
 ```text
-Will refers to whole asset → check ownership
-Own disposable interest only → testamentary transfer
+   ┌────────────────────────────┐
+   │        KARTA’S WILL        │
+   │ “My friend gets the farm.” │
+   └────────────────────────────┘
+    What can the will transfer?
+                 │
+        ┌────────┴────────┐
+   Karta’s own      Other members’
+ disposable share       shares
+        ↓                 ↓
+   May pass to        Not his to
+    the friend        give away
 ```
 
 **Hindi cue:** Jitna haq, utna vasiyat mein. (Only the interest owned can be left by will.)
@@ -1127,8 +1356,21 @@ What turns a written wish into an effective ordinary will?
 A woman confirms her signature to each witness separately. Both sign in her presence. The will does not fail merely because neither saw the other sign.
 
 ```text
-Capacity + intention → signature → two attestations
-Death → proof if disputed
+  The maker confirms her signature
+ She meets each witness separately
+                 │
+        ┌────────┴────────┐
+    Meeting 1         Meeting 2
+        │                 │
+ Witness A signs   Witness B signs
+ in her presence   in her presence
+        └────────┬────────┘
+                 ↓
+      Both witnessed her will.
+ They need not see each other sign.
+
+     Proving the will later is
+          a separate step.
 ```
 
 **Hindi cue:** Do gawah banate waqt; saboot ka sawaal alag. (Two witnesses for execution; proof is a separate issue.)
@@ -1170,8 +1412,19 @@ How can a will benefit a future child without delaying ownership beyond the lega
 Compare giving the child everything left after A’s death with giving the child only lifetime use. If someone else gets the property afterwards, the child’s limited gift fails the §113 test on these facts.
 
 ```text
-Testator dies → A for life → child takes full remainder
-Child for life only → §113 objection
+     Will takes effect on death
+                 ↓
+     A receives income for life
+                 ↓
+  A’s child is born while A lives
+ What does the will give the child?
+                 │
+        ┌────────┴────────┐
+ Whole remaining    Life use only,
+     interest      then to another
+        ↓                 ↓
+    Meets this        Fails this
+    §113 test         §113 test
 ```
 
 **Hindi cue:** Bacha hua poora haq do. (Give the entire remaining interest.)
@@ -1213,9 +1466,20 @@ When does ownership pass during life, and can the giver change their mind?
 A parent hands a watch to a daughter, who accepts it as a gift. Delivery works for the watch. Handing her a key cannot replace a registered deed for land.
 
 ```text
-Movable → prescribed document or delivery
-Immovable → registered instrument + two witnesses
-Both → acceptance during donor’s capacity and lifetime
+    Parent gives daughter a gift
+                 │
+        ┌────────┴────────┐
+      WATCH              LAND
+        │                 │
+   Handed over     Key handed over
+   and accepted           ↓
+        ↓         Still need signed
+   Delivery can    registered deed
+  complete gift    and 2+ witnesses
+        └────────┬────────┘
+                 ↓
+     Acceptance while the donor
+     is alive and able to give.
 ```
 
 **Hindi cue:** Dena aur sweekar karna. (Giving must be matched by acceptance.)
@@ -1263,8 +1527,19 @@ When does ownership pass, what must each document contain and who can cancel it?
 Asha gives her son a flat today through a valid registered gift. He acquires ownership now. If she instead leaves him the flat by will, she remains the owner during her lifetime.
 
 ```text
-Gift → transfer now → acceptance required
-Will → operation at death → generally revocable in life
+ Asha wants her son to own the flat
+                 │
+        ┌────────┴────────┐
+ REGISTERED GIFT         WILL
+   Accepted now       Made today
+        ↓                 ↓
+   Son owns now     Asha owns now
+        │                 │
+ Transfer already  Can change will
+     complete      during her life
+                          ↓
+                     Takes effect
+                       on death
 ```
 
 **Hindi cue:** Daan abhi, vasiyat baad mein. (Gift now, will after death.)
@@ -1306,9 +1581,16 @@ What is the difference between giving future property and giving existing proper
 Check that the parties properly completed and accepted the original transfer. If the child is born while B lives, the child can already own the remainder while B still uses the land.
 
 ```text
-Present settlement → B for life
-Child born → remainder ordinarily vests
-B’s death → possession follows
+●  TODAY · Valid settlement
+│  B may use the land for life.
+│
+●  B’s child is born.
+│  The whole remaining right
+│  normally belongs to the child.
+│  B still uses the land.
+│
+●  B dies.
+   The child takes possession.
 ```
 
 **Hindi cue:** Haq janam par, kabza baad mein. (The right may vest at birth and possession follow later.)
@@ -1340,13 +1622,18 @@ B’s death → possession follows
 ### Worked example · separate property, ₹24 lakh
 
 ```text
- X, a male intestate. Only the following heirs survive:
+X dies without a will · ₹24 lakh
+│
+├─ X’s widow       1/4 = ₹6 lakh
+├─ X’s mother      1/4 = ₹6 lakh
+├─ X’s daughter    1/4 = ₹6 lakh
+└─ Son died first: 1/4 = ₹6 lakh
+   │
+   ├─ His widow   1/12 = ₹2 lakh
+   ├─ His son     1/12 = ₹2 lakh
+   └─ His daughter 1/12 = ₹2 lakh
 
- Widow         Mother         Daughter       Son (died earlier)
-   1/4           1/4             1/4             branch 1/4
-                                               /     |     \
-                                           Widow    Son    Daughter
-                                            1/12   1/12     1/12
+Check: 6 + 6 + 6 + 2 + 2 + 2 = 24
 ```
 
 1. Count **four primary shares**. Do not divide equally among all six people.
@@ -1383,9 +1670,20 @@ Check the amended Class I list first. Use this table only if nobody qualifies th
 | Mother, father, brother and sister | Mother alone under Class I. Do not open Class II. |
 
 ```text
-Mother present? → Class I before Class II
-No Class I → first occupied Class II entry
-No Class II → agnates → cognates → Section 29
+Only these relatives qualify
+│
+├─ Mother, father and siblings
+│  Mother takes all · Class I
+│
+├─ No mother: father and siblings
+│  Father · Class II, entry I
+│
+├─ Only full brother and sister
+│  1/2 each · Class II, entry II
+│
+└─ If Classes I and II are empty
+   Agnates, then cognates. §29
+   only if no heir qualifies.
 ```
 
 **Hindi:** *Maa pehli class, pita doosri class ki pehli entry.* (Mother in Class I; father in the first entry of Class II.)
@@ -1461,16 +1759,26 @@ A Hindu woman dies without a will. Her husband died before her. No son or daught
 **Source:** November 2022 Q9. Use the question’s date, not the date you revise. Assume the only four survivors named are the only Class I heirs. Assume net Mitakshara property and the wife’s allotment in the assumed partition. No actual physical division is required to calculate X’s interest.
 
 ```text
-                    X (dies intestate) ── W
-                                      │
-                             ┌────────┼────────┐
-                            S1       S2       D1
+             X ──┬── W
+                 │
+          ┌──────┼──────┐
+         S1     S2      D1
 
-             Step 1 · immediately before X’s death
-              X       W       S1       S2       D1
-             1/5     1/5     1/5      1/5      1/5
-              │
-              └─ Step 2 · only X’s 1/5 passes to four heirs
+1. EXAMPLE: ₹100 LAKH NET
+   Five equal shares of 1/5
+┌──────┬──────┬──────┬──────┬─────┐
+│  X   │  W   │  S1  │  S2  │ D1  │
+│  20  │  20  │  20  │  20  │ 20  │
+└──┬───┴──────┴──────┴──────┴─────┘
+   │
+2. Split only X’s ₹20 lakh
+   ├─ W    20 + 5 = 25
+   ├─ S1   20 + 5 = 25
+   ├─ S2   20 + 5 = 25
+   └─ D1   20 + 5 = 25
+
+Each: 1/5 + 1/20 = 1/4
+Check: 4 × ₹25 lakh = ₹1 crore
 ```
 
 | Survivor | Partition allotment | Inherited from X | Total |

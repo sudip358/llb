@@ -176,9 +176,19 @@ Who may look after a minor, and where does each person get authority?
 An aunt feeds a child and takes the child to school. That alone gives her no right to sell the field the child inherited.
 
 ```text
-Law → natural | Will → testamentary
-Court order or statute → defined authority
-Actual care alone → no disposal power
+        AUNT CARES FOR CHILD
+     What does care alone show?
+                 │
+        ┌────────┴────────┐
+ Meals and school   Sale of field
+        ↓                 ↓
+ Day-to-day care     No authority
+                   from care alone
+
+   Check the source of authority:
+  Law       Will       Court order
+   │         │              │
+Natural  Testamentary   Appointed
 ```
 
 **Hindi cue:** Dekhne wala zaroori nahi bech sake. (A caregiver is not necessarily entitled to sell.)
@@ -238,8 +248,23 @@ Who can act as guardian? What can a natural guardian do without asking the court
 As natural guardian, the mother may collect rent from a house her child inherited separately. She still needs court permission before selling it to pay school fees.
 
 ```text
-Collect rent → ordinary beneficial management
-Sell house → permission first → necessity or clear benefit
+                 /\
+                /  \
+               /____\
+               | [] |
+               |____|
+         Child’s own house
+     Mother as natural guardian
+                 │
+        ┌────────┴────────┐
+   Collect rent     Sell for fees
+        ↓                 ↓
+  May manage for   Get court leave
+    the child       before selling
+        └────────┬────────┘
+                 ↓
+      For a sale: necessity or
+    clear benefit to the child.
 ```
 
 **Hindi cue:** Sambhalna alag, bechna alag. (Managing is different from selling.)
@@ -285,8 +310,18 @@ What can a parent manage directly and what must first go before a judge?
 A four-year lease starts on the child’s seventeenth birthday and ends at twenty-one. That is more than one year after the child turns eighteen. The guardian needs permission even though the lease lasts less than five years.
 
 ```text
-Lease over 5 years? → permission
-If not, ends more than 1 year after 18? → permission
+AGE    17    18    19    20    21
+       ●─────┼─────┼─────┼─────●
+     Start   │     │           End
+           Adult   │
+                   └─ 18 + 1 year
+
+Lease lasts over five years?   NO
+Ends more than one year
+after the child turns 18?     YES
+
+       Either YES is enough.
+    Get court permission first.
 ```
 
 **Hindi cue:** Paanch saal ya baalig hone ke ek saal se aage. (Check both lease limits.)
@@ -340,9 +375,22 @@ Who gives each guardian authority? When can each act, and what must each do for 
 A father names an uncle as guardian in his will. The mother survives him and validly names an aunt in hers. The father’s choice does not revive because the mother made her own appointment.
 
 ```text
-Father dies first → surviving mother’s entitlement
-Mother leaves no appointment → earlier nomination may revive
-Effective appointment → Act + will + welfare
+●  Father names Uncle in his will.
+│
+●  Father dies. Mother survives.
+│  Uncle does not take over.
+│
+●  Mother later dies.
+  Did she name a guardian by will?
+                 │
+        ┌────────┴────────┐
+    YES · here            NO
+  She named Aunt          ↓
+        ↓          Father’s earlier
+ Aunt, not Uncle  choice may revive
+        └────────┬────────┘
+                 ↓
+  Apply the law and child welfare.
 ```
 
 **Hindi cue:** Kanoon se natural, vasiyat se testamentary. (Law creates one, a will nominates the other.)
@@ -388,8 +436,22 @@ Can a will displace the surviving parent or give a guardian extra powers over pr
 A will lets an aunt collect rent but expressly forbids a sale. Naming her as guardian does not let her sell the property.
 
 ```text
-Eligible parent → will → effective on statutory conditions
-Authority limited by both Act and will
+       ┌────────────────────┐
+       │   PARENT’S WILL    │
+       │   Guardian: Aunt   │
+       │ Collect rent: yes  │
+       │ Sell the house: no │
+       └────────────────────┘
+ Once the appointment takes effect
+                 │
+        ┌────────┴────────┐
+       RENT              SALE
+ May collect for       The will
+    the child         forbids it
+        └────────┬────────┘
+                 ↓
+    The will cannot remove legal
+         safeguards either.
 ```
 
 **Hindi cue:** Vasiyat se zimmedari, maaliki nahi. (A will gives responsibility, not ownership.)
@@ -438,8 +500,19 @@ Is managing a child’s affairs enough to authorise a sale?
 An older sister cares for a child and pays the school fees. This does not make her the owner of the child’s land or entitle her to sell it.
 
 ```text
-Natural guardian without required leave → §8 voidable
-Mere factual manager → §11 no authority from care alone
+     A child’s own land is sold
+                 │
+        ┌────────┴────────┐
+   Older sister    Natural guardian
+ only a caregiver   no court leave
+        ↓                 ↓
+       §11                §8
+  Care gives no      Sale can be
+  power of sale       set aside
+        └────────┬────────┘
+                 ↓
+  Lack of power and lack of leave
+      are different problems.
 ```
 
 **Hindi cue:** Dekh-rekh se bechne ka adhikar nahi. (Care does not confer a power of sale.)
@@ -502,8 +575,20 @@ What has to be proved about the adopter, giver, child and act of adoption?
 A person legally able to adopt signs a deed (formal document). Nobody actually gives or takes the child. The deed cannot replace this step.
 
 ```text
-§6 checklist → adopter 7/8 → giver 9 → child 10
-Other conditions 11 → effects 12 only if valid
+       HAMA · §6 CHECKLIST
+  Adopter      Giver      Child
+   §§7–8         §9        §10
+     └───────────┼──────────┘
+                 ↓
+   §11 · Did the authorised giver
+      actually give the child
+  and the adopter take the child?
+
+     Giver ──────X────── Adopter
+                 │
+     No giving and taking here.
+  A signed deed cannot replace it.
+   No valid adoption under HAMA.
 ```
 
 **Hindi cue:** Lene wala, dene wala, bachcha, shartein. (Adopter, giver, child, conditions.)
@@ -555,9 +640,21 @@ Who must agree to the adoption? When may a guardian give the child in adoption?
 A grandmother cares for an orphan and finds someone willing to adopt. Being the grandmother is not enough. She must qualify to act as guardian and obtain court permission first.
 
 ```text
-Taking: §§7–8 → personal capacity + consent
-Giving: §9 → parental authority or approved guardian
-Both sides + eligible child → actual transfer
+      An orphan needs a family
+                 │
+        ┌────────┴────────┐
+   GIVING · §9      TAKING · §§7–8
+   Grandmother         Adopter
+        ↓                 ↓
+ Must qualify as    Check capacity
+ guardian and get  and any required
+ court permission      consent
+      first
+        └────────┬────────┘
+                 ↓
+ Eligible child + other conditions
+                 ↓
+      Actual giving and taking
 ```
 
 **Hindi cue:** Dono taraf adhikar dekho. (Verify authority on both sides.)
@@ -603,9 +700,21 @@ Which forms did traditional Hindu law recognise? Which laws govern adoption toda
 A relative takes a child home and pays school fees. That alone proves neither adoption nor a right to inherit as an adopted child.
 
 ```text
-Traditional: Dattaka | Kritrima
-Present: applicable HAMA or JJ procedure
-Care alone ≠ adoption
+          HISTORICAL NAMES
+         Dattaka · Kritrima
+
+ Relative houses and educates child
+                 │
+        ┌────────┴────────┐
+  What is shown?   What is missing?
+        ↓                 ↓
+ Care and support  Proof of a valid
+                       adoption
+        └────────┬────────┘
+                 ↓
+     Check the applicable law:
+     HAMA or the JJ procedure.
+ Fees alone give no adopted status.
 ```
 
 **Hindi cue:** Purane roop alag, aaj ki shartein alag. (Historical forms differ from current requirements.)
@@ -649,8 +758,18 @@ Is marriage itself a bar? What happens if her husband is living?
 A thirty-year-old woman wants to adopt a ten-year-old boy. The age gap is twenty years, one year too short. Everyone’s consent cannot cure this defect.
 
 ```text
-30 − 10 = 20 → required difference 21 → fails
-Consent cannot cure the missing year
+Woman, 30               Boy, 10
+    └───────────┬──────────┘
+                ↓
+         30 − 10 = 20 years
+
+Actual   ├────────────────────┤ 20
+Required ├─────────────────────┤ 21
+                              ↑
+                      Missing year
+
+      §11(iv): age gap fails.
+  Consent cannot change the ages.
 ```
 
 **Hindi cue:** Kshamata aur sahmati dono dekho. (Check capacity and consent separately.)
@@ -702,9 +821,28 @@ Which facts make the adoption invalid? Does Section 11(ii) include a daughter’
 If the man were forty-one, only the age gap would pass. A living Hindu son’s daughter would create a separate bar. A living granddaughter does not prove that her mother is still alive.
 
 ```text
-Adopter 40 − proposed daughter 20 = 20 years: fails 21
-Adoptee 20 → over ordinary age; custom not given
-Daughter’s daughter ≠ son’s daughter: no bar by itself
+       Man aged 40 · §11(ii)
+                 │
+        ┌────────┴────────┐
+   His daughter        His son
+  Alive? Unknown        If any
+        │                 │
+   Her daughter     Son’s daughter
+ In the question   Living and Hindu
+        ↓                 ↓
+ No bar from this   Would bar this
+ grandchild alone      adoption
+
+PROPOSED DAUGHTER: AGE 20
+§10: normally under 15.
+No age custom is proved here.
+
+§11(iii): minimum gap is 21.
+40 − 20 = 20  →  Fails
+41 − 20 = 21  →  Gap alone passes
+
+A living Hindu daughter of his own
+would also bar this adoption.
 ```
 
 **Hindi cue:** Umar do baar dekho, rishta sahi padho. (Check age twice and read the relationship exactly.)
@@ -746,9 +884,22 @@ What changes on adoption and which rights remain protected?
 A child owns land before adoption. The child keeps the land after adoption and must still meet any duties attached to it.
 
 ```text
-Adoption date → new family status
-Keep vested property + burdens
-Do not divest earlier owners
+          BEFORE ADOPTION
+┌───────────────────────────────┐
+│          Owner: child         │
+│     Land + existing duties    │
+└───────────────────────────────┘
+                 ↓
+        Valid adoption · §12
+          New family ties
+                 ↓
+           AFTER ADOPTION
+┌───────────────────────────────┐
+│       Owner: same child       │
+│  Same land + attached duties  │
+└───────────────────────────────┘
+
+ Earlier owners keep their rights.
 ```
 
 **Hindi cue:** Naya parivaar, pehle ka pakka haq surakshit. (New family, existing vested rights protected.)
@@ -792,8 +943,16 @@ Why did the old law make some descendants pay an ancestor’s debts? When can th
 Ravi never guaranteed his father’s 2018 loan. The lender cannot make Ravi pay simply because he is the borrower’s son.
 
 ```text
-Old debt → savings and old defences
-New debt → no piety-only recovery
+           9 SEP 2005
+               │
+Earlier debts  │   2018 loan
+───────────────┼────────●───────
+               │        │
+Check saved    │  Ravi gave no
+rights and     │  guarantee.
+old defences   │        ↓
+               │  Being a son
+               │  is not enough.
 ```
 
 **Hindi cue:** Sirf beta hona kaafi nahi. (Being a son alone is insufficient.)
@@ -837,8 +996,15 @@ If a widow adopts a child, can the child take property someone else already inhe
 A widow inherits property in 2002 and adopts a child in 2010. She keeps the property after adoption. The child may inherit from her when she dies.
 
 ```text
-2002: vested title → 2010: adoption → no divesting
-Future intestacy → child may qualify as an heir
+●  2002 · Widow inherits land.
+│  Owner: widow.
+│
+●  2010 · She adopts a child.
+│  Owner: still the widow.
+│
+●  Later · Widow dies.
+   If she dies without a will,
+   the child may inherit.
 ```
 
 **Hindi cue:** Naya rishta, purana haq surakshit. (New relationship, vested rights protected.)
@@ -897,8 +1063,21 @@ Can adoption change who inherited from the husband in 2002? Can the son later in
 Suppose the widow dies without a will and still owns the property. If her son alone qualifies in the first entry, he inherits it all. If she sold it lawfully, he cannot inherit that asset.
 
 ```text
-2002: widow acquires title → 2010: son adopted
-No reopening of 2002 → later death: test will or intestacy
+●  2002 · Widow inherits property.
+│
+●  2010 · She adopts a son.
+   Her ownership does not change.
+
+   She later dies without a will
+     Is this asset still hers?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+   Son alone in      She sold it
+ the first entry       lawfully
+        ↓                 ↓
+  He gets it all     Nothing from
+                      that asset
 ```
 
 **Hindi cue:** Abhi hissa nahi, baad mein viraasat mumkin. (No immediate share; inheritance may arise later.)
@@ -955,8 +1134,21 @@ What must a husband provide? When can his wife live apart and still claim suppor
 Priya leaves home after repeated assaults. If she proves reasonable fear of injury, her husband cannot defeat her §18 claim simply by saying she left.
 
 ```text
-Marriage subsists → living separately → justified reason?
-Check §18(3) bars → assess amount under §23
+          Assaults at home
+                 ↓
+      Priya leaves for safety
+                 ↓
+      Marriage still continues
+  Reasonable fear of harm proved?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+   Living apart       Check for
+ may be justified   another ground
+        └────────┬────────┘
+                 ↓
+      Check §18(3) bars before
+    assessing support under §23.
 ```
 
 **Hindi cue:** Alag rehne ki wajah dekho. (Examine why she lives apart.)
@@ -1002,9 +1194,19 @@ Must a father-in-law support his son’s widow simply because his son has died?
 A father-in-law receives a private pension but holds no qualifying coparcenary property. The widow’s need alone cannot make him pay from that pension under §19(2).
 
 ```text
-Husband dies → check her resources and other sources
-Qualifying coparcenary property? → limited claim
-Remarriage → §19 obligation ends
+    Widow cannot meet her needs
+       from the other sources
+                 ↓
+ What does her father-in-law hold?
+
+┌─────────────────────────────────┐
+│  His private pension        YES │
+│  Qualifying joint property   NO │
+└─────────────────────────────────┘
+                 ↓
+      §19(2): no claim against
+        that pension alone.
+     Remarriage ends this duty.
 ```
 
 **Hindi cue:** Zaroorat aur sahi sampatti, dono chahiye. (Both need and a qualifying fund matter.)
@@ -1051,9 +1253,18 @@ Can a daughter still claim support after eighteen? Which parents may claim?
 Rita is twenty, unmarried and unable to support herself. Turning eighteen did not by itself end her right to claim under HAMA §20(3).
 
 ```text
-Minor → §20(2)
-Adult unmarried daughter without means → §20(3)
-Aged or infirm parent without means → §20(3)
+RITA
+  ├─ Under 18 · §20(2)
+  │  Claim as a minor
+  │
+  └─ Now 20 · §20(3)
+     Unmarried?              Yes
+     No means of support?    Yes
+              ↓
+     She may still claim.
+
+§20(3) also covers an aged or
+infirm parent without means.
 ```
 
 **Hindi cue:** Umar ke saath kanooni raasta bhi dekho. (Check the legal route as well as age.)
@@ -1115,8 +1326,18 @@ The Act also mentions a concubine (a woman in a continuing sexual relationship w
 Priya already gets monthly support under a Magistrate’s order. She tells the court when she applies under §24. The court checks whether she needs any extra help.
 
 ```text
-Existing order → disclose amount and proceedings
-Second forum → consider adjustment → no double recovery
+●  Magistrate orders support.
+│  Priya already receives it.
+│
+●  Priya also applies under §24.
+   She discloses the first order.
+      Is any need still unmet?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+ Court considers   Do not pay twice
+    extra help    for the same need
 ```
 
 **Hindi cue:** Raaste alag, ek hi kharche ka dohra bhugtan nahi. (Different routes do not justify duplicate payment.)
@@ -1165,9 +1386,17 @@ Which relatives does the Act count as dependants after a Hindu dies?
 A cousin cannot qualify on need alone. A mother is on the list, but Section 22 still decides whether she can claim from the estate.
 
 ```text
-Is the relative listed in §21? → test conditions
-Did they take an estate share? → apply §22
-How much? → §23
+   Is the relative listed in §21?
+                 │
+        ┌────────┴────────┐
+      COUSIN            MOTHER
+        ↓                 ↓
+  No. Need alone    Yes. Check §22
+  is not enough.   before an award.
+
+   Did she take an estate share?
+     Who inherited the estate?
+   If eligible, assess under §23.
 ```
 
 **Hindi cue:** Naam soochi mein, phir haq ki jaanch. (Check the list first, then the entitlement.)
@@ -1213,8 +1442,18 @@ Who must support a dependant? Does one heir have to pay the whole amount?
 One person inherits ₹6 lakh and another ₹3 lakh. Unless an exception applies, the first pays twice as much as the second. They do not split maintenance equally.
 
 ```text
-§21 eligible person → §22 estate takers
-Shares 6:3 → contribution 2:1 → §23 amount
+ESTATE RECEIVED   Each ■ = ₹1 lakh
+A  ■■■■■■  ₹6 lakh
+B  ■■■     ₹3 lakh
+
+RATIO: 6 : 3 = 2 : 1
+                ↓
+CONTRIBUTION TO MAINTENANCE
+A  ●●  Two parts   (2/3)
+B  ●   One part    (1/3)
+
+§23 sets the amount. Check the
+§22(4) safeguard for dependants.
 ```
 
 **Hindi cue:** Jitna hissa, utna anupaat. (Liability follows the value received.)
@@ -1256,8 +1495,17 @@ Which facts decide the amount? Why does the answer differ for a dependant of a d
 A child needs costly medical treatment after the court awards maintenance. Treatment bills may justify changing the amount of the earlier award.
 
 ```text
-Right established → needs + means + competing claims
-Material change → consider §25 variation
+●  Earlier order · §23
+│  Needs, means and other claims
+│
+●  Later · Costly treatment
+   Show the bills and new needs.
+     Material change under §25?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+ Court may revise  New demand alone
+    the amount      is not enough
 ```
 
 **Hindi cue:** Pehle haq, phir rakam. (First entitlement, then amount.)
@@ -1299,9 +1547,17 @@ If an heir transfers property, can a dependant still claim maintenance from it?
 An heir gives land to a friend. A dependant may enforce the right against that friend. Section 28 protects a buyer who paid for the land without notice of the right.
 
 ```text
-Gift → enforceable against transferee
-Paid with notice → enforceable
-Paid without notice → protected under §28
+Heir transfers the land · §28
+│
+├─ Gift to a friend
+│  Claim may follow the land,
+│  even without notice.
+│
+├─ Buyer paid and had notice
+│  Claim may follow the land.
+│
+└─ Buyer paid without notice
+   Buyer protected under §28.
 ```
 
 **Hindi cue:** Muft mila ya khabar thi? (Was it free, or did the recipient have notice?)
@@ -1343,8 +1599,20 @@ Which section now corresponds to the old CrPC provision in Sony Notes?
 A divorced wife who has not remarried may qualify here. By contrast, a wife claiming under HAMA §18 must still be married.
 
 ```text
-Old CrPC 125 → corresponding BNSS 144
-Sufficient means + neglect + eligible claimant → possible order
+           Divorced wife
+       She has not remarried.
+        Which route is open?
+                 │
+        ┌────────┴────────┐
+     HAMA §18         BNSS §144
+        ↓                 ↓
+    Requires a     She may qualify
+    continuing       if the other
+     marriage       tests are met
+
+  Check means, neglect or refusal
+ and inability to support herself.
+   Earlier provision: CrPC §125.
 ```
 
 **Hindi cue:** Number badla, madad ka maksad yaad rakho. (The number changed; remember the protective purpose.)
@@ -1398,8 +1666,19 @@ How can courts hear a valid second claim without making someone pay twice for th
 An earlier order covers rent. New medical bills arise later. Show the next court both the order and the bills. That court decides whether to award extra support.
 
 ```text
-Identify route → disclose orders → examine shortfall
-Existing order needs change? → approach proper forum
+       RENT           TREATMENT
+ Already covered     New expense
+        ↓                 ↓
+  Show the order    Show the bills
+        └────────┬────────┘
+     Disclose both to the court
+                 ↓
+   Assess any remaining shortfall
+                 ↓
+      No duplicate rent award.
+
+     To change the first order,
+     apply to the proper court.
 ```
 
 **Hindi cue:** Sab batao, dohra paisa nahi. (Disclose everything; no duplicate recovery.)
@@ -1436,9 +1715,17 @@ Kavya is under eighteen and lives with her mother and aunt. Her family owns some
 ### Lease test · use “or”
 
 ```text
-Lease longer than 5 years?                 YES → permission
-If NO: extends beyond majority + 1 year?  YES → permission
-If neither threshold is exceeded: examine other restrictions.
+LEASE OF THE CHILD’S OWN LAND
+│
+Over five years?
+├─ Yes: prior court permission
+└─ No: check the end date.
+   │
+   More than a year after 18?
+   ├─ Yes: permission needed
+   └─ No: check other limits.
+
+         One YES is enough.
 ```
 
 **More statutory safeguards:** A minor cannot act as guardian of another minor’s property (§10). Under the Guardians and Wards Act, the court puts the child’s welfare first and supervises the guardian it appoints. HMGA §9(4) covers a mother’s power to appoint a guardian for minor children born outside marriage. Some online copies wrongly drop “il” from “illegitimate”, reversing the meaning.
@@ -1450,12 +1737,20 @@ If neither threshold is exceeded: examine other restrictions.
 **November 2023 Q9 · 10 marks**
 
 ```text
-                        Adopter, 40
-                    /                \
-       Daughter (status unknown)      Son (if any)
-                  │                        │
-       Daughter’s daughter           Son’s daughter
-         Given in the PYQ            Named in §11(ii)
+       Man aged 40 · §11(ii)
+                 │
+        ┌────────┴────────┐
+   His daughter        His son
+  Alive? Unknown        If any
+        │                 │
+   Her daughter     Son’s daughter
+ In the question   Living and Hindu
+        ↓                 ↓
+ No bar from this   Would bar this
+ grandchild alone      adoption
+
+  If the man’s own Hindu daughter
+ is alive, she also bars adoption.
 ```
 
 | Question | Rule | Result on stated facts |

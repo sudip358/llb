@@ -194,6 +194,21 @@ Suppose Rahul and Priya want to get married.
 | Follow recognised community customs | Apply the Hindu Marriage Act |
 | Religious practices guide conduct | Section 7 recognises applicable customary ceremonies |
 
+```text
+   Rahul and Priya plan a wedding
+                 │
+        ┌────────┴────────┐
+     LAW · §5        CUSTOM · §7
+        │                 │
+  Who can marry?     Which rites?
+        │                 │
+  Check the five   Follow those of
+    conditions       either party
+        └────────┬────────┘
+                 ↓
+    Both matter at this wedding
+```
+
 ## Memory Trick — DRSC
 
 | Letter | Meaning | Hindi |
@@ -368,17 +383,16 @@ It does not matter whether the child’s parents were married. You still have to
 ## Situation 2 — Father Hindu, Mother Christian
 
 ```text
-      Hindu Father + Christian Mother
-                       │
-                     Child
-                       │
-       ┌───────────────┴──────────────┐
-       │                              │
- Brought Up in Hindu          Brought Up Solely
- Family or Community           as a Christian
-       │                              │
-   Covered Under               Not Automatically
-   the Explanation             Covered by This Rule
+  Hindu father + Christian mother
+                 │
+    Child raised as a member of…
+                 │
+        ┌────────┴────────┐
+   Hindu family    Christian family
+   or community          only
+        ↓                 ↓
+ Covered by this    Not covered by
+    birth rule     this rule alone
 ```
 
 If only one parent belongs to one of these religions, ask how the child was brought up.
@@ -451,13 +465,13 @@ The same test applies whether the Hindu parent is the father or the mother.
 **Example:** A Hindu changes religion and later returns to Hinduism.
 
 ```text
-           CONVERSION             RECONVERSION
-
-            Christian                 Hindu
-                ↓                       ↓
-              Hindu                 Christian
-                                        ↓
-                                      Hindu
+   CONVERSION        RECONVERSION
+       │                  │
+   Christian            Hindu
+       ↓                  ↓
+     Hindu            Christian
+                          ↓
+                        Hindu
 ```
 
 ## Essential Considerations
@@ -726,6 +740,22 @@ Suppose Rahul and Priya want to get married.
 | Judicial decisions | Court determines whether the marriage is legally valid |
 | Justice, Equity and Good Conscience | A fair solution when no binding rule answers the question |
 
+```text
+Rahul and Priya’s wedding
+│
+├─ What did the texts teach?
+│  Shruti, Smriti, commentaries
+│
+├─ Which rites may they follow?
+│  Act: §7  +  applicable custom
+│
+├─ What if the rites are disputed?
+│  Evidence + binding judgments
+│
+└─ No legal rule answers a point?
+   Fairness may fill the gap.
+```
+
 ---
 
 # Most Important Difference — Shruti vs. Smriti
@@ -911,6 +941,14 @@ It cannot use fairness to ignore a clear legal rule.
 
 Suppose a couple disagree about whether they married. The court checks Section 7 of the Hindu Marriage Act, 1955, the ceremonies their custom requires and binding judgments. Fairness cannot replace a required ceremony.
 
+```text
+    A required rite was skipped
+                 ↓
+      Can fairness replace it?
+                 ↓
+        No. The Act governs.
+```
+
 ### 6. Conclusion
 
 The legislature makes the law. Judges explain it. Fairness helps only when the law leaves a gap.
@@ -920,9 +958,18 @@ The legislature makes the law. Judges explain it. Fairness helps only when the l
 ### Visual illustration · Marriage dispute
 
 ```text
-Section 7 → Which customary rites apply?
-          → Were the required rites performed?
-          → Apply the law and binding judgments
+     Wedding disputed in court
+                 ↓
+       §7 + binding judgments
+                 ↓
+  Which rites does custom require?
+        Were they performed?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+ Check the other   Fairness cannot
+ legal conditions   supply a rite
 ```
 
 **LJJ:** *Kanoon banao → matlab samjhao → khaali jagah mein nyay karo.* (Make the law, explain it and use fairness only if no rule gives an answer.)
@@ -1066,6 +1113,17 @@ Under Section 29(2), a couple may still use a right to divorce that a valid cust
 
 Suppose a couple marry without taking seven steps. First ask: did the ceremonies they followed require those steps?
 
+```text
+          No seventh step
+    Did their rites require it?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+   The ceremony    Check the rites
+  is incomplete    they do require
+```
+
 ## 6. Landmark Case — Yamanaji H. Jadhav v. Nirmala (2002)
 
 - **Facts:** A wife challenged a divorce deed based on community custom.
@@ -1133,17 +1191,45 @@ This rule applies because people live in a particular village, town or area.
 
 **Illustration:** Families from different communities in one village follow the same local wedding ceremony.
 
+```text
+            ONE VILLAGE
+┌─────────────────────────────────┐
+│     Family A       Family B     │
+│           ↘         ↙           │
+│         Same local rite         │
+└─────────────────────────────────┘
+```
+
 ### 2. Community Custom
 
 The rule follows the community or group, even when its members live in different places.
 
 **Illustration:** Members of one community use the same recognised wedding ceremony in two different towns.
 
+```text
+           ONE COMMUNITY
+                 │
+        ┌────────┴────────┐
+      Town A            Town B
+        │                 │
+    Same rite         Same rite
+```
+
 ### 3. Family Custom
 
 The rule applies to one family.
 
 **Illustration:** A family follows a long-standing rule about how to perform a religious ceremony.
+
+```text
+            Grandparents
+                 ↓
+              Parents
+                 ↓
+   Children follow the same rite
+                 ↓
+   If abandoned: no family custom
+```
 
 The family must not have given up the custom.
 
@@ -1314,18 +1400,17 @@ Suppose Rahul and Priya do not perform Saptapadi (taking seven steps together).
 | They have not completed the marriage under those rites | Skipping seven steps alone does not make their marriage invalid |
 
 ```text
-             Marriage Without
-                 Saptapadi
-                     │
-       ┌─────────────┴─────────────┐
-       │                           │
- Custom Requires It        Custom Does Not
-                              Require It
-       │                           │
- Essential Ceremony         Other Applicable
-    Not Completed           Rites Completed
-       │                           │
-   Not Completed             May Be Valid
+  Rahul and Priya skip seven steps
+  Does their custom require them?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+  Required rite     Other required
+     missing        rites complete
+        ↓                 ↓
+   Marriage not      Marriage may
+    completed          be valid
 ```
 
 **Important:** Not every Hindu couple has to perform Saptapadi. Under Section 7(2), if their customary ceremonies include Saptapadi, the marriage becomes complete and binding when they take the seventh step.
@@ -1446,13 +1531,20 @@ Custom still matters where the written law allows it.
 A couple marry using the bride’s recognised community ceremony. Section 7 allows them to follow her custom.
 
 ```text
-       Long-established Practice
-                   ↓
-          Legal Requirements
-                   ↓
-           Statutory Recognition
-                   ↓
-              Valid Custom
+       Long-standing practice
+                 ↓
+     Legal tests for custom met
+                 ↓
+            Valid custom
+       Whose rites under §7?
+                 │
+        ┌────────┴────────┐
+  Bride’s rites     Groom’s rites
+        ↓                 ↓
+ Couple use them  Need not add them
+        └────────┬────────┘
+                 ↓
+  Either party’s rites may be used
 ```
 
 ### Golden Line
@@ -1942,24 +2034,18 @@ The court usually starts by assuming that the family still follows its original 
 A Bengali Hindu family follows Dayabhaga in Kolkata. It moves to Nagpur.
 
 ```text
-                   KOLKATA
-                      │
-                 Dayabhaga
-                      │
-                   Migration
-                      ↓
-                    NAGPUR
-                      │
-            Mitakshara Region
-                      │
-           Has the Family Adopted
-            the New Personal Law?
-                      │
-           ┌──────────┴──────────┐
-           NO                    YES
-           │                      │
-      Original Law          New Law May Apply
-        Continues           If Properly Proved
+        KOLKATA · Dayabhaga
+                 │
+          The family moves
+                 ↓
+     NAGPUR · Mitakshara region
+   Proof of adopting the new law?
+                 │
+        ┌────────┴────────┐
+        NO               YES
+        ↓                 ↓
+   Original law        New law
+ usually follows      may apply
 ```
 
 ## Important Principles
@@ -2138,6 +2224,19 @@ When heirs inherit, each gets a fixed share. They can still use the property tog
 
 Under Dayabhaga, a child cannot demand a share of the father’s own property while he is alive just because the child was born.
 
+```text
+          A child is born
+                 │
+        ┌────────┴────────┐
+    MITAKSHARA        DAYABHAGA
+   Coparcenary       Father’s own
+     property          property
+        ↓                 ↓
+  Right by birth    No birthright
+                    Look to death
+                    and succession
+```
+
 ## 5. Present Legal Position
 
 Today, Section 6 of the Hindu Succession Act, 1956 gives a Mitakshara coparcener’s daughter the same rights by birth as a son.
@@ -2225,6 +2324,21 @@ But children cannot demand a share of their living father’s own property just 
 ## 6. Illustration
 
 Suppose two heirs inherit a house equally. Each owns half even before they decide who gets which rooms.
+
+```text
+                 /\
+                /  \
+               /____\
+               | [] |
+               |____|
+        One inherited house
+                 │
+        ┌────────┴────────┐
+      Heir A            Heir B
+    1/2 share         1/2 share
+
+  No rooms have been allotted yet.
+```
 
 ## 7. Conclusion
 
@@ -2360,9 +2474,18 @@ Who belongs to the family? Who owns the property? How can they divide it and lat
 Two brothers divide a field. They still live in the same house to care for their mother. Sharing the house does not make the field joint property again.
 
 ```text
-Partition → separate holdings
-Same address alone → still separate
-Clear agreement to reunite in estate → reunion possible
+              ONE HOME
+      Mother and both brothers
+
+       FIELD AFTER PARTITION
+┌───────────────┬───────────────┐
+│   Brother A   │   Brother B   │
+│   His plot    │   His plot    │
+└───────────────┴───────────────┘
+
+   One roof alone does not prove
+   reunion. Look for an agreement
+   to hold the property jointly.
 ```
 
 **Hindi cue:** Saath rehna aur hissa jodna alag hai. (Living together differs from pooling ownership again.)
@@ -2475,16 +2598,17 @@ Section 2(1)(c) does not include these religions in its “other persons” grou
 If someone belongs to a Scheduled Tribe, check the exception even if the person follows Hindu customs.
 
 ```text
-             Scheduled Tribe Member
-                       │
-          Central Government Notification
-           Making the Act Applicable?
-                       │
-           ┌───────────┴───────────┐
-          YES                      NO
-           │                        │
-     Act Applicable          Generally Excluded
-     As Notified             Under Section 2(2)
+       Scheduled Tribe member
+      following Hindu customs
+                 ↓
+  Central Government notification
+  covering this tribe under §2(2)?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+  Apply the Act       Generally
+   as notified         excluded
 ```
 
 **Illustration:** A member of a Scheduled Tribe recognised under the Constitution follows Hindu customs.
@@ -2645,6 +2769,19 @@ Suppose a custom says a person should preferably adopt a close relative.
 
 The person adopts a distant relative instead. If all compulsory conditions are met, that choice alone does not make the adoption invalid.
 
+```text
+     What did the adopter skip?
+                 │
+        ┌────────┴────────┐
+  Preference for    Actual giving
+ a close relative     and taking
+        ↓                 ↓
+  All compulsory       §11(vi)
+    rules met          breached
+        ↓                 ↓
+    May stand      Cannot be cured
+```
+
 ## 4. Landmark Case — Hem Singh v. Harnam Singh (1954)
 
 - **Facts:** An adoption was challenged because a distant relative was chosen over a nearer one.
@@ -2715,19 +2852,18 @@ Ram’s family prefers to adopt a close relative. This is a guideline, not a bin
 Ram adopts a distant relative instead. He meets every compulsory legal condition.
 
 ```text
-                    RAM
-                     │
-         Wants to Adopt a Child
-                     │
-          ┌──────────┴──────────┐
-          │                     │
-     Close Relative      Distant Relative
-       Preferred              Adopted
-                                  │
-                     All Mandatory Conditions
-                            Satisfied
-                                  ↓
-                       Adoption May Be Valid
+     Ram wants to adopt a child
+                 │
+        ┌────────┴────────┐
+  Close relative   Distant relative
+        ↓                 ↓
+  Family’s first     Ram’s choice
+   choice only        All legal
+        │             tests met
+        └────────┬────────┘
+                 ↓
+      Preference alone cannot
+      invalidate this adoption
 ```
 
 The adoption can stand. Ram ignored a preference, not a legal requirement.

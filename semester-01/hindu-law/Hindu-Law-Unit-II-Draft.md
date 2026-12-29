@@ -287,9 +287,23 @@ What were the eight traditional forms? Does giving a marriage one of these names
 Two people choose each other and call it a Gandharva marriage. The name does not tell us whether they performed the required ceremonies. Check what they actually did.
 
 ```text
-Brahma · Daiva · Arsha · Prajapatya
-Asura · Gandharva · Rakshasa · Paisacha
-Today → eligibility + applicable ceremonies
+TRADITIONAL NAMES
+     Brahma             Asura
+     Daiva            Gandharva
+     Arsha             Rakshasa
+   Prajapatya          Paisacha
+
+       They chose each other
+  “Gandharva” describes the choice
+                 ↓
+     What must we check today?
+                 │
+        ┌────────┴────────┐
+        §5                §7
+  Who may marry?     Which rites?
+        └────────┬────────┘
+                 ↓
+      The name proves neither.
 ```
 
 **Hindi cue:** Naam purana, kanooni kasauti aaj ki. (Historical name, present legal test.)
@@ -331,8 +345,17 @@ Does the Act apply to both people? If it does, what else must they do to marry l
 Priya is Hindu and Aman is Sikh. The Act may cover them both. That alone does not show they went through a wedding ceremony.
 
 ```text
-Each party → §2 coverage → §5 conditions → §7 rites
-§8 registration records; it does not replace rites
+      Priya              Aman
+      Hindu              Sikh
+        └────────┬────────┘
+         §2 can cover both
+                 ↓
+    §5: check both are eligible
+                 ↓
+  §7: did the wedding rites occur?
+
+      §8 records the marriage.
+    It cannot replace the rites.
 ```
 
 **Hindi cue:** Pehle kis par, phir kaise. (First whom the Act covers, then how to marry.)
@@ -374,8 +397,16 @@ Which definitions help decide whether people are too closely related to marry?
 A brother and sister have the same mother but different fathers. They are uterine siblings. The marriage rules treat them as relatives.
 
 ```text
-Same mother + different fathers → uterine blood
-Sibling relationship → check §5(iv) prohibition
+Father A ─┬── Mother ──┬─ Father B
+          │            │
+         Son        Daughter
+          └──────┬─────┘
+                 ↓
+          Uterine siblings
+   Same mother, different fathers
+                 ↓
+   §5(iv): marriage barred unless
+a valid custom permits it for both.
 ```
 
 **Hindi cue:** Maa ek, pita alag. (One mother, different fathers.)
@@ -666,13 +697,15 @@ Check each person’s mental capacity on the wedding day. Here is what the law a
 **Important:** Having a mental health condition does not by itself make a marriage invalid.
 
 ```text
-          Mental Capacity Requirement
-                       ↓
-            Section 5(ii) Violated
-                       ↓
-                 Section 12
-                       ↓
-               Voidable Marriage
+     At the wedding: §5(ii)(a)
+                 │
+        ┌────────┴────────┐
+     Anxiety         Unsoundness
+ treatment alone   of mind prevents
+        │           valid consent
+        ↓                 ↓
+  Does not prove    §12: court may
+ lack of consent    annul marriage
 ```
 
 ---
@@ -691,15 +724,16 @@ Check each person’s mental capacity on the wedding day. Here is what the law a
 Rahul is 23 years old and Priya is 17 years old.
 
 ```text
-          Rahul          Priya
-            23             17
-             │              │
-          Eligible       Underage
-             └──────┬───────┘
-                    ↓
-          Section 5(iii) Violated
-                    ↓
-       Child Marriage Law Applicable
+    Rahul · 23        Priya · 17
+    Minimum 21        Minimum 18
+        ↓                 ↓
+   Age test met       Too young
+        └────────┬────────┘
+          §5(iii) not met
+                 ↓
+     Check child marriage law.
+     Age alone does not always
+      make the marriage void.
 ```
 
 ## Is Every Child Marriage Automatically Void?
@@ -744,19 +778,17 @@ Section 3(g) also includes certain relatives by marriage and adoption. Do not ch
 ## Family Tree Illustration
 
 ```text
-                 Grandfather
-                      │
-           ┌──────────┴──────────┐
-           │                     │
-        Brother A             Brother B
-           │                     │
-         Rahul                  Priya
-           │                     │
-           └──────────┬──────────┘
-                      ↓
-                 First Cousins
-                      ↓
-             Prohibited Relationship
+            Grandfather
+                 │
+        ┌────────┴────────┐
+    Brother A         Brother B
+        │                 │
+      Rahul             Priya
+        └────────┬────────┘
+                 ↓
+       First cousins · §5(iv)
+    Barred unless a valid custom
+  permits both to marry each other
 ```
 
 Rahul and Priya are children of two brothers.
@@ -787,20 +819,15 @@ Two people may be **sapindas** in two ways. One may be a direct ancestor of the 
 ## Family Tree — How to Count Generations
 
 ```text
-       MOTHER'S SIDE                FATHER'S SIDE
-
-                                  Great-Great-
-                                   Grandfather (5)
-                                         │
-                                  Great-Grandfather (4)
-                                         │
-       Grandfather (3)              Grandfather (3)
-              │                          │
-          Mother (2)                  Father (2)
-              │                          │
-              └────────────┬─────────────┘
-                           │
-                        Rahul (1)
+     MATERNAL          PATERNAL
+                     Ancestor (5)
+                     Ancestor (4)
+ Grandfather (3)   Grandfather (3)
+        │                 │
+    Mother (2)        Father (2)
+        └────────┬────────┘
+             Rahul (1)
+        Start with yourself.
 ```
 
 🧠 **Hindi Memory:**
@@ -814,16 +841,16 @@ Two people may be **sapindas** in two ways. One may be a direct ancestor of the 
 Rahul and Priya have a common paternal grandfather.
 
 ```text
-              Common Grandfather
-                Generation 3
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-       Father A                Father B
-      Generation 2            Generation 2
-          │                       │
-        Rahul                   Priya
-      Generation 1            Generation 1
+       Common grandfather (3)
+                 │
+        ┌────────┴────────┐
+   Father A (2)      Father B (2)
+        │                 │
+    Rahul (1)         Priya (1)
+        └────────┬────────┘
+                 ↓
+     Each paternal line: 3 of 5
+ Sapindas · check §5(v) and custom
 ```
 
 Their grandfather is within the limit for both Rahul and Priya.
@@ -895,15 +922,15 @@ They can use that record to help prove they are married in matters such as:
 | Missing registration alone does not make the marriage invalid | The certificate alone does not make them legally married |
 
 ```text
-               HINDU MARRIAGE
-                      │
-         ┌────────────┴────────────┐
-         │                         │
-    Valid Ceremonies          Certificate Only
-    No Registration          No Required Rites
-         │                         │
-    Marriage May Be          No Valid Marriage
-          Valid               Under Section 7
+    Rahul and Priya · §§7 and 8
+                 │
+        ┌────────┴────────┐
+  All rites done     Certificate
+     No entry     No required rites
+        ↓                 ↓
+  That omission    The certificate
+  alone does not    cannot create
+  invalidate it      the marriage
 ```
 
 🧠 **Hindi Memory:**
@@ -1093,9 +1120,21 @@ What does registration prove, and how did the Supreme Court strengthen it?
 The couple perform all the required ceremonies but do not register the marriage. They may struggle to prove it or face a penalty under local law. The missing entry alone does not make it invalid.
 
 ```text
-Required rites performed → register the marriage
-Missing entry alone ≠ invalid marriage
-Certificate without required rites ≠ valid marriage
+┌────────────────────────────────┐
+│ Marriage register          §8  │
+│ Entry for this couple: blank   │
+└────────────────────────────────┘
+      Required rites completed
+                 │
+        ┌────────┴────────┐
+     VALIDITY           PROOF
+        ↓                 ↓
+ A missing entry    Other evidence
+  alone does not    may be needed
+  invalidate it
+        └────────┬────────┘
+                 ↓
+   A record cannot replace rites.
 ```
 
 **Hindi cue:** Pehle rasmein, phir record. (Rites first, record afterwards.)
@@ -1147,8 +1186,20 @@ What problem did the Court see? What did it ask governments to do?
 A husband denies the marriage when his wife asks for maintenance. She can show a certified copy of the register entry. If he disputes validity, the court must still check the marriage itself.
 
 ```text
-Unrecorded marriage → proof dispute → common procedure
-Record age and status → evidence and safeguards
+     Husband denies the wedding
+  ┌──────────────────────────────┐
+  │   Certified register entry   │
+  │ Names · age · marital status │
+  └──────────────────────────────┘
+      What does the court do?
+                 │
+        ┌────────┴────────┐
+  Use the entry     If challenged,
+   as evidence      check validity
+        └────────┬────────┘
+                 ↓
+     Evidence, not a substitute
+        for a valid wedding.
 ```
 
 **Exam tip:** The question paper says Aswini. Use Ashwani, the spelling in the judgment, in your answer.
@@ -1370,15 +1421,14 @@ It means the other spouse’s company and the married life they share.
 | Rahul throws Priya out of the house. | Rahul cannot simply blame Priya for living separately. |
 
 ```text
-             Spouses Living Apart
-                      │
-         ┌────────────┴─────────────┐
-         │                          │
-   Employment, Safety        Unjustified Withdrawal
-   or Other Valid Cause      from Married Life
-         │                          │
-  Restitution May Be         Restitution May Be
-        Refused                   Granted
+     Priya and Rahul live apart
+                 │
+        ┌────────┴────────┐
+ Job by agreement  Withdrawal with
+ or need for care   no good reason
+        ↓                 ↓
+  Distance alone    §9 relief may
+   is not proof       be granted
 ```
 
 ### Golden Concept
@@ -1412,16 +1462,15 @@ Rahul tells the court that Priya has stopped sharing married life with him.
 Priya says she left because Rahul repeatedly hit her.
 
 ```text
-              Rahul Files Petition
-                       ↓
-           Rahul Establishes Marriage
-                 and Withdrawal
-                       ↓
-             Priya Claims Cruelty
-                       ↓
-             Priya Proves Excuse
-                       ↓
-          Court May Refuse Restitution
+            §9 petition
+●  Rahul: show a valid marriage
+│  and that Priya withdrew.
+│
+●  Priya: prove her reason for
+│  leaving, here repeated violence.
+│
+●  Court: if the excuse is proved,
+   it may refuse restitution.
 ```
 
 | Question | Who must prove it? |
@@ -1457,6 +1506,14 @@ If her husband treats her cruelly, physically or mentally, she may have a good r
 
 **Example:** Rahul regularly assaults and threatens Priya.
 
+```text
+  Rahul threatens and hurts Priya
+                 ↓
+  Returning may put her in danger
+                 ↓
+ She can show a reason to stay away
+```
+
 ## 2. Apprehension of Danger
 
 **Apprehension** means a reasonable fear that someone may harm her.
@@ -1488,16 +1545,16 @@ Rahul hits Priya and throws her out of their home.
 He then goes to court and says Priya deserted him.
 
 ```text
-             Rahul Assaults Priya
-                       ↓
-            Forces Her Out of House
-                       ↓
-              Files Section 9 Case
-                       ↓
-          Section 23(1)(a) Considered
-                       ↓
-          Cannot Take Advantage of
-                 His Own Wrong
+       Rahul forces Priya out
+
+  Rahul at home     Priya outside
+        └────────┬────────┘
+   Rahul blames her in a §9 case
+                 ↓
+     Who caused the separation?
+                 ↓
+    §23(1)(a): he cannot benefit
+        from his own wrong.
 ```
 
 Before deciding the case, the court must ask who actually caused the separation.
@@ -1935,9 +1992,18 @@ A husband asks the court to restore married life. How can his wife show that his
 A nurse works in another district with her spouse’s agreement. She visits regularly and helps pay the bills. Her address alone does not prove she withdrew. If her spouse forced her out, ask who caused the separation.
 
 ```text
-Separate addresses → actual withdrawal proved?
-No → address alone is insufficient
-Yes → examine justification and petitioner’s conduct
+      Same fact: two addresses
+                 │
+        ┌────────┴────────┐
+ Nurse works away   Spouse forced
+   by agreement        her out
+        ↓                 ↓
+    Visits and      Who caused the
+ shared expenses     separation?
+        ↓                 ↓
+  No withdrawal     Her reason and
+  proved by the      his conduct
+  address alone         matter
 ```
 
 **Hindi cue:** Door kaam karna, rishta chhodna nahin. (Working away need not mean abandoning the relationship.)
@@ -2042,6 +2108,19 @@ Priya has three possible situations:
 | Rahul stops sharing married life without a good reason. Priya wants him to return. | Priya wants to live apart but stay married. | Priya wants to end the marriage and can prove a legal ground. |
 | Restitution | Judicial Separation | Divorce |
 | Section 9 | Section 10 | Section 13 |
+
+```text
+What does Priya want?
+│
+├─ Resume married life
+│  §9 · restitution
+│
+├─ Live apart, remain married
+│  §10 · judicial separation
+│
+└─ End the marriage
+   §13 · divorce if grounds proved
+```
 
 ## Important Legal Terms
 
@@ -2265,16 +2344,17 @@ We will reuse this exact mnemonic in our divorce chapter.
 Rahul is married to Priya. He willingly has sexual intercourse with another person.
 
 ```text
-              Rahul + Priya
-              Valid Marriage
-                    ↓
-          Rahul Commits Adultery
-                    ↓
-             Section 13(1)(i)
-                    ↓
-        ┌───────────┴───────────┐
-        │                       │
- Judicial Separation         Divorce
+    Rahul and Priya are married
+                 ↓
+     Rahul’s adultery is proved
+             §13(1)(i)
+                 ↓
+           Priya may seek
+                 │
+        ┌────────┴────────┐
+       §10               §13
+     Judicial          Divorce
+    separation
 ```
 
 **Important:** Adultery can still be a reason for judicial separation or divorce even though the old criminal law on adultery no longer applies.
@@ -2303,13 +2383,14 @@ Rahul repeatedly assaults and humiliates Priya.
 Priya wants to live apart for now. She does not want a divorce.
 
 ```text
-              Repeated Cruelty
-                     ↓
-               Section 13(1)(ia)
-                     ↓
-        Priya Chooses Judicial Separation
-                     ↓
-                 Section 10
+    Rahul repeatedly hurts Priya
+                 ↓
+        Cruelty · §13(1)(ia)
+                 ↓
+    Priya seeks separation · §10
+                 ↓
+   If granted: she can live apart
+    and the marriage continues.
 ```
 
 ---
@@ -2336,13 +2417,15 @@ Priya wants to live apart for now. She does not want a divorce.
 ## Remember — Two Years
 
 ```text
-           Unjustified Abandonment
-                      ↓
-              Intention to Desert
-                      ↓
-          Continuous Period of 2 Years
-                      ↓
-              Petition May Be Filed
+     No consent, no good reason
+       and intent to abandon
+
+Start                      Filing
+  ●─────────────┬─────────────●
+  │    Year 1   │    Year 2   │
+  └───────────────────────────┘
+   At least two continuous years
+     immediately before filing
 ```
 
 ## Desertion vs. Restitution
@@ -2426,14 +2509,14 @@ Rahul formally renounces worldly life and enters a religious order.
 Priya may seek judicial separation or divorce.
 
 ```text
-             Religious Activities
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-     Regular Worship        Formal Renunciation
-     and Meditation         into Religious Order
-          │                       │
-     Not Sufficient         Statutory Ground
+ Has Rahul renounced worldly life?
+                 │
+        ┌────────┴────────┐
+  Regular prayer   Gives up worldly
+  and meditation  life and enters a
+        ↓          religious order
+    Not enough            ↓
+                   Ground may apply
 ```
 
 Praying more often, visiting temples or meditating does not by itself meet this test.
@@ -2523,22 +2606,20 @@ Use the same point of comparison in each row.
 # Best Visual Illustration — Same Couple, Different Outcomes
 
 ```text
-                   Rahul + Priya
-                   Valid Marriage
-                         │
-                 Cruelty Established
-                         │
-           ┌─────────────┴─────────────┐
-           │                           │
-     Judicial Separation            Divorce
-         Section 10                Section 13
-           │                           │
-      Live Separately            Marriage Ends
-           │                           │
-     Marriage Continues         Former Spouses
-           │                           │
-      Cannot Remarry             May Remarry
-                                Under Section 15
+          Rahul and Priya
+           Cruelty proved
+                 ↓
+  Which order does the court make?
+                 │
+        ┌────────┴────────┐
+ §10 · Separation   §13 · Divorce
+        │                 │
+  Can live apart    Marriage ends
+        │                 │
+  Still married     Former spouses
+        │                 │
+  No remarriage    Check §15 before
+                      remarriage
 ```
 
 🧠 **Hindi Memory:**
@@ -2627,15 +2708,16 @@ Rahul converts to another religion and ceases to be Hindu.
 ### Situation B — Priya Seeks Divorce on Conversion Alone
 
 ```text
-             Rahul Converts
-                   ↓
-        Priya Files Divorce Petition
-                   ↓
-          Section 13A Exception
-                   ↓
-        Court Cannot Substitute
-          Judicial Separation
-           Under Section 13A
+     Rahul converts and ceases
+            to be Hindu
+                 ↓
+       Priya seeks divorce on
+          conversion alone
+                 ↓
+           §13A exception
+                 ↓
+    The court cannot substitute
+  judicial separation under §13A.
 ```
 
 **All three are grounds for a direct request for separation under Section 10.**
@@ -2810,15 +2892,16 @@ Divorce is not automatic.
 ## Visual Illustration — Five Marks
 
 ```text
-              Cruelty Established
-                      ↓
-             Section 10 Decree
-                      ↓
-              Live Separately
-                      ↓
-             Marriage Continues
-                      ↓
-             Cannot Remarry
+●  Priya proves cruelty.
+│
+●  §10 order: she may live apart.
+│  She is still married.
+│
+●  At least a year after the order
+   without resuming married life:
+                 ↓
+  Either spouse may seek divorce.
+        It is not automatic.
 ```
 
 ### Golden Line
@@ -3272,15 +3355,15 @@ Look at the **wedding day**. If a person did not meet Section 5(ii) then, the ma
 At the ceremony, Priya could not understand what marriage meant because of unsoundness of mind. She could not give valid consent.
 
 ```text
-           Marriage Performed
-                   ↓
-        Inability to Give Valid Consent
-                   ↓
-          Section 5(ii) Violated
-                   ↓
-             Section 12(1)(b)
-                   ↓
-              Voidable Marriage
+          At the ceremony
+                 ↓
+    Unsoundness of mind prevents
+  Priya from giving valid consent
+                 ↓
+          §5(ii) breached
+                 ↓
+        §12(1)(b) · voidable
+  A court may annul the marriage.
 ```
 
 **Important:** A diagnosis is not enough. Explain which legal condition the person could not meet at the time of marriage.
@@ -3308,17 +3391,17 @@ Not every lie gives a spouse a legal ground to cancel the marriage.
 | Section 12(1)(c) may apply. | Section 12(1)(c) may apply. |
 
 ```text
-                   Consent
-                      │
-           ┌──────────┴───────────┐
-           │                      │
-         Force                  Fraud
-           │                      │
-        Threat                 Deception
-           │                      │
-           └──────────┬───────────┘
-                      ↓
-              Annulment Possible
+        Why did Priya agree?
+                 │
+        ┌────────┴────────┐
+      FORCE             FRAUD
+        │                 │
+  A threat made    Told the wedding
+    her agree     was an engagement
+        └────────┬────────┘
+                 ↓
+   §12(1)(c) · annulment possible
+    Check the limits in §12(2).
 ```
 
 ---
@@ -3335,15 +3418,16 @@ Suppose the respondent was already pregnant by someone else when the couple marr
 4. After finding out, the petitioner must not have consented to sexual intercourse with the respondent.
 
 ```text
-          Pregnancy by Another Person
-                       ↓
-             At Time of Marriage
-                       ↓
-             Petitioner Unaware
-                       ↓
-          Other Conditions Satisfied
-                       ↓
-               Annulment Possible
+●  Wedding: already pregnant by
+│  another. Applicant unaware.
+│
+●  Discovery: no intercourse with
+│  applicant’s consent afterwards.
+│
+●  File within one year of wedding
+│  for post-Act marriages.
+│
+●  Annulment may be granted.
 ```
 
 ---
@@ -3427,16 +3511,18 @@ Remember Rahul and Priya in three different situations.
 | Priya's consent is obtained by force | Voidable marriage |
 
 ```text
-                 RAHUL + PRIYA
-                       │
-        ┌──────────────┼──────────────┐
-        │              │              │
-  All Conditions   Existing        Forced
-     Satisfied      Spouse         Consent
-        │              │              │
-      VALID           VOID        VOIDABLE
-                       │              │
-                  Section 11     Section 12
+Rahul and Priya marry
+│
+├─ Conditions met + required rites
+│  VALID
+│
+├─ First spouse alive and first
+│  marriage still in force
+│  VOID from the start · §11
+│
+└─ Consent obtained by force
+   VOIDABLE · §12
+   Valid until a court annuls it
 ```
 
 🧠 **Hindi Memory:**
@@ -3808,14 +3894,20 @@ The Personal Laws (Amendment) Act, 2019 removed Section 13(1)(iv), the old groun
 | Those who would normally hear from Rahul have no news that he is alive. | 13(1)(vii) | Seven years or more |
 
 ```text
-                   DIVORCE
-                      │
-        ┌─────────────┼─────────────┐
-        │             │             │
-      1 YEAR        2 YEARS       7 YEARS
-        │             │             │
-  After Specified   Desertion    Not Heard
-      Decree                      of as Alive
+MINIMUM PERIODS · ■ = 1 year
+
+■        1 year without reunion
+         after a §9 or §10 decree
+
+■■       2 years of desertion
+         right up to filing
+
+■■■■■■■  7 years with no news
+         of life from those who
+         would normally hear
+
+            ↓
+Ground to apply, not a divorce.
 ```
 
 🧠 **Hindi Memory:**
@@ -4039,17 +4131,16 @@ A court orders Rahul to pay her maintenance under a provision covered by Section
 They do not live together again for at least one year after that order.
 
 ```text
-             Wife Living Separately
-                       ↓
-             Maintenance Order
-                       ↓
-              One Year or More
-                       ↓
-          No Resumption of Cohabitation
-                       ↓
-               Section 13(2)(iii)
-                       ↓
-            Wife May Seek Divorce
+●  Priya lives apart for cruelty.
+│
+●  Qualifying maintenance order
+│  The year starts here.
+│
+●  At least one year later
+   No resumption of married life
+   ↓
+   She may seek divorce
+   under §13(2)(iii).
 ```
 
 ### Important Distinction
@@ -4083,17 +4174,14 @@ For this ground, it makes no difference whether the couple had sexual intercours
 ## Timeline Illustration
 
 ```text
-         Age 14          Age 15           Age 18
-            │               │                │
-         Marriage           │                │
-            │               ├────────────────┤
-            │               Repudiation Window
-            │                       │
-            │                    Age 16
-            │                       ↓
-            │              Marriage Rejected
-            │                       ↓
-            └──────────── Section 13(2)(iv)
+14       15       16          18
+●─────────┼────────●───────────┤
+Weds      │        Rejects     │
+          │                    │
+          └─ after 15, under 18┘
+
+      Both age conditions met
+   §13(2)(iv) · may seek divorce
 ```
 
 ### Side-by-Side Examples
@@ -4210,15 +4298,19 @@ The court looks at the whole situation. No single example always proves cruelty.
 ## Practical Illustration
 
 ```text
-            Marriage Disagreement
-                     │
-        ┌────────────┴────────────┐
-        │                         │
-  Ordinary Argument        Serious Humiliation
-        │                         │
-  Generally Insufficient    Serious Mental Pain
-                                  ↓
-                         Mental Cruelty Possible
+     An argument over expenses
+                 │
+        ┌────────┴────────┐
+   One quarrel     Repeated insults
+        ↓                 ↓
+    Temporary       Serious mental
+      upset           suffering
+        ↓                 ↓
+   Usually not       Cruelty may
+      enough          be proved
+        └────────┬────────┘
+                 ↓
+  Court checks the whole pattern.
 ```
 
 ## Physical Cruelty vs. Mental Cruelty
@@ -4335,6 +4427,17 @@ Either spouse can ask for divorce on this ground.
 2. **Proof:** The court may rely on circumstantial evidence (facts from which it can reasonably work out what happened). Suspicion alone is not enough. The civil test is the balance of probabilities (more likely than not).
 
 3. **Example:** Friendly messages alone do not necessarily prove adultery. The court must consider all the evidence together.
+
+```text
+    ┌──────────────────────────┐
+    │ Message: “See you at 6.” │
+    └──────────────────────────┘
+       What does this prove?
+                 ↓
+   A plan to meet, not adultery.
+                 ↓
+  Weigh all the evidence together.
+```
 
 ## 3. Joseph Shine v. Union of India (2018)
 
@@ -4538,9 +4641,23 @@ How long must the couple live apart before filing? Which wait can the court shor
 A couple have lived apart for two years and settled everything. They can ask to skip the six-month wait. The judge decides. If one spouse changes their mind before the order, Section 13B no longer works.
 
 ```text
-At least 1 year apart → joint petition
-Ordinarily 6–18 months from filing → joint motion
-Genuine consent + judicial inquiry → decree
+●  Two years apart in this example
+│  Minimum before filing: one year.
+│
+●  Joint petition filed
+   Ordinary second request:
+   6–18 months from filing.
+   Court may waive this 6-month
+   wait if justified.
+
+  Both still agree at the decree?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+   Court checks      No ordinary
+ the facts before    §13B divorce
+ granting divorce
 ```
 
 **Hindi cue:** Pehle ek saal alag, phir chhe mahine par chhoot mumkin. (First one year apart; the later six-month wait may be waived.)
@@ -4582,8 +4699,20 @@ Can a person remarry as soon as the judge grants a divorce?
 Priya gets judicial separation. She cannot remarry. Later the court grants divorce and dismisses an appeal. She can then remarry under Section 15 if she meets the other conditions.
 
 ```text
-Section 10 → still married
-Divorce → no appeal right, time expired unused or appeal dismissed
+Priya’s orders
+│
+├─ §10 separation
+│  Still married. Cannot remarry.
+│
+└─ Divorce decree
+   │
+   §15 · Check the appeal
+   ├─ No right of appeal
+   ├─ Time passed, no appeal
+   └─ Appeal dismissed here
+             ↓
+   If any one applies, check
+   the other marriage conditions.
 ```
 
 **Hindi cue:** Pehle decree, phir appeal ki sthiti. (Check the decree, then the appeal position.)
@@ -4625,10 +4754,18 @@ In which district can a spouse file a marriage case? Which court should hear it?
 A couple marry in Pune and last live together in Wardha. The wife now lives in Nagpur. Under §19(iiia), she can also file in Nagpur.
 
 ```text
-Where married?
-Where respondent lives?
-Last shared home?
-Wife filing → her current residence also counts
+Where can the wife file? · §19
+│
+├─ PUNE       Wedding took place
+│
+├─ WARDHA     Last home together
+│
+└─ NAGPUR     She now lives here
+              §19(iiia)
+
+     One valid link is enough.
+     Also check where the other
+    spouse lives when she files.
 ```
 
 **Hindi cue:** Jagah ka sambandh dikhao. (Show the connection with the place.)
@@ -4677,8 +4814,19 @@ Does a problem with the parents’ marriage affect the child’s status? Whose p
 A father dies leaving his own flat and a share in joint family property. Work out his share first. The child’s claim concerns that share and the flat, not everything the family owns.
 
 ```text
-Whole joint estate → calculate parent’s share
-Parent’s estate → apply succession → qualifying heirs
+       Joint family property
+                 │
+        ┌────────┴────────┐
+  Father’s share   Other relatives’
+        │               shares
+ Add his own flat         ↓
+        ↓            Outside his
+ Father’s estate        estate
+
+   Only the father’s estate here
+                 ↓
+   Apply succession rules to see
+      what the child inherits.
 ```
 
 **Hindi cue:** Pehle maa-baap ka hissa, phir viraasat. (Find the parent’s share before distributing it.)
@@ -4720,8 +4868,20 @@ Is the marriage valid? Can the person also be punished? Answer these separately.
 Someone accuses Rahul of bigamy. Was his first marriage still valid? Was his first spouse alive? Can the prosecution prove that he performed the ceremonies required for a second marriage?
 
 ```text
-Existing marriage → §§5(i), 11: civil status
-Proved offence → §17 and applicable penal statute
+    First marriage still valid?
+        First spouse alive?
+    Second wedding rites proved?
+                 ↓
+      If all three are proved
+    Two separate legal questions
+                 │
+        ┌────────┴────────┐
+      CIVIL            CRIMINAL
+    §§5(i), 11     §17 + penal law
+        ↓                 ↓
+ Second marriage   Check proof and
+     is void      exceptions before
+                      punishment
 ```
 
 **Hindi cue:** Amaanyata aur saza alag hain. (Invalidity and punishment are distinct.)
@@ -4765,8 +4925,19 @@ Can the public attend a marriage case? Can someone publish what happened in cour
 A witness attends a private hearing. That does not give the witness permission to post the couple’s evidence online.
 
 ```text
-HMA proceeding → private hearing
-Publication → separate restriction and narrow exception
+┌───────────────────────────────┐
+│   PRIVATE HMA HEARING · §22   │
+│   Judge · spouses · witness   │
+│     Evidence heard inside     │
+└───────────────────────────────┘
+                │
+           Closed door
+                │
+                X  No posting
+                │
+          Public website
+
+A witness cannot post the evidence.
 ```
 
 **Hindi cue:** Band kamra, khuli khabar nahi. (A private hearing is not public news.)
@@ -4813,8 +4984,19 @@ What if a spouse cannot afford living expenses or legal fees while the case is g
 A husband gets work only occasionally. He cannot afford to defend the case. He can apply, and the court will check both spouses’ finances.
 
 ```text
-Pending case → insufficient means → §24 application
-Expenses + monthly support during proceedings
+     Husband has irregular work
+                 ↓
+    Cannot fund the pending case
+                 ↓
+          §24 application
+     Court checks both incomes
+                 │
+        ┌────────┴────────┐
+    Necessary         Reasonable
+  case expenses    monthly support
+        └────────┬────────┘
+                 ↓
+    Court decides what to award.
 ```
 
 **Hindi cue:** Case chalu, kharcha chalu. (Support while the case is pending.)
@@ -4861,8 +5043,18 @@ Who can get help during the case? What can the court award when it makes the ord
 During the case, ask who can afford the expenses. At the decree, ask what future help is fair. The court needs different facts for each decision.
 
 ```text
-Pending → §24 → expenses and monthly assistance
-At or after decree → §25 → lump sum or instalments
+        DIVORCE CASE
+             │
+   Pending   ●  §24
+             │  Case expenses and
+             │  monthly support
+             │
+   Decree    ●  §25 application
+   or later  │  One amount or
+             │  regular payments
+             ↓
+   Either spouse may apply.
+   Neither award is automatic.
 ```
 
 **Hindi cue:** Chau-bees case ke dauraan, pachchees decree ke saath ya baad. (24 during the case, 25 at or after decree.)
@@ -4909,8 +5101,20 @@ If a court says the marriage was void, can it still order one person to support 
 A court declares Rahul’s second marriage void. It can still hear an application under §25. The applicant has to show why support is fair. There is no fixed amount.
 
 ```text
-Void marriage declaration → separate §25 inquiry
-Resources + conduct + circumstances → discretion
+      ┌──────────────────────┐
+      │     COURT ORDER      │
+      │ Second marriage void │
+      └──────────────────────┘
+  Can the court hear a §25 claim?
+                 ↓
+    Yes. Check finances, conduct
+      and other circumstances.
+       Is support justified?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+  Court may set       Court may
+    the amount      refuse relief
 ```
 
 **Hindi cue:** Arzi mumkin, paisa pakka nahi. (The application is possible; payment is not guaranteed.)
@@ -4972,8 +5176,18 @@ The Act also mentions a concubine (a woman in a continuing sexual relationship w
 Priya already gets monthly support under a Magistrate’s order. She tells the court when she applies under §24. The court checks whether she needs any extra help.
 
 ```text
-Existing order → disclose amount and proceedings
-Second forum → consider adjustment → no double recovery
+●  Magistrate orders support.
+│  Priya already receives it.
+│
+●  Priya also applies under §24.
+   She discloses the first order.
+      Is any need still unmet?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+        ↓                 ↓
+ Court considers   Do not pay twice
+    extra help    for the same need
 ```
 
 **Hindi cue:** Raaste alag, ek hi kharche ka dohra bhugtan nahi. (Different routes do not justify duplicate payment.)
@@ -5015,8 +5229,20 @@ What can the court do for a child while the parents’ case is going on and afte
 Moving home during exams would disrupt a child’s studies. The court can reconsider the timing, listen to a mature child and arrange safe visits.
 
 ```text
-Child’s needs → interim arrangements → decree
-Changed circumstances → review custody or expenses
+    Child’s welfare comes first
+                 ↓
+  Would moving now disrupt exams?
+     Court considers both needs
+                 │
+        ┌────────┴────────┐
+  School routine    Family contact
+        ↓                 ↓
+    May delay        May arrange
+     the move        safe visits
+        └────────┬────────┘
+                 ↓
+   Hear a mature child’s wishes.
+  Review if circumstances change.
 ```
 
 **Hindi cue:** Bachche ki bhalai pehle. (The child’s welfare comes first.)
@@ -5067,8 +5293,20 @@ How is a wedding present different from dowry? What can the law do about a deman
 A relative freely gives a shawl and the couple list it. Another relative insists on a car. A receipt calling the car a “gift” does not erase the demand.
 
 ```text
-Marriage-linked demand → §4 may apply even without payment
-Unrequested present → examine §3 conditions and lists
+        Two wedding “gifts”
+                 │
+        ┌────────┴────────┐
+      SHAWL              CAR
+        │                 │
+    No demand        Demanded for
+ Listed by couple    the marriage
+        ↓                 ↓
+  Check §3 rules     §4 may apply
+   for presents     even if unpaid
+        └────────┬────────┘
+                 ↓
+    What matters is the demand,
+    not the word on the receipt.
 ```
 
 **Hindi cue:** Naam tohfa ho, maang phir bhi dekho. (Even if called a gift, check for a demand.)
@@ -5130,9 +5368,15 @@ Select a case name for its simple explanation. For Section 9, remember all three
 > **Golden Line:** Signing a joint petition does not make consent final.
 
 ```text
-Joint petition → Is continuing consent proved?
-  No  → no ordinary mutual-consent decree
-  Yes → check timing, settlement and judicial inquiry
+     Joint petition under §13B
+  Both still agree at the decree?
+                 │
+        ┌────────┴────────┐
+        NO               YES
+        ↓                 ↓
+   No ordinary    Check the timing,
+   §13B divorce     settlement and
+                    court inquiry
 ```
 
 ### Civil status and criminal labels

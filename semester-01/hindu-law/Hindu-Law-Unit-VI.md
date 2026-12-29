@@ -159,10 +159,21 @@ Who sets up a Family Court? What disputes can it hear? How does it help a family
 Meera and Ravi agree on school fees but disagree on where their daughter should live. The judge can take their agreement into account and decide custody separately by looking at what is best for the child.
 
 ```text
-Family claim → Section 7 check
-Suitable issue → try settlement
-Disputed custody → hear evidence → welfare
-Reasoned order → enforcement
+   Meera and Ravi · Family Court
+    Check jurisdiction under §7
+                 │
+        ┌────────┴────────┐
+   School fees         Custody
+        ↓                 ↓
+  Parents agree     Still disputed
+        ↓                 ↓
+   Judge checks      Judge hears
+    the terms        evidence and
+                    checks welfare
+        └────────┬────────┘
+                 ↓
+        An agreement on fees
+      does not decide custody.
 ```
 
 **Hindi cue:** Pehle samjhauta, zarurat par faisla. (Try agreement first where suitable; decide when needed.)
@@ -237,10 +248,20 @@ Reasoned order → enforcement
 A divorced couple disagree over who owns a flat bought with the wife’s money. This may fit clause (c). Two brothers who want to divide land cannot use that clause just because they are relatives.
 
 ```text
-Claim in notified area
-Former spouses + their flat → §7(1)(c) head
-Brothers + inherited land → not that head
-Then check for any other statutory grant
+     Two disputes over property
+       §7(1), Explanation (c)
+                 │
+        ┌────────┴────────┐
+  Former spouses     Two brothers
+        ↓                 ↓
+  Who owns their     Who inherits
+      flat?           the land?
+        ↓                 ↓
+   May fit (c)      Not under (c)
+        └────────┬────────┘
+                 ↓
+    Also check the area and any
+other legal basis for jurisdiction.
 ```
 
 **Hindi cue:** Saat mein adhikar, aath mein badlaav. (Seven gives power; eight changes the forum.)
@@ -286,10 +307,18 @@ Who helps the family reach an agreement? Can the court still decide an issue if 
 Two parents agree on alternate holiday visits with a counsellor’s help. They still disagree about support. The judge checks their income and needs before deciding that issue.
 
 ```text
-Safe to discuss?
-Yes → agree on visits → record lawful terms
-No agreement on money → court decides
-Unsafe → protect first
+Can the parents talk safely?
+│
+├─ NO  Protect first. No pressure.
+│
+└─ YES  Counsellor helps them.
+        │
+        ├─ Holiday visits agreed
+        │  Record lawful terms.
+        │
+        └─ Support still disputed
+           Judge checks needs
+           and income, then rules.
 ```
 
 **Hindi cue:** Baat se hal, dabav se nahin. (Resolve by discussion, not pressure.)
@@ -331,9 +360,20 @@ Can a judge change the usual procedure and still give both sides a fair hearing?
 A parent gives the judge a counsellor’s report on school attendance. The judge can read it and let both sides discuss its accuracy. The report alone does not prove a parent is unfit.
 
 ```text
-Report offered → may assist?
-If received → examine reliability + responses
-Other evidence → welfare finding → reasons
+      ┌─────────────────────┐
+      │ COUNSELLOR’S REPORT │
+      │  School attendance  │
+      └─────────────────────┘
+       May it help the judge?
+                 ↓
+ If received, let both sides reply.
+                 ↓
+ Check reliability and other facts.
+                 ↓
+  Decide welfare and give reasons.
+
+   One report alone does not show
+      that a parent is unfit.
 ```
 
 **Hindi cue:** Report lena alag, sach maanna alag. (Receiving a report and accepting it as true are different.)
@@ -375,10 +415,18 @@ Which decisions can a person challenge in the High Court? How does an appeal dif
 A spouse wants to challenge a final summary maintenance order. Check revision under Section 19(4), not an ordinary appeal under Section 19(1). A disputed divorce decree under the Hindu Marriage Act raises a different question.
 
 ```text
-Identify the order
-Consent → no ordinary §19 appeal
-Summary maintenance → test §19(4)
-Other final contested decision → test §19(1)
+Identify the Family Court order
+│
+├─ By consent
+│  No ordinary appeal · §19(2)
+│
+├─ Final summary maintenance order
+│  §19(4): check revision
+│  Not an ordinary appeal
+│
+└─ Contested divorce decree
+   Check §19(1) appeal and the
+   applicable time limit.
 ```
 
 **Hindi cue:** Pehle aadesh pehchano, phir raasta chuno. (Identify the order before choosing a remedy.)
@@ -443,9 +491,19 @@ Other final contested decision → test §19(1)
 Two couples celebrate their weddings differently. A proposed law gives each spouse the same right to ask for financial support. The right can be the same even when the ceremonies differ.
 
 ```text
-Different ceremonies → one civil guarantee
-Test equality + liberty + freedom of religion
-Consultation → legislation → fair implementation
+       EXAMPLE · PROPOSED LAW
+
+     Couple A          Couple B
+    Ceremony A        Ceremony B
+        └────────┬────────┘
+                 ↓
+┌─────────────────────────────────┐
+│   Same right for either spouse  │
+│   to ask for financial support  │
+└─────────────────────────────────┘
+
+        Same right to apply,
+  not necessarily the same amount.
 ```
 
 **Hindi cue:** Riwaaz alag, adhikar barabar. (Customs may differ; civil rights should be equal.)
@@ -508,9 +566,18 @@ Consultation → legislation → fair implementation
 Lata married in 1992. After 2005, she asks to divide existing Mitakshara coparcenary property. Her marriage date mattered under the old Maharashtra rule. It does not by itself defeat her claim under central law. Check earlier transfers and partitions.
 
 ```text
-1992 marriage → old Maharashtra exclusion
-2005 central §6 → no marriage cut-off
-Existing coparcenary? → test saved transactions
+●  1992 · Lata marries.
+│
+●  22 Jun 1994 · Maharashtra rule
+│  Already married: excluded from
+│  that State reform.
+│
+●  9 Sep 2005 · Central §6
+│  Marriage in 1992 is not a bar.
+│
+●  Is the property still joint?
+   Check protected transfers and
+   partitions before dividing.
 ```
 
 **Hindi cue:** Pehle rajya, phir desh; tareekh alag yaad rakh. (States acted first; remember the separate national dates.)
@@ -556,8 +623,23 @@ How did the 2005 reform change joint family rights, inheritance and earlier rest
 A married daughter asks to divide existing coparcenary property. Under the new Section 6, marriage alone cannot defeat her claim. Check separately whether the law protects any earlier transfer or partition.
 
 ```text
-20 Dec 2004: earlier transactions tested
-9 Sep 2005: reform starts → equal status
+Existing Mitakshara coparcenary
+│
+├─ Before 20 Dec 2004
+│  Check protected transfers
+│  and partitions first.
+│
+└─ 9 Sep 2005 · Amended §6
+   Marriage alone is no bar.
+
+        Property still joint
+                 │
+        ┌────────┴────────┐
+     Daughter            Son
+    Birthright        Birthright
+        └────────┬────────┘
+                 ↓
+        Same right by birth
 ```
 
 **Hindi cue:** Beti ka haq janam se. (The daughter’s right is by birth.)
@@ -603,9 +685,21 @@ Who inherits her earnings if she dies without a will? Can inherited property go 
 Now suppose the widow leaves a daughter. Section 15(2) no longer applies. On these facts, the daughter inherits both the savings and the land under the first entry.
 
 ```text
-Children or represented child’s line? → first entry
-None → qualifying inherited property? → test §15(2)
-Other property → apply §15(1)
+NO CHILD OR QUALIFYING GRANDCHILD
+│
+├─ Salary savings
+│  §15(1): ordinary order
+│
+└─ Land inherited from mother
+   §15(2)(a): father’s heirs
+
+CHANGE ONE FACT: DAUGHTER SURVIVES
+
+     Savings        Inherited land
+        └────────┬────────┘
+                 ↓
+      Daughter gets both here.
+       §15(1)(a), not §15(2).
 ```
 
 **Hindi cue:** Kahan se mila, kaun bacha? (What was the source, and who survived?)
@@ -654,9 +748,19 @@ What makes a Lok Adalat settlement binding? Can it decide a case if one side say
 Two people agree on the dates for repaying a loan. The award can record these dates. But if they disagree about who owes the money, an ordinary Lok Adalat cannot decide that for them.
 
 ```text
-Eligible claim → statutory reference
-Free agreement → award → enforceable
-No agreement → ordinary court route
+   Loan dispute properly referred
+     to an ordinary Lok Adalat
+                 ↓
+       Do both freely agree?
+                 │
+        ┌────────┴────────┐
+       YES                NO
+Dates for payment  Liability still
+     settled           disputed
+        ↓                 ↓
+ Record terms in   No imposed award
+  an enforceable    Use the court
+      award            process
 ```
 
 **Hindi cue:** Raazi dono, tab faisla likho. (Record a settlement only when both agree.)
@@ -700,9 +804,21 @@ How can an NGO help a couple? What can a Lok Adalat settle? Who can actually gra
 An NGO helps Rekha get legal aid. The couple agree how to pay overdue maintenance in a separate claim that can go to a Lok Adalat. The court still has to decide their divorce petition.
 
 ```text
-NGO → information + safety + legal aid
-Separate eligible payment → consent award
-Divorce petition → competent court only
+   NGO helps Rekha get legal aid
+       What needs to happen?
+                 │
+        ┌────────┴────────┐
+ Overdue support   Divorce petition
+ Separate claim,          ↓
+   eligible for    Competent court
+    Lok Adalat       checks legal
+        ↓              grounds
+ Free settlement          ↓
+ may be recorded  May grant divorce
+        └────────┬────────┘
+                 ↓
+        A payment settlement
+      cannot grant a divorce.
 ```
 
 **Hindi cue:** Madad NGO ki, sulah razamandi se, talaaq court se. (An NGO helps; parties agree; the court grants statutory divorce.)
@@ -730,10 +846,20 @@ Divorce petition → competent court only
 | 5. Decide | Court checks welfare, disputed maintenance and the legal requirements for divorce. | An NGO’s letter or agreed figure cannot replace a statutory decree. |
 
 ```text
-Arrears agreed → check reference and actual consent
-Future support disputed → evidence → judicial order
-Access disputed → safety + welfare → court decides
-HMA divorce → statutory conditions → court decree
+Threats reported: safety first
+│
+├─ Past support: both agree
+│  If eligible and freely agreed,
+│  consider Lok Adalat referral.
+│
+├─ Future support disputed
+│  Court checks needs and means.
+│
+├─ Child contact disputed
+│  Court checks safety and welfare.
+│
+└─ Divorce under HMA
+   Court alone can grant a decree.
 ```
 
 ### Three words, three different effects
@@ -751,11 +877,22 @@ HMA divorce → statutory conditions → court decree
 **First identify the order.** If the question asks what Section 19(3) says, give its time limit. If a person in Maharashtra wants to appeal under the Hindu Marriage Act, check that Act and the Bombay High Court decision too.
 
 ```text
-Family Court decision
-  Consent? → no ordinary appeal under §19
-  Summary maintenance? → consider §19(4) scrutiny
-  Other decision → is it appealable and not interlocutory?
-       Yes → identify governing Act and binding law
+Which order?
+│
+├─ By consent: no §19 appeal.
+│
+├─ Final summary maintenance
+│  Check §19(4) revision instead.
+│
+└─ Other contested final order
+   Is an appeal available?
+
+    If appealable, check the law
+                 │
+        ┌────────┴────────┐
+    FCA §19(3)        HMA §28(4)
+     30 days           90 days
+   General rule     See Bombay HC
 ```
 
 ### Shivram Dodanna Shetty v. Sharmila Shivram Shetty
@@ -789,10 +926,18 @@ Family Court decision
 4. **What proves partition?** Normally, look for a registered partition deed or a court decree. *Vineeta* allows a narrow exception with strong public records. Simply saying “we divided it orally” is not enough.
 
 ```text
-Marriage in 1992 → matters to historical State rule
-Earlier death → not by itself a central disqualification
-Earlier division asserted → date + form + evidence
-No saved division proved → test equal §6 claim
+Brother says…
+│
+├─ “She married in 1992.”
+│  Old State rule, not a bar under
+│  amended central §6.
+│
+├─ “Father died before 2005.”
+│  That alone does not defeat her.
+│
+└─ “We divided the land.”
+   Check date and reliable proof.
+   Mere talk is not partition.
 ```
 
 | Do not confuse | Answer |
@@ -823,11 +968,20 @@ No saved division proved → test equal §6 claim
 | Coexistence | Couples can have similar support rights and different wedding ceremonies. | Consult minority, tribal and women’s groups first. |
 
 ```text
-44 → common civil objective     37 → duty, no direct suit
-14–15 → equality               21 → dignity and liberty
-25 → religion + room for reform
+  Article 44 · Work towards a UCC
+ Article 37 · No direct court claim
                  ↓
-       Fair and workable legislation
+     Consider the proposed rule
+Test it against
+│
+├─ Arts. 14–15 · Equality
+│
+├─ Art. 21 · Liberty and dignity
+│
+└─ Art. 25 · Religion and reform
+
+  Consult, legislate and implement
+     with practical safeguards.
 ```
 
 **Avoid four mistakes:** Article 44 has not replaced every personal law. Some customs can be regulated. A State law does not automatically apply across India. The Court did not create a UCC in Sarla Mudgal.
