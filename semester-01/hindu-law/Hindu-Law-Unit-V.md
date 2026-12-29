@@ -3026,50 +3026,125 @@ What must a husband provide? When can his wife live apart and still claim suppor
 
 **One-tree revision · 5.2.3**
 
-**Priya leaves home after repeated assaults.** She is still married. Does leaving automatically end her maintenance claim?
+**Example:** Raj repeatedly beats his wife Priya. She leaves his house and demands maintenance. Can Raj refuse to pay simply because she left?
 
 ```text
-            MAINTENANCE OF A HINDU WIFE
-    Section 18(1) · During marriage, the husband
-     must support his wife, subject to the Act.
-      Section 3(b) · What does support cover?
-   Food, clothes, home, education and treatment
-                         │
-                         ▼
-    1. WHEN CAN SHE LIVE APART AND STILL CLAIM?
-     Section 18(2) · Any one justified ground
-  ├─ D · Desertion or wilful neglect
-  ├─ C · Cruelty causing reasonable fear of harm
-  ├─ W · Husband has another wife living
-  ├─ C · He keeps a concubine in their home
-  │      or habitually lives with her elsewhere
-  ├─ C · He leaves Hinduism by conversion
-  └─ O · Other reason justifying separate living
-                         │
-                         ▼
-     2. WHAT BARS THIS CLAIM? · Section 18(3)
-  ├─ Wife is unchaste (sexually unfaithful), OR
-  └─ Wife leaves Hinduism by conversion.
-                         │
-                         ▼
-                  3. PRIYA’S CASE
-   Assaults → Reasonable fear of harm → Cruelty
-    She may live apart and still claim support.
+              RAJ (Husband)
+                    │
+              PRIYA (Wife)
+                    │
+                    ▼
+          RIGHT TO MAINTENANCE
+              Section 18(1)
+                    │
+                    ▼
+          WHAT DOES IT INCLUDE?
+              Section 3(b)
+                    │
+                    ├─ Food
+                    ├─ Clothing
+                    ├─ Residence
+                    ├─ Education
+                    ├─ Medical care and treatment
+                    │
+                    ▼
+        PRIYA LEAVES RAJ’S HOUSE
+                    │
+                    ▼
+        IS THERE A VALID REASON?
+              Section 18(2)
+                    │
+                    ├─ D · Desertion or
+                    │      wilful neglect
+                    ├─ C · Cruelty causing
+                    │      reasonable fear of harm
+                    ├─ W · Another living wife
+                    ├─ C · Concubine*
+                    ├─ C · Husband’s conversion
+                    ├─ O · Other sufficient cause
+                    │
+          ┌─────────┴─────────┐
+          ▼                   ▼
+         YES                 NO
+    Raj beats her       No justified
+      (Cruelty)            reason
+          │                   │
+          ▼                   ▼
+   Can live apart      Separate living
+   and still claim      not justified
+     maintenance     under Section 18(2)
+          │
+          ▼
+ DOES ANY BAR APPLY?
+    Section 18(3)
+          │
+          ├─ Wife is unchaste
+          │  (sexually unfaithful), OR
+          ├─ Wife ceases to be Hindu
+          │  by converting to another religion.
+          │
+    ┌─────┴─────────┐
+    ▼               ▼
+   YES             NO
+    │               │
+    ▼               ▼
+  CLAIM          SHE MAY
+ BARRED       CLAIM SUPPORT
+                    │
+                    ▼
+          AMOUNT OF MAINTENANCE
+               Section 23
+                    │
+                    ├─ Wife’s reasonable needs
+                    ├─ Status of both parties
+                    ├─ Her income and property
+                    ├─ Reason for separation
+                    ├─ Other persons entitled to
+                    │  maintenance
+                    │
+                    ▼
+    MATERIAL CHANGE IN CIRCUMSTANCES
+               Section 25
+          Amount may be revised
 ```
 
-**Do not revive the old ground:** Clause (c) on leprosy was removed in 2019. The two-year desertion rule for divorce is not a waiting period for this maintenance claim.
+**Priya’s case:** Raj cannot refuse merely because she left. If the assaults give Priya a reasonable fear of harm, she can live apart and still claim maintenance, provided neither bar in Section 18(3) applies. The court decides the amount under Section 23.
 
-**Memory trick — D C W C C O**
+**\* Concubine:** A woman with whom the husband has a continuing sexual relationship outside marriage. This ground applies if he keeps her in the same house as his wife or habitually lives with her elsewhere.
 
-| Recall | What to remember |
+**Memory trick — 1–6–2**
+
+| Section | Remember |
 |---|---|
-| **D C** | Desertion, cruelty. |
-| **W C** | Another living wife, concubine. |
-| **C O** | Husband’s conversion, other just cause. |
+| **18(1)** | **1 right** — Maintenance during marriage |
+| **18(2)** | **6 grounds** — Living separately without losing the claim |
+| **18(3)** | **2 bars** — Loss of this claim |
+| **23** | Amount of maintenance |
+| **25** | Revision if a material change justifies it |
 
-**Roman Hindi:** *Woh kyun alag rehti hai? Dharm kisne badla?* (Why does she live apart? Who changed religion?)
+**Six grounds — D C W C C O**
 
-**18(2) vs 18(3):** His conversion can justify separate living. Her conversion bars this claim. The court weighs needs and resources under Section 23. A material change may justify revision under Section 25.
+| Letter | Ground | Roman Hindi |
+|---|---|---|
+| **D** | Desertion or wilful neglect | Chhod diya ya jaan-boojhkar dekhbhaal nahi ki |
+| **C** | Cruelty | Maar-peet ki |
+| **W** | Another living wife | Doosri patni zinda hai |
+| **C** | Concubine | Doosri aurat ke saath rehna |
+| **C** | Husband’s conversion | Pati ne dharm badla |
+| **O** | Other sufficient cause | Koi aur uchit kaaran |
+
+**Important exam trap — Whose conduct matters?**
+
+| Situation | Legal effect under Section 18 |
+|---|---|
+| Husband converts to another religion | Wife may live apart and claim maintenance — Section 18(2)(f). |
+| Wife converts to another religion | This claim is barred — Section 18(3). |
+| Husband’s cruelty causes reasonable fear of harm | Wife may live apart and claim maintenance — Section 18(2)(b). |
+| Wife is unchaste | This claim is barred — Section 18(3). |
+
+**Remember:** Leprosy was removed as an independent ground in 2019. The two-year desertion rule for divorce is not a waiting period for this maintenance claim.
+
+**Golden line** · **Roman Hindi:** *Ghar chhodne se haq nahi jaata, ghar chhodne ka kaaran dekha jaata hai.* (Leaving the house does not automatically remove the right to maintenance. The reason for leaving matters.)
 
 ## Examination answer · 396 words
 
