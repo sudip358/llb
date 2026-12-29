@@ -2,7 +2,7 @@
 
 **RTMNU · LL.B. (Three Years) · Semester I · CC-1.4**
 
-**Start with [4.1 Traditional inheritance](#a4-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Cases](#cases) · [Subject guide](README.md)
+**Start with [4.1 Traditional inheritance](#a4-1)** · [Past questions](#pyqs) · [Quick sheet](#sheet) · [Videos](#videos) · [Printed topics](#topics) · [Minimum cases](#reusable-cases) · [Optional cases](#cases) · [Subject guide](README.md)
 
 <a id="lessons"></a>
 
@@ -46,6 +46,31 @@ Summer 2025 Q5 needs [4.4A](#a4-4a) and [4.9](#a4-9). Use [4.9A](#a4-9a) for the
 
 ---
 
+<a id="reusable-cases"></a>
+
+## Minimum cases for the 10 previous questions
+
+**Reuse 3 from Chapter 3. Add just 2: Vellikannu and Renikuntla Rajamma.** Those two decisions give you an example for five paper questions. Use the **No.** column above. This is a study shortcut, not a rule about marks.
+
+| Question and case | What to remember and write |
+| --- | --- |
+| **6–7 · Murder**<br>[Vellikannu (2005)](Hindu-Law-Minimum-Cases.md#case-murder)<br>[10 marks](#a4-10a) · [5 marks](#a4-10b) | **The son killed his father.** Section 25 bars him. Section 27 treats him as having died first. His wife’s claim through him failed. |
+| **8–10 · Gifts and wills**<br>[Renikuntla Rajamma (2014)](https://indiankanoon.org/doc/11608427/)<br>[4.21A](#a4-21a) | **Gift now, will later.** The donor kept lifetime use, but ownership passed immediately under the accepted, registered gift. A will operates at death. |
+| **1 · Part A**<br>[Vineeta Sharma (2020)](Hindu-Law-Minimum-Cases.md#case-vs)<br>[3.5](Hindu-Law-Unit-III.md#a3-5) → [4.4A](#a4-4a) | **Equal birthright for daughters.** The father need not have been alive on 9 September 2005. Use for the daughter in [Savada](#a4-6a) too. |
+| **4 · Savada**<br>[Gurupad (1978)](Hindu-Law-Minimum-Cases.md#case-gurupad)<br>[3.17B](Hindu-Law-Unit-III.md#a3-17b) → [4.6A](#a4-6a) | **Two shares.** Add the widow’s own partition share to what she inherits from her husband. Reuse the method, not the fraction. |
+| **5 · Widow adopts**<br>[Sawan Ram (1967)](Hindu-Law-Minimum-Cases.md#case-relation)<br>[3.15B](Hindu-Law-Unit-III.md#a3-15b) → [4.9A](#a4-9a) | **Adoption.** The widow’s adopted son joined her late husband’s family. Section 12(c) of the Hindu Adoptions and Maintenance Act protects existing ownership. See [5.2.2C](Hindu-Law-Unit-V.md#a5-2-2c). |
+
+**Where the sections are enough**
+
+1. **No. 1, [Part B · female succession](#a4-9):** Use Sections 15–16. Check where the property came from and whether a child or a child of a predeceased child survives. Then apply the right order of heirs. *Vineeta* answers Part A only.
+2. **Nos. 2–3, [male succession](#a4-6):** Use Sections 8–13 and the Schedule. Start with Class I, then Class II, agnates and cognates. Show how to divide a share among a deceased child’s eligible branch.
+
+**Memory line:** *Hatya, daan, janam, do hisse, godh.* (Murder, gift, birthright, two shares, adoption.)
+
+[Optional cases by issue](#cases) · [Back to the questions](#pyqs)
+
+---
+
 <a id="sheet"></a>
 
 # One-page revision · Unit IV
@@ -83,7 +108,7 @@ Summer 2025 Q5 needs [4.4A](#a4-4a) and [4.9](#a4-9). Use [4.9A](#a4-9a) for the
 | Ordinary will | ISA §§59, 63 | Maker must be capable. Proper signature or mark and at least two witnesses. Takes effect on death. |
 | Unborn beneficiary | TPA §§13–14, 20; ISA §§113–114 | After a prior interest, give the whole remainder. The right must arise within the legal time limit. |
 
-**Cases:** [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) — equal by birth. [Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad) — count both shares. [Tulasamma](Hindu-Law-Minimum-Cases.md#case-widow) — a right she already had. [Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder) — no inheritance through the killer.
+**Cases to revise:** [Vineeta](Hindu-Law-Minimum-Cases.md#case-vs) for birthright, [Gurupad](Hindu-Law-Minimum-Cases.md#case-gurupad) for two shares and [Sawan Ram](Hindu-Law-Minimum-Cases.md#case-relation) for adoption. Add [Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder) for murder and [Rajamma](#a4-21a) for gifts. [Match them to the questions](#reusable-cases).
 
 **Hindi:** *Kiski sampatti, kahan se mili, kaun zinda tha?* (Whose asset, what source, who survived?)
 
@@ -126,19 +151,21 @@ Printed pages locate the Sony heading, not a page of this PDF. “Related” ind
 
 # Cases · one fact and one rule
 
-Choose by issue. The first three decisions explain different questions: who has a birthright, how to calculate a deceased person’s interest and what a woman owns in her own right.
+The [five-case plan](#reusable-cases) is the revision list. The decisions below explain narrower points in the full notes. **Look one up only if the question turns on that rule.**
 
-| Case · open its short note | Facts | Judgment and rule |
-| --- | --- | --- |
-| [Vineeta Sharma (2020)](Hindu-Law-Minimum-Cases.md#case-vs) | Father died before the reform | His death before 9 September 2005 does not defeat the daughter’s birthright. Check protected earlier dealings. 4.4–4.4A. |
-| [Gurupad (1978)](Hindu-Law-Minimum-Cases.md#case-gurupad) | Widow’s own share was missed | Count her partition share first. Then add what she inherits from her husband. 4.6A. |
-| [Tulasamma (1977)](Hindu-Law-Minimum-Cases.md#case-widow) | Land given for maintenance | The widow became full owner. The land met a right she already had. 4.8 and 4.15. |
-| [Bhagat Ram (1999)](Hindu-Law-Minimum-Cases.md#case-father) | Childless woman inherited from her mother | Her father’s heirs took under §15(2)(a), not her husband’s heirs. 4.9. |
-| [Omprakash (2009)](Hindu-Law-Minimum-Cases.md#case-mother) | Childless widow saved her earnings | Her husband’s heirs came before her parents under §15(1). These were her own savings. 4.9. |
-| [Sawan Ram (1967)](Hindu-Law-Minimum-Cases.md#case-relation) | Widow adopted a son | He joined the adoptive family. Adoption did not take away property someone already owned. 4.9A. |
-| [Vellikannu (2005)](Hindu-Law-Minimum-Cases.md#case-murder) | Son murdered his father | The son could not inherit. The claim through him also failed on these facts. 4.10A–B. |
-| [Pratibha Rani (1985)](Hindu-Law-Minimum-Cases.md#case-strid) | Wife’s property left with her husband | The complaint went to trial. Giving someone custody does not give them ownership. 4.13. |
-| [H. Venkatachala Iyengar (1958)](Hindu-Law-Minimum-Cases.md#case-bh) | Suspicious will | The will was not proved. The person relying on it must also explain genuine doubts. 4.18. |
+<details>
+<summary>Optional examples: ownership, female succession, stridhana and proof of a will</summary>
+
+| Issue and decision | What happened and why it matters |
+| --- | --- |
+| [4.6 · Section 8](#a4-6) · [Chander Sen (1986)](Hindu-Law-Minimum-Cases.md#case-sec8) | A son inherited a business balance individually. His children did not automatically acquire a birthright in it. This explains ownership, not the order of heirs. |
+| [4.8](#a4-8) and [4.15](#a4-15) · [Tulasamma (1977)](Hindu-Law-Minimum-Cases.md#case-widow) | The widow received land to satisfy an existing maintenance right. She became full owner under Section 14(1). Reuse this for both lessons. |
+| [4.9 · Inherited land](#a4-9) · [Bhagat Ram (1999)](Hindu-Law-Minimum-Cases.md#case-father) | A woman inherited land from her mother and died without a will or qualifying descendants. Under Section 15(2)(a), her father’s heirs took it. |
+| [4.9 · Own earnings](#a4-9) · [Omprakash (2009)](Hindu-Law-Minimum-Cases.md#case-mother) | A childless widow left her own savings. Under Section 15(1), her husband’s heirs came before her mother. Do not confuse earnings with inherited land. |
+| [4.13 · Stridhana](#a4-13) · [Pratibha Rani (1985)](Hindu-Law-Minimum-Cases.md#case-strid) | Entrusting jewellery to a husband does not make it his. The Court restored the complaint for trial. It did not convict him. |
+| [4.18 · Proof of a will](#a4-18) · [H. Venkatachala Iyengar (1958)](Hindu-Law-Minimum-Cases.md#case-bh) | A will favoured the drafter’s sons. The person relying on it failed to clear the doubts. Use this for proof, not for the timing of a gift. |
+
+</details>
 
 [Back to the questions](#pyqs)
 
@@ -481,6 +508,8 @@ There are two independent parts.
 
 **Intestate = Dying without making a valid will.**
 
+**Reuse [Vineeta Sharma from 3.5](Hindu-Law-Unit-III.md#a3-5).** Use it for the daughter’s birthright. Answer the separate [female succession part](#a4-9) with Sections 15–16.
+
 **One-tree revision · 4.4A**
 
 **Does marriage take away Priya’s birthright?** Ram is a Mitakshara coparcener. The farm is still undivided. Compare his son Raj with his married daughter Priya.
@@ -719,6 +748,8 @@ Suppose a Hindu man dies without making a will.
 - What happens if nobody is available to inherit?
 
 The answer lies mainly in **Sections 8 to 13 of the Hindu Succession Act, 1956.**
+
+**No new case for either Q6.** Use Sections 8–13 and the Schedule. *Chander Sen* is optional: it explains what the son owns after inheriting, not who inherits first.
 
 <a id="male-succession-tree"></a>
 
@@ -1025,7 +1056,7 @@ You just studied female succession in Question 1. Compare both now.
 - **Father:** Class II.
 - **Predeceased child:** Eligible branch receives one collective share.
 - **No eligible heirs:** Section 29 — Escheat.
-- **Case:** Chander Sen (1986).
+- **Optional · ownership after inheritance:** Chander Sen (1986).
 
 [Read the Hindu Succession Act](https://indiankanoon.org/doc/685111/)
 
@@ -1046,6 +1077,8 @@ You just studied female succession in Question 1. Compare both now.
 ### What does this question mean?
 
 What was X’s share just before death? What does each survivor receive separately from partition and inheritance?
+
+**Same problem as [3.17B](Hindu-Law-Unit-III.md#a3-17b).** Use *Gurupad* for the widow’s two shares. Use amended Section 6 for D1’s equality with the sons.
 
 **One-tree revision · 4.6A**
 
@@ -1314,6 +1347,8 @@ Who inherits her earnings if she dies without a will? Can inherited property go 
 
 [Part A — the 2005 amendment (4.4A)](#a4-4a) · **Part B — succession without a will**
 
+**No second case needed for Summer 2025 Q5.** Use Sections 15–16 for this half. *Bhagat Ram* below is an optional illustration of property inherited from a parent.
+
 **One-tree revision · 4.9**
 
 **Priya dies without a will.** Her husband died earlier. She leaves no child or child of a predeceased child. Her father’s and husband’s heirs are available. Follow each asset separately.
@@ -1572,7 +1607,7 @@ This applies only when the qualifying children and grandchildren are absent.
 | Female succession | Section 15 |
 | Distribution | Section 16 |
 | Equal coparcenary rights case | Vineeta Sharma (2020) |
-| Source of inherited property case | Bhagat Ram (1999) |
+| Optional · land inherited from a parent | Bhagat Ram (1999) |
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Bhagat Ram](https://indiankanoon.org/doc/1305083/) · [Omprakash](https://indiankanoon.org/doc/1651663/) · [Quick sheet](#sheet)
 
@@ -1823,7 +1858,7 @@ The section numbers are conveniently consecutive, but remember that they belong 
 
 ### 4. Reuse Your Previous Case
 
-You have already studied **Sawan Ram v. Kala Wanti (1967)** in Chapter 3 under the Doctrine of Relation Back.
+Reuse **Sawan Ram v. Kala Wanti (1967)** from [3.15B · Doctrine of relation back](Hindu-Law-Unit-III.md#a3-15b). This is also the [2002–2010 adoption problem in 5.2.2C](Hindu-Law-Unit-V.md#a5-2-2c).
 
 **No new case needs to be memorised.**
 
@@ -1967,6 +2002,8 @@ This entire topic revolves around **four consecutive sections — 25, 26, 27 and
 Remember that Sections 25 and 26 provide the grounds of disqualification, whereas Sections 27 and 28 explain their effect and limitations.
 
 [Five-mark version](#a4-10b) · [Memory tricks and revision](#a4-10-recall)
+
+**Use [Vellikannu](Hindu-Law-Minimum-Cases.md#case-murder) for both the 5- and 10-mark answers.** It explains murder and its effect (Sections 25 and 27). For Neha and Priya, use Sections 26 and 28 directly.
 
 **One-tree revision · 4.10A**
 
@@ -2233,6 +2270,8 @@ Remember that conversion itself does not disqualify the convert. Check the desce
 Who does the law prevent from inheriting? Which personal conditions make no difference?
 
 [Ten-mark version](#a4-10a) · [Memory tricks and revision](#a4-10-recall)
+
+**Same case as [4.10A](#a4-10a): Vellikannu.** Shorten the facts, not the list of four sections.
 
 **One-tree revision · 4.10B**
 
@@ -2883,6 +2922,8 @@ Compare giving the child everything left after A’s death with giving the child
 
 When does ownership pass during life, and can the giver change their mind?
 
+**Reuse [Renikuntla Rajamma from 4.21A](#a4-21a)** if the giver keeps using the property. For revocation, use Section 126 instead.
+
 **One-tree revision · 4.21**
 
 **Ram offers Priya a watch and a field as gifts.** He owns both, acts freely and asks for nothing in return. Priya accepts during his lifetime while he is capable of giving. Does handing something over complete each gift?
@@ -2980,6 +3021,8 @@ He has two options:
 | **Daan** | **Vasiyat** |
 
 The main difference is **when ownership passes.**
+
+**One case for all three papers: Renikuntla Rajamma.** Use it for the gift. Use the Indian Succession Act for when the will takes effect and how to sign and witness it.
 
 **One-tree revision · 4.21A**
 
