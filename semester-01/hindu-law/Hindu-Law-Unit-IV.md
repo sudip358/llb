@@ -731,33 +731,75 @@ Only his share passes to his heirs, not the entire family property.
 The Schedule (the Act’s list of heirs) divides certain relatives into two classes. Follow this order:
 
 ```text
-             Hindu man dies without a will
-                           │
-                           ▼
-                GROUP 1 -- Class I heirs
-             Widow, mother, sons, daughters
-       and eligible branches of deceased children
-                           │
-                  If no eligible heir
-                           ▼
-               GROUP 2 -- Class II heirs
-          Father first. If he cannot inherit,
-            check Entries II to IX in order.
-           Stop at the first eligible entry.
-                           │
-                  If no eligible heir
-                           ▼
-                   GROUP 3 -- Agnates
-             All connecting links are male.
-                           │
-                  If no eligible heir
-                           ▼
-                  GROUP 4 -- Cognates
-        At least one connecting link is female.
-                           │
-                  If no eligible heir
-                           ▼
-            Government (Escheat, Section 29)
+                  X dies without a will
+                    Net estate: ₹8 lakh
+                            │
+                            ▼
+                GROUP 1 — Class I (§10)
+             Divide into four equal shares
+                            │
+      ┌─────────────┬───────┴──────┬───────────────┐
+    Widow         Mother        Daughter     Late daughter
+   ₹2 lakh       ₹2 lakh        ₹2 lakh      Branch: ₹2 lakh
+                                                   │
+                                          ┌────────┴────────┐
+                                       Child A           Child B
+                                       ₹1 lakh           ₹1 lakh
+
+       Father gets ₹0 because Class I heirs survive.
+
+              ONLY IF no Class I heir qualifies
+                            ▼
+                GROUP 2 — Class II (§11)
+                            │
+                   Entry I: Father
+                 Takes all ₹8 lakh. STOP.
+                            │
+                  If father cannot inherit
+                            ▼
+           Entry II: Suppose only these two qualify
+                            │
+                  ┌─────────┴─────────┐
+               Brother              Sister
+               ₹4 lakh              ₹4 lakh
+
+          If none, check Entries III to IX in order.
+       Share equally in the first eligible entry. STOP.
+
+             ONLY IF no Class II heir qualifies
+                            ▼
+                   GROUP 3 — Agnates
+                  Paternal grandfather
+                            │
+                ┌───────────┴───────────┐
+              Father             Father's brother
+                │                       │
+                X                    Daughter
+                               Sole agnate: ₹8 lakh
+
+       The links are all male. The heir can be female.
+
+               ONLY IF no agnate qualifies
+                            ▼
+                   GROUP 4 — Cognates
+                  Maternal grandfather
+                            │
+                ┌───────────┴───────────┐
+              Mother             Mother's brother
+                │                       │
+                X                      Son
+                              Sole cognate: ₹8 lakh
+
+          The link through X's mother makes him a cognate.
+
+               ONLY IF no cognate qualifies
+                            ▼
+               Government — Escheat (§29)
+          Takes the estate subject to its liabilities.
+
+   Each example starts again with the same ₹8 lakh estate.
+   In Groups 3 and 4, compare relatives within that group:
+   fewer steps up first, then fewer down; equal ranks share.
 ```
 
 **Even one eligible heir in an earlier group excludes everyone in the later groups.**
