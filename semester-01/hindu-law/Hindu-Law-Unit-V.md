@@ -3815,57 +3815,152 @@ Who qualifies after a Hindu dies? For this part, explain the list before discuss
 
 **One-tree revision · 5.2.4**
 
-**Ram dies. His mother Geeta and his cousin Ravi both need support.** Does need alone make either of them a dependant?
+**Meaning:** Dependants are relatives specified by law who may claim maintenance from the estate (property left behind) of a deceased Hindu.
+
+**Example:** Ram dies. Which members of his family qualify as dependants? Read every relationship from Ram.
 
 ```text
-              DEPENDANTS · Section 21
-       Read all nine relationships from Ram.
-                         │
+                 RAM DIES
+                     │
+                     ▼
+           WHO ARE HIS DEPENDANTS?
+                Section 21
+                     │
+     ┌───────────────┘
+     │
+     ├── 1. PARENTS AND WIDOW (3)
+     │          │
+     │          ├─ ① Father
+     │          ├─ ② Mother (Geeta)
+     │          └─ ③ Widow (Sita)
+     │                Until remarriage
+     │
+     ├── 2. CHILDREN AND DESCENDANTS (2)
+     │          │
+     │          ├─ ④ MALE DESCENDANTS
+     │          │      ├─ Son
+     │          │      ├─ Grandson*
+     │          │      └─ Great-grandson*
+     │          │
+     │          │      Condition: Below 18
+     │          │
+     │          └─ ⑤ FEMALE DESCENDANTS
+     │                 ├─ Daughter
+     │                 ├─ Granddaughter*
+     │                 └─ Great-granddaughter*
+     │
+     │                 Condition: Unmarried
+     │
+     ├── 3. WIDOWED RELATIVES (2)
+     │          │
+     │          ├─ ⑥ Widowed daughter
+     │          │
+     │          └─ ⑦ Widows in the son’s branch
+     │                 ├─ Son’s widow (Meera)
+     │                 └─ Grandson’s widow*
+     │                    Until remarriage
+     │
+     ├── 4. CHILDREN BORN OUTSIDE MARRIAGE (2)
+     │          │
+     │          ├─ ⑧ Minor son
+     │          └─ ⑨ Unmarried daughter
+     │
+     └───────────────────┐
                          ▼
-  ├─ PARENTS AND WIDOW
-  │  1. Father
-  │  2. Mother → Geeta
-  │  3. Widow, until remarriage
-  │
-  ├─ CHILDREN AND THEIR BRANCHES*
-  │  4. Minor son, grandson or great-grandson
-  │  5. Unmarried daughter, granddaughter
-  │     or great-granddaughter
-  │
-  ├─ WIDOWED RELATIVES**
-  │  6. Widowed daughter
-  │  7. Widow of his son or his late son’s son,
-  │     until remarriage
-  │
-  └─ CHILDREN BORN OUTSIDE MARRIAGE
-     8. Minor son
-     9. Unmarried daughter
+             IS THE PERSON ON THE LIST?
                          │
-                         ▼
-               ARE THEY ON THE LIST?
-                         │
-            ┌────────────┴────────────┐
-            ▼                         ▼
-      GEETA · Mother            RAVI · Cousin
- Yes → Check Section 22.   No → Need is not enough.
+             ┌───────────┴───────────┐
+             ▼                       ▼
+            YES                      NO
+       Geeta (Mother)           Ravi (Cousin)
+             │                       │
+             ▼                       ▼
+       Check Section 22        NOT A DEPENDANT
+             │                 even if in need
+             ▼
+     Did Geeta receive a share
+         in Ram’s estate?
+             │
+       ┌─────┴──────────┐
+       ▼                ▼
+      YES               NO
+       │                │
+       ▼                ▼
+   No claim         May claim
+     under          maintenance
+ Section 22(2)          │
+                        ▼
+                  WHO WILL PAY?
+                   Section 22
+                        │
+                Those who received
+                   Ram’s estate
+                        │
+                        ▼
+                  HOW MUCH TO PAY?
+                   Section 23
+              Court decides the amount
 ```
 
-**\* Groups 4–5:** A grandchild must come through a son who died before Ram. For a great-grandchild, both Ram’s son and that son’s son must have died before Ram. Check both parents’ estates. For great-grandchildren, check the paternal grandparents’ estates too.
+**1. Important conditions**
 
-**\*\* Groups 6–7:** Check the husband’s estate, children and their estates. For a widowed daughter also check her father-in-law, his father and their estates. For a grandson’s widow also check her father-in-law’s estate. Where these tests apply, the claim is limited to the shortfall.
+**\* Predeceased** means the person died before Ram. For the starred branches, check the exact family relationship as well as the available support.
 
-**Memory trick — 3 + 2 + 2 + 2 = 9**
-
-| Recall | What to remember |
+| Relationship | Condition |
 |---|---|
-| **3 · First family group** | Father, mother, widow. |
-| **2 · Descendants** | Minor sons and unmarried daughters, including the specified branches. |
-| **2 · Widowed relatives** | Widowed daughter, son’s widow and the specified grandson’s widow. |
-| **2 · Outside marriage** | Minor son, unmarried daughter. |
+| Grandson or granddaughter | Their father (Ram’s son) must have died before Ram. Check both parents’ estates. |
+| Great-grandson or great-granddaughter | Ram’s son and that son’s son must both have died before Ram. Check both parents’ estates and the paternal grandparents’ estates. |
+| Widowed daughter | Check her husband’s estate, her children and their estates, her father-in-law, his father and the estates of both men. |
+| Son’s widow | She must not have remarried. Check her husband’s estate, her children and their estates. |
+| Grandson’s widow | Her father-in-law must be a son of Ram who died before Ram. Apply the same conditions as for a son’s widow. Also check her father-in-law’s estate. |
+
+Where these additional financial conditions apply, maintenance is limited to the shortfall.
+
+**2. Who pays? — Practical example**
+
+In a separate example, Ram leaves his ₹9 lakh estate by will to Raj and Priya. His mother Geeta receives nothing. The court fixes maintenance at ₹9,000 per month. Assume neither recipient is exempt under Section 22(4).
+
+| Person | Property received | Monthly contribution |
+|---|---:|---:|
+| Raj | ₹6 lakh | ₹6,000 |
+| Priya | ₹3 lakh | ₹3,000 |
+| **Total** | **₹9 lakh** | **₹9,000** |
+
+**Section 22(3):** Each person contributes in proportion to the value received. Raj received twice as much as Priya, so he pays twice as much.
+
+**Section 22(4):** A recipient who is also a dependant need not contribute if their share is already below their own maintenance entitlement or would fall below it after payment.
+
+**3. Memory trick — 3 + 2 + 2 + 2 = 9**
+
+| Number | Category | Roman Hindi |
+|---|---|---|
+| **3** | Father, mother, widow | Maa, Baap, Patni |
+| **2** | Minor male and unmarried female descendants in the specified branches | Beta, Beti aur bete ki aage ki peedhiyan |
+| **2** | Widowed daughter, son’s widow and qualifying grandson’s widow | Vidhwa Beti, Bahu aur pote ki vidhwa |
+| **2** | Minor son and unmarried daughter born outside marriage | Shaadi ke bahar janme bachche |
+
+**4. Remember the section numbers**
+
+| Section | Question | Roman Hindi |
+|---|---|---|
+| **21** | Who is a dependant? | Kaun lega? |
+| **22** | Who will pay? | Kaun dega? |
+| **23** | How much? | Kitna dega? |
+| **25** | Can the amount change if circumstances change materially? | Rakam badal sakti hai? |
+
+**5. Important exam trap — Section 19 vs Section 21**
+
+| Section 19 | Section 21 read with Section 22 |
+|---|---|
+| Ram is alive. | Ram has died. |
+| Meera claims as his widowed daughter-in-law. | Meera may qualify as a dependant under Section 21(vii). |
+| Check Ram’s means from coparcenary property in his possession from which Meera received no share. | Check whether Meera received a share of Ram’s estate and who took the estate under Section 22. |
 
 **Roman Hindi:** *Pehle soochi dekho, phir hissa dekho.* (Check the statutory list first, then the share received.)
 
-**21 → 22 → 23:** Who qualifies? Who pays from the estate? How much? A dependant is not necessarily an heir.
+**Golden line:** *Sirf zarooratmand hona kaafi nahi, Section 21 ki list mein hona bhi zaroori hai.* (Financial need alone is insufficient. The person must also fall within the statutory list.)
+
+[Section 21 — Dependants](https://indiankanoon.org/doc/146609/) · [Section 22 — Maintenance of dependants](https://indiankanoon.org/doc/1450900/)
 
 ## Examination answer · 186 words
 
