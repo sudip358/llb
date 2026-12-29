@@ -755,90 +755,111 @@ The answer lies mainly in **Sections 8 to 13 of the Hindu Succession Act, 1956.*
 
 **One-tree revision · 4.6**
 
-**Who gets the ₹8 lakh?** Start at the top. If anyone qualifies, divide the money there and stop. Move down only when nobody qualifies. Each example starts with the same ₹8 lakh, not money left over from the last example.
+**Ram dies without a will. He leaves ₹8 lakh of separate property after debts.** Assume only the heirs shown qualify in each example. Read down until you find an eligible group. Stop there. The next group is an alternative, not another payment.
 
-**Change just one fact:** Mother and father survive, no other heirs → mother gets ₹8 lakh. If the mother died first and no other Class I heir qualifies → father gets ₹8 lakh. **Mother is Class I. Father is first in Class II.**
-
-Use only X’s own property after debts. For joint property, first calculate X’s share under Section 6. A **branch** is the family taking the share of a child who died before X.
+**If a child died before Ram, follow that child’s branch instead.** A branch means the people who share that child’s portion. Do not count both the child and the branch.
 
 ```text
-           X dies without a will · ₹8 lakh
-                         │
-                         ▼
-             CLASS I · Any eligible heir?
-                         │
-      ┌───────────┬──────┴─────┬────────────┐
-    Widow       Mother        Son        Daughter
-   ₹2 lakh     ₹2 lakh      ₹2 lakh      ₹2 lakh
-                               │            │
-                           His wife     Her husband
-                           and kids      and kids
-                          ₹0 from X     ₹0 from X
+                RAM DIES WITHOUT A WILL
+                        ₹8 LAKH
+                           │
+                CLASS I · Sections 8–10
+                           │
+     ┌────────────┬────────┴──────┬──────────────┐
+     ↓            ↓               ↓              ↓
+   SITA         GEETA            RAJ           PRIYA
+   Widow       Mother            Son         Daughter
+     ↓            ↓               ↓              ↓
+  ₹2 lakh      ₹2 lakh         ₹2 lakh        ₹2 lakh
+    25%          25%             25%            25%
+                                  │              │
+                    ┌─────────────┘         ┌────┘
+                    ↓                       ↓
+               IF RAJ DIED            IF PRIYA DIED
+               BEFORE RAM              BEFORE RAM
+           His branch: ₹2 lakh     Her branch: ₹2 lakh
+                    │                       │
+              ┌─────┴─────┐           ┌─────┴──────┐
+              ↓           ↓           ↓            ↓
+          His widow    His son     Her son   Her daughter
+           ₹1 lakh     ₹1 lakh     ₹1 lakh      ₹1 lakh
+            12.5%       12.5%       12.5%        12.5%
 
-         What if a child died BEFORE X?
-           ┌─────────────┴─────────────┐
-       Late son                  Late daughter
-     ₹2 lakh branch              ₹2 lakh branch
-      ┌────┴────┐                 ┌────┴────┐
-   His widow  His child        Child 1   Child 2
-    ₹1 lakh    ₹1 lakh         ₹1 lakh   ₹1 lakh
-                                Her husband: ₹0
-
-  Child died AFTER X? Their share passes through
-  their own estate. Their spouse may inherit there.
-  Any Class I heir → father gets ₹0. STOP.
-                         │
-                  No Class I heir
-                         ▼
-          CLASS II · First eligible entry wins
-      I   Father → all ₹8 lakh. STOP.
-     II   Brother, sister, son’s daughter’s children
-          Only brother and sister? ₹4 lakh each.
-    III   Daughter’s grandchildren not in Class I
-     IV   Brother’s or sister’s children
-      V   Father’s parents
-     VI   Father’s widow and brother’s widow
-    VII   Father’s brother and sister
-   VIII   Mother’s parents
-     IX   Mother’s brother and sister
-  Check Class I first, even for grandchildren.
-  Share equally in the first eligible entry. STOP.
-                         │
-                  No Class II heir
-                         ▼
-     Within agnates or cognates: fewer steps up,
-     then fewer down. Equal ranks share.
-                         │
-                         ▼
-             AGNATES · All links male
-       X → father → his brother → his daughter
-          Sole agnate? All ₹8 lakh. STOP.
-                         │
-                     No agnate
-                         ▼
+         Ram’s father ₹0 · Priya’s husband ₹0
+             Any Class I heir? STOP here.
+                           │
+                ONLY IF NO CLASS I HEIR
+                           ↓
+             CLASS II · Sections 9 and 11
+                           │
+             ┌─────────────┴─────────────┐
+       Father alive                  No father
+             ↓                           ↓
+      ₹8 lakh · 100%         Only brother and sister?
+           STOP                 ₹4 lakh each · 50%
+                                       STOP
+                           │
+       No one in any of the 9 Class II entries?
+                           ↓
+               AGNATES · Male links only
+              Father’s brother’s daughter
+             Sole agnate → ₹8 lakh · STOP
+                           │
+                      No agnate?
+                           ↓
           COGNATES · At least one female link
-        X → mother → her brother → his son
-          Sole cognate? All ₹8 lakh. STOP.
-                         │
-                    No cognate
-                         ▼
-             GOVERNMENT · Escheat (§29)
-         Takes the estate with its liabilities.
+                Mother’s brother’s son
+             Sole cognate → ₹8 lakh · STOP
+                           │
+                      No cognate?
+                           ↓
+                GOVERNMENT · Section 29
+         ₹8 lakh with the estate’s liabilities
 ```
 
-**How to read the family tree:** X is the father. The first row assumes his wife, mother, son and daughter are his only Class I heirs. The two branches below are alternative examples. “Before X” means before X died. A child who dies after X need not have received the money yet to have inherited it.
+**Check the ₹8 lakh:** When both children survive, Sita, Geeta, Raj and Priya each get ₹2 lakh. If both children died first and both branches qualify as shown, Sita and Geeta still get ₹2 lakh each. The other four people get ₹1 lakh each.
 
-**If the family changes, count again (§10):**
+**Three timing rules**
 
-- Each living son, each living daughter (married or unmarried) and X’s mother get one share each. X’s eligible widows together get one share. If X’s wife died before him, do not reserve a share for her.
-- A child who died before X contributes one share only if an eligible branch survives. A late daughter’s living children split her branch equally. Her husband gets nothing from X. If she leaves only her husband, count no branch: the other three heirs get **⅓ each**, not ₹2 lakh each.
-- A late son’s widow or widows together count as one portion, each surviving child as one, and each qualifying branch of his own predeceased sons as one. If only his widow survives in that branch, she gets its entire share. If no eligible branch survives, recount the shares.
-- If both children died before X, check **both branches independently**. If both families shown above survive, the widow and mother of X still get ₹2 lakh each. Each of the four people at the ends of the two branches gets ₹1 lakh. The daughter’s husband still gets nothing from X.
-- For a deeper branch, check the Schedule before ruling it out. For example, if X’s son and that son’s son both died before X, the grandson’s widow and children are also listed in Class I. A child conceived when X died and later born alive counts as living at his death (§20).
+1. **Alive when Ram dies:** Raj or Priya inherits directly. Their spouse and children get nothing from Ram through that living child.
+2. **Died before Ram:** The eligible branch takes that child’s place. If there is no eligible branch, count the shares again.
+3. **Died after Ram:** The share already belongs to the child, even if it has not been paid. It passes through that child’s estate, where their spouse may inherit.
 
-**Do not confuse the two husbands:** The daughter’s husband is X’s **son-in-law**. He is not a Class I heir of X. If the daughter herself dies without a will, her own husband is in her first group under the general rule in [4.9](#a4-9), subject to the inherited-property exceptions.
+**Memory trick · 1 → 2 → A → C → G:** Class I → Class II → Agnates → Cognates → Government.
 
-**Two checks before you divide:** For great-grandchildren, check [Class I in the Schedule](https://indiankanoon.org/doc/685111/) before using Class II entries II or III. Some appear in both. For siblings, those sharing only the same mother are excluded from the Schedule’s brother and sister entries. Full blood takes priority over half blood only when the relationship is otherwise the same (§18).
+**Golden rule:** Stop at the first group with an eligible heir. Within Class II, stop at the first eligible entry.
+
+<details>
+<summary>What if the family changes? Branch calculations, all nine Class II entries and the tie-break rules</summary>
+
+**1. Mother or father?** If only Ram’s parents survive, his mother takes all ₹8 lakh as a Class I heir. If she died first and no Class I heir qualifies, his father takes ₹8 lakh under Class II, Entry I.
+
+**2. Count the shares again under Section 10.** If the asset was joint property, first work out Ram’s own interest under Section 6. Distribute only his net estate.
+
+- **Widow and children:** Ram’s eligible widows together take one share. If none survives, do not reserve a share. His mother and each living son or daughter take one share each, whether married or not.
+- **Priya’s branch:** Her surviving children share equally. Her husband gets nothing directly from Ram. If Priya died first and left only her husband, Sita, Geeta and Raj take **one-third each**, not ₹2 lakh each. If Priya herself dies without a will, her husband is in her first group under [4.9](#a4-9), subject to the inherited-property exceptions.
+- **Raj’s branch:** His widow or widows together count as one portion, each surviving child as one, and each qualifying branch of his own predeceased sons as one. If Raj’s widow is the only eligible person in his branch, she takes its entire share.
+- **Deeper branches:** If Raj and his son both died before Ram, the grandson’s widow and children are also listed in Class I. Under Section 20, a child already conceived when Ram died and later born alive counts as living at his death.
+
+**3. Class II · Sections 9 and 11.** Check [Class I in the Schedule](https://indiankanoon.org/doc/685111/) first. Some great-grandchildren also appear in Class II. Heirs in the first eligible entry share equally, subject to the statutory preferences.
+
+| Entry | Relatives named in the Schedule |
+|---|---|
+| I | Father. |
+| II | Son’s daughter’s son; son’s daughter’s daughter; brother; sister. |
+| III | Daughter’s son’s son; daughter’s son’s daughter; daughter’s daughter’s son; daughter’s daughter’s daughter. |
+| IV | Brother’s son; sister’s son; brother’s daughter; sister’s daughter. |
+| V | Father’s father; father’s mother. |
+| VI | Father’s widow; brother’s widow. |
+| VII | Father’s brother; father’s sister. |
+| VIII | Mother’s father; mother’s mother. |
+| IX | Mother’s brother; mother’s sister. |
+
+Here, brother and sister exclude siblings who share only a mother. Under Section 18, full blood takes priority over half blood only if the relationships are otherwise the same.
+
+**4. Agnates and cognates · Sections 3, 12 and 13.** Trace the links, not the sex of the final heir. Ram’s father’s brother’s daughter is an agnate. Ram’s mother’s brother’s son is a cognate. Within each group, prefer fewer steps up, then fewer down. Equal ranks inherit together. Only if nobody qualifies does the Government take the estate with its obligations under Section 29.
+
+</details>
 
 ## Examination answer · 464 words including the distribution table and case
 
