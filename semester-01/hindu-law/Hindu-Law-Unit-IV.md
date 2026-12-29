@@ -154,21 +154,26 @@ How did each school decide who inherited? When must we follow the Act instead?
 
 **One-tree revision · 4.1**
 
-```text
-             How did the two schools treat family property?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-             MITAKSHARA                           DAYABHAGA
-    Birth gave a son an interest        No birthright in the father’s
-      in coparcenary property.            property during his life.
-     Traditionally, survivorship        On death, heirs took defined
-          usually applied.                  shares by succession.
+**When did Raj get a right in the family farm?** Compare the two traditional schools. Assume the farm was Mitakshara coparcenary property in the first example and belonged to Raj’s father in the second.
 
-                                    ▼
-          Today: check title, date of death and the Act first.
-          A family label alone does not prove joint ownership.
+```text
+         RAJ AND THE FARM
+         Traditional rules
+                 │
+       ┌─────────┴─────────┐
+       ↓                   ↓
+  MITAKSHARA           DAYABHAGA
+  Joint farm         Father’s farm
+       │                   │
+       ↓                   ↓
+Raj had a right   No birthright while
+   by birth       Raj’s father lived
+       ↓                   ↓
+ Survivorship       Defined shares
+usually applied      on succession
 ```
+
+**Today:** Check the title and the date of death. Under amended Section 6, a coparcener’s daughter has the same birthright as a son. Neither gets a birthright in a house their father bought with his own money and kept separate.
 
 ## Examination answer · 169 words
 
@@ -228,22 +233,25 @@ Does this Act govern the person and this particular property?
 
 **One-tree revision · 4.2**
 
-```text
-                Does the Hindu Succession Act apply? (§2)
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-            NAMED GROUPS                        OTHER PERSONS
-    Hindu, Buddhist, Jain, Sikh;        Not Muslim, Christian, Parsi
-    qualifying children, converts         or Jewish: covered unless
-           and reconverts.              contrary prior law is proved.
+**Simran, a Sikh, dies without a will.** A relative says an old family custom excludes daughters. Check the person and the property before applying the custom.
 
-                                    ▼
-                Check exclusions before applying the Act.
-          Scheduled Tribe: generally excluded unless notified.
-          §5 excluded property? Use the governing law instead.
-      Otherwise §4 overrides conflicting rules on covered matters.
+```text
+                     DOES THE ACT APPLY?
+                  Section 2 includes Sikhs
+                              │
+         ┌────────────────────┼────────────────┐
+         ↓                    ↓                ↓
+   No exclusion        Scheduled Tribe    An excluded
+      applies              member            asset
+         ↓                    ↓                ↓
+     Section 4          Section 2(2)       Section 5
+         ↓                    ↓                ↓
+Conflicting custom       Not covered      Use the law
+  generally gives       unless Centre      governing
+  way to the Act     notifies otherwise   that asset
 ```
+
+**Simran’s daughter cannot be excluded merely by an old custom.** Check Section 2 for the person, Section 5 for the property and Section 4 for a conflict on a matter the Act covers. A special rule survives if the Act expressly keeps it. A civil marriage alone does not establish a Section 5 exclusion.
 
 ## Examination answer · 186 words
 
@@ -300,21 +308,29 @@ Under Section 3, which relatives count as heirs, agnates or cognates?
 
 **One-tree revision · 4.3**
 
-```text
-              No effective will for this asset → intestate
-           An heir is entitled under the Act. Trace the links.
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-               AGNATE                              COGNATE
-      All connecting links male           At least one female link
-     Father → brother → daughter           Mother → brother → son
+**Is the cousin an agnate or a cognate?** Raj dies without an effective will for this asset (intestate). Trace each cousin back to Raj through blood or adoption.
 
-                                    ▼
-        Blood or adoption counts. The heir may be male or female.
-        Same parents → full blood. Same father only → half blood.
-             Same mother, different fathers → uterine blood.
+```text
+          RAJ’S TWO COUSINS
+   Trace the connecting relatives
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+  Father’s side       Mother’s side
+        ↓                   ↓
+     Father              Mother
+        ↓                   ↓
+Father’s brother    Mother’s brother
+        ↓                   ↓
+  His daughter           His son
+      NEHA                AMIT
+        │                   │
+        ↓                   ↓
+ Only male links      A female link
+     AGNATE              COGNATE
 ```
+
+**The connecting relatives matter, not the cousin’s sex.** Neha is an agnate even though she is a woman. Amit is a cognate because Raj’s mother connects them. First rule out Class I and Class II heirs. Then consider agnates before cognates. Both parents in common means full blood. The same father but different mothers means half blood. The same mother but different fathers means uterine blood.
 
 ## Examination answer · 171 words
 
@@ -378,21 +394,31 @@ When a coparcener dies after the 2005 reform, how much property passes to others
 
 **One-tree revision · 4.4**
 
-```text
-       For a death after the 2005 reform, what did the person own?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-          SEPARATE PROPERTY               MITAKSHARA JOINT PROPERTY
-    Use the deceased’s own asset.         For a post-reform death,
-       Do not divide it first.       assume partition just before death.
-                                       Daughter and son rank equally.
+**How much of the farm passes on Ram’s death?** Ram dies without a will after the 2005 amendment. Only Ram, Raj and Priya share in the assumed partition. His children Raj and Priya are his only heirs. All amounts are net.
 
-                                    ▼
-        Pass only the deceased’s net share, not the family pool.
-           Effective will → follow it. Otherwise → intestacy.
-         Do not distribute the survivors’ existing shares again.
+```text
+            RAM’S PROPERTY
+       Immediately before death
+                   │
+         ┌─────────┴─────────┐
+         ↓                   ↓
+    Joint farm          Own deposit
+      ₹9 lakh             ₹3 lakh
+         ↓                   ↓
+     Section 6        Separate asset
+Three equal shares     No partition
+         ↓                   ↓
+    Ram’s third          All of it
+      ₹3 lakh             ₹3 lakh
+         │                   │
+         └─────────┬─────────┘
+                   ↓
+        Ram’s estate = ₹6 lakh
+                   ↓
+      Raj ₹3 lakh + Priya ₹3 lakh
 ```
+
+**Raj and Priya each inherit ₹3 lakh** from Ram’s ₹6 lakh estate. Each also keeps a ₹3 lakh farm interest from the assumed partition. Each ends with ₹6 lakh. Do not divide their own interests a second time.
 
 ## Examination answer · 172 words
 
@@ -457,23 +483,32 @@ There are two independent parts.
 
 **One-tree revision · 4.4A**
 
-```text
-                    9 September 2005 · What changed?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-       DAUGHTER’S STATUS (§6)                   OTHER CHANGES
-      Coparcener by birth, even          §6(4): no pious duty alone
-     after marriage. Same rights      for new debts. Older debts saved.
-      and liabilities as a son.        §23: no special wait to divide
-    May seek partition and leave        the home. §24: remarriage bar
-         her share by will.             for specified widows removed.
+**Does marriage take away Priya’s birthright?** Ram is a Mitakshara coparcener. The farm is still undivided. Compare his son Raj with his married daughter Priya.
 
-                                    ▼
-         Vineeta Sharma: father need not be alive on that date.
-        Preserve protected transactions before 20 December 2004.
-      On death: calculate the share, then apply will or succession.
+```text
+      9 SEPTEMBER 2005
+      Amended Section 6
+              │
+      ┌───────┴────────┐
+      ↓                ↓
+     RAJ             PRIYA
+     Son       Married daughter
+      ↓                ↓
+ Coparcener       Coparcener
+  by birth         by birth
+      ↓                ↓
+  May seek         May seek
+  partition        partition
+      │                │
+      └───────┬────────┘
+              ↓
+Equal rights and liabilities
+Each may leave a share by will
 ```
+
+**Vineeta Sharma:** The father need not have been alive on 9 September 2005. The amendment does not undo qualifying transactions or partitions made before 20 December 2004. Neither child owns a particular field before division.
+
+**Other changes:** Section 6(4) ends recovery based only on pious obligation for new debts, subject to the saving for earlier debts. The amendment removed Sections 4(2), 23 and 24, expanded Class I and clarified Section 30.
 
 ## Examination answer · 197 words
 
@@ -593,27 +628,25 @@ What happens if someone leaves no will, or a will covering only some property?
 
 **One-tree revision · 4.5**
 
+**One death, two routes.** Ram’s valid will leaves his own house to his friend Ravi. It says nothing about his ₹8 lakh bank balance and has no clause covering the rest. His widow and daughter Priya are the only heirs.
+
 ```text
-             Check each asset after debts and joint shares.
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-        VALID WILL COVERS IT              NO EFFECTIVE GIFT BY WILL
-          Follow the will.             That asset passes by intestacy.
-
-                                    ▼
-          A partial will can lead to both routes in one estate.
-                    For the intestate part, who died?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-            MAN (§§8–13)                       WOMAN (§§15–16)
-       Class I → II → agnates        Check inherited source exceptions,
-             → cognates                    then the general order.
-
-                                    ▼
-           Check eligibility and branch shares. No heir → §29.
+            RAM DIES
+Which assets does the will cover?
+                │
+        ┌───────┴───────┐
+        ↓               ↓
+      HOUSE       BANK ACCOUNT
+  Named in will    Not covered
+        │               │
+        ↓               ↓
+   Section 30     Sections 8–10
+        ↓               ↓
+   Ravi takes     Widow ₹4 lakh
+    the house     Priya ₹4 lakh
 ```
+
+**Partial intestacy:** The house passes under the will. The bank balance passes under the Act. For a man, use Sections 8–13. For a woman, check Sections 15–16 and the source of inherited property. Section 29 applies only if no heir qualifies.
 
 ## Examination answer · 174 words
 
@@ -1016,24 +1049,30 @@ What was X’s share just before death? What does each survivor receive separate
 
 **One-tree revision · 4.6A**
 
-```text
-          Savada · ₹1 crore net · four survivors W, S1, S2, D1
-               W = widow; S1 and S2 = sons; D1 = daughter.
-           Assume wife shares at partition and no other heirs.
-                         Which kind of property?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-     JOINT · STATED ASSUMPTIONS              SEPARATE · CONTRAST
-       §6: X, W, S1, S2 and D1              No assumed partition.
-         each take ₹20 lakh.           All ₹100 lakh passes to heirs.
-      Only X’s ₹20 lakh passes.
-       §10: each adds ₹5 lakh.          §10: each inherits ₹25 lakh.
+**Savada: Why do the four survivors receive the same amount by two different routes?** Assume ₹1 crore net, no will and no other heirs. W is X’s widow, S1 and S2 are his sons, and D1 is his daughter. These are alternative calculations.
 
-                                    ▼
-          Both give ₹25 lakh each here, for different reasons.
-       Recalculate if heirs, prior partition or ownership change.
+```text
+          X DIES · ₹100 LAKH
+            What did X own?
+                   │
+         ┌─────────┴──────────┐
+         ↓                    ↓
+  JOINT PROPERTY      SEPARATE PROPERTY
+     Section 6          Sections 8–10
+         ↓                    ↓
+Assume five shares      No partition
+ X, W, S1, S2, D1       X alone owned
+   ₹20 lakh each          ₹100 lakh
+         │                    │
+         ↓                    ↓
+ Only X’s ₹20 lakh      All ₹100 lakh
+  passes to four       passes to four
+         ↓                    ↓
+ Each adds ₹5 lakh    Each inherits 1/4
+  Total: ₹25 lakh      Total: ₹25 lakh
 ```
+
+**Check:** W, S1, S2 and D1 each finish with **₹25 lakh**. In the joint-property example, W receives a share at the assumed partition under the rule used here. Marriage alone does not make her a coparcener. A different family or earlier partition can change the figures.
 
 ## Examination answer · 417 words
 
@@ -1113,28 +1152,26 @@ When no Class I heir survives, do all other relatives divide equally?
 
 **One-tree revision · 4.7**
 
+**Can Raj and Priya inherit if their father is alive?** Their brother Amit dies without a will, leaving ₹8 lakh and no Class I heir. Raj and Priya, his full brother and sister, are the only people in Class II, Entry II. Compare two alternatives.
+
 ```text
-                No Class I heir → check Class II in order
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-           FATHER ELIGIBLE                   NO ELIGIBLE FATHER
-         Entry I takes all.            Try Entries II to IX in order.
-     Later entries get nothing.     First eligible entry shares equally.
-
-                                    ▼
-              No Class II → trace blood or adoptive links.
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-            AGNATES FIRST                       COGNATES NEXT
-           All links male.                A female link; no agnate.
-
-                                    ▼
-       Within each group: fewer degrees up wins; then fewer down.
-        Count each generation. A tie means they inherit together.
-               No qualifying relation → Government (§29).
+          AMIT’S ₹8 LAKH
+      Is his father eligible?
+                 │
+        ┌────────┴─────────┐
+        ↓                  ↓
+       YES                NO
+     Entry I           Entry II
+        │                  │
+        ↓                  ↓
+Father takes all    Siblings share
+     ₹8 lakh            equally
+        ↓                  ↓
+     Raj ₹0           Raj ₹4 lakh
+    Priya ₹0         Priya ₹4 lakh
 ```
+
+**Father eligible:** he takes ₹8 lakh. **Father absent and no other earlier heir:** Raj and Priya take ₹4 lakh each. Under Sections 9 and 11, stop at the first eligible entry. If Class II is empty, consider agnates, then cognates. Within each category, fewer degrees up win, then fewer down. A tie means sharing. Only if no heir qualifies does Section 29 apply.
 
 ## Examination answer · 168 words
 
@@ -1193,22 +1230,27 @@ Does a document saying “for life” always prevent full ownership?
 
 **One-tree revision · 4.8**
 
-```text
-           Woman possesses property · what gave her the right?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-       EXISTING RIGHT (§14(1))           NEW LIMITED GRANT (§14(2))
-      Example: land settles an            A will, gift, instrument,
-     existing maintenance claim.       decree, order or award creates
-    A restriction alone does not          a new restricted estate.
-      defeat the earlier right.        No earlier right is recognised.
-           FULL OWNERSHIP                 RESTRICTION CAN CONTINUE
+**The document says “for life”. Does Meera still become the full owner?** Compare two ways she might receive and possess the same field.
 
-                                    ▼
-      Tulasamma: check the real basis of the grant, not its label.
-             Possession without a legal basis is not enough.
+```text
+             MEERA RECEIVES LAND
+              Why was it given?
+                      │
+          ┌───────────┴───────────┐
+          ↓                       ↓
+     MAINTENANCE              NEW GIFT
+Existing legal right      No earlier right
+          ↓                       ↓
+Settlement satisfies    Gift expressly grants
+     that right           only lifetime use
+          │                       │
+          ↓                       ↓
+    Section 14(1)           Section 14(2)
+          ↓                       ↓
+   Full ownership         Limit can remain
 ```
+
+**Tulasamma:** Look at what the document actually does. If it recognises an existing maintenance right, the words “for life” alone do not settle the issue. Occupation without a legal basis is not enough either.
 
 ## Examination answer · 176 words
 
@@ -1274,26 +1316,28 @@ Who inherits her earnings if she dies without a will? Can inherited property go 
 
 **One-tree revision · 4.9**
 
-```text
-              Woman dies without a will · check each asset
-            Any living child or child of a predeceased child?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-            YES → GROUP 1                NO → CHECK SOURCE (§15(2))
-     Husband and living children        Inherited from either parent
-        each take one share.                  → father’s heirs.
-     Each late child’s children           Inherited from husband or
-     split their parent’s share.        his father → husband’s heirs.
+**Priya dies without a will.** Her husband died earlier. She leaves no child or child of a predeceased child. Her father’s and husband’s heirs are available. Follow each asset separately.
 
-                                    ▼
-           For all other assets use the first eligible group:
-         1. Husband and children, including qualifying branches
-              2. Husband’s heirs → 3. Her parents together
-            4. Father’s heirs → 5. Mother’s heirs → none: §29
-        §16: identify a relative’s heirs as if that relative died
-       without a will just after her. Do not use the earlier date.
+```text
+               PRIYA’S ₹60 LAKH
+            Where did it come from?
+                       │
+      ┌────────────────┼──────────────────┐
+      ↓                ↓                  ↓
+  ₹10 lakh         ₹20 lakh           ₹30 lakh
+ Saved from     Inherited from     Inherited from
+ her salary       her mother         her husband
+      ↓                ↓                  ↓
+Section 15(1)  Section 15(2)(a)   Section 15(2)(b)
+      │                │                  │
+      ↓                ↓                  ↓
+  Husband’s        Father’s           Husband’s
+    heirs            heirs              heirs
 ```
+
+**Result:** The father’s heirs receive ₹20 lakh, even though the property came from Priya’s mother. The husband’s heirs receive ₹10 lakh + ₹30 lakh = ₹40 lakh. Section 16 identifies each relative’s heirs as if that relative died without a will immediately after Priya.
+
+**Change one fact:** If Priya left one living daughter and no other first-group heir, the daughter would take all ₹60 lakh. The source exceptions would not apply.
 
 ## Examination answer · 196 words
 
@@ -1565,30 +1609,30 @@ This question combines two laws:
 
 **One-tree revision · 4.9A**
 
+**Does adoption reopen the husband’s estate?** Priya inherits ₹12 lakh outright in 2002. She validly adopts Raj in 2010. Section 12(c) of the Hindu Adoptions and Maintenance Act protects ownership that has already passed to her.
+
 ```text
-           2002 · Widow inherits outright → her property (§14)
-                     2010 · Was the adoption valid?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-                 NO                                  YES
-    No inheritance as an adopted        §12: son from adoption date.
-         son on that basis.             No reopening the 2002 estate.
-
-                                    ▼
-                    When she dies, what remains hers?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-         SOLD OR GIFTED AWAY                     STILL OWNED
-       Not part of her estate.             Valid will → follow it.
-                                          No will → check §§15–16.
-
-                                    ▼
-       Surviving adopted son → Group 1 with other eligible heirs.
-         If sole heir in that group, he takes all. No qualifying
-       child or grandchild → husband’s heirs for that inheritance.
+         2002 · PRIYA OWNS ₹12 LAKH
+                      ↓
+         2010 · RAJ BECOMES HER SON
+          Priya keeps all ₹12 lakh
+                      ↓
+              Priya dies later
+                      │
+       ┌──────────────┼─────────────┐
+       ↓              ↓             ↓
+  Asset sold     Still hers    Still hers
+or gifted away   Valid will      No will
+       │              │             │
+       ↓              ↓             ↓
+   No longer     Will covers   Raj is sole
+     hers         the asset   Group 1 heir
+       ↓              ↓             ↓
+  Raj cannot     Follow the     Raj gets
+  inherit it        will        ₹12 lakh
 ```
+
+**The date matters:** Adoption makes Raj a son, not a co-owner. If Priya later dies without a will leaving only Raj and a daughter in Group 1, each inherits ₹6 lakh of the ₹12 lakh under Sections 15–16. If she leaves no child or child of a predeceased child, the property inherited from her husband passes on intestacy to his heirs.
 
 ## Examination answer · 435 words including the illustration and case
 
@@ -1826,23 +1870,31 @@ How does the Act settle competing claims, uncertain deaths and a sale by one hei
 
 **One-tree revision · 4.10**
 
-```text
-               Who takes, in what shares, and who can buy?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-           RANK AND SHARES                        SURVIVAL
-     §18: full beats half blood          §20: conceived at death and
-      only if otherwise equal.         born alive → count from death.
-    §19: separate shares by head        §21: uncertain order of death
-    unless a branch rule applies.       → younger presumed to survive
-     No automatic survivorship.           unless proved otherwise.
+**Ram’s shop passes to his only heirs, Raj and Priya.** Raj wants to sell his share to an outsider. Who owns what, and who can buy first?
 
-                                    ▼
-§22: two or more Class I heirs inherit immovable property or a business.
-        One proposes transfer → others have priority to acquire.
-         Price disputed → court. Several buyers → highest offer.
+```text
+     RAM DIES WITHOUT A WILL
+  Section 19 · Separate shares
+                │
+        ┌───────┴────────┐
+        ↓                ↓
+       RAJ             PRIYA
+       Son           Daughter
+        ↓                ↓
+    Owns 1/2         Owns 1/2
+        ↓                ↓
+  Wants to sell    Has priority
+    his half      to buy his half
+        │                │
+        └───────┬────────┘
+                ↓
+           Section 22
+Priya can buy before an outsider
 ```
+
+**Section 22:** Priya has a preferential right to buy, not a free transfer. If they disagree on price, the court can decide. If several qualifying heirs want to buy, the highest offer has priority.
+
+**Before dividing:** Section 18 prefers full blood over half blood only in otherwise equal relationships. Section 20 counts an already conceived child later born alive. Section 21 presumes the younger survived if the order of death is uncertain, unless proved otherwise.
 
 ## Examination answer · 183 words
 
@@ -1918,26 +1970,50 @@ Remember that Sections 25 and 26 provide the grounds of disqualification, wherea
 
 **One-tree revision · 4.10A**
 
-```text
-                   Is the proposed heir disqualified?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-      MURDER OR ABETMENT (§25)                CONVERSION (§26)
-      Bars inheritance from the        Conversion alone is not a bar.
-    victim or the succession the       Children born after conversion
-      killing aimed to advance.         and their descendants cannot
-                                        inherit from Hindu relatives
-                                     unless Hindu when succession opens.
+**Who inherits Ram’s ₹12 lakh?** Ram is Hindu and dies without a will. The ₹12 lakh is his net separate property. Neha is the only child of another daughter who died before Ram. Before Neha was born, her mother converted from Hinduism to another religion. Assume there are no other heirs or branches.
 
-                                    ▼
-         Bar applies → treat as dead before the intestate (§27).
-       Recalculate under the Act; do not simply pass on the share.
-       No bar → apply normal priority. Disease or disability alone
-                     does not exclude an heir (§28).
+```text
+                  RAM DIES WITHOUT A WILL
+                         ₹12 LAKH
+                             │
+    ┌───────────┬────────────┼────────────┬───────────┐
+    ↓           ↓            ↓            ↓           ↓
+  WIDOW        RAJ         NEHA         AMIT        PRIYA
+  Wife         Son     Granddaughter     Son      Daughter
+    ↓           ↓            ↓            ↓           ↓
+ Class I    Murdered    Born after     Abetted    Physical
+  heir         Ram      conversion;  the murder  disability
+    │           │        not Hindu        │           │
+    │           │      when Ram dies      │           │
+    ↓           ↓            ↓            ↓           ↓
+ No bar    Section 25   Section 26   Section 25  Section 28
+    ↓           ↓            ↓            ↓           ↓
+Eligible     Barred       Barred       Barred     Eligible
+    │           │            │            │           │
+    │           └────────────┼────────────┘           │
+    │                   Section 27                    │
+    │            Treat all three as having            │
+    │                 died before Ram                 │
+    │           ┌────────────┼────────────┐           │
+    ↓           ↓            ↓            ↓           ↓
+ ₹6 lakh       ₹0           ₹0           ₹0        ₹6 lakh
+   50%         0%           0%           0%          50%
 ```
 
-## Examination answer · 437 words including the illustration and case
+**Section 27 explains the effect, not a new reason for exclusion.** Treat Raj, Neha and Amit as if they died before Ram. Under Sections 8–10, only the widow and Priya share the ₹12 lakh: **₹6 lakh each**.
+
+**Remember the sections through the family**
+
+| Person and rule | Share |
+| --- | ---: |
+| **Widow** · Class I heir. No disqualification applies. | ₹6 lakh |
+| **Raj · Section 25** · *Hatya ki.* He murdered Ram. | ₹0 |
+| **Neha · Section 26** · *Dharam badalne ke baad janmi, Ram ki maut par Hindu nahi thi.* She was born after her mother converted and was not Hindu when Ram died. | ₹0 |
+| **Amit · Sections 25 and 27** · *Hatya mein madad ki, pehle hi mara hua maano.* He helped Raj commit the murder. Section 25 bars him; Section 27 treats him as having died before Ram. | ₹0 |
+| **Priya · Section 28** · *Bimari se haq nahi jaata.* Illness or disability does not take away her right. | ₹6 lakh |
+| **Total** | **₹12 lakh** |
+
+## Examination answer · 449 words including the illustration and case
 
 ### 1. Meaning of Disqualification
 
@@ -1989,28 +2065,33 @@ The 2005 amendment also removed **Section 24**, which had disqualified certain w
 
 ### 6. Illustration
 
-Ram dies without a will, leaving ₹12 lakh in separate property. His widow, son Raj and daughter Priya are the only potential heirs.
+Ram dies intestate, leaving ₹12 lakh. Section 25 bars his sons Raj for murder and Amit for abetment.
 
-Raj murdered Ram. Priya has a disability.
+His granddaughter Neha was born after her late mother converted. She was not Hindu when Ram died. Section 26 bars her.
 
-Raj is barred under Section 25. Priya remains eligible under Section 28.
-
-Applying Section 27, the widow and Priya receive ₹6 lakh each.
+Section 27 treats all three as having died before Ram. Priya’s disability is no bar under Section 28. She and Ram’s widow get ₹6 lakh each.
 
 ```text
-  Ram dies · ₹12 lakh
-  ├─ Widow → eligible
-  ├─ Raj (son)
-  │  Murdered Ram
-  │  Section 25: barred
-  └─ Priya (daughter)
-     Has a disability
-     Section 28: no bar
-
- Section 27 · Recount
-      ┌─────┴─────┐
-    Widow       Priya
-   ₹6 lakh     ₹6 lakh
+   RAM · ₹12 lakh
+          │
+   ┌──────┴──────┐
+   ↓             ↓
+Raj, Amit       Neha
+Section 25   Section 26
+   │             │
+   └──────┬──────┘
+          ↓
+     Section 27
+ Count all three as
+ dying before Ram
+          ↓
+   Who is left?
+   ┌──────┴──────┐
+   ↓             ↓
+ Widow         Priya
+Class I     Section 28
+   ↓             ↓
+₹6 lakh       ₹6 lakh
 ```
 
 ### 7. Landmark Case — Vellikannu v. R. Singaperumal (2005)
@@ -2155,24 +2236,35 @@ Who does the law prevent from inheriting? Which personal conditions make no diff
 
 **One-tree revision · 4.10B**
 
-```text
-                   Is the proposed heir disqualified?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-      MURDER OR ABETMENT (§25)                CONVERSION (§26)
-      Bars inheritance from the        Conversion alone is not a bar.
-    victim or the succession the       Children born after conversion
-      killing aimed to advance.         and their descendants cannot
-                                        inherit from Hindu relatives
-                                     unless Hindu when succession opens.
+**Five people, two shares.** Ram dies without a will. His net separate property is ₹12 lakh. Neha is the only child of Ram’s deceased daughter, who converted from Hinduism before Neha’s birth. No other heirs or branches exist.
 
-                                    ▼
-         Bar applies → treat as dead before the intestate (§27).
-       Recalculate under the Act; do not simply pass on the share.
-       No bar → apply normal priority. Disease or disability alone
-                     does not exclude an heir (§28).
+```text
+                    RAM DIES · NO WILL
+                         ₹12 LAKH
+                             │
+    ┌───────────┬────────────┼────────────┬───────────┐
+    ↓           ↓            ↓            ↓           ↓
+  WIDOW        RAJ         NEHA         AMIT        PRIYA
+  Wife         Son     Granddaughter     Son      Daughter
+    ↓           ↓            ↓            ↓           ↓
+ Class I    Murdered    Born after     Abetted    Physical
+  heir         Ram      conversion;  the murder  disability
+    │           │        not Hindu        │           │
+    │           │      when Ram dies      │           │
+    ↓           ↓            ↓            ↓           ↓
+ No bar    Section 25   Section 26   Section 25  Section 28
+    ↓           ↓            ↓            ↓           ↓
+Eligible     Barred       Barred       Barred     Eligible
+    │           │            │            │           │
+    │           └────────────┼────────────┘           │
+    │          Section 27: treat these three          │
+    │            as having died before Ram            │
+    │           ┌────────────┼────────────┐           │
+    ↓           ↓            ↓            ↓           ↓
+ ₹6 lakh       ₹0           ₹0           ₹0        ₹6 lakh
 ```
+
+**Section 25** bars Raj for murder and Amit for helping him. **Section 26** bars Neha because she was born after the conversion and was not Hindu when Ram died. **Section 27** treats all three as having died before Ram. **Section 28** protects Priya’s right despite her disability. The widow and Priya each receive **₹6 lakh**.
 
 ## Examination answer · 198 words including the illustration and case
 
@@ -2206,19 +2298,19 @@ Only a ground recognised by law can disqualify an heir.
 
 ### Illustration
 
-A parent dies without a will. The son is proved to have murdered that parent. The daughter has a disability. Only the son is barred on these facts.
+**Change just one fact:** What if Neha was Hindu when Ram died? Section 26 would not bar her. As the only child of Ram’s deceased daughter, Neha would take her mother’s branch share. Raj and Amit would still be barred.
 
 ```text
- Parent dies intestate
-   ┌────────┴───────┐
-  Son           Daughter
- Murdered       Has a
- parent         disability
-   ↓               ↓
- Section 25    Section 28
- Barred        No bar
-
- Section 27 → Recount
+NEHA IS HINDU WHEN RAM DIES
+Section 26 does not bar her
+             ↓
+ ₹12 lakh in three shares
+             │
+    ┌────────┼────────┐
+    ↓        ↓        ↓
+  Widow    Priya    Neha
+    ↓        ↓        ↓
+ ₹4 lakh  ₹4 lakh  ₹4 lakh
 ```
 
 **Hindi cue:** Hatya par rok, bimari par nahi. (Murder excludes; illness alone does not.)
@@ -2245,25 +2337,25 @@ When can the government take property left without a will? Which debts must it h
 
 **One-tree revision · 4.11**
 
-```text
-          §29 · Does anyone qualify for the intestate property?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-                 MAN                                WOMAN
-         Class I → Class II              Check source exceptions and
-        → agnates → cognates             the five groups under §15.
+**Does the Government take Amit’s house just because he had no spouse or children?** Amit dies without a will. There is no Class I heir and his father died earlier. Compare two possible searches for heirs.
 
-                                    ▼
-           Has the absence of all qualified heirs been proved?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-                 NO                                  YES
-       An eligible heir takes.           Government takes the estate
-    Missing close relatives alone         with the obligations and
-        do not prove escheat.           liabilities binding an heir.
+```text
+              AMIT’S HOUSE
+          Section 29 · Escheat
+                    │
+         ┌──────────┴──────────┐
+         ↓                     ↓
+   SISTER FOUND          NO HEIR FOUND
+Only eligible heir    All classes checked
+         ↓                     ↓
+Class II, Entry II      Absence proved
+         │                     │
+         ↓                     ↓
+  Priya inherits       Government takes
+     the house         with liabilities
 ```
+
+**A missing relative is not proof of escheat.** For a man, check Class I, Class II, agnates and cognates. For a woman, apply Sections 15–16, including any source exception. Only if no qualified heir exists does the Government take, subject to the obligations that would bind an heir.
 
 ## Examination answer · 170 words
 
@@ -2322,21 +2414,27 @@ Can a child born after someone dies without a will still inherit from that perso
 
 **One-tree revision · 4.12**
 
-```text
-            §20 · Was the child already in the womb at death?
-         If not → no claim under §20. If yes → reserve a share.
-                     Was the child later born alive?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-             BORN ALIVE                        NOT BORN ALIVE
-     Treat as born before death.             No share under §20.
-    Share vests from that death.          Divide among other heirs.
+**Ram leaves ₹12 lakh in separate property, a pregnant widow and a daughter, Priya.** He dies without a will. The baby was already conceived. Assume no other heirs and wait for the birth before fixing the shares.
 
-                                    ▼
-          Born alive but dies later → the share passes through
-         the child’s own estate, not back to the original pool.
+```text
+            SECTION 20
+     Was the baby born alive?
+                 │
+        ┌────────┴─────────┐
+        ↓                  ↓
+       YES                NO
+ Count the baby     No share under
+from Ram’s death      Section 20
+        │                  │
+        ↓                  ↓
+  Three shares        Two shares
+        ↓                  ↓
+  Widow ₹4 lakh      Widow ₹6 lakh
+  Priya ₹4 lakh      Priya ₹6 lakh
+  Baby ₹4 lakh          Baby ₹0
 ```
+
+**Born alive:** three shares of ₹4 lakh. **Not born alive:** two shares of ₹6 lakh. If the baby is born alive and dies later, the baby’s ₹4 lakh passes through the baby’s own estate. Do not divide Ram’s property again.
 
 ## Examination answer · 159 words
 
@@ -2392,22 +2490,24 @@ Who owns a woman’s personal valuables if relatives hold them for safekeeping?
 
 **One-tree revision · 4.13**
 
-```text
-             Who owns the item? Check the giver’s intention.
-        Sources: family gifts, wedding gifts and later presents.
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-         GIVEN TO HER ALONE              GIVEN TO BOTH OR ONLY LENT
-      Gifts before, at or after            A joint gift is shared.
-     marriage may be Stridhana.        A loan does not transfer title.
-   She controls her own property.    Possession alone is not ownership.
+**Priya’s necklace is in her husband’s locker.** Does that make him the owner? Look at what her aunt intended when she handed it over.
 
-                                    ▼
-        If entrusted to her husband or his family, it stays hers.
-            Dishonest misuse after entrustment can amount to
-                criminal breach of trust (Pratibha Rani).
+```text
+           WHO OWNS THE NECKLACE?
+                      │
+      ┌───────────────┼────────────────┐
+      ↓               ↓                ↓
+ “For Priya”   “For you both”   “Wear it today”
+      ↓               ↓                ↓
+ Gift to her     Gift to the     Loan for the
+    alone          couple           wedding
+      │               │                │
+      ↓               ↓                ↓
+  Stridhana      They share      Aunt remains
+Priya owns it     ownership        the owner
 ```
+
+**Pratibha Rani:** Keeping Priya’s jewellery for her does not transfer ownership. If she entrusted it to someone who then dishonestly used it as their own, that may amount to criminal breach of trust.
 
 ## Examination answer · 160 words
 
@@ -2470,21 +2570,26 @@ How did a traditional limited estate differ from ownership under Section 14?
 
 **One-tree revision · 4.15**
 
-```text
-                Did the woman own the property outright?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-     TRADITIONAL LIMITED ESTATE               MODERN RULE (§14)
-    Widow’s estate was one form.        Possession under an existing
-     Use and income during life;       right usually gives full title.
-    transfer for legal necessity     She may sell, gift or make a will.
-      or benefit of the estate.         A fresh restricted grant may
-    Then original owner’s heirs.        remain limited under §14(2).
+**What may a widow do with the field?** Compare a traditional limited estate with Meera’s outright inheritance in 2002.
 
-                                    ▼
-          Do not treat widowhood itself as a restriction today.
+```text
+               MEERA AND THE FIELD
+                        │
+           ┌────────────┴────────────┐
+           ↓                         ↓
+      TRADITIONAL           MODERN INHERITANCE
+    Limited estate             Section 14(1)
+           │                         │
+           ↓                         ↓
+    May use income              Full owner
+  Transfer restricted       May sell or gift it
+           ↓                         ↓
+     On her death         If still hers at death
+  normally reverts to        her valid will or
+original owner’s heirs      succession applies
 ```
+
+**Widowhood itself does not limit ownership.** Under the old law, necessity or benefit to the estate could justify a transfer. Today, a genuinely new restricted grant may still be limited under Section 14(2).
 
 ## Examination answer · 169 words
 
@@ -2541,27 +2646,26 @@ How much property can someone leave by will, especially in a joint family?
 
 **One-tree revision · 4.17**
 
+**Ram, the Karta, writes: “I leave the whole farm to my friend.”** He manages the farm, but the family owns it jointly. Assume Ram’s transferable share at death is one-third and the will is otherwise valid.
+
 ```text
-            §30 · Can the maker leave this property by will?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-      TRANSFERABLE OWN INTEREST            SOMEONE ELSE’S INTEREST
-      Separate property or the           No power merely because the
-     maker’s coparcenary share.           maker manages the family.
-     Calculate that share first.      Other members keep their shares.
-
-                                    ▼
-           Does a valid will dispose of the maker’s interest?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-                 YES                                 NO
-     Beneficiary takes at death.         Uncovered part → intestacy.
-
-                                    ▼
-        A will gives no present title and can be revoked in life.
+       FARM WORTH ₹9 LAKH
+  Section 30 · Whose interest?
+                │
+       ┌────────┴─────────┐
+       ↓                  ↓
+  RAM’S SHARE      OTHERS’ SHARES
+ 1/3 = ₹3 lakh      2/3 = ₹6 lakh
+       │                  │
+       ↓                  ↓
+ His to leave         Not Ram’s
+    by will            to give
+       ↓                  ↓
+Friend can take     Other members
+ this interest    keep their rights
 ```
+
+**Management is not ownership.** Ram cannot will away the other members’ ₹6 lakh interest. His will gives his friend no present right to a specific field. Ram may revoke it while competent. Any part of Ram’s estate not covered by a valid will passes by intestacy.
 
 ## Examination answer · 176 words
 
@@ -2618,30 +2722,31 @@ What turns a written wish into an effective ordinary will?
 
 **One-tree revision · 4.18**
 
+**Must both witnesses be in the room together?** Meera, an adult of sound mind (Section 59), understands her ordinary will and signs freely. She meets two witnesses separately. Each signs as a witness in her presence.
+
 ```text
-        Ordinary will · does it express a free, informed choice?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-                 NO                                  YES
-     Incapacity or coercion can        Adult of sound mind understands
-      defeat the affected gift.           what the will does (§59).
-
-                                    ▼
-          §63: maker signs or marks, or directs another to sign
-         in the maker’s presence. At least two witnesses attest.
-           Each sees the act or gets personal acknowledgment.
-        Each signs in the maker’s presence; they may sign apart.
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-           PROOF IN COURT                IF NO WITNESS IS AVAILABLE
-     Normally call at least one         Use the statutory alternative
-    available attesting witness.      proof rules. Explain suspicions.
-
-                                    ▼
-               Registration alone does not replace proof.
+            MEERA’S WILL
+  Indian Succession Act, Section 63
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+     MORNING             EVENING
+      Asha                Ravi
+        ↓                   ↓
+   Sees Meera        Meera confirms
+  sign the will     her own signature
+        │                   │
+        ↓                   ↓
+    Signs in            Signs in
+Meera’s presence    Meera’s presence
+        │                   │
+        └─────────┬─────────┘
+                  ↓
+   Two witnesses, different times
+     The attestation rule is met
 ```
+
+**Both acts count.** Asha saw the signature being made. Ravi received Meera’s personal acknowledgment. They need not sign together. To prove the will in court, normally call at least one available, competent attesting witness and explain suspicious circumstances. Registration alone is not proof. If no attesting witness can be found, check the alternative proof rules.
 
 ## Examination answer · 182 words
 
@@ -2701,29 +2806,28 @@ How can a will benefit a future child without delaying ownership beyond the lega
 
 **One-tree revision · 4.20**
 
+**Ram’s will pays Priya the rent for life.** Her first child is not yet born when Ram dies but is born during Priya’s lifetime. Compare two possible clauses for the same house.
+
 ```text
-          Will · was the beneficiary alive when the maker died?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-                 YES                                 NO
-       Ordinary bequest rules.          Check the prior interest and
-      Unborn when written alone         the time allowed for vesting.
-      does not defeat the gift.
-
-                                    ▼
-         After a prior interest, what does the future child get?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-           WHOLE REMAINDER                  ONLY A LIFE INTEREST
-        Passes the §113 test.                    Fails §113.
-
-                                    ▼
-         §114: lives in being at death plus permitted minority.
-            The beneficiary must exist when those lives end.
-          Too remote → void. Also check dependent gifts (§116).
+ WILL TAKES EFFECT AT RAM’S DEATH
+                 ↓
+   Priya receives rent for life
+                 ↓
+   What does her child get next?
+                 │
+        ┌────────┴─────────┐
+        ↓                  ↓
+Entire remaining     Only another
+    interest         life interest
+        │                  │
+        ↓                  ↓
+   Section 113        Section 113
+        ↓                  ↓
+Passes this test    Fails this test
+Check timing too      Not enough
 ```
+
+**Section 114:** The right must become fixed within the permitted time. Count the relevant lifetimes of people alive at Ram’s death and any permitted period of minority. The beneficiary must exist when those lifetimes end. A dependent later gift may also fail under Section 116. Being unborn when the will was written is not by itself fatal.
 
 ## Examination answer · 180 words
 
@@ -2781,24 +2885,26 @@ When does ownership pass during life, and can the giver change their mind?
 
 **One-tree revision · 4.21**
 
-```text
-          Gift · existing property, voluntary, no consideration
-         No authority to give or no timely acceptance → no gift.
-          Accept during donor’s life while the donor can give.
-                         Which form is required?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-         IMMOVABLE PROPERTY                   MOVABLE PROPERTY
-    Registered instrument signed          Delivery or a registered
-      by or for donor, attested            instrument under §123.
-     by at least two witnesses.
+**Ram offers Priya a watch and a field as gifts.** He owns both, acts freely and asks for nothing in return. Priya accepts during his lifetime while he is capable of giving. Does handing something over complete each gift?
 
-                                    ▼
-         §126: agreed event beyond donor’s sole will or a legal
-           ground for rescission → revocation may be possible.
-                  A change of mind alone is not enough.
+```text
+    GIFTS · SECTIONS 122 AND 123
+      Transfer of Property Act
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+      WATCH               FIELD
+     Movable            Immovable
+        ↓                   ↓
+  Ram hands it       Ram hands over
+    to Priya          only the key
+        │                   │
+        ↓                   ↓
+  Delivery can        No valid gift
+complete the gift   of the field yet
 ```
+
+**For the field:** A registered instrument must be signed by or for Ram and attested by at least two witnesses. A movable can also pass by registered instrument. Under Section 126, a valid agreed event outside Ram’s sole control or a legal ground for cancelling the transaction may allow revocation. A change of mind alone does not.
 
 ## Examination answer · 175 words
 
@@ -2877,23 +2983,27 @@ The main difference is **when ownership passes.**
 
 **One-tree revision · 4.21A**
 
-```text
-                        When does ownership pass?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-             NOW → GIFT                        AT DEATH → WILL
-    Existing property; voluntary,       Maker retains title in life.
-       without consideration.          No lifetime acceptance needed.
-   Acceptance during donor’s life.    Ordinary will: signature or mark
-      Land: registered deed and          and at least two witnesses.
-      two attesting witnesses.             Registration optional.
-     Revocation limited by §126.         Revocable while competent.
+**Ram wants Priya to have his ₹50 lakh house, but he wants to live there for life.** Compare two valid documents. Ask when ownership passes, not when Priya moves in.
 
-                                    ▼
-      Keeping lifetime use does not alone turn a gift into a will.
-         Check when title passes, not the name of the document.
+```text
+          RAM’S ₹50 LAKH HOUSE
+                    │
+         ┌──────────┴───────────┐
+         ↓                      ↓
+     GIFT NOW             ORDINARY WILL
+  Registered deed        Properly signed
+   Two witnesses          Two witnesses
+   Priya accepts      Registration optional
+         │                      │
+         ↓                      ↓
+ Priya owns it now     Ram owns it in life
+   Ram keeps the      Priya takes at death
+right to live there    if the will stands
+         ↓                      ↓
+Revocation limited      Revocable in life
 ```
+
+**Possession can wait even when ownership passes now.** For a gift of the house, Ram must sign the deed or have it signed on his behalf. The deed needs registration, at least two attesting witnesses and timely acceptance from Priya while Ram is alive and capable of giving. Revocation is limited by Section 126. For an ordinary will, two witnesses must attest, but Priya need not accept during Ram’s life. Ram can change the will while competent.
 
 ## Examination answer · 198 words including the case
 
@@ -3092,29 +3202,31 @@ What is the difference between giving future property and giving existing proper
 
 **One-tree revision · 4.22**
 
+**Ram transfers land during his lifetime.** He gives Priya the right to use it for life and wants to benefit her future child. The child is later born while Priya is alive. Compare two ways to write the settlement.
+
 ```text
-                Transfer during life for an unborn child
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-     DIRECT GIFT TO UNBORN CHILD             PRESENT SETTLEMENT
-    No existing recipient to take        Create a prior interest for
-      the gift directly today.             a living person first.
-
-                                    ▼
-           For a settlement, what follows the prior interest?
-                                    │
-                  ┌─────────────────┴─────────────────┐
-                  ▼                                   ▼
-           WHOLE REMAINDER                  ONLY A LIFE INTEREST
-      Meets §13. Check §14 too.                  Fails §13.
-
-                                    ▼
-          Vesting must fit lives in being at transfer plus the
-                permitted minority. Too remote → invalid.
-          §20: unless the terms say otherwise, the right vests
-                at birth, even if possession comes later.
+      TRANSFER NOW, NOT BY WILL
+                  ↓
+      Priya has a life interest
+                  ↓
+   What follows under Section 13?
+                  │
+        ┌─────────┴──────────┐
+        ↓                    ↓
+ Child gets the       Child gets only
+ whole remainder     another life term
+        │                    │
+        ↓                    ↓
+Passes Section 13    Fails Section 13
+        ↓                    ↓
+ Right normally     Child was not given
+ vests at birth     the whole remainder
+        ↓                    ↓
+Possession after     That limited gift
+   Priya dies       cannot take effect
 ```
+
+**Transfer of Property Act:** A direct gift to a person not yet in existence will not work. Section 14 limits the delay to the relevant lifetimes at the date of transfer plus any permitted minority. Section 20 normally fixes the child’s right at birth, unless the terms show a contrary intention. Possession can come later.
 
 ## Examination answer · 185 words
 
