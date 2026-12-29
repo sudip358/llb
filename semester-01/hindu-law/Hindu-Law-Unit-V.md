@@ -431,6 +431,82 @@ The answer mainly lies in **Sections 6, 8 and 13 of the Hindu Minority and Guard
 
 **One-tree revision · 5.1.2**
 
+**First list the four kinds.** Then explain what Priya may do, what she must do and which transactions require court permission. Raj’s house belongs to him alone.
+
+```text
+        WHO MAY ACT FOR RAJ? · Section 4(b)
+                         │
+     ┌───────────┬───────┴─────┬──────────────┐
+     ↓           ↓             ↓              ↓
+  Natural     By will       By court     Court of Wards
+  The law    Act + will    Court order    Special law
+     │
+   Priya · natural guardian · Sections 6–8
+   Raj is 10 and owns a ₹50 lakh house.
+     │
+     ├─ POWERS · What may she do?
+     │  Arrange care, collect rent, pay tax, repair.
+     ├─ DUTIES · What must she do?
+     │  Ensure food, shelter, schooling and healthcare.
+     │  Protect his house and account for the rent.
+     ├─ CANNOT · Profit from his rent or make him
+     │  personally liable by her promise.
+     └─ COURT PERMISSION FIRST · Section 8(2)
+        Sale, gift, exchange or other transfer;
+        mortgage or charge; lease over 5 years
+        OR ending after Raj’s 19th birthday.
+
+  Section 8(4) · Necessity OR clear benefit to Raj.
+  Section 8(3) · Unauthorised sale? Voidable.
+  Section 13 · Raj’s welfare comes first.
+```
+
+**Summer 2024 Q8:** List the kinds, then concentrate on the natural guardian. **November 2023 Q6:** Explain the authority and limits of each kind. A person appointed to manage property alone does not automatically get custody. Section 11 gives a caregiver no right to sell merely because they care for Raj.
+
+**Case to reuse:** *Githa Hariharan* explains the mother’s authority under Section 6, not the lease rules. [Powers and duties side by side](#guardian-powers-duties) · [Which Act supplies each duty?](#guardian-duty-sections)
+
+## Examination answer · 434 words
+
+### 1. Meaning
+
+Under Section 4 of the Hindu Minority and Guardianship Act, 1956, a minor is a person below eighteen. A guardian may look after the child, manage the child’s property, or do both. Authority depends on the role.
+
+### 2. Kinds of guardians and their authority
+
+1. **Natural guardian:** Authority comes from law. Under Section 6, for a boy or unmarried girl born within marriage, the father comes first and after him the mother. A child under five ordinarily stays with the mother. Custody and legal authority are different.
+   For a boy or unmarried girl born outside marriage, the mother comes first. Section 7 names an adopted minor son’s adoptive father and after him the adoptive mother.
+2. **Testamentary guardian:** An eligible parent appoints this guardian by will. Once the appointment takes effect, Section 9(5) gives the guardian a natural guardian’s powers within the limits of the Act and the will. A guardian appointed only for the house must protect it but cannot claim custody on that basis.
+3. **Court-appointed guardian:** The court appoints or declares a guardian for the child, the property or both. The guardian must follow the order and, if directed, produce property accounts.
+4. **Court of Wards guardian:** A special law confers authority. The guardian must manage the estate within that law and cannot treat the property as personal wealth.
+
+Section 11 deals separately with a **de facto guardian** (actual caregiver). An aunt does not acquire power to sell a child’s land simply by caring for the child.
+
+### 3. Powers of a natural guardian
+
+1. **Ordinary decisions:** Section 8(1) allows necessary or reasonable and proper acts for the child’s benefit. The guardian can arrange treatment, collect rent, pay taxes, repair the house and defend ownership. A promise cannot make the child personally liable.
+2. **Prior permission:** Section 8(2) requires court permission before any sale, gift, exchange, mortgage, charge or other transfer of the child’s separate immovable property. It also covers leases exceeding five years or ending more than one year after majority.
+3. **Safeguards:** Under Section 8(4), the court needs necessity or evident advantage to the child. Under Section 8(3), an unauthorised sale is voidable. The child or someone claiming through the child may challenge it.
+
+### 4. Duties
+
+Ensure safe custody, food, shelter, schooling and medical care. Manage assets carefully, keep accounts and avoid personal gain. If Priya collects rent from Raj’s house, she must account for it and use it for Raj’s benefit.
+
+### 5. Githa Hariharan v. Reserve Bank of India (1999) · Supreme Court
+
+- **Facts:** The RBI asked a mother for the father’s signature or a guardianship certificate.
+- **Judgment:** “After” can mean the father’s absence, not only his death.
+- **Principle:** A mother may act when the father takes no part in care.
+
+### 6. Conclusion
+
+Section 13 puts the child’s welfare first. Guardianship does not transfer ownership.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
+
+---
+
+## Visual Illustration — Powers and duties of a natural guardian
+
 **Ten-year-old Raj owns a house worth ₹50 lakh.** Priya is his natural guardian. Can she look after the house, sell it or use it to secure a loan?
 
 ```text
@@ -446,105 +522,9 @@ Routine care for    Transfer title      Give the house
   keep accounts     before selling     before mortgaging
 ```
 
-**Permission is not automatic.** The court needs necessity or a clear advantage to Raj. A transfer against Section 8 is voidable, meaning Raj can challenge it. It is not automatically void.
-
-## Examination answer · 431 words
-
-### 1. Meaning of Guardian
-
-Under Section 4 of the **Hindu Minority and Guardianship Act, 1956**, a minor is anyone under eighteen.
-
-A guardian cares for the minor, manages the minor’s property, or does both.
-
-### 2. Kinds of Guardians and Their Authority
-
-1. **Natural guardian:** A parent derives authority directly from law.
-
-2. **Testamentary guardian:** An eligible parent appoints this guardian by will. Under Section 9, the guardian exercises a natural guardian’s powers within the limits of the Act and will.
-
-3. **Court-appointed guardian:** A court appoints or recognises this guardian under the Guardians and Wards Act, 1890. Its directions must be followed.
-
-4. **Court of Wards guardian:** This guardian manages the child’s estate within limits set by a special law.
-
-Under Section 11, a **de facto guardian** (actual caregiver) gains no property powers merely by providing care.
-
-### 3. Who Is a Natural Guardian? — Sections 6 and 7
-
-1. For a boy or unmarried girl born within marriage, Section 6 names the father and after him the mother. A child under five ordinarily stays in the mother’s custody.
-
-2. For a boy or unmarried girl born outside marriage, the mother comes first, then the father.
-
-3. For an adopted minor son, Section 7 names the adoptive father and after him the adoptive mother.
-
-4. Section 6(c) names a married minor girl’s husband. This does not legalise child marriage or override child protection laws.
-
-### 4. Powers of a Natural Guardian — Section 8
-
-A natural guardian may take necessary or reasonable and proper steps for the child’s benefit, such as:
-
-- Collecting rent.
-- Repairing a house.
-- Protecting property in court.
-
-The guardian cannot bind the child by a **personal covenant** (a promise creating personal liability).
-
-#### Prior Court Permission Is Required To:
-
-1. Sell, gift, exchange or otherwise transfer the minor’s separate land or buildings, or mortgage or charge them (use them as security).
-
-2. Lease it for more than five years **or** for a term ending more than one year after the child turns eighteen.
-
-The court may permit the transaction only for necessity or clear benefit to the child.
-
-A transfer violating Section 8 is **voidable** (the minor or someone claiming through the minor can ask to set it aside).
-
-### 5. Duties of a Guardian
-
-1. **Personal care:** Provide food, shelter, education and medical treatment.
-
-2. **Property:** Preserve assets, keep accounts and use income for the minor’s benefit.
-
-3. **Loyalty:** Avoid conflicts of interest. A guardian manages the child’s property but does not own it.
-
-### 6. Githa Hariharan v. Reserve Bank of India (1999) — Supreme Court
-
-- **Facts:** The RBI asked for the father’s signature or a guardianship certificate when a mother applied for a bond for her son.
-- **Judgment:** The Court held that “after him” can mean the father’s absence, not merely his death.
-- **Principle:** A mother may act as natural guardian when the father is unable or unwilling to care for the child.
-
-### 7. Conclusion
-
-Under Section 13, the minor’s welfare is the paramount consideration (the most important factor).
-
-[Read the judgment](https://indiankanoon.org/doc/1241462/)
-
----
-
-## Visual Illustration — Powers of Natural Guardian
-
-Suppose Raj owns a house worth ₹50 lakh as his separate property. Priya is his natural guardian.
-
-```text
-Raj, 10 · ₹50 lakh home
-          │
- Priya, his mother and
-   natural guardian
-          │
- ├─ Ordinary management
- │  Section 8(1)
- │  • Collect rent
- │  • Pay taxes
- │  • Repair the house
- │  • Protect property
- │  For Raj’s benefit
- │
- └─ Permission FIRST
-    Section 8(2)
-    • Sale or gift
-    • Mortgage or charge
-    • Exchange
-    • Qualifying lease
-```
+1. **One limit that never changes:** Section 8(1) does not let Priya make Raj personally liable by signing a promise on his behalf. For example, she cannot make him personally responsible for repaying her loan.
+2. **Permission is not automatic:** Even an urgent medical need does not let Priya sell the house first and approach the court later. Under Section 8(4), she must show necessity or evident advantage (a clear benefit to Raj).
+3. **Who can challenge it?** Under Section 8(3), Raj or someone claiming through him may have a sale that violates Section 8(1) or 8(2) set aside. The sale remains effective unless set aside.
 
 ### What Is Allowed and What Is Not?
 
@@ -564,6 +544,8 @@ Raj, 10 · ₹50 lakh home
 
 The above ordinary management activities must be for the minor's benefit.
 
+*Kiraya lena adhikar hai. Hisaab rakhna zimmedari hai. Bechne se pehle court ki ijazat chahiye.* (Collecting rent is a power. Keeping accounts is a duty. Selling requires prior court permission.)
+
 **Hindi:** *Guardian maalik nahi, sambhalne wala hai.*
 
 (A guardian is a caretaker, not the owner.)
@@ -574,7 +556,7 @@ The above ordinary management activities must be for the minor's benefit.
 
 **Section 8(2)(b)** is particularly important for examinations.
 
-Remember **5 + 1**.
+Remember **5 + 1**. These are two independent tests, not a six-year rule. Assume Raj reaches majority at 18 and each lease starts on his birthday.
 
 Prior court permission is required if:
 
@@ -622,6 +604,7 @@ Therefore, prior court permission is required.
 | 10 | 3 years | 13 | No |
 | 10 | 6 years | 16 | Yes |
 | 17 | 3 years | 20 | Yes |
+| 14 | 5 years | 19 | No. Neither limit is exceeded. |
 
 ---
 
@@ -674,6 +657,30 @@ The High Court's jurisdiction is preserved.
 
 ---
 
+<a id="guardian-duty-sections"></a>
+
+## Which Act supplies which duty?
+
+**Hindu Minority and Guardianship Act, 1956.** Section 2 says to read it with the Guardians and Wards Act, 1890, subject to the exceptions in the Hindu statute. Section 8 deals with powers and limits; Section 13 makes the child’s welfare paramount when a court appoints or declares a guardian. The court can reject an unsuitable claimant.
+
+| Guardians and Wards Act, 1890 | Duty in simple English | Raj’s illustration |
+|---|---|---|
+| Section 20 | Loyalty: the role is one of trust. Do not take unauthorised profit. | Priya cannot spend Raj’s rent on her own luxuries. |
+| Section 24 | Guardian of the person: custody, support, health and education. | Arrange safe care, food, housing, treatment and schooling. |
+| Section 27 | Guardian of property: act as carefully as an ordinarily prudent owner. | Keep rent records, arrange repairs and protect ownership. |
+
+**Accounts:** Keeping records is sound management. Section 34 concerns guardians of property appointed or declared by a court, other than the Collector. Do not suggest that every natural guardian must routinely file accounts in court.
+
+### Extra points for a detailed Section 8 question
+
+Section 8(5) applies the prescribed Guardians and Wards Act procedure and allows an appeal against refusal. Section 8(6) identifies the competent city civil court, district court or other court empowered under Section 4A of the Guardians and Wards Act where the property or a relevant part of it lies.
+
+**Section 6(c):** The text names a married minor girl’s husband. This does not authorise child marriage or override child-protection laws. Under Section 10, a minor cannot act as guardian of another minor’s property.
+
+[India Code · Hindu Minority and Guardianship Act, 1956, pages 4–7](https://indiacode.gov.in/server/api/core/bitstreams/bf70504a-e46b-4aa4-9b51-c0a72e257992/content) · [India Code · Guardians and Wards Act, 1890, pages 9–12](https://indiacode.gov.in/server/api/core/bitstreams/20cef7ad-b07b-4139-a542-604ca090c087/content)
+
+[Five-mark answer](#a5-1-3) · [Natural and testamentary guardians](#a5-1-4) · [Guardian appointed by will](#a5-1-4a)
+
 ## 🧠 Memory Tricks
 
 ### 1. Remember Ordinary Powers — RRP
@@ -689,18 +696,20 @@ The High Court's jurisdiction is preserved.
 | Letter | Transaction | Hindi cue |
 |---|---|---|
 | **S** | Sale | Bechna |
-| **M** | Mortgage | Girvi rakhna |
+| **M** | Mortgage or charge | Karz ke liye sampatti ko suraksha banana |
 | **G** | Gift | Daan dena |
-| **E** | Exchange | Badalna |
-| **L** | Long lease | Lambe samay ke liye kiraye par dena |
+| **E** | Exchange or other transfer | Badalna |
+| **L** | Lease over five years or ending more than one year after majority | Paanch saal se zyada ya unnees ke baad |
 
 **Memory sentence:**
 
 *Bechna, girvi rakhna, daan dena, badalna aur lambi lease — pehle court se permission lena.*
 
-(Sale, mortgage, gift, exchange and qualifying long leases require prior court permission.)
+(Sale, mortgage or charge, gift, exchange or other transfer, and leases crossing either limit require prior court permission.)
 
 ### 3. Remember Duties — HEALTH
+
+Include safe custody when the guardian is responsible for the child personally.
 
 | Letter | Duty |
 |---|---|
@@ -715,7 +724,7 @@ The High Court's jurisdiction is preserved.
 
 | Section | Provision | Hindi trick |
 |---|---|---|
-| **8(1)** | Ordinary powers | Sambhal sakte ho |
+| **8(1)** | Ordinary powers, no promise binding the child personally | Sambhal sakte ho |
 | **8(2)** | Prior court permission | Bechne se pehle pucho |
 | **8(3)** | Voidable transaction | Galat becha toh challenge hoga |
 | **8(4)** | Necessity or evident advantage | Zaroorat ya bachche ka fayda |
@@ -747,7 +756,8 @@ The High Court's jurisdiction is preserved.
 
 - **Section 4:** Definition and kinds.
 - **Sections 6–7:** Natural guardians.
-- **Section 8:** Powers and restrictions.
+- **Section 8:** Powers, restrictions, permission and voidability.
+- **Duties:** HEALTH. Guardians and Wards Act, 1890: Section 20 (trust), Section 24 (care), Section 27 (property).
 - **Section 9:** Testamentary guardian.
 - **Section 11:** De facto guardian.
 - **Section 12:** Undivided joint family interest.
@@ -784,7 +794,75 @@ You do not need to explain all the kinds of guardians here. Focus mainly on:
 4. Duties towards the minor.
 5. Welfare of the minor under Section 13.
 
+<a id="guardian-powers-duties"></a>
+
 **One-tree revision · 5.1.3**
+
+Raj is ten. The house belongs to him alone. Assume Priya, his mother, is legally entitled to act as guardian of both Raj and his property. She may collect the rent. She must keep a record of it and use it for Raj, not herself.
+
+```text
+       RAJ, 10 · Owns a ₹50 lakh house
+       Priya is his natural guardian
+                         │
+           ┌─────────────┴─────────────┐
+           ↓                           ↓
+  1. POWERS · MAY DO          2. DUTIES · MUST DO
+     Section 8(1)                  HEALTH
+  Choose a school              Ensure education
+  Arrange treatment            Protect his health
+  Collect rent                 Keep honest accounts
+  Pay taxes and repair         Preserve the house
+  Defend ownership             Protect Raj’s rights
+  Arrange daily care           Provide food and shelter
+
+  3. CANNOT · Keep Raj’s rent for herself or
+     make him personally liable by her promise.
+
+  4. ASK THE COURT FIRST · Section 8(2)
+     ├─ Sale, gift, exchange or other transfer
+     ├─ Mortgage or charge (security for a debt)
+     └─ Lease over 5 years OR past his 19th birthday
+
+  Section 8(4) · Necessity OR clear benefit to Raj.
+  Section 8(3) · Unauthorised sale? Raj can challenge it.
+  Section 13   · Raj’s welfare comes first.
+```
+
+**Sections 6–7:** A natural guardian gets authority from law. *Githa Hariharan* explains why a mother need not wait for the father’s death if he is absent from the child’s care.
+
+**The short answer needs both halves:** Priya can arrange schooling and must ensure Raj is educated. She may collect rent and must account for it. A sale without required permission is **voidable**, not automatically void. [See the statutory duties](#guardian-duty-sections).
+
+## Examination answer · 175 words
+
+### 1. Meaning
+
+A natural guardian gets authority from law. Under Sections 6 and 7 of the Hindu Minority and Guardianship Act, 1956, a parent may be responsible for a child and the child’s property.
+
+### 2. Powers and limits
+
+1. **Section 8(1):** The guardian may arrange schooling and treatment, collect rent, pay taxes and repair the child’s house. The guardian cannot make the child personally liable by a promise.
+2. **Section 8(2):** Selling, gifting, exchanging, mortgaging, charging or otherwise transferring the child’s separate immovable property requires prior court permission. So does a lease exceeding five years or ending more than one year after majority.
+3. **Sections 8(3)–(4):** Permission requires necessity or clear benefit. An unauthorised sale is voidable. The child can challenge it.
+
+### 3. Duties
+
+Ensure safe custody, food, shelter, education and medical care. Protect the property, keep accounts and avoid personal gain.
+
+### 4. Githa Hariharan v. Reserve Bank of India (1999) · Supreme Court
+
+- **Facts:** The RBI questioned a mother’s authority to invest for her son.
+- **Judgment:** “After” in Section 6 can mean absence, not only death.
+- **Principle:** A mother may act when the father takes no part in care.
+
+### 5. Conclusion
+
+Under Section 13, the child’s welfare comes first.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
+
+---
+
+## Visual Illustration · both lease tests
 
 **Priya wants to lease Raj’s separate house.** Assume majority at 18 and each lease starts on a birthday. Change his age and the lease term to see the two independent permission tests.
 
@@ -804,72 +882,6 @@ Term exceeds 5    Past age 19     is exceeded
 ```
 
 **Either test is enough:** more than five years, or ending after age 19. A five-year lease from age 14 to 19 crosses neither limit. The guardian must still act for Raj’s benefit and comply with any other restrictions.
-
-## Examination answer · 191 words
-
-### 1. Meaning
-
-Under Sections 6 and 7 of the Hindu Minority and Guardianship Act, 1956, a natural guardian derives authority directly from law.
-
-### 2. Powers and Restrictions — Section 8
-
-1. **Ordinary powers:** For the minor’s benefit, the guardian may collect rent, pay taxes, repair property and defend ownership in court. A guardian’s promise cannot make the minor personally liable.
-
-2. **Prior court permission:** Permission is required to sell, gift, exchange, mortgage, charge or otherwise transfer the minor’s separate immovable property (land or buildings).
-
-3. **Lease:** Permission is also required if the lease exceeds five years or ends more than one year after the minor turns eighteen.
-
-4. **Legal effect:** The court may grant permission only for necessity or clear benefit to the minor. A transfer violating Section 8 is **voidable** (the minor may challenge it), not automatically void.
-
-### 3. Duties
-
-The guardian must:
-
-- Provide food, shelter, education and medical care.
-- Protect property.
-- Keep proper accounts.
-- Avoid personal gain.
-
-### 4. Githa Hariharan v. Reserve Bank of India (1999) — Supreme Court
-
-- **Facts:** The RBI questioned a mother’s application for her son’s bond.
-- **Judgment:** The Court held that “after him” includes the father’s absence, not just death.
-- **Principle:** A mother may act when the father cannot or will not provide care.
-
-### 5. Conclusion
-
-Under Section 13, the child’s welfare comes first.
-
-[Read the judgment](https://indiankanoon.org/doc/1241462/)
-
----
-
-## Visual Illustration
-
-Suppose Raj is ten years old and owns a house worth ₹50 lakh. Priya, his mother, is his natural guardian.
-
-```text
- Raj’s house · ₹50 lakh
-          │
-  Priya, his natural
-       guardian
-          │
- ├─ Section 8(1)
- │  Ordinary management
- │  • Collect rent
- │  • Pay taxes
- │  • Repair house
- │  • Protect property
- │  For Raj’s benefit
- │
- └─ Section 8(2)
-    Court approval
-    needed FIRST
-    • Sale or gift
-    • Mortgage or charge
-    • Exchange
-    • Qualifying lease
-```
 
 ### Practical Example — Lease
 
@@ -914,10 +926,10 @@ Use the same memory tricks from the previous question.
 | Letter | Meaning |
 |---|---|
 | **S** | Sale |
-| **M** | Mortgage |
+| **M** | Mortgage or charge |
 | **G** | Gift |
-| **E** | Exchange |
-| **L** | Long lease |
+| **E** | Exchange or other transfer |
+| **L** | Lease over five years or ending more than one year after majority |
 
 ### 3. Duties — HEALTH
 
@@ -934,7 +946,7 @@ Use the same memory tricks from the previous question.
 
 | Section | Provision | Hindi trick |
 |---|---|---|
-| **8(1)** | Ordinary powers | Sambhal sakte ho |
+| **8(1)** | Ordinary powers, no promise binding the child personally | Sambhal sakte ho |
 | **8(2)** | Court permission | Bechne se pehle pucho |
 | **8(3)** | Voidable transaction | Galat becha toh challenge hoga |
 | **8(4)** | Necessity or evident advantage | Zaroorat ya bachche ka fayda |
@@ -951,7 +963,7 @@ Use the same memory tricks from the previous question.
 
 > **Golden line:** Check both the length of the lease and the child’s age when it ends.
 
-**Exam tip:** Separate land belongs to the child alone. An undivided interest is a share in joint-family property that the family has not divided.
+**Exam tip:** If you give a rent example, write both halves: collect it **and** account for it. Separate land belongs to the child alone. An undivided interest is a share in joint-family property that the family has not divided.
 
 ### 30-Second Revision
 
@@ -960,7 +972,7 @@ Use the same memory tricks from the previous question.
 - **Section 13:** Welfare of minor.
 - **Powers:** RRP.
 - **Restrictions:** SMGEL.
-- **Duties:** HEALTH.
+- **Duties:** HEALTH. Under the Guardians and Wards Act, 1890, remember Sections 20 (loyalty), 24 (custody and care) and 27 (careful property management).
 - **Lease formula:** 5 + 1.
 - **Unauthorised transfer:** Voidable.
 - **Case:** Githa Hariharan v. RBI (1999).
@@ -1023,6 +1035,17 @@ You have already studied natural guardians. The main new topic is **Section 9 �
 Ram’s choice revives   Priya’s choice operates
           ↓                       ↓
     Amit can act            Neha can act
+          └───────────┬───────────┘
+     POWERS AND DUTIES · Act + will where applicable
+     ├─ MAY arrange care or manage the house.
+     ├─ MUST protect Raj’s health and education
+     │  if responsible for him personally.
+     ├─ MUST preserve assets and account for rent
+     │  if responsible for the property.
+     ├─ CANNOT use Raj’s money for personal gain.
+     └─ COURT PERMISSION FIRST for a sale.
+        A will cannot waive Section 8.
+     Section 13 · Raj’s welfare comes first.
 ```
 
 **Natural guardian:** authority comes from law. **Testamentary guardian:** authority comes from a will when it takes effect. The child’s welfare remains the first consideration under Section 13.
@@ -1190,6 +1213,8 @@ All three assume that the child remains a minor and no welfare-related restricti
 | Powers | Governed by Section 8 | Natural guardian's powers subject to the Act and will |
 | Restrictions | Statutory restrictions | Statutory restrictions and restrictions in the will |
 | Court permission | Required for specified property transactions | Required for the same restricted transactions |
+| Duties to the child | Safe custody, education, support and health | Same duties if appointed for personal care |
+| Property duties | Protect assets, keep accounts and avoid personal gain | Same duties within the property appointment and the will |
 | Main consideration | Welfare of minor | Welfare of minor |
 | Ownership | Does not become owner | Does not become owner |
 
@@ -1242,7 +1267,7 @@ You do not need to memorise new powers and duties.
 | Memory trick | Meaning |
 |---|---|
 | **RRP** | Rent, Repairs, Protection |
-| **SMGEL** | Sale, Mortgage, Gift, Exchange, Long lease |
+| **SMGEL** | Sale, Mortgage or charge, Gift, Exchange or other transfer, Lease crossing either time limit |
 | **HEALTH** | Health, Education, Accounts, Legal protection, Trust, Home |
 | **5 + 1** | Lease exceeding five years or extending more than one year beyond majority |
 
@@ -1276,6 +1301,7 @@ We have now used this case for:
 - **Natural guardian:** Sections 6–7.
 - **Testamentary guardian:** Section 9.
 - **Powers:** Section 8.
+- **Duties:** [Sections 20, 24 and 27 of the Guardians and Wards Act](#guardian-duty-sections) — loyalty, personal care and property management.
 - **Father's appointment:** Section 9(1).
 - **Mother's priority and revival:** Section 9(2).
 - **Mother's appointment:** Sections 9(3)–(4).
@@ -1303,22 +1329,34 @@ Can a will displace the surviving parent or give a guardian extra powers over pr
 
 **One-tree revision · 5.1.4A**
 
-**Neha’s appointment as guardian has taken effect.** The will allows rent collection but forbids selling Raj’s separate house. What can Neha do?
+**Neha’s appointment by will has taken effect.** The will allows her to collect rent but forbids selling Raj’s separate house. What is she responsible for?
 
 ```text
-         SECTION 9(5) · TWO LIMITS
-      Check both the will and the Act
-                     │
-          ┌──────────┴──────────┐
-          ↓                     ↓
-    COLLECT RENT         SELL THE HOUSE
- The will allows it    The will forbids it
-          ↓                     ↓
-Use the rent for Raj    No power to sell
-  and keep accounts      under this will
+           NEHA · TESTAMENTARY GUARDIAN
+            Section 9(5) · Act + will
+                         │
+          ┌──────────────┴──────────────┐
+          ↓                             ↓
+    CARE OF RAJ                   RAJ’S PROPERTY
+  If appointed for care         If appointed for it
+          ↓                             ↓
+  POWERS · MAY arrange           POWER · MAY collect rent
+  school and treatment          and arrange repairs
+          ↓                             ↓
+  DUTIES · MUST ensure            DUTY · MUST keep accounts
+  safety, food, shelter,        and preserve the house
+  education and health          for Raj, not herself
+          │                             │
+          └──────────────┬──────────────┘
+                         ↓
+   CANNOT claim custody from a property role alone.
+   No sale under this will. If the will allowed it,
+   Section 8 still requires COURT PERMISSION FIRST.
+
+   Section 13 · Raj’s welfare comes first.
 ```
 
-**Change one fact:** Even if the will allowed a sale, it could not remove Section 8’s requirement of prior court permission. A parent can restrict a guardian’s powers, not cancel the Act’s safeguards.
+**Check the appointment first.** Under Section 9(2), if the father dies before the mother, his appointment waits. It revives if she dies without appointing a guardian by will. A will may limit a guardian’s powers but cannot cancel the Act’s safeguards. [Compare the two guardians](#a5-1-4) · [Duties by section](#guardian-duty-sections).
 
 ## Examination answer · 184 words
 
@@ -1363,6 +1401,8 @@ A will lets an aunt collect rent but expressly forbids a sale. Naming her as gua
          safeguards either.
 ```
 
+**If Neha manages property:** Apply the same Section 8 limits to a sale, gift, exchange, other transfer, mortgage or charge. For a lease, check whether it exceeds five years **or** ends more than one year after majority. If Neha was appointed only to manage the house, that alone gives her no right to custody.
+
 ### Recall · outside the exam answer
 
 **Memory trick:** Vasiyat se zimmedari, maaliki nahi. (A will gives responsibility, not ownership.)
@@ -1371,7 +1411,7 @@ A will lets an aunt collect rent but expressly forbids a sale. Naming her as gua
 
 **Exam tip:** Say when the father’s choice can take effect again. Section 9(6) does not permit child marriage.
 
-**30-second revision:** Section 9 appointment; Section 8 limits; Section 13 welfare.
+**30-second revision:** Section 9 appointment → check the scope of the will → care, schooling, health and honest accounts as applicable → Section 8 permission limits → Section 13 welfare.
 
 [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Quick sheet](#sheet)
 
