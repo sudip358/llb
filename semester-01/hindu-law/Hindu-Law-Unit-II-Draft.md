@@ -5263,10 +5263,16 @@ Moving home during exams would disrupt a child’s studies. The court can recons
 
 **10 marks** · No separate Sony heading · November scheme unprinted
 
+[Open full-size infographic](https://raw.githubusercontent.com/sudip358/llb/main/semester-01/hindu-law/infographics/Dowry-Prohibition.png) · [Skip to the written answer](#a2-d-answer)
+
+![Wedding gift or dowry? A freely given, properly listed shawl and a car demanded for marriage illustrate the Dowry Prohibition Act, 1961, its penalties and protections.](infographics/Dowry-Prohibition.png)
+
 | Previous paper | Question as transcribed |
 | --- | --- |
 | Winter 2025 Q6 | 6. Explain customary practices and legislative provisions relating to Dowry Prohibition. |
 | November 2023 Q4 | 4. Describe customary Practices and Legislative provisions relating to Dowry Prohibition in India. |
+
+<a id="a2-d-answer"></a>
 
 ### What does this question mean?
 
