@@ -1232,32 +1232,60 @@ The relevant date is **when the debt was incurred**, not simply when the father 
 
 Why did the old law make some descendants pay an ancestor’s debts? When can that rule still apply?
 
-## Examination answer · 166 words
+**Summer 2025 Q3 carries 10 marks in total.** Prepare 3.15A and 3.15B for 5 marks each.
 
-**1. Earlier law.** Under traditional Mitakshara law, pious obligation (a religious duty to repay certain debts) applied to a son, grandson or great-grandson. It concerned debts owed by an ancestor on the father’s side. Repayment was meant to free the ancestor from the consequences of unpaid debts. It did not mean every descendant had agreed to borrow.
+## Examination answer · 194 words
 
-**2. Limitation.** The duty excluded avyavaharika debts (debts arising from illegal or immoral conduct). Check how the debt arose. A business failure alone did not prove immorality.
+### 1. Meaning
 
-**3. Amendment.** Section 6(4) of the Hindu Succession Act bars recovery on this duty alone for debts incurred from 9 September 2005. For earlier debts, the proviso (exception) preserves qualifying creditor rights and alienations (property transfers) connected with those debts. The protected creditor claim covers only descendants born or adopted before that date.
+Under traditional Mitakshara law, **pious obligation** was the religious duty of a son, grandson or great-grandson to repay certain debts of his father, paternal grandfather or paternal great-grandfather.
 
-**Conclusion:** A child need not repay a recent parental loan merely because of family ties. Check any guarantee (promise to pay on default) or claim against property inherited from the borrower separately.
+Repayment was believed to free the ancestor from sin.
 
-### Illustration
+### 2. Main Features
 
-Ravi never guaranteed his father’s 2018 loan. The lender cannot make Ravi pay simply because he is the borrower’s son.
+1. **Extent:** Liability was limited to the descendant’s interest in joint family property. It did not extend to his self-acquired property.
+2. **Exception:** The duty did not cover **Avyavaharika debts** (debts arising from illegal or immoral conduct).
+
+### 3. Present Law
+
+Under **Section 6(4) of the Hindu Succession Act, 1956**, a creditor cannot recover debts incurred on or after **9 September 2005** solely on the basis of this duty.
+
+For earlier debts, the law preserves certain creditor rights and related property transfers. Such claims cover only descendants born or adopted before that date.
+
+### 4. Illustration
+
+Ram took a personal loan in 2020. His son Raj never guaranteed it. Raj cannot be forced to pay merely because he is Ram’s son.
 
 ```text
-           9 SEP 2005
-               │
-Earlier debts  │   2018 loan
-───────────────┼────────●───────
-               │        │
-Check saved    │  Ravi gave no
-rights and     │  guarantee.
-old defences   │        ↓
-               │  Being a son
-               │  is not enough.
+  Ram takes a loan
+         2020
+           ↓
+    Fails to repay
+           ↓
+ Bank approaches Raj
+           ↓
+    Did Raj give a
+      guarantee?
+           │
+     ┌─────┴─────┐
+    YES          NO
+     ↓           ↓
+  May be     Not liable
+  liable       merely
+  under        as son
+ guarantee
 ```
+
+### 5. Landmark Case — S.M. Jakati v. S.M. Borkar (1958)
+
+- **Facts:** A bank director owed money because of negligence. His sons challenged the sale of family property.
+- **Judgment:** The Supreme Court upheld the sale.
+- **Principle:** Negligence alone did not make the debt immoral.
+
+### 6. Conclusion
+
+For new debts, a guarantee can create liability; family ties alone cannot.
 
 **Hindi cue:** Sirf beta hona kaafi nahi. (Being a son alone is insufficient.)
 
@@ -1283,33 +1311,88 @@ old defences   │        ↓
 
 ### What does this question mean?
 
-If a widow adopts a child, can the child take property someone else already inherited?
+Suppose:
 
-## Examination answer · 168 words
+1. Ram dies in 2018.
+2. His wife, Sita, inherits his property.
+3. Sita adopts a boy named Aman in 2022.
+4. Aman claims that he should be treated as Ram's son from 2018 itself.
 
-**1. Historical meaning.** Under the old law, a widow might adopt a son years after her husband died. Relation back was a legal fiction (an assumption the law treated as true). The law could treat the son as having joined the family when the husband died. This continued the family line and could, within limits, affect inheritances between death and adoption.
+**Can Aman claim the property that Sita had already inherited before his adoption?**
 
-**2. Today’s law.** Section 12 of the Hindu Adoptions and Maintenance Act, 1956 gives a clear starting date. The child becomes the adoptive parent’s child for all purposes on the adoption date. The new family ties replace birth-family ties, except where the Act keeps them.
+This is the concept of **Relation Back**.
 
-**3. Protection of vested property.** Section 12(c) prevents adoption from taking away an estate already vested in someone (property already legally theirs). The child may still inherit later in the adoptive family. Under clause (b), the child keeps property already owned, along with duties attached to it.
+## Examination answer · 196 words
 
-**Conclusion:** Adoption under the Act creates family ties from that date. It does not generally undo earlier inheritances.
+### 1. Meaning
 
-### Illustration
+Under the **Doctrine of Relation Back**, a son adopted by a widow was traditionally treated, for certain purposes, as if he had existed when her husband died.
 
-A widow inherits property in 2002 and adopts a child in 2010. She keeps the property after adoption. The child may inherit from her when she dies.
+### 2. Purpose and Effect
+
+This **legal fiction** (an assumption made by law) continued the deceased husband’s family line.
+
+In some cases, the adopted son could displace a person who had inherited the husband's property.
+
+### 3. Present Law
+
+1. **Section 12 of the Hindu Adoptions and Maintenance Act, 1956:** The child joins the adoptive family from the date of adoption, not from the husband's death.
+
+2. **Section 12(b):** The child keeps property already owned, along with any duties attached to it.
+
+3. **Section 12(c):** Adoption cannot take away property already **vested** in another person (already legally theirs).
+
+### 4. Illustration
+
+In 2018, Sita inherited a house from her husband, Ram. She adopted Aman in 2022.
+
+Aman cannot claim the house by treating his adoption as effective from 2018.
+
+#### Visual Illustration
 
 ```text
-●  2002 · Widow inherits land.
-│  Owner: widow.
-│
-●  2010 · She adopts a child.
-│  Owner: still the widow.
-│
-●  Later · Widow dies.
-   If she dies without a will,
-   the child may inherit.
+    Ram ─── Sita
+     │
+   Ram dies · 2018
+          ↓
+ Sita inherits house
+          🏠
+          │
+         2022
+          ↓
+   Sita adopts Aman
+          ↓
+  Can Aman claim the
+ house by going back
+       to 2018?
+          │
+   ┌──────┴─────┐
+   ↓            ↓
+Traditional   Present
+   Law       Law (1956)
+   ↓            ↓
+ Could        Cannot
+ apply         take
+ within       vested
+ limits      property
+   ↓            ↓
+Relation     Section
+  Back        12(c)
 ```
+
+### 5. Landmark Case — Sawan Ram v. Kala Wanti (1967)
+
+**Court:** Supreme Court of India
+
+- **Facts:** A widow adopted Deep Chand. A relative argued that he was only her son.
+- **Judgment:** The Supreme Court held that he was also the adopted son of her deceased husband.
+- **Principle:** Adoption creates family ties without disturbing vested property rights.
+
+[Read the judgment](https://indiankanoon.org/doc/102512/)
+
+### 6. Conclusion
+
+The child may inherit later but cannot reopen an earlier inheritance merely through adoption.
 
 **Hindi cue:** Naya rishta, purana haq surakshit. (New relationship, vested rights protected.)
 
@@ -1317,7 +1400,62 @@ A widow inherits property in 2002 and adopts a child in 2010. She keeps the prop
 
 **Exam tip:** Pair this with 3.15A. The paper gives one total, not separate marks for each half. See the widow problem in the succession unit.
 
-**30-second revision:** Old law could look back to the husband’s death. HAMA §12 starts at adoption. Section 12(c) protects existing ownership.
+---
+
+## Difference Between Both Doctrines
+
+| Pious Obligation | Relation Back |
+|---|---|
+| **Subject**<br>Debt | Adoption |
+| **Main question**<br>Who will repay the debt? | From which date does adoption take effect? |
+| **Traditional rule**<br>Descendants could be responsible for ancestral debts | Adoption could relate back to the husband's death |
+| **Governing Act**<br>Hindu Succession Act, 1956 | Hindu Adoptions and Maintenance Act, 1956 |
+| **Section**<br>6(4) | 12(c) |
+| **Important year**<br>2005 | 1956 |
+| **Case**<br>S.M. Jakati | Sawan Ram |
+| **Present position**<br>No liability for new debts merely on religious grounds | No removal of previously vested rights |
+
+## 🧠 Memory Tricks
+
+### 1. Pious Obligation
+
+**“Baap ka karz, bete ka farz — 2005 mein badla kanoon.”**
+
+(Father's debt was traditionally the son's duty, but the law changed in 2005.)
+
+### 2. Relation Back
+
+**“Godh aaj liya, haq aaj se mila, purana haq nahi chheena.”**
+
+(Adopted today, rights begin today, existing rights are not taken away.)
+
+### 3. Remember the Sections
+
+| Section | Memory trick |
+|---|---|
+| **6(4)** | Four generations — father, son, grandson, great-grandson |
+| **12(c)** | **C** = Cannot take away previously vested property |
+
+### ⭐ Golden Lines for Examination
+
+**Pious Obligation:**
+
+> Family relationship alone does not impose liability for repayment of new ancestral debts.
+
+**Relation Back:**
+
+> Adoption creates a new family relationship without taking away existing vested property rights.
+
+### 30-Second Revision
+
+| Pious Obligation | Relation Back |
+|---|---|
+| **Keyword** · Karz (Debt) | Godh (Adoption) |
+| **Section** · 6(4) | 12(c) |
+| **Year** · 2005 | 1956 |
+| **Case** · Jakati | Sawan Ram |
+
+**Exam tip:** The examiner has asked two separate doctrines. Write them under separate headings with their respective sections, illustrations, cases and conclusions.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
 
