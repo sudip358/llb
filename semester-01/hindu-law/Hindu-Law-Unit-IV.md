@@ -1234,54 +1234,225 @@ This applies only when the qualifying children and grandchildren are absent.
 
 ### What does this question mean?
 
-Can adoption change who inherited from the husband in 2002? Can the son later inherit from the widow?
+Suppose Priya's husband dies in 2002, leaving her property worth ₹12 lakh. In 2010, she adopts a boy named Raj.
 
-## Examination answer · 398 words
+Can Raj now demand a share in that property?
 
-**1. Facts.** A Hindu widow inherited property from her husband in 2002. She adopted a son in 2010. Assume the adoption was valid and the property vested in her (became hers by law). Nothing says she has died, made a will or transferred the property.
+**The answer is both NO and YES, depending on when he claims it.**
 
-**2. Issues.** Who owned the property when the husband died? Could the adoption change that ownership eight years later? A separate question arises if the widow dies: can the adopted son inherit from her?
+| Situation | Answer |
+|---|---|
+| Can Raj claim a share in his deceased father's property retrospectively from 2002? | ❌ No |
+| Can Raj demand an immediate share from Priya after adoption in 2010? | ❌ No |
+| Can Raj inherit Priya's property after her death without a will? | ✅ Yes, if he survives her and she still owns it. |
 
-**3. Title in 2002.** Section 14(1) of the Hindu Succession Act, 1956 generally gives a Hindu woman full ownership of property she possesses through ordinary inheritance. The widow owned her share outright from her husband’s death. Nothing suggests a new grant limiting her rights under Section 14(2). If others also inherited, their shares did not become hers.
+This question combines two laws:
 
-**4. Adoption in 2010.** Under Section 12 of the Hindu Adoptions and Maintenance Act, the boy became her son from the adoption date. Clause (c) prevents divesting (taking away ownership that someone already acquired). The son cannot ask to divide his father’s estate again as if the adoption happened before 2002. Adoption alone also gives him no immediate share in his mother’s separate property.
+1. **Hindu Succession Act, 1956**
+2. **Hindu Adoptions and Maintenance Act, 1956**
 
-**5. Can the widow still sell the property?** Under Section 13 of the adoption law, she can transfer her property unless an agreement says otherwise. She can sell it or give it away during her life. She may also leave it by will. Her son cannot inherit an asset she lawfully gave someone else.
+## Examination answer · 435 words including the illustration and case
 
-**6. If she later dies intestate.** If no effective will covers the property, apply Section 15(1)(a) with Section 16. The adopted son inherits alongside any other eligible heirs in the first entry. Section 15(2)(b) sometimes sends property inherited from a husband to his heirs. This requires that no son, daughter or child of a predeceased son or daughter survives the widow. If her adopted son survives her, that exception cannot apply.
+### 1. Facts and Legal Issues
 
-### 7. Sawan Ram v. Kalawanti (1967)
+A Hindu widow inherited property from her husband in 2002. Eight years later, in 2010, she adopted a boy. Assume the adoption was valid.
 
-- **Facts:** A widow adopted a boy. Was he also the son of her late husband?
-- **Judgment:** The Supreme Court said yes. The boy became the adopted son of her late husband as well.
-- **Principle:** Adoption creates family ties. Under Section 12(c) of the Hindu Adoptions and Maintenance Act, it does not take away property another person already owns.
+The question involves two separate claims:
 
-> **Memory Trick:** *Naya rishta, purana haq barkaraar.* (New family ties do not erase earlier rights.)  
-> **Golden Line:** Adoption changes family status without reopening ownership already settled.
+1. Can the boy claim a share in the husband’s estate as if he had already been adopted in 2002?
+2. Can he inherit the same property from his adoptive mother when she dies?
 
-**Conclusion:** The 2010 adoption leaves the 2002 inheritance intact. The son may later inherit from his mother in his own right.
+### 2. Ownership in 2002 — Section 14(1), Hindu Succession Act, 1956
 
-### Illustration
+**Inheritance** means receiving property as an heir after its owner dies.
 
-Suppose the widow dies without a will and still owns the property. If her son alone qualifies in the first entry, he inherits it all. If she sold it lawfully, he cannot inherit that asset.
+The widow’s share **vested in her** (became legally hers) when her husband died.
+
+Under Section 14(1), she holds the property she inherited as its full owner, not merely for her lifetime.
+
+If other heirs also inherited from her husband, their shares remain theirs.
+
+### 3. Effect of Adoption in 2010 — Section 12, Hindu Adoptions and Maintenance Act, 1956
+
+1. From the date of a valid adoption, the boy becomes the widow’s legally recognised son.
+
+2. **Proviso (c) to Section 12** says that adoption cannot **divest** anyone of property already vested in them (take away ownership they already acquired).
+
+3. The **Doctrine of Relation Back** (treating adoption as if it occurred earlier) cannot reopen the husband’s estate and take away rights acquired in 2002.
+
+4. He receives no immediate share in the widow’s separate property.
+
+### 4. Can the Widow Sell the Property? — Section 13 of the Adoption Law
+
+Unless an agreement provides otherwise, the widow may:
+
+- Sell her property during her lifetime.
+- Gift her property.
+- Leave it by will.
+
+Adoption does not take away this power.
+
+### 5. Can the Son Inherit Later? — Sections 15 and 16, Hindu Succession Act, 1956
+
+If the widow later dies **intestate** (without a valid will) while still owning the property, her surviving adopted son inherits under Section 15(1)(a).
+
+Under Section 16, he shares with any other eligible heirs in the first group.
+
+Section 15(2)(b) sends property inherited from a husband to his heirs only if the woman leaves no son, daughter or child of a predeceased son or daughter (one who died before her).
+
+**Her surviving adopted son prevents this exception from applying.**
+
+### 6. Landmark Case — Sawan Ram v. Kala Wanti (1967)
+
+**Court:** Supreme Court of India
+
+- **Facts:** Bhagwani adopted Deep Chand after her husband died. A relative challenged the adoption and argued that the boy was not her late husband’s son.
+
+- **Judgment:** The Supreme Court dismissed the appeal and recognised the boy as the son of both the widow and her late husband.
+
+- **Principle:** Adoption creates family ties but does not undo property rights that vested before adoption.
+
+[Read the judgment](https://indiankanoon.org/doc/102512/)
+
+### 7. Illustration
+
+Suppose the widow inherited ₹12 lakh. Adoption alone leaves the entire ₹12 lakh with her.
+
+If she later dies without a will and still owns that amount, her adopted son receives it all if he is the only first-group heir.
+
+If she also leaves one daughter and no other first-group heirs, each receives ₹6 lakh.
+
+### 8. Conclusion
+
+The boy cannot disturb the 2002 inheritance. He may inherit later from his adoptive mother.
+
+The question does not say that she has died.
+
+---
+
+## Visual Illustration — Understand the Entire Problem
+
+### Stage 1 — Husband Dies in 2002
 
 ```text
-●  2002 · Widow inherits property.
-│
-●  2010 · She adopts a son.
-   Her ownership does not change.
-
-   She later dies without a will
-     Is this asset still hers?
-                 │
-        ┌────────┴────────┐
-       YES                NO
-   Son alone in      She sold it
- the first entry       lawfully
-        ↓                 ↓
-  He gets it all     Nothing from
-                      that asset
+ 2002 · Husband dies
+          ↓
+       ₹12 lakh
+          ↓
+     Priya (widow)
+          ↓
+    Absolute owner
+    Section 14(1)
 ```
+
+Priya becomes the full owner of the property she inherited.
+
+### Stage 2 — Adoption in 2010
+
+```text
+  2010 · Priya adopts
+           Raj
+            ↓
+   Raj is her legal son
+
+   PROPERTY OWNERSHIP
+   Priya         Raj
+     ↓            ↓
+  ₹12 lakh       ₹0
+    100%         0%
+```
+
+Raj becomes her legal son, but he does not automatically become the owner of her property.
+
+**Applicable provision: Section 12(c).**
+
+### Stage 3 — Suppose Priya Dies Later
+
+Assume Raj survives Priya and is her only eligible first-group heir.
+
+```text
+ Priya dies later
+         ↓
+ Still owns the asset?
+ ├─ NO: sold or gifted
+ │  Raj cannot inherit
+ │  that asset.
+ │
+ └─ YES: valid will
+    covers this asset?
+    ├─ YES → Follow it
+    └─ NO  → Raj gets
+             ₹12 lakh
+```
+
+#### Possible Outcomes
+
+| Situation | Raj receives |
+|---|---:|
+| Immediately after adoption | ₹0 automatically |
+| Priya dies without a will, Raj is the only first-group heir | ₹12 lakh |
+| Priya dies without a will, leaving Raj and one daughter only | ₹6 lakh |
+| Priya validly sells the property | No share in that property |
+| Priya validly leaves the entire property to someone else by will | No share in that property |
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember the Entire Answer Through Dates
+
+| Year | Event | Legal effect |
+|---|---|---|
+| **2002** | Husband dies | Widow becomes owner |
+| **2010** | Widow adopts a son | Son gains legal family status |
+| **Future** | Widow dies without a will | Son may inherit |
+
+**Hindi:** *2002 mein sampatti mili, 2010 mein beta mila, maa ki death ke baad viraasat milegi agar will nahi hai aur sampatti bachi hai.*
+
+**Meaning:** Property came first, adoption came later. The son may inherit after the mother's death if she still owns the property and leaves no effective will covering it.
+
+### 2. Remember the Sections — 12, 13, 14, 15, 16
+
+The section numbers are conveniently consecutive, but remember that they belong to **two different Acts**.
+
+| Section | Act | Provision | Hindi trick |
+|---|---|---|---|
+| **12** | HAMA | Effect of adoption | Beta bana |
+| **12(c)** | HAMA | Existing ownership protected | Purana haq nahi chheena |
+| **13** | HAMA | Power to dispose of property | Maa bech sakti hai |
+| **14** | HSA | Absolute ownership | Maa poori maalik |
+| **15** | HSA | Female succession | Waris kaun? |
+| **16** | HSA | Distribution of property | Hissa kitna? |
+
+- **HAMA** = Hindu Adoptions and Maintenance Act, 1956.
+- **HSA** = Hindu Succession Act, 1956.
+
+### 3. Important Legal Terms
+
+| Legal term | Simple meaning |
+|---|---|
+| Vested right | Ownership already acquired |
+| Divest | Take away existing ownership |
+| Intestate | Without a valid will |
+| Absolute owner | Full legal owner |
+| Doctrine of Relation Back | Treating adoption as if it occurred at an earlier date |
+| Adoptive mother | Woman who legally adopts a child |
+
+### 4. Reuse Your Previous Case
+
+You have already studied **Sawan Ram v. Kala Wanti (1967)** in Chapter 3 under the Doctrine of Relation Back.
+
+**No new case needs to be memorised.**
+
+**Case memory trick:**
+
+*Naya rishta, purana haq barkaraar.*
+
+(New family relationships do not erase existing property rights.)
+
+### ⭐ Golden Line for Examination
+
+> Adoption creates a legal relationship from the date of adoption, but it cannot divest any person of property already vested in that person before adoption.
 
 **Hindi cue:** Abhi hissa nahi, baad mein viraasat mumkin. (No immediate share; inheritance may arise later.)
 
@@ -1289,7 +1460,16 @@ Suppose the widow dies without a will and still owns the property. If her son al
 
 **Exam tip:** The adoption date is not the widow’s death date. Avoid assuming a future event has occurred.
 
-**30-second revision:** HSA 14; HAMA 12(c) and 13; HSA 15–16; two estates.
+### 30-Second Revision
+
+- **2002:** Widow inherits property.
+- **2010:** Widow adopts son.
+- **Section 12(c):** Existing ownership protected.
+- **Section 13:** Widow retains disposal rights.
+- **Section 14:** Widow is absolute owner.
+- **Sections 15–16:** Son may inherit after her death.
+- **Case:** Sawan Ram v. Kala Wanti (1967).
+- **Final answer:** No immediate share, but future inheritance is possible.
 
 [Adoptions & Maintenance Act](https://indiankanoon.org/doc/946025/) · [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Sawan Ram](https://indiankanoon.org/doc/102512/) · [Quick sheet](#sheet)
 
