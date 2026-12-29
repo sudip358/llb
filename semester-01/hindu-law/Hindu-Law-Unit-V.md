@@ -715,38 +715,159 @@ The High Court's jurisdiction is preserved.
 
 ### What does this question mean?
 
-What can a parent manage directly and what must first go before a judge?
+This is the shorter version of our previous question.
 
-## Examination answer · 181 words
+You do not need to explain all the kinds of guardians here. Focus mainly on:
 
-**1. Scope.** Under Section 8, a natural guardian may take necessary or reasonable and proper steps for the child’s benefit. This includes protecting the estate (assets) and collecting what others owe the child. The guardian may collect rent, pay taxes, defend ownership and arrange schooling. The guardian cannot make the child personally liable under a contract.
+1. Meaning of natural guardian.
+2. Powers under Section 8.
+3. Restrictions on transferring property.
+4. Duties towards the minor.
+5. Welfare of the minor under Section 13.
 
-**2. Permission.** The guardian needs prior court permission to sell, gift, exchange or otherwise transfer the child’s separate immovable property (land or buildings). A mortgage or charge (security for payment) also needs permission. So does a lease exceeding five years or ending more than one year after the child turns eighteen.
+## Examination answer · 191 words including the case
 
-**3. Test and consequence.** The court must find necessity or a clear benefit to the child. A disposal contrary to Section 8(1) or (2) is voidable, not automatically void. The child or someone claiming through the child may have it set aside.
+### 1. Meaning
 
-**4. Duties.** The guardian must safeguard assets, keep honest accounts and protect the child’s health and education. Section 13 puts the child’s welfare first.
+Under Sections 6 and 7 of the Hindu Minority and Guardianship Act, 1956, a natural guardian derives authority directly from law.
 
-**Conclusion:** The guardian manages the child’s property. The child remains the owner.
+### 2. Powers and Restrictions — Section 8
 
-### Illustration
+1. **Ordinary powers:** For the minor’s benefit, the guardian may collect rent, pay taxes, repair property and defend ownership in court. A guardian’s promise cannot make the minor personally liable.
 
-A four-year lease starts on the child’s seventeenth birthday and ends at twenty-one. That is more than one year after the child turns eighteen. The guardian needs permission even though the lease lasts less than five years.
+2. **Prior court permission:** Permission is required to sell, gift, exchange, mortgage, charge or otherwise transfer the minor’s separate immovable property (land or buildings).
+
+3. **Lease:** Permission is also required if the lease exceeds five years or ends more than one year after the minor turns eighteen.
+
+4. **Legal effect:** The court may grant permission only for necessity or clear benefit to the minor. A transfer violating Section 8 is **voidable** (the minor may challenge it), not automatically void.
+
+### 3. Duties
+
+The guardian must:
+
+- Provide food, shelter, education and medical care.
+- Protect property.
+- Keep proper accounts.
+- Avoid personal gain.
+
+### 4. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
+
+**Court:** Supreme Court of India
+
+- **Facts:** The RBI questioned a mother’s application for her son’s bond.
+- **Judgment:** The Court held that “after him” includes the father’s absence, not just death.
+- **Principle:** A mother may act when the father cannot or will not provide care.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
+
+### 5. Conclusion
+
+Under Section 13, the child’s welfare comes first.
+
+---
+
+## Visual Illustration
+
+Suppose Raj is ten years old and owns a house worth ₹50 lakh. Priya, his mother, is his natural guardian.
 
 ```text
-AGE    17    18    19    20    21
-       ●─────┼─────┼─────┼─────●
-     Start   │     │           End
-           Adult   │
-                   └─ 18 + 1 year
-
-Lease lasts over five years?   NO
-Ends more than one year
-after the child turns 18?     YES
-
-       Either YES is enough.
-    Get court permission first.
+ Raj’s house · ₹50 lakh
+          │
+  Priya, his natural
+       guardian
+          │
+ ├─ Section 8(1)
+ │  Ordinary management
+ │  • Collect rent
+ │  • Pay taxes
+ │  • Repair house
+ │  • Protect property
+ │  For Raj’s benefit
+ │
+ └─ Section 8(2)
+    Court approval
+    needed FIRST
+    • Sale or gift
+    • Mortgage or charge
+    • Exchange
+    • Qualifying lease
 ```
+
+### Practical Example — Lease
+
+Suppose Raj is 17 years old and Priya wants to lease his house for four years.
+
+```text
+17 · Lease starts
+ │
+18 · Majority
+ │
+19 · One year later
+ │
+20 · Lease continues
+ │
+21 · Lease ends
+ │
+ ↓ Three years past 18
+Prior court permission
+       required
+```
+
+Although the lease is less than five years, it extends more than one year beyond Raj attaining majority.
+
+Therefore, prior court permission is necessary.
+
+---
+
+## 🧠 Memory Tricks
+
+Use the same memory tricks from the previous question.
+
+### 1. Powers — RRP
+
+| Letter | Meaning |
+|---|---|
+| **R** | Rent collection |
+| **R** | Repairs |
+| **P** | Protection of property |
+
+### 2. Restrictions — SMGEL
+
+| Letter | Meaning |
+|---|---|
+| **S** | Sale |
+| **M** | Mortgage |
+| **G** | Gift |
+| **E** | Exchange |
+| **L** | Long lease |
+
+### 3. Duties — HEALTH
+
+| Letter | Meaning |
+|---|---|
+| **H** | Health |
+| **E** | Education |
+| **A** | Accounts |
+| **L** | Legal protection |
+| **T** | Trust and loyalty |
+| **H** | Home and shelter |
+
+### 4. Remember Section 8
+
+| Section | Provision | Hindi trick |
+|---|---|---|
+| **8(1)** | Ordinary powers | Sambhal sakte ho |
+| **8(2)** | Court permission | Bechne se pehle pucho |
+| **8(3)** | Voidable transaction | Galat becha toh challenge hoga |
+| **8(4)** | Necessity or evident advantage | Zaroorat ya bachche ka fayda |
+
+### ⭐ Golden Line
+
+> A natural guardian is a manager and protector of the minor's property, not its owner.
+
+**Hindi:** *Guardian maalik nahi, zimmedaar hai.*
+
+(A guardian is responsible for the property but does not own it.)
 
 **Hindi cue:** Paanch saal ya baalig hone ke ek saal se aage. (Check both lease limits.)
 
@@ -754,7 +875,19 @@ after the child turns 18?     YES
 
 **Exam tip:** Separate land belongs to the child alone. An undivided interest is a share in joint-family property that the family has not divided.
 
-**30-second revision:** Benefit; permission; voidable; no personal promise; welfare.
+### 30-Second Revision
+
+- **Sections 6–7:** Natural guardians.
+- **Section 8:** Powers and restrictions.
+- **Section 13:** Welfare of minor.
+- **Powers:** RRP.
+- **Restrictions:** SMGEL.
+- **Duties:** HEALTH.
+- **Lease formula:** 5 + 1.
+- **Unauthorised transfer:** Voidable.
+- **Case:** Githa Hariharan v. RBI (1999).
+
+[Read Section 8](https://indiankanoon.org/doc/137252432/) · [Read Section 13](https://indiankanoon.org/doc/136612392/)
 
 [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Sri Narayan Bal](https://indiankanoon.org/doc/122752/) · [Quick sheet](#sheet)
 
