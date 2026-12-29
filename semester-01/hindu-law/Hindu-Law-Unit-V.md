@@ -3244,53 +3244,128 @@ Must a father-in-law support his son’s widow simply because his son has died?
 
 **One-tree revision · 5.2.3A**
 
-**Meera’s husband dies.** Does her father-in-law have to maintain her under Section 19?
+**Example:** Raj dies, leaving behind his wife Meera. Can Meera demand maintenance from Ram, her father-in-law?
 
 ```text
-       WIDOWED DAUGHTER-IN-LAW · Section 19
-                         │
-                         ▼
-              1. HAS MEERA REMARRIED?
-  ├─ Yes → The duty ends.
-  └─ No → Check her resources.
-                         │
-                         ▼
-            2. CAN SHE SUPPORT HERSELF?
-         Check her earnings and property.
-        If she has no property, also check:
-  ├─ Husband’s estate and her parents
-  └─ Her children and their estates
-                         │
-                         ▼
-     3. IF STILL SHORT, CHECK HER FATHER-IN-LAW
-    What property does he hold? · Section 19(2)
-                         │
-            ┌────────────┴────────────┐
-            ▼                         ▼
-   PRIVATE PENSION ONLY      COPARCENARY PROPERTY
-  No qualifying property   He holds joint property.
-                           Meera received no share.
-            ▼                         ▼
-   Not enough by itself    Check his means from it.
-            └────────────┬────────────┘
-                         │
-                         ▼
-      He may be liable only for the shortfall.
+      RAM (Father-in-law)
+               │
+               ▼
+              RAJ ───────── MEERA
+           (Husband)       (Wife)
+               │
+               ▼
+           RAJ DIES
+               │
+               ▼
+     MEERA BECOMES A WIDOW
+               │
+               ▼
+      HAS SHE REMARRIED?
+               │
+     ┌─────────┴────┐
+     ▼              ▼
+    YES            NO
+     │              │
+     ▼              ▼
+ Duty ends  CAN SHE MAINTAIN
+                HERSELF?
+              Section 19(1)
+                    │
+                    ├─ Own earnings
+                    ├─ Own property
+                    │
+       ┌────────────┴───┐
+       ▼                ▼
+    ENOUGH         NOT ENOUGH
+       │                │
+       ▼                ▼
+   No claim  If she has no property,
+              check other sources.
+                        │
+                        ├─ Husband’s estate
+                        ├─ Father or mother
+                        ├─ Son or daughter
+                        ├─ Children’s estates
+                        │
+                        ▼
+              STILL NEEDS SUPPORT?
+                        │
+        ┌───────────────┴───┐
+        ▼                   ▼
+       NO                  YES
+        │                   │
+        ▼                   ▼
+    No claim      CHECK RAM’S PROPERTY
+                      Section 19(2)
+                            │
+          ┌─────────────────┴───┐
+          ▼                     ▼
+   PERSONAL INCOME         COPARCENARY
+        ONLY                PROPERTY
+          │                     │
+   Salary, pension    Joint family property
+   or own savings       in his possession
+          │                     │
+          ▼                     ▼
+     NOT LIABLE         Did Meera receive
+    on this basis       a share from it?
+                                │
+           ┌────────────────────┴───┐
+           ▼                        ▼
+          YES                      NO
+           │                        │
+           ▼                        ▼
+     No liability             Does Ram have
+  from that property         means from it?
+                                    │
+                        ┌───────────┴───────┐
+                        ▼                   ▼
+                       YES                 NO
+                        │                   │
+                        ▼                   ▼
+                  MAY BE LIABLE        NOT LIABLE
 ```
 
-**Section 19(2):** The father-in-law must have the means to pay from coparcenary property (joint property held by birthright) in his possession from which Meera got no share. His salary alone is not enough.
+**What is coparcenary property?** Joint family property in which certain family members have rights by birth. Under Section 19(2), Ram must have the means to pay from such property in his possession, and Meera must not have received a share from it.
 
-**Memory trick — Need → Source → End**
-
-| Recall | What to remember |
+| Ram’s property | Liability under Section 19 |
 |---|---|
-| **Need** | What is missing after other support? |
-| **Source** | Does he have means from the right property? |
-| **End** | Remarriage ends this particular duty. |
+| Personal salary of ₹1 lakh | ❌ Not sufficient by itself |
+| Private pension of ₹50,000 | ❌ Not sufficient by itself |
+| Self-acquired house | ❌ Not sufficient by itself |
+| Coparcenary farmland from which Meera received no share | ✅ Possible, if he has means from it |
+| Coparcenary property from which Meera already received a share | ❌ Not from that property |
 
-**Roman Hindi:** *Pehle zaroorat, phir sampatti, phir dobara shaadi.* (Check need, the property and remarriage.)
+**How much maintenance can Meera claim?**
+
+Assume all other legal conditions are satisfied.
+
+| Particulars | Monthly amount |
+|---|---:|
+| Meera’s reasonable needs | ₹10,000 |
+| Her own earnings | ₹6,000 |
+| Other available support | ₹0 |
+| **Shortfall** | **₹4,000** |
+
+Ram may be required to provide up to **₹4,000** per month, subject to his means from qualifying property.
+
+**Memory trick — 3 N’s**
+
+| Trick | Meaning |
+|---|---|
+| **Need** | Meera cannot maintain herself fully. |
+| **No share** | She received no share from the qualifying coparcenary property in Ram’s possession. |
+| **No remarriage** | Her remarriage ends this obligation. |
+
+**Roman Hindi:** *Bahu ko zaroorat ho, sasur ke paas saajhi sampatti se dene ki haisiyat ho, bahu ko usmein hissa na mila ho aur usne doosri shaadi na ki ho.*
+
+(The widow must need support, the father-in-law must have means from qualifying joint property, she must not have received a share from it, and she must not have remarried.)
+
+**Golden line:** A father-in-law does not automatically become liable to maintain his daughter-in-law merely because his son has died.
 
 **19 vs 22:** A living father-in-law’s limited duty differs from a claim against those who took an estate. For Summer 2025 Q9, also write the Section 21 list.
+
+[Section 19 — Hindu Adoptions and Maintenance Act, 1956](https://indiankanoon.org/doc/1402408/)
 
 ## Examination answer · 187 words
 
