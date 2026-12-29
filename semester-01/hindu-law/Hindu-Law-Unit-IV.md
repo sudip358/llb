@@ -1540,62 +1540,218 @@ A brother and sister inherit their father’s shop. If the brother wants to sell
 
 ### What does this question mean?
 
-Who cannot inherit? Who takes instead? Which older restrictions no longer apply?
+Suppose a person is legally entitled to receive his father's property. Can the law prevent him from receiving it?
 
-## Examination answer · 408 words
+**Yes.** For example, if a son murders his father, he cannot inherit his father's property.
 
-**1. Nature of disqualification.** Disqualification means the law bars someone who would otherwise inherit. A relative may receive nothing for a different reason: someone else has priority. For example, a father gets nothing if a Class I heir qualifies. He remains eligible in Class II and is not disqualified.
+This entire topic revolves around **four consecutive sections — 25, 26, 27 and 28.**
 
-**2. Murder and abetment — Section 25.** A murderer cannot inherit from the victim. The same rule applies to anyone who abets the murder (for example, intentionally helps or encourages it). The bar also covers other property if the person committed or abetted the murder to obtain that inheritance. This prevents someone from gaining through the killing. Identify what the person did and how it relates to the inheritance. An accusation alone does not establish the bar.
+| Section | Provision | Simple meaning |
+|---|---|---|
+| **25** | Murder | Murderer cannot inherit |
+| **26** | Descendants of converts | Certain descendants cannot inherit |
+| **27** | Effect of disqualification | Assume the disqualified person died earlier |
+| **28** | Disease or disability | Physical or medical conditions do not disqualify |
 
-### 3. Vellikannu v. R. Singaperumal (2005)
+Remember that Sections 25 and 26 provide the grounds of disqualification, whereas Sections 27 and 28 explain their effect and limitations.
 
-- **Facts:** A son murdered his father. The son’s wife claimed a share of her father-in-law’s property through her husband.
-- **Judgment:** The Supreme Court barred the son from inheriting and rejected his wife’s claim through him.
-- **Principle:** A claim through the murderer also fails if it depends on his right to inherit from the victim. Check any independent right separately.
+[Five-mark version](#a4-10b) · [Memory tricks and revision](#a4-10-recall)
 
-> **Memory Trick:** *Qaatil ke zariye hissa nahin.* (No share through the murderer.)  
-> **Golden Line:** The wife’s claim failed because it depended on her husband’s right, not because she was guilty.
+## Examination answer · 437 words including the illustration and case
 
-**4. Descendants of a convert — Section 26.** Suppose a Hindu converts to another religion. Children born after conversion and their descendants generally cannot inherit from Hindu relatives. They can inherit if they are Hindus when succession opens (when the relative dies). Conversion alone does not disqualify the person who converted. Compare two children of the same parent. Section 26 does not cover the child born before conversion. For the child born afterwards, check that child’s religion when the Hindu relative died.
+### 1. Meaning of Disqualification
 
-**5. Consequence — Section 27.** Treat the disqualified person as if they died before the intestate (person who died without a will). Redraw the family tree on that basis. Apply the correct order of heirs and recalculate each share. The person who raised the objection does not automatically receive the excluded heir’s share.
+Under the Hindu Succession Act, 1956, **disqualification** means the law bars a person who would otherwise inherit property.
 
-**6. No new bars — Section 28.** Disease, defect or deformity does not prevent inheritance. Family disapproval, moral objections or local customs cannot create a disqualification the Act does not recognise.
+Disqualification differs from **priority**.
 
-**7. Former restrictions.** In 2005 Parliament removed Section 24, which barred certain widows who had remarried. It also removed Section 23. That section limited when a daughter could demand division of the family home. It did not take away her ownership.
+For example, a father normally receives nothing if his son dies intestate (without a valid will) leaving a widow. The widow is a Class I heir, while the father is in Class II.
 
-**Conclusion:** Identify who would inherit, check the exact legal bar and divide the estate again. Section 29 gives the government the estate only if nobody qualifies.
+The father ranks lower; he is not disqualified.
+
+### 2. Murder and Abetment — Section 25
+
+1. A person who murders someone cannot inherit the victim’s property, even if the murder was not committed for money.
+
+2. The same rule applies to an **abettor** (someone who intentionally encourages or helps another person commit the murder).
+
+3. The bar also extends to other property if the person committed or abetted the murder to obtain that inheritance.
+
+An accusation alone does not establish this bar.
+
+### 3. Descendants of a Convert — Section 26
+
+When a Hindu converts to another religion, check three things:
+
+1. **The convert:** Conversion alone does not disqualify the person who changed religion.
+
+2. **Date of birth:** Section 26 covers children born after the conversion and their descendants. It does not cover a child born before conversion merely because the parent later converted.
+
+3. **Religion at the time of death:** The covered descendants cannot inherit from a Hindu relative unless they are Hindus when succession opens (when that relative dies).
+
+**Example:** Meera converts in 2010. Her daughter was born in 2008 and her son in 2012. Meera dies before her Hindu father. When he dies, Section 26 does not bar her daughter. It bars her son unless he is Hindu then.
+
+### 4. Effect of Disqualification — Section 27
+
+Treat the disqualified person as if they had died before the person who left the property.
+
+Identify the eligible heirs again and recalculate their shares.
+
+The person who raised the objection does not automatically get the excluded heir’s share.
+
+### 5. What Does Not Disqualify an Heir? — Section 28
+
+Disease, defect or deformity does not prevent inheritance.
+
+A family cannot create an additional disqualification merely because it dislikes an heir.
+
+The 2005 amendment also removed **Section 24**, which had disqualified certain widows who remarried.
+
+### 6. Illustration
+
+Ram dies without a will, leaving ₹12 lakh in separate property. His widow, son Raj and daughter Priya are the only potential heirs.
+
+Raj murdered Ram. Priya has a disability.
+
+Raj is barred under Section 25. Priya remains eligible under Section 28.
+
+Applying Section 27, the widow and Priya receive ₹6 lakh each.
+
+```text
+  Ram dies · ₹12 lakh
+  ├─ Widow → eligible
+  ├─ Raj (son)
+  │  Murdered Ram
+  │  Section 25: barred
+  └─ Priya (daughter)
+     Has a disability
+     Section 28: no bar
+
+ Section 27 · Recount
+      ┌─────┴─────┐
+    Widow       Priya
+   ₹6 lakh     ₹6 lakh
+```
+
+### 7. Landmark Case — Vellikannu v. R. Singaperumal (2005)
+
+**Court:** Supreme Court of India
+
+- **Facts:** A son murdered his father. The son’s wife claimed her father-in-law’s property through her husband.
+- **Judgment:** The Supreme Court held that the son could not inherit and dismissed his wife’s appeal.
+- **Principle:** Her claim failed because it depended on her husband’s right to inherit, not because she was guilty of murder.
+
+[Read the judgment](https://indiankanoon.org/doc/1223432/)
+
+### 8. Conclusion
+
+Apply the statutory disqualification first. Then distribute the property among the eligible heirs.
+
+---
+
+## Visual Understanding — Section 26
+
+This is the most confusing part of the question.
+
+**Does a Hindu lose inheritance rights merely because they convert to another religion?**
+
+No. Section 26 does not automatically disqualify the person who converts.
 
 ### Illustration
 
-A man dies without a will, leaving his widow and two adult sons. One son murdered him. No other heir or family branch qualifies. The widow and the other son each inherit half his separate property.
-
 ```text
-Father dies without a will
-│
-├─ Widow      eligible
-├─ Son A      eligible
-└─ Son B      murdered his father
-              ↓
-              Barred by §25
+  Hindu grandfather
+           │
+         Meera
+    Converts in 2010
+    ┌──────┴───────┐
+ Daughter         Son
+   2008           2012
+  Before          After
+    ↓              ↓
+ Not barred    Check faith
 
- §27: treat B as having died first
-   No other heirs in this example
-            Recalculate
-                 │
-        ┌────────┴────────┐
-      Widow             Son A
-       1/2               1/2
+ Son Hindu when his
+ grandfather dies?
+ ├─ Yes → Not barred
+ └─ No  → Barred
+      (Section 26)
 ```
+
+Assume Meera dies before her Hindu father.
+
+| Person | Disqualified under Section 26? |
+|---|---|
+| Meera herself | No, merely because of conversion |
+| Daughter born before conversion | No |
+| Son born after conversion and remaining non-Hindu when succession opens | Yes |
+| Son born after conversion but Hindu when succession opens | No |
+
+Being free from disqualification does not automatically guarantee a share. The person must also qualify under the applicable succession rules.
 
 **Hindi cue:** Pehle rok dekho, phir hissa baanto. (Check the exclusion, then divide afresh.)
 
 > **Golden line:** Disqualification changes the succession calculation; it does not reward the objector.
 
-**Exam tip:** For §26, compare the birth and conversion dates. Then check religion at the relative’s death. Neither conversion itself nor disease automatically bars inheritance.
+**Exam tip:** For Section 26, compare the birth and conversion dates. Then check religion at the relative’s death. Neither conversion itself nor disease automatically bars inheritance.
 
-**30-second revision:** 25 killing; 26 certain descendants; 27 deemed earlier death; 28 no extra bars.
+---
+
+<a id="a4-10-recall"></a>
+
+## 🧠 Memory Tricks
+
+### 1. Remember Sections 25–28 Through One Story
+
+| Section | Hindi memory trick | English meaning |
+|---|---|---|
+| **25** | Hatya ki | Committed murder |
+| **26** | Dharam badla, bachchon ko dekho | Conversion — check the descendants |
+| **27** | Pehle hi mara hua maano | Treat the disqualified heir as already dead |
+| **28** | Bimari se haq nahi jaata | Illness does not remove inheritance rights |
+
+**Complete memory sentence:**
+
+*Hatya ki, dharam badla, pehle mara maano, bimari ko chhodo.*
+
+Remember that conversion itself does not disqualify the convert. Check the descendants under Section 26.
+
+### 2. What Disqualifies and What Does Not?
+
+| Ground | Disqualified? |
+|---|---|
+| Murder of the property owner | ❌ Cannot inherit from victim |
+| Abetment of murder | ❌ Cannot inherit from victim |
+| Conversion by the person themselves | ✅ Not automatically barred |
+| Non-Hindu child born after conversion, subject to Section 26 | ❌ Barred from the relevant Hindu relative's estate |
+| Physical disability | ✅ Not barred |
+| Disease | ✅ Not barred |
+| Remarriage of a widow | ✅ Former Section 24 restriction removed |
+| Family disagreement | ✅ Not barred merely on that ground |
+
+### 3. Remember the Landmark Case
+
+**Vellikannu v. R. Singaperumal (2005)**
+
+*Qaatil ko hissa nahi, uske zariye bhi hissa nahi.*
+
+**Meaning:** The murderer cannot inherit from the victim, and a claim dependent on that murderer's inheritance right also fails.
+
+### ⭐ Golden Line for Examination
+
+> No person should be permitted to benefit from their own wrongful act by inheriting property through murder.
+
+### 30-Second Revision
+
+- **Act:** Hindu Succession Act, 1956.
+- **Section 24:** Remarriage restriction removed in 2005.
+- **Section 25:** Murder and abetment.
+- **Section 26:** Certain descendants of converts.
+- **Section 27:** Deemed earlier death.
+- **Section 28:** Disease or disability is not a disqualification.
+- **Case:** Vellikannu v. R. Singaperumal (2005).
+
+[Section 25](https://indiankanoon.org/doc/1944240/) · [Section 26](https://indiankanoon.org/doc/1160274/) · [Section 27](https://indiankanoon.org/doc/870706/) · [Section 28](https://indiankanoon.org/doc/385983/)
 
 [Hindu Succession Act](https://indiankanoon.org/doc/685111/) · [Vellikannu](https://indiankanoon.org/doc/1223432/) · [Quick sheet](#sheet)
 
@@ -1615,37 +1771,53 @@ Father dies without a will
 
 Who does the law prevent from inheriting? Which personal conditions make no difference?
 
-## Examination answer · 167 words
+[Ten-mark version](#a4-10a) · [Memory tricks and revision](#a4-10-recall)
 
-**1. Murder.** Section 25 of the Hindu Succession Act, 1956 bars a murderer from inheriting the victim’s property. It also bars an abettor (someone who helps or encourages the murder). Neither can inherit other property they committed or abetted the murder to obtain.
+## Examination answer · 198 words including the illustration and case
 
-**2. Conversion.** Section 26 covers children born after a Hindu converts to another religion, and their descendants. They cannot inherit from Hindu relatives unless they are Hindus when the relative dies. Conversion alone does not bar the convert.
+### 1. Meaning
 
-**3. Effect.** Under Section 27, treat the disqualified heir as having died before the intestate (person who died without a will). Apply the legal order of heirs again.
+Disqualification means a legal bar that prevents an otherwise eligible heir from inheriting property under the Hindu Succession Act, 1956.
 
-**4. Limits.** Section 28 says disease, defect or deformity alone cannot prevent inheritance. In 2005 Parliament removed Section 24, which had barred certain remarried widows.
+### 2. Relevant Provisions
 
-**5. Illustration.** A son normally belongs to Class I. If he murders his father, Section 25 prevents him from inheriting from his father.
+1. **Section 25 — Murder:** A murderer or abettor (someone who intentionally assists or encourages the murder) cannot inherit the victim’s property or other property they committed or abetted the murder to obtain.
 
-**Conclusion:** The Act must provide the reason for exclusion. A family objection alone is insufficient.
+2. **Section 26 — Conversion:** Children born after a Hindu converts to another religion, and their descendants, cannot inherit from Hindu relatives unless they are Hindus when succession opens (when the relative dies). Conversion alone does not disqualify the convert.
+
+3. **Section 27 — Effect:** Treat the disqualified heir as having died before the intestate (person who died without a will). Recalculate the shares.
+
+4. **Section 28 — Protection:** Disease, defect or deformity is not a ground for disqualification. The 2005 amendment removed Section 24’s restriction on certain remarried widows.
+
+**Illustration:** A son who murders his father is barred. A daughter with a disability remains eligible.
+
+### 3. Landmark Case — Vellikannu v. R. Singaperumal (2005)
+
+**Court:** Supreme Court of India
+
+- **Facts:** A son murdered his father. The son’s wife claimed through him.
+- **Judgment:** The Court barred the son and rejected his wife’s claim.
+- **Principle:** The wife could not inherit through a right her husband did not have.
+
+### 4. Conclusion
+
+Only a ground recognised by law can disqualify an heir.
 
 ### Illustration
 
 A parent dies without a will. The son is proved to have murdered that parent. The daughter has a disability. Only the son is barred on these facts.
 
 ```text
-     Parent dies without a will
-                 │
-        ┌────────┴────────┐
-       Son             Daughter
-        │                 │
- Proved murderer   Has a disability
-        ↓                 ↓
-   §25 bars him      §28: no bar
-                    on that ground
-        └────────┬────────┘
-                 ↓
-  Recalculate with eligible heirs.
+ Parent dies intestate
+   ┌────────┴───────┐
+  Son           Daughter
+ Murdered       Has a
+ parent         disability
+   ↓               ↓
+ Section 25    Section 28
+ Barred        No bar
+
+ Section 27 → Recount
 ```
 
 **Hindi cue:** Hatya par rok, bimari par nahi. (Murder excludes; illness alone does not.)
