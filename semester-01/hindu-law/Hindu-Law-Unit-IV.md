@@ -585,19 +585,33 @@ Only his share passes to his heirs, not the entire family property.
 The Schedule (the Act’s list of heirs) divides certain relatives into two classes. Follow this order:
 
 ```text
-Hindu male dies
-without a will
-        ↓
- Class I heirs
-        ↓ None
- Class II heirs
-        ↓ None
- Agnates
-        ↓ None
- Cognates
-        ↓ None
- Government
- Section 29
+             Hindu man dies without a will
+                           │
+                           ▼
+                GROUP 1 -- Class I heirs
+             Widow, mother, sons, daughters
+       and eligible branches of deceased children
+                           │
+                  If no eligible heir
+                           ▼
+               GROUP 2 -- Class II heirs
+          Father first. If he cannot inherit,
+            check Entries II to IX in order.
+           Stop at the first eligible entry.
+                           │
+                  If no eligible heir
+                           ▼
+                   GROUP 3 -- Agnates
+             All connecting links are male.
+                           │
+                  If no eligible heir
+                           ▼
+                  GROUP 4 -- Cognates
+        At least one connecting link is female.
+                           │
+                  If no eligible heir
+                           ▼
+            Government (Escheat, Section 29)
 ```
 
 **Even one eligible heir in an earlier group excludes everyone in the later groups.**
@@ -645,14 +659,15 @@ Within each group, prefer fewer generations up the family tree, then fewer gener
 X dies without a will, leaving ₹8 lakh in separate property. His widow, mother and living daughter each receive ₹2 lakh. The two children of his predeceased daughter divide their mother’s ₹2 lakh and receive ₹1 lakh each.
 
 ```text
-X dies · ₹8 lakh
-├─ Widow        ₹2 lakh
-├─ Mother       ₹2 lakh
-├─ Daughter     ₹2 lakh
-└─ Late daughter's
-   branch       ₹2 lakh
-   ├─ Child A   ₹1 lakh
-   └─ Child B   ₹1 lakh
+            X dies without a will (₹8 lakh)
+                           │
+      ┌─────────────┬──────┴──────┬─────────────┐
+    Widow        Mother       Daughter    Late daughter
+   ₹2 lakh       ₹2 lakh       ₹2 lakh   ₹2 lakh branch
+                                                │
+                                         ┌──────┴──────┐
+                                      Child A       Child B
+                                      ₹1 lakh       ₹1 lakh
 ```
 
 | Legal heir | Share | Amount |
@@ -691,17 +706,15 @@ Suppose Ram dies leaving behind his wife, mother, father, son and daughter.
 He leaves ₹40 lakh of self-acquired property.
 
 ```text
- Father ─┬─ Mother
- Class II│  Class I
-    ₹0   │  ₹10 lakh
-         │
-    Ram ─┬─ Wife
-   (dies)│  Class I
-         │  ₹10 lakh
-     ┌───┴──────┐
-    Son      Daughter
-  Class I    Class I
-  ₹10 lakh   ₹10 lakh
+           Ram dies without a will (₹40 lakh)
+                           │
+             Class I heirs share the estate
+                           │
+      ┌─────────────┬──────┴──────┬─────────────┐
+    Wife         Mother          Son        Daughter
+  ₹10 lakh      ₹10 lakh      ₹10 lakh      ₹10 lakh
+
+             Father (Class II) receives ₹0.
 ```
 
 | Family member | Class | Amount received |
@@ -725,12 +738,12 @@ This is easier to understand visually.
 #### Agnate — Relationship Through Male Links
 
 ```text
-     Grandfather
-      ┌───┴─────┐
-   Father    Father's
-     │       brother
-     │          │
-     X       Daughter
+                      Grandfather
+                           │
+              ┌────────────┴────────────┐
+            Father               Father's brother
+               │                         │
+               X                     Daughter
 ```
 
 **Relationship:** Father's brother's daughter.
@@ -742,12 +755,12 @@ Therefore, she is an **agnate**, even though she herself is female.
 #### Cognate — Relationship Through a Female Link
 
 ```text
- Maternal grandfather
-      ┌───┴─────┐
-   Mother    Mother's
-     │       brother
-     │          │
-     X         Son
+                  Maternal grandfather
+                           │
+              ┌────────────┴────────────┐
+            Mother               Mother's brother
+               │                         │
+               X                        Son
 ```
 
 **Relationship:** Mother's brother's son.
