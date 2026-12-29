@@ -691,106 +691,118 @@ The answer lies mainly in **Sections 8 to 13 of the Hindu Succession Act, 1956.*
 
 **One-tree revision · 4.6**
 
-Use only X’s own share after debts. Each example starts afresh. Stop at the first eligible group.
+**Who gets the ₹8 lakh?** Start at the top. If anyone qualifies, divide the money there and stop. Move down only when nobody qualifies. Each example starts with the same ₹8 lakh, not money left over from the last example.
+
+**Change just one fact:** Mother and father survive, no other heirs → mother gets ₹8 lakh. If the mother died first and no other Class I heir qualifies → father gets ₹8 lakh. **Mother is Class I. Father is first in Class II.**
+
+Use only X’s own property after debts. For joint property, first calculate X’s share under Section 6. A **branch** is the family taking the share of a child who died before X.
 
 ```text
-                  X dies without a will
-                    Net estate: ₹8 lakh
-                            │
-                            ▼
-                GROUP 1 — Class I (§10)
-       One share per living son, daughter and mother.
-       All qualifying widows together take one share.
-       Each qualifying late child’s branch takes one share.
+              X dies without a will
+                 ₹8 lakh to share
+                        │
+                        ▼
+           1. ANY CLASS I HEIR? (§10)
+           ┌────────────┴────────────┐
+          YES                        NO
+     Divide here. STOP.         Go to step 2.
 
-          Example A: Four shares of ₹2 lakh each
-                            │
-      ┌─────────────┬───────┴──────┬───────────────┐
-    Widow         Mother        Daughter     Late daughter
-   ₹2 lakh       ₹2 lakh        ₹2 lakh      Branch: ₹2 lakh
-                                                   │
-                                          ┌────────┴────────┐
-                                       Child A           Child B
-                                       ₹1 lakh           ₹1 lakh
+        Count shares, not heads.
+        • Mother: one share
+        • Widow: one share (all widows together)
+        • Each living son or daughter: one share
+        • Each eligible branch of a son or
+          daughter who died before X: one share
 
-       Father gets ₹0 because Class I heirs survive.
+        Example: ₹8 lakh ÷ 4 = ₹2 lakh each
+                        │
+     ┌───────────┬──────┴────┬──────────────┐
+   Widow       Mother     Daughter     Late daughter
+  ₹2 lakh     ₹2 lakh     ₹2 lakh      ₹2 lakh branch
+                                            │
+                                     ┌──────┴──────┐
+                                  Child A       Child B
+                                  ₹1 lakh       ₹1 lakh
 
-       Example B: Replace the late daughter with a late son.
-       Keep the other three shares unchanged. Suppose his
-       only branch members are his widow and one child.
-                            │
-                  Late son’s ₹2 lakh
-                  ┌─────────┴─────────┐
-               His widow           His child
-                ₹1 lakh             ₹1 lakh
+    Five people receive money, but we counted FOUR
+    shares. The two children split their mother’s
+    share. X’s father gets ₹0. STOP.
 
-       In general, split his share into equal portions:
-       his widow(s) together, each surviving child and
-       each qualifying branch of his predeceased sons.
+    What if that fourth branch was a late son’s?
+    Keep the other three shares unchanged.
 
-              ONLY IF no Class I heir qualifies
-                            ▼
-                GROUP 2 — Class II (§11)
-                            │
-                   Entry I: Father
-                 Takes all ₹8 lakh. STOP.
-                            │
-                  If father cannot inherit
-                            ▼
-           Entry II: Suppose only these two qualify
-                            │
-                  ┌─────────┴─────────┐
-               Brother              Sister
-               ₹4 lakh              ₹4 lakh
+                Same ₹2 lakh branch
+              ┌─────────┴─────────┐
+           His widow         His only child
+            ₹1 lakh             ₹1 lakh
 
-      Also check the son’s daughter’s children in Entry II.
-      If Entry II is empty, try III to IX in order:
-        III   Daughter’s grandchildren listed in Entry III
-        IV    Children of brothers and sisters
-        V     Father’s parents
-        VI    Father’s widow and brother’s widow
-        VII   Father’s brother and sister
-        VIII  Mother’s parents
-        IX    Mother’s brother and sister
-      Always check Class I first, even for a relative
-      whose name also appears in Class II.
-       Share equally in the first eligible entry. STOP.
+    His widow(s) together get one portion, each
+    living child gets one, and each eligible branch
+    of his own late sons gets one. STOP.
 
-             ONLY IF no Class II heir qualifies
-                            ▼
-                   GROUP 3 — Agnates
-                  Paternal grandfather
-                            │
-                ┌───────────┴───────────┐
-              Father             Father's brother
-                │                       │
-                X                    Daughter
-                               Sole agnate: ₹8 lakh
+    ─────── ONLY IF NO CLASS I HEIR ───────
+                        ▼
+          2. CLASS II: IS FATHER ELIGIBLE?
+           ┌────────────┴────────────┐
+          YES                        NO
+    Father takes all.          Try Entry II.
+     ₹8 lakh. STOP.                  │
+                                     ▼
+       If only a full brother and sister qualify:
+              ┌─────────┴─────────┐
+           Brother              Sister
+           ₹4 lakh              ₹4 lakh
+                        STOP.
 
-       The links are all male. The heir can be female.
+    Check ONE entry at a time (§§9, 11).
+    First eligible entry shares equally. Then STOP.
 
-               ONLY IF no agnate qualifies
-                            ▼
-                   GROUP 4 — Cognates
-                  Maternal grandfather
-                            │
-                ┌───────────┴───────────┐
-              Mother             Mother's brother
-                │                       │
-                X                      Son
-                              Sole cognate: ₹8 lakh
+      I   Father
+     II   Brother, sister, son’s daughter’s children
+    III   Daughter’s son’s or daughter’s children
+     IV   Brother’s or sister’s children
+      V   Father’s parents
+     VI   Father’s widow and brother’s widow
+    VII   Father’s brother and sister
+   VIII   Mother’s parents
+     IX   Mother’s brother and sister
 
-          The link through X's mother makes him a cognate.
+    ─────── ONLY IF ALL NINE ARE EMPTY ───────
+                        ▼
+              3. ANY AGNATE?
+    All connecting relatives are male.
+    The person inheriting can be a woman.
 
-               ONLY IF no cognate qualifies
-                            ▼
-               Government — Escheat (§29)
-          Takes the estate subject to its liabilities.
+              X’s paternal grandfather
+              ┌─────────┴─────────┐
+          X’s father        Father’s brother
+              │                   │
+              X              His daughter
+                         Sole agnate: ₹8 lakh. STOP.
 
-   Each example starts again with the same ₹8 lakh estate.
-   In Groups 3 and 4, compare relatives within that group:
-   fewer steps up first, then fewer down; equal ranks share.
+    ─────── ONLY IF NO AGNATE ───────
+                        ▼
+              4. ANY COGNATE?
+    At least one connecting relative is female.
+
+              X’s maternal grandfather
+              ┌─────────┴─────────┐
+          X’s mother        Mother’s brother
+              │                   │
+              X                His son
+                         Sole cognate: ₹8 lakh. STOP.
+
+    In step 3 or 4, if several relatives qualify:
+    fewer steps UP wins → if tied, fewer DOWN wins
+    → if still tied, they share (§§12–13).
+
+    ─────── ONLY IF NO HEIR QUALIFIES ───────
+                        ▼
+             GOVERNMENT (§29: escheat)
+         Takes the estate with its liabilities.
 ```
+
+**Two checks before you divide:** For great-grandchildren, check [Class I in the Schedule](https://indiankanoon.org/doc/685111/) before using Class II entries II or III. Some appear in both. For siblings, those sharing only the same mother are excluded from the Schedule’s brother and sister entries. Full blood takes priority over half blood only when the relationship is otherwise the same (§18).
 
 ## Examination answer · 464 words including the distribution table and case
 
