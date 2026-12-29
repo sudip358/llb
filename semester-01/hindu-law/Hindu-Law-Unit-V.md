@@ -3560,47 +3560,158 @@ infirm parent without means.
 
 **One-tree revision · 5.2.3C**
 
-**Priya already receives monthly support.** She now needs money for a marriage case. Which law covers each need?
+**Wife’s maintenance — 4 Acts, 5 legal remedies**
+
+**Example:** Priya is married to Raj. Depending on her circumstances, she can claim maintenance under different laws. These are alternative or overlapping remedies, not five compulsory steps.
 
 ```text
-         WIFE’S MAINTENANCE · FIVE ROUTES
-                         │
-                         ▼
-  1. MARRIAGE CONTINUES · HAMA Section 18
-     Claim against husband. If living apart,
-     check her reason and the legal bars.
-  2. CASE PENDING · HMA Section 24
-     Either spouse with insufficient income:
-     support and necessary case expenses.
-  3. AT THE DECREE OR LATER · HMA Section 25
-     Either spouse may seek longer-term support:
-     one payment or regular payments.
-  4. NEGLECT OR REFUSAL · BNSS Section 144
-     He has means. She cannot support herself.
-     Includes a divorced wife not remarried.
-  5. DOMESTIC VIOLENCE · DV Act Section 20
-     Money for losses, including maintenance
-     for the woman and her children.
-                         │
-                         ▼
-        PRIYA’S CASE COSTS → HMA SECTION 24
- Disclose the earlier order. Avoid double payment.
+             RAJ ─────── PRIYA
+          (Husband)      (Wife)
+                           │
+                           ▼
+               PRIYA NEEDS SUPPORT
+                           │
+                WHAT IS HER SITUATION?
+                           │
+    ┌──────────────────────┘
+    │
+    ├── 1. MARRIAGE CONTINUES
+    │          │
+    │          ▼
+    │     HAMA · Section 18
+    │     Maintenance during marriage
+    │          │
+    │          ├─ Food
+    │          ├─ Clothing
+    │          ├─ Residence
+    │          ├─ Education
+    │          └─ Medical treatment
+    │
+    │     Living separately?
+    │     Check Section 18(2) and 18(3).
+    │
+    ├── 2. DIVORCE CASE IS PENDING
+    │          │
+    │          ▼
+    │     HMA · Section 24
+    │     Interim maintenance
+    │     (Temporary support)
+    │          │
+    │          ├─ Monthly maintenance
+    │          ├─ Lawyer’s expenses
+    │          └─ Necessary case expenses
+    │
+    │     Either spouse with insufficient
+    │     independent income may apply.
+    │
+    ├── 3. AT THE DECREE OR LATER
+    │          │
+    │          ▼
+    │     HMA · Section 25
+    │     Permanent alimony
+    │     (Long-term financial support)
+    │          │
+    │     ┌────┴────────────┐
+    │     ▼                 ▼
+    │  Lump sum          Periodic
+    │  (One payment)     payments
+    │
+    │     Either spouse may apply.
+    │
+    ├── 4. RAJ REFUSES TO MAINTAIN PRIYA
+    │          │
+    │          ▼
+    │     BNSS · Section 144
+    │     (Formerly CrPC Section 125)
+    │          │
+    │          ├─ Raj has sufficient means
+    │          ├─ Priya cannot support herself
+    │          └─ Raj neglects or refuses
+    │             to maintain her
+    │          │
+    │          ▼
+    │     Monthly or interim maintenance
+    │     Includes a divorced wife
+    │     who has not remarried.
+    │
+    ├── 5. RAJ COMMITS DOMESTIC VIOLENCE
+    │          │
+    │          ▼
+    │     DV Act · Section 20
+    │     Monetary relief
+    │          │
+    │          ├─ Medical expenses
+    │          ├─ Loss of earnings
+    │          ├─ Property damage
+    │          ├─ Wife’s maintenance
+    │          └─ Children’s maintenance
+    │
+    └──────────────────┐
+                       ▼
+     CAN PRIYA CLAIM UNDER MULTIPLE ACTS?
+                       │
+                       ▼
+                      YES
+                       │
+             Rajnesh v. Neha (2020)
+                       │
+                       ├─ Disclose earlier orders
+                       ├─ Adjust overlapping amounts
+                       └─ No double recovery
 ```
 
-**Rajnesh v. Neha:** Another application is not automatically barred. The court must consider any overlap. For older proceedings preserved by law, use Section 125 of the Code of Criminal Procedure.
+**Sections 24 and 25** also apply to other qualifying matrimonial proceedings under the Hindu Marriage Act, not just divorce. For older proceedings preserved by law, use Section 125 of the Code of Criminal Procedure.
 
-**Memory trick — Four laws, five routes**
+**1. Remember the four Acts**
 
-| Recall | What to remember |
+| Act | Full form | Section |
+|---|---|---|
+| HAMA | Hindu Adoptions and Maintenance Act, 1956 | 18 |
+| HMA | Hindu Marriage Act, 1955 | 24, 25 |
+| BNSS | Bharatiya Nagarik Suraksha Sanhita, 2023 | 144 |
+| DV Act | Protection of Women from Domestic Violence Act, 2005 | 20 |
+
+**2. Practical example — Can Priya receive double maintenance?**
+
+Suppose Priya already receives maintenance under the BNSS and subsequently applies under the Hindu Marriage Act.
+
+| Particulars | Monthly amount |
+|---|---:|
+| Existing maintenance | ₹6,000 |
+| Total maintenance assessed by the second court | ₹9,000 |
+| Adjustment of existing maintenance | −₹6,000 |
+| **Possible additional maintenance** | **₹3,000** |
+
+She may receive **₹9,000 in total, not ₹15,000**, assuming the court gives full credit for the earlier award. Separate necessary litigation expenses may still be considered under Section 24.
+
+**3. Landmark case — Rajnesh v. Neha (2020) · Supreme Court**
+
+- **Facts:** A wife and child claimed maintenance. Delays and overlapping maintenance proceedings raised difficulties.
+- **Judgment:** The Supreme Court directed disclosure of financial details and previous maintenance proceedings and orders. Courts must consider adjustment of earlier awards.
+- **Principle:** Multiple maintenance remedies are available, but double recovery for the same need must be avoided.
+
+**4. Memory trick — 18–24–25–144–20**
+
+| Section | Situation | Roman Hindi |
+|---|---|---|
+| **18** | During marriage | Shaadi chalu hai |
+| **24** | Case pending | Case chal raha hai |
+| **25** | At the decree or later | Faisla aa gaya |
+| **144** | Neglect or refusal | Pati kharcha nahi deta |
+| **20** | Domestic violence | Ghar mein hinsa hui |
+
+**Important exam trap — Hindu Marriage Act**
+
+| Section 24 | Section 25 |
 |---|---|
-| **HAMA · 18** | Hindu Adoptions and Maintenance Act: during marriage. |
-| **HMA · 24 and 25** | Hindu Marriage Act: pending case vs decree or later. |
-| **BNSS · 144** | Bharatiya Nagarik Suraksha Sanhita: neglect or refusal. |
-| **DV Act · 20** | Protection of Women from Domestic Violence Act: monetary relief. |
+| Temporary maintenance | Permanent alimony |
+| During proceedings | At the decree or afterwards |
+| Includes necessary litigation expenses | Lump sum or periodic payments |
+| Either husband or wife | Either husband or wife |
 
 **Roman Hindi:** *Case chalu toh chaubees, decree par ya baad mein pachchees.* (During the case use 24; at the decree or later use 25.)
 
-**18 → 24 → 25 → 144 → 20:** Marriage → case costs → long-term support → neglect → violence. Pick the relevant provision. These are not five compulsory steps.
+**Golden line:** *Raaste paanch, kanoon chaar, ek hi kharche ka paisa do baar nahi.* (Five remedies, four laws, but no double recovery for the same expense.)
 
 ## Examination answer · 403 words
 
