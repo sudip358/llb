@@ -1547,73 +1547,157 @@ Who inherits her earnings if she dies without a will? Can inherited property go 
 
 **One-tree revision · 6.2.1B**
 
-**Summer 2025 Q5, second part.** Priya dies without a will. Her husband died earlier. She leaves ₹10 lakh in earnings and ₹20 lakh inherited from her mother. Both sets of heirs exist.
+**Sections 15 and 16 — Hindu Succession Act, 1956**
+
+When a Hindu woman dies **intestate (without a valid will)**, ask two questions:
+
+1. Who survives her?
+2. Where did each asset come from?
+
+**1. Single connected family tree**
+
+Priya’s husband Ravi has already died. Priya dies without a will, leaving property worth ₹30 lakh. Compare two alternatives: she leaves one daughter, Neha, or she leaves no child or qualifying grandchild.
 
 ```text
-             WHO INHERITS FROM PRIYA?
-           Check each asset separately.
-                         │
-                         ▼
-     1. DID SHE LEAVE A SON, DAUGHTER OR CHILD
-     OF A SON OR DAUGHTER WHO DIED BEFORE HER?
-                         │
-            ┌────────────┴────────────┐
-            ▼                         ▼
-           YES                        NO
-      Go to Step 3.             Go to Step 2.
-   No source exception.         Section 15(2)
-            └────────────┬────────────┘
-                         │
-                         ▼
-      2. IF NO · SOURCE RULE · Section 15(2)
-  ├─ Inherited from either parent
-  │  → Father’s heirs. STOP for this asset.
-  ├─ Inherited from husband or father-in-law
-  │  → Husband’s heirs. STOP for this asset.
-  └─ Other property → Go to Step 3.
-                         │
-                         ▼
-         3. GENERAL ORDER · Section 15(1)
-         Stop at the first eligible group.
-  1. Husband, sons, daughters and the children
-     of a son or daughter who died before her
-  2. Husband’s heirs
-  3. Mother and father together
-  4. Father’s heirs
-  5. Mother’s heirs
-                         ▼
- Section 16 → Same group takes together. Children
-   of a late child divide their parent’s share.
-                         │
-                         ▼
- 4. PRIYA’S ₹30 LAKH · WIDOW, NO SUCH DESCENDANTS
-                         │
-            ┌────────────┴────────────┐
-            ▼                         ▼
-         EARNINGS           INHERITED FROM MOTHER
-         ₹10 lakh                  ₹20 lakh
- General order · Group 2       Section 15(2)(a)
-     Husband’s heirs            Father’s heirs
-            └────────────┬────────────┘
-                         │
-                         ▼
-Change one fact: her daughter alone is in Group 1.
-         The daughter takes all ₹30 lakh.
+                   PRIYA DIES
+                 Without a will
+                        │
+                 Total ₹30 lakh
+                        │
+           ┌────────────┴────────────┐
+           ▼                         ▼
+     Own earnings          Inherited from mother
+       ₹10 lakh                  ₹20 lakh
+           └────────────┬────────────┘
+                        ▼
+        DID PRIYA LEAVE A SON, A DAUGHTER
+          OR A QUALIFYING GRANDCHILD?*
+                        │
+           ┌────────────┴────────────┐
+           ▼                         ▼
+          YES                       NO
+           │                         │
+     Section 15(1)           Check the source
+     General rule              of each asset
+           │                         │
+  Neha (daughter) is                 │
+ the only Group 1 heir.              │
+  Ravi died earlier.                 │
+           │                         │
+           ▼                         │
+ No source exception.                │
+    Neha gets both.                  │
+    ₹30 lakh · 100%                  │
+         STOP                        │
+                        ┌────────────┘
+                        ▼
+        NO CHILD OR QUALIFYING GRANDCHILD
+      Ravi died earlier. Check each asset.
+                        │
+           ┌────────────┴────────────┐
+           ▼                         ▼
+     OWN EARNINGS          INHERITED FROM MOTHER
+       ₹10 lakh                  ₹20 lakh
+           │                         │
+           ▼                         ▼
+   Section 15(1)(b)          Section 15(2)(a)
+     General order           Source exception
+           │                         │
+   Group 1 is empty.                 │
+           ▼                         ▼
+    HUSBAND’S HEIRS           FATHER’S HEIRS
+           │                         │
+           ▼                         ▼
+         Geeta                      Raj
+    (Mother-in-law)              (Brother)
+       ₹10 lakh                  ₹20 lakh
+           └────────────┬────────────┘
+                        ▼
+         ₹10 lakh + ₹20 lakh = ₹30 lakh
 ```
 
-**Section 16:** Members of the first eligible group take together. Children of a son or daughter who died earlier share what their parent would have received. To identify the husband’s, father’s or mother’s heirs, imagine that relative died without a will immediately after Priya.
+**\* Qualifying grandchildren** are children of a son or daughter who died before Priya. **Predeceased** means the person died before her.
 
-**Memory trick — Children → Source → Share**
+**Assumption for the NO branch:** Geeta, Ravi’s mother, is his only eligible heir. Raj, Priya’s brother, is her father’s only eligible heir. Geeta receives ₹10 lakh and Raj receives ₹20 lakh. If Neha alone is in Group 1 instead, she receives all ₹30 lakh. These are alternative outcomes, not additional shares.
 
-| Recall | What to remember |
+**2. General rule — Section 15(1)**
+
+Follow this order. **Stop at the first group with an eligible heir.** Members of that group take together.
+
+| Priority | Who inherits? |
 |---|---|
-| **15(1) · Order** | Use the first eligible group. |
-| **15(2) · Exception** | If there are no qualifying descendants, trace each inherited asset. |
-| **16 · Division** | Divide the share within the correct group or branch. |
+| **1** | Husband, sons, daughters and the children of a predeceased son or daughter |
+| **2** | Husband’s heirs |
+| **3** | Mother and father together |
+| **4** | Father’s heirs |
+| **5** | Mother’s heirs |
 
-**Roman Hindi:** *Kaun bacha? Sampatti kahaan se aayi? Hissa kisko milega?* (Who survived? Where did the asset come from? Who gets the share?)
+**3. Special rule — Section 15(2)**
 
-**₹10 lakh + ₹20 lakh = ₹30 lakh.** The split and the daughter’s ₹30 lakh are alternative outcomes. Property inherited from the mother can go to the **father’s heirs** under Section 15(2)(a).
+This exception applies only when there is **no surviving son, daughter or child of a predeceased son or daughter**. Check each asset separately.
+
+| Source of property | Who inherits? |
+|---|---|
+| Inherited from father | Father’s heirs — Section 15(2)(a) |
+| Inherited from mother | Father’s heirs — Section 15(2)(a) |
+| Inherited from husband | Husband’s heirs — Section 15(2)(b) |
+| Inherited from father-in-law | Husband’s heirs — Section 15(2)(b) |
+| Own earnings | General order under Section 15(1) |
+
+**Important exam traps**
+
+- Property inherited from **mother → father’s heirs**, not mother’s heirs, when Section 15(2)(a) applies.
+- Property inherited from **father-in-law → husband’s heirs** when Section 15(2)(b) applies.
+- Self-earned property does not automatically return to the woman’s parents. Once an exception decides who takes an asset, do not distribute it again under the general order.
+
+**4. Distribution of property — Section 16**
+
+**Separate example:** Here Ravi is alive, and Raj is Priya’s **son**, not the brother in the first example. Priya dies without a will, leaving ₹30 lakh, her husband Ravi and two children, Raj and Neha.
+
+| Heir | Share | Amount |
+|---|---:|---:|
+| Ravi (husband) | 1/3 | ₹10 lakh |
+| Raj (son) | 1/3 | ₹10 lakh |
+| Neha (daughter) | 1/3 | ₹10 lakh |
+| **Total** | **100%** | **₹30 lakh** |
+
+**Change one fact:** Raj died before Priya, leaving two children, Aman and Riya.
+
+| Heir | Share | Amount |
+|---|---:|---:|
+| Ravi (husband) | 1/3 | ₹10 lakh |
+| Neha (daughter) | 1/3 | ₹10 lakh |
+| Aman (Raj’s son) | 1/6 | ₹5 lakh |
+| Riya (Raj’s daughter) | 1/6 | ₹5 lakh |
+| **Total** | **100%** | **₹30 lakh** |
+
+**Section 16, Rule 2:** Aman and Riya divide their father’s ₹10 lakh share between themselves. They do not get a full share each alongside Ravi and Neha.
+
+**Section 16, Rule 3:** To identify the husband’s, father’s or mother’s heirs, imagine that relative died without a will immediately after Priya.
+
+**5. Memory trick — Children → Source → Share**
+
+| Section | Remember | Roman Hindi |
+|---|---|---|
+| **15(1)** | General order | Kaun pehle lega? |
+| **15(2)** | Source of inherited property | Sampatti kahaan se aayi? |
+| **16** | Distribution of shares | Kitna hissa milega? |
+
+**General order memory trick — Family → Husband’s heirs → Parents → Father’s heirs → Mother’s heirs**
+
+1. Husband and children, including qualifying grandchildren.
+2. Husband’s heirs.
+3. Parents.
+4. Father’s heirs.
+5. Mother’s heirs.
+
+**Golden line for examination**
+
+**Roman Hindi:** *Pehle bachche dekho, phir sampatti ka source dekho, phir hissa baanto.* (First check children and qualifying grandchildren, then check the source of property, and finally distribute the shares.)
+
+**Exam tip:** Do not confuse this with male succession under Section 8 or the separate Uttarakhand UCC provisions.
+
+[Section 15 — Order and exceptions](https://indiankanoon.org/doc/1202482/) · [Section 16 — Distribution of shares](https://indiankanoon.org/doc/1207692/)
 
 ## Examination answer · 193 words
 
