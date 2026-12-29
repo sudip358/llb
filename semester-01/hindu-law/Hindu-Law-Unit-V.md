@@ -907,56 +907,281 @@ Use the same memory tricks from the previous question.
 
 ### What does this question mean?
 
-Who gives each guardian authority? When can each act, and what must each do for the child?
+Suppose Ram and Priya have a ten-year-old son named Raj.
 
-## Examination answer · 426 words
+Ram makes a will stating that if he dies, his brother Amit should become Raj's guardian.
 
-**1. Nature.** The law itself gives a natural guardian authority over a minor (a child under eighteen). An eligible parent chooses a testamentary guardian (guardian named in a will). Both must put the child’s interests ahead of any adult’s financial gain.
+Now Ram dies, but Priya is still alive.
 
-**2. Natural guardians under Sections 6 and 7.** Section 6(a) names the father first and then the mother for a boy or unmarried girl. The mother need not always wait for the father’s death. She may act if he takes no effective part in the child’s care. A child under five usually stays with the mother. For a boy or unmarried girl born outside marriage, Section 6(b) names the mother first, then the father.
+**Who becomes Raj's guardian — Priya or Amit?**
 
-**3. Limits.** Stepparents do not qualify automatically. A person loses this right by leaving Hinduism or finally giving up worldly life as the Act describes. Section 7 names an adopted minor son’s adoptive father, then his adoptive mother. Section 6(c) names a married minor girl’s husband. It does not legalise child marriage or override her welfare and child protection laws.
+| Person | Type of guardian | Position |
+|---|---|---|
+| Priya (Mother) | Natural guardian | Has priority, assuming she is eligible |
+| Amit (Uncle) | Testamentary guardian | Cannot immediately take over |
 
-**4. Appointment by will.** Under Section 9(1), an eligible Hindu father can name a guardian in his will for his legitimate minor children. This can cover care, property or both, but not an undivided share in joint family property. If he dies before the mother, his choice does not take effect then. It takes effect again if she dies without naming a guardian by will.
+The important difference is **where the guardian gets authority from.**
 
-**5. Mother’s authority.** A Hindu widow entitled to act as natural guardian may name a guardian by will. So may an eligible Hindu mother if the father has lost his right to act. Section 9(4) separately covers minor children born outside marriage. The appointed guardian acts after the mother’s death, within the will’s limits.
+- **Natural guardian:** Authority comes from law.
+- **Testamentary guardian:** Authority comes through a will.
 
-**6. Powers and duties.** A testamentary guardian has a natural guardian’s powers within the limits of the Act and will. Both must protect the child’s health, education and property. Neither may make the child personally liable by contract. Section 8 requires prior court permission to sell or mortgage separate land or buildings. The same applies to leases exceeding five years or ending more than a year after majority (age eighteen). The court must find necessity or a clear benefit to the child.
+You have already studied natural guardians. The main new topic is **Section 9 — Testamentary Guardians.**
 
-**7. Limits and supervision.** Under Section 9(6), a testamentary guardian’s rights end when a minor girl marries. This does not authorise child marriage. Section 13 prevents the court from choosing a guardian against the child’s welfare.
+## Examination answer · 424 words including the case
 
-**Conclusion:** A will can limit a guardian’s powers. It cannot expand them beyond the law or put the child’s interests second.
+### 1. Meaning
 
-### Illustration
+Under Section 4 of the **Hindu Minority and Guardianship Act, 1956**, a guardian looks after a minor (a person below eighteen), manages the minor’s property, or does both.
 
-A father names an uncle as guardian in his will. The mother survives him and validly names an aunt in hers. The father’s choice does not revive because the mother made her own appointment.
+The law gives a **natural guardian** authority. An eligible parent names a **testamentary guardian** in a will.
+
+### 2. Natural Guardians — Sections 6 and 7
+
+1. For a boy or unmarried girl born within marriage, Section 6 names the father and after him the mother. A child under five ordinarily stays in the mother’s custody.
+
+2. For a boy or unmarried girl born outside marriage, the mother comes first, followed by the father.
+
+3. For an adopted minor son, Section 7 names the adoptive father and after him the adoptive mother.
+
+4. Section 6(c) names a married minor girl’s husband. This does not legalise child marriage or override child protection laws.
+
+### 3. Testamentary Guardians — Section 9
+
+#### A. Father's Appointment — Section 9(1)
+
+An eligible Hindu father may appoint a guardian by will for children born within marriage.
+
+The appointment may cover personal care, separate property or both.
+
+#### B. Mother Survives — Section 9(2)
+
+If the father dies first, his nominee cannot take over immediately.
+
+The appointment **revives** (takes effect again) if the mother dies without naming a guardian by will.
+
+#### C. Mother's Appointment — Sections 9(3) and 9(4)
+
+An eligible Hindu widow, or a mother whose child’s father has lost his right to act, may appoint a guardian by will.
+
+Section 9(4) covers a mother’s appointment for children born outside marriage.
+
+#### D. Limits — Sections 9(5) and 9(6)
+
+Under Section 9(5), the guardian acts after the appointing parent’s death, with a natural guardian’s powers subject to the Act and will.
+
+Under Section 9(6), a testamentary guardian’s authority over a minor girl ends on her marriage.
+
+### 4. Rights and Obligations of Both Guardians
+
+1. **Care:** Arrange food, shelter, education and medical treatment.
+
+2. **Property:** Collect rent, pay taxes, maintain accounts and protect the minor’s assets. A guardian cannot make the child personally liable by a promise.
+
+3. **Prior court permission:** Section 8 requires permission before selling, gifting, exchanging, mortgaging or charging the minor’s separate land or buildings.
+
+4. **Lease:** Permission is required if the lease exceeds five years or ends more than one year after the minor turns eighteen.
+
+5. **Safeguard:** The court may grant permission only for necessity or clear benefit to the minor. A transfer violating Section 8 is **voidable** (the minor can challenge it).
+
+### 5. Landmark Case — Githa Hariharan v. Reserve Bank of India (1999)
+
+**Court:** Supreme Court of India
+
+- **Facts:** A mother applied for a bond for her son. The RBI asked for the father’s signature or a guardianship certificate.
+- **Judgment:** The Court held that “after him” in Section 6 can mean the father’s absence, not only his death.
+- **Principle:** A mother may act if the living father cannot or will not care for the child.
+
+[Read the judgment](https://indiankanoon.org/doc/1241462/)
+
+### 6. Conclusion
+
+Under Section 13, the minor’s welfare comes first. Appointment as guardian does not transfer ownership of the child’s property.
+
+---
+
+## Visual Illustration — Understand Section 9
+
+This is the most important new concept in this question.
+
+### Situation 1 — Father Dies, Mother Is Alive
 
 ```text
-●  Father names Uncle in his will.
-│
-●  Father dies. Mother survives.
-│  Uncle does not take over.
-│
-●  Mother later dies.
-  Did she name a guardian by will?
-                 │
-        ┌────────┴────────┐
-    YES · here            NO
-  She named Aunt          ↓
-        ↓          Father’s earlier
- Aunt, not Uncle  choice may revive
-        └────────┬────────┘
-                 ↓
-  Apply the law and child welfare.
+    Ram ──┬── Priya
+          │
+       Raj, 10
+          ↓
+Ram names Uncle Amit
+in his will.
+          ↓
+Ram dies. Priya is
+alive and eligible.
+          ↓
+Priya acts as natural
+guardian. Amit cannot
+take over now.
 ```
 
-**Hindi cue:** Kanoon se natural, vasiyat se testamentary. (Law creates one, a will nominates the other.)
+**Applicable provision: Section 9(2).**
 
-> **Golden line:** The will cannot give the guardian ownership of the child’s assets.
+The father's will does not automatically override the surviving mother's guardianship.
+
+### Situation 2 — Mother Dies Without Appointing a Guardian
+
+```text
+Ram names Amit by will.
+          ↓
+Ram dies first.
+          ↓
+Priya acts for Raj.
+          ↓
+Priya dies without
+naming a guardian.
+          ↓
+Ram’s choice REVIVES.
+Amit may act for Raj.
+```
+
+Assuming Raj is still a minor and Amit's appointment is otherwise valid and consistent with Raj's welfare.
+
+**Revival = Dobara lagu hona** (coming into effect again).
+
+### Situation 3 — Mother Appoints Another Guardian
+
+Suppose Priya appoints her sister Neha through a valid will.
+
+```text
+Ram names Amit by will.
+          ↓
+Ram dies first.
+          ↓
+Priya names Neha in
+her own valid will.
+          ↓
+Priya dies.
+          │
+   ┌──────┴──────┐
+  Amit          Neha
+   ↓              ↓
+ No revival   May act
+```
+
+The mother's valid appointment operates, subject to the child's welfare.
+
+#### Remember All Three Situations
+
+| Situation | Who acts as guardian? |
+|---|---|
+| Father dies, eligible mother survives | Mother |
+| Mother subsequently dies without appointing anyone | Father's appointment revives |
+| Mother subsequently dies after validly appointing another guardian | Mother's appointee |
+
+All three assume that the child remains a minor and no welfare-related restriction prevents the appointment.
+
+---
+
+## Difference Between Natural and Testamentary Guardians
+
+| Basis | Natural Guardian | Testamentary Guardian |
+|---|---|---|
+| Meaning | Guardian recognised by law | Guardian appointed through a will |
+| Relevant section | Sections 6 and 7 | Section 9 |
+| Source of authority | Law | Valid will and law |
+| Appointment | No will required | Will required |
+| Example | Father or mother | Uncle or aunt named in a will |
+| Commencement | According to law | After the relevant parent's death, subject to Section 9 |
+| Powers | Governed by Section 8 | Natural guardian's powers subject to the Act and will |
+| Restrictions | Statutory restrictions | Statutory restrictions and restrictions in the will |
+| Court permission | Required for specified property transactions | Required for the same restricted transactions |
+| Main consideration | Welfare of minor | Welfare of minor |
+| Ownership | Does not become owner | Does not become owner |
+
+---
+
+## 🧠 Memory Tricks
+
+### 1. Remember Natural vs Testamentary Guardian
+
+**Kanoon se Natural, Vasiyat se Testamentary.**
+
+- **Kanoon** = Law.
+- **Vasiyat** = Will.
+
+### 2. Remember Section 9 — Six Subsections Through One Story
+
+| Section | Provision | Hindi memory trick |
+|---|---|---|
+| **9(1)** | Father's appointment | Papa ne vasiyat likhi |
+| **9(2)** | Mother's priority and revival | Maa zinda toh papa ka faisla ruka |
+| **9(3)** | Eligible mother's appointment | Maa bhi vasiyat likh sakti hai |
+| **9(4)** | Children born outside marriage | Aise bachche ke liye bhi maa |
+| **9(5)** | Powers of testamentary guardian | Guardian ko adhikar mile |
+| **9(6)** | Cessation on minor girl's marriage | Ladki ki shaadi par adhikar khatam |
+
+Section 9(6) states the guardianship rule; it does not permit child marriage.
+
+#### Complete Hindi Story
+
+*Papa ne vasiyat likhi, maa zinda thi toh faisla ruk gaya. Maa ne apni vasiyat likhi toh maa ka faisla chalega. Agar maa ne nahi likhi, toh papa ka faisla dobara chalega.*
+
+(The father appoints a guardian by will. If the mother survives, his appointment is suspended. Her valid appointment takes effect after her death; otherwise, the father's appointment revives.)
+
+### 3. Remember the Important Sections
+
+| Section | Meaning |
+|---|---|
+| **4** | Definition of guardian |
+| **6** | Natural guardian |
+| **7** | Adopted son's natural guardian |
+| **8** | Powers and restrictions |
+| **9** | Testamentary guardian |
+| **12** | Undivided interest in joint family property |
+| **13** | Welfare of minor |
+
+### 4. Reuse Previous Memory Tricks
+
+You do not need to memorise new powers and duties.
+
+| Memory trick | Meaning |
+|---|---|
+| **RRP** | Rent, Repairs, Protection |
+| **SMGEL** | Sale, Mortgage, Gift, Exchange, Long lease |
+| **HEALTH** | Health, Education, Accounts, Legal protection, Trust, Home |
+| **5 + 1** | Lease exceeding five years or extending more than one year beyond majority |
+
+### 5. Reuse the Same Landmark Case
+
+**Githa Hariharan v. RBI (1999)**
+
+We have now used this case for:
+
+- Question 1 — Kinds of Guardian.
+- Questions 2 and 3 — Guardians, powers and duties.
+- Question 4 — Natural guardian's powers and duties.
+- Question 5 — Natural and testamentary guardians.
+
+**One case covers the natural guardianship principle across five PYQs.**
+
+### ⭐ Golden Line for Examination
+
+> A natural guardian derives authority from law, whereas a testamentary guardian derives authority from a will, but both are governed by the paramount consideration of the minor’s welfare.
+
+**Hindi:** *Adhikar alag jagah se milta hai, lekin zimmedari bachche ki bhalai hai.*
+
+(Their authority comes from different sources, but their responsibility is the child's welfare.)
 
 **Exam tip:** Explain when the father’s choice takes effect again, not just how the two guardians differ.
 
-**30-second revision:** Eligibility; timing; revival; §8 limits; paramount welfare.
+### 30-Second Revision
+
+- **Natural guardian:** Sections 6–7.
+- **Testamentary guardian:** Section 9.
+- **Powers:** Section 8.
+- **Father's appointment:** Section 9(1).
+- **Mother's priority and revival:** Section 9(2).
+- **Mother's appointment:** Sections 9(3)–(4).
+- **Powers under the will:** Section 9(5).
+- **Welfare:** Section 13.
+- **Case:** Githa Hariharan v. RBI (1999).
 
 [Guardianship Act](https://indiankanoon.org/doc/76168618/) · [Guardianship Act text](https://vault.drishtijudiciary.com/english_file_uploads/1742307864_The_Hindu_Minority_and_Guardianship_Act_1956.pdf) · [Githa Hariharan](https://indiankanoon.org/doc/1241462/) · [Guardians and Wards Act](https://indiankanoon.org/doc/1874830/) · [Quick sheet](#sheet)
 
