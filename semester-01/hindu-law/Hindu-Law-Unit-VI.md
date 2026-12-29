@@ -156,68 +156,198 @@ Who sets up a Family Court? What disputes can it hear? How does it help a family
 
 **One-tree revision · 6.1.1**
 
-**Meera and Ravi agree on school fees but not on custody.** Can the Family Court settle one issue and decide the other?
+**Main purpose:** To settle family disputes peacefully and quickly.
+
+**Example:** Ravi and Meera are married. They disagree about their daughter Priya’s school fees and custody. They approach the Family Court.
 
 ```text
               FAMILY COURTS ACT, 1984
-   Help families agree. Decide disputes quickly.
                          │
                          ▼
-       1. WHO SETS UP THE COURT? · Section 3
-  ├─ State notifies the area after consulting
-  │  the High Court.
-  ├─ City or town over 10 lakh → Required
-  └─ Other areas → State may set one up.
+                TWO MAIN OBJECTIVES
+                         │
+            ┌────────────┴────────────┐
+            ▼                         ▼
+      Conciliation             Speedy disposal
+   (Mutual agreement)         (Quick decision)
+            └────────────┬────────────┘
+                         ▼
+              1. WHO ESTABLISHES IT?
+                     Section 3
+                         │
+                 State Government
+                         │
+              Consults the High Court
+                         │
+                 Notifies the area
+                         │
+            ┌────────────┴────────────┐
+            ▼                         ▼
+   City or town above            Other areas
+     10 lakh people
+            │                         │
+       COMPULSORY                 OPTIONAL
+            └────────────┬────────────┘
+                         ▼
+                2. WHO WORKS HERE?
+                   Sections 4–6
+                         │
+   ┌─────────────────────┘
+   ├─ Section 4 · Judges
+   │  State appoints with High Court’s agreement.
+   │  Preference to women.
+   │
+   ├─ Section 5 · Welfare groups
+   │  NGOs and social workers
+   │
+   ├─ Section 6 · Counsellors, officers and staff
+   └─────────────────────┐
+                         ▼
+               RAVI ─────┬───── MEERA
+                         │
+                       PRIYA
+                    (Daughter)
                          │
                          ▼
-           2. WHO HELPS? · Sections 4–6
-  State appoints judges with High Court approval.
-   Women get preference. Counsellors and welfare
-                 groups may help.
+            3. WHICH CASES CAN IT HEAR?
+             Section 7 · Jurisdiction
                          │
+   ┌─────────────────────┘
+   ├─ Marriage and divorce
+   ├─ Validity of marriage and marital status
+   ├─ Spouses’ property disputes
+   ├─ Protective orders arising from marriage
+   ├─ Legitimacy of children
+   ├─ Maintenance
+   ├─ Personal guardianship, custody and visits
+   └─────────────────────┐
                          ▼
-        3. WHAT CAN IT HEAR? · Sections 7–8
-     Marriage, spouses’ property, maintenance,
-        custody and other listed disputes.
+                     Section 8
    Other local courts lose the matching powers.
   Covered pending cases move to the Family Court.
                          │
                          ▼
-          4. CAN THEY AGREE? · Section 9
-       Try settlement first where suitable.
+             4. TRY MUTUAL SETTLEMENT
+             Section 9 · Conciliation
+                         │
+  A counsellor helps both parties where suitable.
                          │
             ┌────────────┴────────────┐
             ▼                         ▼
        SCHOOL FEES                 CUSTODY
-      Parents agree.            They disagree.
-    Check lawful terms      Judge decides custody
-    and child welfare.     by the child’s welfare.
+            │                         │
+       Both agree.           They cannot agree.
+            │                         │
+            ▼                         ▼
+ Court checks the terms   Judge examines evidence.
+  and Priya’s welfare.                │
+            │                         ▼
+  Records lawful terms.        Priya’s welfare
+                                comes first.
             └────────────┬────────────┘
+                         ▼
+               5. SPECIAL PROCEDURE
+                  Sections 10–16
+                         │
+   ┌─────────────────────┘
+   ├─ 10 · Flexible procedure
+   ├─ 11 · Private hearing
+   ├─ 12 · Medical and welfare experts
+   ├─ 13 · No automatic right to a lawyer
+   ├─ 14 · Useful reports and evidence
+   ├─ 15 · Signed summary of oral evidence
+   ├─ 16 · Affidavit (sworn statement) for
+   │       formal evidence
+   └─────────────────────┐
+                         ▼
+                 6. FINAL DECISION
+                         │
+   ┌─────────────────────┘
+   ├─ Section 17 · Judgment with reasons
+   ├─ Section 18 · Enforcement of orders
+   └─────────────────────┐
+                         ▼
+             7. CAN THEY CHALLENGE IT?
+       Section 19 · Check the type of order
+                         │
+            ┌────────────┴────────────┐
+            ▼                         ▼
+         APPEAL                   REVISION
+      Facts and law           Limited scrutiny
+            │                         │
+            └────────────┬────────────┘
+                         ▼
+                    HIGH COURT
                          │
                          ▼
-             5. HOW DOES THE CASE END?
-  ├─ 10–16 → Flexible procedure, privacy, experts
-  │          and useful reports. No automatic
-  │          right to a lawyer.
-  ├─ 17–18 → Give reasons and enforce orders.
-  ├─ 19 → High Court appeal or limited revision.
-  └─ 20 → Inconsistent provisions give way.
+                    Section 20
+                 Overriding effect
+         (Conflicting provisions give way)
 ```
 
-**Two limits:** The parties cannot be forced to agree. Under Section 11, the court must hear the case in private if either party requests it. A Hindu Marriage Act case requires privacy even without a request.
+**Priya’s case:** The court can record a lawful agreement on school fees without treating custody as settled. It decides custody separately, putting Priya’s welfare first.
 
-**Memory trick — 3 → 7 → 9 → 19**
+**1. Important sections made easy**
 
-| Recall | What to remember |
+| Section | Provision | Roman Hindi |
+|---|---|---|
+| **3** | Establishment | Court kaun banayega? |
+| **4** | Judges | Judge kaun banega? |
+| **5–6** | Welfare groups and counsellors | Madad kaun karega? |
+| **7** | Jurisdiction (power to hear a case) | Kaunsa case sunega? |
+| **8** | Exclusion and transfer | Case kahaan jayega? |
+| **9** | Conciliation (helping both sides agree) | Samjhauta karao |
+| **10–16** | Procedure and evidence | Case kaise chalega? |
+| **17–18** | Judgment and enforcement | Faisla aur uska palan |
+| **19** | Appeal and revision | Faisla challenge karo |
+| **20** | Overriding effect | Takraav mein is Act ko priority |
+
+**2. Important exam traps**
+
+| Question | Answer |
 |---|---|
-| **3 · Set up** | The State consults the High Court. |
-| **7 · Hear** | Check whether the dispute is on the list. |
-| **9 · Settle** | Try agreement where suitable. Decide what remains. |
-| **19 · Challenge** | The type of order determines the remedy. |
+| Is a Family Court compulsory at exactly 10 lakh population? | No. The population of the city or town must **exceed** 10 lakh. The State may also establish a court in other areas. |
+| Can the court force settlement? | No. It must attempt settlement where suitable, but both parties must agree freely. |
+| Is a private hearing compulsory? | Under Section 11, yes if either party asks. Section 22 of the Hindu Marriage Act requires privacy in its own proceedings even without a request. |
+| Are lawyers completely prohibited? | No. Representation is not an automatic right under Section 13. |
+| Can a consent decree ordinarily be appealed? | No. Section 19(2) excludes consent orders and decrees. |
+| Can every maintenance order be appealed? | No. The High Court can examine qualifying summary maintenance orders through revision (a limited check) under Section 19(4). |
+| Who decides custody? | The court, giving paramount importance to the child’s welfare. |
 
-**Roman Hindi:** *Saat mein adhikar, nau mein sulah, unnis mein appeal.* (Section 7 gives jurisdiction, 9 deals with settlement and 19 governs appeals.)
+**3. Landmark case — K.A. Abdul Jaleel v. T.A. Shahida (2003) · Supreme Court**
 
-**Population test:** More than 10 lakh, not exactly 10 lakh. This threshold makes a court compulsory. The State can also set one up in a smaller town.
+- **Facts:** After divorce, Shahida claimed property she said had been bought using her money and gold ornaments.
+- **Judgment:** The Supreme Court held that the Family Court could hear the property dispute even after divorce.
+- **Principle:** Divorce does not automatically end the Family Court’s jurisdiction over property disputes between former spouses.
+
+**Memory trick:** *Shaadi khatam, property ka case baaki.* (The marriage ended, but the property dispute remained.)
+
+**4. Memory trick — 3–7–9–19**
+
+| Section | Remember |
+|---|---|
+| **3** | Establish the court. |
+| **7** | Hear the dispute. |
+| **9** | Try settlement where suitable. |
+| **19** | Challenge the decision. |
+
+*Saat mein adhikar, nau mein sulah, unnis mein appeal.* (Section 7 gives jurisdiction, 9 deals with settlement and 19 governs appeals.)
+
+**Remember these three numbers**
+
+- **10 lakh** — Population must exceed this for compulsory establishment.
+- **30 days** — General appeal period under Section 19(3).
+- **2 judges** — Minimum number of High Court judges hearing the appeal.
+
+**Exception:** For appeals governed by Section 28(4) of the Hindu Marriage Act, the applicable period in Maharashtra is **90 days**. Neither appeal period is a deadline for revision.
+
+**5. Golden line for examination**
+
+**Roman Hindi:** *Pehle samjhauta, nahi hua toh faisla, bachche ka hit sabse pehle.*
+
+(First attempt settlement where appropriate. If settlement fails, decide the dispute. In custody matters, the child’s welfare comes first.)
+
+**Exam tip:** For this 10-mark question, remember the entire journey — **Establishment → Judges → Jurisdiction → Settlement → Procedure → Judgment → Appeal.**
 
 ## Examination answer · 416 words
 
