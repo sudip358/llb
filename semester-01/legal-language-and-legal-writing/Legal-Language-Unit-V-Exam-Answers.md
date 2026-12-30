@@ -13,20 +13,22 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## What to prepare · 12 unique maxims
 
+† **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
+
 **2023–2025 only.** These links cover all 14 entries in the index below. Repeated questions share an answer where appropriate.
 
-1. [5.1 · Actus dei nemini facit injuriam](#max-1)
-2. [5.2 · Actus non facit reum nisi mens sit rea](#max-2)
-3. [5.4 · Audi alteram partem](#max-4)
-4. [5.7 · Delegatus non potest delegare](#max-7)
-5. [5.8 · Ex turpi causa non oritur actio](#max-8)
-6. [5.10 · Generalia specialibus non derogant](#max-10) · **asked twice**
-7. [5.11 · Ignorantia facti excusat, ignorantia juris non excusat](#max-11)
-8. [5.12 · Injuria sine damno](#max-12)
-9. [5.13 · Nemo dat quod non habet](#max-13)
-10. [5.17 · Qui facit per alium facit per se](#max-17)
-11. [5.21 · Ubi jus ibi remedium](#max-21) · **asked twice**
-12. [5.23 · Volenti non fit injuria](#max-23)
+1. [5.1 · Actus dei nemini facit injuriam](#max-1) **(5 marks)**
+2. [5.2 · Actus non facit reum nisi mens sit rea](#max-2) **(5 marks)**
+3. [5.4 · Audi alteram partem](#max-4) **(5 marks†)**
+4. [5.7 · Delegatus non potest delegare](#max-7) **(5 marks†)**
+5. [5.8 · Ex turpi causa non oritur actio](#max-8) **(5 marks)**
+6. [5.10 · Generalia specialibus non derogant](#max-10) **(5 marks)** · **asked twice**
+7. [5.11 · Ignorantia facti excusat, ignorantia juris non excusat](#max-11) **(5 marks)**
+8. [5.12 · Injuria sine damno](#max-12) **(5 marks)**
+9. [5.13 · Nemo dat quod non habet](#max-13) **(5 marks)**
+10. [5.17 · Qui facit per alium facit per se](#max-17) **(5 marks)**
+11. [5.21 · Ubi jus ibi remedium](#max-21) **(5 marks)** · **asked twice**
+12. [5.23 · Volenti non fit injuria](#max-23) **(5 marks)**
 
 [Jump to questions by year ↓](#question-index)
 

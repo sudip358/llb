@@ -23,13 +23,13 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
 | Paper | What to write |
 |---|---|
-| Winter 2025 Q6 | [Explain concision, clarity and cogency](#main) with a drafting example for each. Cover the other principles briefly. |
-| November 2024 Q9 | [Focus on the named techniques](#focus): references, footnotes, title, contractions, ellipses and alterations. Show how each is used. |
-| November 2023 Q5 | [State the principles, then elaborate any five](#five). Give an example for each of the five. |
+| Winter 2025 Q6 | [Explain concision, clarity and cogency](#main) **(10 marks)** with a drafting example for each. Cover the other principles briefly. |
+| November 2024 Q9 | [Focus on the named techniques](#focus) **(10 marks)**: references, footnotes, title, contractions, ellipses and alterations. Show how each is used. |
+| November 2023 Q5 | [State the principles, then elaborate any five](#five) **(10 marks)**. Give an example for each of the five. |
 
 ### 2. How legal language and writing develop an advocate’s judgment · Units II and III
 
-**November 2023 Q4** · [Prepare the advocate question](#extras). Explain how an advocate reads a rule, identifies the issue, questions a client, drafts a precise claim and presents a reasoned argument. Use one client problem to show these skills in action. A list of principles alone does not answer this question.
+**November 2023 Q4** · [Prepare the advocate question](#extras) **(10 marks)**. Explain how an advocate reads a rule, identifies the issue, questions a client, drafts a precise claim and presents a reasoned argument. Use one client problem to show these skills in action. A list of principles alone does not answer this question.
 
 [Open the full question index, including older practice papers ↓](#question-index)
 

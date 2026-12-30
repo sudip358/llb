@@ -15,10 +15,10 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 
 **2023–2025 only.** These links cover all 6 entries in the index below. Repeated questions share an answer where appropriate.
 
-1. [Hikmat Ali Khan](#a23) · write a synopsis of the disciplinary case.
-2. [Kesavananda Bharati](#a24) · follow the specified headings.
-3. [Anuradha Bhasin](#a25) · comment on the decision.
-4. Case comment theory · [meaning and elements](#b25), [handling a long judgment](#b24) and [approaches](#b23).
+1. [Hikmat Ali Khan](#a23) **(5 marks)** · write a synopsis of the disciplinary case.
+2. [Kesavananda Bharati](#a24) **(5 marks)** · follow the specified headings.
+3. [Anuradha Bhasin](#a25) **(5 marks)** · comment on the decision.
+4. Case comment theory · [meaning and elements](#b25) **(5 marks)**, [handling a long judgment](#b24) **(5 marks)** and [approaches](#b23) **(5 marks)**.
 
 [Jump to questions by year ↓](#question-index)
 

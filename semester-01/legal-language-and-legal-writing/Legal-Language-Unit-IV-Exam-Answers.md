@@ -13,27 +13,29 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## What to prepare · 17 unique terms
 
+† **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
+
 **2023–2025 only.** These links cover all 18 entries in the index below. Repeated questions share an answer where appropriate.
 
-1. [4.2 · Ad interim](#t2)
-2. [4.5 · Ad valorem](#t5)
-3. [4.17 · Ex officio](#t17)
-4. [4.20 · Ex gratia](#t20)
-5. [4.23 · Ex post facto](#t23)
-6. [4.29 · In rem](#t29)
-7. [4.30 · Inter se](#t30)
-8. [4.41 · Jus in re aliena](#t41)
-9. [4.44 · Jus naturale](#t44)
-10. [4.46 · Legalis homo](#t46)
-11. [4.53 · Mutatis mutandis](#t53)
-12. [4.56 · Onus probandi](#t56)
-13. [4.57 · Obiter dictum](#t57)
-14. [4.59 · Quid pro quo](#t59)
-15. [4.62 · Sine qua non](#t62) · **asked twice**
-16. [4.66 · Suo motu](#t66)
-17. [4.67 · Ultra vires](#t67)
+1. [4.2 · Ad interim](#t2) **(2 marks)**
+2. [4.5 · Ad valorem](#t5) **(2 marks)**
+3. [4.17 · Ex officio](#t17) **(2 marks)**
+4. [4.20 · Ex gratia](#t20) **(2 marks)**
+5. [4.23 · Ex post facto](#t23) **(2 marks)**
+6. [4.29 · In rem](#t29) **(2 marks)**
+7. [4.30 · Inter se](#t30) **(2 marks)**
+8. [4.41 · Jus in re aliena](#t41) **(2 marks)**
+9. [4.44 · Jus naturale](#t44) **(2 marks)**
+10. [4.46 · Legalis homo](#t46) **(2 marks)**
+11. [4.53 · Mutatis mutandis](#t53) **(2 marks)**
+12. [4.56 · Onus probandi](#t56) **(2 marks)**
+13. [4.57 · Obiter dictum](#t57) **(2 marks)**
+14. [4.59 · Quid pro quo](#t59) **(2 marks)**
+15. [4.62 · Sine qua non](#t62) **(2 marks)** · **asked twice**
+16. [4.66 · Suo motu](#t66) **(2 marks)**
+17. [4.67 · Ultra vires](#t67) **(2 marks)**
 
-**Related short note:** [Patent and latent ambiguity](#ambiguity) · November 2024 Q4(a), also covered in Unit II.
+**Related short note:** [Patent and latent ambiguity](#ambiguity) **(5 marks†)** · November 2024 Q4(a), also covered in Unit II.
 
 [Jump to questions by year ↓](#question-index)
 

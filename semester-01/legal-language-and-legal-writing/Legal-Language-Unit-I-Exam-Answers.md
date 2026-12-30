@@ -13,15 +13,17 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## What to prepare · 7 study groups
 
+† **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
+
 **2023–2025 only.** These links cover all 22 entries in the index below. Repeated questions share an answer where appropriate.
 
-1. 1.1–1.2 · [Definition](#law), [functions](#functions), [short note](#functionsbrief) and [combined answer](#lawfunction).
-2. 1.3 · [Kinds of law](#kinds), including [moral](#moral) and [scientific law](#scientific).
-3. 1.4 · [Classification](#classification): [public vs private](#public) ([short version](#publicbrief)), [procedural vs substantive](#procedure) and [municipal vs international](#municipal).
-4. 1.5 · [Kinds of legislation](#legislation).
-5. 1.5 · [Sources and valid custom](#sources) · [custom short note](#custom).
-6. 1.6 · [Kinds of rights](#rightskinds): [in rem vs in personam](#rem) and [principal vs accessory](#accessory).
-7. 1.6 · [Legal remedies and examples](#remedies).
+1. 1.1–1.2 · [Definition](#law) **(5 marks†)**, [functions](#functions) **(10 marks)**, [short note](#functionsbrief) **(5 marks†)** and [combined answer](#lawfunction) **(5 marks†)**.
+2. 1.3 · [Kinds of law](#kinds) **(5 marks†)**, including [moral](#moral) **(5 marks†)** and [scientific law](#scientific) **(5 marks†)**.
+3. 1.4 · [Classification](#classification) **(5 marks†)**: [public vs private](#public) **(10 marks)** ([short version](#publicbrief) **(5 marks†)**), [procedural vs substantive](#procedure) **(5 marks†)** and [municipal vs international](#municipal) **(5 marks†)**.
+4. 1.5 · [Kinds of legislation](#legislation) **(5 marks†)**.
+5. 1.5 · [Sources and valid custom](#sources) **(10 marks)** · [custom short note](#custom) **(5 marks†)**.
+6. 1.6 · [Kinds of rights](#rightskinds) **(5 marks†)**: [in rem vs in personam](#rem) **(5 marks†)** and [principal vs accessory](#accessory) **(5 marks†)**.
+7. 1.6 · [Legal remedies and examples](#remedies) **(10 marks)**.
 
 [Jump to questions by year ↓](#question-index)
 

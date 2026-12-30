@@ -13,13 +13,15 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## What to prepare · 5 study groups
 
+† **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
+
 **2023–2025 only.** These links cover all 8 entries in the index below. Repeated questions share an answer where appropriate.
 
-1. 2.1–2.2 · [Meaning, importance and scope](#meaning) · [scope alone](#scope).
-2. 2.1 · [Characteristics](#features) and [old English and French words](#words).
-3. 2.3 · [Problems of legal language](#power) and [plain English solutions](#plain).
-4. 2.3 · [Patent vs latent ambiguity](#ambiguity) · also appears in Unit IV.
-5. Units II + III · [How an advocate develops professional judgment](#advocate).
+1. 2.1–2.2 · [Meaning, importance and scope](#meaning) **(10 marks)** · [scope alone](#scope) **(10 marks)**.
+2. 2.1 · [Characteristics](#features) **(5 marks†)** and [old English and French words](#words) **(5 marks†)**.
+3. 2.3 · [Problems of legal language](#power) **(10 marks)** and [plain English solutions](#plain) **(10 marks)**.
+4. 2.3 · [Patent vs latent ambiguity](#ambiguity) **(5 marks†)** · also appears in Unit IV.
+5. Units II + III · [How an advocate develops professional judgment](#advocate) **(10 marks)**.
 
 [Jump to questions by year ↓](#question-index)
 
