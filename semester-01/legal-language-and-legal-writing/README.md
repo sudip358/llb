@@ -2,9 +2,13 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.5
 
+**[RTMNU syllabus · Units I–VI and exam instructions](Legal-Language-and-Legal-Writing-Syllabus.pdf)**
+
+Extracted from the [university syllabus](https://nagpuruniversity.ac.in/writereaddata/fckimagefile/LAW-12202022051329_updated.pdf#page=12), PDF pages 12–15. The next course was removed from the final page. This is the reference used for the unit breakdown; applicability to the current NEP batch has not been independently confirmed.
+
 **[All 11 previous-year papers](Previous-Year-Papers/)** · [Winter 2025](Previous-Year-Papers/Winter-2025-11558.pdf) · [November 2024](Previous-Year-Papers/November-2024.pdf) · [November 2023](Previous-Year-Papers/November-2023.pdf) · [8 older practice papers](Previous-Year-Papers/#older-papers-for-practice)
 
-**[Open the subject PDF](05-Legal-Language-and-Legal-Writing.pdf)** · Use the PDF bookmarks to switch papers.
+**[Open the Winter 2025 question paper](05-Legal-Language-and-Legal-Writing.pdf)**
 
 ## Papers in this file
 
