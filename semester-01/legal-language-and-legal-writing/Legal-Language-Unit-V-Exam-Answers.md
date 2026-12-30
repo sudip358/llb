@@ -5,6 +5,31 @@
 **Legal Maxims**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+
+**Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
+
+<a id="unique-topics"></a>
+
+## What to prepare · 12 unique maxims
+
+**2023–2025 only.** These links cover all 14 entries in the index below. Repeated questions share an answer where appropriate.
+
+1. [5.1 · Actus dei nemini facit injuriam](#max-1)
+2. [5.2 · Actus non facit reum nisi mens sit rea](#max-2)
+3. [5.4 · Audi alteram partem](#max-4)
+4. [5.7 · Delegatus non potest delegare](#max-7)
+5. [5.8 · Ex turpi causa non oritur actio](#max-8)
+6. [5.10 · Generalia specialibus non derogant](#max-10) · **asked twice**
+7. [5.11 · Ignorantia facti excusat, ignorantia juris non excusat](#max-11)
+8. [5.12 · Injuria sine damno](#max-12)
+9. [5.13 · Nemo dat quod non habet](#max-13)
+10. [5.17 · Qui facit per alium facit per se](#max-17)
+11. [5.21 · Ubi jus ibi remedium](#max-21) · **asked twice**
+12. [5.23 · Volenti non fit injuria](#max-23)
+
+[Jump to questions by year ↓](#question-index)
+
 [Revision tree](#revision) · [Two cases](#cases) · [Answers](#max-1) · [Last look](#last) · [Legal sources](#law)
 
 **Tree-only revision:** [Start with 5.1](#max-1), then use **Next tree** to skip the exam paragraphs. For the two repeated maxims, jump to [5.10, special rules](#max-10) and [5.21, remedies](#max-21). Compare the [Unit V syllabus spellings](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#maxim-notes).
@@ -100,6 +125,8 @@ What went wrong at the shop?
 
 <a id="max-1"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 2 · Q5(a) · 5 marks** — “Write a detailed note on the following (any TWO)” → “Actus dei nemini facit injuriam”
 
 ## 5.1 · Actus dei nemini facit injuriam
@@ -163,6 +190,8 @@ Can Raj rely on the storm?
 ---
 
 <a id="max-2"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(a) · 5 marks** — “Explain (any two)” → “Actus non facit reum nisimens sit rea”
 
@@ -232,6 +261,8 @@ Did Priya steal Raj’s parcel?
 
 <a id="max-4"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 1 · Q1(d) · 5 marks (inferred)** — “Write short notes on the following (any TWO)” → “Audi alteram partem”
 
 ## 5.4 · Audi alteram partem
@@ -296,6 +327,8 @@ Can Priya stop cancellation?
 
 <a id="max-7"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 1 · Q1(d) · 5 marks (inferred)** — “Write short notes on the following (any two)” → “Delegates non potest delegare”
 
 ## 5.7 · Delegatus non potest delegare
@@ -357,6 +390,8 @@ Who decides Priya’s licence?
 ---
 
 <a id="max-8"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(b) · 5 marks** — “Explain (any two)” → “Ex turpi causa non oritur actio”
 
@@ -422,6 +457,8 @@ Can Raj collect his fee?
 
 <a id="max-10"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 2 · Q5(b) · 5 marks** — “Write a detailed note on the following (any TWO)” → “Generalia specialibus non derogant”
 >
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 2 · reprint p. 135 · Q7(c) · 5 marks** — “Explain (any two)” → “Generalia specialibus non derogant”
@@ -486,6 +523,8 @@ When must Raj close? (fiction)
 ---
 
 <a id="max-11"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 2 · reprint p. 135 · Q7(a) · 5 marks** — “Explain (any two)” → “Ignorantia facit excusat ignorantia juris non excusat”
 
@@ -555,6 +594,8 @@ Why was Raj arrested instead?
 
 <a id="max-12"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 2 · reprint p. 135 · Q7(b) · 5 marks** — “Explain (any two)” → “Injuria sine damno”
 
 ## 5.12 · Injuria sine damno
@@ -616,6 +657,8 @@ Can Priya sue without loss?
 ---
 
 <a id="max-13"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 2 · Q5(d) · 5 marks** — “Write a detailed note on the following (any TWO)” → “Nemo dat quod non habet”
 
@@ -680,6 +723,8 @@ Did Priya buy good title?
 ---
 
 <a id="max-17"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(d) · 5 marks** — “Explain (any two)” → “Qui facit per allium facit per se”
 
@@ -747,6 +792,8 @@ Must the buyer pay Raj twice?
 
 <a id="max-21"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 2 · Q5(c) · 5 marks** — “Write a detailed note on the following (any TWO)” → “Ubi jus ibi idem remedium”
 >
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(c) · 5 marks** — “Explain (any two)” → “Ubi jus ibi idem remedium”
@@ -812,6 +859,8 @@ How can Priya stop Raj?
 ---
 
 <a id="max-23"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 2 · reprint p. 135 · Q7(d) · 5 marks** — “Explain (any two)” → “Volentinon fit injura”
 

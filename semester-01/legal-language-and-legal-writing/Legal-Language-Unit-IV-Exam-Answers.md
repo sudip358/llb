@@ -5,6 +5,38 @@
 **Legal Terminology**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+
+**Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
+
+<a id="unique-topics"></a>
+
+## What to prepare · 17 unique terms
+
+**2023–2025 only.** These links cover all 18 entries in the index below. Repeated questions share an answer where appropriate.
+
+1. [4.2 · Ad interim](#t2)
+2. [4.5 · Ad valorem](#t5)
+3. [4.17 · Ex officio](#t17)
+4. [4.20 · Ex gratia](#t20)
+5. [4.23 · Ex post facto](#t23)
+6. [4.29 · In rem](#t29)
+7. [4.30 · Inter se](#t30)
+8. [4.41 · Jus in re aliena](#t41)
+9. [4.44 · Jus naturale](#t44)
+10. [4.46 · Legalis homo](#t46)
+11. [4.53 · Mutatis mutandis](#t53)
+12. [4.56 · Onus probandi](#t56)
+13. [4.57 · Obiter dictum](#t57)
+14. [4.59 · Quid pro quo](#t59)
+15. [4.62 · Sine qua non](#t62) · **asked twice**
+16. [4.66 · Suo motu](#t66)
+17. [4.67 · Ultra vires](#t67)
+
+**Related short note:** [Patent and latent ambiguity](#ambiguity) · November 2024 Q4(a), also covered in Unit II.
+
+[Jump to questions by year ↓](#question-index)
+
 [Paper index](#papers) · [One-page revision](#sheet) · [First answer](#t2) · [Crossovers](#cross) · [Sources](#sources) · [Final recall](#recall)
 
 **If you choose this question, write any five of six.** Each term carries **2 marks** under [syllabus instruction 6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#exam): 5 × 2 = **10 marks**. Keep the paper’s letter. Write the meaning, then one example showing why it fits. The trees and Hindi cues are for revision, not compulsory parts of your answer.
@@ -113,6 +145,8 @@ Raj hands Priya ₹10,000.
 
 <a id="t2"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(a) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
 > a ad interim
@@ -161,6 +195,8 @@ Ad interim means for the time being. It describes temporary relief pending furth
 ---
 
 <a id="t5"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6(a) · PDF p. 2 · reprint p. 133 · 2 marks**  
 > Explain (any five) :  
@@ -212,6 +248,8 @@ Ad valorem means according to value. An ad valorem duty is calculated on the ass
 
 <a id="t17"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q6(e) · PDF p. 2 · reprint p. 135 · 2 marks**  
 > Explain (any five) :  
 > (e) Ex-officio
@@ -261,6 +299,8 @@ Ex officio means by virtue of holding an office. For example, if the rules make 
 
 <a id="t20"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(b) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
 > b Ex-gratia
@@ -309,6 +349,8 @@ Ex gratia means out of goodwill, without admitting a legal obligation to pay. Fo
 ---
 
 <a id="t23"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6(b) · PDF p. 2 · reprint p. 133 · 2 marks**  
 > Explain (any five) :  
@@ -360,6 +402,8 @@ Ex post facto means after the event. Article 20(1) of the Indian Constitution ba
 
 <a id="t29"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q6(d) · PDF p. 2 · reprint p. 135 · 2 marks**  
 > Explain (any five) :  
 > (d) In rem
@@ -406,6 +450,8 @@ In rem literally means against a thing. A right in rem is enforceable against pe
 ---
 
 <a id="t30"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6(c) · PDF p. 2 · reprint p. 133 · 2 marks**  
 > Explain (any five) :  
@@ -454,6 +500,8 @@ Inter se means between or among themselves. It describes the mutual rights or du
 ---
 
 <a id="t41"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(e) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
@@ -505,6 +553,8 @@ Jus in re aliena means a right over property belonging to another. For example, 
 
 <a id="t44"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q6(b) · PDF p. 1 · 2 marks**  
 > Explain (any five) :  
 > (b) Jus natural
@@ -554,6 +604,8 @@ Jus naturale means natural law. It refers to principles of justice understood th
 
 <a id="t46"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6(d) · PDF p. 2 · reprint p. 133 · 2 marks**  
 > Explain (any five) :  
 > (d) Legalis homo
@@ -600,6 +652,8 @@ Legalis homo historically meant a lawful person in good standing under English l
 ---
 
 <a id="t53"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q6(c) · PDF p. 2 · reprint p. 135 · 2 marks**  
 > Explain (any five) :  
@@ -648,6 +702,8 @@ Mutatis mutandis means with the necessary changes made. A rule is applied to a n
 
 <a id="t56"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6(e) · PDF p. 2 · reprint p. 133 · 2 marks**  
 > Explain (any five) :  
 > (e) Onus probandi
@@ -694,6 +750,8 @@ Onus probandi means the burden of proof, or the duty to establish a disputed fac
 ---
 
 <a id="t57"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q6(f) · PDF p. 2 · reprint p. 135 · 2 marks**  
 > Explain (any five) :  
@@ -742,6 +800,8 @@ Obiter dictum means something said in passing. It is a judicial observation unne
 ---
 
 <a id="t59"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(c) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
@@ -792,6 +852,8 @@ Quid pro quo means something given in return for something else. It describes an
 ---
 
 <a id="t62"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(d) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
@@ -848,6 +910,8 @@ Sine qua non means an indispensable condition without which a result cannot foll
 
 <a id="t66"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6(f) · PDF p. 2 · reprint p. 133 · 2 marks**  
 > Explain (any five) :  
 > (f) Suo motu
@@ -895,6 +959,8 @@ Suo motu means on one’s own initiative. A court or authority with the necessar
 ---
 
 <a id="t67"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(f) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
@@ -949,6 +1015,8 @@ Ultra vires means beyond the legal powers granted to a person or body. For examp
 See [4.6 and 4.7 · ambiguity](#ambiguity) for Unit II and [4.28, 4.29 and 4.38 · rights](#rights) for Unit I. Each is **5 marks inferred** from two parts or selections worth 10 together. Use the short connections here for recall, not as full five-mark answers.
 
 <a id="ambiguity"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q4(a) · PDF p. 1 · 5 marks inferred  
 > Write notes (any two):  

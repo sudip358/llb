@@ -5,6 +5,10 @@
 **Fundamental Principles of Legal Writing**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+
+**Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
+
 [Original numbered syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-3) · [Previous-year paper archive](https://github.com/sudip358/llb/tree/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/)
 
 <a id="unique-topics"></a>
@@ -582,7 +586,7 @@ No separate landmark judgment needs to be memorised for the core principles ques
 
 <a id="main"></a>
 
-[↑ Question index](#question-index) · [Focused answer](#focus) · [Any five](#five) · [Any two](#two) · [Short note](#short)
+[↑ What to prepare](#unique-topics) · [Question index](#question-index) · [Focused answer](#focus) · [Any five](#five) · [Any two](#two) · [Short note](#short)
 
 > **PYQ · [Winter 2025 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks**  
 > “Concision, clarity, and cogency” is the heart of good legal drafting. Write a detailed note on the fundamentals of legal writing.
@@ -679,6 +683,8 @@ Rule → fact → proof → conclusion
 
 <a id="focus"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024 Q9](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks**  
 > Explain the fundamental principles of legal writing focusing on References, footnotes, Title contraction, Ellipses and Alterations.
 
@@ -750,6 +756,8 @@ Changed meaning → do not shorten
 
 <a id="five"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023 Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 10 marks**  
 > State the fundamental principles of Legal Writing. Elaborate any five.
 
@@ -809,6 +817,8 @@ Organise → cite
 
 <a id="two"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Summer 2017 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2017.pdf) · 10 marks**  
 > State the fundamental principles of legal writing. Elaborate any two.
 
@@ -867,6 +877,8 @@ Cogency → why is it owed?
 
 <a id="short"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2018 Q7(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2018.pdf) · 5 marks inferred**  
 > Fundamental principles of legal writing.
 
@@ -909,6 +921,8 @@ Clause + receipt → support
 ---
 
 <a id="extras"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 ## Related questions · keep these separate from the 11 direct questions
 

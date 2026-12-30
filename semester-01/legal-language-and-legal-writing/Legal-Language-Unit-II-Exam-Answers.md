@@ -5,6 +5,24 @@
 **Characteristics of Legal Language**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+
+**Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
+
+<a id="unique-topics"></a>
+
+## What to prepare · 5 study groups
+
+**2023–2025 only.** These links cover all 8 entries in the index below. Repeated questions share an answer where appropriate.
+
+1. 2.1–2.2 · [Meaning, importance and scope](#meaning) · [scope alone](#scope).
+2. 2.1 · [Characteristics](#features) and [old English and French words](#words).
+3. 2.3 · [Problems of legal language](#power) and [plain English solutions](#plain).
+4. 2.3 · [Patent vs latent ambiguity](#ambiguity) · also appears in Unit IV.
+5. Units II + III · [How an advocate develops professional judgment](#advocate).
+
+[Jump to questions by year ↓](#question-index)
+
 [Paper index](#papers) · [Raj’s shop agreement](#sheet) · [2.1 Meaning](#meaning) · [2.2 Scope](#scope) · [2.3 Problems](#power) · [Final recall](#recall)
 
 <a id="papers"></a>
@@ -92,6 +110,8 @@ Raj has paid Priya a ₹10,000 deposit for a shop. Before signing, he reads thre
 ---
 
 <a id="meaning"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025 Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · PDF p. 1  
 > Explain the term “Legal Language”. What is the importance of this language? Explain its scope and domain.
@@ -188,6 +208,8 @@ Meaning → importance → scope and domain. End with the deposit clause.
 
 <a id="features"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024 Q4(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write notes (any two):  
 > Characteristics of legal language.
@@ -257,6 +279,8 @@ Precision, terms, tone, consistency, structure, legal effect and traditional exp
 ---
 
 <a id="words"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023 Q1(d)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two) :  
@@ -329,6 +353,8 @@ Old English: writ, witness, oath. French: plaintiff, tort. Add one sentence abou
 ---
 
 <a id="scope"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 10 marks** · PDF p. 2 · reprint p. 133  
 > Elaborate the scope and domain of Legal Language.
@@ -415,6 +441,8 @@ Create, record, interpret, resolve and enforce. Give settings: Parliament, deali
 
 <a id="advocate"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023 Q4](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 10 marks** · PDF p. 2 · reprint p. 133  
 > What role does study of legal language and legal writing play in developing the acumen of an Advocate ?
 
@@ -498,6 +526,8 @@ Listen → interpret → identify the issue → test evidence → draft, argue a
 
 <a id="power"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · PDF p. 1  
 > “In law, language is not merely a vehicle of expression, it is the very instrument of power.” In the light of this statement, elucidate the various problems of legal language.
 
@@ -576,6 +606,8 @@ Power → language barrier → practical harm. Use a notice, a confusing conditi
 ---
 
 <a id="plain"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 1  
 > Striving for Clarity: Can Legal Documents Be Written in Plain English? In the light of this sentence discuss the problems of legal language.
@@ -660,6 +692,8 @@ Yes → problem and fix → before and after → same legal effect.
 ---
 
 <a id="ambiguity"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q4(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write notes (any two):  

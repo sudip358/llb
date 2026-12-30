@@ -2,6 +2,10 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.5
 
+## What to prepare · 2025, 2024 and 2023
+
+[Unit I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [Unit II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [Unit III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [Unit IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [Unit V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [Unit VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
+
 ## Question indexes · 2025, 2024 and 2023
 
 - [Unit I · General Study of Law](Legal-Language-Unit-I-Exam-Answers.md#question-index)

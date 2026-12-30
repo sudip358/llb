@@ -5,6 +5,26 @@
 **General Study of Law**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+
+**Other units:** [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
+
+<a id="unique-topics"></a>
+
+## What to prepare · 7 study groups
+
+**2023–2025 only.** These links cover all 22 entries in the index below. Repeated questions share an answer where appropriate.
+
+1. 1.1–1.2 · [Definition](#law), [functions](#functions), [short note](#functionsbrief) and [combined answer](#lawfunction).
+2. 1.3 · [Kinds of law](#kinds), including [moral](#moral) and [scientific law](#scientific).
+3. 1.4 · [Classification](#classification): [public vs private](#public) ([short version](#publicbrief)), [procedural vs substantive](#procedure) and [municipal vs international](#municipal).
+4. 1.5 · [Kinds of legislation](#legislation).
+5. 1.5 · [Sources and valid custom](#sources) · [custom short note](#custom).
+6. 1.6 · [Kinds of rights](#rightskinds): [in rem vs in personam](#rem) and [principal vs accessory](#accessory).
+7. 1.6 · [Legal remedies and examples](#remedies).
+
+[Jump to questions by year ↓](#question-index)
+
 [Paper index](#papers) · [Story and master tree](#sheet) · [Easy-to-confuse questions](#compare) · [Final revision](#recall)
 
 [1.1 Definition](#law) · [1.2 Functions](#functions) · [1.3 Kinds](#kinds) · [1.4 Classification](#classification) · [1.5 Sources](#legislation) · [1.6 Rights and remedies](#rightskinds)
@@ -112,6 +132,8 @@ Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key.
 
 <a id="law"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two):  
 > Meaning and definition of law
@@ -176,6 +198,8 @@ Definition → Austin → Salmond → features → rent example.
 ---
 
 <a id="lawfunction"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
 > Write short notes on the following (any TWO)  
@@ -248,6 +272,8 @@ Meaning first. Then order, rights, duties, dispute settlement, remedies and welf
 ---
 
 <a id="functions"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 1  
 > What are different functions of law in today’s modern society?
@@ -323,6 +349,8 @@ Before trouble: order and prevention. During trouble: settlement and remedies. B
 
 <a id="functionsbrief"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two) :  
 > Explain modern functions of Law.
@@ -390,6 +418,8 @@ Order, rights, prevention, dispute settlement, relief, control of power and refo
 ---
 
 <a id="kinds"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two) :  
@@ -461,6 +491,8 @@ One natural pattern, five sources of guidance and two legal settings. List all e
 
 <a id="moral"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two):  
 > Moral laws
@@ -525,6 +557,8 @@ Source → purpose → conscience → overlap with law → difference.
 ---
 
 <a id="scientific"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q4(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write notes (any two):  
@@ -592,6 +626,8 @@ Observation → test → relationship → prediction. No command and no legal pe
 
 <a id="classification"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
 > Write short notes on the following (any TWO)  
 > Classification of law
@@ -657,6 +693,8 @@ Who is involved? What type of proceeding? Right or procedure? Domestic or intern
 ---
 
 <a id="public"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 1  
 > Explain in detail the concept of public law and private law.
@@ -743,6 +781,8 @@ Public: power, public duty, review. Private: individual duty, breach, relief. Co
 
 <a id="publicbrief"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025 Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 2  
 > Explain the following:  
 > Private Law and Public Law
@@ -813,6 +853,8 @@ Relationship → object → example → relief. For a public body, identify the 
 
 <a id="procedure"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025 Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 2  
 > Explain the following:  
 > Procedural Law and Substantive Law
@@ -879,6 +921,8 @@ What = rights, duties, liabilities. How = file, notify, hear, execute.
 ---
 
 <a id="municipal"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023 Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
 > Write notes on :  
@@ -948,6 +992,8 @@ Municipal = domestic. International = relations and obligations at international
 ---
 
 <a id="legislation"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
 > Write short notes on the following (any TWO)  
@@ -1022,6 +1068,8 @@ Primary = legislature under the Constitution. Subordinate = rules within an enab
 ---
 
 <a id="sources"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · p. 2  
 > Elucidate the various sources of law with special reference to custom as an important source. What are the requisites for a valid custom? Give examples.
@@ -1114,6 +1162,8 @@ Constitution, legislation, precedent, custom. For custom: age, continuity, certa
 
 <a id="custom"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two) :  
 > Custom becomes important source of Law Explain.
@@ -1179,6 +1229,8 @@ Practice → accepted duty → lawful and certain → established by proof.
 
 <a id="rightskinds"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2024 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two):  
 > Kinds of Rights
@@ -1243,6 +1295,8 @@ Against whom? Act or refrain? Which interest? Main or supporting? Fixed or condi
 ---
 
 <a id="rem"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023 Q2(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
 > Explain :  
@@ -1312,6 +1366,8 @@ In rem → everyone generally. In personam → the person or persons who owe the
 
 <a id="accessory"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023 Q2(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
 > Explain :  
 > Principal and Accessory rights.
@@ -1380,6 +1436,8 @@ Debt without security is possible. Security exists to protect the underlying cla
 ---
 
 <a id="remedies"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025 Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · p. 2  
 > Rights are the cornerstone of any legal system, but they are meaningless unless there are ways to enforce them when they are violated. In the light of this statement, explain the various remedies available under law.

@@ -5,6 +5,23 @@
 **Synopsis Writing and Case Comments**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+
+**Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics)
+
+<a id="unique-topics"></a>
+
+## What to prepare · 4 study groups
+
+**2023–2025 only.** These links cover all 6 entries in the index below. Repeated questions share an answer where appropriate.
+
+1. [Hikmat Ali Khan](#a23) · write a synopsis of the disciplinary case.
+2. [Kesavananda Bharati](#a24) · follow the specified headings.
+3. [Anuradha Bhasin](#a25) · comment on the decision.
+4. Case comment theory · [meaning and elements](#b25), [handling a long judgment](#b24) and [approaches](#b23).
+
+[Jump to questions by year ↓](#question-index)
+
 [Unit VI syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-6) · [One-page revision](#sheet) · [Practice](#practice) · [Final recall](#recall)
 
 **Question 10 is compulsory in all three papers.** Answer **both** parts. The papers give Q10 a total of **10 marks**. The [university instructions](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#exam) specify **5 marks for each part**.
@@ -78,6 +95,8 @@ Raj paid Priya a ₹10,000 shop deposit. His agreement promised a refund if he r
 
 <a id="a23"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [November 2023 Q10(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks** · PDF pp. 2–3 · reprint pp. 133–134  
 > Write a synopsis of paragraph from case laws.
 
@@ -133,6 +152,8 @@ Attack → conviction → two orders cancelled → name removed. Stop there. No 
 ---
 
 <a id="a24"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q10(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks** · PDF pp. 2–3 · reprint pp. 135–136  
 > Write a synopsis/ease comment for the given case including the following points - Title and Citation, Relevant facts, Issues, Judgement ana Analysis and conclusion.
@@ -190,6 +211,8 @@ Land dispute → Article 368 → 13 judges, 7–6 → power with a limit. Includ
 ---
 
 <a id="a25"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [Winter 2025 Q10(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks** · pp. 2–3  
 > Comment on the following case:
@@ -249,6 +272,8 @@ Online speech and trade → no indefinite suspension → publish and review → 
 
 <a id="b25"></a>
 
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
 > **PYQ · [Winter 2025 Q10(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks** · p. 3  
 > What does a Case Comment mean? What are its key elements?
 
@@ -306,6 +331,8 @@ Title → facts → issue → judgment → principle → analysis → conclusion
 ---
 
 <a id="b24"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2024 Q10(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks** · PDF p. 3 · reprint p. 136  
 > What are the different elements of case comment? What is advisable if the case is lengthy?
@@ -366,6 +393,8 @@ Start with the elements. For a long case, group by issue, separate the majority 
 ---
 
 <a id="b23"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
 > **PYQ · [November 2023 Q10(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks** · PDF p. 3 · reprint p. 134  
 > What is Case Comment? State various approaches to write a Case Comment
