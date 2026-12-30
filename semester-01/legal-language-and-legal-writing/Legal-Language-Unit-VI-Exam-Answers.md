@@ -509,44 +509,119 @@ Start with the elements. For a long case, group by issue, separate the majority 
 1. What is a case comment?
 2. In what different ways can a writer assess a decision? Give ways of thinking about it, not just headings.
 
-### Examination answer · 172 words
-
 <a id="approaches"></a>
 
-A **case comment** is a reasoned discussion of a court decision. It identifies the dispute, explains the court’s reasoning and examines the effect of the judgment. A writer may adopt the following approaches:
+### Story · Raj becomes a legal critic
 
-1. **Support the decision:** Explain why the judgment correctly applies the law or removes earlier confusion. Give reasons rather than merely praising the court.
-2. **Challenge the decision:** Show why the result may be incorrect by referring to a relevant provision, earlier decision or important fact.
-3. **Accept the result but question the reasons:** For example, a refund may be correct, but proof of payment alone may not establish that the refund conditions were met.
-4. **Identify uncertainty:** Point out where the decision leaves the legal rule unclear. Explain how that uncertainty could affect future cases.
-5. **Identify an overlooked issue:** Discuss a relevant question that the court did not examine sufficiently and explain why it matters.
+The judge orders Priya to return Raj’s ₹10,000 security deposit. Now imagine you are reviewing that judgement in five different ways. This is a fictional exercise.
 
-These approaches may be combined. Whatever approach is chosen, the writer should state the judgment accurately, give reasons for the assessment and explain why the decision matters.
+| Approach | Your opinion in Roman Hindi | English meaning |
+|---|---|---|
+| 1. Supportive | Judge ne sahi faisla diya. | The judge reached the right decision. |
+| 2. Critical | Judge ne galat faisla diya. | The judge reached the wrong decision. |
+| 3. Alternative reasoning | Faisla sahi hai, lekin wajah galat hai. | The result is right, but the reason is wrong. |
+| 4. Legal uncertainty | Faisle ke baad bhi confusion hai. | The legal position is still unclear. |
+| 5. Overlooked issue | Judge ek important point bhool gaya. | The judge missed an important issue. |
+
+### Detailed revision tree
+
+```text
+       JUDGE GIVES JUDGEMENT
+                │
+                ▼
+       HOW WILL YOU REVIEW IT?
+                │
+    ┌───────────┘
+    │
+    ├─ 1. SUPPORTIVE
+    │  ├─ Judgement correct
+    │  ├─ Law applied properly
+    │  └─ Support with reasons
+    │
+    ├─ 2. CRITICAL
+    │  ├─ Judgement incorrect
+    │  ├─ Law wrongly applied
+    │  └─ Explain the mistake
+    │
+    ├─ 3. ALTERNATIVE REASONING
+    │  ├─ Result correct
+    │  ├─ Reasoning incorrect
+    │  └─ Give a better reason
+    │
+    ├─ 4. LEGAL UNCERTAINTY
+    │  ├─ Law remains unclear
+    │  ├─ Future confusion
+    │  └─ Suggest clarification
+    │
+    └─ 5. OVERLOOKED ISSUE
+       ├─ Important issue missed
+       ├─ Explain its importance
+       └─ Show its possible impact
+```
+
+**Example:** Suppose the judge relied only on the receipt. You agree that Raj deserves the refund, but the receipt proves only that he paid. The signed inspection report shows that he returned the shop undamaged. That is a better reason for awarding the refund under the agreement. This is **alternative reasoning**.
+
+### Examination answer · 186 words
+
+#### 1. Meaning of Case Comment
+
+A case comment is a critical examination of a judicial decision. It explains the facts, legal issues, judgement and reasoning of the court. It also allows the writer to express an independent opinion supported by legal reasoning.
+
+#### 2. Different Approaches to Case Commentary
+
+##### A. Supportive Approach
+
+The writer agrees with the judgement and explains why the court has correctly interpreted and applied the law. The positive effects of the judgement are discussed.
+
+##### B. Critical Approach
+
+The writer disagrees with the judgement and identifies errors in the interpretation of law, appreciation of facts or application of legal principles.
+
+##### C. Alternative Reasoning Approach
+
+The writer agrees with the final decision but disagrees with the reasoning adopted by the court. The writer suggests better legal reasoning to support the same decision.
+
+##### D. Legal Uncertainty Approach
+
+The writer examines whether the judgement has created confusion or failed to clarify an existing legal problem. Its effect on future cases is discussed.
+
+##### E. Overlooked Issue Approach
+
+The writer identifies important facts or legal issues that the court failed to consider and explains their possible effect on the judgement.
+
+#### 3. Conclusion
+
+A case comment should be objective, logical and supported by relevant legal principles. A writer may adopt one or more approaches depending upon the nature of the case.
 
 [↑ Five topics](#unique-topics) · [Question index](#question-index)
 
+### Illustration · Using Kesavananda Bharati
+
+You can reuse [Kesavananda Bharati v. State of Kerala](#a24) to understand all five approaches.
+
+| Approach | Example of commentary |
+|---|---|
+| Supportive | The judgement correctly protected democracy from misuse of Parliament’s amending power. |
+| Critical | A critic may argue that the Court imposed a restriction not expressly stated in Article 368. |
+| Alternative reasoning | The result was correct, but stronger reasoning could have been drawn from the Constitution’s democratic character. |
+| Legal uncertainty | The judgement did not provide an exhaustive list of basic features, leaving uncertainty for future cases. |
+| Overlooked issue | A commentator could argue that the Court should have explained more clearly how to identify a basic feature. |
+
+These are illustrative opinions, not additional findings of the Supreme Court.
+
 ### 30-second revision
 
-Support, challenge, give a better reason, identify uncertainty or show what the court missed.
+**Hindi memory trick:** *Sahi → Galat → Wajah → Confusion → Bhool*
 
-```text
-     Read the decision
-             ↓
-    What do I think of it?
-     ├─ Right? Explain why.
-     ├─ Wrong? Show the error.
-     ├─ Right for another reason?
-     ├─ Rule still unclear?
-     └─ Key issue left out?
-```
+1. **Sahi** — Support the judgement.
+2. **Galat** — Criticise the judgement.
+3. **Wajah** — Question the reasoning, even if you agree with the result.
+4. **Confusion** — Identify legal uncertainty.
+5. **Bhool** — Identify an overlooked issue.
 
-**Example:** Change one fact in Raj’s example: suppose the judge relied **only on the receipt**. You may agree that Raj deserved the refund but disagree with that reason. The inspection report proves the condition was met.
+**Golden line:** A good case comment does not merely explain what the court decided, but examines whether the decision and its reasoning are legally justified.
 
-**Hindi trick:** *Sahi, galat, wajah alag, uljhan baaki, mudda chhoota.* (Right result, wrong result, different reasons, uncertainty or a missed issue.)
-
-**Golden line:** A writer may agree with the result and still disagree with the reasoning.
-
-**Exam tip:** “Facts” and “issues” are elements. “I support the result but question the reasons” is an approach. The five approaches are examples, not an official closed list.
+**Exam tip:** Elements of a case comment mean **what to write**. Approaches to a case comment mean **how to evaluate the judgement**. For example, “facts” and “issues” are elements. “I support the result but question the reasons” is an approach. These five approaches are examples, not an official closed list.
 
 [Practice](#practice) · [2023 part (a)](#a23) · [Paper index](#top) · [Final recall](#recall)
 
