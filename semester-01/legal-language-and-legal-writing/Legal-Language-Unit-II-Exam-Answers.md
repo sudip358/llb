@@ -346,34 +346,85 @@ LEGAL LANGUAGE
 
 ### What does this question mean?
 
-What makes a legal notice or agreement different from an ordinary message? Describe the features, not the difficulties.
+The examiner wants to know **what makes legal language different from ordinary language.**
 
-### Revision tree
+- **Meaning** — Legal language kya hai? (What is it?)
+- **Importance** — Legal language kyun zaroori hai? (Why do we need it?)
+- **Characteristics** — Legal language kaisi hoti hai? (What is it like?)
 
-**Example:** “Security deposit” in clause 1 should not become “service fee” in clause 4. A reader may think these are different payments.
+### Story · Raj learns to write like an advocate
+
+Raj wants his ₹10,000 security deposit back from Priya. He writes:
+
+*“Priya, you are a very dishonest person. You haven’t returned my money. Please return it soon.”*
+
+His senior advocate reads it and says:
+
+**“Raj, WhatsApp message nahi, legal notice likhna hai!”** (Raj, you’re writing a legal notice, not a WhatsApp message!)
+
+He teaches Raj seven characteristics of legal language.
+
+| Senior’s instruction | Characteristic |
+|---|---|
+| Amount aur date exact likho. | Precision |
+| Kanooni shabd istemal karo. | Technical vocabulary |
+| Gussa mat dikhao, facts likho. | Formality and objectivity |
+| Ek cheez ka ek hi naam rakho. | Consistency |
+| Points aur headings mein likho. | Logical structure |
+| May aur must ka farak samjho. | Legal effect |
+| Latin aur purane shabd samjho. | Traditional expressions |
+
+**Raj’s revised notice:**
+
+“Under Clause 4 of the rent agreement, you were required to refund the security deposit of ₹10,000 by 5 June 2026, provided the shop was returned undamaged. The signed inspection report confirms that this condition was fulfilled. The amount remains unpaid.”
+
+### Detailed revision tree
 
 ```text
-     “Please pay me soon.”
-               │
-               ▼
-    What is missing from it?
-    ├─ Names → Priya pays Raj
-    ├─ Amount → ₹10,000
-    ├─ Date → by 5 June 2026
-    └─ Condition → no damage
-               ↓
-    What keeps the meaning clear?
-    ├─ One term → “deposit”
-    ├─ Duty → “must”
-    ├─ Choice → normally “may”
-    └─ Explain technical words
-               ↓
-    How should it read?
-    ├─ Neutral tone → no insults
-    ├─ Structure → numbered clause
-    └─ Old words → explain or cut
-               ↓
-     Reader can act on the rule
+       LEGAL LANGUAGE
+       CHARACTERISTICS
+              │
+   ┌──────────┘
+   ├─ 1. PRECISION
+   │  ├─ Exact amount → ₹10,000
+   │  ├─ Exact date → 5 June 2026
+   │  └─ Duty → refund if due
+   │
+   ├─ 2. TECHNICAL VOCABULARY
+   │  ├─ Plaintiff → brings suit
+   │  ├─ Defendant → faces claim
+   │  ├─ Injunction → court order
+   │  └─ Damages → compensation
+   │
+   ├─ 3. FORMALITY & OBJECTIVITY
+   │  ├─ No emotional language
+   │  ├─ No unnecessary opinions
+   │  └─ Facts and evidence
+   │
+   ├─ 4. CONSISTENCY
+   │  ├─ Use “deposit” throughout
+   │  ├─ Not “advance”
+   │  └─ Not “service fee”
+   │
+   ├─ 5. LOGICAL STRUCTURE
+   │  ├─ Headings and definitions
+   │  ├─ Numbered clauses
+   │  └─ Conditions and exceptions
+   │
+   ├─ 6. LEGAL EFFECT
+   │  ├─ Must → duty
+   │  ├─ May → normally permission
+   │  └─ Must not → prohibition
+   │
+   └─ 7. TRADITIONAL EXPRESSIONS
+      ├─ Latin
+      │  ├─ Bona fide → good faith
+      │  └─ Prima facie → at first
+      │     sight
+      └─ Older English
+         ├─ Herein → in this text
+         └─ Aforesaid → mentioned
+            earlier
 ```
 
 **Hindi trick:** *Naam pakka, rakam pakki, shabd ek hi.* (Identify the people and amount, then keep the wording consistent.)
@@ -394,13 +445,41 @@ Legal language is the form of communication used in making and applying the law.
 
 **Conclusion:** Good legal language states the intended rule accurately and helps the reader understand how it applies.
 
+### Hindi memory trick · P – T – F – C – L – L – T
+
+| Letter | Characteristic | Hindi trick |
+|---|---|---|
+| P | Precision | Pakki baat |
+| T | Technical vocabulary | Technical shabd |
+| F | Formality | Formal raho |
+| C | Consistency | Change mat karo |
+| L | Logical structure | Line se likho |
+| L | Legal effect | Legal duty batao |
+| T | Traditional expressions | Traditional shabd |
+
+**Remember Raj’s senior saying:** *“Pakka likho, technical likho, formal raho, shabd mat badlo, line se likho, duty batao aur Latin samjho.”*
+
+**English:** Be precise, use the right terms, stay formal, keep wording consistent, organise the points, state the duty and understand traditional expressions.
+
+### Ordinary language vs legal language
+
+| Ordinary language | Legal language |
+|---|---|
+| Return my money soon. | Refund ₹10,000 by 5 June 2026. |
+| You cheated me. | The agreed payment remains unpaid. |
+| Don’t enter my property. | Entry without permission is prohibited. |
+| He has to pay me. | The debtor is legally bound to make payment. |
+| He acted honestly. | He acted *bona fide* (in good faith). |
+
+**Note:** In the second example, Raj replaces an accusation with a fact he can prove. Non-payment alone does not establish cheating.
+
 ### 30-second revision
 
 Precision, terms, tone, consistency, structure, legal effect and traditional expressions.
 
-**Golden line:** A legal term should carry the same intended meaning throughout a document.
+**Golden line:** The main characteristic of good legal language is to leave as little room as possible for confusion, misunderstanding and misinterpretation.
 
-**Exam tip:** Formal language can still be simple. Long, difficult sentences are not a requirement of legal writing.
+**Exam tip:** Don’t confuse the characteristics of legal language (Unit II) with the eleven fundamental principles of legal writing (Unit III). They overlap, but the questions have different objectives. Formal language can still be simple.
 
 [Next: Old English and French words](#words) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
 
