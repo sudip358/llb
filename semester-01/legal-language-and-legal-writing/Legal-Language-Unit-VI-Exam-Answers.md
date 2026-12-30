@@ -167,44 +167,126 @@ Attack → conviction → two orders cancelled → name removed. Stop there. No 
 1. Identify the case and state the facts, issues and judgment.
 2. Explain the effect of the decision and give your conclusion. The reprint’s “ease comment” and “ana” mean “case comment” and “and” here.
 
-### Examination answer · 176 words
+### Revision tree · The limit on Parliament’s power
 
-**Title and citation:** *Kesavananda Bharati v. State of Kerala*, AIR 1973 SC 1461.
+**Can Parliament change anything in the Constitution, even its fundamental features?** Parliament can amend any part, but it cannot use that power to destroy the Constitution’s basic structure.
 
-**Relevant facts:** Kesavananda Bharati, head of the Edneer Mutt (a religious institution), challenged Kerala’s land reform laws because they affected its property. The dispute raised a wider question about Parliament’s power to amend the Constitution.
+```text
+    KESAVANANDA BHARATI
+       Head of Edneer Mutt
+               │
+               ▼
+    Kerala’s land reform laws
+    affect the Mutt’s property
+               │
+               ▼
+    Article 32 → Supreme Court
+    Protect fundamental rights
+               │
+               ▼
+    Article 368 → Parliament
+    How far can it amend?
+               │
+               ▼
+     13 judges · 7–6 majority
+               │
+      ┌────────┴────────┐
+      ▼                 ▼
+  MAY AMEND        CANNOT DESTROY
+  Any part,        Basic structure
+  including        ├─ Democracy
+  fundamental      ├─ Rule of law
+  rights           └─ Judicial
+                      review
+      │                 │
+  Change the        Abolish free
+  voting age        elections
+      ↓                 ↓
+  Permissible       Invalid
+```
 
-**Issues:** Can Parliament amend fundamental rights under Article 368? Is there any limit on that power?
+**Don’t mix up the Articles:** Article 32 explains how Bharati approached the Supreme Court. Article 368 concerns Parliament’s power to amend the Constitution. Changing an ordinary law is a separate legislative act. The Preamble is part of the Constitution.
 
-**Judgment:** A thirteen-judge Bench of the Supreme Court decided by a majority of seven to six that Parliament may amend any part of the Constitution, including fundamental rights. However, it cannot damage or destroy the basic structure. The Court also recognised the Preamble as part of the Constitution.
+#### Seven basic features to remember
 
-**Principle:** The power to amend does not include the power to destroy the Constitution’s essential identity.
+These are examples recognised in this case and later decisions, not a complete list fixed by all 13 judges.
 
-**Analysis:** This limit allows Parliament to respond to changing needs while protecting democracy. Since there is no complete list of basic features, judges must explain why a particular feature is essential.
+1. **Supremacy of the Constitution:** Even Parliament must obey the Constitution.
+2. **Democracy:** People choose their representatives through elections.
+3. **Secularism:** The State must treat people of all religions equally.
+4. **Judicial review:** Courts can examine whether government action or legislation is constitutional.
+5. **Separation of powers:** The legislature, executive and judiciary have distinct constitutional roles.
+6. **Federalism:** The Constitution divides powers between the Union and the States.
+7. **Rule of law:** Everyone, including those in power, is subject to law.
 
-**Conclusion:** An amendment that damages the basic structure is invalid, even if Parliament followed the correct procedure.
+#### Simple illustration · Change the rule or destroy the foundation?
+
+| What Parliament proposes | Permissible? | Why? |
+|---|---|---|
+| Reduce the voting age from 21 to 18 | Yes | More people can vote. Elections remain. |
+| Abolish democratic elections permanently | No | It destroys representative democracy. |
+| Amend fundamental rights without damaging the basic structure | Yes, in principle | Article 368 permits amendments within that limit. |
+| Completely abolish judicial review | No | Courts would lose an essential constitutional safeguard. |
+| Introduce a social welfare amendment within constitutional limits | Yes, in principle | Reform is possible without destroying the basic structure. |
+
+The [61st Amendment](https://legislative.gov.in/static/uploads/2025/07/8446eabf82b28598535e8c5f1ef65508.pdf) later changed Article 326 to lower the voting age. That is a real example, not the dispute decided in 1973. The other rows illustrate the rule.
+
+#### Hindi memory trick · The Constitution is a house
+
+*Ghar badal sakte ho, lekin ghar ki buniyad nahi tod sakte.* (You can change the house, but you cannot destroy its foundation.)
+
+1. **Paint badal sakte ho** — Amend an existing provision.
+2. **Room bana sakte ho** — Add a new provision.
+3. **Darwaza badal sakte ho** — Change how an existing provision works.
+4. **Lekin buniyad nahi tod sakte** — You cannot destroy the basic structure.
+
+**Golden line:** Parliament is a creation of the Constitution, not its master.
+
+### Examination answer · 192 words
+
+**1. Title and citation**
+
+*Kesavananda Bharati v. State of Kerala*, AIR 1973 SC 1461.  
+**Court:** Supreme Court of India · **Date:** 24 April 1973 · **Bench:** 13 judges.
+
+**2. Relevant facts**
+
+1. Kesavananda Bharati was the head of Edneer Mutt (a religious institution) in Kerala.
+2. He challenged Kerala’s land reform laws because they affected the Mutt’s property.
+3. He approached the Supreme Court under Article 32 to protect his fundamental rights.
+
+**3. Issues**
+
+1. Can Parliament amend any part of the Constitution, including fundamental rights, under Article 368?
+2. Is there any limit on that power?
+
+**4. Judgment**
+
+1. Parliament can amend any part of the Constitution, including fundamental rights.
+2. By a **7–6 majority**, the Court held that Parliament cannot damage or destroy the basic structure.
+3. The Court also recognised the Preamble as part of the Constitution.
+
+**5. Principle**
+
+The **Basic Structure Doctrine** protects the Constitution’s essential identity.
+
+**6. Analysis**
+
+This limit prevents abuse of power and protects democracy while allowing social reform. Since there is no complete list of basic features, courts must explain why a particular feature is essential.
+
+**7. Conclusion**
+
+An amendment that damages the basic structure is invalid even if Parliament follows the correct procedure.
 
 ### 30-second revision
 
-Land dispute → Article 368 → 13 judges, 7–6 → power with a limit. Include your analysis.
-
-```text
-     Land reform dispute
-              ↓
-    Article 368: how far?
-              ↓
-    Amend rights? Yes.
-    Destroy the core? No.
-              ↓
-   Basic structure protected
-```
-
-**Example:** If your answer ends with “Parliament can amend any part”, it misses the limit that decided the case. Put the word **but** after that sentence and state the limit.
+Edneer Mutt → land reform → Article 32 → Article 368 → 13 judges → 7–6 → Basic Structure Doctrine.
 
 **Hindi trick:** *Samvidhan badal sakte ho, uski buniyad nahin.* (The Constitution can be amended, but its foundation cannot be destroyed.)
 
-**Golden line:** The power to amend the Constitution does not include the power to destroy its basic structure.
+**Golden line for the exam:** The power to amend the Constitution does not include the power to destroy its basic structure.
 
-**Exam tip:** Give the two answers separately: Parliament may amend fundamental rights, but it may not damage the basic structure. The 7–6 split concerns the limit on amendment.
+**Exam tip:** The key word is **but**. Parliament may amend fundamental rights, **but** it may not damage the basic structure. The 7–6 split concerns the limit on amendment. Include your own analysis because the question specifically asks for it.
 
 [Next: the 2025 comment](#a25) · [2024 part (b)](#b24) · [Paper index](#top) · [Final recall](#recall)
 
