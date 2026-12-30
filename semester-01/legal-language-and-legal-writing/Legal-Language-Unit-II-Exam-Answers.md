@@ -1328,66 +1328,235 @@ Change the words, not the conditions. Change the language, not the rights.
 
 ## 2.3 · Patent and latent ambiguity · Also Unit IV, 4.6–4.7
 
-### What does this question mean?
+### 1. Meaning of the Latin Words
 
-Can you see the problem by reading the document, or does it appear only when you check the facts? The reprint uses “patent” and “latent” in the Latin expressions. Write the standard forms *ambiguitas patens* and *ambiguitas latens* in your answer.
+| Latin word | English meaning | Hindi meaning |
+|---|---|---|
+| Ambiguitas | Ambiguity or uncertainty | Confusion |
+| Patens | Open or visible | Saaf dikhne wala |
+| Latens | Hidden or concealed | Chhupa hua |
 
-### Revision tree
+The standard Latin expressions are **Ambiguitas Patens** and **Ambiguitas Latens**.
 
-**Example:** Section 99 covers this example of latent ambiguity, not every possible kind. Two prices are visible on paper. Two horses become a problem only after we inspect the stable.
+The difference is very simple:
+
+- **Patent ambiguity** — Confusion while reading the document.
+- **Latent ambiguity** — Confusion when applying the document to real-life facts.
+
+---
+
+### 📖 Story — Raj Buys a Shop from Priya
+
+Remember Raj and Priya's shop agreement?
+
+Now Raj decides to purchase the shop instead of renting it.
+
+#### A. Patent Ambiguity — Visible Confusion
+
+Priya prepares an agreement stating:
+
+“Priya agrees to sell her shop to Raj for ₹10 lakh or ₹15 lakh.”
+
+Raj immediately asks:
+
+**“Madam, 10 lakh dena hai ya 15 lakh?”**
+
+Raj does not need to investigate anything outside the document. The confusion is visible in the agreement itself.
+
+This is **Patent Ambiguity**.
 
 ```text
-     Where did doubt appear?
-               │
-      ┌────────┴───────┐
-      ▼                ▼
-   On paper       In real life
-   PATENT           LATENT
-      │                │
-  Horse price:    “My white
-  ₹1 lakh OR       horse”
-  ₹1.5 lakh            │
-      │           Seller has two
-  Which price?    white horses
-      │                │
-  Section 96        Section 99
-      │                │
-  Outside facts    Outside facts
-  cannot pick      may identify
-  the price        the animal
-      │                │
-  Visible flaw     Hidden doubt
+          SALE AGREEMENT
+                 │
+                 ▼
+        Price of the shop
+                 │
+         ┌───────┴───────┐
+         ▼               ▼
+      ₹10 Lakh        ₹15 Lakh
+         │               │
+         └───────┬───────┘
+                 ▼
+          Which price?
+                 │
+                 ▼
+      Confusion visible while
+      reading the agreement
+                 │
+                 ▼
+        PATENT AMBIGUITY
+             Section 96
 ```
 
-**Hindi trick:** *Kagaz par dikha toh patent, bahar jaake pata chala toh latent.* (Patent shows on the page. Latent appears when you check the facts.)
+**Hindi trick:** *Paper padhte hi problem pata chal gayi.*
+
+---
+
+#### B. Latent Ambiguity — Hidden Confusion
+
+Priya prepares another agreement stating:
+
+“Priya agrees to sell her shop situated in Sitabuldi, Nagpur, to Raj for ₹10 lakh.”
+
+Raj reads the agreement. Everything appears clear.
+
+However, when Raj visits Sitabuldi, he discovers that Priya owns **two shops** there, both matching the description.
+
+Raj asks:
+
+**“Madam, aapki toh do dukaan hain! Kaunsi dukaan meri hai?”**
+
+The confusion was not visible in the document. It appeared only after examining the actual facts.
+
+This is **Latent Ambiguity**.
+
+```text
+          SALE AGREEMENT
+                 │
+                 ▼
+       Priya's Sitabuldi shop
+             ₹10 Lakh
+                 │
+                 ▼
+       Everything appears clear
+                 │
+                 ▼
+        Raj visits Sitabuldi
+                 │
+         ┌───────┴───────┐
+         ▼               ▼
+       Shop A          Shop B
+     Priya owns      Priya owns
+         │               │
+         └───────┬───────┘
+                 ▼
+           Which shop?
+                 │
+                 ▼
+       Hidden confusion revealed
+        by surrounding facts
+                 │
+                 ▼
+         LATENT AMBIGUITY
+             Section 99
+```
+
+**Hindi trick:** *Location par jaane ke baad problem pata chali.*
+
+---
+
+### 🧠 Combined Revision Tree
+
+```text
+               AMBIGUITY
+                   │
+          Uncertainty in meaning
+                   │
+          ┌────────┴────────┐
+          ▼                 ▼
+       PATENT             LATENT
+    (Ambiguitas        (Ambiguitas
+       Patens)            Latens)
+          │                 │
+          ▼                 ▼
+       Visible            Hidden
+          │                 │
+          ▼                 ▼
+    On reading         On checking
+    the document       actual facts
+          │                 │
+          ▼                 ▼
+     Two prices          Two shops
+    ₹10L or ₹15L       Shop A or B
+          │                 │
+          ▼                 ▼
+    Which price?       Which shop?
+          │                 │
+          ▼                 ▼
+     Section 96          Section 99
+          │                 │
+          ▼                 ▼
+    Outside evidence   Outside evidence
+    cannot select      may identify
+    the price          the intended shop
+          │                 │
+          ▼                 ▼
+     PAPER PROBLEM     PRACTICAL PROBLEM
+```
+
+---
 
 [Next tree: Last-minute recall](#recall) · [Paper index](#papers)
 
-### Examination answer · 185 words
+### Examination answer · 173 words
 
-**Meaning:** Ambiguity means that words can reasonably carry more than one meaning. The difference between patent and latent ambiguity is when the uncertainty becomes visible.
+#### Meaning
 
-**1. Patent ambiguity — *ambiguitas patens***
+Ambiguity means that words can reasonably carry more than one meaning. The difference between patent and latent ambiguity is when the uncertainty becomes visible.
+
+#### 1. Patent Ambiguity — Ambiguitas Patens
 
 Here, *ambiguitas* means ambiguity and *patens* means apparent. The defect appears on the face of the document. The reader can see it without looking at outside facts.
 
 **Example:** A written agreement says that a horse will be sold for “₹1,00,000 or ₹1,50,000”. Nothing in the document selects a price. Under Section 96 of the Bharatiya Sakshya Adhiniyam, 2023, evidence of outside facts cannot be used to choose the intended price in this example.
 
-**2. Latent ambiguity — *ambiguitas latens***
+#### 2. Latent Ambiguity — Ambiguitas Latens
 
 Here, *latens* means hidden. The words appear clear until they are applied to the actual facts.
 
 **Example:** A agrees to sell B “my white horse”. A owns two white horses. Under Section 99, evidence of surrounding facts may be given to identify which horse the parties meant.
 
-**Conclusion:** Patent ambiguity is visible in the words. Latent ambiguity appears when the words are applied. Identifying the subject of a clear description is different from supplying a missing term.
+#### Conclusion
 
-### 30-second revision
+Patent ambiguity is visible in the words. Latent ambiguity appears when the words are applied. Identifying the subject of a clear description is different from supplying a missing term.
 
-Two prices on paper → patent. Two matching horses outside → latent.
+---
 
-**Golden line:** Patent ambiguity is apparent in the words; latent ambiguity emerges in their application.
+### Difference Between Patent and Latent Ambiguity
 
-**Exam tip:** Do not confuse the remedy for uncertain contract terms with the evidence rule. Here the question is when the ambiguity appears.
+| Basis | Patent Ambiguity | Latent Ambiguity |
+|---|---|---|
+| Meaning | Visible ambiguity | Hidden ambiguity |
+| Latin | Ambiguitas Patens | Ambiguitas Latens |
+| Detection | Reading the document | Examining surrounding facts |
+| Nature | Obvious defect | Hidden uncertainty |
+| Example | Two different prices | Two matching shops |
+| Extrinsic evidence (outside evidence) | Not admissible to supply the defect in the example | Admissible to identify the subject in the example |
+| BSA, 2023 | [Section 96](https://indiankanoon.org/doc/11736963/) | [Section 99](https://indiankanoon.org/doc/173597690/) |
+| Old Indian Evidence Act, 1872 | Section 93 | Section 96 |
+
+*Section 99 covers the particular type of latent ambiguity illustrated above.*
+
+---
+
+### Hindi Memory Trick
+
+#### P for Patent — P for Paper
+#### L for Latent — L for Location
+
+| Letter | Remember | Meaning |
+|---|---|---|
+| **P** | Patent → Paper → Price | Confusion on paper |
+| **L** | Latent → Location → Later | Confusion discovered later |
+
+**“Kagaz par dikha toh Patent, bahar jaake pata chala toh Latent.”**
+
+If the confusion is visible on paper, it is patent. If it appears after checking outside facts, it is latent.
+
+##### Section Memory Trick
+
+- **96** — Patent ambiguity.
+- **99** — Latent ambiguity example.
+
+*Pehle paper padha (96), phir location dekhi (99).*
+
+---
+
+#### ⭐ Golden Line
+
+Patent ambiguity appears on the face of the document, whereas latent ambiguity arises when apparently clear words are applied to actual facts.
+
+**Exam shortcut:** Just remember **one horse with two prices = Patent; one price with two matching horses = Latent.**
 
 [Next: Last-minute recall](#recall) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
 
