@@ -11,16 +11,24 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## Previous-year questions · 2025, 2024 and 2023 only
 
-| Paper and question | Study heading | Marks |
+<a id="question-index"></a>
+
+### Question index · 2025 to 2023
+
+Select a question for its answer or the year and number for the original scan.
+
+| Paper | Question → answer | Marks |
 |---|---|---|
-| [Winter 2025 · Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [2.1 + 2.2 · Meaning, importance and use](#meaning) | 10 |
-| [Winter 2025 · Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [2.3 · Problems and legal power](#power) | 10 |
-| [November 2024 · Q4(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [2.3 + IV · Patent and latent ambiguity](#ambiguity) | 5† |
-| [November 2024 · Q4(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [2.1 · Characteristics](#features) | 5† |
-| [November 2024 · Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [2.3 · Problems and plain English](#plain) | 10 |
-| [November 2023 · Q1(d)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [2.1 · Old English and French words](#words) | 5† |
-| [November 2023 · Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [2.2 · Scope and domain](#scope) | 10 |
-| [November 2023 · Q4](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [2.2 + III · An advocate’s acumen](#advocate) | 10 |
+| [Winter 2025 · Q2](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain the term "Legal Language". What is the importance of this language? Explain its scope and domain.](#meaning) | 10 |
+| [Winter 2025 · Q3](Previous-Year-Papers/Winter-2025-11558.pdf) | ["In law, language is not merely a vehicle of expression, it is the very instrument of power." In the light of this statement, elucidate the various problems of legal language.](#power) | 10 |
+| [November 2024 · Q4(a)](Previous-Year-Papers/November-2024.pdf) | [Short note: Ambiguitas patent and ambiguitas latent](#ambiguity) | 10 · any 2 |
+| [November 2024 · Q4(c)](Previous-Year-Papers/November-2024.pdf) | [Short note: Characteristics of legal language.](#features) | 10 · any 2 |
+| [November 2024 · Q5](Previous-Year-Papers/November-2024.pdf) | [Striving for Clarity: Can Legal Documents Be Written in Plain English? In the light of this sentence discuss the problems of legal language.](#plain) | 10 |
+| [November 2023 · Q1(d)](Previous-Year-Papers/November-2023.pdf) | [Short note: Use of old English/French words in Legal Language.](#words) | 10 · any 2 |
+| [November 2023 · Q3](Previous-Year-Papers/November-2023.pdf) | [Elaborate the scope and domain of Legal Language.](#scope) | 10 |
+| [November 2023 · Q4](Previous-Year-Papers/November-2023.pdf) | [What role does study of legal language and legal writing play in developing the acumen of an Advocate ?](#advocate) | 10 |
+
+“10 · any 2” and “10 · both parts” give the total for the question, not each option.
 
 **Marks:** 5 full questions and 3 short-note options. **5†** means five marks for study, inferred from “any two” for ten marks. The papers do not print a separate mark for each note. November 2023 Q1 was compulsory, but option (d) was a choice. In November 2024, Q4(a) and (c) are two options under one question.
 

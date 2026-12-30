@@ -13,30 +13,38 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## Previous-year questions · Only 2025, 2024 and 2023
 
-| Paper and question | Study heading and answer | Marks |
+<a id="question-index"></a>
+
+### Question index · 2025 to 2023
+
+Select a question for its answer or the year and number for the original scan.
+
+| Paper | Question → answer | Marks |
 |---|---|---|
-| [Winter 2025 · Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.1 · Define law and its functions](#lawfunction) | 5† |
-| [Winter 2025 · Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.5 · Kinds of legislation](#legislation) | 5† |
-| [Winter 2025 · Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.4 · Classification of law](#classification) | 5† |
-| [Winter 2025 · Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.5 · Sources, custom and validity](#sources) | 10 |
-| [Winter 2025 · Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.6 · Remedies and enforcement](#remedies) | 10 |
-| [Winter 2025 · Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.4 · Private and public law](#publicbrief) | 5† |
-| [Winter 2025 · Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.4 · Procedural and substantive law](#procedure) | 5† |
-| [November 2024 · Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.6 · Kinds of rights](#rightskinds) | 5† |
-| [November 2024 · Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.1 · Meaning and definition](#law) | 5† |
-| [November 2024 · Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.3 · Moral laws](#moral) | 5† |
-| [November 2024 · Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.4 · Public and private law](#public) | 10 |
-| [November 2024 · Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.2 · Functions in modern society](#functions) | 10 |
-| [November 2024 · Q4(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.3 · Scientific law](#scientific) | 5† |
-| [November 2024 · Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.5 · Sources, custom and validity](#sources) | 10 |
-| [November 2023 · Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.5 · Custom as a source](#custom) | 5† |
-| [November 2023 · Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.2 · Modern functions](#functionsbrief) | 5† |
-| [November 2023 · Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.3 · Kinds of law](#kinds) | 5† |
-| [November 2023 · Q2(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.6 · In rem and in personam](#rem) | 5† |
-| [November 2023 · Q2(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.6 · Principal and accessory rights](#accessory) | 5† |
-| [November 2023 · Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.6 · Remedies and enforcement](#remedies) | 10 |
-| [November 2023 · Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.4 · Private and public law](#publicbrief) | 5† |
-| [November 2023 · Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.4 · Municipal and international law](#municipal) | 5† |
+| [Winter 2025 · Q1(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Short note: Define Law and its function](#lawfunction) | 10 · any 2 |
+| [Winter 2025 · Q1(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Short note: Kinds of legislation](#legislation) | 10 · any 2 |
+| [Winter 2025 · Q1(c)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Short note: Classification of law](#classification) | 10 · any 2 |
+| [Winter 2025 · Q7](Previous-Year-Papers/Winter-2025-11558.pdf) | [Elucidate the various sources of law with special reference to custom as an important source. What are the requisites for a valid custom? Give examples.](#sources) | 10 |
+| [Winter 2025 · Q8](Previous-Year-Papers/Winter-2025-11558.pdf) | [Rights are the cornerstone of any legal system, but they are meaningless unless there are ways to enforce them when they are violated. In the light of this statement, explain the various remedies available under law.](#remedies) | 10 |
+| [Winter 2025 · Q9(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Private Law and Public Law](#publicbrief) | 10 · both parts |
+| [Winter 2025 · Q9(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Procedural Law and Substantive Law](#procedure) | 10 · both parts |
+| [November 2024 · Q1(a)](Previous-Year-Papers/November-2024.pdf) | [Short note: Kinds of Rights](#rightskinds) | 10 · any 2 |
+| [November 2024 · Q1(b)](Previous-Year-Papers/November-2024.pdf) | [Short note: Meaning and definition of law](#law) | 10 · any 2 |
+| [November 2024 · Q1(c)](Previous-Year-Papers/November-2024.pdf) | [Short note: Moral laws](#moral) | 10 · any 2 |
+| [November 2024 · Q2](Previous-Year-Papers/November-2024.pdf) | [Explain in detail the concept of public law and private law.](#public) | 10 |
+| [November 2024 · Q3](Previous-Year-Papers/November-2024.pdf) | [What are different functions of law in today's modern society?](#functions) | 10 |
+| [November 2024 · Q4(b)](Previous-Year-Papers/November-2024.pdf) | [Short note: Scientific law](#scientific) | 10 · any 2 |
+| [November 2024 · Q8](Previous-Year-Papers/November-2024.pdf) | [What are the different sources of law? Write detailed note on custom as a source of law.](#sources) | 10 |
+| [November 2023 · Q1(a)](Previous-Year-Papers/November-2023.pdf) | [Short note: Custom becomes important source of Law Explain.](#custom) | 10 · any 2 |
+| [November 2023 · Q1(b)](Previous-Year-Papers/November-2023.pdf) | [Short note: Explain modern functions of Law.](#functionsbrief) | 10 · any 2 |
+| [November 2023 · Q1(c)](Previous-Year-Papers/November-2023.pdf) | [Short note: Kinds of Law.](#kinds) | 10 · any 2 |
+| [November 2023 · Q2(a)](Previous-Year-Papers/November-2023.pdf) | [Rights in Rem and Rights in Personam.](#rem) | 10 · both parts |
+| [November 2023 · Q2(b)](Previous-Year-Papers/November-2023.pdf) | [Principal and Accessory rights.](#accessory) | 10 · both parts |
+| [November 2023 · Q8](Previous-Year-Papers/November-2023.pdf) | [Elaborate the remedies available in Law.](#remedies) | 10 |
+| [November 2023 · Q9(a)](Previous-Year-Papers/November-2023.pdf) | [Public Law and Private Law.](#publicbrief) | 10 · both parts |
+| [November 2023 · Q9(b)](Previous-Year-Papers/November-2023.pdf) | [Municipal Law and International Law.](#municipal) | 10 · both parts |
+
+“10 · any 2” and “10 · both parts” give the total for the question, not each option.
 
 **How to read the marks:** These are 22 question parts or options, grouped into 19 answers: 4 long and 15 short. **5†** means five marks inferred for study. The papers print ten marks for the whole question, not separate marks for each note or half. Q1 is compulsory, but you choose any two of its options. For a paired question such as Q9, answer both parts if you choose it.
 

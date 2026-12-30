@@ -15,14 +15,36 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 **18 choices, 17 answers.** Only [4.62 Sine qua non](#t62) repeats. The numbers follow the [68-entry syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-4); gaps leave out terms not directly asked in these three lists. The 2024 and 2023 scans are reprints with no scheme shown. The index uses study spellings; the blocks before each heading retain the paper wording, with spacing regularised.
 
-| Option | [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4 | [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · Q6 | [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · Q6 |
-|---|---|---|---|
-| (a) | [Ad interim](#t2) | [Sine qua non](#t62) | [Ad valorem](#t5) |
-| (b) | [Ex gratia](#t20) | [Jus naturale](#t44) | [Ex post facto](#t23) |
-| (c) | [Quid pro quo](#t59) | [Mutatis mutandis](#t53) | [Inter se](#t30) |
-| (d) | [Sine qua non](#t62) | [In rem](#t29) | [Legalis homo](#t46) |
-| (e) | [Jus in re aliena](#t41) | [Ex officio](#t17) | [Onus probandi](#t56) |
-| (f) | [Ultra vires](#t67) | [Obiter dictum](#t57) | [Suo motu](#t66) |
+<a id="question-index"></a>
+
+### Question index · 2025 to 2023
+
+Select a question for its answer or the year and number for the original scan.
+
+| Paper | Question → answer | Marks |
+|---|---|---|
+| [Winter 2025 · Q4(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Ad interim](#t2) | 2 · any 5 |
+| [Winter 2025 · Q4(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Ex gratia](#t20) | 2 · any 5 |
+| [Winter 2025 · Q4(c)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Quid pro quo](#t59) | 2 · any 5 |
+| [Winter 2025 · Q4(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Sine qua non](#t62) | 2 · any 5 |
+| [Winter 2025 · Q4(e)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Jus in re aliena](#t41) | 2 · any 5 |
+| [Winter 2025 · Q4(f)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Ultra vires](#t67) | 2 · any 5 |
+| [November 2024 · Q6(a)](Previous-Year-Papers/November-2024.pdf) | [Define: Sine qua non](#t62) | 2 · any 5 |
+| [November 2024 · Q6(b)](Previous-Year-Papers/November-2024.pdf) | [Define: Jus naturale](#t44) | 2 · any 5 |
+| [November 2024 · Q6(c)](Previous-Year-Papers/November-2024.pdf) | [Define: Mutatis mutandis](#t53) | 2 · any 5 |
+| [November 2024 · Q6(d)](Previous-Year-Papers/November-2024.pdf) | [Define: In rem](#t29) | 2 · any 5 |
+| [November 2024 · Q6(e)](Previous-Year-Papers/November-2024.pdf) | [Define: Ex officio](#t17) | 2 · any 5 |
+| [November 2024 · Q6(f)](Previous-Year-Papers/November-2024.pdf) | [Define: Obiter dictum](#t57) | 2 · any 5 |
+| [November 2023 · Q6(a)](Previous-Year-Papers/November-2023.pdf) | [Define: Ad valorem](#t5) | 2 · any 5 |
+| [November 2023 · Q6(b)](Previous-Year-Papers/November-2023.pdf) | [Define: Ex post facto](#t23) | 2 · any 5 |
+| [November 2023 · Q6(c)](Previous-Year-Papers/November-2023.pdf) | [Define: Inter se](#t30) | 2 · any 5 |
+| [November 2023 · Q6(d)](Previous-Year-Papers/November-2023.pdf) | [Define: Legalis homo](#t46) | 2 · any 5 |
+| [November 2023 · Q6(e)](Previous-Year-Papers/November-2023.pdf) | [Define: Onus probandi](#t56) | 2 · any 5 |
+| [November 2023 · Q6(f)](Previous-Year-Papers/November-2023.pdf) | [Define: Suo motu](#t66) | 2 · any 5 |
+
+The index uses standard Latin spellings. See the scan for the printed wording.
+
+**Related note:** [November 2024 · Q4(a)](Previous-Year-Papers/November-2024.pdf) · [Patent and latent ambiguity](#ambiguity) · choose two notes for 10 marks. Also indexed in Unit II.
 
 <a id="sheet"></a>
 

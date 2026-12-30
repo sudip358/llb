@@ -9,11 +9,32 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 **Tree-only revision:** [Start with 5.1](#max-1), then use **Next tree** to skip the exam paragraphs. For the two repeated maxims, jump to [5.10, special rules](#max-10) and [5.21, remedies](#max-21). Compare the [Unit V syllabus spellings](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#maxim-notes).
 
-| Paper | Short note | Maxims in (a)–(d) order |
+<a id="question-index"></a>
+
+### Question index · 2025 to 2023
+
+Select a question for its answer or the year and number for the original scan.
+
+| Paper | Question → answer | Marks |
 |---|---|---|
-| [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | Q1(d) [5.4](#max-4) | Q5: [5.1](#max-1) · [5.10](#max-10) · [5.21](#max-21) · [5.13](#max-13) |
-| [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | Q1(d) [5.7](#max-7) | Q7: [5.11](#max-11) · [5.12](#max-12) · [5.10](#max-10) · [5.23](#max-23) |
-| [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | — | Q7: [5.2](#max-2) · [5.8](#max-8) · [5.21](#max-21) · [5.17](#max-17) |
+| [Winter 2025 · Q1(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Short note: Audi alteram partem](#max-4) | 10 · any 2 |
+| [Winter 2025 · Q5(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Actus Dei nemini facit injuriam](#max-1) | 5 · any 2 |
+| [Winter 2025 · Q5(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Generalia specialibus non derogant](#max-10) | 5 · any 2 |
+| [Winter 2025 · Q5(c)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Ubi jus ibi remedium](#max-21) | 5 · any 2 |
+| [Winter 2025 · Q5(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Nemo dat quod non habet](#max-13) | 5 · any 2 |
+| [November 2024 · Q1(d)](Previous-Year-Papers/November-2024.pdf) | [Short note: Delegatus non potest delegare](#max-7) | 10 · any 2 |
+| [November 2024 · Q7(a)](Previous-Year-Papers/November-2024.pdf) | [Explain: Ignorantia facti excusat, ignorantia juris non excusat](#max-11) | 5 · any 2 |
+| [November 2024 · Q7(b)](Previous-Year-Papers/November-2024.pdf) | [Explain: Injuria sine damno](#max-12) | 5 · any 2 |
+| [November 2024 · Q7(c)](Previous-Year-Papers/November-2024.pdf) | [Explain: Generalia specialibus non derogant](#max-10) | 5 · any 2 |
+| [November 2024 · Q7(d)](Previous-Year-Papers/November-2024.pdf) | [Explain: Volenti non fit injuria](#max-23) | 5 · any 2 |
+| [November 2023 · Q7(a)](Previous-Year-Papers/November-2023.pdf) | [Explain: Actus non facit reum nisi mens sit rea](#max-2) | 5 · any 2 |
+| [November 2023 · Q7(b)](Previous-Year-Papers/November-2023.pdf) | [Explain: Ex turpi causa non oritur actio](#max-8) | 5 · any 2 |
+| [November 2023 · Q7(c)](Previous-Year-Papers/November-2023.pdf) | [Explain: Ubi jus ibi remedium](#max-21) | 5 · any 2 |
+| [November 2023 · Q7(d)](Previous-Year-Papers/November-2023.pdf) | [Explain: Qui facit per alium facit per se](#max-17) | 5 · any 2 |
+
+“10 · any 2” and “10 · both parts” give the total for the question, not each option.
+
+The index uses standard Latin spellings. See the scan for the printed wording.
 
 **Choice:** In the dedicated question, answer **any two of four, 5 marks each**. Q1 is compulsory, but (d) is only one option: write any two notes for 10 marks; the equal split is inferred. The November reprints do not identify the scheme. Page numbers count from the first scan; printed reprint numbers are added where visible.
 

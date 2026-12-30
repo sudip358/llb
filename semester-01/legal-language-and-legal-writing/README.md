@@ -2,6 +2,15 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.5
 
+## Question indexes · 2025, 2024 and 2023
+
+- [Unit I · General Study of Law](Legal-Language-Unit-I-Exam-Answers.md#question-index)
+- [Unit II · Characteristics of Legal Language](Legal-Language-Unit-II-Exam-Answers.md#question-index)
+- [Unit III · Fundamental Principles of Legal Writing](Legal-Language-Unit-III-Exam-Answers.md#question-index) · existing guide also includes older practice papers
+- [Unit IV · Legal Terminology](Legal-Language-Unit-IV-Exam-Answers.md#question-index)
+- [Unit V · Legal Maxims](Legal-Language-Unit-V-Exam-Answers.md#question-index)
+- [Unit VI · Synopsis Writing and Case Comments](Legal-Language-Unit-VI-Exam-Answers.md#question-index)
+
 **[RTMNU syllabus · Units I–VI and exam instructions](Legal-Language-and-Legal-Writing-Syllabus.pdf)**
 
 Extracted from the [university syllabus](https://nagpuruniversity.ac.in/writereaddata/fckimagefile/LAW-12202022051329_updated.pdf#page=12), PDF pages 12–15. The next course was removed from the final page. This is the reference used for the unit breakdown; applicability to the current NEP batch has not been independently confirmed.

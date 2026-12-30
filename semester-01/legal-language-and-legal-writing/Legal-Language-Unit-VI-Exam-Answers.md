@@ -9,11 +9,20 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 
 **Question 10 is compulsory in all three papers.** Answer **both** parts. The papers give Q10 a total of **10 marks**. The [university instructions](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#exam) specify **5 marks for each part**.
 
-| Paper · PDF pp. 2–3 | Q10(a) · 5 marks | Q10(b) · 5 marks |
+<a id="question-index"></a>
+
+### Question index · 2025 to 2023
+
+Select a question for its answer or the year and number for the original scan.
+
+| Paper | Question → answer | Marks |
 |---|---|---|
-| [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [Anuradha Bhasin · comment](#a25) | [Meaning and elements](#b25) |
-| [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [Kesavananda Bharati · specified headings](#a24) | [Elements and long cases](#b24) |
-| [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [Hikmat Ali Khan · synopsis](#a23) | [Meaning and approaches](#b23) |
+| [Winter 2025 · Q10(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Anuradha Bhasin · Comment on the following case: Anuradha Bhasin Vs Union of India](#a25) | 5 · compulsory |
+| [Winter 2025 · Q10(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [What does a Case Comment mean? What are its key elements?](#b25) | 5 · compulsory |
+| [November 2024 · Q10(a)](Previous-Year-Papers/November-2024.pdf) | [Kesavananda Bharati · Write a synopsis/case comment for the given case including the following points - Title and Citation, Relevant facts, Issues, Judgement and Analysis and conclusion.](#a24) | 5 · compulsory |
+| [November 2024 · Q10(b)](Previous-Year-Papers/November-2024.pdf) | [What are the different elements of case comment? What is advisable if the case is lengthy?](#b24) | 5 · compulsory |
+| [November 2023 · Q10(a)](Previous-Year-Papers/November-2023.pdf) | [Hikmat Ali Khan · Write a synopsis of paragraph from case laws.](#a23) | 5 · compulsory |
+| [November 2023 · Q10(b)](Previous-Year-Papers/November-2023.pdf) | [What is Case Comment? State various approaches to write a Case Comment.](#b23) | 5 · compulsory |
 
 **What repeats?** All three papers give you a case in Q10(a) and ask about writing a case comment in Q10(b). The 2025 and 2024 theory questions both ask for **elements**. The extra task in 2024 is shortening a long judgment. The 2023 paper asks for **approaches** instead.
 
