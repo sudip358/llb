@@ -146,35 +146,145 @@ Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key.
 
 ### What does this question mean?
 
-What makes a rule a law? Explain two views of law and give a simple example.
+1. What is law?
+2. How have different jurists (legal scholars) defined law?
+3. What are the essential characteristics of law?
+4. What makes a legal rule different from an ordinary social rule?
 
-### Revision tree
+**Hindi:** *Kanoon kya hai? Har niyam ko kanoon kyun nahi kaha ja sakta?* (What is law? Why isn’t every rule a law?)
 
-**Illustration:** Raj receives two messages. A friend asks him to attend a birthday party. His rent agreement requires him to pay the rent on a fixed date. What makes one obligation different?
+### Story · Raj receives two messages
+
+One morning, Raj receives two WhatsApp messages.
+
+**Message 1 — From his friend Amit:** “Raj, you must attend my birthday party tomorrow.”
+
+**Message 2 — From his landlord Priya:** “Raj, you must pay ₹10,000 rent tomorrow as required under our rent agreement.”
+
+Raj ignores both messages. What happens if he neither attends the party nor pays the rent when it falls due?
+
+| Amit’s birthday | Priya’s rent |
+|---|---|
+| Amit may be disappointed. | Priya may take legal action. |
+| Social obligation | Legal obligation |
+| No legal claim merely for missing the party | A legal remedy may be available for breach of the lease |
+| A social expectation | A duty under a valid agreement |
+
+**Both messages say “must”.** The word itself does not create a legal duty. Priya can rely on the valid lease. Amit cannot enforce an ordinary birthday invitation in court.
+
+**Hindi trick:** *Har niyam kanoon nahi hota.* (Not every rule is a law.)
+
+### Two definitions of law
+
+#### A. John Austin · Command theory
+
+Austin explained positive law as a command of the sovereign backed by a sanction.
+
+| Term | Meaning | Example |
+|---|---|---|
+| Sovereign | Supreme political authority | The authority behind the traffic rule |
+| Command | Order | Stop at a red signal. |
+| Duty | Obligation to obey | The driver must stop. |
+| Sanction | Consequence of disobedience | A fine may follow. |
 
 ```text
-       Raj receives two messages
-                  │
-        ┌─────────┴─────────┐
-        ↓                   ↓
-   Social visit       Rent payment
-        │                   │
-  Social promise      Valid lease
-        ↓                   ↓
-  Friend may be       Legal claim
-  disappointed        may follow
-                  ↓
-      How do jurists explain law?
-      ├─ Austin → command, duty
-      │           and sanction
-      └─ Salmond → principles used
-                    to do justice
-                  ↓
-     Ask: does law recognise it?
-     What legal effect follows?
+          JOHN AUSTIN
+               │
+               ▼
+           SOVEREIGN
+           Authority
+               ↓
+            COMMAND
+       Stop at a red light
+               ↓
+              DUTY
+        Driver must stop
+               │
+       ┌───────┴───────┐
+       ▼               ▼
+     Obeys          Disobeys
+       │               │
+       ▼               ▼
+  No violation      Sanction
+                    Possible fine
 ```
 
-**Hindi trick:** *Har niyam kanoon nahin.* (Not every rule is a law.)
+**Hindi trick:** *Austin ka A — Aadesh.* (A for Austin, A for an order.)
+
+**CDS:** Command → Duty → Sanction.
+
+#### B. Sir John Salmond · Administration of justice
+
+Salmond described law as the body of principles recognised and applied by the State in the administration of justice. Courts use these principles to decide disputes.
+
+```text
+        SIR JOHN SALMOND
+                │
+                ▼
+              STATE
+                ↓
+     Recognises legal principles
+                ↓
+              COURT
+                ↓
+    Applies them to proven facts
+                ↓
+         Decides the dispute
+                ↓
+             JUSTICE
+```
+
+**Hindi trick:** *Salmond ka S — State se insaaf.* (The State administers justice through courts.)
+
+**SCJ:** State → Court → Justice.
+
+### Difference between Austin and Salmond
+
+| Basis | Austin | Salmond |
+|---|---|---|
+| Main focus | Command | Administration of justice |
+| Emphasis | Authority and obedience | Principles applied by courts |
+| Key question | What happens if the command is disobeyed? | Which legal principle should the court apply? |
+| Example | A fine for jumping a red light | A court deciding Priya’s rent claim |
+| Hindi trick | Aadesh (command) | Insaaf (justice) |
+
+### Combined revision tree
+
+```text
+               LAW
+                │
+       Rules and principles
+      recognised by the State
+                │
+       ┌────────┴────────┐
+       ▼                 ▼
+     AUSTIN           SALMOND
+       │                 │
+   Sovereign           State
+       ↓                 ↓
+    Command          Principles
+       ↓                 ↓
+      Duty             Courts
+       ↓                 ↓
+    Sanction           Justice
+       └────────┬────────┘
+                ▼
+       WHAT DOES LAW DO?
+       ├─ Regulates behaviour
+       ├─ Creates rights
+       ├─ Imposes duties
+       ├─ Provides remedies
+       └─ Resolves disputes
+                ↓
+      RAJ’S TWO MESSAGES
+       ┌────────┴────────┐
+       ▼                 ▼
+   Birthday party      Rent due
+   Social duty         Legal duty
+       ↓                 ↓
+   No legal claim     Remedy may
+   for absence        be available
+```
 
 [Next tree: Define law and its functions](#lawfunction) · [Index](#papers)
 
@@ -183,19 +293,52 @@ What makes a rule a law? Explain two views of law and give a simple example.
 Law is a body of rules and principles recognised and applied by the State to regulate conduct, protect rights and settle disputes. It tells people what they may do, what they must do and what they must avoid.
 
 1. **Austin’s view:** John Austin explained positive law (law laid down by a political authority) as a command of the sovereign backed by a sanction (a consequence for disobedience). This view stresses authority and obedience.
+
 2. **Salmond’s view:** Sir John Salmond described law in terms of the principles recognised and applied by the State in administering justice. This view highlights the work of courts.
+
 3. **Main features:** Law gives people rights, imposes duties and provides recognised ways of resolving disputes. Some laws also give people powers, such as the power to make a will.
+
 4. **Example:** Missing a friend’s birthday may cause disappointment. Failure to pay rent due under a valid lease may give the landlord a legal claim. The difference is legal recognition, not the strength of the disappointment.
 
 **Conclusion:** Law provides an accepted standard by which conduct can be judged and disputes can be decided.
 
+### Hindi memory trick
+
+| Remember | Meaning |
+|---|---|
+| **Austin → Aadesh** | Command of the sovereign |
+| **CDS** | Command, Duty, Sanction |
+| **Salmond → State** | The State recognises legal principles. |
+| **SCJ** | State, Court, Justice |
+
+**Memory story:** *Austin ne aadesh diya, nahi maana toh saza mili. Salmond court gaya aur insaaf mila.*
+
+Austin gave a command. Disobedience attracted a sanction. Salmond went to court and received justice. This is a memory aid, not a historical incident.
+
+**Golden line:** Every law is a rule, but not every rule is a law.
+
 ### 30-second revision
 
-Definition → Austin → Salmond → features → rent example.
+```text
+             LAW
+              │
+    State-recognised rules
+              │
+      ┌───────┴───────┐
+      ▼               ▼
+    AUSTIN          SALMOND
+      CDS             SCJ
+      │               │
+   Command          State
+   Duty             Court
+   Sanction         Justice
+      └───────┬───────┘
+              ▼
+       Birthday vs rent
+       Social vs legal
+```
 
-**Golden line:** A rule of law carries legal consequences that a mere social expectation does not.
-
-**Exam tip:** These are paraphrases of the jurists’ views. Do not put quotation marks around them.
+**Exam tip:** No case law is required for this question. Remember the two jurists, their definitions and one practical illustration. These definitions paraphrase their views, so do not put quotation marks around them.
 
 [Definition with functions](#lawfunction) · [Next](#lawfunction) · [Index](#papers) · [Final recall](#recall)
 
