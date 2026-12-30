@@ -121,25 +121,25 @@ Raj hands Priya ₹10,000.
 
 ### Quick revision · cover the right column
 
-| Study ID · term | Word-by-word meaning | What should the example prove? |
-|---|---|---|
-| [4.2 Ad interim](#t2) | **ad** = for; **interim** = the meantime.<br>For the time being; temporary. | Until the hearing → temporary protection. |
-| [4.5 Ad valorem](#t5) | **ad** = according to; **valorem** = value.<br>Based on value. | Change the value and watch the charge. |
-| [4.17 Ex officio](#t17) | **ex** = by virtue of; **officio** = office.<br>By holding a particular office. | The seat follows the office. |
-| [4.20 Ex gratia](#t20) | **ex** = out of; **gratia** = favour or goodwill.<br>Given voluntarily, without admitting a legal duty to pay. | Extra voluntary relief → goodwill. |
-| [4.23 Ex post facto](#t23) | **ex** = from; **post** = after; **facto** = the act or event.<br>After the event; applied retrospectively. | Look at the law on the date of the act. |
-| [4.29 In rem](#t29) | **in** = against; **rem** = a thing.<br>Against a thing; a right in rem binds people generally. | Ownership → people generally must respect it. |
-| [4.30 Inter se](#t30) | **inter** = between or among; **se** = themselves.<br>Among the parties themselves. | Look inside the named group. |
-| [4.41 Jus in re aliena](#t41) | **jus** = a right; **in** = in or over; **re** = a thing or property; **aliena** = belonging to another.<br>A right over someone else’s property. | A right to cross is less than ownership. |
-| [4.44 Jus naturale](#t44) | **jus** = law; **naturale** = natural.<br>Natural law. | Reason and justice → natural law. |
-| [4.46 Legalis homo](#t46) | **legalis** = lawful; **homo** = person.<br>Historically, a person in good legal standing. | Old jury → lawful standing. |
-| [4.53 Mutatis mutandis](#t53) | **mutatis** = having been changed; **mutandis** = the things that need changing.<br>With the necessary changes made. | Adapt the details; preserve the rule. |
-| [4.56 Onus probandi](#t56) | **onus** = burden; **probandi** = of proving.<br>Burden of proof. | Match each disputed fact to the person asserting it. |
-| [4.57 Obiter dictum](#t57) | **obiter** = in passing; **dictum** = something said.<br>A judicial remark not essential to the decision. | Remove the remark. Does the decision still stand? |
-| [4.59 Quid pro quo](#t59) | **quid** = something; **pro** = in return for; **quo** = something else.<br>Something given in exchange for something else. | Rent for use → exchange. |
-| [4.62 Sine qua non](#t62) | **sine** = without; **qua** = which; **non** = not.<br>A condition without which the result cannot follow. | Take away the condition and the claim under this clause fails. |
-| [4.66 Suo motu](#t66) | **suo** = one’s own; **motu** = motion or initiative.<br>On one’s own initiative. | The authority starts the matter itself. |
-| [4.67 Ultra vires](#t67) | **ultra** = beyond; **vires** = powers.<br>Beyond the powers granted by law. | Compare the power granted with the act done. |
+| Study ID · term | Word-by-word meaning | What should the example prove? | Memory trick · English + Roman Hindi |
+|---|---|---|---|
+| [4.2 Ad interim](#t2) | **ad** = for; **interim** = the meantime.<br>For the time being; temporary. | Until the hearing → temporary protection. | **Interim → interval** (a pause).<br>*Filhaal rahat, faisla baad mein.* |
+| [4.5 Ad valorem](#t5) | **ad** = according to; **valorem** = value.<br>Based on value. | Change the value and watch the charge. | **VALorem → VALue.**<br>*Daam badla, charge badla.* |
+| [4.17 Ex officio](#t17) | **ex** = by virtue of; **officio** = office.<br>By holding a particular office. | The seat follows the office. | **OFFICIO → OFFICE.** The seat follows the post.<br>*Pad chhoota, seat bhi chhooti.* |
+| [4.20 Ex gratia](#t20) | **ex** = out of; **gratia** = favour or goodwill.<br>Given voluntarily, without admitting a legal duty to pay. | Extra voluntary relief → goodwill. | **GRATia → GRATitude.** Think goodwill.<br>*Majboori nahi, marzi se madad.* |
+| [4.23 Ex post facto](#t23) | **ex** = from; **post** = after; **facto** = the act or event.<br>After the event; applied retrospectively. | Look at the law on the date of the act. | **POST → after.**<br>*Pehle kaam, baad mein kanoon.* |
+| [4.29 In rem](#t29) | **in** = against; **rem** = a thing.<br>Against a thing; a right in rem binds people generally. | Ownership → people generally must respect it. | **REM → Rights Everyone Must respect.**<br>*Dukaan meri, haq sab maanein.* |
+| [4.30 Inter se](#t30) | **inter** = between or among; **se** = themselves.<br>Among the parties themselves. | Look inside the named group. | **INTER** = between; **SE** recalls **se**lves.<br>*Aapas mein, baahar walon se nahi.* |
+| [4.41 Jus in re aliena](#t41) | **jus** = a right; **in** = in or over; **re** = a thing or property; **aliena** = belonging to another.<br>A right over someone else’s property. | A right to cross is less than ownership. | **ALIENa → someone else’s.**<br>*Zameen padosi ki, raaste ka haq mera.* |
+| [4.44 Jus naturale](#t44) | **jus** = law; **naturale** = natural.<br>Natural law. | Reason and justice → natural law. | **NATURale → NATURal law.**<br>*Vivek aur nyaay se socho.* |
+| [4.46 Legalis homo](#t46) | **legalis** = lawful; **homo** = person.<br>Historically, a person in good legal standing. | Old jury → lawful standing. | **LEGAL** standing + **HOMO** (person).<br>*Purani jury ke liye kanooni haisiyat dekho.* |
+| [4.53 Mutatis mutandis](#t53) | **mutatis** = having been changed; **mutandis** = the things that need changing.<br>With the necessary changes made. | Adapt the details; preserve the rule. | **M–M → Modify details, Maintain the rule.**<br>*Pata badlo, shart nahi.* |
+| [4.56 Onus probandi](#t56) | **onus** = burden; **probandi** = of proving.<br>Burden of proof. | Match each disputed fact to the person asserting it. | **ON US to PROVE.**<br>*Daava hamara, saboot hamara.* |
+| [4.57 Obiter dictum](#t57) | **obiter** = in passing; **dictum** = something said.<br>A judicial remark not essential to the decision. | Remove the remark. Does the decision still stand? | **O–D → Optional for the Decision.**<br>*Baat hatao, faisla wahi.* |
+| [4.59 Quid pro quo](#t59) | **quid** = something; **pro** = in return for; **quo** = something else.<br>Something given in exchange for something else. | Rent for use → exchange. | **Two Qs → What did I give? What did I get?**<br>*Kya diya? Badle mein kya mila?* |
+| [4.62 Sine qua non](#t62) | **sine** = without; **qua** = which; **non** = not.<br>A condition without which the result cannot follow. | Take away the condition and the claim under this clause fails. | **NON → NO.** No result without it.<br>*Shart poori nahi, toh refund nahi.* |
+| [4.66 Suo motu](#t66) | **suo** = one’s own; **motu** = motion or initiative.<br>On one’s own initiative. | The authority starts the matter itself. | **S–M → Self-started Motion.**<br>*Adalat ne khud karvaai shuru ki.* |
+| [4.67 Ultra vires](#t67) | **ultra** = beyond; **vires** = powers.<br>Beyond the powers granted by law. | Compare the power granted with the act done. | **ULTRA → beyond your powers.**<br>*Jaanch ka haq tha, jurmaane ka nahi.* |
 
 **The easiest pair to confuse:** [4.62](#t62) asks **what must be true** (undamaged return). [4.56](#t56) asks **who must prove a disputed fact** (Raj can use the signed report). Neither question asks for a case name.
 
