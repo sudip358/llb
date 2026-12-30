@@ -2,6 +2,8 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.5
 
+**[All 11 previous-year papers](Previous-Year-Papers/)** · [Winter 2025](Previous-Year-Papers/Winter-2025-11558.pdf) · [November 2024](Previous-Year-Papers/November-2024.pdf) · [November 2023](Previous-Year-Papers/November-2023.pdf) · [8 older practice papers](Previous-Year-Papers/#older-papers-for-practice)
+
 **[Open the subject PDF](05-Legal-Language-and-Legal-Writing.pdf)** · Use the PDF bookmarks to switch papers.
 
 ## Papers in this file
