@@ -445,6 +445,20 @@ Legal language is the form of communication used in making and applying the law.
 
 **Conclusion:** Good legal language states the intended rule accurately and helps the reader understand how it applies.
 
+### English memory trick · P – T – F – C – L – W – T
+
+**Priya Took Files, Called Lawyer, Won Trial.**
+
+| Cue | Characteristic |
+|---|---|
+| Priya | Precision |
+| Took | Technical vocabulary |
+| Files | Formality |
+| Called | Consistency |
+| Lawyer | Logical structure |
+| Won | Words with legal effect: “must” imposes a duty; “may” usually gives a choice. |
+| Trial | Traditional expressions |
+
 ### Hindi memory trick · P – T – F – C – L – L – T
 
 | Letter | Characteristic | Hindi trick |
