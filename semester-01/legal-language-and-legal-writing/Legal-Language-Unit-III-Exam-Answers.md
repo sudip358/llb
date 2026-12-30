@@ -5,7 +5,7 @@
 **Fundamental Principles of Legal Writing**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -34,6 +34,8 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5
 [Open the full question index, including older practice papers ↓](#question-index)
 
 <a id="question-index"></a>
+
+[↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
 
 ## Question index · Unit III
 
@@ -992,3 +994,24 @@ This question also belongs to Unit II. Explain why a definition creates doubt, r
 - [Indian Contract Act, 1872 · Section 73](https://indiankanoon.org/doc/339747/) — example of a statutory citation, not a decision on Raj’s fictional claim.
 
 The Hindi cues, examples and practice answers are study aids. The university papers do not prescribe these model answers or their word counts.
+
+---
+
+<a id="older-papers"></a>
+
+## Older papers · practice only
+
+Selected questions from the 2015–2019 archive. The paper format differed. These do not change the 2023–2025 preparation list or marks.
+
+| Scan and question | Practice task |
+|---|---|
+| [Summer 2019 Q6](Previous-Year-Papers/Summer-2019.pdf) | [Three Cs and full principles](#main) |
+| [Winter 2018 Q7(b)](Previous-Year-Papers/Winter-2018.pdf) | [Short note](#short) |
+| [Summer 2018 Q6](Previous-Year-Papers/Summer-2018.pdf) | [Specified techniques](#focus) |
+| [Winter 2017 Q7](Previous-Year-Papers/Winter-2017.pdf) | [Full principles](#main) |
+| [Summer 2017 Q3](Previous-Year-Papers/Summer-2017.pdf) | [Elaborate any two](#two) |
+| [Winter 2016 Q6](Previous-Year-Papers/Winter-2016.pdf) | [Full principles](#main) |
+| [Summer 2016 Q7](Previous-Year-Papers/Summer-2016.pdf) | [Full principles](#main) |
+| [Winter 2015 Q7](Previous-Year-Papers/Winter-2015.pdf) | [Specified techniques](#focus) |
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index) · [All archived papers](Previous-Year-Papers/)

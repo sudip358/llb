@@ -5,7 +5,7 @@
 **Legal Terminology**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -50,6 +50,8 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 **18 choices, 17 answers.** Only [4.62 Sine qua non](#t62) repeats. The numbers follow the [68-entry syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-4); gaps leave out terms not directly asked in these three lists. The 2024 and 2023 scans are reprints with no scheme shown. The index uses study spellings; the blocks before each heading retain the paper wording, with spacing regularised.
 
 <a id="question-index"></a>
+
+[↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
 
 ### Question index · 2025 to 2023
 
@@ -1095,3 +1097,24 @@ Who owes the matching duty?
 **English:** Write the meaning, give one example and stop at five.
 
 [Back to paper index](#papers) · [Back to top](#top)
+
+---
+
+<a id="older-papers"></a>
+
+## Older papers · practice only
+
+Selected questions from the 2015–2019 archive. The paper format differed. These do not change the 2023–2025 preparation list or marks.
+
+| Scan and question | Practice task |
+|---|---|
+| [Summer 2019 Q4](Previous-Year-Papers/Summer-2019.pdf) | Explain any five legal terms. |
+| [Winter 2018 Q2](Previous-Year-Papers/Winter-2018.pdf) | Explain any five legal terms. |
+| [Summer 2018 Q2](Previous-Year-Papers/Summer-2018.pdf) | Explain any five legal terms. |
+| [Winter 2017 Q3](Previous-Year-Papers/Winter-2017.pdf) | Explain any five legal terms. |
+| [Summer 2017 Q4](Previous-Year-Papers/Summer-2017.pdf) | Explain any five legal terms. |
+| [Winter 2016 Q2](Previous-Year-Papers/Winter-2016.pdf) | Explain any five legal terms. |
+| [Summer 2016 Q2](Previous-Year-Papers/Summer-2016.pdf) | Explain any five legal terms. |
+| [Winter 2015 Q4](Previous-Year-Papers/Winter-2015.pdf) | Explain any five legal terms. |
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index) · [All archived papers](Previous-Year-Papers/)

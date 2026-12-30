@@ -5,7 +5,7 @@
 **Legal Maxims**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -37,6 +37,8 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 **Tree-only revision:** [Start with 5.1](#max-1), then use **Next tree** to skip the exam paragraphs. For the two repeated maxims, jump to [5.10, special rules](#max-10) and [5.21, remedies](#max-21). Compare the [Unit V syllabus spellings](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#maxim-notes).
 
 <a id="question-index"></a>
+
+[↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
 
 ### Question index · 2025 to 2023
 
@@ -963,3 +965,24 @@ Can Priya sue over a blow?
 | [5.23](#max-23) Blow came after the session | Consent to ordinary boxing does not cover it. |
 
 [Back to paper index](#papers)
+
+---
+
+<a id="older-papers"></a>
+
+## Older papers · practice only
+
+Selected questions from the 2015–2019 archive. The paper format differed. These do not change the 2023–2025 preparation list or marks.
+
+| Scan and question | Practice task |
+|---|---|
+| [Summer 2019 Q5](Previous-Year-Papers/Summer-2019.pdf) | Explain any two maxims. |
+| [Winter 2018 Q3](Previous-Year-Papers/Winter-2018.pdf) | Explain any two maxims. |
+| [Summer 2018 Q3](Previous-Year-Papers/Summer-2018.pdf) | Explain any two maxims. |
+| [Winter 2017 Q2](Previous-Year-Papers/Winter-2017.pdf) | Explain any two maxims. |
+| [Summer 2017 Q2](Previous-Year-Papers/Summer-2017.pdf) | Explain any two maxims. |
+| [Winter 2016 Q3](Previous-Year-Papers/Winter-2016.pdf) | Explain any two maxims. |
+| [Summer 2016 Q3](Previous-Year-Papers/Summer-2016.pdf) | Explain any two maxims. |
+| [Winter 2015 Q5](Previous-Year-Papers/Winter-2015.pdf) | Explain any two maxims. |
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index) · [All archived papers](Previous-Year-Papers/)

@@ -5,7 +5,7 @@
 **General Study of Law**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -36,6 +36,8 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 ## Previous-year questions · Only 2025, 2024 and 2023
 
 <a id="question-index"></a>
+
+[↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
 
 ### Question index · 2025 to 2023
 
@@ -1619,3 +1621,17 @@ None of the selected Unit I questions demands a named judgment. For a custom que
 Word counts include answer labels and table text, not questions, list numbers, trees or revision material. The word targets are for practice, not official university limits.
 
 [Back to the top](#top)
+
+---
+
+<a id="older-papers"></a>
+
+## Older papers · practice only
+
+Selected questions from the 2015–2019 archive. The paper format differed. These do not change the 2023–2025 preparation list or marks.
+
+| Scan and question | Practice task |
+|---|---|
+| [Summer 2016 Q6](Previous-Year-Papers/Summer-2016.pdf) | [Define law](#law) and explain the [sources of law](#sources). |
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index) · [All archived papers](Previous-Year-Papers/)

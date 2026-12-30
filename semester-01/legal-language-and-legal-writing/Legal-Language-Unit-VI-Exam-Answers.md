@@ -5,28 +5,39 @@
 **Synopsis Writing and Case Comments**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Practical format](#format) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics)
 
 <a id="unique-topics"></a>
 
-## What to prepare · 4 study groups
+## What to prepare · 5 concepts for 6 PYQ parts
 
-**2023–2025 only.** These links cover all 6 entries in the index below. Repeated questions share an answer where appropriate.
+**2023–2025 · Compulsory Q10 · 10 marks per paper.** Write both parts. The first four topics are combined in Q10(b), not worth 5 marks each.
 
-1. [Hikmat Ali Khan](#a23) **(5 marks)** · write a synopsis of the disciplinary case.
-2. [Kesavananda Bharati](#a24) **(5 marks)** · follow the specified headings.
-3. [Anuradha Bhasin](#a25) **(5 marks)** · comment on the decision.
-4. Case comment theory · [meaning and elements](#b25) **(5 marks)**, [handling a long judgment](#b24) **(5 marks)** and [approaches](#b23) **(5 marks)**.
+| Topic → jump to the answer | Where it was asked | Marks |
+|---|---|---|
+| 1. [Meaning of a case comment](#meaning) | [2025 Q10(b)](#b25) · [2023 Q10(b)](#b23) | Part of 5 |
+| 2. [Essential elements](#elements) | [2025 Q10(b)](#b25) · [2024 Q10(b)](#b24) | Part of 5 |
+| 3. [Approaches to writing a case comment](#approaches) | [2023 Q10(b)](#b23) | Part of 5 |
+| 4. [How to handle a lengthy judgment](#lengthy) | [2024 Q10(b)](#b24) | Part of 5 |
+| 5. [Practical format for a synopsis or case comment](#format) | Q10(a) in all three papers | 5 per paper |
 
-[Jump to questions by year ↓](#question-index)
+**Practise Q10(a) · 5 marks each**
+
+- [2025 · Anuradha Bhasin](#a25) — comment on the decision.
+- [2024 · Kesavananda Bharati](#a24) — use the prescribed headings.
+- [2023 · Hikmat Ali Khan](#a23) — write a synopsis of the passage.
+
+[Questions by year ↓](#question-index) · [Older papers and related terms](#older-papers)
 
 [Unit VI syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-6) · [One-page revision](#sheet) · [Practice](#practice) · [Final recall](#recall)
 
 **Question 10 is compulsory in all three papers.** Answer **both** parts. The papers give Q10 a total of **10 marks**. The [university instructions](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#exam) specify **5 marks for each part**.
 
 <a id="question-index"></a>
+
+[↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
 
 ### Question index · 2025 to 2023
 
@@ -368,7 +379,11 @@ Online speech and trade → no indefinite suspension → publish and review → 
 
 ### Examination answer · 170 words
 
+<a id="meaning"></a>
+
 A **case comment** explains what a court decided and why. A synopsis reports the decision. A case comment goes further: the writer examines whether the reasons are convincing and explains why the decision matters.
+
+<a id="elements"></a>
 
 1. **Title and citation:** Identify the parties, court and year. Give the citation (law report reference) if available. This helps the reader locate the judgment.
 2. **Relevant facts:** State only the events necessary to understand the dispute. Mention earlier proceedings if they affect the result.
@@ -379,6 +394,8 @@ A **case comment** explains what a court decided and why. A synopsis reports the
 7. **Conclusion:** Explain what the decision changes or clarifies.
 
 A good case comment separates the court’s reasoning from the writer’s own assessment.
+
+[↑ Five topics](#unique-topics) · [Question index](#question-index)
 
 ### 30-second revision
 
@@ -438,6 +455,8 @@ A case comment explains a judgment and assesses its reasoning and effect.
 4. **Judgment and principle:** Give the final order, the court’s reasons and the rule it applied.
 5. **Analysis and conclusion:** Assess the reasons and explain why the decision matters.
 
+<a id="lengthy"></a>
+
 **B. If the case is lengthy**
 
 1. **Find the main issue.** Read the question first. Check the final order, then read the facts and reasons that led to it.
@@ -445,6 +464,8 @@ A case comment explains a judgment and assesses its reasoning and effect.
 3. **Cut carefully.** Omit repeated arguments, long quotations and unrelated facts. Write in your own words. Keep any exception or limit that affects the result.
 
 A shorter comment must still explain what the court decided and why.
+
+[↑ Five topics](#unique-topics) · [Question index](#question-index)
 
 ### 30-second revision
 
@@ -490,6 +511,8 @@ Start with the elements. For a long case, group by issue, separate the majority 
 
 ### Examination answer · 172 words
 
+<a id="approaches"></a>
+
 A **case comment** is a reasoned discussion of a court decision. It identifies the dispute, explains the court’s reasoning and examines the effect of the judgment. A writer may adopt the following approaches:
 
 1. **Support the decision:** Explain why the judgment correctly applies the law or removes earlier confusion. Give reasons rather than merely praising the court.
@@ -499,6 +522,8 @@ A **case comment** is a reasoned discussion of a court decision. It identifies t
 5. **Identify an overlooked issue:** Discuss a relevant question that the court did not examine sufficiently and explain why it matters.
 
 These approaches may be combined. Whatever approach is chosen, the writer should state the judgment accurately, give reasons for the assessment and explain why the decision matters.
+
+[↑ Five topics](#unique-topics) · [Question index](#question-index)
 
 ### 30-second revision
 
@@ -564,6 +589,8 @@ The syllabus asks for at least six exercises of each kind. The following practic
 2. **2024:** The limit protects democracy against a temporary majority. The difficulty is deciding which features are so essential that changing them would destroy the Constitution’s identity.
 3. **2023:** A courtroom attack by an advocate threatens trust in the very forum where disputes should be settled by law. That helps explain why a temporary suspension was inadequate.
 
+<a id="format"></a>
+
 ## How to answer an unfamiliar case
 
 ```text
@@ -583,6 +610,8 @@ Conclusion: This means …
 
 Keep the court’s reasons under Judgment or Principle. Keep your own evaluation under Analysis. “I agree with the judge” alone does not explain why.
 
+[↑ Five topics](#unique-topics) · [Question index](#question-index)
+
 <a id="recall"></a>
 
 ## 30-second recall
@@ -599,6 +628,22 @@ Keep the court’s reasons under Judgment or Principle. Keep your own evaluation
 **English:** What happened? What was the issue? What did the court decide and why? For a comment, add your own assessment and reason.
 
 [Back to the paper index](#top)
+
+<a id="older-papers"></a>
+
+## Older papers · separate Section B format
+
+The eight archived papers below tested **paraphrasing and figures of speech**. None added a direct synopsis or case-comment question to the five topics above. These are practice scans, not additional 2023–2025 PYQs.
+
+- [Summer 2019](Previous-Year-Papers/Summer-2019.pdf)
+- [Summer 2018](Previous-Year-Papers/Summer-2018.pdf) · [Winter 2018](Previous-Year-Papers/Winter-2018.pdf)
+- [Summer 2017](Previous-Year-Papers/Summer-2017.pdf) · [Winter 2017](Previous-Year-Papers/Winter-2017.pdf)
+- [Summer 2016](Previous-Year-Papers/Summer-2016.pdf) · [Winter 2016](Previous-Year-Papers/Winter-2016.pdf)
+- [Winter 2015](Previous-Year-Papers/Winter-2015.pdf)
+
+**Useful distinctions:** *Ratio decidendi* is the legal reason necessary for the decision. *Obiter dictum* is an observation not necessary to decide the case. Paraphrasing means restating a passage in your own words without changing its meaning.
+
+[↑ Five topics](#unique-topics) · [Question index](#question-index)
 
 ## Verification sources
 

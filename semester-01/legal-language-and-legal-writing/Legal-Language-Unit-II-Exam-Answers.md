@@ -5,7 +5,7 @@
 **Characteristics of Legal Language**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index)
+**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -32,6 +32,8 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 ## Previous-year questions · 2025, 2024 and 2023 only
 
 <a id="question-index"></a>
+
+[↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
 
 ### Question index · 2025 to 2023
 
@@ -821,3 +823,23 @@ Raj opens the agreement. **What does it mean?** Priya must refund ₹10,000 by 5
 6. **Word origins:** [Modern Law College, Legal Language and Legal Reasoning, PDF p. 70](https://modernlawcollege.ac.in/wp-content/uploads/2022/04/Legal-Language-and-Legal-Reasoning2.pdf#page=70) for Old English terms; [Cornell Legal Information Institute](https://law.cornell.edu/wex/law_french) and [University of Houston](https://engines.egr.uh.edu/episode/3444) for Law French.
 
 [Back to the top](#top)
+
+---
+
+<a id="older-papers"></a>
+
+## Older papers · practice only
+
+Selected questions from the 2015–2019 archive. The paper format differed. These do not change the 2023–2025 preparation list or marks.
+
+| Scan and question | Practice task |
+|---|---|
+| [Summer 2019 Q2–3](Previous-Year-Papers/Summer-2019.pdf) | [Scope](#scope) and [problems](#power), including ambiguity. |
+| [Winter 2018 Q4–5](Previous-Year-Papers/Winter-2018.pdf) | [Meaning and scope](#meaning) and [ambiguity](#ambiguity). |
+| [Summer 2018 Q8](Previous-Year-Papers/Summer-2018.pdf) | [Problems of legal language](#power) · explain any five. |
+| [Winter 2017 Q4–6](Previous-Year-Papers/Winter-2017.pdf) | [Scope](#scope), [problems](#power) and [features](#features). |
+| [Summer 2017 Q7–9](Previous-Year-Papers/Summer-2017.pdf) | [Domain](#scope), [problems](#power) and [characteristics](#features). |
+| [Winter 2016 Q4, Q8](Previous-Year-Papers/Winter-2016.pdf) | [Definition and scope](#meaning) and [problems](#power). |
+| [Winter 2015 Q2–3](Previous-Year-Papers/Winter-2015.pdf) | [Scope](#scope) and [characteristics](#features). |
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index) · [All archived papers](Previous-Year-Papers/)
