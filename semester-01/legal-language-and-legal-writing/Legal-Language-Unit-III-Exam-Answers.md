@@ -7,31 +7,37 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
 [Original numbered syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-3) · [Previous-year paper archive](https://github.com/sudip358/llb/tree/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/)
 
+<a id="question-index"></a>
+
+## Question index · Unit III
+
+Select a question to open its answer, or the paper to see the scan.
+
+| Paper | Question → answer | Marks |
+|---|---|---:|
+| [Winter 2025 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [“Concision, clarity, and cogency” is the heart of good legal drafting. Write a detailed note on the fundamentals of legal writing.](#main) | 10 |
+| [November 2024 Q9](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [Explain the fundamental principles of legal writing focusing on References, footnotes, Title contraction, Ellipses and Alterations.](#focus) | 10 |
+| [November 2023 Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [State the fundamental principles of Legal Writing. Elaborate any five.](#five) | 10 |
+| [Summer 2019 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2019.pdf) | [‘Concision, clarity and cogency’ is the heart of legal drafting. Discuss in detail the fundamental principles of legal writing.](#main) | 10 |
+| [Winter 2018 Q7(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2018.pdf) | [Fundamental principles of legal writing.](#short) | Part of 10 |
+| [Summer 2018 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2018.pdf) | [Explain the fundamental principles of legal writing with specific reference to : (i) Use of italics (ii) Ellipses and alterations (iii) Citations, references and foot notes.](#focus) | 10 |
+| [Winter 2017 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2017.pdf) | [Describe the fundamental principles of legal writing and drafting.](#main) | 10 |
+| [Summer 2017 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2017.pdf) | [State the fundamental principles of legal writing. Elaborate any two.](#two) | 10 |
+| [Winter 2016 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2016.pdf) | [Elaborate the fundamental principles of legal writing.](#main) | 10 |
+| [Summer 2016 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2016.pdf) | [Discuss fundamental principles of legal writing.](#main) | 10 |
+| [Winter 2015 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2015.pdf) | [State the fundamental principles of legal writing with special reference to ellipses and alterations, contractions, citations, references and footnotes.](#focus) | 10 |
+
+**Related · November 2023 Q4 · 10 marks · Units II and III:** [What role does study of legal language and legal writing play in developing the acumen of an Advocate ?](#extras)
+
 **Learn the unit:** [Raj Vakil Ban Gaya · 3.1–3.11](#raj) · [Hindi revision tree](#tree) · [30-second recall](#recall)
 
 **Start here:** [One-page revision](#sheet) → [Full 10-mark answer](#main) → [Focused question](#focus). If the question says [any five](#five), [any two](#two) or [short note](#short), use the matching version. These are alternatives, not five essays to memorise together.
 
-## PYQs · one direct principles question per paper
+## Paper coverage
 
 The archive contains **11 distinct sittings** with a direct principles question: **10 whole 10-mark questions and 1 part of a 10-mark question**. The November 2025 reprint is not an extra sitting. Winter 2025 is explicitly CBCS NEP. November 2024 and November 2023 are reprints without a printed scheme. The other eight are earlier formats for practice. This is past coverage, not a prediction.
 
-Select the paper to open the scan. The exact prompts, with spacing and punctuation tidied, appear before the answers. A separate section covers [related prompts and older objective questions](#extras). The numbers 3.1–3.11 identify topics, not paper questions.
-
-| Paper | Marks | Answer to use |
-|---|---:|---|
-| [Winter 2025 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | 10 | [All principles](#main) |
-| [November 2024 Q9](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | 10 | [Named techniques](#focus) |
-| [November 2023 Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | 10 | [Elaborate five](#five) |
-| [Summer 2019 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2019.pdf) | 10 | [All principles](#main) |
-| [Winter 2018 Q7(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2018.pdf) | 5* | [Short note](#short) |
-| [Summer 2018 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2018.pdf) | 10 | [Named techniques](#focus) |
-| [Winter 2017 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2017.pdf) | 10 | [All principles](#main) |
-| [Summer 2017 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2017.pdf) | 10 | [Elaborate two](#two) |
-| [Winter 2016 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2016.pdf) | 10 | [All principles](#main) |
-| [Summer 2016 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2016.pdf) | 10 | [All principles](#main) |
-| [Winter 2015 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2015.pdf) | 10 | [Named techniques](#focus) |
-
-\* Winter 2018 Q7(a) and Q7(b) share 10 marks. Five marks for each is inferred for study, not printed separately.
+The exact prompts, with spacing and punctuation tidied, appear before the answers. A separate section covers [related prompts and older objective questions](#extras). The numbers 3.1–3.11 identify topics, not paper questions.
 
 ---
 
@@ -553,6 +559,8 @@ No separate landmark judgment needs to be memorised for the core principles ques
 ---
 
 <a id="main"></a>
+
+[↑ Question index](#question-index) · [Focused answer](#focus) · [Any five](#five) · [Any two](#two) · [Short note](#short)
 
 > **PYQ · [Winter 2025 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks**  
 > “Concision, clarity, and cogency” is the heart of good legal drafting. Write a detailed note on the fundamentals of legal writing.
