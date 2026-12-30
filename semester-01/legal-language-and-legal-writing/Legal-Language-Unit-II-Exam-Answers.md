@@ -742,69 +742,314 @@ Listen → interpret → identify the issue → test evidence → draft, argue a
 
 ### What does this question mean?
 
-1. How can words create a legal duty or affect a right?
-2. What makes those words difficult to understand?
-3. Who may suffer as a result? “Elucidate” means explain clearly, with examples.
+First, understand the statement.
 
-### Revision tree
+| Expression | Simple meaning |
+|---|---|
+| Vehicle of expression | A medium to communicate thoughts and ideas. |
+| Instrument of power | A means to create rights, impose duties and exercise authority. |
+| Elucidate | Explain clearly with examples. |
 
-**Example:** A notice can be written in familiar words and still be unfairly difficult to follow. “Reply promptly” is easy to read but gives no fixed deadline.
+##### Why is language an instrument of power?
+
+Imagine a person tells Raj:
+
+“You cannot enter this property.”
+
+Raj may question that person's authority.
+
+Now imagine a competent court issues a lawful order:
+
+“Raj is prohibited from entering this property.”
+
+Raj is legally bound to obey that order.
+
+**Same type of words, different legal consequences.**
+
+Legal language can:
+
+- Give someone a right.
+- Impose a legal obligation.
+- Transfer ownership.
+- Restrict someone's freedom.
+- Provide compensation.
+- Impose punishment through a lawful judgment.
+
+**Hindi understanding:** *Kanoon ki bhasha sirf baat karne ka zariya nahi hai, balki kisi ko adhikar dene, zimmedari lagane aur adhikar seemit karne ka madhyam bhi hai.*
+
+---
+
+### 📖 Story — Raj Receives a Government Notice
+
+Remember Raj's shop?
+
+One morning, Raj receives a notice from the municipal authority.
+
+“The aforesaid licensee is hereby directed to furnish the requisite documentation within a reasonable period, failing which appropriate proceedings may be initiated.”
+
+Raj reads it multiple times and becomes confused.
+
+He calls his senior advocate.
+
+**Raj:** *“Sir, notice toh English mein hai, lekin samajh kuch nahi aa raha!”*
+
+His senior explains the problems one by one.
+
+| Raj's confusion | Problem of legal language |
+|---|---|
+| Licensee ka matlab kya hai? | Technical vocabulary |
+| Aforesaid aur hereby kya hai? | Archaic words |
+| Itna lamba sentence kyun hai? | Complex sentences |
+| Kaunse documents dene hain? | Lack of specificity |
+| Reasonable period kitne din hai? | Vagueness |
+| Proceedings kaun initiate karega? | Hidden responsibility |
+| Kahin licensee, kahin applicant kyun likha hai? | Inconsistency |
+| Hindi mein notice kyun nahi mila? | Language barriers |
+
+Because Raj cannot understand the notice properly, he may miss the deadline and face legal consequences.
+
+**This is exactly what the examiner wants you to explain.**
+
+Difficult legal language can create an imbalance of power between those who understand the law and those who do not.
+
+---
+
+### 🧠 Detailed Revision Tree
 
 ```text
-     “Reply promptly or lose
-      your chance to object.”
-                ↓
-     Why can words carry power?
-     They affect what Raj can do.
-                ↓
-     1. Can he understand them?
-     ├─ Jargon → special meaning
-     ├─ Old or foreign words
-     └─ Poor translation
-                ↓
-     2. Is the meaning clear?
-     ├─ Two readings → ambiguity
-     ├─ No boundary → vagueness
-     └─ Same item, different names
-                ↓
-     3. Can he act in time?
-     ├─ Long rule hides exception
-     └─ Who issued the order?
-                ↓
-     Missing date or destination
-     → possible delay or rejection
-                ↓
-     Say who, what, when and how
+              LEGAL LANGUAGE
+                     │
+                     ▼
+           INSTRUMENT OF POWER
+                     │
+          ├── Creates rights
+          ├── Imposes duties
+          ├── Transfers property
+          ├── Restricts freedom
+          └── Enforces decisions
+                     │
+                     ▼
+        WHAT IF LANGUAGE IS UNCLEAR?
+                     │
+                     ▼
+          8 MAJOR PROBLEMS
+                     │
+    ┌────────────────┘
+    │
+    ├── 1. TECHNICAL VOCABULARY
+    │      ├─ Plaintiff
+    │      ├─ Defendant
+    │      ├─ Injunction
+    │      └─ Damages
+    │          ↓
+    │      Difficult for common people
+    │
+    ├── 2. ARCHAIC & FOREIGN WORDS
+    │      ├─ Hereinafter
+    │      ├─ Aforesaid
+    │      ├─ Bona fide
+    │      └─ Ex parte
+    │          ↓
+    │      Unfamiliar expressions
+    │
+    ├── 3. COMPLEX SENTENCES
+    │      ├─ Lengthy paragraphs
+    │      ├─ Multiple conditions
+    │      └─ Hidden exceptions
+    │          ↓
+    │      Difficult to understand
+    │
+    ├── 4. AMBIGUITY
+    │      ├─ More than one meaning
+    │      └─ Different interpretations
+    │          ↓
+    │      Confusion and disputes
+    │
+    ├── 5. VAGUENESS
+    │      ├─ Reasonable time
+    │      ├─ Appropriate action
+    │      └─ Sufficient amount
+    │          ↓
+    │      No clear boundary
+    │
+    ├── 6. HIDDEN RESPONSIBILITY
+    │      ├─ Passive voice
+    │      └─ Authority not identified
+    │          ↓
+    │      Difficult to fix responsibility
+    │
+    ├── 7. INCONSISTENCY
+    │      ├─ Deposit
+    │      ├─ Advance
+    │      └─ Security fee
+    │          ↓
+    │      Same thing, different names
+    │
+    └── 8. LANGUAGE BARRIERS
+           ├─ Lack of legal knowledge
+           ├─ Unfamiliar language
+           └─ Incorrect translation
+                   │
+                   ▼
+             CONSEQUENCES
+                   │
+           ├─ Misunderstanding
+           ├─ Unnecessary litigation
+           ├─ Increased legal expenses
+           ├─ Difficulty enforcing rights
+           └─ Possible injustice
+                   │
+                   ▼
+                SOLUTION
+           Simple + Clear + Precise
+              Legal Language
 ```
+
+---
 
 **Hindi trick:** *Shabd samajh nahin aaye, toh haq kaise bachao?* (If the words are unclear, how can you protect your right?)
 
 [Next tree: Problems and plain English](#plain) · [Paper index](#papers)
 
-### Examination answer · 400 words
+### Actual Examination Answer — 370 Words
 
-**Meaning of the statement:** In ordinary conversation, words often describe an event. In law, words can also change a person’s rights and duties. A court order may stop an activity. A contract may create a duty to pay. If people cannot understand the words, they may not know how to protect themselves.
+#### 1. Meaning of the Statement
 
-**Problems of legal language**
+In ordinary conversation, words often describe an event. In law, words can also change a person’s rights and duties. A court order may stop an activity. A contract may create a duty to pay. If people cannot understand the words, they may not know how to protect themselves.
 
-1. **Technical meanings:** A familiar word may have a special legal meaning. In a legal claim, “damages” means money awarded as compensation. A client may confuse this with physical damage to property.
-2. **Old and foreign expressions:** “Hereinafter” means “later in this document”. An *ex parte* order may be made without hearing the other side. A reader who does not know these expressions may miss an important legal consequence.
-3. **Long and complex sentences:** When a rule, several conditions and an exception appear together, a reader may miss the exception. A benefit may appear available to everyone when only some people qualify.
-4. **Ambiguity:** A sentence may have two possible meanings. “Raj told Amit that he must pay” does not identify who owes the money. Each person may blame the other. Naming the person responsible makes the duty clear.
-5. **Vagueness:** A word may have no clear boundary. A promise to refund money “soon” gives no definite deadline. The person holding the money may insist that more time is available.
-6. **Hidden responsibility:** “The application was rejected” does not say who rejected it. Without that information, the applicant may struggle to seek reasons or identify the proper authority to approach.
-7. **Inconsistent vocabulary:** Calling one payment a deposit, an advance and a fee may create doubt about whether it must be returned. A party may rely on the description that best suits its interest.
-8. **Unequal access and translation:** A person may sign a form in an unfamiliar language without understanding a condition that limits the right to a refund. A poor translation may turn permission into a duty or leave out an important exception.
+#### 2. Problems of Legal Language
 
-**Illustration:** A notice tells Raj, “Your claim will be closed unless you reply promptly.” It fails to state the last date or where to reply. A clear notice should identify the authority, the action required, the deadline and the available method of reply.
+##### A. Technical Meanings
 
-**Conclusion:** People can question the exercise of legal power only when they understand what has been decided and what they can do about it. Clear language makes that power easier to examine and challenge.
+A familiar word may have a special legal meaning. In a legal claim, “damages” means money awarded as compensation. A client may confuse this with physical damage to property.
 
-### 30-second revision
+##### B. Old and Foreign Expressions
 
-Power → language barrier → practical harm. Use a notice, a confusing condition or an unclear deadline.
+“Hereinafter” means “later in this document”. An *ex parte* order may be made without hearing the other side. A reader who does not know these expressions may miss an important legal consequence.
 
-**Golden line:** The power of legal language lies in what its words can require, permit or prevent.
+##### C. Long and Complex Sentences
+
+When a rule, several conditions and an exception appear together, a reader may miss the exception. A benefit may appear available to everyone when only some people qualify.
+
+##### D. Ambiguity
+
+A sentence may have two possible meanings. “Raj told Amit that he must pay” does not identify who owes the money. Each person may blame the other. Naming the person responsible makes the duty clear.
+
+##### E. Vagueness
+
+A word may have no clear boundary. A promise to refund money “soon” gives no definite deadline. The person holding the money may insist that more time is available.
+
+##### F. Hidden Responsibility
+
+“The application was rejected” does not say who rejected it. Without that information, the applicant may struggle to seek reasons or identify the proper authority to approach.
+
+##### G. Inconsistent Vocabulary
+
+Calling one payment a deposit, an advance and a fee may create doubt about whether it must be returned. A party may rely on the description that best suits its interest.
+
+##### H. Unequal Access and Translation
+
+A person may sign a form in an unfamiliar language without understanding a condition that limits the right to a refund. A poor translation may turn permission into a duty or leave out an important exception.
+
+#### 3. Illustration
+
+A notice tells Raj, “Your claim will be closed unless you reply promptly.” It fails to state the last date or where to reply. A clear notice should identify the authority, the action required, the deadline and the available method of reply.
+
+#### 4. Conclusion
+
+People can question the exercise of legal power only when they understand what has been decided and what they can do about it. Clear language makes that power easier to examine and challenge.
+
+---
+
+### Important Distinction — Ambiguity vs Vagueness
+
+These two problems look similar but are different.
+
+| Basis | Ambiguity | Vagueness |
+|---|---|---|
+| Meaning | More than one possible meaning | No clear or definite boundary |
+| Example | Raj told Amit that he must pay. | Raj must pay soon. |
+| Confusion | Who must pay? | When must Raj pay? |
+| Correction | Amit must pay Raj. | Raj must pay by 5 June. |
+| Hindi trick | Do matlab | Matlab saaf nahi |
+
+```text
+           UNCLEAR LANGUAGE
+                  │
+        ┌─────────┴─────────┐
+        ▼                   ▼
+     AMBIGUITY           VAGUENESS
+        │                   │
+   Two meanings        Unclear limit
+        │                   │
+    Who pays?           When to pay?
+        │                   │
+    Raj or Amit?       Today or tomorrow?
+```
+
+**Hindi trick:** *Ambiguity mein do raaste dikhte hain, vagueness mein raasta hi saaf nahi dikhta.*
+
+(In ambiguity, you see two possible paths. In vagueness, the path itself is unclear.)
+
+---
+
+### Hindi Memory Trick — Remember Raj's Notice
+
+Instead of memorising eight separate headings, remember Raj's complaints.
+
+| No. | Raj's complaint | Heading |
+|---|---|---|
+| 1 | Mushkil shabd | Technical vocabulary |
+| 2 | Purane shabd | Archaic and foreign words |
+| 3 | Lambe sentence | Complex sentences |
+| 4 | Do matlab | Ambiguity |
+| 5 | Kuch clear nahi | Vagueness |
+| 6 | Zimmedar kaun? | Hidden responsibility |
+| 7 | Ek cheez ke alag naam | Inconsistency |
+| 8 | Bhasha samajh nahi aayi | Language barriers |
+
+**One connected Hindi sentence:**
+
+*Mushkil aur purane shabd, lambe sentence, do matlab, kuch clear nahi, zimmedar kaun, alag-alag naam aur bhasha samajh nahi aayi.*
+
+---
+
+#### ⭐ Golden Line for Examination
+
+When the language of law becomes difficult to understand, the law becomes difficult to access, and justice becomes difficult to obtain.
+
+#### 30-Second Revision
+
+```text
+        PROBLEMS OF LEGAL LANGUAGE
+                    │
+           ┌────────┴────────┐
+           │                 │
+       WORD PROBLEMS    MEANING PROBLEMS
+           │                 │
+       Technical         Ambiguity
+       Archaic           Vagueness
+       Complex           Inconsistency
+                    │
+                    ▼
+            PRACTICAL PROBLEMS
+                    │
+          Hidden responsibility
+          Language barriers
+                    │
+                    ▼
+           Difficulty in accessing
+                  justice
+```
+
+#### Exam Strategy — Prepare Two PYQs Together
+
+| Paper | Question | What to emphasise |
+|---|---|---|
+| **2025 Q3** | Language as an instrument of power | Problems and their consequences |
+| **2024 Q5** | Can legal documents be written in plain English? | Problems and their solutions |
+
+**You don't need to memorise two completely different answers.** Learn these eight problems once. For 2025, explain how they affect people's rights. For 2024, explain how each problem can be corrected using plain English.
 
 **Exam tip:** Explain the opening quotation. After each problem, state what can go wrong for the reader.
 
