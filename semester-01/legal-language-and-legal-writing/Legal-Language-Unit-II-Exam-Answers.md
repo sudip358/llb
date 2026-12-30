@@ -1082,76 +1082,237 @@ When the language of law becomes difficult to understand, the law becomes diffic
 
 ### What does this question mean?
 
-1. Say whether legal documents can be clear without losing accuracy.
-2. Match the problems with practical improvements.
-3. Rewrite a clause and show that its legal effect is unchanged.
+This question is almost identical to [Winter 2025 Q3](#power). The difference lies in the approach.
 
-### Revision tree
+| Winter 2025 Q3 | November 2024 Q5 |
+|---|---|
+| Language as an instrument of power | Language as a means of clear communication |
+| Explain problems | Explain problems and solutions |
+| How do difficult words affect people? | How can difficult words be simplified? |
+| Focus on consequences | Focus on improvements |
 
-**Example:** “Priya must pay Raj ₹10,000” is shorter, but wrong as a replacement for clause 4. It drops the no-damage condition and the deadline.
+**You don’t need to memorise two separate answers.** Remember the same eight problems and add their solutions for this question.
+
+### Story · Raj learns plain English
+
+Remember Raj’s ₹10,000 security deposit? Raj prepares a legal agreement and proudly shows it to his senior advocate.
+
+**Raj’s original agreement**
+
+“The lessor shall, subject to the demised premises being surrendered in an undamaged condition by the lessee, make reimbursement of the security deposit of ₹10,000 to the lessee on or before 5 June 2026.”
+
+His senior asks: **“Raj, tum agreement client ke liye likh rahe ho ya English professor ke liye?”** (Are you writing the agreement for the client or for an English professor?)
+
+Raj replies: *“Sir, legal document hai toh difficult English likhna padega na?”* (Sir, doesn’t a legal document require difficult English?)
+
+His senior says: **“Nahi Raj! Kanoon ki bhasha simple ho sakti hai, bas kanoon ka matlab nahi badalna chahiye.”** (No, Raj. Legal language can be simple as long as the legal meaning stays the same.)
+
+**Simplified agreement**
+
+“If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.”
+
+Both versions have the same legal effect.
+
+| Difficult legal language | Plain English |
+|---|---|
+| Lessor | Priya (landlord) |
+| Lessee | Raj (tenant) |
+| Demised premises | Rented shop |
+| Make reimbursement | Refund |
+| Shall | Must (where a duty is intended) |
+| On or before | By |
+| Subject to the condition | If |
+
+**Can we simplify it further?** Suppose Raj writes: “Priya must refund ₹10,000 to Raj.”
+
+This is shorter but incomplete. The deadline and the condition regarding damage are missing. The legal effect has changed.
+
+**Plain English does not mean incomplete English.**
+
+### Detailed revision tree
 
 ```text
-  Can we write in plain English?
-           YES, if we keep:
-     ├─ Priya → pays Raj
-     ├─ ₹10,000 → full deposit
-     ├─ By 5 June 2026 → deadline
-     └─ No damage → condition
-                ↓
-     What can we change?
-     ├─ Jargon → define it
-     ├─ Old words → ordinary words
-     ├─ Hidden actor → name Priya
-     ├─ Long sentence → split it
-     ├─ Mixed labels → one term
-     └─ Buried rule → heading
-                ↓
-     Compare old and new versions
-     ├─ Did “may” become “must”?
-     ├─ Was an exception lost?
-     └─ Is the deadline the same?
-                ↓
-       Same legal effect?
-       ├─ Yes → keep simpler text
-       └─ No → restore the term
+     CAN LEGAL DOCUMENTS BE
+     WRITTEN IN PLAIN ENGLISH?
+                 │
+                 ▼
+                YES
+      Keep the legal meaning
+                 │
+                 ▼
+      PROBLEMS + SOLUTIONS
+                 │
+    ┌────────────┘
+    ├─ 1. TECHNICAL VOCABULARY
+    │  ├─ Problem: injunction
+    │  └─ Explain its meaning
+    │
+    ├─ 2. ARCHAIC & FOREIGN WORDS
+    │  ├─ Problem: bona fide
+    │  └─ Say “in good faith”
+    │
+    ├─ 3. COMPLEX SENTENCES
+    │  ├─ Long clauses
+    │  └─ Short sentences and
+    │     numbered points
+    │
+    ├─ 4. AMBIGUITY
+    │  ├─ Two possible meanings
+    │  └─ Use exact names
+    │
+    ├─ 5. VAGUENESS
+    │  ├─ “Pay soon”
+    │  └─ “Pay by 5 June”
+    │     if that date was agreed
+    │
+    ├─ 6. HIDDEN RESPONSIBILITY
+    │  ├─ Passive voice hides who
+    │  └─ Name who must act
+    │
+    ├─ 7. INCONSISTENCY
+    │  ├─ Deposit, advance, fee
+    │  └─ One term throughout
+    │
+    └─ 8. LANGUAGE BARRIERS
+       ├─ Unfamiliar language
+       └─ Accurate translation
+                 │
+                 ▼
+          FINAL CHECK
+       ├─ Same parties?
+       ├─ Same amount?
+       ├─ Same deadline?
+       ├─ Same conditions?
+       └─ Same legal effect?
+                 │
+         ┌───────┴──────┐
+         ▼              ▼
+        YES             NO
+       Accept        Restore the
+       draft         missing terms
 ```
 
 **Hindi trick:** *Shabd badlo, shart nahin.* (Change the words, not the condition.)
 
 [Next tree: Patent and latent ambiguity](#ambiguity) · [Paper index](#papers)
 
-### Examination answer · 418 words
+### Examination answer · 424 words
 
-**Can legal documents be written in plain English?** Yes. Plain English means writing so that the intended reader can find the rule, understand it and act on it. It does not mean leaving out a legal condition, an exception or a necessary technical term.
+**1. Meaning of Plain English**
 
-**A. Problems and their solutions**
+Yes, legal documents can be written in plain English. Plain English means using words and sentences that help the reader find the relevant rule, understand it and act on it. A contract should tell each party what to do, when to do it and which conditions apply.
 
-1. **Unfamiliar words:** “Hereinafter” and “aforesaid” make readers search through the document. Use “later in this agreement” or repeat the exact name of the person or item.
-2. **Technical expressions:** Some legal terms have a precise meaning that an everyday substitute may lose. Keep the term and explain it. For example, an injunction is a court order requiring someone to do or stop doing a particular act.
-3. **Long sentences:** A single sentence may contain the rule, its conditions and several exceptions. Put the main rule first. Give each condition a separate point and place the exception beside the rule it qualifies.
-4. **Unclear responsibility:** “Payment must be made” does not identify the person responsible. Write “Priya must pay Raj” when those are the intended parties.
-5. **Ambiguity and vagueness:** A pronoun such as “he” can refer to two people. “Shortly” gives no clear time limit. Repeat the name and state the agreed deadline, if there is one.
-6. **Unnecessary repetition:** Phrases such as “in the event that” can usually become “if”. Use one term consistently for the same payment instead of switching between “deposit” and “advance”.
-7. **Poor organisation:** Important information can disappear inside a long paragraph. A heading such as “Refund of deposit” helps the reader locate the obligation. Numbered clauses make the rule easier to refer to later.
-8. **Confusing duties with choices:** Normally, “must” expresses a duty and “may” gives a choice. Before replacing one with the other, check what the original rule requires.
+Clarity does not mean removing every technical term. It means removing unnecessary difficulty while preserving the legal effect of the document.
 
-**B. Illustration**
+**2. Problems of Legal Language and Their Solutions**
 
-**Before:** “The lessor shall, subject to the demised premises being surrendered in an undamaged condition by the lessee, make reimbursement of the security deposit of ₹10,000 to the lessee on or before 5 June 2026.”
+**A. Technical Vocabulary**
 
-**After:** “If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.”
+Ordinary readers may not understand legal terms such as “injunction”. Where a technical term is necessary, retain it and explain it. An injunction is a court order requiring someone to do or stop doing a particular act.
 
-Here the “demised premises” are the rented shop. Priya is the lessor (landlord) and Raj is the lessee (tenant). The shorter version keeps the same parties, condition, amount and deadline. If we remove the words “if Raj returns the shop undamaged”, we change the promise itself.
+**B. Archaic and Foreign Words**
 
-**Conclusion:** A writer should compare the new version with the original before using it. Plain English succeeds when the document becomes easier to understand without changing its legal effect.
+Older expressions such as “aforesaid” force readers to look back. Repeat the name instead. Latin expressions such as *bona fide* can often be replaced with “in good faith”.
+
+**C. Long and Complex Sentences**
+
+A long clause may hide an important exception. Use short sentences, descriptive headings and numbered conditions. Keep each exception close to the rule it qualifies.
+
+**D. Ambiguity**
+
+A sentence may have more than one meaning. “Raj told Amit that he must pay” leaves the payer uncertain. If Amit owes Raj the money, write “Amit must pay Raj.”
+
+**E. Vagueness**
+
+Words such as “soon” do not give a definite deadline. State the agreed date. If the parties have not fixed a date, ask them to clarify it instead of inventing one.
+
+**F. Hidden Responsibility**
+
+“The deposit must be refunded” does not name the person responsible. “Priya must refund the deposit” makes the duty clear by using the active voice.
+
+**G. Inconsistent Terminology**
+
+Calling the same payment a “deposit”, an “advance” and a “fee” may suggest different payments. Define the term once and use it consistently.
+
+**H. Language Barriers and Translation**
+
+Even simple English may be unfamiliar to a reader. Provide an accurate translation or explanation where needed. Check that permission has not become an obligation in translation.
+
+**3. Illustration**
+
+**Traditional wording:** “The lessor shall return to the lessee the security deposit of ₹10,000 on or before 5 June 2026, provided that the premises are surrendered in an undamaged condition.”
+
+**Plain English:** “If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.”
+
+Priya is the lessor (landlord) and Raj is the lessee (tenant). The simpler clause preserves the parties, amount, deadline and condition.
+
+**4. Conclusion**
+
+Plain English makes legal documents easier to understand and reduces avoidable disputes. Its success depends on preserving every legal right, duty, condition and exception.
+
+### Important examples of plain English
+
+You can use any four or five of these examples in the examination.
+
+| Traditional legal expression | Plain English |
+|---|---|
+| In the event that | If |
+| Prior to | Before |
+| Subsequent to | After |
+| In accordance with | Under |
+| For the purpose of | To |
+| At the present time | Now |
+| In the vicinity of | Near |
+| Hereinafter | Later in this document |
+| In lieu of | Instead of |
+| Notwithstanding | Despite |
+| In the absence of | Without |
+| Aforesaid | Previously mentioned |
+
+Use these substitutions only where they preserve the intended meaning.
+
+### Hindi memory trick · Eight problems, eight solutions
+
+| Problem | Hindi solution | English solution |
+|---|---|---|
+| Technical words | Matlab samjhao | Explain the meaning |
+| Old words | Naye shabd lagao | Use modern words |
+| Long sentences | Chhota karo | Shorten sentences |
+| Ambiguity | Ek matlab rakho | Remove double meanings |
+| Vagueness | Exact batao | Be precise |
+| Hidden responsibility | Naam batao | Identify the responsible person |
+| Inconsistency | Ek hi naam rakho | Maintain consistency |
+| Language barriers | Anuvaad karo | Translate accurately |
+
+**Master Hindi trick:** *Shabd badlo, shart nahi. Bhasha badlo, adhikar nahi.*
+
+Change the words, not the conditions. Change the language, not the rights.
+
+**Golden line for examination:** The purpose of legal language is to communicate the law clearly, not to impress the reader with difficult vocabulary.
 
 ### 30-second revision
 
-Yes → problem and fix → before and after → same legal effect.
+```text
+         PLAIN ENGLISH
+               ↓
+     Can we use it? YES
+               ↓
+     8 PROBLEMS + SOLUTIONS
+     ├─ Technical → explain
+     ├─ Old → modern
+     ├─ Long → short
+     ├─ Ambiguous → clear
+     ├─ Vague → exact
+     ├─ Passive → active
+     ├─ Inconsistent → uniform
+     └─ Language → translation
+               ↓
+       Raj’s ₹10,000 example
+               ↓
+        SAME LEGAL EFFECT
+```
 
-**Golden line:** Plain English simplifies the wording without changing the rights and duties.
-
-**Exam tip:** Start with “Yes”. Follow each difficulty with a remedy. Finish by showing what the new wording preserves.
+**Exam shortcut:** For both 2025 Q3 and 2024 Q5, memorise the same eight headings. Change only the introduction, emphasis, illustration and conclusion according to the question.
 
 [Next: Patent and latent ambiguity](#ambiguity) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
 
