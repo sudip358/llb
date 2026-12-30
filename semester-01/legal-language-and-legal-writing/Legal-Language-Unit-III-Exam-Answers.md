@@ -7,6 +7,28 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
 [Original numbered syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-3) · [Previous-year paper archive](https://github.com/sudip358/llb/tree/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/)
 
+<a id="unique-topics"></a>
+
+## What to prepare · 2 topics for 4 questions
+
+**2023–2025 only.** Three questions test the same principles in different ways. The fourth asks how an advocate uses them. Each question carries **10 marks**.
+
+### 1. Fundamental principles of legal writing · Unit III
+
+[Learn the 11 principles once](#main), with one example for each. Then adapt the answer to the question:
+
+| Paper | What to write |
+|---|---|
+| Winter 2025 Q6 | [Explain concision, clarity and cogency](#main) with a drafting example for each. Cover the other principles briefly. |
+| November 2024 Q9 | [Focus on the named techniques](#focus): references, footnotes, title, contractions, ellipses and alterations. Show how each is used. |
+| November 2023 Q5 | [State the principles, then elaborate any five](#five). Give an example for each of the five. |
+
+### 2. How legal language and writing develop an advocate’s judgment · Units II and III
+
+**November 2023 Q4** · [Prepare the advocate question](#extras). Explain how an advocate reads a rule, identifies the issue, questions a client, drafts a precise claim and presents a reasoned argument. Use one client problem to show these skills in action. A list of principles alone does not answer this question.
+
+[Open the full question index, including older practice papers ↓](#question-index)
+
 <a id="question-index"></a>
 
 ## Question index · Unit III
