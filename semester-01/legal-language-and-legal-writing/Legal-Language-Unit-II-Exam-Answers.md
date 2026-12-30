@@ -671,39 +671,187 @@ Create, record, interpret, resolve and enforce. Give settings: Parliament, deali
 
 ### What does this question mean?
 
-1. How does careful reading help a lawyer find the real issue?
-2. How does writing help the lawyer test evidence, advise a client and make an argument?
+**How does learning legal language and legal writing make someone a better advocate?**
 
-**Acumen** means sound practical judgment. This question connects Unit II with legal writing in Unit III.
+| Term | Simple meaning |
+|---|---|
+| Acumen | The ability to understand a situation and make sound decisions. |
+| Legal acumen | The ability to identify legal problems, analyse evidence and make effective legal decisions. |
+| Legal language | The language used to understand, interpret and communicate law. |
+| Legal writing | The skill of expressing legal facts, arguments and opinions in writing. |
 
-### Revision tree
+**Hindi:** *Legal language aur legal writing padhne se ek vakil ki samajh, sochne ki kshamta aur sahi faisla lene ki kabiliyat kaise badhti hai?*
 
-**Example:** Suppose Raj visits on 3 June. His agreement allows payment until 5 June. A lawyer who checks the date will not accuse Priya of missing that deadline on 3 June.
+### Story · Raj meets two advocates
+
+Remember Raj’s ₹10,000 security deposit case against Priya? In this fictional example, Raj visits two advocates on **3 June 2026**.
+
+#### Advocate A · Poor legal acumen
+
+Raj says, *“Sir, Priya mera ₹10,000 wapas nahi de rahi hai.”* (Sir, Priya isn’t returning my ₹10,000.)
+
+The advocate immediately replies, “Priya has cheated you. Let us file a case against her.”
+
+He has not examined the agreement, the evidence or the payment deadline. He has treated an allegation as a proven fact.
+
+#### Advocate B · Good legal acumen
+
+**“Raj, pehle agreement dikhao, phir case ki baat karenge.”** (Raj, show me the agreement first. Then we’ll discuss the case.)
+
+He asks Raj:
+
+1. Where is the rent agreement?
+2. Where is the payment receipt?
+3. What does Clause 4 say?
+4. When was the refund supposed to be made?
+5. Was the shop returned without damage?
+6. What evidence proves that there was no damage?
+
+The advocate reads Clause 4:
+
+*“Priya must refund Raj’s ₹10,000 security deposit by 5 June 2026, provided the shop is returned undamaged.”*
+
+**Today is 3 June, but the payment deadline is 5 June.** Priya has not yet missed the contractual deadline.
+
+The advocate advises Raj to wait until the agreed deadline before alleging a breach for non-payment. If the amount remains unpaid after the deadline, he will check the evidence, prepare a legal notice and consider further remedies.
+
+**This is legal acumen:** the same complaint calls for different advice depending on the date, the agreement and the proof.
+
+#### Difference between the two advocates
+
+| Advocate A | Advocate B |
+|---|---|
+| Reacts emotionally | Thinks logically |
+| Immediately suggests litigation | Examines available remedies |
+| Ignores the agreement | Interprets the agreement |
+| Makes assumptions | Examines evidence |
+| Ignores the deadline | Checks the deadline |
+| Makes allegations | Establishes relevant facts |
+| Poor legal acumen | Good legal acumen |
+
+### Detailed revision tree
 
 ```text
-    “Priya kept my deposit.”
-               ↓
-   LISTEN → What was agreed?
-       ├─ Read clause 4
-       └─ Check condition and date
-               ↓
-   TEST → What can Raj prove?
-       ├─ Receipt → money paid
-       └─ Report → shop undamaged
-               ↓
-   Has the deadline passed?
-       ├─ No → no default yet
-       └─ Yes → was he paid?
-          ├─ Yes → check amount
-          └─ No → check defence
-                    ↓
-           ADVISE → risks, cost
-                    ↓
-        WRITE → facts and demand
-          ├─ Agreed → settlement
-          └─ Disputed → prepare
-             proof and arguments
-             for a possible suit
+         ADVOCATE’S ACUMEN
+                 │
+         Sound legal judgment
+                 │
+       ┌─────────┴─────────┐
+       ▼                   ▼
+LEGAL LANGUAGE       LEGAL WRITING
+ Understanding        Presentation
+       │                   │
+       ▼                   ▼
+ Understand law       Express law
+```
+
+#### A. Role of legal language · 4 points
+
+```text
+         LEGAL LANGUAGE
+                │
+                ▼
+      DEVELOPING UNDERSTANDING
+                │
+    ┌───────────┘
+    ├─ 1. UNDERSTAND THE CLIENT
+    │  ├─ Listen carefully
+    │  ├─ Ask relevant questions
+    │  ├─ Separate fact from anger
+    │  └─ Find the actual dispute
+    │       ↓
+    │  Raj: Priya kept my money.
+    │  Lawyer: What is the proof?
+    │
+    ├─ 2. READ LEGAL TERMS
+    │  ├─ Ownership vs possession
+    │  ├─ Damage vs damages
+    │  ├─ Right vs duty
+    │  └─ May vs must
+    │       ↓
+    │  During Raj’s tenancy:
+    │  Raj possesses the shop.
+    │  Priya owns the shop.
+    │
+    ├─ 3. FIND THE LEGAL ISSUE
+    │  ├─ Read Clause 4
+    │  ├─ Check for damage
+    │  ├─ Check the deadline
+    │  └─ Was the duty broken?
+    │       ↓
+    │  Today: 3 June
+    │  Deadline: 5 June
+    │  → No missed deadline yet
+    │
+    └─ 4. UNDERSTAND JUDGMENTS
+       ├─ Read earlier decisions
+       ├─ Ratio decidendi
+       │  → Rule needed to decide
+       └─ Obiter dictum
+          → Extra observation
+                 ↓
+       Give sound legal advice
+```
+
+#### B. Role of legal writing · 5 points
+
+```text
+          LEGAL WRITING
+                │
+                ▼
+       PROFESSIONAL JUDGMENT
+                │
+    ┌───────────┘
+    ├─ 1. TEST EVIDENCE
+    │  ├─ Agreement → conditions
+    │  ├─ Receipt → payment
+    │  └─ Report → no damage
+    │
+    ├─ 2. DRAFT DOCUMENTS
+    │  ├─ Legal notices
+    │  ├─ Contracts
+    │  ├─ Petitions
+    │  ├─ Affidavits
+    │  └─ Written statements
+    │
+    ├─ 3. PREPARE ARGUMENTS
+    │  ├─ Identify the issue
+    │  ├─ Find the legal rule
+    │  ├─ Apply it to the facts
+    │  ├─ Anticipate objections
+    │  └─ Reach a conclusion
+    │
+    ├─ 4. IMPROVE NEGOTIATION
+    │  ├─ Settlement proposals
+    │  ├─ Payment conditions
+    │  ├─ Instalment amounts
+    │  └─ Payment deadlines
+    │
+    └─ 5. ADVISE RESPONSIBLY
+       ├─ Strengths and weaknesses
+       ├─ Legal expenses
+       ├─ Available remedies
+       └─ Chances of settlement
+                  ↓
+          EFFECTIVE ADVOCATE
+```
+
+**Apply both skills to Raj’s case:**
+
+```text
+    Has the deadline passed?
+    ├─ No → no default yet
+    └─ Yes → was Raj paid?
+       ├─ Yes → check the amount
+       └─ No → check the condition
+          and Priya’s defence
+                   ↓
+          Advise on risks and cost
+                   ↓
+          Set out facts and demand
+            ├─ Agreed → settlement
+            └─ Disputed → prepare
+               for a possible suit
 ```
 
 **Hindi trick:** *Baat suno, shart padho, saboot dekho, phir likho.* (Listen, read the condition, check the proof and then write.)
@@ -733,13 +881,58 @@ Create, record, interpret, resolve and enforce. Give settings: Parliament, deali
 
 **Conclusion:** Legal language helps the advocate recognise the right question. Careful writing tests the proposed answer against the law and available evidence before the advocate acts.
 
+### Hindi memory trick · 4 + 5 formula
+
+#### Legal language · 4 points
+
+**Client → Terms → Issues → Judgments**
+
+| Hindi trick | English meaning |
+|---|---|
+| Client ki baat suno | Understand the client |
+| Kanooni shabd samjho | Understand legal terms |
+| Asli mudda pakdo | Identify legal issues |
+| Purane faisle padho | Understand judgments |
+
+#### Legal writing · 5 points
+
+**Evidence → Drafting → Arguments → Negotiation → Advice**
+
+| Hindi trick | English meaning |
+|---|---|
+| Saboot dekho | Examine evidence |
+| Kagaz banao | Draft documents |
+| Daleel taiyaar karo | Prepare arguments |
+| Samjhauta karao | Negotiate a settlement |
+| Salah do | Give legal advice |
+
+**Master Hindi story:** *“Client ki baat suno, shabd samjho, mudda pakdo, purane faisle padho. Phir saboot dekho, kagaz banao, daleel do, samjhauta karao aur salah do.”*
+
+Remember these nine actions and you can reconstruct the entire answer.
+
+**Golden line:** A good advocate is not merely one who knows the law, but one who understands it, interprets it correctly and communicates it effectively.
+
 ### 30-second revision
 
-Listen → interpret → identify the issue → test evidence → draft, argue and advise.
+```text
+        ADVOCATE’S ACUMEN
+                │
+       ┌────────┴────────┐
+       ▼                 ▼
+  LANGUAGE (4)       WRITING (5)
+       │                 │
+    Client            Evidence
+    Terms             Drafting
+    Issues            Arguments
+    Judgments         Negotiation
+                      Advice
+       │                 │
+       └────────┬────────┘
+                ▼
+         Sound judgment
+```
 
-**Golden line:** A skilled advocate knows which fact matters and what evidence can prove it.
-
-**Exam tip:** Show how each skill improves judgment. Simply listing concision, clarity and cogency answers a different question.
+**Exam tip:** This question connects Unit II and Unit III. You can mention the three Cs — **concision, clarity and cogency** — while explaining effective drafting and preparation of arguments. Show how each skill improves judgment. No separate case law needs to be memorised.
 
 [Next: Problems and legal power](#power) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
 
