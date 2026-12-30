@@ -1,0 +1,1553 @@
+<a id="top"></a>
+
+# Legal Language & Legal Writing · Unit I
+
+**General Study of Law**  
+RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
+
+[Paper index](#papers) · [Story and master tree](#sheet) · [Easy-to-confuse questions](#compare) · [Final revision](#recall)
+
+[1.1 Definition](#law) · [1.2 Functions](#functions) · [1.3 Kinds](#kinds) · [1.4 Classification](#classification) · [1.5 Sources](#legislation) · [1.6 Rights and remedies](#rightskinds)
+
+<a id="papers"></a>
+
+## Previous-year questions · Only 2025, 2024 and 2023
+
+| Paper and question | Study heading and answer | Marks |
+|---|---|---|
+| [Winter 2025 · Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.1 · Define law and its functions](#lawfunction) | 5† |
+| [Winter 2025 · Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.5 · Kinds of legislation](#legislation) | 5† |
+| [Winter 2025 · Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.4 · Classification of law](#classification) | 5† |
+| [Winter 2025 · Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.5 · Sources, custom and validity](#sources) | 10 |
+| [Winter 2025 · Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.6 · Remedies and enforcement](#remedies) | 10 |
+| [Winter 2025 · Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.4 · Private and public law](#publicbrief) | 5† |
+| [Winter 2025 · Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [1.4 · Procedural and substantive law](#procedure) | 5† |
+| [November 2024 · Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.6 · Kinds of rights](#rightskinds) | 5† |
+| [November 2024 · Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.1 · Meaning and definition](#law) | 5† |
+| [November 2024 · Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.3 · Moral laws](#moral) | 5† |
+| [November 2024 · Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.4 · Public and private law](#public) | 10 |
+| [November 2024 · Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.2 · Functions in modern society](#functions) | 10 |
+| [November 2024 · Q4(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.3 · Scientific law](#scientific) | 5† |
+| [November 2024 · Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [1.5 · Sources, custom and validity](#sources) | 10 |
+| [November 2023 · Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.5 · Custom as a source](#custom) | 5† |
+| [November 2023 · Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.2 · Modern functions](#functionsbrief) | 5† |
+| [November 2023 · Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.3 · Kinds of law](#kinds) | 5† |
+| [November 2023 · Q2(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.6 · In rem and in personam](#rem) | 5† |
+| [November 2023 · Q2(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.6 · Principal and accessory rights](#accessory) | 5† |
+| [November 2023 · Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.6 · Remedies and enforcement](#remedies) | 10 |
+| [November 2023 · Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.4 · Private and public law](#publicbrief) | 5† |
+| [November 2023 · Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [1.4 · Municipal and international law](#municipal) | 5† |
+
+**How to read the marks:** These are 22 question parts or options, grouped into 19 answers: 4 long and 15 short. **5†** means five marks inferred for study. The papers print ten marks for the whole question, not separate marks for each note or half. Q1 is compulsory, but you choose any two of its options. For a paired question such as Q9, answer both parts if you choose it.
+
+**How to revise:** Read the question and the tree. Use **Next tree** to skip the full answer. To practise writing, use the English **Examination answer** only. The Latin terms and maxims that appear separately in the papers belong to Units IV and V. The topic IDs follow the [searchable syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1), not exam question numbers.
+
+<a id="sheet"></a>
+
+## One-page revision · Raj opens a shop
+
+Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key. The second is a file. He puts the lease, his deposit receipt and his municipal licence in it. At the end of the tenancy, the inspection report joins them. Each paper answers a different question. **This is a fictional memory story.**
+
+```text
+      RAJ OPENS THE SHOP
+              │
+              ▼
+  1.1 What is a legal rule?
+  ├─ Social visit → courtesy
+  └─ Rent due → legal duty
+              ↓
+  1.2 What does law do?
+  ├─ Before trouble → protect
+  └─ After trouble → resolve
+              ↓
+  1.3 What kind of rule?
+  ├─ Gravity → science
+  ├─ Fair dealing → morality
+  └─ Enforceable duty → law
+              ↓
+  1.4 How do we classify it?
+  ├─ Licence → public power
+  ├─ Lease → private promise
+  ├─ Right → substantive
+  └─ Court steps → procedural
+              ↓
+  1.5 Where does a rule come from?
+  Constitution, Acts, precedent
+  and recognised custom
+              ↓
+  1.6 Who owes what to whom?
+  ├─ All → respect ownership
+  └─ Priya → repay if due
+              ↓
+  What relief fits the problem?
+  ├─ Debt → recover money
+  ├─ Blocked path → injunction
+  └─ Public order → review where
+     the law allows it
+```
+
+**Hindi trick:** *Kanoon kya hai? Kya karta hai? Kis tarah ka hai? Kaise baantein? Kahaan se aaya? Haq toota toh kya karein?*  
+**English:** What is law? What does it do? What kinds exist? How is it classified? Where does it come from? What if a right is violated?
+
+### The four full answers
+
+1. [Functions](#functions) · Prevent harm, resolve disputes and support social change.
+2. [Public and private law](#public) · Compare the licensing authority with the landlord.
+3. [Sources and custom](#sources) · Start with all sources. Spend most of the answer on the conditions and examples of custom.
+4. [Remedies](#remedies) · Choose relief according to the wrong, not by listing random sections.
+
+**Reuse without losing marks:** Sources and custom appear in each selected paper, sometimes as a short note. So do public and private law. Remedies have full questions in both 2025 and 2023. These are observed patterns, not a prediction.
+
+[Start the trees](#law) · [Only comparisons](#compare) · [30-second recall](#recall)
+
+---
+
+<a id="law"></a>
+
+> **PYQ · [November 2024 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two):  
+> Meaning and definition of law
+
+## 1.1 · Definition of Law · Meaning and definitions
+
+### What does this question mean?
+
+What makes a rule a law? Explain two views of law and give a simple example.
+
+### Revision tree
+
+**Illustration:** Raj receives two messages. A friend asks him to attend a birthday party. His rent agreement requires him to pay the rent on a fixed date. What makes one obligation different?
+
+```text
+       Raj receives two messages
+                  │
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   Social visit       Rent payment
+        │                   │
+  Social promise      Valid lease
+        ↓                   ↓
+  Friend may be       Legal claim
+  disappointed        may follow
+                  ↓
+      How do jurists explain law?
+      ├─ Austin → command, duty
+      │           and sanction
+      └─ Salmond → principles used
+                    to do justice
+                  ↓
+     Ask: does law recognise it?
+     What legal effect follows?
+```
+
+**Hindi trick:** *Har niyam kanoon nahin.* (Not every rule is a law.)
+
+[Next tree: Define law and its functions](#lawfunction) · [Index](#papers)
+
+### Examination answer · 181 words
+
+Law is a body of rules and principles recognised and applied by the State to regulate conduct, protect rights and settle disputes. It tells people what they may do, what they must do and what they must avoid.
+
+1. **Austin’s view:** John Austin explained positive law (law laid down by a political authority) as a command of the sovereign backed by a sanction (a consequence for disobedience). This view stresses authority and obedience.
+2. **Salmond’s view:** Sir John Salmond described law in terms of the principles recognised and applied by the State in administering justice. This view highlights the work of courts.
+3. **Main features:** Law gives people rights, imposes duties and provides recognised ways of resolving disputes. Some laws also give people powers, such as the power to make a will.
+4. **Example:** Missing a friend’s birthday may cause disappointment. Failure to pay rent due under a valid lease may give the landlord a legal claim. The difference is legal recognition, not the strength of the disappointment.
+
+**Conclusion:** Law provides an accepted standard by which conduct can be judged and disputes can be decided.
+
+### 30-second revision
+
+Definition → Austin → Salmond → features → rent example.
+
+**Golden line:** A rule of law carries legal consequences that a mere social expectation does not.
+
+**Exam tip:** These are paraphrases of the jurists’ views. Do not put quotation marks around them.
+
+[Definition with functions](#lawfunction) · [Next](#lawfunction) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="lawfunction"></a>
+
+> **PYQ · [Winter 2025 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
+> Write short notes on the following (any TWO)  
+> Define Law and its function
+
+## 1.1 · Definition of Law + 1.2 · Functions of law
+
+### What does this question mean?
+
+1. Define law briefly.
+2. Explain what it does in society. The whole short note receives one study allocation.
+
+### Revision tree
+
+**Illustration:** Before Raj opens the shop, he sees a traffic signal, signs a lease and checks the fire rules. Each rule has a different job.
+
+```text
+          What is law?
+       State-recognised rules
+       for conduct and justice
+                 ↓
+       What does law do?
+       ├─ Keep public order
+       │  → traffic signals
+       ├─ Protect legal rights
+       │  → peaceful possession
+       ├─ Fix duties
+       │  → pay agreed rent
+       ├─ Resolve disputes
+       │  → impartial hearing
+       ├─ Provide relief
+       │  → recover money due
+       └─ Promote welfare
+          → safety at work
+                 ↓
+       Rule → duty → remedy
+```
+
+**Hindi trick:** *Pehle matlab, phir kanoon ka kaam.* (Give the meaning first, then explain what law does.)
+
+[Next tree: Functions in modern society](#functions) · [Index](#papers)
+
+### Examination answer · 196 words
+
+Law is a body of rules and principles recognised and enforced by the State to regulate human conduct and administer justice. It protects a person’s interests while placing limits on conduct that may harm others.
+
+**Functions of law**
+
+1. **Maintain order:** Traffic rules tell drivers when to stop and who should give way. Common rules help people act safely together.
+2. **Protect rights:** Law protects life, liberty and property. A person in lawful possession of a shop can seek protection against unlawful interference.
+3. **Fix duties:** Contract law helps parties identify what each has promised to do and the consequences of a breach (failure to perform).
+4. **Settle disputes:** Courts hear both sides, examine evidence and decide claims according to law instead of allowing people to use force.
+5. **Provide remedies:** A person may seek payment of a debt, compensation for loss or an order stopping wrongful conduct.
+6. **Promote welfare:** Safety and consumer protection laws reduce risks and protect people in everyday transactions.
+
+**Example:** If a promised refund is overdue, the tenant may seek payment instead of taking the landlord’s belongings.
+
+**Conclusion:** Law sets standards before a dispute arises and provides a peaceful way to respond when a right is violated.
+
+### 30-second revision
+
+Meaning first. Then order, rights, duties, dispute settlement, remedies and welfare.
+
+**Golden line:** Law guides conduct before a wrong and provides a remedy after it.
+
+**Exam tip:** The paper uses the singular “function”. Explain the main functions briefly rather than spending the whole note on definitions.
+
+[Full functions answer](#functions) · [Next](#functions) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="functions"></a>
+
+> **PYQ · [November 2024 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 1  
+> What are different functions of law in today’s modern society?
+
+## 1.2 · Functions of law in modern society · Full answer
+
+### What does this question mean?
+
+How does law help people live together, protect individual rights, control public power and respond to social change? Give a real example for each function.
+
+### Revision tree
+
+**Illustration:** Follow a customer on the way to Raj’s shop. Traffic rules protect the journey. The purchase creates obligations. A defect raises a question of relief.
+
+```text
+      What happens without rules?
+       Conflict and uncertainty
+                  ↓
+      1. BEFORE a dispute
+      ├─ Order → road rules
+      ├─ Safety → prevent harm
+      ├─ Rights → protect liberty
+      └─ Trade → reliable promises
+                  ↓
+      2. IF a dispute arises
+      ├─ Court hears both sides
+      ├─ Mediation may settle it
+      └─ Remedy fits the wrong
+         ├─ Loss → compensation
+         └─ Threat → stop the act
+                  ↓
+      3. BEYOND one dispute
+      ├─ Check arbitrary power
+      ├─ Protect weaker groups
+      ├─ Support social reform
+      └─ Respond to new technology
+                  ↓
+       Order + justice + welfare
+```
+
+**Hindi trick:** *Pehle bachao, phir suljhao, samaj sudhaaro.* (Prevent harm, settle disputes and improve society.)
+
+[Next tree: Modern functions](#functionsbrief) · [Index](#papers)
+
+### Examination answer · 406 words
+
+Law is a body of rules and principles recognised by the State. Modern society needs law because people share public spaces, enter contracts, use technology and depend on public authorities. Their interests may conflict. Law provides standards for conduct and a peaceful way to decide competing claims.
+
+1. **Maintaining peace and order:** Law restricts violence and provides common rules for everyday activities. Traffic signals, for example, allow strangers to use the same crossing without deciding among themselves who should go first.
+2. **Protecting individual rights:** The law recognises interests such as life, liberty and property. It also places duties on others. A shopkeeper may seek protection against an unlawful attempt to take possession of the shop.
+3. **Preventing wrongdoing:** Safety requirements reduce danger before anyone is injured. Criminal law defines offences and provides punishment after guilt is established. The possibility of punishment may also discourage wrongdoing.
+4. **Settling disputes:** Courts hear opposing claims, examine evidence and give reasons for their decisions. Mediation (settlement with the help of a neutral person) can help parties reach an agreement without a full trial.
+5. **Providing remedies:** A remedy is the legal relief available for a wrong. A court may award compensation for loss or issue an injunction (an order requiring or stopping a particular act). The appropriate remedy depends on the facts.
+6. **Making business predictable:** Contract and property laws help people plan transactions. A tenant can check the rent, the duration of the lease and the terms for return of a deposit before accepting the agreement.
+7. **Controlling public power:** Law gives powers to authorities and limits their use. Article 14 of the Constitution guarantees equality before the law and equal protection of the laws. A public authority cannot act arbitrarily when deciding similar applications.
+8. **Promoting social welfare:** Labour, consumer and public health laws protect people who may be unable to negotiate adequate protection individually. For example, workplace safety duties cannot simply be left to personal goodwill.
+9. **Supporting social change:** Law can challenge discriminatory practices and improve access to opportunities. A legal right becomes more useful when people know how to enforce it and institutions respond to complaints.
+10. **Meeting new needs:** Electronic transactions and online trade raise questions about records, consent and fraud. Law provides ways to address these problems as methods of doing business change.
+
+**Conclusion:** Law helps prevent conflict, settle disputes and protect people against both private wrongdoing and misuse of public power. Its wider purpose is to combine social order with justice.
+
+### 30-second revision
+
+Before trouble: order and prevention. During trouble: settlement and remedies. Beyond it: equality, welfare and reform.
+
+**Golden line:** Law protects society both by preventing wrongs and by providing a fair response when prevention fails.
+
+**Exam tip:** For ten marks, explain why each function matters. A list of headings is too short. For the short-note version, use the next answer instead.
+
+[Short form](#functionsbrief) · [Next](#functionsbrief) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="functionsbrief"></a>
+
+> **PYQ · [November 2023 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two) :  
+> Explain modern functions of Law.
+
+## 1.2 · Functions of law · Short note
+
+### What does this question mean?
+
+What are the most important jobs of modern law? This is a short note rather than the 2024 full question.
+
+### Revision tree
+
+**Illustration:** A customer buys a lamp from Raj. A safety rule operates before the sale. A dispute procedure matters if the lamp is defective.
+
+```text
+         Raj sells a lamp
+                ↓
+      BEFORE: prevent harm
+      ├─ Safety standards
+      └─ Honest product terms
+                ↓
+      DURING: protect rights
+      ├─ Seller supplies goods
+      └─ Buyer pays agreed price
+                ↓
+      AFTER: resolve disputes
+      ├─ Hear both sides
+      └─ Grant suitable relief
+                ↓
+      SOCIETY: wider functions
+      ├─ Control public power
+      └─ Protect public welfare
+```
+
+**Hindi trick:** *Niyam, suraksha, faisla, sudhaar.* (Rules, protection, decision and reform.)
+
+[Next tree: Kinds of law](#kinds) · [Index](#papers)
+
+### Examination answer · 190 words
+
+Law regulates conduct and provides an orderly method of protecting people’s interests. Its main functions in modern society are:
+
+1. **Public order:** Laws against violence and rules for public roads help people live together safely.
+2. **Protection of rights:** Law protects life, liberty and property. It imposes duties on others to respect these interests.
+3. **Prevention of harm:** Safety standards require precautions before an accident occurs. Criminal law also discourages wrongdoing by prescribing punishment for offences.
+4. **Settlement of disputes:** Courts decide competing claims after hearing the parties. People can also resolve suitable disputes through mediation (assisted settlement).
+5. **Legal remedies:** A court may award compensation for loss or order a person to stop unlawful interference with another’s rights.
+6. **Control of government:** Public authorities must act within the powers given to them. Courts can examine unlawful action.
+7. **Social welfare and reform:** Labour and consumer laws protect weaker parties. Equality laws help challenge unfair treatment and discriminatory practices.
+
+**Example:** Consumer law can help a buyer seek suitable relief for defective goods. The availability of the remedy also encourages sellers to maintain standards before any complaint arises.
+
+**Conclusion:** Law maintains order while promoting justice and social welfare.
+
+### 30-second revision
+
+Order, rights, prevention, dispute settlement, relief, control of power and reform.
+
+**Golden line:** Law does more than punish offenders. It protects people and guides everyday dealings.
+
+**Exam tip:** Use a one-sentence definition, then move straight to the functions.
+
+[Full form](#functions) · [Next](#kinds) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="kinds"></a>
+
+> **PYQ · [November 2023 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two) :  
+> Kinds of Law.
+
+## 1.3 · Kinds of Law · Salmond’s eight uses of the word
+
+### What does this question mean?
+
+In what different senses do people use the word “law”? This is different from classifying the branches of a legal system.
+
+### Revision tree
+
+**Illustration:** A glass falls, Raj feels he should apologise, and the law may require compensation if a legal duty was breached. “Law” does not mean the same thing in all three statements.
+
+```text
+        What does “law” mean?
+                  │
+      ┌───────────┴──────────┐
+      ↓                      ↓
+ What happens?         What to do?
+   Scientific           Other uses
+   Gravity                   │
+                             ↓
+   Who or what guides conduct?
+   ├─ Authority → imperative
+   ├─ Conscience → moral
+   ├─ Agreement → conventional
+   ├─ Accepted use → customary
+   └─ Set goal → technical
+                 ↓
+   Which legal community?
+   ├─ States together
+   │  → international law
+   └─ One State’s legal system
+      → civil law in broad sense
+```
+
+**Hindi trick:** *Kudrat, hukm, neeti, samjhauta, riwaaz, tareeka, desh aur duniya.* (Nature, command, morals, agreement, custom, method, country and world.)
+
+[Next tree: Moral laws](#moral) · [Index](#papers)
+
+### Examination answer · 180 words
+
+The word “law” has several meanings. Sir John Salmond distinguished eight kinds. Some describe what happens, while others guide or regulate conduct.
+
+1. **Imperative law:** A command issued by an authority that requires obedience. An example is a binding order to stop at a traffic signal.
+2. **Physical or scientific law:** A statement describing a regular pattern in nature, such as the law of gravitation.
+3. **Natural or moral law:** Principles of right and wrong, such as the duty to act honestly.
+4. **Conventional law:** Rules accepted by agreement, such as the agreed rules of a game.
+5. **Customary law:** Rules that develop through established practice. A custom becomes legally enforceable when the legal system recognises it.
+6. **Practical or technical law:** Rules for achieving a particular result, such as principles followed in constructing a safe bridge.
+7. **International law:** Rules governing relations among States and other subjects of international law.
+8. **Civil law:** In this broad sense, the law of a State, recognised and applied by its courts.
+
+**Conclusion:** The word “law” may refer to a natural pattern, a standard of conduct or an enforceable legal rule.
+
+### 30-second revision
+
+One natural pattern, five sources of guidance and two legal settings. List all eight senses.
+
+**Golden line:** A scientific law describes what happens. A legal rule states what people must, may or must not do.
+
+**Exam tip:** In this list, “civil law” means the law of the land. When contrasted with criminal law, “civil” has a narrower meaning.
+
+[Kinds versus classification](#compare) · [Next](#moral) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="moral"></a>
+
+> **PYQ · [November 2024 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two):  
+> Moral laws
+
+## 1.3 · Moral laws
+
+### What does this question mean?
+
+How do moral duties guide conduct, and when can a court enforce the same duty?
+
+### Revision tree
+
+**Illustration:** Raj promises to visit an ill friend. In another situation, he deliberately lies to induce someone to sign a contract. Both involve honesty or loyalty. Their legal consequences differ.
+
+```text
+        What ought Raj to do?
+                   ↓
+      Honesty, fairness and care
+                   ↓
+        Is there a legal duty?
+          ┌────────┴────────┐
+          ↓                 ↓
+     Moral only       Also a legal
+     in this case         duty
+          │                 │
+   Missed visit      Fraud proved
+          ↓                 ↓
+  Regret, criticism   Legal remedy
+   No claim merely     may follow
+   for being rude
+                   ↓
+    Ask for a legal basis before
+    promising a court remedy.
+```
+
+**Hindi trick:** *Galat hona aur gair-kanooni hona alag hai.* (Something can be morally wrong without being unlawful.)
+
+[Next tree: Scientific law](#scientific) · [Index](#papers)
+
+### Examination answer · 196 words
+
+Moral laws are principles of right and wrong that guide human conduct. They tell us how we ought to behave towards others. Honesty, fairness and keeping promises are familiar examples.
+
+1. **Source:** Moral duties may arise from conscience, reason, religion and the values of a community. They do not depend entirely on an Act of the legislature.
+2. **Object:** They encourage good conduct even where no official is watching and no legal punishment is likely.
+3. **Enforcement:** A person may feel guilt or face social criticism for acting wrongly. A court does not normally grant a remedy merely because conduct is unkind.
+4. **Relation to law:** Moral and legal duties often overlap. Deliberately deceiving someone to obtain money may be morally wrong and may also amount to a legal wrong if its requirements are proved.
+5. **Difference:** A person who breaks a casual promise to visit a friend may act inconsiderately without breaking a legal duty. In contrast, breaking an enforceable promise may give the other party a remedy even if no offence is committed.
+
+**Conclusion:** Morality helps shape law and encourages responsible conduct. A legal claim, however, requires a recognised legal basis as well as proof of the relevant facts.
+
+### 30-second revision
+
+Source → purpose → conscience → overlap with law → difference.
+
+**Golden line:** An act may be both immoral and illegal, but the two ideas are not identical.
+
+**Exam tip:** Do not say that every moral promise is a contract. Use the missed visit to show the distinction.
+
+[Scientific law](#scientific) · [Next](#scientific) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="scientific"></a>
+
+> **PYQ · [November 2024 Q4(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write notes (any two):  
+> Scientific law
+
+## 1.3 · Scientific law
+
+### What does this question mean?
+
+How does a law of nature differ from a legal command? Explain its basis, purpose and method of testing.
+
+### Revision tree
+
+**Illustration:** A display stand collapses and a lamp falls. Science explains the movement. The legal question is whether someone failed to take reasonable care.
+
+```text
+           A lamp falls
+                 │
+       ┌─────────┴─────────┐
+       ↓                   ↓
+  What happened?    Who owed care?
+      SCIENCE              LAW
+       │                   │
+   Observe motion    Identify duty
+   Test the rule    Prove a breach
+   Predict results    Connect harm
+       ↓                   ↓
+    Explanation     Possible claim
+                 ↓
+       What if facts differ?
+       ├─ Science → retest model
+       └─ Law → examine liability
+A fall alone does not prove fault.
+```
+
+**Hindi trick:** *Kudrat batati hai kya hota hai; kanoon batata hai kya karna hai.* (Nature tells us what happens; law tells us what we ought to do.)
+
+[Next tree: Classification of law](#classification) · [Index](#papers)
+
+### Examination answer · 183 words
+
+A scientific law is a statement describing a regular relationship found in nature under stated conditions. It is based on observation, measurement and repeated testing. The law of gravitation is a familiar example.
+
+1. **Descriptive nature:** It describes what happens. It does not order a person to behave in a particular way.
+2. **Basis:** Scientists study facts, test possible explanations and check whether the same pattern appears under similar conditions.
+3. **Application:** A scientific law applies wherever its conditions are satisfied. Its operation does not depend on a legislature passing an Act.
+4. **Purpose:** It helps people understand events and predict results. An engineer can use physical laws to design a safe structure.
+5. **No legal punishment:** A person does not commit an offence by “disobeying” a scientific law. If observations do not fit a prediction, scientists examine the conditions or revise the model.
+
+**Illustration:** Gravity helps explain why a loose sign fell. Whether the shopkeeper was legally responsible depends on a separate inquiry into duty, care and injury.
+
+**Conclusion:** A scientific law describes a natural relationship. A legal rule regulates human conduct and may carry legal consequences.
+
+### 30-second revision
+
+Observation → test → relationship → prediction. No command and no legal penalty.
+
+**Golden line:** Science explains why the sign fell. Law asks whether someone is responsible.
+
+**Exam tip:** A safety regulation based on science is a legal rule. The physical law behind it is a scientific law.
+
+[Moral laws](#moral) · [Next](#classification) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="classification"></a>
+
+> **PYQ · [Winter 2025 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
+> Write short notes on the following (any TWO)  
+> Classification of law
+
+## 1.4 · Classification of Law · Short note
+
+### What does this question mean?
+
+How can one legal system be divided using different tests? State the basis of each division and give examples.
+
+### Revision tree
+
+**Illustration:** A claim for shop rent can be private, civil and municipal at the same time. Each description answers a different question.
+
+```text
+        How do we group law?
+                  │
+   ├─ Whose legal relationship?
+   │  ├─ Public power → public
+   │  └─ Private dealing → private
+   ├─ What kind of proceeding?
+   │  ├─ Private claim → civil
+   │  └─ Offence → criminal
+   ├─ What does the rule do?
+   │  ├─ Sets right → substantive
+   │  └─ Sets steps → procedural
+   └─ Which legal sphere?
+      ├─ Domestic → municipal
+      └─ Between States and others
+         → international
+                  ↓
+    One dispute can fit several
+    groups for different reasons.
+```
+
+**Hindi trick:** *Rishta, mukadma, kaam, seema.* (Relationship, kind of proceeding, function and sphere.)
+
+[Next tree: Public and private law](#public) · [Index](#papers)
+
+### Examination answer · 190 words
+
+Classification of law means arranging legal rules into groups according to a chosen basis. It helps us identify the nature of a dispute and the rules needed to resolve it.
+
+1. **Public and private law:** Public law deals with public powers and duties. Constitutional and administrative law are examples. Private law governs relationships such as those between a landlord and tenant.
+2. **Civil and criminal law:** Civil proceedings usually seek relief such as compensation or recovery of property. Criminal proceedings determine responsibility for an offence and may result in punishment.
+3. **Substantive and procedural law:** Substantive law defines rights, duties and liabilities. Procedural law provides the steps for bringing a claim, hearing evidence and obtaining a decision.
+4. **Municipal and international law:** Municipal law operates within a country’s legal system. International law governs relations among States and other subjects of international law.
+
+**Illustration:** A suit for unpaid rent is a civil dispute governed mainly by private law. The right to payment is substantive. The steps for filing the suit are procedural.
+
+**Conclusion:** These classifications overlap because each uses a different test. A court may need rules from several groups to decide a single matter.
+
+### 30-second revision
+
+Who is involved? What type of proceeding? Right or procedure? Domestic or international?
+
+**Golden line:** One dispute can fall within several classifications at the same time.
+
+**Exam tip:** Do not answer “kinds of legislation” here. That question is about who has authority to make law.
+
+[Kinds of legislation](#legislation) · [Next](#public) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="public"></a>
+
+> **PYQ · [November 2024 Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 1  
+> Explain in detail the concept of public law and private law.
+
+## 1.4 · Public law and private law · Full answer
+
+### What does this question mean?
+
+Explain both branches, their aims, areas and remedies. How do we classify an act when the government is itself a party?
+
+### Revision tree
+
+**Illustration:** Raj meets two people in one afternoon. A municipal officer refuses a licence. Priya refuses to return the shop deposit. Both decisions affect his business, but they raise different legal questions.
+
+```text
+        What is Raj challenging?
+                 │
+        ┌────────┴─────────┐
+        ↓                  ↓
+  Licence refusal     Deposit kept
+        │                  │
+  Power under law      Lease terms
+        ↓                  ↓
+    PUBLIC LAW         PRIVATE LAW
+   Was power used     Was payment
+      lawfully?         due?
+        │                  │
+  Check power,       Check clause,
+  fairness, basis    proof, date
+        ↓                  ↓
+  Review or appeal   Claim payment
+  where available     if money due
+                 ↓
+   If government signed a lease,
+   ask what duty was breached.
+   Identity alone is not the test.
+```
+
+**Hindi trick:** *Sarkari taakat ya niji vaada?* (Public authority or a private promise?)
+
+[Next tree: Private and public law](#publicbrief) · [Index](#papers)
+
+### Examination answer · 405 words
+
+Law can be classified according to the nature of the relationship it regulates. Public law is concerned mainly with public power and duties owed to the community. Private law deals mainly with rights and duties between persons acting in a private capacity.
+
+**A. Public law**
+
+1. **Purpose:** Public law creates powers, sets limits on their use and protects people against unlawful official action. It also deals with conduct treated as an offence against society.
+2. **Main branches:** Constitutional law organises government and protects fundamental rights. Administrative law regulates decisions by public bodies. Criminal law defines offences and provides for punishment.
+3. **Example:** A licensing authority rejects Raj’s application on a ground the governing law does not permit. Raj may challenge the legality of that decision through the available appeal or review procedure.
+4. **Remedies:** A court may set aside an unlawful order or require a public authority to perform a legal duty. A criminal prosecution may result in punishment if guilt is established.
+
+**B. Private law**
+
+1. **Purpose:** Private law helps people arrange their affairs and protects individual interests. It identifies who owes what to whom and what follows when a duty is broken.
+2. **Main branches:** Contract law deals with enforceable promises. Property law governs interests in property. Tort law provides remedies for civil wrongs such as negligence. Family law governs relationships such as marriage and maintenance.
+3. **Example:** Priya promises to return Raj’s security deposit if he hands back the shop undamaged. If the condition is met and the payment date has passed, Raj may claim the amount due.
+4. **Remedies:** A person may seek payment, damages (money awarded as compensation), an injunction (an order to do or stop an act) or another remedy recognised by law.
+
+**C. How to distinguish them**
+
+| Basis | Public law | Private law |
+|---|---|---|
+| Main concern | Lawful exercise of power and public order | Rights and duties in private dealings |
+| Typical dispute | Unlawful refusal of a licence | Breach of a lease |
+| Common result | Review of official action or punishment for an offence | Enforcement of a right or compensation |
+
+The identity of the parties alone is not decisive. A public authority can enter an ordinary commercial contract. Conversely, a private body may perform a public duty. The same event can also have both civil and criminal consequences.
+
+**Conclusion:** Ask what duty has been broken and what relief is claimed. This usually reveals whether the issue belongs mainly to public or private law and helps the person choose the appropriate remedy.
+
+### 30-second revision
+
+Public: power, public duty, review. Private: individual duty, breach, relief. Compare the licence with the lease.
+
+**Golden line:** The nature of the duty matters more than the name of the party.
+
+**Exam tip:** A dispute is not automatically public law because a government body is involved. Use this longer version for 2024 Q2 only.
+
+[Short form](#publicbrief) · [Next](#publicbrief) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="publicbrief"></a>
+
+> **PYQ · [Winter 2025 Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 2  
+> Explain the following:  
+> Private Law and Public Law
+>
+> **PYQ · [November 2023 Q9(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
+> Write notes on :  
+> Public Law and Private Law.
+
+## 1.4 · Private law and public law · Short note
+
+### What does this question mean?
+
+What is the difference between a private obligation and a public duty? Use both definitions, examples and a short comparison.
+
+### Revision tree
+
+**Illustration:** Priya can owe Raj money because of their lease. A municipality can owe Raj a fair decision because of its legal powers and duties.
+
+```text
+      Where does the duty arise?
+                 │
+       ┌─────────┴─────────┐
+       ↓                   ↓
+    Agreement         Public power
+       ↓                   ↓
+    Private law         Public law
+    Rent refund         Licence
+       │                   │
+   Was it due?       Is it lawful?
+       ↓                   ↓
+    Recover debt      Review order
+                 ↓
+    Look at the legal duty,
+    not just who the parties are.
+```
+
+**Hindi trick:** *Kiraya alag, licence alag.* (Rent and a public licence raise different issues.)
+
+[Next tree: Procedural and substantive law](#procedure) · [Index](#papers)
+
+### Examination answer · 183 words
+
+**Private law** governs rights and duties between individuals or organisations acting in a private capacity. It includes contract, property, family law and torts (civil wrongs such as negligence).
+
+**Public law** deals with the organisation and exercise of public power, public duties and the protection of society. Constitutional, administrative and criminal law are important branches.
+
+| Basis | Private law | Public law |
+|---|---|---|
+| Main object | Protect individual interests | Regulate public power and maintain order |
+| Typical example | A landlord refuses a refund due under a lease | An authority refuses a licence unlawfully |
+| Usual relief | Payment, compensation or an injunction | Review of the order or enforcement of a public duty |
+
+**Illustration:** Raj can claim a deposit from Priya by relying on their agreement. If he challenges an unlawful licensing decision, he must show why the authority’s use of power was defective. For instance, he may show that it relied on a condition that the licensing rules do not permit.
+
+**Conclusion:** The distinction depends mainly on the nature of the duty. Government can also enter private contracts, so the presence of a government party alone does not settle the question.
+
+### 30-second revision
+
+Relationship → object → example → relief. For a public body, identify the power used.
+
+**Golden line:** Ask whether the dispute concerns a private obligation or the exercise of public power.
+
+**Exam tip:** This is Q9(a) only. In 2025 pair it with procedure. In 2023 pair it with municipal and international law.
+
+[2025 Q9(b)](#procedure) · [2023 Q9(b)](#municipal) · [Next](#procedure) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="procedure"></a>
+
+> **PYQ · [Winter 2025 Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 2  
+> Explain the following:  
+> Procedural Law and Substantive Law
+
+## 1.4 · Procedural law and substantive law
+
+### What does this question mean?
+
+Which law gives Raj his right to payment, and which law tells him how to claim it?
+
+### Revision tree
+
+**Illustration:** Raj has the agreement in one hand and a draft plaint in the other. One explains why he can claim. The other starts the process of asking a court for relief.
+
+```text
+          Raj wants a refund
+                  │
+        ┌─────────┴────────┐
+        ↓                  ↓
+   WHAT right?       HOW to claim?
+     Substantive       Procedural
+        │                  │
+    Lease duty        File plaint
+    Due date          Give notice
+    Breach           Hear evidence
+        ↓                  ↓
+    Legal basis      Court process
+        └─────────┬────────┘
+                  ↓
+      Court decides the claim
+      and may grant relief.
+```
+
+**Hindi trick:** *Haq kya hai? Haq milega kaise?* (What is the right? How can it be enforced?)
+
+[Next tree: Municipal and international law](#municipal) · [Index](#papers)
+
+### Examination answer · 186 words
+
+**Procedural law** provides the steps through which courts hear disputes and enforce decisions. It deals with matters such as filing a claim, serving notice, conducting a hearing and executing a decree (putting a civil court’s decision into effect).
+
+**Substantive law** defines the rights, duties and liabilities of people. It states what conduct the law requires or prohibits and what legal consequence follows.
+
+| Basis | Procedural law | Substantive law |
+|---|---|---|
+| Main question | How is the claim decided? | What right or duty exists? |
+| Function | Provides the method of enforcement | Provides the legal basis of the claim |
+| Example | Code of Civil Procedure, 1908 | Indian Contract Act, 1872 |
+
+**Illustration:** Priya has not returned a deposit due under an enforceable agreement. Contract law determines whether Raj has a right to payment. The rules for filing a plaint (written civil claim), notifying Priya and hearing the suit concern procedure. Under Section 26 of the Code of Civil Procedure, a suit is ordinarily instituted by presenting a plaint, subject to other prescribed methods.
+
+**Conclusion:** Substantive law supplies the right. Procedural law provides the means of enforcing it. Both are necessary for the administration of justice.
+
+### 30-second revision
+
+What = rights, duties, liabilities. How = file, notify, hear, execute.
+
+**Golden line:** A right and the procedure for enforcing it answer different questions.
+
+**Exam tip:** Use the civil example throughout. These are typical functions of the two Acts, not a claim that every section of either Act belongs to only one category.
+
+[2025 Q9(a)](#publicbrief) · [Next](#municipal) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="municipal"></a>
+
+> **PYQ · [November 2023 Q9(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
+> Write notes on :  
+> Municipal Law and International Law.
+
+## 1.4 · Municipal law and international law
+
+### What does this question mean?
+
+In this comparison, does “municipal” mean town law or the whole domestic legal system? Explain the two systems and how they interact.
+
+### Revision tree
+
+**Illustration:** Raj buys a lamp from Priya in Nagpur. India makes a treaty with another country. A private purchase and an agreement between States raise different issues.
+
+```text
+        What is being governed?
+                  │
+      ┌───────────┴──────────┐
+      ↓                      ↓
+  Within India      Between States
+  Domestic law       International
+  = municipal law         law
+      │                      │
+   Acts, rules,         Treaties,
+   precedents           custom
+      ↓                      ↓
+  Domestic courts    Agreed forums
+                  ↓
+    Need to implement a treaty?
+    Article 253 → Parliament may
+    legislate to give it effect.
+```
+
+**Hindi trick:** *Desh ke andar, deshon ke beech.* (Within a country, and between countries.)
+
+[Next tree: Kinds of legislation](#legislation) · [Index](#papers)
+
+### Examination answer · 186 words
+
+**Municipal law** means the domestic law of a country. It governs persons, institutions and transactions within its legal system. In this comparison the word “municipal” does not mean only the rules of a city corporation.
+
+**International law** regulates relations among States and other international legal persons, such as international organisations. Some international rules also concern individuals.
+
+| Basis | Municipal law | International law |
+|---|---|---|
+| Main setting | A national legal system | The international community |
+| Sources | Constitution, legislation, precedent and recognised custom | Treaties, customary international law and general principles |
+| Enforcement | Domestic courts and authorities | Applicable international procedures, tribunals and national measures |
+
+**Illustration:** A dispute over rent in Nagpur is ordinarily governed by Indian law. A treaty between India and another country concerning a shared river creates obligations at the international level.
+
+**Connection:** Under Article 253 of the Constitution, Parliament can make laws to implement treaties and other international agreements. A treaty obligation between States and a rule that a person may directly enforce in an Indian court are therefore separate questions.
+
+**Conclusion:** Municipal law and international law operate in different settings, but domestic legislation can give practical effect to international obligations.
+
+### 30-second revision
+
+Municipal = domestic. International = relations and obligations at international level. Article 253 connects them.
+
+**Golden line:** In this comparison, municipal law means the law of a country, not merely the law of a municipality.
+
+**Exam tip:** Do not say all treaties automatically override domestic law. Article 253 gives Parliament legislative power.
+
+[2023 Q9(a)](#publicbrief) · [Next](#legislation) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="legislation"></a>
+
+> **PYQ · [Winter 2025 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
+> Write short notes on the following (any TWO)  
+> Kinds of legislation
+
+## 1.5 · Sources of Law · Kinds of legislation
+
+### What does this question mean?
+
+Who made the rule, and where did that person or body get power to make it?
+
+### Revision tree
+
+**Illustration:** An Act authorises a local authority to make market rules. The authority makes a bye-law about stall hours. Can it go beyond the power that the Act gives it?
+
+```text
+       Who made the rule?
+               │
+   ┌───────────┴───────────┐
+   ↓                       ↓
+Primary law          Delegated law
+   │                       │
+Parliament or        Lawful body
+State legislature    under an Act
+   ↓                       ↓
+Constitution        Enabling power
+                           │
+             ┌─────────────┘
+             ↓
+   ├─ Government → rules
+   ├─ Town → bye-laws
+   ├─ Court → procedural rules
+   └─ University → regulations
+             ↓
+   Within the power granted?
+   ├─ Yes → check other limits
+   └─ No → ultra vires
+           (beyond legal power)
+```
+
+**Hindi trick:** *Act se adhikar, adhikar ki seema mein niyam.* (The Act gives power; the rule must stay within it.)
+
+[Next tree: Sources, custom and validity](#sources) · [Index](#papers)
+
+### Examination answer · 186 words
+
+Legislation means making law through an authority competent to do so. It can be classified according to the source of the law-making power.
+
+1. **Primary legislation:** A legislature makes law under its constitutional authority. Acts of Parliament and State Legislatures are examples. Textbooks also use the expression “supreme legislation”. In India, even a legislature must follow the Constitution and act within its powers.
+2. **Subordinate legislation:** An authorised body makes more detailed rules under a power given to it. The enabling law is often called the parent Act. Important forms include:
+   - **Executive:** Government rules made under an Act.
+   - **Municipal:** Local bye-laws regulating matters such as markets.
+   - **Judicial:** Rules of court regulating practice and procedure under lawful authority.
+   - **Autonomous:** Regulations of a university or another self-governing body acting within its legal powers.
+
+Traditional classifications also mention colonial legislation, a historical category.
+
+**Illustration:** A municipality authorised to regulate stall hours must remain within that authority. A rule beyond the granted power may be *ultra vires* (beyond legal power).
+
+**Conclusion:** The distinction depends on whether the body exercises original legislative authority or a power conferred on it for a limited purpose.
+
+### 30-second revision
+
+Primary = legislature under the Constitution. Subordinate = rules within an enabling power.
+
+**Golden line:** The power to fill in details is not a power to rewrite the parent Act.
+
+**Exam tip:** Judicial rule-making is different from precedent. A procedural rule tells people how to file; a decision may state a legal principle.
+
+[Distinguish the three questions](#compare) · [Next](#sources) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="sources"></a>
+
+> **PYQ · [Winter 2025 Q7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · p. 2  
+> Elucidate the various sources of law with special reference to custom as an important source. What are the requisites for a valid custom? Give examples.
+>
+> **PYQ · [November 2024 Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 2 · reprint p. 135  
+> What are the different sources of law? Write detailed note on custom as a source of law.
+
+## 1.5 · Sources of Law · Custom and the conditions for validity
+
+### What does this question mean?
+
+1. Where do courts find legal rules?
+2. How can a practice become a binding custom?
+3. What must be proved? Give an example that works and one that fails.
+
+### Revision tree
+
+**Illustration:** A village cultivator claims a right to graze cattle on common pasture. Raj’s neighbour says, “I let a friend use my yard twice.” Do these situations show the same kind of right?
+
+```text
+     Where can a rule come from?
+     ├─ Constitution
+     ├─ Acts and valid rules
+     ├─ Binding precedent
+     └─ Recognised custom
+                  ↓
+     Is a practice binding?
+     ├─ Long and continuous?
+     ├─ Uniform and certain?
+     ├─ Followed as a right?
+     ├─ Peaceful and reasonable?
+     ├─ Consistent with law and
+     │  public policy?
+     └─ Shown to apply here?
+                  ↓
+       Evidence of an established
+           rule for this group?
+        ┌─────────┴─────────┐
+        ↓                   ↓
+   If established       Permission
+   Local grazing       on two days
+   may qualify         Not enough
+```
+
+**Hindi trick:** *Purana, lagataar, saaf, haq se, jaayaz, sabit.* (Long-standing, continuous, certain, followed as of right, lawful and proved.)
+
+[Next tree: Custom as a source](#custom) · [Index](#papers)
+
+### Examination answer · 406 words
+
+A source of law is an authority or recognised practice from which a legal rule is derived. A court must identify both the rule and the reason why that rule governs the particular dispute.
+
+**A. Main sources of law**
+
+1. **Constitution:** It establishes the main organs of government, distributes powers and protects fundamental rights. Other laws must conform to it.
+2. **Legislation:** Parliament and State Legislatures enact laws. Rules and regulations made under lawful authority supply details within the limits of the enabling law.
+3. **Judicial precedent:** The legal principle necessary to decide an earlier case can guide later cases. Under Article 141, the law declared by the Supreme Court binds all courts in India.
+4. **Custom:** A settled practice may acquire the force of law. Article 13(3)(a) includes a custom or usage having the force of law within the meaning of law for that Article.
+5. **Other aids:** Courts may consult legal writings and principles of justice, equity and good conscience where appropriate. These cannot override binding law.
+
+**B. Custom as a source**
+
+A habit is something people often do. A legal custom is a practice that the relevant group treats as binding and the law recognises. It may operate in a locality, community or family. Its value lies in recognising settled expectations developed through experience.
+
+**C. Requisites of a valid custom**
+
+1. **Long usage:** The practice must be established over a sufficiently long period. There is no single number of years for every Indian custom.
+2. **Continuity and uniformity:** Similar situations should have been dealt with consistently. Isolated examples are insufficient.
+3. **Certainty:** The rule, the people covered and the circumstances of its application must be identifiable.
+4. **Binding character:** People must follow it as a matter of right or obligation, not simply because someone grants permission.
+5. **Peaceful and reasonable use:** The practice should reflect settled acceptance and must not be oppressive or unreasonable.
+6. **Legality:** It cannot override a controlling statute unless the law itself saves the custom. It must not offend public policy.
+7. **Proof:** The person relying on a disputed custom ordinarily has to establish its existence and its application to the parties.
+
+**Examples:** Section 18 of the Indian Easements Act, 1882 illustrates a local grazing right enjoyed by village cultivators under custom. By contrast, a neighbour who twice allowed cattle into a private field has not, for that reason alone, created a binding custom.
+
+**Conclusion:** Repetition supplies evidence of practice. Legal recognition depends on its certainty, binding character, lawfulness and proof.
+
+### 30-second revision
+
+Constitution, legislation, precedent, custom. For custom: age, continuity, certainty, right, reasonableness, legality and proof.
+
+**Golden line:** A habit becomes a legal custom only when it has the force of a binding rule.
+
+**Exam tip:** This is the shared full answer for both papers. The 2025 wording specifically calls for requisites and examples. Do not spend the whole answer describing legislation.
+
+[Short custom answer](#custom) · [Optional case](#authority) · [Next](#custom) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="custom"></a>
+
+> **PYQ · [November 2023 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two) :  
+> Custom becomes important source of Law Explain.
+
+## 1.5 · Custom as a source of law · Short note
+
+### What does this question mean?
+
+Why can a community practice matter in court? Explain when it is a custom rather than a favour.
+
+### Revision tree
+
+**Illustration:** Suppose Priya sometimes lets Raj use her private yard. Occasional permission does not by itself establish a customary right.
+
+```text
+      A practice is repeated
+                 ↓
+       Is it clear and settled?
+       ├─ No → habit or incident
+       └─ Yes → as of right?
+          ├─ No → permission only
+          └─ Yes → check further
+                    ↓
+          Long and uniform use?
+          Reasonable and lawful?
+          Proved for this group?
+                    ↓
+          If requirements are met
+          → custom may be binding
+                    ↓
+          Example: grazing right
+          under a village custom
+```
+
+**Hindi trick:** *Aadat alag, haq se chala riwaaz alag.* (An ordinary habit differs from a practice followed as a right.)
+
+[Next tree: Kinds of rights](#rightskinds) · [Index](#papers)
+
+### Examination answer · 193 words
+
+Custom is an established practice that a community or group accepts as binding and that the legal system recognises. Many rules developed through repeated dealings before they were written into legislation.
+
+1. **Importance:** Custom reflects practical experience. It can protect settled expectations in matters such as the use of common land.
+2. **Kinds:** A custom may be general or limited to a particular locality, community or family.
+3. **Conditions:** It must be sufficiently old, continuous, uniform and certain. People should follow it as a matter of right or duty, not merely as a favour. It must be reasonable and consistent with controlling law and public policy.
+4. **Proof:** A person relying on a disputed custom ordinarily has to show that it exists and applies to the parties concerned.
+
+**Illustration:** Section 18 of the Indian Easements Act, 1882 gives the example of cultivators using common pasture under a village custom. An occasional invitation to graze cattle on private land is different.
+
+**Conclusion:** Custom is important because law can recognise an established community practice without treating every repeated act as a legal right. The key is the difference between a practice accepted as binding and one dependent on permission.
+
+### 30-second revision
+
+Practice → accepted duty → lawful and certain → established by proof.
+
+**Golden line:** Permission on a few occasions does not by itself create a customary right.
+
+**Exam tip:** This five-mark question is about custom itself. Do not use half the answer listing every source of law.
+
+[Full sources answer](#sources) · [Next](#rightskinds) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="rightskinds"></a>
+
+> **PYQ · [November 2024 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two):  
+> Kinds of Rights
+
+## 1.6 · Rights and Remedies · Kinds of rights
+
+### What does this question mean?
+
+What is a legal right? Show how the same right can be classified by the person bound, the kind of duty or the interest protected.
+
+### Revision tree
+
+**Illustration:** Raj owns a camera and is owed a deposit. The duty not to interfere with his camera is different from Priya’s duty to pay him.
+
+```text
+        How can rights be grouped?
+                     │
+     ├─ WHO owes the duty?
+     │  ├─ All → in rem
+     │  └─ Priya → in personam
+     ├─ WHAT must they do?
+     │  ├─ Act → positive
+     │  └─ Refrain → negative
+     ├─ WHAT interest?
+     │  ├─ Property → proprietary
+     │  └─ Reputation → personal
+     ├─ DOES it support another?
+     │  ├─ Debt → principal
+     │  └─ Security → accessory
+     └─ WHEN is it acquired?
+        ├─ Already fixed → vested
+        └─ Uncertain event
+           → contingent
+```
+
+**Hindi trick:** *Kis par, kya karna, kis cheez ka, kis sahare, kab?* (Who is bound, what must they do, what interest, what support, and when?)
+
+[Next tree: In rem and in personam](#rem) · [Index](#papers)
+
+### Examination answer · 179 words
+
+A legal right is an interest or claim recognised and protected by law. Rights can be grouped in different ways according to the question being asked.
+
+1. **Rights in rem and in personam:** A right in rem operates against people generally, as with ownership of a camera. A right in personam operates against a particular person, as with a debt.
+2. **Positive and negative rights:** A positive right requires another person to act, for example to pay rent. A negative right requires others to refrain from interference, such as trespass.
+3. **Proprietary and personal rights:** Proprietary rights concern property or economic interests. Personal rights protect interests such as bodily safety and reputation.
+4. **Principal and accessory rights:** The right to recover a loan is the main right. A right over goods pledged as security supports that claim.
+5. **Vested and contingent rights:** A vested right is already acquired, even if enjoyment comes later. A contingent right depends on an uncertain event.
+
+**Conclusion:** These categories can overlap. Raj’s right to recover money from Priya can be both a positive right and a right in personam.
+
+### 30-second revision
+
+Against whom? Act or refrain? Which interest? Main or supporting? Fixed or conditional?
+
+**Golden line:** The same legal right can belong to several groups because each group uses a different test.
+
+**Exam tip:** A personal right, as contrasted with a proprietary right, is not another name for every right in personam.
+
+[Compare the rights](#rem) · [Next](#rem) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="rem"></a>
+
+> **PYQ · [November 2023 Q2(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
+> Explain :  
+> Rights in Rem and Rights in Personam.
+
+## 1.6 · Rights in rem and rights in personam
+
+### What does this question mean?
+
+Who must respect Raj’s ownership, and who must return his deposit? Compare the people bound by the two duties.
+
+### Revision tree
+
+**Illustration:** Raj owns his camera. Priya owes him a refund. A stranger must not take the camera but does not have to pay Priya’s debt.
+
+```text
+         Two rights of Raj
+                 │
+       ┌─────────┴─────────┐
+       ↓                   ↓
+    His camera        Refund due
+       │                   │
+  Who must not       Who must pay?
+  interfere?               │
+       ↓                   ↓
+   Everyone              Priya
+   generally               │
+       ↓                   ↓
+   IN REM            IN PERSONAM
+       │                   │
+   No stranger       A stranger is
+   may steal it     not the debtor
+```
+
+**Hindi trick:** *Camera sabse bachana; paise Priya se lena.* (Everyone must respect the camera; collect the debt from Priya.)
+
+[Next tree: Principal and accessory rights](#accessory) · [Index](#papers)
+
+### Examination answer · 190 words
+
+Rights in rem and rights in personam are distinguished by identifying the persons against whom the right operates.
+
+1. **Right in rem (against people generally):** It protects an interest against interference by others. Ownership is the usual example. If Raj owns a camera, people generally must respect his ownership. He does not need a separate agreement with every stranger.
+2. **Right in personam (against a particular person or persons):** It arises when an identifiable person owes a particular duty. If Priya must repay Raj’s deposit, he can demand payment from her, not from every member of the public.
+
+| Basis | In rem | In personam |
+|---|---|---|
+| Persons bound | People generally | A specified person or group |
+| Usual duty | Do not interfere | Perform or refrain from a particular act |
+| Example | Ownership of the camera | Right to recover the deposit |
+
+**Illustration:** If a stranger takes Raj’s camera, Raj may proceed against the wrongdoer. That does not turn his ownership into a right against that person alone. Similarly, Raj cannot demand the deposit from that stranger merely because the stranger is able to pay.
+
+**Conclusion:** Identify who originally owed the duty, not just who is named in a lawsuit.
+
+### 30-second revision
+
+In rem → everyone generally. In personam → the person or persons who owe the duty.
+
+**Golden line:** A right may bind people generally even though only one wrongdoer is sued.
+
+**Exam tip:** The question is about rights. Do not replace the answer with a discussion of judgments in rem. Pair this with Q2(b).
+
+[2023 Q2(b)](#accessory) · [Next](#accessory) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="accessory"></a>
+
+> **PYQ · [November 2023 Q2(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 2 · reprint p. 133  
+> Explain :  
+> Principal and Accessory rights.
+
+## 1.6 · Principal and accessory rights
+
+### What does this question mean?
+
+Which claim exists independently, and which right is held as security for it? Explain what happens when the amount secured is fully paid.
+
+### Revision tree
+
+**Illustration:** Separate illustration: Raj lends Aman ₹8,000. Aman hands over his camera as security for this loan alone. Raj does not become the camera’s owner.
+
+```text
+       Raj lends Aman ₹8,000
+                 │
+       ┌─────────┴─────────┐
+       ↓                   ↓
+   Loan claim        Camera pledge
+   PRINCIPAL            ACCESSORY
+   Main right        Supports debt
+       │                   │
+       └─────────┬─────────┘
+                 ↓
+      All secured sums paid?
+        ├─ Yes → return camera
+        └─ No → default?
+           ├─ No → await due date
+           └─ Yes → legal options
+              ├─ Sue, keep pledge
+              └─ Sell after
+                 reasonable notice
+```
+
+**Hindi trick:** *Karz mukhya, girvi sahara.* (The debt is the main claim. The pledge supports it.)
+
+[Next tree: Remedies and enforcement](#remedies) · [Index](#papers)
+
+### Examination answer · 189 words
+
+**Principal right:** A principal right is the main right, which can exist independently. When Raj lends Aman ₹8,000, Raj has a right to repayment according to the loan terms. This right can exist without any security.
+
+**Accessory right:** An accessory right supports or secures another right. If Aman delivers a camera to Raj as security for the loan, a pledge is created. Raj’s right to retain the camera as security supports the repayment claim.
+
+| Basis | Principal right | Accessory right |
+|---|---|---|
+| Purpose | Main benefit claimed | Protection of the main claim |
+| Dependence | Can exist independently | Depends on the secured obligation |
+| Example | Recover ₹8,000 | Retain the pledged camera |
+
+**Effect of payment:** If the camera secures this loan alone and all secured amounts are paid, Raj must return it. Default does not automatically make Raj the owner. Under Section 176 of the Indian Contract Act, 1872, a sale of pledged goods requires reasonable notice to the borrower who pledged them. If the lawful sale brings more than the amount due, the surplus must be paid to the borrower.
+
+**Conclusion:** The debt is the principal claim. The pledge is a means of securing that claim.
+
+### 30-second revision
+
+Debt without security is possible. Security exists to protect the underlying claim.
+
+**Golden line:** A pledge gives the lender security, not automatic ownership of the goods.
+
+**Exam tip:** Principal here means the main right. It does not mean a principal in a relationship of principal and agent.
+
+[2023 Q2(a)](#rem) · [Next](#remedies) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="remedies"></a>
+
+> **PYQ · [Winter 2025 Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · p. 2  
+> Rights are the cornerstone of any legal system, but they are meaningless unless there are ways to enforce them when they are violated. In the light of this statement, explain the various remedies available under law.
+>
+> **PYQ · [November 2023 Q8](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 10 marks** · PDF p. 2 · reprint p. 133  
+> Elaborate the remedies available in Law.
+
+## 1.6 · Rights and Remedies · Remedies available under law
+
+### What does this question mean?
+
+1. Why is a right of little practical use without a remedy?
+2. Which remedy fits a money claim, a threatened wrong, a disputed right or unlawful public action?
+
+### Revision tree
+
+**Illustration:** Raj wants his deposit, protection against a blocked entrance and review of a licence refusal. Each problem points to a different remedy. They are alternatives, not compulsory stages.
+
+```text
+        What does Raj need?
+                 │
+   ├─ Money already due?
+   │  └─ Recover the debt
+   ├─ Loss caused by a wrong?
+   │  └─ Damages if proved
+   ├─ Property wrongfully held?
+   │  └─ Recover possession
+   ├─ Prevent or undo an act?
+   │  ├─ Stop → injunction
+   │  └─ Require → mandatory order
+   ├─ Actual performance?
+   │  └─ Check statutory limits
+   ├─ Clarify a disputed right?
+   │  └─ Declaration
+   ├─ Problem in a document?
+   │  ├─ Correct → rectification
+   │  └─ Set aside if justified
+   └─ Unlawful public action?
+      ├─ Article 32 → Part III
+      └─ Article 226 → wider writs
+         if conditions are met
+```
+
+**Hindi trick:** *Paisa, kabza, rok, kaam, ghoshna, sudhaar, writ.* (Money, possession, prevention, performance, declaration, correction and writ.)
+
+[Next tree: Quick comparisons](#compare) · [Index](#papers)
+
+### Examination answer · 441 words
+
+A legal right protects an interest recognised by law. A remedy is the relief available when that right is violated or threatened. The maxim *ubi jus ibi remedium* means “where there is a right, there is a remedy”. The appropriate relief depends on the right, the wrong and the procedure provided by law.
+
+**A. Civil remedies**
+
+1. **Recovery of money and damages:** A creditor can claim money already due. Damages compensate for loss caused by a wrong. Under Section 73 of the Indian Contract Act, 1872, compensation for breach covers loss arising naturally or known to be likely when the contract was made, not remote or indirect loss.
+2. **Recovery of possession:** A person entitled to possession may seek the return of property wrongfully withheld. The Specific Relief Act, 1963 provides remedies for recovery of immovable and movable property.
+3. **Injunction:** A court may restrain a threatened or continuing wrong. A temporary injunction operates for a limited period or until further orders. A final injunction can permanently restrain the act. A mandatory injunction requires a positive step, such as removing an unlawful obstruction.
+4. **Specific performance:** The court directs a party to perform the contract itself. Section 10 of the Specific Relief Act requires enforcement subject to Section 11(2), Section 14 and Section 16. For example, a court cannot compel a singer to perform where the contract depends on that person’s unique skill.
+5. **Declaration:** A court may declare a person’s legal status or right to property when it is denied. A person able to seek necessary further relief should not omit it and ask only for a declaration.
+6. **Other relief:** Rectification corrects a written instrument that fails to express the parties’ real intention because of fraud or mutual mistake. Rescission sets aside a contract on recognised grounds. Cancellation may remove a document that is void (without legal effect) or voidable (liable to be set aside) and threatens serious injury.
+
+**B. Constitutional and other remedies**
+
+Article 32 enables a person to approach the Supreme Court to enforce fundamental rights. Article 226 empowers High Courts to issue writs for fundamental rights and other legal purposes. For example, *habeas corpus* tests the legality of detention. *Mandamus* can require performance of a public duty.
+
+Special laws may provide complaints, appeals or compensation. A criminal prosecution deals with an offence and may lead to punishment. It does not automatically recover a private debt.
+
+**Illustration:** Raj can claim his unpaid deposit. If someone unlawfully blocks his right of way, an injunction may be more useful than money.
+
+**Conclusion:** A remedy gives practical effect to a right. The claimant must choose relief suited to the injury and establish the required legal grounds.
+
+### 30-second revision
+
+Debt or loss? Possession or prevention? Performance or declaration? Is a writ available for a public duty?
+
+**Golden line:** The remedy must fit the injury. Money cannot always prevent a continuing wrong.
+
+**Exam tip:** The 2025 question needs the link between the right and enforcement. The 2023 question needs the same remedies. Neither grants an automatic right to every form of relief.
+
+[Which remedy?](#compare) · [Next](#compare) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="compare"></a>
+
+## Questions that look alike · Read the exact noun
+
+```text
+      The question says “kinds”
+                ↓
+           Kinds of WHAT?
+   ├─ Law → eight meanings
+   │  Science, morals, custom…
+   ├─ Legislation → who made it?
+   │  Primary or subordinate
+   └─ Rights → who is bound?
+      What duty? Which interest?
+                ↓
+    If it says “classification”
+    ├─ Public or private?
+    ├─ Civil or criminal?
+    ├─ Substance or procedure?
+    └─ Domestic or international?
+```
+
+| Paper | First part | Second part |
+|---|---|---|
+| Winter 2025 Q9 | [Private and public](#publicbrief) | [Procedure and substance](#procedure) |
+| November 2023 Q9 | [Public and private](#publicbrief) | [Municipal and international](#municipal) |
+| November 2023 Q2 | [Everyone or a particular person](#rem) | [Main right or security](#accessory) |
+
+**Hindi trick:** *Haq kis se? Hisaab kis baat ka?* (Who owes the duty? What is the basis of the claim?) A debt claim can be both **in personam** (against the debtor) and **principal** (the main claim). Those labels answer different questions.
+
+### Which remedy will actually help?
+
+| What happened? | Relief to consider | What must be checked? |
+|---|---|---|
+| Priya has not returned Raj’s deposit | Recovery of money due | Refund condition, deadline and payment record |
+| A delivery breach caused loss | Damages | Link to the breach and whether the loss is too remote |
+| Someone is about to block a lawful passage | Preventive injunction | Right of way and threatened interference |
+| A barrier already blocks it | Mandatory injunction | Whether removal is necessary and enforceable |
+| A written agreement records both parties’ intention incorrectly | Rectification | Fraud or mutual mistake and the real intention |
+| An official refuses to perform a legal public duty | Appropriate appeal or writ | Nature of duty, forum and other available remedies |
+
+These are possible forms of relief. A claimant must still satisfy the legal conditions. **The debt itself is not the same as compensation for further loss.**
+
+<a id="authority"></a>
+
+## Optional case for 1.5 · What must a party prove?
+
+None of the selected Unit I questions demands a named judgment. For a custom question, the statutory grazing example and the contrast with permission are easier to reproduce. If you want one authority for the general test, use [*Thakur Gokalchand v. Parvin Kumari*, AIR 1952 SC 231](https://indiankanoon.org/doc/1388066/).
+
+1. **Facts:** A man claimed property left by Ram Piari. He said he was her husband and relied on a succession custom to claim priority over her daughter.
+2. **Judgment:** The Supreme Court dismissed the appeal because the alleged marriage had not been clearly established. It expressly left the specific custom issue undecided.
+3. **Principle:** In discussing the general rules of proof, the Court explained that a person relying on a custom must establish it and show that it governs the parties. Long, consistent acceptance matters. The strict English test of use beyond living memory is not applied mechanically in India.
+
+```text
+        He claims as husband
+                  ↓
+       Marriage clearly proved?
+       ├─ No → appeal dismissed
+       │       in this case
+       └─ If yes → next inquiry:
+          Was the custom proved
+          and did it apply here?
+          The Court did not decide
+          that particular issue.
+```
+
+**Avoid this error:** Do not write that the Supreme Court finally declared this particular custom invalid. The actual reason for dismissal was the failure to establish the marriage.
+
+<a id="recall"></a>
+
+## Final revision · Open Raj’s file once more
+
+| Study ID | One thing to remember | Jump to answers |
+|---|---|---|
+| 1.1 | Social invitation or enforceable obligation? | [Definitions](#law) · [With functions](#lawfunction) |
+| 1.2 | Prevent harm, settle disputes, promote welfare. | [10 marks](#functions) · [5 marks](#functionsbrief) |
+| 1.3 | Gravity explains a fall. Morality asks what was right. | [Eight kinds](#kinds) · [Moral](#moral) · [Scientific](#scientific) |
+| 1.4 | Licence versus lease. What right versus how to enforce. | [Classification](#classification) · [Long answer](#public) · [Paired notes](#compare) |
+| 1.5 | An Act gives power. A custom needs settled acceptance, legal validity and proof. | [Legislation](#legislation) · [Sources](#sources) · [Custom](#custom) |
+| 1.6 | All respect ownership. A debtor owes payment. Security supports a debt. | [Rights](#rightskinds) · [In rem](#rem) · [Accessory](#accessory) · [Remedies](#remedies) |
+
+**Last line:** *Haq pehchaano, saboot dekho, sahi upaay chuno.* (Identify the right, check the proof and choose suitable relief.)
+
+[Paper index](#papers) · [Master tree](#sheet) · [First answer](#law)
+
+## Source notes
+
+1. [Syllabus, Unit I](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1) · [original scan, printed p. 32](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.pdf). The only papers used are linked above and with each answer. Only Winter 2025 identifies the CBCS NEP scheme. The two November reprints do not state a scheme. Question spacing and punctuation are lightly standardised.
+2. [Modern Law College, Jurisprudence](https://modernlawcollege.ac.in/wp-content/uploads/2022/04/Jurisprudence-Dr.-Ananya-Bibave.pdf) · PDF pp. 13–14 (definitions), 20 (kinds), 51 (legislation), 101 (custom) and 384 (rights). [Rama University, kinds of law, pp. 3–6](https://ramauniversity.ac.in/online-study-material/law/llm/IISemester/LawandJusticeCommonforAll/Lecture-7.pdf#page=3) · [classification of rights, p. 3](https://ramauniversity.ac.in/online-study-material/law/llb/iiisemester/jurisprudence/lecture-27.pdf#page=3) · [INFLIBNET, What are Rights?, sections 4.6–4.8](https://ebooks.inflibnet.ac.in/hrdp02/chapter/what-are-rights).
+3. **Constitution of India:** [Article 13, custom](https://indiankanoon.org/doc/134715/) · [Article 14, equality](https://indiankanoon.org/doc/367586/) · [Article 141, precedent](https://indiankanoon.org/doc/882644/) · [Article 246, legislative subjects](https://indiankanoon.org/doc/77052/) · [Article 253, international agreements](https://indiankanoon.org/doc/741672/). See also [Article 38 of the Statute of the International Court of Justice](https://icj-cij.org/statute) for sources applied by that Court.
+4. **Civil and public remedies:** [Article 32](https://indiankanoon.org/doc/981147/) · [Article 226](https://indiankanoon.org/doc/1712542/) · [Supreme Court discussion of public duties](https://indiankanoon.org/doc/261493/) · [Code of Civil Procedure, Section 26](https://indiankanoon.org/doc/119152574/) · [Indian Contract Act, Sections 10, 73 and 172–177](https://indiankanoon.org/doc/171398/).
+5. **Specific relief:** [Specific Relief Act, 1963, Sections 5, 7, 26, 27, 31, 34 and 36–39](https://indiankanoon.org/doc/1671917/). Read the original text with the [2018 amending Act, especially Sections 3, 5 and 7](https://indiankanoon.org/doc/123536774/) for current Sections 10, 14 and 16. Do not rely on the old wording of Section 10.
+6. **Custom:** [Indian Easements Act, Section 18](https://indiankanoon.org/doc/82950642/) gives the grazing illustration. [Hindu Marriage Act, Section 3(a)](https://indiankanoon.org/doc/166195/) is a familiar statutory example of a custom test in its own field. It is not a general code governing every custom.
+
+Word counts include answer labels and table text, not questions, list numbers, trees or revision material. The word targets are for practice, not official university limits.
+
+[Back to the top](#top)

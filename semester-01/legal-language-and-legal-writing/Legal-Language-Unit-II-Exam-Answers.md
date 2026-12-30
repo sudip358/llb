@@ -1,0 +1,779 @@
+<a id="top"></a>
+
+# Legal Language & Legal Writing · Unit II
+
+**Characteristics of Legal Language**  
+RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
+
+[Paper index](#papers) · [Raj’s shop agreement](#sheet) · [2.1 Meaning](#meaning) · [2.2 Scope](#scope) · [2.3 Problems](#power) · [Final recall](#recall)
+
+<a id="papers"></a>
+
+## Previous-year questions · 2025, 2024 and 2023 only
+
+| Paper and question | Study heading | Marks |
+|---|---|---|
+| [Winter 2025 · Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [2.1 + 2.2 · Meaning, importance and use](#meaning) | 10 |
+| [Winter 2025 · Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [2.3 · Problems and legal power](#power) | 10 |
+| [November 2024 · Q4(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [2.3 + IV · Patent and latent ambiguity](#ambiguity) | 5† |
+| [November 2024 · Q4(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [2.1 · Characteristics](#features) | 5† |
+| [November 2024 · Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [2.3 · Problems and plain English](#plain) | 10 |
+| [November 2023 · Q1(d)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [2.1 · Old English and French words](#words) | 5† |
+| [November 2023 · Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [2.2 · Scope and domain](#scope) | 10 |
+| [November 2023 · Q4](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [2.2 + III · An advocate’s acumen](#advocate) | 10 |
+
+**Marks:** 5 full questions and 3 short-note options. **5†** means five marks for study, inferred from “any two” for ten marks. The papers do not print a separate mark for each note. November 2023 Q1 was compulsory, but option (d) was a choice. In November 2024, Q4(a) and (c) are two options under one question.
+
+**Where the topics belong:** [2.1–2.3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-2) follow the study numbering in the repository. The university scan lists the three topics as bullets. The advocate question also uses Unit III. The ambiguity option is listed under [Unit IV, 4.6–4.7](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-4) and is included here to explain a problem in 2.3. Each question or option appears once in the count.
+
+<a id="sheet"></a>
+
+## One-page revision · What did Priya actually promise?
+
+**Start with two answers:** [2025 Q2](#meaning) covers meaning, importance and use. [2025 Q3](#power) covers the problems. Read [2024 Q5](#plain) for the extra step: how to rewrite difficult language without changing what it means.
+
+### Raj finds three different promises
+
+Raj has paid Priya a ₹10,000 deposit for a shop. Before signing, he reads three possible versions of clause 4. Only the last one is their final agreement. This is a fictional example.
+
+1. **“Priya may refund the deposit.”** Raj asks, *“Paise dene hi hain ya marzi hai?”* (Must she pay or is it her choice?) “May” suggests a choice here.
+2. **“Priya must refund the deposit soon.”** Raj asks, *“Dena toh hai, par kab?”* (She must pay, but when?) “Must” states the duty. “Soon” leaves the date uncertain.
+3. **“If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.”** Raj underlines the condition and circles the date. He keeps the receipt and the signed inspection report.
+
+**Why two documents?** The receipt proves that Raj paid. The inspection report helps prove that the shop was undamaged. One does not prove the other.
+
+```text
+     RAJ READS CLAUSE 4
+              │
+              ▼
+    2.1 What does it mean?
+    Priya must pay Raj if
+    the shop is undamaged.
+              │
+              ▼
+    2.2 Where is it used?
+    Agreement → notice
+    Claim → court order
+              │
+              ▼
+    2.3 What can go wrong?
+    “May” or “must”?
+    “Soon” or a fixed date?
+              │
+              ▼
+    Check who owes what,
+    when and on what terms.
+```
+
+**Hindi trick:** *Kya matlab? Kahaan kaam? Kahaan dikkat?* (What does it mean? Where is it used? Where can it go wrong?)
+
+| If the question asks… | Give this answer |
+|---|---|
+| Meaning | What legal language is. |
+| Importance | Why we need it: rights, duties, proof and remedies. |
+| Characteristics | What it looks like: precise, formal, consistent and structured. |
+| Scope and domain | What it does and where people use it. |
+| Problems | What makes the words difficult and who is affected. |
+| Plain English | Identify each problem, show how to fix it and preserve the legal effect. |
+| Acumen | Show how a lawyer spots the issue, tests proof and gives sound advice. |
+
+**Do not learn eight essays by heart.** The section headed “Examination answer” is what you can write. For revision, read each tree and Hindi cue before the answer. Use the “Next tree” links to skip the long answers. None of these questions requires a named judgment. Use the same shop example wherever it fits.
+
+[Start with 2025 Q2](#meaning) · [Compare the two problems questions](#contrast) · Short notes: [features](#features), [word history](#words), [ambiguity](#ambiguity)
+
+---
+
+<a id="meaning"></a>
+
+> **PYQ · [Winter 2025 Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · PDF p. 1  
+> Explain the term “Legal Language”. What is the importance of this language? Explain its scope and domain.
+
+## 2.1 · Meaning of Legal Language + 2.2 · Scope and Domain
+
+### What does this question mean?
+
+1. What is legal language? Give one example of a word with a special meaning.
+2. Why do people need it?
+3. Where and how is it used? This question covers two syllabus points in one ten-mark answer.
+
+### Revision tree
+
+**Example:** Raj’s receipt proves he paid. It does not tell him whether the deposit is refundable. For that, he needs the terms of the agreement.
+
+```text
+     Raj asks: will I be paid?
+                  │
+                  ▼
+      A. WHAT DO THE WORDS DO?
+       ├─ Make a rule
+       ├─ Explain its meaning
+       └─ Apply it to facts
+                  ↓
+       B. WHY DOES IT MATTER?
+       ├─ Raj: right to a refund
+       ├─ Priya: duty to pay
+       ├─ Terms: ₹10,000 by 5 June
+       ├─ Proof: signed agreement
+       └─ Dispute: court can check
+                  ↓
+       C. WHERE IS IT USED?
+       ├─ Parliament → Acts
+       ├─ Shop → agreement
+       ├─ Lawyer → advice, notice
+       ├─ Court → claim and order
+       └─ Public office → licence
+                  ↓
+       Check the condition too:
+       did Raj return the shop
+       without damage?
+         ├─ Yes → refund due
+         │        by 5 June 2026
+         └─ No → check terms;
+                no automatic loss
+```
+
+**Hindi trick:** *Matlab, mahatva, maidaan.* (Meaning, importance and field of use.)
+
+[Next tree: Characteristics](#features) · [Paper index](#papers)
+
+### Examination answer · 435 words
+
+**A. Meaning of legal language**
+
+Legal language is the language used to make, explain, interpret and apply the law. It includes the words used in Acts, agreements, notices and judgments. It also includes the spoken language of a lawyer advising a client or arguing before a court. Legal language is not limited to English. A lawyer explaining a legal duty to a client in Marathi is using it too.
+
+An ordinary word may have a special legal meaning. In daily speech, “consideration” may mean careful thought. Under Section 2(d) of the Indian Contract Act, 1872, consideration may be an act, an abstinence (not doing something) or a promise made at the request of the promisor (the person making the original promise). It may come from the promisee (the person receiving the promise) or another person.
+
+**B. Importance of legal language**
+
+1. **It makes rights and duties clear.** A tenant needs to know when the deposit is due. The landlord needs to know what conditions must be met before payment.
+2. **It records the intention of the parties.** A written agreement gives both sides a common record. They need not depend entirely on what each remembers about the discussion.
+3. **It prevents avoidable disputes.** An exact amount and date are easier to follow than a promise to pay “some money soon”.
+4. **It helps courts decide disputes.** A judge can compare the words of an agreement with the facts proved by the parties.
+5. **It makes legal protection useful.** A person who understands a notice can decide whether to comply, reply or challenge it. Unclear wording can prevent a person from acting in time.
+
+**C. Scope and domain**
+
+Scope means the range of work legal language performs. Domain means the fields in which people use it.
+
+1. **Law-making:** Legislatures use it to define rights, impose duties and state exceptions.
+2. **Private dealings:** People use contracts, leases and wills to record promises or directions about property.
+3. **Courts:** Lawyers use it to present claims and defences. Judges use it to explain their reasons and state the final order.
+4. **Administration:** Public authorities issue licences, notices and orders explaining what people must do.
+5. **Advice and education:** Lawyers explain choices to clients. Students and researchers compare laws and judgments.
+
+**Illustration:** A shop agreement says, “If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.” This sentence identifies the parties, condition, amount and deadline. If a dispute follows, the same clause guides the legal notice and the court’s inquiry.
+
+**Conclusion:** Legal language connects a rule with the people who must follow it. Its value lies in making the rule accurate, understandable and usable.
+
+### 30-second revision
+
+Meaning → importance → scope and domain. End with the deposit clause.
+
+**Golden line:** Legal language tells each person what the law or an agreement requires of them.
+
+**Exam tip:** Use all three headings. A definition and a list of courts leave out the importance of language.
+
+[Next: Characteristics](#features) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="features"></a>
+
+> **PYQ · [November 2024 Q4(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write notes (any two):  
+> Characteristics of legal language.
+
+## 2.1 · Characteristics of legal language
+
+### What does this question mean?
+
+What makes a legal notice or agreement different from an ordinary message? Describe the features, not the difficulties.
+
+### Revision tree
+
+**Example:** “Security deposit” in clause 1 should not become “service fee” in clause 4. A reader may think these are different payments.
+
+```text
+     “Please pay me soon.”
+               │
+               ▼
+    What is missing from it?
+    ├─ Names → Priya pays Raj
+    ├─ Amount → ₹10,000
+    ├─ Date → by 5 June 2026
+    └─ Condition → no damage
+               ↓
+    What keeps the meaning clear?
+    ├─ One term → “deposit”
+    ├─ Duty → “must”
+    ├─ Choice → normally “may”
+    └─ Explain technical words
+               ↓
+    How should it read?
+    ├─ Neutral tone → no insults
+    ├─ Structure → numbered clause
+    └─ Old words → explain or cut
+               ↓
+     Reader can act on the rule
+```
+
+**Hindi trick:** *Naam pakka, rakam pakki, shabd ek hi.* (Identify the people and amount, then keep the wording consistent.)
+
+[Next tree: Old English and French words](#words) · [Paper index](#papers)
+
+### Examination answer · 196 words
+
+Legal language is the form of communication used in making and applying the law. Its main characteristics are:
+
+1. **Precision:** A document should identify the person, action, amount and time. “Pay ₹10,000 by 5 June 2026” is clearer than “Pay soon”.
+2. **Technical vocabulary:** Some words have a special meaning. An injunction is a court order requiring someone to do or stop doing a particular act.
+3. **Formality and objectivity:** Legal writing usually states relevant facts without insults or emotional exaggeration.
+4. **Consistency:** A writer should use the same term for the same person or thing throughout a document. If the agreement calls a payment a deposit, the refund clause should use that word too.
+5. **Logical structure:** Definitions, headings and numbered clauses help the reader find the rule, its conditions and its exceptions.
+6. **Words that show legal effect:** “Must” normally states a duty, while “may” normally gives permission or a choice. The context matters.
+7. **Traditional expressions:** Legal English retains older words such as “herein” (in this document) and Latin expressions such as *bona fide* (in good faith). They should be explained where necessary.
+
+**Conclusion:** Good legal language states the intended rule accurately and helps the reader understand how it applies.
+
+### 30-second revision
+
+Precision, terms, tone, consistency, structure, legal effect and traditional expressions.
+
+**Golden line:** A legal term should carry the same intended meaning throughout a document.
+
+**Exam tip:** Formal language can still be simple. Long, difficult sentences are not a requirement of legal writing.
+
+[Next: Old English and French words](#words) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="words"></a>
+
+> **PYQ · [November 2023 Q1(d)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any two) :  
+> Use of old English/French words in Legal Language.
+
+## 2.1 · Old English and French words
+
+### What does this question mean?
+
+1. Which words came from Old English and which came through French?
+2. Why are they still used? Give examples with meanings.
+
+### Revision tree
+
+**Example:** If Raj starts the civil suit, he is the plaintiff. If the person who inspected the shop gives evidence, that person is a witness.
+
+```text
+  Raj sues for his deposit.
+             │
+             ▼
+ “The plaintiff called a witness.”
+             │
+       ┌─────┴────────┐
+       ▼              ▼
+    PLAINTIFF       WITNESS
+  via French       Old English
+       │              │
+  Raj brings       Inspector
+  civil suit       gives evidence
+       │              │
+  Also: tort       Also: oath
+  Civil wrong      Solemn promise
+             ↓
+   Why do both survive?
+   ├─ They have settled meanings
+   └─ They save a long explanation
+             ↓
+   Does the client understand?
+   ├─ Yes → use the term
+   └─ No → give a plain meaning
+```
+
+**Hindi trick:** *Raj ne daava kiya, gawah ne bayaan diya.* (Raj brought the claim; the witness gave evidence.)
+
+[Next tree: Scope and domain](#scope) · [Paper index](#papers)
+
+### Examination answer · 194 words
+
+Legal English contains words from different periods of English history. Some come from Old English. Others entered legal use through French and still appear in courts and legal documents.
+
+1. **Old English words:** A *witness* is a person who gives evidence. An *oath* is a solemn promise, often to tell the truth. A *writ* is a formal written order, usually issued by a court. These words have Anglo-Saxon roots.
+2. **French influence:** After the Norman Conquest of England in 1066, French gradually became important in the legal profession. Law French was used in court practice, legal education and law reports.
+3. **Examples from French:** A *plaintiff* is the person who brings a civil suit. A *tort* is a civil wrong for which the law provides a remedy, distinct from a mere breach of contract.
+4. **Present use:** Established terms help lawyers refer to precise ideas. Unfamiliar expressions can confuse clients. A lawyer can say “the person who filed the suit” when explaining “plaintiff”.
+
+For example, “The plaintiff called a witness” combines a French legal term with a word of Old English origin.
+
+**Conclusion:** Keep useful legal terms, but explain them in ordinary language when the reader needs help.
+
+### 30-second revision
+
+Old English: writ, witness, oath. French: plaintiff, tort. Add one sentence about modern use.
+
+**Golden line:** Legal English combines words of different origins to express precise legal ideas.
+
+**Exam tip:** Give examples from both origins. *Bona fide* is Latin, so it is not an example of a French term.
+
+[Next: Scope and domain](#scope) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="scope"></a>
+
+> **PYQ · [November 2023 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 10 marks** · PDF p. 2 · reprint p. 133  
+> Elaborate the scope and domain of Legal Language.
+
+## 2.2 · Scope and Domain of Legal Language
+
+### What does this question mean?
+
+1. **Scope:** What tasks can legal language perform?
+2. **Domain:** In which fields or settings is it used?
+
+This time the whole ten marks are for use and reach. Keep the definition short. This two-part division is a way of organising the answer, not a statutory definition.
+
+### Revision tree
+
+**Example:** This is one possible route, not a compulsory sequence. Raj and Priya could settle the matter before any suit is filed.
+
+```text
+    Where does the law speak?
+               ↓
+    A. SCOPE = WHAT WORK?
+    ├─ Create → right or duty
+    ├─ Record → what was agreed
+    ├─ Interpret → explain a term
+    ├─ Resolve → decide a claim
+    └─ Enforce → carry out order
+               ↓
+    B. DOMAIN = WHICH SETTING?
+    ├─ Parliament → legislation
+    ├─ Business → contract
+    ├─ Court → claim, evidence
+    ├─ Public office → licence
+    ├─ Lawyer → advice, settlement
+    └─ College → teaching, study
+               ↓
+     Priya has not paid on time.
+       ├─ Agreement reached?
+       │  └─ Record settlement
+       └─ Dispute continues?
+          └─ Consider court claim
+             → reasons and order
+```
+
+**Hindi trick:** *Kya kaam? Kahaan kaam?* (What does it do? Where is it used?)
+
+[Next tree: An advocate’s acumen](#advocate) · [Paper index](#papers)
+
+### Examination answer · 409 words
+
+**Meaning:** Legal language is the spoken and written language used to create, communicate, interpret and enforce legal rules. Its use begins long before a dispute reaches court and continues after a judgment is delivered.
+
+**A. Scope: What work does legal language do?**
+
+1. **Create rights and duties:** A law can impose a duty on a public authority. An agreement can require one party to pay another. The wording identifies who must act and under what conditions.
+2. **Record facts and intentions:** A deed records a transaction. A will records how a person wants property to pass after death. A statement records what a witness says happened.
+3. **Explain and interpret:** A lawyer reads the relevant words in their context and explains what they mean for a client. A court may have to choose between competing interpretations.
+4. **Resolve disputes:** The parties use language to state claims, answer allegations, negotiate terms and request a remedy (legal relief). A judgment explains which claim succeeds and why.
+5. **Guide enforcement:** A final order must make clear what the person bound by it is required to do. A direction to pay should identify the amount and the person entitled to receive it.
+
+**B. Domain: Where is legal language used?**
+
+1. **Legislation:** Parliament and State Legislatures use it in Acts. Authorities use it in rules made under those Acts. Definitions and exceptions show when a rule applies.
+2. **Private and commercial dealings:** Leases, sale agreements, insurance policies and employment contracts specify obligations, payment terms and consequences of breach (failure to perform a duty).
+3. **Courts and tribunals:** A plaint (written statement of a civil claim) sets out the claimant’s case. The defendant answers it. Advocates question witnesses, and judges give reasons and orders.
+4. **Public administration:** A licence sets conditions. A show-cause notice asks a person to explain why a proposed action should not be taken.
+5. **Advice and settlement:** A lawyer explains the choices available to a client. In mediation, the parties may record the settlement they have reached with a mediator’s help.
+6. **Education and research:** Students read statutes and judgments. Researchers compare legal rules, examine their effects and suggest reforms.
+
+**Illustration:** Raj’s agreement records the conditions for a refund. His notice demands payment. If he files a suit, his plaint states the claim. The court’s order states what Priya must do. Each document performs a different job in the same dispute.
+
+**Conclusion:** Legal language covers the entire working life of a rule, from its creation and explanation to its application and enforcement.
+
+### 30-second revision
+
+Create, record, interpret, resolve and enforce. Give settings: Parliament, dealings, courts, public offices, advice and study.
+
+**Golden line:** Legal language is used before, during and after a dispute.
+
+**Exam tip:** 2025 Q2 needs a brief account of scope. For 2023 Q3, expand the tasks and give examples from different fields.
+
+[Next: An advocate’s acumen](#advocate) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="advocate"></a>
+
+> **PYQ · [November 2023 Q4](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 10 marks** · PDF p. 2 · reprint p. 133  
+> What role does study of legal language and legal writing play in developing the acumen of an Advocate ?
+
+## 2.2 · How legal language and legal writing develop an advocate’s acumen
+
+### What does this question mean?
+
+1. How does careful reading help a lawyer find the real issue?
+2. How does writing help the lawyer test evidence, advise a client and make an argument?
+
+**Acumen** means sound practical judgment. This question connects Unit II with legal writing in Unit III.
+
+### Revision tree
+
+**Example:** Suppose Raj visits on 3 June. His agreement allows payment until 5 June. A lawyer who checks the date will not accuse Priya of missing that deadline on 3 June.
+
+```text
+    “Priya kept my deposit.”
+               ↓
+   LISTEN → What was agreed?
+       ├─ Read clause 4
+       └─ Check condition and date
+               ↓
+   TEST → What can Raj prove?
+       ├─ Receipt → money paid
+       └─ Report → shop undamaged
+               ↓
+   Has the deadline passed?
+       ├─ No → no default yet
+       └─ Yes → was he paid?
+          ├─ Yes → check amount
+          └─ No → check defence
+                    ↓
+           ADVISE → risks, cost
+                    ↓
+        WRITE → facts and demand
+          ├─ Agreed → settlement
+          └─ Disputed → prepare
+             proof and arguments
+             for a possible suit
+```
+
+**Hindi trick:** *Baat suno, shart padho, saboot dekho, phir likho.* (Listen, read the condition, check the proof and then write.)
+
+[Next tree: Problems and legal power](#power) · [Paper index](#papers)
+
+### Examination answer · 404 words
+
+**Meaning of acumen:** An advocate’s acumen is the ability to recognise the real legal problem, judge the strength of the evidence and choose a suitable course of action. The study of legal language helps an advocate understand a case. Legal writing helps the advocate test and present that understanding.
+
+**A. How the study of legal language helps**
+
+1. **Understanding the client:** Clients often describe a dispute in everyday words. The advocate asks focused questions and separates important facts from anger, assumptions and irrelevant details.
+2. **Reading legal terms correctly:** Words such as “possession” and “ownership” are different. A tenant may possess a shop without owning it. Confusing the two can lead to wrong advice.
+3. **Finding the real issue:** An advocate notices the words that control the outcome. Where a deposit is refundable only if the shop is undamaged, the condition of the shop becomes a central question.
+4. **Understanding judgments:** A lawyer identifies the *ratio decidendi* (the rule necessary for the decision) and distinguishes it from other observations. This helps the lawyer decide whether an earlier judgment applies.
+
+**B. How legal writing develops professional judgment**
+
+1. **Testing the evidence:** Writing a statement of facts forces the advocate to connect each claim with proof. A missing receipt or an unexplained date becomes easier to notice.
+2. **Drafting precise documents:** In a notice, the advocate states the legal basis, the breach (failure to perform a duty) and the relief sought. In an agreement, the advocate anticipates possible disputes and records clear conditions.
+3. **Preparing arguments:** Written submissions help the advocate arrange the issue, rule, relevant facts and conclusion. Preparing an answer to the strongest objection improves oral argument too.
+4. **Improving negotiation:** Putting a settlement in writing brings out details the parties might otherwise overlook. A promise to pay by instalments should specify the amount and date of each payment.
+5. **Advising responsibly:** A written opinion explains strengths, weaknesses, costs and possible remedies. Clear advice helps the client choose between negotiation and litigation (taking the dispute to court).
+
+**Illustration:** Raj says, “Priya has kept my money.” His advocate reads clause 4, checks the payment receipt and asks for the inspection report. The receipt proves payment. The report helps prove that Raj met the refund condition. Checking the due date shows whether the claim is premature (made too early).
+
+**Conclusion:** Legal language helps the advocate recognise the right question. Careful writing tests the proposed answer against the law and available evidence before the advocate acts.
+
+### 30-second revision
+
+Listen → interpret → identify the issue → test evidence → draft, argue and advise.
+
+**Golden line:** A skilled advocate knows which fact matters and what evidence can prove it.
+
+**Exam tip:** Show how each skill improves judgment. Simply listing concision, clarity and cogency answers a different question.
+
+[Next: Problems and legal power](#power) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="power"></a>
+
+> **PYQ · [Winter 2025 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · PDF p. 1  
+> “In law, language is not merely a vehicle of expression, it is the very instrument of power.” In the light of this statement, elucidate the various problems of legal language.
+
+## 2.3 · Problems of Legal Language · Words and power
+
+### What does this question mean?
+
+1. How can words create a legal duty or affect a right?
+2. What makes those words difficult to understand?
+3. Who may suffer as a result? “Elucidate” means explain clearly, with examples.
+
+### Revision tree
+
+**Example:** A notice can be written in familiar words and still be unfairly difficult to follow. “Reply promptly” is easy to read but gives no fixed deadline.
+
+```text
+     “Reply promptly or lose
+      your chance to object.”
+                ↓
+     Why can words carry power?
+     They affect what Raj can do.
+                ↓
+     1. Can he understand them?
+     ├─ Jargon → special meaning
+     ├─ Old or foreign words
+     └─ Poor translation
+                ↓
+     2. Is the meaning clear?
+     ├─ Two readings → ambiguity
+     ├─ No boundary → vagueness
+     └─ Same item, different names
+                ↓
+     3. Can he act in time?
+     ├─ Long rule hides exception
+     └─ Who issued the order?
+                ↓
+     Missing date or destination
+     → possible delay or rejection
+                ↓
+     Say who, what, when and how
+```
+
+**Hindi trick:** *Shabd samajh nahin aaye, toh haq kaise bachao?* (If the words are unclear, how can you protect your right?)
+
+[Next tree: Problems and plain English](#plain) · [Paper index](#papers)
+
+### Examination answer · 400 words
+
+**Meaning of the statement:** In ordinary conversation, words often describe an event. In law, words can also change a person’s rights and duties. A court order may stop an activity. A contract may create a duty to pay. If people cannot understand the words, they may not know how to protect themselves.
+
+**Problems of legal language**
+
+1. **Technical meanings:** A familiar word may have a special legal meaning. In a legal claim, “damages” means money awarded as compensation. A client may confuse this with physical damage to property.
+2. **Old and foreign expressions:** “Hereinafter” means “later in this document”. An *ex parte* order may be made without hearing the other side. A reader who does not know these expressions may miss an important legal consequence.
+3. **Long and complex sentences:** When a rule, several conditions and an exception appear together, a reader may miss the exception. A benefit may appear available to everyone when only some people qualify.
+4. **Ambiguity:** A sentence may have two possible meanings. “Raj told Amit that he must pay” does not identify who owes the money. Each person may blame the other. Naming the person responsible makes the duty clear.
+5. **Vagueness:** A word may have no clear boundary. A promise to refund money “soon” gives no definite deadline. The person holding the money may insist that more time is available.
+6. **Hidden responsibility:** “The application was rejected” does not say who rejected it. Without that information, the applicant may struggle to seek reasons or identify the proper authority to approach.
+7. **Inconsistent vocabulary:** Calling one payment a deposit, an advance and a fee may create doubt about whether it must be returned. A party may rely on the description that best suits its interest.
+8. **Unequal access and translation:** A person may sign a form in an unfamiliar language without understanding a condition that limits the right to a refund. A poor translation may turn permission into a duty or leave out an important exception.
+
+**Illustration:** A notice tells Raj, “Your claim will be closed unless you reply promptly.” It fails to state the last date or where to reply. A clear notice should identify the authority, the action required, the deadline and the available method of reply.
+
+**Conclusion:** People can question the exercise of legal power only when they understand what has been decided and what they can do about it. Clear language makes that power easier to examine and challenge.
+
+### 30-second revision
+
+Power → language barrier → practical harm. Use a notice, a confusing condition or an unclear deadline.
+
+**Golden line:** The power of legal language lies in what its words can require, permit or prevent.
+
+**Exam tip:** Explain the opening quotation. After each problem, state what can go wrong for the reader.
+
+[Next: Problems and plain English](#plain) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="plain"></a>
+
+> **PYQ · [November 2024 Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 10 marks** · PDF p. 1  
+> Striving for Clarity: Can Legal Documents Be Written in Plain English? In the light of this sentence discuss the problems of legal language.
+
+## 2.3 · Problems of Legal Language · Can we write in plain English?
+
+### What does this question mean?
+
+1. Say whether legal documents can be clear without losing accuracy.
+2. Match the problems with practical improvements.
+3. Rewrite a clause and show that its legal effect is unchanged.
+
+### Revision tree
+
+**Example:** “Priya must pay Raj ₹10,000” is shorter, but wrong as a replacement for clause 4. It drops the no-damage condition and the deadline.
+
+```text
+  Can we write in plain English?
+           YES, if we keep:
+     ├─ Priya → pays Raj
+     ├─ ₹10,000 → full deposit
+     ├─ By 5 June 2026 → deadline
+     └─ No damage → condition
+                ↓
+     What can we change?
+     ├─ Jargon → define it
+     ├─ Old words → ordinary words
+     ├─ Hidden actor → name Priya
+     ├─ Long sentence → split it
+     ├─ Mixed labels → one term
+     └─ Buried rule → heading
+                ↓
+     Compare old and new versions
+     ├─ Did “may” become “must”?
+     ├─ Was an exception lost?
+     └─ Is the deadline the same?
+                ↓
+       Same legal effect?
+       ├─ Yes → keep simpler text
+       └─ No → restore the term
+```
+
+**Hindi trick:** *Shabd badlo, shart nahin.* (Change the words, not the condition.)
+
+[Next tree: Patent and latent ambiguity](#ambiguity) · [Paper index](#papers)
+
+### Examination answer · 418 words
+
+**Can legal documents be written in plain English?** Yes. Plain English means writing so that the intended reader can find the rule, understand it and act on it. It does not mean leaving out a legal condition, an exception or a necessary technical term.
+
+**A. Problems and their solutions**
+
+1. **Unfamiliar words:** “Hereinafter” and “aforesaid” make readers search through the document. Use “later in this agreement” or repeat the exact name of the person or item.
+2. **Technical expressions:** Some legal terms have a precise meaning that an everyday substitute may lose. Keep the term and explain it. For example, an injunction is a court order requiring someone to do or stop doing a particular act.
+3. **Long sentences:** A single sentence may contain the rule, its conditions and several exceptions. Put the main rule first. Give each condition a separate point and place the exception beside the rule it qualifies.
+4. **Unclear responsibility:** “Payment must be made” does not identify the person responsible. Write “Priya must pay Raj” when those are the intended parties.
+5. **Ambiguity and vagueness:** A pronoun such as “he” can refer to two people. “Shortly” gives no clear time limit. Repeat the name and state the agreed deadline, if there is one.
+6. **Unnecessary repetition:** Phrases such as “in the event that” can usually become “if”. Use one term consistently for the same payment instead of switching between “deposit” and “advance”.
+7. **Poor organisation:** Important information can disappear inside a long paragraph. A heading such as “Refund of deposit” helps the reader locate the obligation. Numbered clauses make the rule easier to refer to later.
+8. **Confusing duties with choices:** Normally, “must” expresses a duty and “may” gives a choice. Before replacing one with the other, check what the original rule requires.
+
+**B. Illustration**
+
+**Before:** “The lessor shall, subject to the demised premises being surrendered in an undamaged condition by the lessee, make reimbursement of the security deposit of ₹10,000 to the lessee on or before 5 June 2026.”
+
+**After:** “If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.”
+
+Here the “demised premises” are the rented shop. Priya is the lessor (landlord) and Raj is the lessee (tenant). The shorter version keeps the same parties, condition, amount and deadline. If we remove the words “if Raj returns the shop undamaged”, we change the promise itself.
+
+**Conclusion:** A writer should compare the new version with the original before using it. Plain English succeeds when the document becomes easier to understand without changing its legal effect.
+
+### 30-second revision
+
+Yes → problem and fix → before and after → same legal effect.
+
+**Golden line:** Plain English simplifies the wording without changing the rights and duties.
+
+**Exam tip:** Start with “Yes”. Follow each difficulty with a remedy. Finish by showing what the new wording preserves.
+
+[Next: Patent and latent ambiguity](#ambiguity) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="ambiguity"></a>
+
+> **PYQ · [November 2024 Q4(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write notes (any two):  
+> Ambiguitas patent and ambiguitas latent
+
+## 2.3 · Patent and latent ambiguity · Also Unit IV, 4.6–4.7
+
+### What does this question mean?
+
+Can you see the problem by reading the document, or does it appear only when you check the facts? The reprint uses “patent” and “latent” in the Latin expressions. Write the standard forms *ambiguitas patens* and *ambiguitas latens* in your answer.
+
+### Revision tree
+
+**Example:** Section 99 covers this example of latent ambiguity, not every possible kind. Two prices are visible on paper. Two horses become a problem only after we inspect the stable.
+
+```text
+     Where did doubt appear?
+               │
+      ┌────────┴───────┐
+      ▼                ▼
+   On paper       In real life
+   PATENT           LATENT
+      │                │
+  Horse price:    “My white
+  ₹1 lakh OR       horse”
+  ₹1.5 lakh            │
+      │           Seller has two
+  Which price?    white horses
+      │                │
+  Section 96        Section 99
+      │                │
+  Outside facts    Outside facts
+  cannot pick      may identify
+  the price        the animal
+      │                │
+  Visible flaw     Hidden doubt
+```
+
+**Hindi trick:** *Kagaz par dikha toh patent, bahar jaake pata chala toh latent.* (Patent shows on the page. Latent appears when you check the facts.)
+
+[Next tree: Last-minute recall](#recall) · [Paper index](#papers)
+
+### Examination answer · 185 words
+
+**Meaning:** Ambiguity means that words can reasonably carry more than one meaning. The difference between patent and latent ambiguity is when the uncertainty becomes visible.
+
+**1. Patent ambiguity — *ambiguitas patens***
+
+Here, *ambiguitas* means ambiguity and *patens* means apparent. The defect appears on the face of the document. The reader can see it without looking at outside facts.
+
+**Example:** A written agreement says that a horse will be sold for “₹1,00,000 or ₹1,50,000”. Nothing in the document selects a price. Under Section 96 of the Bharatiya Sakshya Adhiniyam, 2023, evidence of outside facts cannot be used to choose the intended price in this example.
+
+**2. Latent ambiguity — *ambiguitas latens***
+
+Here, *latens* means hidden. The words appear clear until they are applied to the actual facts.
+
+**Example:** A agrees to sell B “my white horse”. A owns two white horses. Under Section 99, evidence of surrounding facts may be given to identify which horse the parties meant.
+
+**Conclusion:** Patent ambiguity is visible in the words. Latent ambiguity appears when the words are applied. Identifying the subject of a clear description is different from supplying a missing term.
+
+### 30-second revision
+
+Two prices on paper → patent. Two matching horses outside → latent.
+
+**Golden line:** Patent ambiguity is apparent in the words; latent ambiguity emerges in their application.
+
+**Exam tip:** Do not confuse the remedy for uncertain contract terms with the evidence rule. Here the question is when the ambiguity appears.
+
+[Next: Last-minute recall](#recall) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
+
+---
+
+<a id="contrast"></a>
+
+## Same topic, different question · How to adapt the answer
+
+| What you remember | Winter 2025 | Other paper |
+|---|---|---|
+| Meaning and use | **Q2:** Define the term, explain why it matters and give areas of use. | **2023 Q3:** Keep the definition short and expand scope and domain. |
+| Problems | **Q3:** Explain why words carry power and how unclear wording can hurt a reader. | **2024 Q5:** Answer “Yes” to plain English, then give a fix for each difficulty. |
+| Proof | **Q2:** A clear document records the agreement. | **2023 Q4:** Show how the advocate checks the agreement against the evidence. |
+
+**One example, two endings:** “The deposit will be refunded soon.”
+
+1. **For the power question:** “Raj knows he is to receive money, but he cannot tell when Priya will be late. The uncertainty makes it harder to challenge a delay.”
+2. **For the plain-English question:** “If the parties agreed on 5 June, write that date. If they never agreed on a deadline, ask them to settle it. A writer cannot invent a term in the name of clarity.”
+
+**Exam trap:** Ambiguity and vagueness are different. An ambiguous expression has two possible readings. A vague expression has no clear boundary. Neither word automatically makes an entire contract void. Under Section 29 of the Indian Contract Act, 1872, the question is whether the meaning is certain or capable of being made certain.
+
+[2025 answer](#power) · [2024 answer](#plain) · [Patent and latent ambiguity](#ambiguity) · [Paper index](#papers)
+
+---
+
+<a id="recall"></a>
+
+## Last-minute recall · One scene, three questions
+
+Raj opens the agreement. **What does it mean?** Priya must refund ₹10,000 by 5 June if the shop is undamaged. **Where is it used?** In the agreement, advice, notice and possible court claim. **Where is the difficulty?** A vague date or a missing condition can change what each side expects.
+
+| Recall | Say this first |
+|---|---|
+| [2.1 · Meaning](#meaning) | Legal language makes, explains, interprets and applies law. |
+| [Characteristics](#features) | Exact words, one term per idea, clear legal effect. |
+| [English and French](#words) | The **plaintiff** called a **witness**. French and Old English in one sentence. |
+| [2.2 · Scope](#scope) | Function = what it does. Domain = where it is used. |
+| [Acumen](#advocate) | Receipt proves payment. Report helps prove the condition. |
+| [2.3 · Problems](#power) | What is unclear, and who is affected? |
+| [Plain English](#plain) | Change the words. Preserve the rights, duties, conditions and exceptions. |
+| [Ambiguity](#ambiguity) | Patent: two prices on paper. Latent: two horses in the stable. |
+
+**Roman Hindi:** *Kya matlab? Kahaan kaam? Kahaan dikkat? Shabd badlo, shart nahin.*  
+**English:** What does it mean? Where is it used? Where is the difficulty? Change the wording, not the condition.
+
+[Return to the paper index](#papers) · [Raj’s story](#sheet) · [Compare similar questions](#contrast)
+
+## Sources and limits
+
+1. **Syllabus:** [RTMNU scan, printed p. 32](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.pdf) · [Searchable Unit II](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-2). The reference numbers 2.1–2.3 are study labels, not exam question numbers.
+2. **Exam papers:** The three scans are linked in the [index](#papers) and before each answer. Winter 2025 prints CBCS NEP. The November reprints do not identify a scheme. The command wording is retained, with punctuation and spacing standardised where necessary. Word counts include the English answer and its point labels, excluding Markdown list numbers and study aids. They are practice lengths, not university limits.
+3. **Plain language:** Ministry of Law and Justice, Legislative Department, [Drafting Guide for Simplification of Laws](https://legislative.gov.in/static/uploads/2025/09/8a4346215c7e7359773d4b940ed18881.pdf), parts 5–6. See clarity, precision, ambiguity, active voice and the use of “may” and “shall”. The shop examples illustrate drafting choices. They are not rules for interpreting every statute.
+4. **Contract language:** Indian Contract Act, 1872, [Section 2(d)](https://indiankanoon.org/doc/831280/) on consideration and [Section 29](https://indiankanoon.org/doc/1818467/) on uncertainty.
+5. **Ambiguity:** [Bharatiya Sakshya Adhiniyam, 2023, Gazette pp. 30–31](https://mha.gov.in/files/documents/250882_english_01042024_0.pdf#page=30) · [Section 96](https://indiankanoon.org/doc/11736963/) and [Section 99](https://indiankanoon.org/doc/173597690/). The two horse examples adapt the statutory illustrations. The main distinction is visible versus hidden doubt.
+6. **Word origins:** [Modern Law College, Legal Language and Legal Reasoning, PDF p. 70](https://modernlawcollege.ac.in/wp-content/uploads/2022/04/Legal-Language-and-Legal-Reasoning2.pdf#page=70) for Old English terms; [Cornell Legal Information Institute](https://law.cornell.edu/wex/law_french) and [University of Houston](https://engines.egr.uh.edu/episode/3444) for Law French.
+
+[Back to the top](#top)
