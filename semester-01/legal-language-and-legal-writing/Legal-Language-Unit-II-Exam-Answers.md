@@ -124,87 +124,211 @@ Raj has paid Priya a ₹10,000 deposit for a shop. Before signing, he reads thre
 
 ### What does this question mean?
 
-1. What is legal language? Give one example of a word with a special meaning.
-2. Why do people need it?
-3. Where and how is it used? This question covers two syllabus points in one ten-mark answer.
+The examiner is asking four things:
 
-### Revision tree
+| Question | Simple meaning | Hindi |
+|---|---|---|
+| Meaning | What is legal language? | Kya hai? |
+| Importance | Why do we need it? | Kyun zaroori hai? |
+| Scope | What work does it perform? | Kya kaam karti hai? |
+| Domain | Where is it used? | Kahaan use hoti hai? |
 
-**Example:** Raj’s receipt proves he paid. It does not tell him whether the deposit is refundable. For that, he needs the terms of the agreement.
+### Story · Raj’s ₹10,000 agreement
+
+Raj rented a shop from Priya and paid ₹10,000 as a security deposit. Priya initially said:
+
+*“Don’t worry, I will return your money soon.”*
+
+Raj’s senior advocate asked:
+
+1. How much money?
+2. When will she return it?
+3. Under what conditions?
+4. What happens if she refuses?
+
+Raj realised the problem and wrote a clear clause:
+
+**“If Raj returns the shop undamaged, Priya must refund his ₹10,000 security deposit by 5 June 2026.”**
+
+Raj’s receipt proves he paid. The agreement tells him when the deposit is refundable. The signed inspection report helps prove that he met the condition. If Priya refuses to pay when the refund is due, Raj can rely on the clause to demand payment.
+
+| Concept | Raj’s example |
+|---|---|
+| Meaning | Language used to create a legal agreement. |
+| Importance | Protects Raj’s right to receive money. |
+| Scope | Creates duties, records conditions and helps resolve disputes. |
+| Domain | Agreement, advocate’s office, legal notice and court. |
+
+### Detailed revision tree
 
 ```text
-     Raj asks: will I be paid?
-                  │
-                  ▼
-      A. WHAT DO THE WORDS DO?
-       ├─ Make a rule
-       ├─ Explain its meaning
-       └─ Apply it to facts
-                  ↓
-       B. WHY DOES IT MATTER?
-       ├─ Raj: right to a refund
-       ├─ Priya: duty to pay
-       ├─ Terms: ₹10,000 by 5 June
-       ├─ Proof: signed agreement
-       └─ Dispute: court can check
-                  ↓
-       C. WHERE IS IT USED?
+          LEGAL LANGUAGE
+                 │
+                 ▼
+       1. MEANING (KYA?)
+       Language used in law
+       ├─ Written language
+       │  ├─ Acts
+       │  ├─ Agreements
+       │  ├─ Notices
+       │  └─ Judgements
+       └─ Spoken language
+          ├─ Arguments
+          ├─ Legal advice
+          └─ Examining witnesses
+                 │
+                 ▼
+       2. IMPORTANCE (KYUN?)
+       ├─ Rights and duties
+       │  └─ Priya must refund
+       │     if undamaged
+       ├─ Records intention
+       │  └─ Written agreement
+       ├─ Prevents confusion
+       │  └─ ₹10,000 by 5 June
+       ├─ Helps courts decide
+       │  └─ Check clause + proof
+       └─ Protects rights
+          └─ Raj claims refund
+                 │
+                 ▼
+       3. SCOPE (KYA KAAM?)
+       ├─ Creation of rights
+       ├─ Drafting documents
+       ├─ Interpretation of law
+       ├─ Settlement of disputes
+       └─ Enforcement of rights
+                 │
+                 ▼
+       4. DOMAIN (KAHAAN?)
        ├─ Parliament → Acts
-       ├─ Shop → agreement
-       ├─ Lawyer → advice, notice
-       ├─ Court → claim and order
-       └─ Public office → licence
-                  ↓
-       Check the condition too:
-       did Raj return the shop
-       without damage?
-         ├─ Yes → refund due
-         │        by 5 June 2026
-         └─ No → check terms;
-                no automatic loss
+       ├─ Courts → judgements
+       ├─ Business → contracts
+       ├─ Government → orders
+       └─ Education → research
+                 │
+                 ▼
+   Clarity, certainty and justice
 ```
 
-**Hindi trick:** *Matlab, mahatva, maidaan.* (Meaning, importance and field of use.)
+**Hindi trick:** *Matlab, mahatva, maidaan.* (Meaning, importance and field of use.) Split the last part into *kya kaam?* (scope) and *kahaan?* (domain).
 
 [Next tree: Characteristics](#features) · [Paper index](#papers)
 
-### Examination answer · 435 words
+### Examination answer · 394 words
 
-**A. Meaning of legal language**
+**1. Meaning of Legal Language**
 
-Legal language is the language used to make, explain, interpret and apply the law. It includes the words used in Acts, agreements, notices and judgments. It also includes the spoken language of a lawyer advising a client or arguing before a court. Legal language is not limited to English. A lawyer explaining a legal duty to a client in Marathi is using it too.
+Legal language is the specialised language used to make, explain, interpret and apply the law. It is used in both written and spoken communication. An agreement, a legal notice and a judgment are written examples. A lawyer advising a client or arguing in court uses spoken legal language.
 
-An ordinary word may have a special legal meaning. In daily speech, “consideration” may mean careful thought. Under Section 2(d) of the Indian Contract Act, 1872, consideration may be an act, an abstinence (not doing something) or a promise made at the request of the promisor (the person making the original promise). It may come from the promisee (the person receiving the promise) or another person.
+Legal language is not limited to English. A lawyer explaining a legal right in Marathi or Hindi also uses legal language.
 
-**B. Importance of legal language**
+Some ordinary words have a special legal meaning. For example, **damage** means harm or loss, whereas **damages** means money awarded as compensation for a legal wrong.
 
-1. **It makes rights and duties clear.** A tenant needs to know when the deposit is due. The landlord needs to know what conditions must be met before payment.
-2. **It records the intention of the parties.** A written agreement gives both sides a common record. They need not depend entirely on what each remembers about the discussion.
-3. **It prevents avoidable disputes.** An exact amount and date are easier to follow than a promise to pay “some money soon”.
-4. **It helps courts decide disputes.** A judge can compare the words of an agreement with the facts proved by the parties.
-5. **It makes legal protection useful.** A person who understands a notice can decide whether to comply, reply or challenge it. Unclear wording can prevent a person from acting in time.
+**2. Importance of Legal Language**
 
-**C. Scope and domain**
+**A. Clarifies Rights and Duties**
 
-Scope means the range of work legal language performs. Domain means the fields in which people use it.
+It tells people what they are entitled to receive and what they must do. A lease, for example, states the tenant’s duty to pay rent and the landlord’s duty to return a refundable deposit.
+**B. Records the Intention of the Parties**
 
-1. **Law-making:** Legislatures use it to define rights, impose duties and state exceptions.
-2. **Private dealings:** People use contracts, leases and wills to record promises or directions about property.
-3. **Courts:** Lawyers use it to present claims and defences. Judges use it to explain their reasons and state the final order.
-4. **Administration:** Public authorities issue licences, notices and orders explaining what people must do.
-5. **Advice and education:** Lawyers explain choices to clients. Students and researchers compare laws and judgments.
+A written agreement preserves what both parties agreed to. They need not rely entirely on memory if a dispute arises later.
+**C. Prevents Misunderstandings**
 
-**Illustration:** A shop agreement says, “If Raj returns the shop undamaged, Priya must refund his ₹10,000 deposit by 5 June 2026.” This sentence identifies the parties, condition, amount and deadline. If a dispute follows, the same clause guides the legal notice and the court’s inquiry.
+Clear words, exact amounts and specific dates reduce confusion. “Pay ₹10,000 by 5 June” is clearer than “Pay the money soon.”
+**D. Helps Courts Deliver Justice**
 
-**Conclusion:** Legal language connects a rule with the people who must follow it. Its value lies in making the rule accurate, understandable and usable.
+Lawyers present the facts and legal arguments. Judges interpret the relevant rules, examine the evidence and explain their decisions.
+**E. Helps People Protect Their Rights**
+
+A person who understands a notice can reply in time, challenge an incorrect demand or seek a remedy (legal relief).
+
+**3. Scope of Legal Language**
+
+Scope means the range of tasks that legal language performs. It is used to:
+
+1. Create rights and impose duties.
+2. Draft agreements, notices and other legal documents.
+3. Interpret laws and explain their meaning.
+4. Present claims, settle disputes and enforce decisions.
+
+**4. Domain of Legal Language**
+
+Domain means the fields in which legal language is used.
+
+1. **Legislatures:** Parliament and State Legislatures use it to frame laws.
+2. **Courts:** Advocates use it in arguments and judges use it in judgments.
+3. **Business and private dealings:** People use it in contracts, leases, wills and sale deeds.
+4. **Public administration:** Government departments use it in licences, rules and official orders.
+5. **Legal education and research:** Students and researchers use it to study laws and analyse judgments.
+
+**5. Conclusion**
+
+Legal language connects the law with everyday life. Its purpose is to make rights, duties and remedies clear so that people can understand the law and act upon it.
+
+### Hindi memory tricks
+
+#### Importance · Raj ki kahani
+
+*Haq mila → Likha gaya → Confusion hata → Judge ne suna → Insaaf mila.*
+
+| Hindi cue | English meaning |
+|---|---|
+| Haq mila | Rights and duties |
+| Likha gaya | Records intention |
+| Confusion hata | Prevents misunderstanding |
+| Judge ne suna | Administration of justice |
+| Insaaf mila | Protection of rights |
+
+#### Scope · CIDSE
+
+| Letter | Meaning |
+|---|---|
+| **C** | Creation of rights |
+| **I** | Interpretation |
+| **D** | Drafting |
+| **S** | Settlement of disputes |
+| **E** | Enforcement |
+
+#### Domain · Raj’s journey
+
+*Sansad → Court → Dukaan → Sarkari daftar → College.*  
+Parliament → Courts → Business → Government → Education.
+
+### Most important distinction · Scope versus domain
+
+| Scope · What work? | Domain · Where? |
+|---|---|
+| Making laws | Parliament |
+| Drafting contracts | Business |
+| Interpreting laws | Courts |
+| Issuing orders | Government |
+| Studying laws | Colleges |
+
+**Golden line:** The scope of legal language refers to its functions, whereas its domain refers to the fields in which it is used.
 
 ### 30-second revision
 
-Meaning → importance → scope and domain. End with the deposit clause.
+```text
+LEGAL LANGUAGE
+     │
+     ├─ Kya hai?
+     │  Written + spoken
+     │
+     ├─ Kyun zaroori hai?
+     │  Rights, record, clarity,
+     │  justice, protection
+     │
+     ├─ Kya kaam?
+     │  CIDSE
+     │
+     └─ Kahaan?
+        Parliament, courts,
+        business, government,
+        education
+```
 
-**Golden line:** Legal language tells each person what the law or an agreement requires of them.
-
-**Exam tip:** Use all three headings. A definition and a list of courts leave out the importance of language.
+**Exam tip:** [November 2023 Q3](#scope) separately asked scope and domain for 10 marks. For that question, expand Sections 3 and 4 with detailed examples instead of spending time on importance.
 
 [Next: Characteristics](#features) · [Paper index](#papers) · [Revision](#sheet) · [Quick recall](#recall)
 
