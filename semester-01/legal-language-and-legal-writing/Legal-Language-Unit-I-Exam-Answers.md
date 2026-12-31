@@ -574,6 +574,23 @@ Order, rights, prevention, dispute settlement, relief, control of power and refo
 > Write short notes on the following (any two) :  
 > Kinds of Law.
 
+**Memory story · Imperial Raja’s wedding**
+
+**Hinglish:** **Imperial** Raja ne **Physics** padhi, **Nature** se pyaar kiya, **Convention** mein shaadi fix hui, **Customs** follow kiye, **Practical** training li, **International** honeymoon gaya, aur **Civil** Court mein divorce hua. 😂
+
+**English:** An Imperial King studied Physics, loved Nature, attended a Convention, followed Customs, took Practical training, went International and ended up in Civil Court.
+
+```text
+Imperial      → Imperative law
+Physics       → Physical or scientific law
+Nature        → Natural or moral law
+Convention    → Conventional law
+Customs       → Customary law
+Practical     → Practical or technical law
+International → International law
+Civil Court   → Civil law
+```
+
 ## 1.3 · Kinds of Law · Salmond’s eight uses of the word
 
 ### What does this question mean?
