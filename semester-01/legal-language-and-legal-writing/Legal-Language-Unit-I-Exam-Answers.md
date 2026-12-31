@@ -861,6 +861,16 @@ Observation → test → relationship → prediction. No command and no legal pe
 
 ## 1.4 · Classification of Law · Short note
 
+<a id="classification-story"></a>
+
+### 💍 Wedding story · PP → CC → SP → MI
+
+> Public mein shaadi ki, honeymoon Private mein kiya. Honeymoon pe Civil dispute hua, phir Criminal case ho gaya. Lawyer ko bulaya, usne Substantive rights aur Procedural steps bataye. Honeymoon Dubai mein tha, isliye Municipal law ke saath International treaty bhi dekhni padi. 😂
+
+**English recall:** A public wedding, a private honeymoon. A civil dispute, then a criminal case. The lawyer explained substantive rights and procedural steps. For the Dubai trip, the lawyer checked municipal law and whether an international treaty applied.
+
+**Exam tip:** The wedding and honeymoon are memory cues. Public law concerns public power, not a public event. A trip abroad does not automatically make a private dispute a matter of international law.
+
 ### What does this question mean?
 
 How can one legal system be divided using different tests? State the basis of each division and give examples.
