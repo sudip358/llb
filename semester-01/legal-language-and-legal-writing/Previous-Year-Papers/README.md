@@ -4,8 +4,12 @@
 
 ## Recent papers
 
+**13 distinct papers**: four confirmed CBCS (NEP) sittings, November 2023 and eight older practice papers. The November 2024 reprint is an alternate copy, not another sitting.
+
 - [Winter 2025](Winter-2025-11558.pdf) · CBCS (NEP), item 11558. The November 2025 reprint has the same questions.
-- [November 2024](November-2024.pdf) · Booklet reprint, scheme not printed.
+- [Summer 2025](Summer-2025-NEP-11540.pdf) · CBCS (NEP), KRS/KS/25/11540 · 2 pages.
+- [Winter 2024](Winter-2024-NEP-11540.pdf) · CBCS (NEP), SKR/KW/24/11540 · 2 pages. [November 2024 booklet reprint](November-2024.pdf) · same questions.
+- [Summer 2024](Summer-2024-NEP-11035.pdf) · CBCS (NEP), PRS/KS/24/11035 · 2 pages.
 - [November 2023](November-2023.pdf) · Booklet reprint, scheme not printed.
 
 ## Older papers for practice
