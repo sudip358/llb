@@ -1499,6 +1499,31 @@ What = rights, duties, liabilities. How = file, notify, hear, execute.
 
 ## 1.4 · Municipal law and international law
 
+<a id="municipal-story"></a>
+
+### 💍 Wedding Memory Story
+
+> Raj ne India mein shaadi ki toh **Municipal Law** laga. Honeymoon Dubai gaya, India aur UAE ke beech treaty ki baat aayi toh **International Law** laga. Treaty ko India mein implement karne ke liye Parliament ne **Article 253** dekha.
+
+**English:** Raj married in India under Municipal Law. His Dubai trip raised a treaty question under International Law. Parliament could implement the treaty through Article 253.
+
+**Exam tip:** The treaty between the countries is the international part, not the honeymoon itself. Travelling abroad does not automatically make a private dispute a matter of public international law.
+
+### 5-Second Memory Trick
+
+```text
+Municipal     → Desh ke andar
+International → Deshon ke beech
+Article 253   → Dono ko jodne ka bridge
+```
+
+**English:** Within a country → between countries → Article 253 connects the two.
+
+**Examples for revision**
+
+- **Municipal law:** Indian Contract Act, 1872; Hindu Marriage Act, 1955; Bharatiya Nyaya Sanhita, 2023.
+- **International law:** United Nations Charter, international treaties and the Geneva Conventions.
+
 ### What does this question mean?
 
 In this comparison, does “municipal” mean town law or the whole domestic legal system? Explain the two systems and how they interact.
