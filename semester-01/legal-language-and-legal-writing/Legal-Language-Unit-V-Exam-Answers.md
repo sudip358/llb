@@ -169,6 +169,51 @@ What went wrong at the shop?
 
 ## 5.1 · Actus dei nemini facit injuriam
 
+<a id="mandap-story"></a>
+
+### 💍 Wedding Memory Story
+
+> Shaadi mein achanak zabardast **Toofaan** aaya, mandap ud gaya. Contractor bola **Act of God** hai. Judge ne poocha, “Mandap ke bolt tight the ya dheele?” 😂
+
+- **Bolt tight + extraordinary unavoidable storm** → Defence may apply.
+- **Bolt loose + negligence contributed** → Defence fails.
+
+**English:** A storm destroyed the wedding tent. The contractor blamed God. The judge asked, “But did you tighten the bolts?”
+
+### Latin Memory Trick
+
+> **Actus Dei** — Bhagwan ka act.<br>
+> **Nemini** — Nahi kisi ko.<br>
+> **Facit Injuriam** — Legal injury karta.
+
+**Short recall:** *Bhagwan ka act, insaan ki galti nahi.* (An act of God, not a human fault.)
+
+### Revision Diagram
+
+```text
+          Wedding Mandap Collapses
+                      │
+            Extraordinary Storm?
+              ┌───────┴───────┐
+              ↓               ↓
+             YES              NO
+              │               │
+       Human negligence?   Defence fails
+         ┌────┴────┐
+         ↓         ↓
+        YES        NO
+         │         │
+    Loose bolts   Reasonably
+         │        unavoidable?
+         ↓         ┌────┴────┐
+    Defence fails  YES       NO
+                   │         │
+              Act of God   Defence
+              may apply    fails
+```
+
+**Apply the same test:** [Summer 2024 Q8 · Storm and parked car · 10 marks](#storm).
+
 ### What does this question mean?
 
 Can Raj blame the storm if his neglected roof also caused the damage?
