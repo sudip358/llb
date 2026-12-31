@@ -1182,6 +1182,47 @@ Define law → *Rishta, mukadma, kaam, seema* → apply all four tests to unpaid
 
 ## 1.4 · Public law and private law · Full answer
 
+<a id="public-private-wedding"></a>
+
+### 💍 Wedding Memory Story — CAC + CPTF
+
+#### Public Shaadi — CAC
+
+> **Public** mein shaadi karni thi, apni pasand se shaadi karna **Constitutional** right tha, public garden mein shaadi ke liye **Administrative** permission li, shaadi mein jewellery chori hui toh **Criminal** case hua. 😂
+
+**English:** They chose their partners as a constitutional right, got administrative permission for a public garden wedding and reported a jewellery theft that led to a criminal case.
+
+#### Private Honeymoon — CPTF
+
+> **Private** honeymoon ka **Contract** kiya, **Property** ki balcony tooti, hotel pe **Tort** case, pati pe **Family** case. 😂
+
+**English:** They signed a contract for a private honeymoon. The property’s balcony collapsed. A tort claim against the hotel followed, and the couple ended up in family court.
+
+```text
+PUBLIC SHAADI           PRIVATE HONEYMOON
+     CAC                       CPTF
+      │                         │
+ Constitutional             Contract
+ Administrative             Property
+ Criminal                   Tort
+                            Family
+```
+
+**Exam tip:** Use the story to recall the branches. A public venue does not make a dispute public law. Ask whether the duty comes from public power or private dealings. A balcony accident alone does not prove negligence.
+
+### 10-second revision · PBER
+
+Use the same four headings for both branches:
+
+```text
+P → Purpose
+B → Branches
+E → Example
+R → Remedies
+```
+
+[Jump to the 5-mark short note](#publicbrief)
+
 ### What does this question mean?
 
 Explain both branches, their aims, areas and remedies. How do we classify an act when the government is itself a party?
@@ -1273,6 +1314,8 @@ Public: power, public duty, review. Private: individual duty, breach, relief. Co
 > Public Law and Private Law.
 
 ## 1.4 · Private law and public law · Short note
+
+[💍 Recall the branches: Public Shaadi (CAC) and Private Honeymoon (CPTF)](#public-private-wedding)
 
 ### What does this question mean?
 
