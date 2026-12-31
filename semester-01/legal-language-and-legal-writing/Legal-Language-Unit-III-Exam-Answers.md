@@ -626,6 +626,18 @@ No separate landmark judgment needs to be memorised for the core principles ques
 
 ## The full answer · 3.1–3.11
 
+<a id="shaadi-ka-agreement"></a>
+
+### 💍 Shaadi Ka Agreement · Memory story
+
+> Biwi boli, baat **Concise**, **Clear** aur **Cogent** rakho. **Simple** agreement banao, **Title** aur **Heading** lagao. Mera naam **Italic** mein, salary **Numbers** mein aur husband ki duties **Define** karo.
+>
+> **Contractions** nahi chahiye, **First Person** mein likho — “I will obey my wife.” Koi **Alteration** nahi chalega, neeche **References aur Footnotes** bhi lagao! 😂
+
+**English:** His wife said, “Keep it concise, clear and cogent. Write a simple agreement with a title and heading. Put my name in italics, your salary in numbers and define your duties. No contractions. Write in the first person: ‘I will obey my wife.’ No alterations! Add references and footnotes at the bottom.”
+
+**Exam recall:** Remember the full names of the last two headings: **3.10 Ellipses and alterations** and **3.11 Citations, references and footnotes**. The story is a memory cue, not a drafting rule.
+
 ### What does this question mean?
 
 What makes a legal document brief, clear and convincing? Explain all the supporting techniques as well as the three Cs.
