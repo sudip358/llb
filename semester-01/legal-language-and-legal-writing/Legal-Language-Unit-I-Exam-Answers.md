@@ -1878,6 +1878,18 @@ Constitution → legislation → precedent → custom → other aids. For each, 
 
 ## 1.5 · Sources of Law · Custom and the conditions for validity
 
+<a id="custom-pandit-story"></a>
+
+### 💍 CUSTOM · Pandit’s wedding story
+
+> Pandit bola, ye **Custom** kaafi **Long** time se **Continue** hai, main **Certain** hoon ki shaadi **Binding** hai. **Peacefully** rehna, warna **Legal** case hoga, photo **Proof** hai! 😂
+
+**English:** The priest said, “This **Custom** has **Long** **Continued**. I’m **Certain** the marriage is **Binding**. Live **Peacefully**, or face **Legal** action. The photo is **Proof**!”
+
+**Exam recall:** Long usage → Continuity and uniformity → Certainty → Binding character → Peaceful and reasonable use → Legality → Proof.
+
+**Remember:** The practice must be treated as binding. A wedding photo alone cannot prove a legal custom.
+
 ### What does this question mean?
 
 1. Where do courts find legal rules?
