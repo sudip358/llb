@@ -7,6 +7,10 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 **Jump to:** [Summer PYQs](#summer-pyqs) · [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
+<a id="wedding-recall"></a>
+
+**Wedding stories:** [5.1 Storm](#mandap-story) · [5.2 Shoes](#story-2) · [5.4 Hearing](#story-4) · [5.7 Venue](#story-7) · [5.8 Forgery](#story-8) · [5.10 Dinner](#story-10) · [5.11 Mistake](#story-11) · [5.21 Photos](#story-21) · [5.23 Boxing](#volenti-kfc)
+
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
 <a id="unique-topics"></a>
@@ -283,6 +287,120 @@ Can Raj rely on the storm?
 
 ## 5.2 · Actus non facit reum nisi mens sit rea
 
+<a id="story-2"></a>
+
+### 💍 Wedding Memory Story
+
+> Shaadi mein Raj ne galti se doosre dulhe ke joote pehen liye. **Actus Reus** tha, lekin **Mens Rea** nahi tha. Agar jaan-boojhkar mehange joote churata toh dono hote! 😂
+
+**English:**
+> Raj accidentally wore another groom's shoes. The act occurred, but the guilty intention was missing. Had he dishonestly stolen them, both would have been present.
+
+### Latin Memory Trick
+
+> **Actus Non Facit Reum** — Sirf act karne se aadmi guilty nahi hota.<br>
+> **Nisi Mens Sit Rea** — Jab tak mann bhi guilty na ho.
+
+### Revision Diagram
+
+```text
+       Raj takes someone else's shoes
+                      │
+             What was his intention?
+                      │
+          ┌───────────┴───────────┐
+          ↓                       ↓
+      By mistake             Dishonestly
+          │                       │
+      Act occurred           Act occurred
+      No Mens Rea            Mens Rea present
+          │                       │
+          ↓                       ↓
+      No theft              Theft if other
+                            elements are met
+```
+
+**Golden line:** *Haath ne uthaya, mann ne kya socha?*
+
+**Remember:** Actus = Action | Mens = Mind | Rea = Guilty.
+
+*The shoes are a memory cue. An act alone does not establish all the elements of theft.*
+
+<details>
+<summary>Expanded revision answer · 5.2</summary>
+
+### 1. Meaning
+
+The Latin maxim means:
+
+> An act alone does not ordinarily make a person guilty unless the mind is also guilty.
+
+Criminal liability generally requires both prohibited conduct and the guilty state of mind required by law.
+
+#### Word-by-Word Meaning
+
+```text
+Actus   → Act
+Non     → Not
+Facit   → Makes
+Reum    → A person guilty
+Nisi    → Unless
+Mens    → Mind
+Sit     → Is
+Rea     → Guilty
+```
+
+### 2. Essential Elements
+
+#### A. Actus Reus — Guilty Act
+
+It means the external elements of an offence, including any required result.
+
+**Example:** Taking another person's mobile phone without permission.
+
+#### B. Mens Rea — Guilty Mind
+
+It means the guilty state of mind required for committing an offence, such as intention or knowledge.
+
+**Example:** Taking another person's mobile phone with dishonest intention.
+
+```text
+     Actus Reus + Mens Rea
+     Guilty Act + Guilty Mind
+                ↓
+    Criminal Liability*
+```
+
+*Subject to other legal requirements and statutory exceptions.*
+
+### 3. Illustration
+
+Priya honestly mistakes Raj's identical parcel for her own and carries it away.
+
+Although she moves his property without permission, she lacks the dishonest intention necessary for theft at that time.
+
+Therefore, she is not guilty of theft merely because she took the wrong parcel.
+
+### 4. Landmark Case
+
+**Nathulal v. State of Madhya Pradesh (1966)**
+
+**Facts:** A grain dealer stored grain honestly believing his licence had been issued.
+
+**Held:** The Supreme Court majority acquitted him.
+
+**Principle:** Courts ordinarily presume that a criminal offence requires a guilty mind.
+
+### 5. Exception — Strict Liability
+
+Certain statutes may expressly or necessarily exclude the requirement of mens rea for a particular element of an offence.
+
+### 6. Conclusion
+
+A prohibited act and the required guilty intention must ordinarily exist together to establish criminal liability.
+
+</details>
+
 ### What does this question mean?
 
 Does taking the wrong parcel make Priya a thief?
@@ -353,6 +471,104 @@ Did Priya steal Raj’s parcel?
 
 ## 5.4 · Audi alteram partem
 
+<a id="story-4"></a>
+
+### 💍 Wedding Memory Story
+
+> Shaadi ke baad biwi ne complaint ki, “Mera husband galat hai!” Judge bola, “Madam, pehle **AUDI** mein aaye hue **ALTER** wale **PARTY** ki bhi sun lete hain!” 😂
+
+**Even simpler:**
+
+> Biwi **Audi** mein court aayi, Judge bola **Alternative Party** ki bhi suno!
+
+```text
+AUDI      → Audio → Suno
+ALTERAM   → Alternative → Doosri
+PARTEM    → Party → Party ki baat
+```
+
+**English:** Listen to the other party before deciding.
+
+### Revision Diagram
+
+```text
+           Complaint Received
+                   │
+             Notice Given
+                   │
+           Time to Respond
+                   │
+          Opportunity to Hear
+                   │
+           Examine Evidence
+                   │
+          ┌────────┴────────┐
+          ↓                 ↓
+   Fair Hearing       No Fair Hearing
+          │                 │
+   Decide on merits   Natural justice
+                      may be violated
+```
+
+**Golden line:** The right is to a fair opportunity, not to a favourable order.
+
+**Hindi trick:** *Pehle suno, phir faisla karo.*
+
+*The Audi car is a sound cue. The legal phrase means “hear the other side”.*
+
+<details>
+<summary>Expanded revision answer · 5.4</summary>
+
+### 1. Meaning
+
+The Latin maxim **Audi Alteram Partem** means:
+
+> Hear the other side, or no person shall be condemned unheard.
+
+It is a fundamental principle of natural justice. Every person should ordinarily be given a reasonable opportunity to present their side before an adverse decision is made against them.
+
+#### Word-by-Word Meaning
+
+```text
+Audi      → Hear
+Alteram   → The other
+Partem    → Party or side
+```
+
+### 2. Notice
+
+The authority must clearly inform the person about the allegations against them.
+
+It must disclose the relevant adverse material and provide sufficient time to prepare a reply.
+
+### 3. Opportunity of Hearing
+
+The person must be given a fair opportunity to:
+
+- Explain their side.
+- Present relevant evidence.
+- Defend themselves against allegations.
+
+The authority must consider their reply with an open mind. A written reply may be sufficient in appropriate circumstances.
+
+### 4. Illustration
+
+An inspector reports that Priya sells unsafe goods.
+
+Before cancelling her licence, the authority should ordinarily allow her to examine the allegations and submit her laboratory reports.
+
+The authority may still cancel her licence if the allegations are proved.
+
+### 5. Exception
+
+In genuine emergencies, immediate temporary action may be taken without a prior hearing where the law permits. A prompt hearing may be required afterwards.
+
+### 6. Conclusion
+
+A decision taken without giving a fair opportunity of hearing may be challenged and set aside.
+
+</details>
+
 ### What does this question mean?
 
 Can the licensing authority cancel Priya’s licence without letting her answer the complaint?
@@ -419,6 +635,115 @@ Can Priya stop cancellation?
 
 ## 5.7 · Delegatus non potest delegare
 
+<a id="story-7"></a>
+
+### 💍 Wedding Memory Story
+
+> Papa ne Raj ko shaadi ka venue select karne ka power **Delegate** kiya. Raj ne apne dost ko **Delegate** kar diya. Papa bole, “Maine tujhe power di thi, tere dost ko nahi!” 😂
+
+**English:**
+> Father delegated the wedding venue decision to Raj. Raj delegated it to his friend. Father said, “I chose you, not your friend!”
+
+### Latin Memory Trick
+
+> **Delegate ko Non Power to Delegate.**
+
+```text
+Delegatus → Delegate
+Non       → No
+Potest    → Power (memory association)
+Delegare  → Delegate again
+```
+
+### Revision Diagram
+
+```text
+           Papa (Authority)
+                   │
+             Gives Power
+                   ↓
+             Raj (Delegate)
+                   │
+        ┌──────────┴──────────┐
+        ↓                     ↓
+   Takes Help           Transfers Power
+        │                     │
+ Friend finds venues    Friend decides
+ Raj decides venue      final venue
+        │                     │
+        ✅              Permission?
+                       ┌──────┴──────┐
+                       ↓             ↓
+                      Yes            No
+                       ✅             ❌
+```
+
+**Golden line:** Assistance leaves judgment with the delegate; sub-delegation transfers it.
+
+**Hindi trick:** *Madad lo, faisla mat saunpo.*
+
+*The venue story is an analogy. In law, check whether further delegation is authorised.*
+
+<details>
+<summary>Expanded revision answer · 5.7</summary>
+
+### 1. Meaning
+
+The Latin maxim **Delegatus Non Potest Delegare** means:
+
+> A delegate cannot ordinarily delegate his authority to another person.
+
+A person entrusted with a particular power must ordinarily exercise that power personally.
+
+The person receiving the power is called a **delegate**, and transferring it further is called **sub-delegation**.
+
+#### Word-by-Word Meaning
+
+```text
+Delegatus → A delegate
+Non       → Not
+Potest    → Can
+Delegare  → Delegate
+```
+
+### 2. Reason Behind the Maxim
+
+The authority granting the power may have selected a particular person because of their:
+
+- Knowledge
+- Experience
+- Qualifications
+- Judgment
+
+Allowing another person to exercise that power without permission defeats the purpose of delegation.
+
+### 3. Assistance
+
+A delegate may take assistance from others for routine work, such as collecting documents, checking records and preparing reports.
+
+However, the final decision must remain with the authorised person where the law requires it.
+
+### 4. Illustration
+
+A licensing law authorises an officer to decide Priya's licence application.
+
+The officer may ask a clerk to arrange the documents. However, the clerk cannot independently reject the application without lawful authority.
+
+Priya may challenge such a decision.
+
+### 5. Exceptions
+
+Further delegation is permitted when:
+
+- **Express authority:** The law specifically permits sub-delegation.
+- **Implied authority:** The power of sub-delegation arises by necessary implication.
+
+### 6. Conclusion
+
+The maxim ensures that powers are exercised by authorised persons and prevents unauthorised transfer of responsibility.
+
+</details>
+
 ### What does this question mean?
 
 May the officer chosen to decide Priya’s licence application let a clerk decide it?
@@ -482,6 +807,102 @@ Who decides Priya’s licence?
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(b) · 5 marks** — “Explain (any two)” → “Ex turpi causa non oritur actio”
 
 ## 5.8 · Ex turpi causa non oritur actio
+
+<a id="story-8"></a>
+
+### 💍 Wedding Memory Story
+
+> Raj ne shaadi ke liye **Fake Marriage Certificate** banwane ka ₹10,000 ka deal kiya. Certificate milne ke baad paise nahi diye. Agent court gaya, Judge bola, “Illegal kaam ki payment bhi court se chahiye?” 😂
+
+**English:**
+> Raj ordered a fake marriage certificate but refused to pay. The agent sued him. The judge replied, “You want the court to enforce your illegal deal?”
+
+### Latin Memory Trick
+
+> **Ex Turpi Causa** — Illegal cause.<br>
+> **Non Oritur Actio** — No legal action arises.
+
+**Hindi:** *Galat kaam ki fees nahi milti.*
+
+### Revision Diagram
+
+```text
+             Agreement
+                 │
+       Is the object lawful?
+          ┌──────┴──────┐
+          ↓             ↓
+         YES            NO
+          │             │
+   Genuine wedding   Fake marriage
+   photography       certificate
+          │             │
+   Lawful agreement  Section 23
+          │             │
+   Payment may be    Void agreement
+   recovered         No enforcement
+```
+
+**Golden line:** A person cannot take the assistance of law to enforce an unlawful agreement.
+
+**Remember:** Illegal Deal → Section 23 → No Legal Recovery.
+
+<details>
+<summary>Expanded revision answer · 5.8</summary>
+
+### 1. Meaning
+
+The Latin maxim **Ex Turpi Causa Non Oritur Actio** means:
+
+> No legal action arises from an illegal or immoral cause.
+
+A person cannot ordinarily approach a court to enforce an agreement that is based on an unlawful activity.
+
+#### Word-by-Word Meaning
+
+```text
+Ex       → From
+Turpi    → Illegal or dishonourable
+Causa    → Cause
+Non      → Not
+Oritur   → Arises
+Actio    → Legal action
+```
+
+### 2. Reason Behind the Maxim
+
+The purpose of this maxim is to:
+
+- Prevent illegal activities.
+- Protect public policy.
+- Discourage unlawful agreements.
+- Prevent misuse of the judicial system.
+
+Courts should not encourage activities that the law itself prohibits.
+
+### 3. Legal Provision
+
+Under **Section 23 of the Indian Contract Act, 1872**, an agreement is void if its object or consideration is unlawful.
+
+An unlawful agreement cannot be enforced through a court of law.
+
+### 4. Illustration
+
+Priya promises Raj ₹10,000 for preparing a forged shop licence.
+
+Raj prepares the forged licence, but Priya refuses to pay him.
+
+Raj cannot recover the promised amount through court because the agreement itself is unlawful.
+
+### 5. Limitation
+
+An independent lawful claim is not automatically rejected simply because the same person was involved in an illegal transaction.
+
+### 6. Conclusion
+
+The maxim ensures that courts do not assist individuals in enforcing unlawful agreements.
+
+</details>
 
 ### What does this question mean?
 
@@ -551,6 +972,109 @@ Can Raj collect his fee?
 
 ## 5.10 · Generalia specialibus non derogant
 
+<a id="story-10"></a>
+
+### 💍 Wedding Memory Story
+
+> Shaadi mein **General** guests ke liye dinner 9 baje tha, lekin dulhe ke liye **Special** dinner 11 baje tha. Papa bole, “**General** rule se **Special** rule **Non Derogant** — cancel nahi hoga!” 😂
+
+**English:**
+> General guests had dinner at 9 PM, but the groom had a special dinner at 11 PM. The general rule could not override the special arrangement.
+
+### Latin Memory Trick
+
+> **Generalia Specialibus Non Derogant**<br>
+> **General, Special ko Nahi Daba sakta.**
+
+```text
+G → General
+S → Special
+N → Nahi
+D → Daba sakta
+```
+
+### Revision Diagram
+
+```text
+          Two Legal Provisions
+                   │
+          ┌────────┴────────┐
+          ↓                 ↓
+      General Law       Special Law
+       All shops       Fireworks shops
+          │                 │
+        10 PM              6 PM
+          └────────┬────────┘
+                   ↓
+          Which shop is it?
+          ┌────────┴────────┐
+          ↓                 ↓
+      Bookshop          Fireworks
+          │                 │
+      General Law       Special Law
+        10 PM              6 PM
+```
+
+**Golden line:** *Special law prevails over general law within its specific field, unless the legislature clearly provides otherwise.*
+
+**Hindi trick:** *Khaas maamla, khaas niyam.*
+
+*The dinner times are a memory cue, not a legal dispute.*
+
+<details>
+<summary>Expanded revision answer · 5.10</summary>
+
+### 1. Meaning
+
+The Latin maxim **Generalia Specialibus Non Derogant** means:
+
+> General law does not ordinarily override special law.
+
+When a general law and a special law deal with the same subject, the special law ordinarily prevails in matters specifically covered by it.
+
+#### Word-by-Word Meaning
+
+```text
+Generalia    → General provisions
+Specialibus  → Special provisions
+Non          → Not
+Derogant     → Take away or override
+```
+
+### 2. Reason Behind the Maxim
+
+When the legislature makes a special law for a particular subject, it considers the specific requirements of that subject.
+
+Allowing a general law to override it may defeat the purpose of making the special law.
+
+### 3. Application
+
+- Both laws should first be interpreted together.
+- If a conflict exists, the special law ordinarily prevails.
+- The general law continues to apply to other matters.
+
+### 4. Illustration
+
+Suppose a general law allows all shops to remain open until **10 PM**.
+
+However, a special law requires fireworks shops to close by **6 PM**.
+
+Raj must close his fireworks shop by 6 PM, whereas Priya may keep her ordinary bookshop open until 10 PM.
+
+The special law prevails over the general law in this situation.
+
+### 5. Exception
+
+A later general law does not automatically cancel an earlier special law.
+
+However, if the legislature clearly intends to override the special law, that intention must be respected.
+
+### 6. Conclusion
+
+The maxim protects the purpose of special legislation and helps courts resolve conflicts between general and specific legal provisions.
+
+</details>
+
 ### What does this question mean?
 
 If all shops may open late but a special rule closes fireworks shops early, which rule governs Raj?
@@ -615,6 +1139,98 @@ When must Raj close? (fiction)
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 2 · reprint p. 135 · Q7(a) · 5 marks** — “Explain (any two)” → “Ignorantia facit excusat ignorantia juris non excusat”
 
 ## 5.11 · Ignorantia facti excusat, ignorantia juris non excusat
+
+<a id="story-11"></a>
+
+### 💍 Wedding Memory Story
+
+> Shaadi mein Raj galti se doosre dulhe ke joote pehen gaya — **Mistake of Fact, excuse mil gaya.** Phir jaan-boojhkar doosre ke joote churaye aur bola, “Mujhe nahi pata tha chori illegal hai!” — **Mistake of Law, excuse nahi mila.** 😂
+
+**English:**
+> Raj accidentally wore another groom's shoes — mistake of fact. He deliberately stole them but claimed he didn't know stealing was illegal — mistake of law.
+
+### Latin Memory Trick ⭐
+
+> **Ignorantia Facti Excusat** — Fact ki galti maaf ho sakti hai.<br>
+> **Ignorantia Juris Non Excusat** — Law ki galti maaf nahi.
+
+```text
+FACTI → FACT → EXCUSE ✅
+JURIS → LAW  → NO EXCUSE ❌
+```
+
+### Revision Diagram
+
+```text
+                MISTAKE
+                   │
+        ┌──────────┴──────────┐
+        ↓                     ↓
+   Mistake of Fact       Mistake of Law
+        │                     │
+   Wrong identity        Wrong knowledge
+   or circumstances      of legal rules
+        │                     │
+   May be excused        Generally not
+   if conditions met     excused
+        │                     │
+   BNS Sec. 14 & 17      Ignorance alone
+   where applicable      is no defence
+```
+
+**Golden line:** Ignorance of fact may be an excuse, but ignorance of law is generally no excuse.
+
+<details>
+<summary>Expanded revision answer · 5.11</summary>
+
+### 1. Meaning
+
+The Latin maxim means:
+
+> Ignorance of fact may be excused, but ignorance of law is generally not excused.
+
+A person may escape liability if they make a genuine mistake regarding a material fact. However, a person cannot ordinarily escape liability by claiming that they did not know the law.
+
+#### Word-by-Word Meaning
+
+```text
+Ignorantia → Ignorance
+Facti      → Fact
+Excusat    → Excused
+Ignorantia → Ignorance
+Juris      → Law
+Non        → Not
+Excusat    → Excused
+```
+
+### 2. Mistake of Fact
+
+A mistake of fact arises when a person misunderstands the actual circumstances.
+
+It may be a valid defence if it prevents the formation of the required guilty intention or satisfies a legal exception.
+
+**Example:** Raj accidentally takes another person's identical mobile phone, honestly believing it to be his own. He lacks the dishonest intention required for theft.
+
+### 3. Mistake of Law
+
+A mistake of law arises when a person does not know or misunderstands a legal provision.
+
+Ignorance of law is generally not a valid defence.
+
+**Example:** Raj drives without a licence and claims that he did not know a licence was compulsory. He cannot escape liability merely because of his ignorance.
+
+### 4. Legal Provisions — BNS, 2023
+
+- **Section 14:** A person who, due to a mistake of fact, believes in good faith that they are legally bound to perform an act.
+- **Section 17:** A person who, due to a mistake of fact, believes in good faith that they are legally justified in performing an act.
+
+Good faith requires due care and attention.
+
+### 5. Conclusion
+
+A genuine mistake of fact may excuse a person, whereas mere ignorance of law generally does not provide a defence.
+
+</details>
 
 ### What does this question mean?
 
@@ -891,6 +1507,112 @@ Must the buyer pay Raj twice?
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(c) · 5 marks** — “Explain (any two)” → “Ubi jus ibi idem remedium”
 
 ## 5.21 · Ubi jus ibi remedium
+
+<a id="story-21"></a>
+
+### 💍 Wedding Memory Story
+
+> Shaadi mein Raj ne photographer ko ₹50,000 diye. Photographer ne photos nahi di. Raj bola, “Mera **Jus** hai photos lena, toh mujhe **Remedium** bhi milega!” Court se refund maanga. 😂
+
+**English:**
+> Raj paid for wedding photos but received none. He had a contractual right, so he could seek a legal remedy.
+
+### Latin Memory Trick ⭐
+
+> **Ubi Jus — Jahan Haq**<br>
+> **Ibi Remedium — Wahan Ilaaj**
+
+**Even shorter:** *Jahan haq, wahan upaay.*
+
+### Revision Diagram
+
+```text
+             LEGAL RIGHT
+                  │
+          Right violated?
+           ┌──────┴──────┐
+           ↓             ↓
+          YES            NO
+           │             │
+     Legal remedy    Mere grievance
+     may arise       not sufficient
+           │
+     ┌─────┼───────────┐
+     ↓     ↓           ↓
+ Damages  Injunction  Declaration
+     │     │           │
+  Money   Stop act    Confirm right
+```
+
+**Remember the remedies — DID**
+
+- **D** — Damages
+- **I** — Injunction
+- **D** — Declaration
+
+**Golden line:** A remedy protects a legal right; it need not be a money award.
+
+**Bonus:** Use *Ashby v. White* for both **Ubi Jus Ibi Remedium** and **Injuria Sine Damno**. One case covers two maxims.
+
+<details>
+<summary>Expanded revision answer · 5.21</summary>
+
+### 1. Meaning
+
+The Latin maxim **Ubi Jus Ibi Remedium** means:
+
+> Where there is a legal right, there is a remedy.
+
+A remedy is the means by which the law protects a right, prevents its violation or provides relief after a breach.
+
+#### Word-by-Word Meaning
+
+```text
+Ubi       → Where
+Jus       → Legal Right
+Ibi       → There
+Remedium  → Remedy
+```
+
+### 2. Object of the Maxim
+
+A legal right would have little practical value if its holder could never enforce it.
+
+The maxim ensures that individuals can approach the appropriate legal authority when their legal rights are violated.
+
+### 3. Types of Remedies
+
+- **Damages:** Monetary compensation for a legal wrong.
+- **Injunction:** A court order directing someone to do or refrain from doing something.
+- **Declaration:** A court order formally determining a disputed legal right.
+
+### 4. Illustration
+
+Priya possesses the yard behind her shop. Raj repeatedly crosses it without permission or lawful authority.
+
+Priya may seek damages for past trespass and an injunction to prevent further entry.
+
+### 5. Landmark Case
+
+**Ashby v. White (1703)**
+
+**Facts:** A qualified voter was wrongfully prevented from casting his vote. However, his preferred candidate won the election.
+
+**Held:** The court held that the voter was entitled to damages despite suffering no actual financial loss.
+
+**Principle:** Violation of a legal right may provide a remedy even without actual damage.
+
+### 6. Limitations
+
+- A mere moral wrong does not automatically create a legal remedy.
+- The claimant must establish a legally recognised right.
+- Statutory procedures and limitation periods must be followed.
+
+### Conclusion
+
+The maxim ensures that legal rights are practically enforceable. However, the remedy granted depends on the nature of the violation.
+
+</details>
 
 ### What does this question mean?
 
