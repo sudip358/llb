@@ -5,17 +5,17 @@
 **Legal Terminology**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
+**Jump to:** [Summer PYQs](#summer-pyqs) · [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
 <a id="unique-topics"></a>
 
-## What to prepare · 17 unique terms
+## What to prepare · 27 answer groups · 30 options
 
 † **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
 
-**2023–2025 only.** These links cover all 18 entries in the index below. Repeated questions share an answer where appropriate.
+**2023–2025 only.** These links cover all 30 entries in the index below. Repeated questions share an answer where appropriate.
 
 1. [4.2 · Ad interim](#t2) **(2 marks)**
 2. [4.5 · Ad valorem](#t5) **(2 marks)**
@@ -47,7 +47,28 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## Contents · paper index
 
-**18 choices, 17 answers.** Only [4.62 Sine qua non](#t62) repeats. The numbers follow the [68-entry syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-4); gaps leave out terms not directly asked in these three lists. The 2024 and 2023 scans are reprints with no scheme shown. The index uses study spellings; the blocks before each heading retain the paper wording, with spacing regularised.
+**30 choices, 27 answers.** Quid pro quo, jus in re aliena and sine qua non recur. The numbers follow the [68-entry syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-4); gaps leave out terms not directly asked in these five lists. The 2024 and 2023 scans are reprints with no scheme shown. The index uses study spellings; the blocks before each heading retain the paper wording, with spacing regularised.
+
+<a id="summer-pyqs"></a>
+
+### Summer 2025 and Summer 2024 · CBCS (NEP)
+
+Q6 offers six options. Choose five. Give both meanings for the paired good-faith question.
+
+- [Summer 2025 · Q6(a)](#t10) (10 total · any 5 (2† each))
+- [Summer 2025 · Q6(b)](#initio) (10 total · any 5 (2† each))
+- [Summer 2025 · Q6(c)](#t45) (10 total · any 5 (2† each))
+- [Summer 2025 · Q6(d)](#t22) (10 total · any 5 (2† each))
+- [Summer 2025 · Q6(e)](#t19) (10 total · any 5 (2† each))
+- [Summer 2025 · Q6(f)](#t48) (10 total · any 5 (2† each))
+- [Summer 2024 · Q6(a)](#t59) (10 total · any 5 (2† each))
+- [Summer 2024 · Q6(b)](#t4) (10 total · any 5 (2† each))
+- [Summer 2024 · Q6(c)](#t41) (10 total · any 5 (2† each))
+- [Summer 2024 · Q6(d)](#t1) (10 total · any 5 (2† each))
+- [Summer 2024 · Q6(e)](#t68) (10 total · any 5 (2† each))
+- [Summer 2024 · Q6(f)](#t12) (10 total · any 5 (2† each))
+
+† Equal shares are study estimates where only a group total is printed. Winter 2024 and its November reprint count once. November 2023 is supplementary; its scheme is not printed.
 
 <a id="question-index"></a>
 
@@ -65,12 +86,24 @@ Select a question for its answer or the year and number for the original scan.
 | [Winter 2025 · Q4(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Sine qua non](#t62) | 2 · any 5 |
 | [Winter 2025 · Q4(e)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Jus in re aliena](#t41) | 2 · any 5 |
 | [Winter 2025 · Q4(f)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Define: Ultra vires](#t67) | 2 · any 5 |
+| [Summer 2025 · Q6(a)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Define the legal terminology (any FIVE) : Bona fide & mala fide](#t10) | 10 total · any 5 (2† each) |
+| [Summer 2025 · Q6(b)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Define the legal terminology (any FIVE) : Ab initio](#initio) | 10 total · any 5 (2† each) |
+| [Summer 2025 · Q6(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Define the legal terminology (any FIVE) : Laissez faire](#t45) | 10 total · any 5 (2† each) |
+| [Summer 2025 · Q6(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Define the legal terminology (any FIVE) : Ens legis](#t22) | 10 total · any 5 (2† each) |
+| [Summer 2025 · Q6(e)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Define the legal terminology (any FIVE) : Ex parte](#t19) | 10 total · any 5 (2† each) |
+| [Summer 2025 · Q6(f)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Define the legal terminology (any FIVE) : Locus standi](#t48) | 10 total · any 5 (2† each) |
 | [November 2024 · Q6(a)](Previous-Year-Papers/November-2024.pdf) | [Define: Sine qua non](#t62) | 2 · any 5 |
 | [November 2024 · Q6(b)](Previous-Year-Papers/November-2024.pdf) | [Define: Jus naturale](#t44) | 2 · any 5 |
 | [November 2024 · Q6(c)](Previous-Year-Papers/November-2024.pdf) | [Define: Mutatis mutandis](#t53) | 2 · any 5 |
 | [November 2024 · Q6(d)](Previous-Year-Papers/November-2024.pdf) | [Define: In rem](#t29) | 2 · any 5 |
 | [November 2024 · Q6(e)](Previous-Year-Papers/November-2024.pdf) | [Define: Ex officio](#t17) | 2 · any 5 |
 | [November 2024 · Q6(f)](Previous-Year-Papers/November-2024.pdf) | [Define: Obiter dictum](#t57) | 2 · any 5 |
+| [Summer 2024 · Q6(a)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define the legal terminology (any FIVE) : Quid pro quo](#t59) | 10 total · any 5 (2† each) |
+| [Summer 2024 · Q6(b)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define the legal terminology (any FIVE) : Alibi](#t4) | 10 total · any 5 (2† each) |
+| [Summer 2024 · Q6(c)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define the legal terminology (any FIVE) : Jus in re aliena](#t41) | 10 total · any 5 (2† each) |
+| [Summer 2024 · Q6(d)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define the legal terminology (any FIVE) : ad hoc](#t1) | 10 total · any 5 (2† each) |
+| [Summer 2024 · Q6(e)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define the legal terminology (any FIVE) : Vox populi vox dei](#t68) | 10 total · any 5 (2† each) |
+| [Summer 2024 · Q6(f)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define the legal terminology (any FIVE) : Caveat emptor.](#t12) | 10 total · any 5 (2† each) |
 | [November 2023 · Q6(a)](Previous-Year-Papers/November-2023.pdf) | [Define: Ad valorem](#t5) | 2 · any 5 |
 | [November 2023 · Q6(b)](Previous-Year-Papers/November-2023.pdf) | [Define: Ex post facto](#t23) | 2 · any 5 |
 | [November 2023 · Q6(c)](Previous-Year-Papers/November-2023.pdf) | [Define: Inter se](#t30) | 2 · any 5 |
@@ -507,6 +540,9 @@ Inter se means between or among themselves. It describes the mutual rights or du
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
+> **PYQ · [Summer 2024 · Q6(c)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Jus in re aliena
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(e) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
 > e Jus in re aliena
@@ -807,6 +843,9 @@ Obiter dictum means something said in passing. It is a judicial observation unne
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
+> **PYQ · [Summer 2024 · Q6(a)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Quid pro quo
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · Q4(c) · PDF p. 1 · 2 marks**  
 > Define the legal terminologies (any FIVE)  
 > c Quid quo pro
@@ -1099,6 +1138,116 @@ Who owes the matching duty?
 [Back to paper index](#papers) · [Back to top](#top)
 
 ---
+
+<a id="t10"></a>
+
+> **PYQ · [Summer 2025 · Q6(a)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Bona fide & mala fide
+
+## 4.10 · Bona fide and mala fide
+
+**Bona fide** means in good faith. **Mala fide** means in bad faith or for an improper purpose. An officer who orders a safety inspection because of a credible warning acts in good faith. Using the same power to punish a personal rival is mala fide.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="initio"></a>
+
+> **PYQ · [Summer 2025 · Q6(b)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Ab initio
+
+## Ab initio · From the beginning
+
+The expression tells us when a legal effect begins. A transaction that is void **ab initio** has no legal force from its very beginning. It is not a valid transaction that ends later.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t45"></a>
+
+> **PYQ · [Summer 2025 · Q6(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Laissez faire
+
+## 4.45 · Laissez faire
+
+Laissez faire is the policy of leaving economic decisions mainly to private parties with little government interference. Allowing sellers and buyers to agree on prices without official price controls illustrates it.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t22"></a>
+
+> **PYQ · [Summer 2025 · Q6(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Ens legis
+
+## 4.22 · Ens legis
+
+An **ens legis** is a person or entity whose legal existence comes from law. A registered company can own land and sue in its own name, separately from its shareholders.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t19"></a>
+
+> **PYQ · [Summer 2025 · Q6(e)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Ex parte
+
+## 4.19 · Ex parte
+
+Ex parte means on the application of, or in the presence of, one side alone. If a defendant who was duly served fails to appear, the court may proceed ex parte. The plaintiff must still prove the claim.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t48"></a>
+
+> **PYQ · [Summer 2025 · Q6(f)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Locus standi
+
+## 4.48 · Locus standi
+
+Locus standi means the right to bring a matter before a court. A person affected by a demolition order can challenge it. Courts may relax the usual requirement of personal injury in a genuine public interest case.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t4"></a>
+
+> **PYQ · [Summer 2024 · Q6(b)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Alibi
+
+## 4.4 · Alibi
+
+Alibi means elsewhere. The accused says that at the time of the offence they were at a place that made their presence at the scene impossible. A verified hospital record from another city may support this plea.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t1"></a>
+
+> **PYQ · [Summer 2024 · Q6(d)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : ad hoc
+
+## 4.1 · Ad hoc
+
+Ad hoc means for a particular purpose. A committee formed to investigate one examination complaint is an ad hoc committee. Its authority is confined to the task assigned.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t68"></a>
+
+> **PYQ · [Summer 2024 · Q6(e)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Vox populi vox dei
+
+## 4.68 · Vox populi vox dei
+
+The voice of the people is the voice of God. The expression stresses the importance of public opinion. It does not authorise a court to convict someone merely because the public demands it.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="t12"></a>
+
+> **PYQ · [Summer 2024 · Q6(f)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 5 (2† each) marks** · PDF p. 1<br>
+> Define the legal terminology (any FIVE) : Caveat emptor.
+
+## 4.12 · Caveat emptor
+
+Let the buyer beware. A buyer generally has to check whether goods suit the intended use. The rule has exceptions, for example where the buyer makes the purpose known and reasonably relies on a dealer’s skill in selecting the goods.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
 
 <a id="older-papers"></a>
 

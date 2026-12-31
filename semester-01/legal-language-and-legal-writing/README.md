@@ -2,6 +2,12 @@
 
 RTMNU · LL.B. (Three Years) · Semester I · CC-1.5
 
+## Summer PYQs · 2025 and 2024
+
+[Unit II](Legal-Language-Unit-II-Exam-Answers.md#summer-pyqs) · [Unit III](Legal-Language-Unit-III-Exam-Answers.md#summer-pyqs) · [Unit IV](Legal-Language-Unit-IV-Exam-Answers.md#summer-pyqs) · [Unit V](Legal-Language-Unit-V-Exam-Answers.md#summer-pyqs) · [Unit VI](Legal-Language-Unit-VI-Exam-Answers.md#summer-pyqs)
+
+The question indexes include both Summer sittings. Winter 2024 and its November reprint are one paper. [Winter 2024 original](Previous-Year-Papers/Winter-2024-NEP-11540.pdf) · [All scans](Previous-Year-Papers/)
+
 ## What to prepare · 2025, 2024 and 2023
 
 [Unit I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [Unit II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [Unit III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [Unit IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [Unit V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [Unit VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)

@@ -5,7 +5,7 @@
 **Fundamental Principles of Legal Writing**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
+**Jump to:** [Summer PYQs](#summer-pyqs) · [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -13,9 +13,9 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
 <a id="unique-topics"></a>
 
-## What to prepare · 2 topics for 4 questions
+## What to prepare · 2 topics for 6 questions
 
-**2023–2025 only.** Three questions test the same principles in different ways. The fourth asks how an advocate uses them. Each question carries **10 marks**.
+**2023–2025 only.** Five questions test the same principles in different ways. The related Unit II question asks how an advocate uses them. Each question carries **10 marks**.
 
 ### 1. Fundamental principles of legal writing · Unit III
 
@@ -33,6 +33,17 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5
 
 [Open the full question index, including older practice papers ↓](#question-index)
 
+<a id="summer-pyqs"></a>
+
+### Summer 2025 and Summer 2024 · CBCS (NEP)
+
+Summer 2025 names the three Cs in the question. Explain the other guidelines, not just those three. Summer 2024 asks for an illustration with each principle.
+
+- [Summer 2025 · Q3](#main) (10)
+- [Summer 2024 · Q4](#main) (10)
+
+† Equal shares are study estimates where only a group total is printed. Winter 2024 and its November reprint count once. November 2023 is supplementary; its scheme is not printed.
+
 <a id="question-index"></a>
 
 [↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
@@ -44,7 +55,9 @@ Select a question to open its answer, or the paper to see the scan.
 | Paper | Question → answer | Marks |
 |---|---|---:|
 | [Winter 2025 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) | [“Concision, clarity, and cogency” is the heart of good legal drafting. Write a detailed note on the fundamentals of legal writing.](#main) | 10 |
+| [Summer 2025 · Q3](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [‘Concision, clarity and cogency are the core principles of legal writing’. Discuss the other general guidelines for legal writing.](#main) | 10 |
 | [November 2024 Q9](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) | [Explain the fundamental principles of legal writing focusing on References, footnotes, Title contraction, Ellipses and Alterations.](#focus) | 10 |
+| [Summer 2024 · Q4](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Write the fundamental principles of legal writing with apt illustrations.](#main) | 10 |
 | [November 2023 Q5](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) | [State the fundamental principles of Legal Writing. Elaborate any five.](#five) | 10 |
 | [Summer 2019 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Summer-2019.pdf) | [‘Concision, clarity and cogency’ is the heart of legal drafting. Discuss in detail the fundamental principles of legal writing.](#main) | 10 |
 | [Winter 2018 Q7(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2018.pdf) | [Fundamental principles of legal writing.](#short) | Part of 10 |
@@ -589,6 +602,12 @@ No separate landmark judgment needs to be memorised for the core principles ques
 <a id="main"></a>
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index) · [Focused answer](#focus) · [Any five](#five) · [Any two](#two) · [Short note](#short)
+
+> **PYQ · [Summer 2025 · Q3](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> ‘Concision, clarity and cogency are the core principles of legal writing’. Discuss the other general guidelines for legal writing.
+
+> **PYQ · [Summer 2024 · Q4](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> Write the fundamental principles of legal writing with apt illustrations.
 
 > **PYQ · [Winter 2025 Q6](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks**  
 > “Concision, clarity, and cogency” is the heart of good legal drafting. Write a detailed note on the fundamentals of legal writing.

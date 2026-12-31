@@ -5,17 +5,17 @@
 **Legal Maxims**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
+**Jump to:** [Summer PYQs](#summer-pyqs) · [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
 <a id="unique-topics"></a>
 
-## What to prepare · 12 unique maxims
+## What to prepare · 14 maxims · 25 appearances
 
 † **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
 
-**2023–2025 only.** These links cover all 14 entries in the index below. Repeated questions share an answer where appropriate.
+**2023–2025 only.** These links cover all 25 entries in the index below. Repeated questions share an answer where appropriate.
 
 1. [5.1 · Actus dei nemini facit injuriam](#max-1) **(5 marks)**
 2. [5.2 · Actus non facit reum nisi mens sit rea](#max-2) **(5 marks)**
@@ -36,6 +36,26 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 **Tree-only revision:** [Start with 5.1](#max-1), then use **Next tree** to skip the exam paragraphs. For the two repeated maxims, jump to [5.10, special rules](#max-10) and [5.21, remedies](#max-21). Compare the [Unit V syllabus spellings](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#maxim-notes).
 
+<a id="summer-pyqs"></a>
+
+### Summer 2025 and Summer 2024 · CBCS (NEP)
+
+Q7 asks for two notes. Q8 and Q9 are separate 10-mark questions. Use the problem facts for Q8 and give illustrations for Q9.
+
+- [Summer 2025 · Q7(a)](#max-1) (10 total · any 2 (5† each))
+- [Summer 2025 · Q7(b)](#max-5) (10 total · any 2 (5† each))
+- [Summer 2025 · Q7(c)](#max-21) (10 total · any 2 (5† each))
+- [Summer 2025 · Q7(d)](#max-23) (10 total · any 2 (5† each))
+- [Summer 2024 · Q7(a)](#max-2) (10 total · any 2 (5† each))
+- [Summer 2024 · Q7(b)](#max-21) (10 total · any 2 (5† each))
+- [Summer 2024 · Q7(c)](#max-23) (10 total · any 2 (5† each))
+- [Summer 2025 · Q8](#accident) (10)
+- [Summer 2025 · Q9](#max-22) (10)
+- [Summer 2024 · Q8](#storm) (10)
+- [Summer 2024 · Q9](#hearing) (10)
+
+† Equal shares are study estimates where only a group total is printed. Winter 2024 and its November reprint count once. November 2023 is supplementary; its scheme is not printed.
+
 <a id="question-index"></a>
 
 [↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
@@ -46,16 +66,27 @@ Select a question for its answer or the year and number for the original scan.
 
 | Paper | Question → answer | Marks |
 |---|---|---|
-| [Winter 2025 · Q1(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Short note: Audi alteram partem](#max-4) | 10 · any 2 |
+| [Winter 2025 · Q1(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Short note: Audi alteram partem](#max-4) | 10 total · any 2 (5† each) |
 | [Winter 2025 · Q5(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Actus Dei nemini facit injuriam](#max-1) | 5 · any 2 |
 | [Winter 2025 · Q5(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Generalia specialibus non derogant](#max-10) | 5 · any 2 |
 | [Winter 2025 · Q5(c)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Ubi jus ibi remedium](#max-21) | 5 · any 2 |
 | [Winter 2025 · Q5(d)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain: Nemo dat quod non habet](#max-13) | 5 · any 2 |
-| [November 2024 · Q1(d)](Previous-Year-Papers/November-2024.pdf) | [Short note: Delegatus non potest delegare](#max-7) | 10 · any 2 |
+| [Summer 2025 · Q7(a)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Write a detailed note on following (any TWO) : Actus dei nemini facit injurium](#max-1) | 10 total · any 2 (5† each) |
+| [Summer 2025 · Q7(b)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Write a detailed note on following (any TWO) : Communis error facit jus](#max-5) | 10 total · any 2 (5† each) |
+| [Summer 2025 · Q7(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Write a detailed note on following (any TWO) : Ubi jus ibi idem remedium](#max-21) | 10 total · any 2 (5† each) |
+| [Summer 2025 · Q7(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Write a detailed note on following (any TWO) : Volenti non fit injuria](#max-23) | 10 total · any 2 (5† each) |
+| [Summer 2025 · Q8](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Explain legal principle behind the problem given with legal reasoning : “A, a patient of mental disorder committed a road accident which resulted in death of B who was driving on the same road.” Whether A will be guilty of committing an offence ? Explain with relevant case laws.](#accident) | 10 |
+| [Summer 2025 · Q9](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Explain the following statement with proper illustrations : “Law helps the vigilant people and not those who sleep over their rights.”](#max-22) | 10 |
+| [November 2024 · Q1(d)](Previous-Year-Papers/November-2024.pdf) | [Short note: Delegatus non potest delegare](#max-7) | 10 total · any 2 (5† each) |
 | [November 2024 · Q7(a)](Previous-Year-Papers/November-2024.pdf) | [Explain: Ignorantia facti excusat, ignorantia juris non excusat](#max-11) | 5 · any 2 |
 | [November 2024 · Q7(b)](Previous-Year-Papers/November-2024.pdf) | [Explain: Injuria sine damno](#max-12) | 5 · any 2 |
 | [November 2024 · Q7(c)](Previous-Year-Papers/November-2024.pdf) | [Explain: Generalia specialibus non derogant](#max-10) | 5 · any 2 |
 | [November 2024 · Q7(d)](Previous-Year-Papers/November-2024.pdf) | [Explain: Volenti non fit injuria](#max-23) | 5 · any 2 |
+| [Summer 2024 · Q7(a)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Write a detailed note on following (any TWO) : Actus non facit reum nisi mens sit rea](#max-2) | 10 total · any 2 (5† each) |
+| [Summer 2024 · Q7(b)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Write a detailed note on following (any TWO) : Ubi jus ibi remedium](#max-21) | 10 total · any 2 (5† each) |
+| [Summer 2024 · Q7(c)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Write a detailed note on following (any TWO) : Volenti non fit injuria.](#max-23) | 10 total · any 2 (5† each) |
+| [Summer 2024 · Q8](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Explain legal principle behind the problem given with legal reasoning : “Mr. A has parked his car in front of the empty space of his house, suddenly the extreme storm came, and A’s car went in the air and dropped on B’s house as a result of which B’s valuable things were broken”. Whether the Court will grant the remedy to B ? If yes/no support your answer with the legal reasoning and law behind it.](#storm) | 10 |
+| [Summer 2024 · Q9](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Explain the following statement with proper illustrations : “No man shall be condemned unheard”](#hearing) | 10 |
 | [November 2023 · Q7(a)](Previous-Year-Papers/November-2023.pdf) | [Explain: Actus non facit reum nisi mens sit rea](#max-2) | 5 · any 2 |
 | [November 2023 · Q7(b)](Previous-Year-Papers/November-2023.pdf) | [Explain: Ex turpi causa non oritur actio](#max-8) | 5 · any 2 |
 | [November 2023 · Q7(c)](Previous-Year-Papers/November-2023.pdf) | [Explain: Ubi jus ibi remedium](#max-21) | 5 · any 2 |
@@ -67,7 +98,7 @@ The index uses standard Latin spellings. See the scan for the printed wording.
 
 **Choice:** In the dedicated question, answer **any two of four, 5 marks each**. Q1 is compulsory, but (d) is only one option: write any two notes for 10 marks; the equal split is inferred. The November reprints do not identify the scheme. Page numbers count from the first scan; printed reprint numbers are added where visible.
 
-**Coverage:** 12 dedicated options + 2 short notes = 14 appearances, 12 different answers. Only **[5.10](#max-10)** and **[5.21](#max-21)** recur. Gaps follow the syllabus: unasked entries are omitted. Question blocks preserve the paper spellings; use the heading forms in the exam. For either appearance of a repeated topic, write the same complete numbered answer. Word counts include point labels but not list numbers or study aids.
+**Coverage:** 19 maxim options, 2 short notes and 4 full questions. The Summer problems apply the maxims to new facts. Use the study spelling in each heading.
 
 <a id="revision"></a>
 
@@ -130,6 +161,9 @@ What went wrong at the shop?
 <a id="max-1"></a>
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 · Q7(a)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Actus dei nemini facit injurium
 
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 2 · Q5(a) · 5 marks** — “Write a detailed note on the following (any TWO)” → “Actus dei nemini facit injuriam”
 
@@ -196,6 +230,9 @@ Can Raj rely on the storm?
 <a id="max-2"></a>
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2024 · Q7(a)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Actus non facit reum nisi mens sit rea
 
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(a) · 5 marks** — “Explain (any two)” → “Actus non facit reum nisimens sit rea”
 
@@ -798,6 +835,12 @@ Must the buyer pay Raj twice?
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
 
+> **PYQ · [Summer 2025 · Q7(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Ubi jus ibi idem remedium
+
+> **PYQ · [Summer 2024 · Q7(b)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Ubi jus ibi remedium
+
 > **PYQ · [Winter 2025](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · p. 2 · Q5(c) · 5 marks** — “Write a detailed note on the following (any TWO)” → “Ubi jus ibi idem remedium”
 >
 > **PYQ · [November 2023](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · p. 2 · reprint p. 133 · Q7(c) · 5 marks** — “Explain (any two)” → “Ubi jus ibi idem remedium”
@@ -865,6 +908,12 @@ How can Priya stop Raj?
 <a id="max-23"></a>
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 · Q7(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Volenti non fit injuria
+
+> **PYQ · [Summer 2024 · Q7(c)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Volenti non fit injuria.
 
 > **PYQ · [November 2024](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · p. 2 · reprint p. 135 · Q7(d) · 5 marks** — “Explain (any two)” → “Volentinon fit injura”
 
@@ -967,6 +1016,101 @@ Can Priya sue over a blow?
 [Back to paper index](#papers)
 
 ---
+
+<a id="max-5"></a>
+
+> **PYQ · [Summer 2025 · Q7(b)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 total · any 2 (5† each) marks** · PDF p. 1<br>
+> Write a detailed note on following (any TWO) : Communis error facit jus
+
+## 5.5 · Communis error facit jus
+
+A common error may acquire the force of law. The maxim protects people who have long relied on a settled and generally accepted practice. Changing that practice retrospectively may unsettle many transactions.
+
+Suppose courts and conveyancers have long accepted a particular form of deed. If an old expression in it admits two readings, a court may prefer the settled reading to preserve titles acquired in reliance on it. A single mistake, even if copied many times, cannot override an express statutory prohibition.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="accident"></a>
+
+> **PYQ · [Summer 2025 · Q8](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=2) · CBCS (NEP) · 10 marks** · PDF p. 2<br>
+> Explain legal principle behind the problem given with legal reasoning : “A, a patient of mental disorder committed a road accident which resulted in death of B who was driving on the same road.” Whether A will be guilty of committing an offence ? Explain with relevant case laws.
+
+## 5.2 · Application: mental disorder and a fatal road accident
+
+**Issue.** A diagnosis does not establish guilt or excuse A. The court must decide first whether A committed an offence and then whether legal incapacity excluded responsibility.
+
+**1. Driving and causation.** For causing death by negligence under section 106(1) of the Bharatiya Nyaya Sanhita, the prosecution must prove a rash or negligent act causing B’s death, not amounting to culpable homicide. The collision alone does not show how A drove. Witnesses, road conditions and any warnings against driving matter. Intent to kill is not required.
+
+**2. Capacity at the relevant time.** Under section 22, unsoundness of mind must have made A incapable of knowing the nature of the act, or that it was wrong or contrary to law. A treatment record alone is insufficient. Examine the symptoms and conduct immediately before, during and after the incident. For an occurrence before 1 July 2024, the corresponding IPC provisions are sections 304A and 84.
+
+**3. [Dahyabhai Chhaganbhai Thakker v State of Gujarat](https://indiankanoon.org/doc/1589322/).** The accused relied on insanity after killing his wife. The Supreme Court upheld the conviction. The defence may establish the exception on a balance of probabilities. Even if it falls short, the evidence may still create reasonable doubt about an essential element of the offence.
+
+**4. [Surendra Mishra v State of Jharkhand](https://indiankanoon.org/doc/1259566/).** The accused relied on psychiatric illness after a fatal shooting. The Court rejected the defence because the necessary incapacity at the time was not established. Medical illness and legal incapacity are different.
+
+**Conclusion.** If A drove rashly and retained legal capacity, conviction is possible. If the statutory incapacity is established, the act is excused. If culpable driving is not proved, A must be acquitted without needing the exception.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="max-22"></a>
+
+> **PYQ · [Summer 2025 · Q9](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=2) · CBCS (NEP) · 10 marks** · PDF p. 2<br>
+> Explain the following statement with proper illustrations : “Law helps the vigilant people and not those who sleep over their rights.”
+
+## 5.22 · Vigilantibus et non dormientibus jura subveniunt
+
+The law helps people who act diligently to protect their rights. Delay can destroy documents, weaken memories and lead others to change their position. Two distinct rules illustrate the maxim.
+
+**1. Limitation.** Section 3 of the Limitation Act, 1963 generally requires dismissal of a suit filed after the prescribed period even if the defendant does not plead limitation. The court must first work out when time began and whether any statutory extension or exclusion applies. A timely demand does not by itself keep a claim alive indefinitely.
+
+**2. Illustration.** A lender waits until the limitation period for recovery has expired. Unless a saving provision applies, the court dismisses the suit. Ordinarily this bars the remedy, not the debt itself. Section 5 does not give a general power to excuse delay in suits.
+
+**3. Laches.** A court exercising discretionary writ jurisdiction may refuse relief for unreasonable and unexplained delay, especially if others would suffer prejudice. This is not a fixed limitation period.
+
+**4. Illustration.** An applicant knows of an allegedly defective selection but waits years while appointees gain seniority. The court may decline to disturb those appointments. Prompt objection or a convincing explanation could change the result.
+
+The court must therefore distinguish a statutory time bar from an unfair delay in seeking discretionary relief.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="storm"></a>
+
+> **PYQ · [Summer 2024 · Q8](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> Explain legal principle behind the problem given with legal reasoning : “Mr. A has parked his car in front of the empty space of his house, suddenly the extreme storm came, and A’s car went in the air and dropped on B’s house as a result of which B’s valuable things were broken”. Whether the Court will grant the remedy to B ? If yes/no support your answer with the legal reasoning and law behind it.
+
+## 5.1 · Application: the storm and the parked car
+
+**Issue.** Can B recover for damage caused by A’s car when the storm lifted it? Damage proves loss, but does not by itself prove negligence.
+
+**Rule.** An act of God is an extraordinary natural event whose consequences reasonable foresight and care could not have prevented. A must show that natural forces alone caused the damage. An unusually strong wind is not enough if reasonable precautions would have avoided the loss.
+
+**Application.** B should identify what a careful owner would have done differently. Was a severe storm forecast? Was the parking place exposed? Was the car secured? Would safer parking actually have prevented it from being lifted? The description of the space as empty does not establish careless parking.
+
+If the car was properly parked and an unprecedented storm would have lifted it despite reasonable care, the storm was the sole effective cause. B cannot recover from A in negligence. If A ignored a clear warning and a practicable precaution would have prevented the impact, A’s negligence contributed to the damage. The defence then fails and B may recover the proved loss.
+
+**Conclusion.** On the stated facts alone, B has not shown a negligent act by A. The decisive evidence concerns foreseeability and preventability. See [the underlying maxim](#max-1).
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="hearing"></a>
+
+> **PYQ · [Summer 2024 · Q9](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=2) · CBCS (NEP) · 10 marks** · PDF p. 2<br>
+> Explain the following statement with proper illustrations : “No man shall be condemned unheard”
+
+## 5.4 · Audi alteram partem: a fair hearing
+
+No one should suffer an adverse decision without a fair opportunity to answer the case against them. This rule of natural justice helps the authority discover mistakes before causing harm.
+
+**Notice.** State the allegation clearly and give enough time to reply. A student accused of copying must know which examination and conduct are in question. A vague warning about misconduct does not allow a useful defence.
+
+**Material and reply.** Disclose the substance of adverse material and allow the person to explain it. If two answer sheets appear identical, the student may show that both reproduced a prescribed passage. The authority must consider that explanation before cancelling the result.
+
+**Form of hearing.** A written reply may suffice where documents resolve the dispute. If disputed testimony is decisive, fairness may require an opportunity to challenge it. A personal hearing is not automatic in every matter.
+
+**Urgency.** An unsafe building may require immediate evacuation. Where the law permits urgent action, the authority should provide a prompt opportunity to challenge continued restrictions when practicable. Urgency does not justify permanent silence.
+
+**Effect.** A court may set aside an unfair order and require a fresh decision. The affected person gains a fair hearing, not an automatic victory on the merits. [Short-note version](#max-4).
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
 
 <a id="older-papers"></a>
 

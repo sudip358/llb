@@ -5,7 +5,7 @@
 **Characteristics of Legal Language**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
+**Jump to:** [Summer PYQs](#summer-pyqs) · [What to prepare](#unique-topics) · [Question index](#question-index) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics) · [VI](Legal-Language-Unit-VI-Exam-Answers.md#unique-topics)
 
@@ -15,7 +15,7 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 † **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
 
-**2023–2025 only.** These links cover all 8 entries in the index below. Repeated questions share an answer where appropriate.
+**2023–2025 only.** These links cover all 12 entries in the index below. Repeated questions share an answer where appropriate.
 
 1. 2.1–2.2 · [Meaning, importance and scope](#meaning) **(10 marks)** · [scope alone](#scope) **(10 marks)**.
 2. 2.1 · [Characteristics](#features) **(5 marks†)** and [old English and French words](#words) **(5 marks†)**.
@@ -31,6 +31,19 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 ## Previous-year questions · 2025, 2024 and 2023 only
 
+<a id="summer-pyqs"></a>
+
+### Summer 2025 and Summer 2024 · CBCS (NEP)
+
+For meaning and scope, cover who uses legal language, where and why. For problems, illustrate each one: “old men and women” leaves the age of the women unclear.
+
+- [Summer 2025 · Q2](#meaning) (10)
+- [Summer 2025 · Q4](#power) (10)
+- [Summer 2024 · Q3](#meaning) (10)
+- [Summer 2024 · Q5](#power) (10)
+
+† Equal shares are study estimates where only a group total is printed. Winter 2024 and its November reprint count once. November 2023 is supplementary; its scheme is not printed.
+
 <a id="question-index"></a>
 
 [↑ What to prepare](#unique-topics) · [Older papers ↓](#older-papers)
@@ -43,10 +56,14 @@ Select a question for its answer or the year and number for the original scan.
 |---|---|---|
 | [Winter 2025 · Q2](Previous-Year-Papers/Winter-2025-11558.pdf) | [Explain the term "Legal Language". What is the importance of this language? Explain its scope and domain.](#meaning) | 10 |
 | [Winter 2025 · Q3](Previous-Year-Papers/Winter-2025-11558.pdf) | ["In law, language is not merely a vehicle of expression, it is the very instrument of power." In the light of this statement, elucidate the various problems of legal language.](#power) | 10 |
-| [November 2024 · Q4(a)](Previous-Year-Papers/November-2024.pdf) | [Short note: Ambiguitas patent and ambiguitas latent](#ambiguity) | 10 · any 2 |
-| [November 2024 · Q4(c)](Previous-Year-Papers/November-2024.pdf) | [Short note: Characteristics of legal language.](#features) | 10 · any 2 |
+| [Summer 2025 · Q2](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Discuss in detail the meaning, scope and domain of legal language.](#meaning) | 10 |
+| [Summer 2025 · Q4](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [What are the various problems of legal language ? Discuss with illustrations.](#power) | 10 |
+| [November 2024 · Q4(a)](Previous-Year-Papers/November-2024.pdf) | [Short note: Ambiguitas patent and ambiguitas latent](#ambiguity) | 10 total · any 2 (5† each) |
+| [November 2024 · Q4(c)](Previous-Year-Papers/November-2024.pdf) | [Short note: Characteristics of legal language.](#features) | 10 total · any 2 (5† each) |
 | [November 2024 · Q5](Previous-Year-Papers/November-2024.pdf) | [Striving for Clarity: Can Legal Documents Be Written in Plain English? In the light of this sentence discuss the problems of legal language.](#plain) | 10 |
-| [November 2023 · Q1(d)](Previous-Year-Papers/November-2023.pdf) | [Short note: Use of old English/French words in Legal Language.](#words) | 10 · any 2 |
+| [Summer 2024 · Q3](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Discuss the meaning, scope and domain of legal language.](#meaning) | 10 |
+| [Summer 2024 · Q5](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [State and explain in detail the various problems associated with the legal language.](#power) | 10 |
+| [November 2023 · Q1(d)](Previous-Year-Papers/November-2023.pdf) | [Short note: Use of old English/French words in Legal Language.](#words) | 10 total · any 2 (5† each) |
 | [November 2023 · Q3](Previous-Year-Papers/November-2023.pdf) | [Elaborate the scope and domain of Legal Language.](#scope) | 10 |
 | [November 2023 · Q4](Previous-Year-Papers/November-2023.pdf) | [What role does study of legal language and legal writing play in developing the acumen of an Advocate ?](#advocate) | 10 |
 
@@ -116,6 +133,12 @@ Raj has paid Priya a ₹10,000 deposit for a shop. Before signing, he reads thre
 <a id="meaning"></a>
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 · Q2](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> Discuss in detail the meaning, scope and domain of legal language.
+
+> **PYQ · [Summer 2024 · Q3](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> Discuss the meaning, scope and domain of legal language.
 
 > **PYQ · [Winter 2025 Q2](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · PDF p. 1  
 > Explain the term “Legal Language”. What is the importance of this language? Explain its scope and domain.
@@ -941,6 +964,12 @@ Remember these nine actions and you can reconstruct the entire answer.
 <a id="power"></a>
 
 [↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 · Q4](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> What are the various problems of legal language ? Discuss with illustrations.
+
+> **PYQ · [Summer 2024 · Q5](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=1) · CBCS (NEP) · 10 marks** · PDF p. 1<br>
+> State and explain in detail the various problems associated with the legal language.
 
 > **PYQ · [Winter 2025 Q3](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 10 marks** · PDF p. 1  
 > “In law, language is not merely a vehicle of expression, it is the very instrument of power.” In the light of this statement, elucidate the various problems of legal language.

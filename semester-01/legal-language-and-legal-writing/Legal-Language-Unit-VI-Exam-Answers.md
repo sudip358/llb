@@ -5,13 +5,13 @@
 **Synopsis Writing and Case Comments**  
 RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 
-**Jump to:** [What to prepare](#unique-topics) · [Question index](#question-index) · [Practical format](#format) · [Older papers](#older-papers)
+**Jump to:** [Summer PYQs](#summer-pyqs) · [What to prepare](#unique-topics) · [Question index](#question-index) · [Practical format](#format) · [Older papers](#older-papers)
 
 **Other units:** [I](Legal-Language-Unit-I-Exam-Answers.md#unique-topics) · [II](Legal-Language-Unit-II-Exam-Answers.md#unique-topics) · [III](Legal-Language-Unit-III-Exam-Answers.md#unique-topics) · [IV](Legal-Language-Unit-IV-Exam-Answers.md#unique-topics) · [V](Legal-Language-Unit-V-Exam-Answers.md#unique-topics)
 
 <a id="unique-topics"></a>
 
-## What to prepare · 5 concepts for 6 PYQ parts
+## What to prepare · 10 compulsory PYQ parts
 
 **2023–2025 · Compulsory Q10 · 10 marks per paper.** Write both parts. The first four topics are combined in Q10(b), not worth 5 marks each.
 
@@ -21,7 +21,7 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 | 2. [Essential elements](#elements) | [2025 Q10(b)](#b25) · [2024 Q10(b)](#b24) | Part of 5 |
 | 3. [Approaches to writing a case comment](#approaches) | [2023 Q10(b)](#b23) | Part of 5 |
 | 4. [How to handle a lengthy judgment](#lengthy) | [2024 Q10(b)](#b24) | Part of 5 |
-| 5. [Practical format for a synopsis or case comment](#format) | Q10(a) in all three papers | 5 per paper |
+| 5. [Practical format for a synopsis or case comment](#format) | Q10(a) in all five papers | 5 per paper |
 
 **Practise Q10(a) · 5 marks each**
 
@@ -33,7 +33,20 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section B
 
 [Unit VI syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-6) · [One-page revision](#sheet) · [Practice](#practice) · [Final recall](#recall)
 
-**Question 10 is compulsory in all three papers.** Answer **both** parts. The papers give Q10 a total of **10 marks**. The [university instructions](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#exam) specify **5 marks for each part**.
+**Question 10 is compulsory in all five papers.** Answer **both** parts. The papers give Q10 a total of **10 marks**. The [university instructions](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#exam) specify **5 marks for each part**.
+
+<a id="summer-pyqs"></a>
+
+### Summer 2025 and Summer 2024 · CBCS (NEP)
+
+Read the complete passage on page 2 of each linked scan. Both papers ask for a synopsis in A and a discussion of case comments in B.
+
+- [Summer 2025 · Q10(A)](#x25) (Part of 10 · both required)
+- [Summer 2025 · Q10(B)](#comment25) (Part of 10 · both required)
+- [Summer 2024 · Q10(A)](#nav24) (Part of 10 · both required)
+- [Summer 2024 · Q10(B)](#comment24) (Part of 10 · both required)
+
+† Equal shares are study estimates where only a group total is printed. Winter 2024 and its November reprint count once. November 2023 is supplementary; its scheme is not printed.
 
 <a id="question-index"></a>
 
@@ -47,12 +60,16 @@ Select a question for its answer or the year and number for the original scan.
 |---|---|---|
 | [Winter 2025 · Q10(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Anuradha Bhasin · Comment on the following case: Anuradha Bhasin Vs Union of India](#a25) | 5 · compulsory |
 | [Winter 2025 · Q10(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [What does a Case Comment mean? What are its key elements?](#b25) | 5 · compulsory |
+| [Summer 2025 · Q10(A)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Read the following case carefully and write synopsis. X v. Principal Secretary, Health and Family Welfare, Govt. of NCT Delhi AIR 2022 SC 4917.](#x25) | Part of 10 · both required |
+| [Summer 2025 · Q10(B)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [“Case comments are significant for the understanding of judgements”. Explain.](#comment25) | Part of 10 · both required |
 | [November 2024 · Q10(a)](Previous-Year-Papers/November-2024.pdf) | [Kesavananda Bharati · Write a synopsis/case comment for the given case including the following points - Title and Citation, Relevant facts, Issues, Judgement and Analysis and conclusion.](#a24) | 5 · compulsory |
 | [November 2024 · Q10(b)](Previous-Year-Papers/November-2024.pdf) | [What are the different elements of case comment? What is advisable if the case is lengthy?](#b24) | 5 · compulsory |
+| [Summer 2024 · Q10(A)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Read the following case carefully and write synopsis : Navtej Singh Johar and Ors. vs. Union of India](#nav24) | Part of 10 · both required |
+| [Summer 2024 · Q10(B)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [“Case comments provide an in-depth analysis of the key legal issues, procedural elements, and legal reasoning used in a particular court decision”. With this elaborate the concept.](#comment24) | Part of 10 · both required |
 | [November 2023 · Q10(a)](Previous-Year-Papers/November-2023.pdf) | [Hikmat Ali Khan · Write a synopsis of paragraph from case laws.](#a23) | 5 · compulsory |
 | [November 2023 · Q10(b)](Previous-Year-Papers/November-2023.pdf) | [What is Case Comment? State various approaches to write a Case Comment.](#b23) | 5 · compulsory |
 
-**What repeats?** All three papers give you a case in Q10(a) and ask about writing a case comment in Q10(b). The 2025 and 2024 theory questions both ask for **elements**. The extra task in 2024 is shortening a long judgment. The 2023 paper asks for **approaches** instead.
+**What repeats?** All five papers give you a case in Q10(a) and ask about writing a case comment in Q10(b). The Winter 2025 and November 2024 theory questions both ask for **elements**. The extra task in 2024 is shortening a long judgment. The 2023 paper asks for **approaches** instead.
 
 **If you have time for only one answer first:** learn [the seven headings in 2025 Q10(b)](#b25). You can also use them to organise part (a). Read the command before deciding whether to include your opinion.
 
@@ -704,6 +721,68 @@ Keep the court’s reasons under Judgment or Principle. Keep your own evaluation
 
 [Back to the paper index](#top)
 
+<a id="x25"></a>
+
+> **PYQ · [Summer 2025 · Q10(A)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=2) · CBCS (NEP) · Part of 10 · both required marks** · PDF p. 2<br>
+> Read the following case carefully and write synopsis. X v. Principal Secretary, Health and Family Welfare, Govt. of NCT Delhi AIR 2022 SC 4917.
+
+## 6.1 · Synopsis: X v Principal Secretary
+
+An unmarried woman sought termination of a 23-week pregnancy after her circumstances changed. The Delhi High Court read Rule 3B narrowly and declined interim relief. The Supreme Court considered whether marital status alone could exclude her from access to termination between 20 and 24 weeks.
+
+The Court read the rule in light of the 2021 amendments, equality, dignity, privacy and reproductive autonomy. A change in circumstances could affect an unmarried woman as seriously as a married woman. Marriage alone could not determine eligibility. The statutory conditions and medical safeguards continued to apply. The Court also recognised rape by a husband for the limited purpose of the MTP framework.
+
+[Judgment · 29 September 2022](https://indiankanoon.org/doc/123985596/)
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="comment25"></a>
+
+> **PYQ · [Summer 2025 · Q10(B)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf#page=2) · CBCS (NEP) · Part of 10 · both required marks** · PDF p. 2<br>
+> “Case comments are significant for the understanding of judgements”. Explain.
+
+## 6.2 · Why case comments help readers understand judgments
+
+A case comment explains why a court reached its decision and how far the decision applies. It separates the material facts from background details and identifies the question the court actually decided.
+
+It distinguishes the binding reason, or ratio decidendi, from incidental observations. It also tests how the court used statutes and earlier cases. The writer can then point out a strength, a weakness or an issue left open.
+
+For example, a headline about X might suggest that every termination up to 24 weeks is permitted. A comment explains the narrower point: marital status alone cannot exclude an otherwise eligible woman. This prevents readers from applying the judgment beyond its scope.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="nav24"></a>
+
+> **PYQ · [Summer 2024 · Q10(A)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=2) · CBCS (NEP) · Part of 10 · both required marks** · PDF p. 2<br>
+> Read the following case carefully and write synopsis : Navtej Singh Johar and Ors. vs. Union of India
+
+## 6.1 · Synopsis: Navtej Singh Johar v Union of India
+
+The petitioners challenged section 377 of the Indian Penal Code because it criminalised consensual intimacy between adults of the same sex. On 6 September 2018, a five-judge Supreme Court bench unanimously held the provision unconstitutional to that extent.
+
+The Court recognised sexual orientation as part of personal identity. Criminal punishment for private, consensual intimacy between adults violated equality, non-discrimination, expression, dignity and privacy under Articles 14, 15, 19 and 21. The decision did not invalidate the entire section. At the time of judgment it continued to apply to non-consensual acts, acts involving minors and acts with animals.
+
+[Judgment · historical scope of the ruling](https://indiankanoon.org/doc/168671544/)
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
+<a id="comment24"></a>
+
+> **PYQ · [Summer 2024 · Q10(B)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf#page=2) · CBCS (NEP) · Part of 10 · both required marks** · PDF p. 2<br>
+> “Case comments provide an in-depth analysis of the key legal issues, procedural elements, and legal reasoning used in a particular court decision”. With this elaborate the concept.
+
+## 6.2 · Case comment: issue, procedure and reasoning
+
+A case comment is a critical study of a court decision. A synopsis tells the reader what happened. A comment also evaluates the reasons and consequences.
+
+**Issue.** Identify the parties, material facts and exact legal question. In Navtej, the question concerned criminal punishment for private consensual acts between adults.
+
+**Procedure.** State how the dispute reached the court and the relief sought. The petitioners used writ jurisdiction to challenge the constitutionality of section 377, rather than appealing a particular conviction.
+
+**Reasoning and assessment.** Explain how the court applied equality, dignity and privacy. Assess why protecting consensual choice required limiting the provision rather than invalidating every application. End with the effect on later cases and the limits of the ruling.
+
+[↑ Question index](#question-index) · [Summer questions](#summer-pyqs)
+
 <a id="older-papers"></a>
 
 ## Older papers · separate Section B format
@@ -722,7 +801,7 @@ The eight archived papers below tested **paraphrasing and figures of speech**. N
 
 ## Verification sources
 
-Only the three papers linked above were used. Winter 2025 prints CBCS NEP. Neither November reprint specifies the scheme. The questions above reproduce the instructions; the case passages are in the scans. The judgments below clarify the law where a passage is imprecise.
+The five sittings include both Summer papers. Winter 2025 prints CBCS NEP. Neither November reprint specifies the scheme. The questions above reproduce the instructions; the case passages are in the scans. The judgments below clarify the law where a passage is imprecise.
 
 - [Anuradha Bhasin v. Union of India](https://indiankanoon.org/doc/82461587/) · paragraphs 28 and 152. The passage describes access more broadly than the Court did. For a synopsis of that passage, attribute its wording to the passage. For a legal comment, distinguish the actual holding.
 - [Kesavananda Bharati v. State of Kerala](https://indiankanoon.org/doc/257876/) · [Supreme Court’s case archive](https://judgments.ecourts.gov.in/KBJ/). The reprint uses “Bharti”. The judgment uses “Bharati”. The petition was filed under Article 32. Article 26 was one of the rights invoked.
