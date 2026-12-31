@@ -795,9 +795,30 @@ Source → purpose → conscience → overlap with law → difference.
 
 ### What does this question mean?
 
-How does a law of nature differ from a legal command? Explain its basis, purpose and method of testing.
+1. What is a scientific law?
+2. What are its characteristics?
+3. How is it different from positive law (law laid down or recognised by human legal authority)?
+4. What are some examples of scientific laws?
 
-### Revision tree
+**Scientific law (physical law)** describes how nature behaves. We discover these patterns through observation, experiments and repeated testing. Parliament does not enact them.
+
+### Raj drops a lamp
+
+Raj is standing inside his lighting shop holding an expensive lamp. Suddenly, the lamp slips from his hands and falls to the ground.
+
+His senior advocate asks: **“Raj, lamp neeche hi kyun gira? Upar kyun nahi gaya?”** (Raj, why did the lamp fall down instead of going up?)
+
+Raj replies: *“Sir, gravity ki wajah se.”* (Sir, because of gravity.)
+
+His senior asks:
+
+1. Did Parliament pass a law requiring the lamp to fall?
+2. Did the Supreme Court order the lamp to fall?
+3. Would moving the shop to another country change the law of gravity?
+
+**No.** Gravity operates independently of human legislation. This is an example of scientific law.
+
+Now change one fact. Suppose a customer is injured when a lamp falls from a poorly maintained display stand. Two different questions arise.
 
 **Illustration:** A display stand collapses and a lamp falls. Science explains the movement. The legal question is whether someone failed to take reasonable care.
 
@@ -821,31 +842,135 @@ How does a law of nature differ from a legal command? Explain its basis, purpose
 A fall alone does not prove fault.
 ```
 
-**Hindi trick:** *Kudrat batati hai kya hota hai; kanoon batata hai kya karna hai.* (Nature tells us what happens; law tells us what we ought to do.)
+Science explains why the lamp fell. Law asks whether Raj owed the customer a duty of care, broke that duty and caused the injury.
+
+### Examples of scientific law
+
+| Scientific law | Simple explanation |
+|---|---|
+| Law of gravitation | Objects attract each other because of their mass. |
+| Newton’s first law | An object stays at rest or moves at constant velocity unless a net external force acts on it. |
+| Newton’s third law | When one object exerts a force on another, the second exerts an equal and opposite force on the first. |
+| Boyle’s law | For a fixed amount of an ideal gas at constant temperature, pressure increases as volume decreases. |
+| Law of conservation of energy | Energy cannot be created or destroyed, only transferred or transformed. |
+
+**Revision tip:** Remember any two examples. Gravity and Newton’s first law are easy to explain in a sentence.
+
+### Detailed revision tree
+
+```text
+          SCIENTIFIC LAW
+           (Physical law)
+                 │
+                 ▼
+    Describes patterns in nature
+                 │
+                 ▼
+        FIVE CHARACTERISTICS
+                 │
+    ┌────────────┘
+    ├─ 1. DESCRIPTIVE NATURE
+    │  ├─ Describes what happens
+    │  ├─ Does not issue commands
+    │  └─ Example: gravity
+    │
+    ├─ 2. BASED ON OBSERVATION
+    │  ├─ Observe events
+    │  ├─ Conduct experiments
+    │  ├─ Take measurements
+    │  └─ Test repeatedly
+    │
+    ├─ 3. UNIFORM APPLICATION
+    │  ├─ Same conditions
+    │  ├─ Same natural rule
+    │  └─ No Act of Parliament
+    │     is needed
+    │
+    ├─ 4. PREDICTIVE VALUE
+    │  ├─ Predict results
+    │  ├─ Design buildings
+    │  └─ Construct bridges
+    │
+    └─ 5. NO LEGAL PUNISHMENT
+       ├─ No sovereign command
+       ├─ No legal sanction
+       └─ Unexpected result?
+                 ↓
+          Check conditions
+          and measurements
+                 ↓
+          Repeat the test
+                 ↓
+          Revise the model
+          if evidence requires it
+```
 
 [Next tree: Classification of law](#classification) · [Index](#papers)
 
-### Examination answer · 183 words
+### Examination answer · 181 words
 
-A scientific law is a statement describing a regular relationship found in nature under stated conditions. It is based on observation, measurement and repeated testing. The law of gravitation is a familiar example.
+A **scientific law**, also called a physical law, describes a regular pattern in nature under given conditions. Sir John Salmond included it among the different meanings of the word “law”. The law of gravitation is a familiar example.
 
-1. **Descriptive nature:** It describes what happens. It does not order a person to behave in a particular way.
-2. **Basis:** Scientists study facts, test possible explanations and check whether the same pattern appears under similar conditions.
-3. **Application:** A scientific law applies wherever its conditions are satisfied. Its operation does not depend on a legislature passing an Act.
-4. **Purpose:** It helps people understand events and predict results. An engineer can use physical laws to design a safe structure.
-5. **No legal punishment:** A person does not commit an offence by “disobeying” a scientific law. If observations do not fit a prediction, scientists examine the conditions or revise the model.
+1. **Descriptive nature:** It tells us what happens in nature. It does not command people to behave in a particular way.
 
-**Illustration:** Gravity helps explain why a loose sign fell. Whether the shopkeeper was legally responsible depends on a separate inquiry into duty, care and injury.
+2. **Based on observation:** Scientists observe events, take measurements and test whether the same pattern appears repeatedly.
 
-**Conclusion:** A scientific law describes a natural relationship. A legal rule regulates human conduct and may carry legal consequences.
+3. **Uniform application:** The same rule applies wherever the same conditions exist. It does not depend on a government passing an Act.
+
+4. **Predictive value:** Scientific laws help us predict what will happen. Engineers use them to design buildings and bridges safely.
+
+5. **No legal punishment:** If an observation differs from a prediction, scientists check their measurements, the conditions and the law itself. There is no question of punishing anyone for disobeying nature.
+
+**Illustration:** Gravity explains why a lamp fell when its support broke. Whether the shopkeeper failed to take reasonable care is a separate legal question.
+
+**Conclusion:** A scientific law describes nature, whereas a legal rule regulates human conduct.
+
+### Scientific law vs positive law
+
+| Basis | Scientific law | Positive law |
+|---|---|---|
+| Meaning | Describes natural relationships | Regulates human conduct |
+| Nature | Descriptive (what happens) | Prescriptive (what people must, may or must not do) |
+| Origin | Observation and scientific investigation | Human legal authority |
+| Application | Wherever the relevant conditions exist | Within the applicable jurisdiction (area of legal authority) |
+| Disobedience | Cannot be deliberately disobeyed | Can be violated |
+| Punishment | No legal punishment for a failed prediction | Legal consequences may follow a violation |
+| Example | Law of gravity | Traffic laws |
+
+### Hindi memory trick · DOUPN
+
+| Letter | Characteristic | Hindi trick |
+|---|---|---|
+| **D** | Descriptive | Kya hota hai, batata hai. |
+| **O** | Observation | Dekhkar pata lagaya. |
+| **U** | Uniformity | Same conditions, same rule. |
+| **P** | Prediction | Aage kya hoga, batata hai. |
+| **N** | No legal punishment | Koi saza nahi. |
+
+**Hindi trick:** *Kudrat batati hai kya hota hai; kanoon batata hai kya karna hai.* (Nature tells us what happens; law tells us what we ought to do.)
+
+**Golden line:** Scientific law describes the behaviour of nature, whereas positive law regulates the behaviour of human beings.
 
 ### 30-second revision
 
-Observation → test → relationship → prediction. No command and no legal penalty.
+```text
+          SCIENTIFIC LAW
+                 │
+              Gravity
+                 │
+          ├─ D → Describe
+          ├─ O → Observe
+          ├─ U → Uniformity
+          ├─ P → Predict
+          └─ N → No punishment
+                 │
+                 ▼
+      What happens in nature?
+                 vs
+      How ought people to act?
+```
 
-**Golden line:** Science explains why the sign fell. Law asks whether someone is responsible.
-
-**Exam tip:** A safety regulation based on science is a legal rule. The physical law behind it is a scientific law.
+**Exam tip:** Don’t confuse **scientific law** with **natural or moral law** in Salmond’s classification. Scientific law describes physical phenomena such as gravity. Moral law concerns principles of right and wrong. A safety regulation based on science is a legal rule. The physical law behind it is a scientific law.
 
 [Moral laws](#moral) · [Next](#classification) · [Index](#papers) · [Final recall](#recall)
 
