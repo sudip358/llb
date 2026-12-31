@@ -706,6 +706,26 @@ One natural pattern, five sources of guidance and two legal settings. List all e
 
 ## 1.3 · Moral laws
 
+<a id="moral-story"></a>
+
+### 💍 MORAL — Shaadi Ki Kahani (Exact Words)
+
+> Shaadi ke baad husband ka **Mind and Conscience** saaf tha, uska **Object** biwi ko khush rakhna tha. Anniversary bhool gaya toh biwi ka **Reaction** aaya. Husband ne poocha iska **Association with Law** kya hai? Lawyer ne **Legal Difference** samjhaya — anniversary bhoolna galti hai, jurm nahi! 😂
+
+```text
+M → Mind and Conscience
+O → Object
+R → Reaction
+A → Association with Law
+L → Legal Difference
+```
+
+**English Story:**
+
+> The husband's **Mind and Conscience** were clear. His **Object** was to keep his wife happy. He forgot their anniversary and faced her **Reaction**. He questioned its **Association with Law**. The lawyer explained the **Legal Difference** — a mistake is not necessarily a crime.
+
+**For the exam:** Use the story to recall Source → Object → Enforcement → Relation to law → Difference.
+
 ### What does this question mean?
 
 How do moral duties guide conduct, and when can a court enforce the same duty?
