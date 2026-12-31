@@ -15,15 +15,15 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 † **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
 
-**2023–2025 only.** These links cover all 24 entries in the index below. Repeated questions share an answer where appropriate.
+**2023–2025 · 32 question parts or options · 26 answers.** A repeated question takes you to the same answer. [Summer 2025](#summer-2025) and [Summer 2024](#summer-2024) each have four short-note choices and one full Unit I question.
 
-1. 1.1–1.2 · [Definition](#law) **(5 marks†)**, [functions](#functions) **(10 marks)**, [short note](#functionsbrief) **(5 marks†)** and [combined answer](#lawfunction) **(5 marks†)**.
+1. 1.1–1.2 · [Definition](#law) **(5 marks†)**, [definition with functions](#lawfunction) **(5 marks†)** and [functions](#functions) **(10 marks)** ([short note](#functionsbrief) **5 marks†**).
 2. 1.3 · [Kinds of law](#kinds) **(5 marks†)**, including [moral](#moral) **(5 marks†)** and [scientific law](#scientific) **(5 marks†)**.
-3. 1.4 · [Classification](#classification) **(5 marks†)**: [public vs private](#public) **(10 marks)** ([short version](#publicbrief) **(5 marks†)**), [procedural vs substantive](#procedure) **(5 marks†)** and [municipal vs international](#municipal) **(5 marks†)**.
-4. 1.5 · [Kinds of legislation](#legislation) **(5 marks†)**.
-5. 1.5 · [Sources and valid custom](#sources) **(10 marks)** · [custom short note](#custom) **(5 marks†)** · [Ratio decidendi and obiter dicta](#ratio-obiter) **(5 marks†)**.
+3. 1.4 · [Classification](#classification) **(5 marks†)** · [1.1 + 1.4 Definition and classification](#definition-classification) **(10 marks)** · [Public vs private](#public) **(10 marks)** ([short version](#publicbrief) **5 marks†**) · [Civil vs criminal](#civil-criminal), [procedural vs substantive](#procedure) and [municipal vs international](#municipal) **(5 marks† each)**.
+4. 1.5 · [Kinds of legislation](#legislation) · [Legislation as a source](#legislation-source) **(5 marks† each)**.
+5. 1.5 · [All sources](#sources-general) **(10 marks)** · [Sources with emphasis on custom](#sources) **(10 marks)** · [Custom short note](#custom) **(5 marks†)** · [Ratio decidendi and obiter dicta](#ratio-obiter) **(5 marks†)**.
 6. 1.6 · [Kinds of rights](#rightskinds) **(5 marks†)**: [in rem vs in personam](#rem) **(5 marks†)** and [principal vs accessory](#accessory) **(5 marks†)**.
-7. 1.6 · [Legal remedies and examples](#remedies) **(10 marks)** · [Judicial and extrajudicial remedies](#judicial-extrajudicial) **(5 marks†)**.
+7. 1.6 · [Legal remedies and examples](#remedies) **(10 marks)** · [Concept of remedies](#remedies-short) **(5 marks†)** · [Judicial and extrajudicial remedies](#judicial-extrajudicial) **(5 marks†)**.
 
 [Jump to questions by year ↓](#question-index)
 
@@ -52,8 +52,11 @@ Select a question for its answer or the year and number for the original scan.
 | [Winter 2025 · Q8](Previous-Year-Papers/Winter-2025-11558.pdf) | [Rights are the cornerstone of any legal system, but they are meaningless unless there are ways to enforce them when they are violated. In the light of this statement, explain the various remedies available under law.](#remedies) | 10 |
 | [Winter 2025 · Q9(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Private Law and Public Law](#publicbrief) | 10 · both parts |
 | [Winter 2025 · Q9(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Procedural Law and Substantive Law](#procedure) | 10 · both parts |
+| [Summer 2025 · Q1(a)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf)<a id="summer-2025"></a> | [Meaning and definition of law.](#law) | 5† · 10 any 2 |
+| [Summer 2025 · Q1(b)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Civil law and criminal law.](#civil-criminal) | 5† · 10 any 2 |
 | [Summer 2025 · Q1(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Ratio decidendi and obiter dicta.](#ratio-obiter) | 5† · 10 any 2 |
 | [Summer 2025 · Q1(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Judicial and extrajudicial remedies.](#judicial-extrajudicial) | 5† · 10 any 2 |
+| [Summer 2025 · Q5](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Discuss various sources of law.](#sources-general) | 10 |
 | [November 2024 · Q1(a)](Previous-Year-Papers/November-2024.pdf) | [Short note: Kinds of Rights](#rightskinds) | 10 · any 2 |
 | [November 2024 · Q1(b)](Previous-Year-Papers/November-2024.pdf) | [Short note: Meaning and definition of law](#law) | 10 · any 2 |
 | [November 2024 · Q1(c)](Previous-Year-Papers/November-2024.pdf) | [Short note: Moral laws](#moral) | 10 · any 2 |
@@ -61,6 +64,11 @@ Select a question for its answer or the year and number for the original scan.
 | [November 2024 · Q3](Previous-Year-Papers/November-2024.pdf) | [What are different functions of law in today's modern society?](#functions) | 10 |
 | [November 2024 · Q4(b)](Previous-Year-Papers/November-2024.pdf) | [Short note: Scientific law](#scientific) | 10 · any 2 |
 | [November 2024 · Q8](Previous-Year-Papers/November-2024.pdf) | [What are the different sources of law? Write detailed note on custom as a source of law.](#sources) | 10 |
+| [Summer 2024 · Q1(a)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf)<a id="summer-2024"></a> | ["Laws set the standard in which we should live in; if we want to be part of society". In the light of this, state the meaning and functions of law.](#lawfunction) | 5† · 10 any 2 |
+| [Summer 2024 · Q1(b)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Elaborate the concept of remedies.](#remedies-short) | 5† · 10 any 2 |
+| [Summer 2024 · Q1(c)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Discuss various kinds of law.](#kinds) | 5† · 10 any 2 |
+| [Summer 2024 · Q1(d)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Explain 'Legislation as a source of Law'.](#legislation-source) | 5† · 10 any 2 |
+| [Summer 2024 · Q2](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) | [Define Law. Discuss in detail the classification of law.](#definition-classification) | 10 |
 | [November 2023 · Q1(a)](Previous-Year-Papers/November-2023.pdf) | [Short note: Custom becomes important source of Law Explain.](#custom) | 10 · any 2 |
 | [November 2023 · Q1(b)](Previous-Year-Papers/November-2023.pdf) | [Short note: Explain modern functions of Law.](#functionsbrief) | 10 · any 2 |
 | [November 2023 · Q1(c)](Previous-Year-Papers/November-2023.pdf) | [Short note: Kinds of Law.](#kinds) | 10 · any 2 |
@@ -72,7 +80,9 @@ Select a question for its answer or the year and number for the original scan.
 
 “10 · any 2” and “10 · both parts” give the total for the question, not each option.
 
-**How to read the marks:** These are 24 question parts or options, grouped into 21 answers: 4 long and 17 short. **5†** means five marks inferred for study. The papers print ten marks for the whole question, not separate marks for each note or half. Q1 is compulsory, but you choose any two of its options. For a paired question such as Q9, answer both parts if you choose it.
+**How to read the marks:** These are 32 question parts or options, grouped into 26 answers: 6 long and 20 short. **5†** means five marks inferred for study. The papers print ten marks for the whole question, not separate marks for each note or half. Q1 is compulsory, but you choose any two of its options. For a paired question such as Q9, answer both parts if you choose it.
+
+**Summer papers:** Both ask for any two Q1 notes for 10 marks in total. [Summer 2024 Q2](#definition-classification) and [Summer 2025 Q5](#sources-general) are separate 10-mark questions. The [Winter 2024 original](Previous-Year-Papers/Winter-2024-NEP-11540.pdf) and November 2024 reprint count as one sitting.
 
 **How to revise:** Read the question and the tree. Use **Next tree** to skip the full answer. To practise writing, use the English **Examination answer** only. The Latin terms and maxims that appear separately in the papers belong to Units IV and V. The topic IDs follow the [searchable syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1), not exam question numbers.
 
@@ -102,12 +112,16 @@ Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key.
   1.4 How do we classify it?
   ├─ Licence → public power
   ├─ Lease → private promise
+  ├─ Money claim → civil
+  ├─ Cheating charge → criminal
   ├─ Right → substantive
   └─ Court steps → procedural
               ↓
   1.5 Where does a rule come from?
-  Constitution, Acts, precedent
-  and recognised custom
+  ├─ Constitution → limits
+  ├─ Act → rules within power
+  ├─ Precedent → binding reason
+  └─ Custom → accepted as of right
               ↓
   1.6 Who owes what to whom?
   ├─ All → respect ownership
@@ -115,22 +129,37 @@ Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key.
               ↓
   What relief fits the problem?
   ├─ Debt → recover money
+  ├─ Separate proven loss → consider damages
   ├─ Blocked path → injunction
-  └─ Public order → review where
-     the law allows it
+  ├─ Public duty → check writ relief
+  └─ Self-help → only where lawful
 ```
 
 **Hindi trick:** *Kanoon kya hai? Kya karta hai? Kis tarah ka hai? Kaise baantein? Kahaan se aaya? Haq toota toh kya karein?*  
 **English:** What is law? What does it do? What kinds exist? How is it classified? Where does it come from? What if a right is violated?
 
-### The four full answers
+### The six full answers
 
 1. [Functions](#functions) · Prevent harm, resolve disputes and support social change.
-2. [Public and private law](#public) · Compare the licensing authority with the landlord.
-3. [Sources and custom](#sources) · Start with all sources. Spend most of the answer on the conditions and examples of custom.
-4. [Remedies](#remedies) · Choose relief according to the wrong, not by listing random sections.
+2. [Definition and classification](#definition-classification) · Define law, then apply four tests to one rent claim.
+3. [Public and private law](#public) · Compare the licensing authority with the landlord.
+4. [General sources](#sources-general) · Explain the authority and limits of each source. Separate binding rules from books that help explain them.
+5. [Sources and custom](#sources) · Start with all sources. Spend most of the answer on the conditions and examples of custom.
+6. [Remedies](#remedies) · Choose relief according to the wrong, not by listing random sections.
 
-**Reuse without losing marks:** Sources and custom appear in each of the Winter 2025 and November 2024 and 2023 papers, sometimes as a short note. So do public and private law. Remedies have full questions in both 2025 and 2023. These are observed patterns, not a prediction.
+**Summer short notes:** Look for the word that changes the answer.
+
+| Topic | First question to ask | Answer |
+|---|---|---|
+| Civil or criminal? | Was the promise honest when Raj paid? | [Breach or cheating](#civil-criminal) |
+| Legislation as a source | Where did the power to make the rule come from? | [Act and bye-law](#legislation-source) |
+| Ratio or obiter? | Was the legal reason necessary to decide the case? | [Reason or observation](#ratio-obiter) |
+| Concept of remedies | What relief would protect this right? | [Deposit or blocked entrance](#remedies-short) |
+| Judicial or extrajudicial? | Is a court order needed first? | [Court or lawful self-help](#judicial-extrajudicial) |
+
+**Recurring topics:** The three earlier papers (Winter 2025, November 2024 and November 2023) ask about custom and public/private law. Winter 2025 and November 2023 also ask for full answers on remedies.
+
+**Reuse without losing marks:** [Summer 2025 Q1(a)](#law) repeats the definition question. [Summer 2024 Q1(a)](#lawfunction) also wants the functions. [Summer 2024 Q1(c)](#kinds) asks about kinds, not classification. No extra answer is needed for these repeats.
 
 [Start the trees](#law) · [Only comparisons](#compare) · [30-second recall](#recall)
 
@@ -143,6 +172,10 @@ Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key.
 > **PYQ · [November 2024 Q1(b)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2024.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two):  
 > Meaning and definition of law
+>
+> **PYQ · [Summer 2025 Q1(a)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any TWO) :—  
+> Meaning and definition of law.
 
 ## 1.1 · Definition of Law · Meaning and definitions
 
@@ -353,6 +386,10 @@ Austin gave a command. Disobedience attracted a sanction. Salmond went to court 
 > **PYQ · [Winter 2025 Q1(a)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/Winter-2025-11558.pdf) · 5 marks (inferred)** · p. 1  
 > Write short notes on the following (any TWO)  
 > Define Law and its function
+>
+> **PYQ · [Summer 2024 Q1(a)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any Two) :  
+> "Laws set the standard in which we should live in; if we want to be part of society". In the light of this, state the meaning and functions of law.
 
 ## 1.1 · Definition of Law + 1.2 · Functions of law
 
@@ -414,7 +451,7 @@ Meaning first. Then order, rights, duties, dispute settlement, remedies and welf
 
 **Golden line:** Law guides conduct before a wrong and provides a remedy after it.
 
-**Exam tip:** The paper uses the singular “function”. Explain the main functions briefly rather than spending the whole note on definitions.
+**Exam tip:** Winter 2025 uses the singular “function”. Summer 2024 asks how law sets standards. For both, define law and give all six functions. For the summer quotation, use the traffic signal to show how a shared standard guides conduct.
 
 [Full functions answer](#functions) · [Next](#functions) · [Index](#papers) · [Final recall](#recall)
 
@@ -573,6 +610,10 @@ Order, rights, prevention, dispute settlement, relief, control of power and refo
 > **PYQ · [November 2023 Q1(c)](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Previous-Year-Papers/November-2023.pdf) · 5 marks (inferred)** · PDF p. 1  
 > Write short notes on the following (any two) :  
 > Kinds of Law.
+>
+> **PYQ · [Summer 2024 Q1(c)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any Two) :  
+> Discuss various kinds of law.
 
 **Memory story · Imperial Raja’s wedding**
 
@@ -649,7 +690,7 @@ One natural pattern, five sources of guidance and two legal settings. List all e
 
 **Golden line:** A scientific law describes what happens. A legal rule states what people must, may or must not do.
 
-**Exam tip:** In this list, “civil law” means the law of the land. When contrasted with criminal law, “civil” has a narrower meaning.
+**Exam tip:** In this list, “civil law” means the law of the land. When [contrasted with criminal law](#civil-criminal), “civil” has a narrower meaning. For Summer 2024 Q1(c), give all eight kinds. Q2 instead asks you to [define and classify law](#definition-classification).
 
 [Kinds versus classification](#compare) · [Next](#moral) · [Index](#papers) · [Final recall](#recall)
 
@@ -831,7 +872,7 @@ How can one legal system be divided using different tests? State the basis of ea
 
 **Hindi trick:** *Rishta, mukadma, kaam, seema.* (Relationship, kind of proceeding, function and sphere.)
 
-[Next tree: Public and private law](#public) · [Index](#papers)
+[Next tree: Define and classify law](#definition-classification) · [Index](#papers)
 
 ### Examination answer · 190 words
 
@@ -852,9 +893,128 @@ Who is involved? What type of proceeding? Right or procedure? Domestic or intern
 
 **Golden line:** One dispute can fall within several classifications at the same time.
 
-**Exam tip:** Do not answer “kinds of legislation” here. That question is about who has authority to make law.
+**Exam tip:** For [Summer 2024 Q2](#definition-classification), add the definition and develop the examples. Do not answer “kinds of legislation” here. That question is about who has authority to make law.
 
-[Kinds of legislation](#legislation) · [Next](#public) · [Index](#papers) · [Final recall](#recall)
+[Kinds of legislation](#legislation) · [Next](#definition-classification) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="definition-classification"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2024 Q2](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) · 10 marks** · PDF p. 1  
+> Define Law. Discuss in detail the classification of law.
+
+## 1.1 · Definition of Law + 1.4 · Classification of Law
+
+### What does this question mean?
+
+1. What makes a rule a legal rule?
+2. How can you classify the **same dispute** in several ways? Explain the test for each pair, then apply it.
+
+### Revision tree · One shop, four questions
+
+Raj asks, “If Priya sues me for unpaid rent, is the case private or civil?” His lawyer replies, “Both. You have asked two different questions.”
+
+```text
+Raj rents Priya’s shop in Nagpur
+│
+├─ A. What makes rent a legal duty?
+│  ├─ A valid lease, not a favour
+│  ├─ Austin → command and sanction
+│  └─ Salmond → principles courts apply
+│
+└─ B. How do we classify the law?
+   │
+   ├─ 1. Relationship: power or promise?
+   │  ├─ Public → licence refused
+   │  │  Challenge the authority’s act
+   │  └─ Private → rent unpaid
+   │     Enforce the lease
+   │
+   ├─ 2. Proceedings: what is at stake?
+   │  ├─ Civil → claim money due
+   │  └─ Criminal → prosecute theft
+   │     Guilt must be proved
+   │
+   ├─ 3. Function: right or steps?
+   │  ├─ Substantive → duty to pay
+   │  └─ Procedural → file a plaint
+   │     to enforce that duty
+   │
+   └─ 4. Sphere: which legal system?
+      ├─ Municipal → Indian lease law
+      └─ International → river treaty
+         between two countries
+```
+
+**Write for this paper:** Start with A, explain all four pairs in B and finish with Priya’s claim. For [Winter 2025 Q1(c)](#classification), skip A and use the shorter four-pair answer. Do not substitute [Salmond’s eight kinds](#kinds).
+
+[Next tree: Public and private law](#public) · [Index](#papers)
+
+### Actual Examination Answer · 416 words
+
+#### A. Definition of law
+
+Law is a body of rules and principles that the State recognises and applies to regulate conduct, protect rights and settle disputes. It tells people what they may do, what they must do and what they must avoid.
+
+John Austin explained positive law (law laid down by political authority) as the command of a sovereign (the supreme political authority) backed by a sanction (a consequence for disobedience). Sir John Salmond emphasised the principles that the State recognises and applies in administering justice.
+
+#### B. Classification of law
+
+Classification means grouping legal rules according to a particular test. The same rule may belong to more than one group because each test asks a different question.
+
+**1. Public and private law: What relationship is involved?**
+
+Public law governs the exercise of public power and duties owed to the community. Constitutional and administrative law are examples. A shopkeeper who challenges an unlawful refusal of a licence questions the use of public power.
+
+Private law governs rights and duties in private dealings. Contract and property law are examples. A landlord claiming rent under a lease relies on a private obligation.
+
+**2. Civil and criminal law: What must the court decide?**
+
+Civil law determines rights and liabilities. A court may order payment of a debt or compensation for injury. Criminal law defines offences and provides punishments. A prosecution for theft asks whether the accused is guilty. One act, such as dishonestly taking goods from another’s possession without consent, may lead to both a claim for their return and a criminal prosecution.
+
+**3. Substantive and procedural law: What is the right and how is it enforced?**
+
+Substantive law defines rights, duties and liabilities. Contract law determines whether a tenant must pay rent. Procedural law explains how to enforce that duty. Under Section 26 of the Code of Civil Procedure, 1908, a civil suit ordinarily begins by presenting a plaint (the document setting out the claimant’s case).
+
+**4. Municipal and international law: Which legal system applies?**
+
+Municipal law means the domestic law of a country, not merely city regulations. Indian law governs an ordinary lease in Nagpur. International law governs relations among States and other subjects of international law, such as international organisations. A treaty between two countries concerning a shared river is an example.
+
+**Illustration:** Priya sues Raj for rent due under their Nagpur lease. The claim is private, civil and municipal. Her right to rent is substantive. Filing the suit is procedural.
+
+```text
+Priya claims unpaid rent
+├─ Lease → private law
+├─ Payment → civil claim
+├─ Right → substantive
+├─ Filing → procedural
+└─ Indian law → municipal
+```
+
+**Conclusion:** The classifications overlap. Each identifies a different feature of the rule or dispute.
+
+### Memory trick
+
+| Order | Roman Hindi | English |
+|---|---|---|
+| A | *Austin ka aadesh, Salmond ka insaaf.* | Austin stresses commands; Salmond stresses justice. |
+| B1 | *Rishta* | Public power or private dealing? |
+| B2 | *Mukadma* | Civil claim or criminal charge? |
+| B3 | *Kaam* | Right or procedure? |
+| B4 | *Seema* | Domestic or international law? |
+
+**Golden line:** A rent claim can be private, civil and domestic at the same time because each label answers a different question.
+
+**Exam tip:** Give the basis of every division. “Municipal” here means the law of a country, not just the rules of a municipal corporation.
+
+### 30-second revision
+
+Define law → *Rishta, mukadma, kaam, seema* → apply all four tests to unpaid rent. The right to collect it and the procedure for collecting it are different.
+
+[Short classification](#classification) · [Civil vs criminal](#civil-criminal) · [Next](#public) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -987,7 +1147,7 @@ What is the difference between a private obligation and a public duty? Use both 
 
 **Hindi trick:** *Kiraya alag, licence alag.* (Rent and a public licence raise different issues.)
 
-[Next tree: Procedural and substantive law](#procedure) · [Index](#papers)
+[Next tree: Civil and criminal law](#civil-criminal) · [Index](#papers)
 
 ### Examination answer · 183 words
 
@@ -1011,9 +1171,97 @@ Relationship → object → example → relief. For a public body, identify the 
 
 **Golden line:** Ask whether the dispute concerns a private obligation or the exercise of public power.
 
-**Exam tip:** This is Q9(a) only. In 2025 pair it with procedure. In 2023 pair it with municipal and international law.
+**Exam tip:** This is Q9(a) only. In Winter 2025 pair it with procedure. In November 2023 pair it with municipal and international law.
 
-[2025 Q9(b)](#procedure) · [2023 Q9(b)](#municipal) · [Next](#procedure) · [Index](#papers) · [Final recall](#recall)
+[Winter 2025 Q9(b)](#procedure) · [2023 Q9(b)](#municipal) · [Next](#civil-criminal) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="civil-criminal"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 Q1(b)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any TWO) :—  
+> Civil law and criminal law.
+
+## 1.4 · Classification of Law · Civil law and criminal law
+
+### What does this question mean?
+
+1. Who brings each case, what must be proved and what can the court do?
+2. If Raj pays for lamps that never arrive, does that alone prove a crime?
+
+### Revision tree · One receipt, two possible stories
+
+Raj has a receipt for the advance. It proves payment. It does not tell us what the supplier intended **when accepting it**. Change only that fact.
+
+```text
+Raj pays for lamps. None arrive.
+│
+├─ The supplier meant to deliver
+│  but later broke the contract.
+│  └─ Civil claim
+│     1. Aim → enforce Raj’s right
+│     2. Parties → Raj vs supplier
+│     3. Proof → more likely than not
+│     4. Result → possible repayment
+│        No cheating from breach alone
+│
+└─ The supplier never meant to deliver
+   and tricked Raj into paying.
+   └─ Possible criminal case too
+      1. Aim → decide guilt for cheating
+      2. State usually prosecutes
+      3. Proof → beyond reasonable doubt
+      4. Conviction → possible punishment
+         A civil claim may still exist
+```
+
+**Reuse:** Start with pair 2 of the [classification answer](#definition-classification). Add the parties, the two proof standards and the receipt example. Skip the other three pairs.
+
+[Next tree: Procedural and substantive law](#procedure) · [Index](#papers)
+
+### Actual Examination Answer · 179 words
+
+**Civil law** protects and enforces legal rights. **Criminal law** defines offences and provides punishment for those found guilty. The same event may raise both questions.
+
+| Basis | Civil law | Criminal law |
+|---|---|---|
+| 1. Purpose | Enforce a right or repair a wrong. | Determine guilt and punish an offence. |
+| 2. Parties | A plaintiff (person making the claim) sues a defendant (person facing the claim). | The State usually prosecutes the accused. |
+| 3. Proof | Balance of probabilities: the claim is more likely true than not. | The prosecution must prove guilt beyond reasonable doubt. |
+| 4. Result | The court may order repayment or compensation. | Conviction may lead to a fine or imprisonment. |
+
+**Illustration:** Raj pays a supplier in advance for lamps. The supplier genuinely intends to deliver them but later breaks the agreement. Raj may bring a civil claim. If the supplier never intended to deliver and used a dishonest promise to obtain the payment, the facts may also establish cheating under Section 318 of the Bharatiya Nyaya Sanhita, 2023.
+
+```text
+No lamps arrived. Ask:
+What was intended at payment?
+├─ Honest promise, later breach
+│  → Civil claim
+└─ Deception induced payment
+   → Possible cheating too
+```
+
+**Conclusion:** A broken promise alone does not prove cheating. The supplier’s intention when taking the money matters.
+
+### Memory trick
+
+| Roman Hindi | English |
+|---|---|
+| *Civil mein haq, criminal mein jurm.* | Civil law asks about a right; criminal law asks about an offence. |
+| *Paise lete waqt niyat kya thi?* | What did the supplier intend when taking the money? |
+
+**Golden line:** Non-delivery shows what happened later. Cheating by a false promise depends on the deception that induced payment.
+
+**Exam tip:** Write “more likely than not” for a civil claim and “beyond reasonable doubt” for guilt. The law does not require proof beyond every imaginable doubt. This use of “civil law” is narrower than [Salmond’s eighth kind](#kinds).
+
+### 30-second revision
+
+Aim → parties → proof → result. Compare an honest promise later broken with a dishonest promise used to take the advance. Remember **Section 318, illustration (g)**, adapted here from indigo to lamps.
+
+[Four classifications](#definition-classification) · [Law behind the example](#unit-i-evidence) · [Next](#procedure) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -1082,7 +1330,7 @@ What = rights, duties, liabilities. How = file, notify, hear, execute.
 
 **Exam tip:** Use the civil example throughout. These are typical functions of the two Acts, not a claim that every section of either Act belongs to only one category.
 
-[2025 Q9(a)](#publicbrief) · [Next](#municipal) · [Index](#papers) · [Final recall](#recall)
+[Winter 2025 Q9(a)](#publicbrief) · [Next](#municipal) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -1202,7 +1450,7 @@ Constitution        Enabling power
 
 **Hindi trick:** *Act se adhikar, adhikar ki seema mein niyam.* (The Act gives power; the rule must stay within it.)
 
-[Next tree: Sources, custom and validity](#sources) · [Index](#papers)
+[Next tree: Legislation as a source](#legislation-source) · [Index](#papers)
 
 ### Examination answer · 186 words
 
@@ -1229,7 +1477,212 @@ Primary = legislature under the Constitution. Subordinate = rules within an enab
 
 **Exam tip:** Judicial rule-making is different from precedent. A procedural rule tells people how to file; a decision may state a legal principle.
 
-[Distinguish the three questions](#compare) · [Next](#sources) · [Index](#papers) · [Final recall](#recall)
+[Distinguish the three questions](#compare) · [Next](#legislation-source) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="legislation-source"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2024 Q1(d)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any Two) :  
+> Explain 'Legislation as a source of Law'.
+
+## 1.5 · Sources of Law · Legislation as a source
+
+### What does this question mean?
+
+How does a written rule become binding? Explain who can make it, how it changes the law and what limits the lawmaker’s power.
+
+### Revision tree · Two notices on Raj’s stall
+
+Suppose a State Act gives the municipality **only** the power to set market hours. One notice says “Close at 8 pm.” Another says “Pay a new tax.” The same officer signed both. Does that settle the question?
+
+```text
+What power does the officer rely on?
+│
+├─ 1. Primary law → State Act
+│  Check the legislature’s subject
+│  under Article 246 and the lists.
+│
+├─ 2. Delegated law → local bye-law
+│  The Act lets the municipality
+│  fix the hours for market stalls.
+│
+├─ 3. Why legislate?
+│  A written rule gives traders notice.
+│  A valid amendment can change it.
+│
+└─ 4. Is each notice within that power?
+   ├─ Closing time → within the subject
+   │  Check the remaining legal conditions.
+   └─ New tax → no taxing power here
+      Article 265 requires authority of law.
+```
+
+**Reuse:** Use the two types from [Kinds of legislation](#legislation). Add why a written rule matters and test both notices. No list of historical categories is needed here.
+
+[Next tree: General sources of law](#sources-general) · [Index](#papers)
+
+### Actual Examination Answer · 187 words
+
+Legislation is the process by which a competent authority makes written law. It is a source of law because a valid enactment can create, change or repeal legal rules without waiting for a custom to develop or a dispute to reach a court.
+
+1. **Primary legislation:** Parliament and State Legislatures make Acts within their constitutional powers. Article 246, read with the Seventh Schedule, distributes legislative subjects between them.
+2. **Delegated or subordinate legislation:** An Act may authorise another body to make detailed rules, regulations or bye-laws. The Act granting this power is called the parent Act.
+3. **Importance:** Written rules tell people what conduct is required. The legislature can amend an outdated rule to meet new needs.
+4. **Limits:** Legislation must comply with the Constitution. A delegated rule cannot exceed the power granted by its parent Act.
+
+**Illustration:** Suppose an Act allows a municipality to fix market hours. It may set a closing time under that power. It cannot rely on that power alone to impose a new tax. Article 265 requires authority of law for taxation.
+
+```text
+Act permits fixing hours
+├─ Closing time → within scope
+└─ New tax → no power here
+```
+
+**Conclusion:** Legislation creates binding rules because the lawmaker has legal authority to make them.
+
+### Memory trick
+
+| Roman Hindi | English |
+|---|---|
+| *Rajya ke vidhan mandal ne kanoon banaya.* | The State legislature made the Act. |
+| *Act se adhikar, adhikar ki seema mein niyam.* | The Act gives power; the rule must stay within it. |
+| *Likhit niyam, sabko khabar.* | A written rule tells traders what is required. |
+| *Samay tay karna alag, tax lagana alag.* | Fixing hours and imposing a tax are different powers. |
+
+**Golden line:** A delegated rule can fill in details, but it cannot give its maker a power the Act never granted.
+
+**Exam tip:** For “legislation as a source”, explain how law is made or changed. For “kinds of legislation”, give the classification and forms of delegated legislation.
+
+### 30-second revision
+
+Constitution → competent legislature → parent Act → authorised rule. Read the grant of power before deciding whether the notice is binding.
+
+[Kinds of legislation](#legislation) · [Delegated powers](#unit-i-evidence) · [Next](#sources-general) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="sources-general"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 Q5](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) · 10 marks** · PDF p. 1  
+> Discuss various sources of law.
+
+## 1.5 · Sources of Law · General answer
+
+### What does this question mean?
+
+1. Where can a court find a binding legal rule?
+2. How do a recognised custom, a judgment and a textbook differ in authority?
+
+### Revision tree · Raj checks a market rule
+
+The municipality tells Raj to close early. He finds an Act, a court decision, an old market practice and a textbook. He needs to know what each can prove.
+
+```text
+Which rule governs Raj’s stall?
+│
+├─ 1. Constitution → sets limits
+│  Article 14 protects equality.
+│  Under Article 13(2), a new law is void
+│  to the extent it violates these rights.
+│
+├─ 2. Legislation → creates rules
+│  Check the legislature’s power.
+│  Act allows local closing hours?
+│  ├─ Yes → test the bye-law’s limits
+│  └─ No → that Act gives no such power
+│
+├─ 3. Precedent → explains the rule
+│  What did the court have to decide?
+│  ├─ Ratio → apply if binding and relevant
+│  └─ Extra remark → generally persuasive
+│  Article 141: Supreme Court law binds
+│  all courts in India.
+│
+├─ 4. Custom → requires recognition
+│  ├─ Long, certain, lawful practice
+│  │  observed as a right → may qualify
+│  └─ Occasional permission → not enough
+│
+└─ 5. Other aids → help, not commands
+   A book may clarify the wording.
+   Fairness cannot cancel a valid Act.
+```
+
+**Which answer should you write?**
+
+| Paper | Write | Leave out |
+|---|---|---|
+| Summer 2025 Q5 | Points 1–5 below and one illustration | A long essay on custom alone |
+| [Winter 2025 Q7 and November 2024 Q8](#sources) | Brief sources list, then the existing detailed test and examples of custom | Equal space for every other source |
+| [Summer 2024 Q1(d)](#legislation-source) | Expand point 2 using the two notices | Points 1 and 3–5 as separate topics |
+
+[Next tree: Sources, custom and validity](#sources) · [Index](#papers)
+
+### Actual Examination Answer · 436 words
+
+A source of law tells us where a legal rule comes from and why a court can apply it. In India, we must distinguish binding rules from materials that help a court understand those rules.
+
+**1. The Constitution**
+
+The Constitution is the highest law in India. It establishes the organs of government, distributes their powers and protects fundamental rights. Article 14, for example, guarantees equality before the law and equal protection of the laws. Under Article 13(2), a law made by the State in violation of fundamental rights is void (without legal effect) to the extent of the violation.
+
+**2. Legislation**
+
+Parliament and State Legislatures enact laws within their constitutional powers. Article 246, read with the Seventh Schedule, divides law-making powers between Parliament and the States. Both can legislate on subjects in the Concurrent List, subject to constitutional limits. Legislation can introduce a new rule, amend an existing one or repeal it.
+
+An Act may also authorise a government or local body to make detailed rules. This is called delegated legislation. For example, a municipality may fix market hours if an Act grants it that power. A bye-law (local rule) must stay within the power given by the Act.
+
+**3. Judicial precedent**
+
+A precedent is an earlier judicial decision that supplies a legal principle for a later case. Under Article 141, the law declared by the Supreme Court binds all courts in India.
+
+The *ratio decidendi* (reason for deciding) is the legal principle necessary to decide the issue on the facts that matter. *Obiter dicta* (remarks made in passing) may guide another court but generally do not bind it. The court must compare the relevant facts before applying an earlier ruling.
+
+**4. Custom**
+
+A long-standing practice may acquire legal force when people follow it consistently as a binding rule. It must be certain, reasonable and lawful. A person relying on a disputed custom must ordinarily prove that it exists and applies. Article 13(3)(a) recognises customs and usages having the force of law for the purposes of that Article.
+
+**Illustration:** Section 18 of the Indian Easements Act, 1882 illustrates a village custom allowing cultivators to graze cattle on common pasture. A neighbour’s occasional permission to use a private field does not by itself establish such a right.
+
+```text
+Why may the cattle graze?
+├─ Proved local custom
+│  → A right may exist
+└─ Occasional permission
+   → Not enough to prove custom
+```
+
+**5. Other aids**
+
+Legal scholars may explain a difficult provision. Where no binding rule settles the point, courts may draw on justice, equity (fairness) and good conscience. Neither a textbook nor a personal view of fairness can override a binding rule.
+
+**Conclusion:** A court must identify the source, check its authority and decide whether the rule applies to the facts.
+
+### Memory trick
+
+| Point | Roman Hindi | English |
+|---|---|---|
+| 1 | *Samvidhan ki seema* | The Constitution sets limits. |
+| 2 | *Vidhan ka niyam* | Legislation makes rules. |
+| 3 | *Faisle ka kaaran* | Find the legal reason for the decision. |
+| 4 | *Riwaaz haq se* | A recognised custom is followed as a right. |
+| 5 | *Kitaab se madad* | A book helps explain the rule. |
+
+**Golden line:** A court asks not only what a rule says but also why it has authority over the dispute.
+
+**Exam tip:** Article 13(3)(a) refers to a custom that already has the force of law. Quoting the Article does not turn every habit into law.
+
+### 30-second revision
+
+Constitution → legislation → precedent → custom → other aids. For each, state its role and one limit. Use the grazing example to show custom, not permission.
+
+[Ratio vs obiter](#ratio-obiter) · [Optional custom case](#authority) · [Next](#sources) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -1320,7 +1773,7 @@ Constitution, legislation, precedent, custom. For custom: age, continuity, certa
 
 **Golden line:** A habit becomes a legal custom only when it has the force of a binding rule.
 
-**Exam tip:** This is the shared full answer for both papers. The 2025 wording specifically calls for requisites and examples. Do not spend the whole answer describing legislation.
+**Exam tip:** This is the shared full answer for both papers. Winter 2025 Q7 specifically calls for requisites and examples. [Summer 2025 Q5](#sources-general) asks about all sources, without special emphasis on custom. Do not spend the whole answer describing legislation.
 
 [Short custom answer](#custom) · [Optional case](#authority) · [Next](#custom) · [Index](#papers) · [Final recall](#recall)
 
@@ -1749,7 +2202,7 @@ Debt without security is possible. Security exists to protect the underlying cla
 
 **Hindi trick:** *Paisa, kabza, rok, kaam, ghoshna, sudhaar, writ.* (Money, possession, prevention, performance, declaration, correction and writ.)
 
-[Next tree: Judicial and extrajudicial remedies](#judicial-extrajudicial) · [Index](#papers)
+[Next tree: Concept of remedies](#remedies-short) · [Index](#papers)
 
 ### Examination answer · 441 words
 
@@ -1780,9 +2233,105 @@ Debt or loss? Possession or prevention? Performance or declaration? Is a writ av
 
 **Golden line:** The remedy must fit the injury. Money cannot always prevent a continuing wrong.
 
-**Exam tip:** The 2025 question needs the link between the right and enforcement. The 2023 question needs the same remedies. Neither grants an automatic right to every form of relief.
+**Exam tip:** Winter 2025 Q8 needs the link between the right and enforcement. November 2023 Q8 needs the same remedies. For [Summer 2024 Q1(b)](#remedies-short), write the short concept note instead. Neither grants an automatic right to every form of relief.
 
-[Which remedy?](#compare) · [Next](#judicial-extrajudicial) · [Index](#papers) · [Final recall](#recall)
+[Which remedy?](#compare) · [Next](#remedies-short) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="remedies-short"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2024 Q1(b)](Previous-Year-Papers/Summer-2024-NEP-11035.pdf) · 5 marks (inferred)** · PDF p. 1  
+> Write short notes on the following (any Two) :  
+> Elaborate the concept of remedies.
+
+## 1.6 · Rights and Remedies · Concept of remedies
+
+### What does this question mean?
+
+If Raj proves that he has a right, what practical relief will protect it? Show why getting a deposit back is different from being compensated for a loss.
+
+### Revision tree · What does Raj need?
+
+Priya owes Raj his deposit. The neighbouring trader has blocked his lawful entrance. Getting a cheque will not reopen the door. Treat the branches below as **different situations**, not steps in one lawsuit.
+
+```text
+What is the problem?
+│
+├─ 1. Money or property already due?
+│  Deposit overdue → seek recovery.
+│
+├─ 2. A separate loss from breach?
+│  Proved, recoverable loss → damages.
+│  Do not count the same loss twice.
+│
+├─ 3. Lawful entrance blocked?
+│  Seek an injunction requiring removal
+│  if the legal conditions are met.
+│
+├─ 4. Unlawful public action?
+│  ├─ Article 32 → Supreme Court
+│  │  for fundamental rights
+│  └─ Article 226 → High Court
+│     for those and other legal purposes
+│
+└─ 5. Immediate unlawful attack?
+   No time to seek public protection?
+   Only necessary defence, not revenge.
+```
+
+**The maxim, word by word:** *Ubi jus ibi remedium*.
+
+- **Ubi** — where.
+- **Jus** — a right.
+- **Ibi** — there.
+- **Remedium** — a remedy.
+
+**Reuse:** For this short note, give the link between a right and relief. For [Summer 2025 Q1(d)](#judicial-extrajudicial), compare court orders with lawful self-help instead. For [the two long questions](#remedies), include the wider range of remedies and their limits.
+
+[Next tree: Judicial and extrajudicial remedies](#judicial-extrajudicial) · [Index](#papers)
+
+### Actual Examination Answer · 195 words
+
+A **right** is an interest protected by law. A **remedy** is the relief that the law provides when a right is violated or threatened. The maxim (legal principle) *ubi jus ibi remedium* means “where there is a right, there is a remedy”.
+
+1. **Recovery:** A person may claim money already due or seek the return of property wrongfully withheld.
+2. **Damages:** A court may award compensation for loss caused by a legal wrong. This differs from collecting a debt.
+3. **Injunction:** A court may order someone to stop a wrongful act or take a necessary step, such as removing an unlawful barrier.
+4. **Constitutional remedies:** Article 32 allows a person to approach the Supreme Court to enforce fundamental rights. Under Article 226, High Courts may issue writs (court orders) for fundamental rights and other legal purposes.
+5. **Lawful self-help:** A person may use necessary force against an immediate unlawful attack when there is no time to seek public protection.
+
+**Illustration:** Raj may claim his deposit when due. If someone blocks his lawful access to the shop, an order removing the barrier may help more than money.
+
+```text
+What does Raj need?
+├─ Deposit due → recovery
+└─ Access blocked → injunction
+```
+
+**Conclusion:** The remedy must fit the wrong. The claimant must satisfy the legal conditions.
+
+### Memory trick
+
+| Roman Hindi | English |
+|---|---|
+| *Jo dena tha, woh wapas.* | Recover what was due. |
+| *Jo nuksaan hua, uski bharpai.* | Seek compensation for recoverable loss. |
+| *Raasta band? Rukaavat hatwao.* | Ask for removal of the obstruction. |
+| *Sarkari kaam? Writ dekho.* | Check whether a writ is available for public action. |
+| *Bachav, badla nahi.* | Defence, not revenge. |
+
+**Golden line:** A right tells us what a person is entitled to. A remedy tells us how the law can protect that entitlement.
+
+**Exam tip:** An overdue deposit is money already owed. There is no automatic second award of damages for the same sum.
+
+### 30-second revision
+
+Right → actual or threatened wrong → suitable relief. Recall recovery, damages, injunction, writs and limited self-help. A remedy is not an automatic award.
+
+[Full remedies answer](#remedies) · [Which remedy?](#compare) · [Next](#judicial-extrajudicial) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -1939,6 +2488,16 @@ Remember the three judicial remedies through **DIR**:
 
 **Hindi trick:** *Haq kis se? Hisaab kis baat ka?* (Who owes the duty? What is the basis of the claim?) A debt claim can be both **in personam** (against the debtor) and **principal** (the main claim). Those labels answer different questions.
 
+### Which version does the examiner want?
+
+| If you see… | What to write |
+|---|---|
+| “Define Law. Discuss in detail the classification…” | [Define, then give four pairs](#definition-classification). Do not list the eight uses of “law”. |
+| “Civil law and criminal law” | [Compare purpose, parties, proof and result](#civil-criminal). Change only the supplier’s initial intention. |
+| “Legislation as a source” | [Explain why the rule binds](#legislation-source), not just who made it. |
+| “Various sources” | [Balance all sources](#sources-general). Expand custom only if the question [singles it out](#sources). |
+| “Concept of remedies” | [Match relief to the wrong](#remedies-short). If the question asks who provides the remedy, [contrast court orders and self-help](#judicial-extrajudicial). |
+
 ### Which remedy will actually help?
 
 | What happened? | Relief to consider | What must be checked? |
@@ -1986,9 +2545,9 @@ None of the selected Unit I questions demands a named judgment. For a custom que
 | 1.1 | Social invitation or enforceable obligation? | [Definitions](#law) · [With functions](#lawfunction) |
 | 1.2 | Prevent harm, settle disputes, promote welfare. | [10 marks](#functions) · [5 marks](#functionsbrief) |
 | 1.3 | Gravity explains a fall. Morality asks what was right. | [Eight kinds](#kinds) · [Moral](#moral) · [Scientific](#scientific) |
-| 1.4 | Licence versus lease. What right versus how to enforce. | [Classification](#classification) · [Long answer](#public) · [Paired notes](#compare) |
-| 1.5 | An Act gives power. A custom needs settled acceptance, legal validity and proof. | [Legislation](#legislation) · [Sources](#sources) · [Custom](#custom) |
-| 1.6 | All respect ownership. A debtor owes payment. Security supports a debt. | [Rights](#rightskinds) · [In rem](#rem) · [Accessory](#accessory) · [Remedies](#remedies) |
+| 1.4 | *Rishta, mukadma, kaam, seema*: relationship, proceeding, function and sphere. | [Classification](#classification) · [With definition](#definition-classification) · [Public and private](#public) · [Civil and criminal](#civil-criminal) · [Paired notes](#compare) |
+| 1.5 | Check who made the rule, what the court decided and whether custom is proved. | [Kinds of legislation](#legislation) · [Legislation as a source](#legislation-source) · [All sources](#sources-general) · [Custom focus](#sources) · [Custom note](#custom) · [Ratio vs obiter](#ratio-obiter) |
+| 1.6 | Who owes the duty? What relief fits? Who can provide it? | [Rights](#rightskinds) · [In rem](#rem) · [Accessory](#accessory) · [Full remedies](#remedies) · [Concept](#remedies-short) · [Court or self-help](#judicial-extrajudicial) |
 
 **Last line:** *Haq pehchaano, saboot dekho, sahi upaay chuno.* (Identify the right, check the proof and choose suitable relief.)
 
@@ -1996,12 +2555,22 @@ None of the selected Unit I questions demands a named judgment. For a custom que
 
 ## Source notes
 
-1. [Syllabus, Unit I](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1) · [original scan, printed p. 32](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.pdf). The only papers used are linked above and with each answer. Both Winter and Summer 2025 identify the CBCS NEP scheme. The two November reprints do not state a scheme. Question spacing and punctuation are lightly standardised.
+1. [Syllabus, Unit I](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1) · [original scan, printed p. 32](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.pdf). The [paper archive](Previous-Year-Papers/README.md) identifies the two summer scans as PRS/KS/24/11035 and KRS/KS/25/11540. Both summer papers and the Winter 2024 and Winter 2025 originals identify CBCS (NEP). The November 2024 reprint is an alternate copy of Winter 2024. The November 2023 reprint does not identify the scheme. Question spacing and punctuation are lightly standardised.
 2. [Modern Law College, Jurisprudence](https://modernlawcollege.ac.in/wp-content/uploads/2022/04/Jurisprudence-Dr.-Ananya-Bibave.pdf) · PDF pp. 13–14 (definitions), 20 (kinds), 51 (legislation), 101 (custom) and 384 (rights). [Rama University, kinds of law, pp. 3–6](https://ramauniversity.ac.in/online-study-material/law/llm/IISemester/LawandJusticeCommonforAll/Lecture-7.pdf#page=3) · [classification of rights, p. 3](https://ramauniversity.ac.in/online-study-material/law/llb/iiisemester/jurisprudence/lecture-27.pdf#page=3) · [INFLIBNET, What are Rights?, sections 4.6–4.8](https://ebooks.inflibnet.ac.in/hrdp02/chapter/what-are-rights).
 3. **Constitution of India:** [Article 13, custom](https://indiankanoon.org/doc/134715/) · [Article 14, equality](https://indiankanoon.org/doc/367586/) · [Article 141, precedent](https://indiankanoon.org/doc/882644/) · [Article 246, legislative subjects](https://indiankanoon.org/doc/77052/) · [Article 253, international agreements](https://indiankanoon.org/doc/741672/). See also [Article 38 of the Statute of the International Court of Justice](https://icj-cij.org/statute) for sources applied by that Court.
 4. **Civil and public remedies:** [Article 32](https://indiankanoon.org/doc/981147/) · [Article 226](https://indiankanoon.org/doc/1712542/) · [Supreme Court discussion of public duties](https://indiankanoon.org/doc/261493/) · [Code of Civil Procedure, Section 26](https://indiankanoon.org/doc/119152574/) · [Indian Contract Act, Sections 10, 73 and 172–177](https://indiankanoon.org/doc/171398/).
 5. **Specific relief:** [Specific Relief Act, 1963, Sections 5, 7, 26, 27, 31, 34 and 36–39](https://indiankanoon.org/doc/1671917/). Read the original text with the [2018 amending Act, especially Sections 3, 5 and 7](https://indiankanoon.org/doc/123536774/) for current Sections 10, 14 and 16. Do not rely on the old wording of Section 10.
 6. **Custom:** [Indian Easements Act, Section 18](https://indiankanoon.org/doc/82950642/) gives the grazing illustration. [Hindu Marriage Act, Section 3(a)](https://indiankanoon.org/doc/166195/) is a familiar statutory example of a custom test in its own field. It is not a general code governing every custom.
+
+<a id="unit-i-evidence"></a>
+
+### Check the summer examples
+
+These are references, not extra cases to memorise.
+
+1. **Breach or cheating:** [Bharatiya Nyaya Sanhita, 2023, Section 318, illustration (g), pp. 95–96](https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content#page=95). The key fact is the intention when the advance was obtained. For lawful defence, see Sections 34, 35, 37 and 40 of the same Act. [Supreme Court, paragraph 24](https://indiankanoon.org/doc/618763/) explains the two standards of proof.
+2. **Power to make rules:** [Article 246](https://indiankanoon.org/doc/77052/) and [Article 265](https://indiankanoon.org/doc/1405898/) · [Supreme Court, paragraphs 27–28 and 66](https://indiankanoon.org/doc/46300019/). The market example is hypothetical. A power to set hours does not itself grant taxing power.
+3. **Binding reason or observation:** [Article 141](https://indiankanoon.org/doc/882644/) · [Supreme Court discussion of the ratio and obiter](https://indiankanoon.org/doc/703650/). Read a judgment in light of the issue actually decided.
 
 Word counts include answer labels and table text, not questions, list numbers, trees or revision material. The word targets are for practice, not official university limits.
 
