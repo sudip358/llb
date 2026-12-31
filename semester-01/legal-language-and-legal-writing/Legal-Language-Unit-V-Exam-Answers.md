@@ -964,6 +964,66 @@ How can Priya stop Raj?
 
 ## 5.23 · Volenti non fit injuria
 
+<a id="volenti-kfc"></a>
+
+### 💍 Wedding Memory Story
+
+> Honeymoon par Priya ne **Voluntarily** adventure boxing mein participate kiya. Match mein punch laga toh **Non Fit Injuria**. Match khatam hone ke baad Raj ne dobara punch maara toh Priya boli, “Boxing ke liye consent diya tha, domestic violence ke liye nahi!” 😂
+
+**English:** Priya voluntarily agreed to box during their honeymoon. She accepted punches during the match, not after it.
+
+Only lawful punches within the agreed rules are covered. Participation alone does not establish consent to every injury.
+
+### Latin Memory Trick
+
+- **Volenti** → Voluntary
+- **Non Fit Injuria** → No legal injury within the accepted risk.
+
+**Hindi:** *Khatra jaankar, apni marzi se maana.*
+
+**English:** Know the risk and freely accept it.
+
+### 5-Second Memory Trick — KFC 🍗
+
+- **K** — Knowledge of risk.
+- **F** — Free consent.
+- **C** — Covered by the consent.
+
+### Revision Diagram
+
+```text
+          VOLENTI NON FIT INJURIA
+                      │
+             Knowledge of Risk?
+               ┌──────┴──────┐
+               ↓             ↓
+              YES            NO
+               │             │
+          Free Consent?   Defence fails
+          ┌────┴────┐
+          ↓         ↓
+         YES        NO
+          │         │
+    Within accepted Defence fails
+         risk?
+      ┌───┴────┐
+      ↓        ↓
+     YES       NO
+      │        │
+   Defence   Defence
+   may apply fails
+```
+
+### Landmark Case
+
+**Smith v. Baker & Sons (1891)**
+
+**Facts:** A worker knew that stones were being lifted above his workplace by a crane. A stone fell and injured him.
+
+**Held:** The court held that mere knowledge of danger did not establish voluntary acceptance of the risk.
+
+**Principle:** Knowledge of risk is not the same as consent to risk.
+
 ### What does this question mean?
 
 Does Priya accept every danger just because she knows boxing can cause injury?
