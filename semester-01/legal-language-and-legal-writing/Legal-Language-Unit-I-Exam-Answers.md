@@ -15,15 +15,15 @@ RTMNU · Three-year LL.B. · Semester I · CC 1.5 · Section A
 
 † **5 marks is a study estimate.** The paper gives 10 marks for two notes or parts together, without specifying the individual split.
 
-**2023–2025 only.** These links cover all 22 entries in the index below. Repeated questions share an answer where appropriate.
+**2023–2025 only.** These links cover all 24 entries in the index below. Repeated questions share an answer where appropriate.
 
 1. 1.1–1.2 · [Definition](#law) **(5 marks†)**, [functions](#functions) **(10 marks)**, [short note](#functionsbrief) **(5 marks†)** and [combined answer](#lawfunction) **(5 marks†)**.
 2. 1.3 · [Kinds of law](#kinds) **(5 marks†)**, including [moral](#moral) **(5 marks†)** and [scientific law](#scientific) **(5 marks†)**.
 3. 1.4 · [Classification](#classification) **(5 marks†)**: [public vs private](#public) **(10 marks)** ([short version](#publicbrief) **(5 marks†)**), [procedural vs substantive](#procedure) **(5 marks†)** and [municipal vs international](#municipal) **(5 marks†)**.
 4. 1.5 · [Kinds of legislation](#legislation) **(5 marks†)**.
-5. 1.5 · [Sources and valid custom](#sources) **(10 marks)** · [custom short note](#custom) **(5 marks†)**.
+5. 1.5 · [Sources and valid custom](#sources) **(10 marks)** · [custom short note](#custom) **(5 marks†)** · [Ratio decidendi and obiter dicta](#ratio-obiter) **(5 marks†)**.
 6. 1.6 · [Kinds of rights](#rightskinds) **(5 marks†)**: [in rem vs in personam](#rem) **(5 marks†)** and [principal vs accessory](#accessory) **(5 marks†)**.
-7. 1.6 · [Legal remedies and examples](#remedies) **(10 marks)**.
+7. 1.6 · [Legal remedies and examples](#remedies) **(10 marks)** · [Judicial and extrajudicial remedies](#judicial-extrajudicial) **(5 marks†)**.
 
 [Jump to questions by year ↓](#question-index)
 
@@ -52,6 +52,8 @@ Select a question for its answer or the year and number for the original scan.
 | [Winter 2025 · Q8](Previous-Year-Papers/Winter-2025-11558.pdf) | [Rights are the cornerstone of any legal system, but they are meaningless unless there are ways to enforce them when they are violated. In the light of this statement, explain the various remedies available under law.](#remedies) | 10 |
 | [Winter 2025 · Q9(a)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Private Law and Public Law](#publicbrief) | 10 · both parts |
 | [Winter 2025 · Q9(b)](Previous-Year-Papers/Winter-2025-11558.pdf) | [Procedural Law and Substantive Law](#procedure) | 10 · both parts |
+| [Summer 2025 · Q1(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Ratio decidendi and obiter dicta.](#ratio-obiter) | 5† · 10 any 2 |
+| [Summer 2025 · Q1(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) | [Judicial and extrajudicial remedies.](#judicial-extrajudicial) | 5† · 10 any 2 |
 | [November 2024 · Q1(a)](Previous-Year-Papers/November-2024.pdf) | [Short note: Kinds of Rights](#rightskinds) | 10 · any 2 |
 | [November 2024 · Q1(b)](Previous-Year-Papers/November-2024.pdf) | [Short note: Meaning and definition of law](#law) | 10 · any 2 |
 | [November 2024 · Q1(c)](Previous-Year-Papers/November-2024.pdf) | [Short note: Moral laws](#moral) | 10 · any 2 |
@@ -70,7 +72,7 @@ Select a question for its answer or the year and number for the original scan.
 
 “10 · any 2” and “10 · both parts” give the total for the question, not each option.
 
-**How to read the marks:** These are 22 question parts or options, grouped into 19 answers: 4 long and 15 short. **5†** means five marks inferred for study. The papers print ten marks for the whole question, not separate marks for each note or half. Q1 is compulsory, but you choose any two of its options. For a paired question such as Q9, answer both parts if you choose it.
+**How to read the marks:** These are 24 question parts or options, grouped into 21 answers: 4 long and 17 short. **5†** means five marks inferred for study. The papers print ten marks for the whole question, not separate marks for each note or half. Q1 is compulsory, but you choose any two of its options. For a paired question such as Q9, answer both parts if you choose it.
 
 **How to revise:** Read the question and the tree. Use **Next tree** to skip the full answer. To practise writing, use the English **Examination answer** only. The Latin terms and maxims that appear separately in the papers belong to Units IV and V. The topic IDs follow the [searchable syllabus](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1), not exam question numbers.
 
@@ -128,7 +130,7 @@ Raj takes a shop on rent from Priya in Nagpur. The first thing he gets is a key.
 3. [Sources and custom](#sources) · Start with all sources. Spend most of the answer on the conditions and examples of custom.
 4. [Remedies](#remedies) · Choose relief according to the wrong, not by listing random sections.
 
-**Reuse without losing marks:** Sources and custom appear in each selected paper, sometimes as a short note. So do public and private law. Remedies have full questions in both 2025 and 2023. These are observed patterns, not a prediction.
+**Reuse without losing marks:** Sources and custom appear in each of the Winter 2025 and November 2024 and 2023 papers, sometimes as a short note. So do public and private law. Remedies have full questions in both 2025 and 2023. These are observed patterns, not a prediction.
 
 [Start the trees](#law) · [Only comparisons](#compare) · [30-second recall](#recall)
 
@@ -1347,7 +1349,7 @@ Why can a community practice matter in court? Explain when it is a custom rather
 
 **Hindi trick:** *Aadat alag, haq se chala riwaaz alag.* (An ordinary habit differs from a practice followed as a right.)
 
-[Next tree: Kinds of rights](#rightskinds) · [Index](#papers)
+[Next tree: Ratio and obiter](#ratio-obiter) · [Index](#papers)
 
 ### Examination answer · 193 words
 
@@ -1370,7 +1372,107 @@ Practice → accepted duty → lawful and certain → established by proof.
 
 **Exam tip:** This five-mark question is about custom itself. Do not use half the answer listing every source of law.
 
-[Full sources answer](#sources) · [Next](#rightskinds) · [Index](#papers) · [Final recall](#recall)
+[Full sources answer](#sources) · [Next](#ratio-obiter) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="ratio-obiter"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 Q1(c)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) · 5 marks† · p. 1**
+> Ratio decidendi and obiter dicta.
+
+## 1.5 · Sources of Law · Ratio decidendi and obiter dicta
+
+### What does this question mean?
+
+When a judge delivers a judgment, is everything the judge says binding on future courts?
+
+**No.** Some statements form the legal basis of the decision, while others are additional observations.
+
+### Understand through an example
+
+Suppose Rahul visits a supermarket. The floor is wet, but the shopkeeper has not displayed a warning sign. Rahul slips and suffers an injury.
+
+The judge delivers two statements.
+
+```text
+         Rahul slips in a supermarket
+                       │
+          Shopkeeper failed to warn
+                       │
+              Court delivers judgment
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+    RATIO DECIDENDI           OBITER DICTA
+          │                         │
+  Shopkeepers must take      Schools should also
+  reasonable care for        take similar safety
+  customers' safety.         precautions.
+          │                         │
+  Necessary to decide        Not necessary to
+  Rahul's case.              decide Rahul's case.
+          │                         │
+  Binding precedent          Generally persuasive
+```
+
+[Next tree →](#rightskinds)
+
+### Actual Examination Answer
+
+A judgment may contain several observations, but not every statement has the same legal effect. The distinction matters when a later court uses an earlier decision as a **precedent** (a guide for deciding similar cases).
+
+#### 1. Ratio Decidendi
+
+Ratio decidendi (reason for deciding) is the legal principle necessary to decide the issue on the material facts. It binds lower courts in the same judicial hierarchy when the relevant facts are substantially similar.
+
+Under **Article 141** of the Constitution, the law declared by the Supreme Court binds all courts in India.
+
+#### 2. Obiter Dicta
+
+Obiter dicta (things said in passing) are observations that are not necessary to decide the dispute. They may explain the law or discuss an imaginary situation. They generally have persuasive value, meaning that another court may find them convincing.
+
+#### 3. Illustration
+
+A court holds a shopkeeper liable for failing to warn customers about a known slippery floor. The duty to take reasonable care is the ratio. A comment about what a school should do in similar circumstances is obiter because no school was involved.
+
+#### 4. Conclusion
+
+The ratio explains why the court decided the case. Obiter dicta offer guidance beyond it.
+
+### Difference at a Glance
+
+| Basis | Ratio Decidendi | Obiter Dicta |
+|---|---|---|
+| Meaning | Reason for deciding | Things said in passing |
+| Nature | Essential legal principle | Additional observation |
+| Necessity | Necessary for judgment | Not necessary for judgment |
+| Legal effect | Binding on subordinate courts in similar cases | Generally persuasive |
+| Purpose | Decides the legal issue | Provides additional guidance |
+
+### 🧠 Memory Trick
+
+**R = Reason, O = Observation**
+
+| Term | Roman Hindi | English |
+|---|---|---|
+| Ratio | Faisla dene ki wajah | Reason for the decision |
+| Obiter | Judge ki extra baat | Additional observation |
+
+> **Golden Line:** Every ratio is part of a judgment, but every statement in a judgment is not its ratio.
+
+**Exam tip:** Remember Article 141 and the distinction between binding and persuasive value.
+
+### 30-Second Revision
+
+- Ratio = Reason = Necessary = Binding.
+- Obiter = Observation = Additional = Generally persuasive.
+- Article 141 = Law declared by the Supreme Court binds all Indian courts.
+- Example = Supermarket versus school.
+
+[Next](#rightskinds) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -1630,7 +1732,7 @@ Debt without security is possible. Security exists to protect the underlying cla
 
 **Hindi trick:** *Paisa, kabza, rok, kaam, ghoshna, sudhaar, writ.* (Money, possession, prevention, performance, declaration, correction and writ.)
 
-[Next tree: Quick comparisons](#compare) · [Index](#papers)
+[Next tree: Judicial and extrajudicial remedies](#judicial-extrajudicial) · [Index](#papers)
 
 ### Examination answer · 441 words
 
@@ -1663,7 +1765,130 @@ Debt or loss? Possession or prevention? Performance or declaration? Is a writ av
 
 **Exam tip:** The 2025 question needs the link between the right and enforcement. The 2023 question needs the same remedies. Neither grants an automatic right to every form of relief.
 
-[Which remedy?](#compare) · [Next](#compare) · [Index](#papers) · [Final recall](#recall)
+[Which remedy?](#compare) · [Next](#judicial-extrajudicial) · [Index](#papers) · [Final recall](#recall)
+
+---
+
+<a id="judicial-extrajudicial"></a>
+
+[↑ What to prepare](#unique-topics) · [Question index](#question-index)
+
+> **PYQ · [Summer 2025 Q1(d)](Previous-Year-Papers/Summer-2025-NEP-11540.pdf) · 5 marks† · p. 1**
+> Judicial and extrajudicial remedies.
+
+## 1.6 · Rights and Remedies · Judicial and extrajudicial remedies
+
+### What does this question mean?
+
+When somebody violates your legal rights, must you always approach a court, or can you sometimes protect your rights yourself?
+
+There are two ways:
+
+1. **Judicial remedy:** Through a court.
+2. **Extrajudicial remedy:** Through lawful self-help without first approaching a court.
+
+### Understand through an example
+
+Suppose Rahul's neighbour has a large tree. Its branches enter Rahul's garden and interfere with his use of the property.
+
+```text
+       Neighbour's tree enters Rahul's garden
+                         │
+             What can Rahul do?
+                         │
+           ┌─────────────┴─────────────┐
+           │                           │
+    JUDICIAL REMEDY           EXTRAJUDICIAL REMEDY
+           │                           │
+    Approach the court          Lawful self-help
+           │                           │
+    ├─ Damages                  ├─ Private defence
+    │  Compensation for         │  Protect against an
+    │  property damage          │  immediate attack
+    │                           │
+    ├─ Injunction               ├─ Abatement of nuisance
+    │  Order neighbour          │  Trim overhanging
+    │  to remove branches       │  branches where lawful
+    │                           │
+    └─ Specific restitution     └─ Recaption of goods
+       Return wrongfully           Peacefully recover goods
+       withheld property           where legally permitted
+           │                           │
+      Court order              No prior court order
+                                       │
+                              No excessive force or
+                              unnecessary damage
+```
+
+[Next tree: Quick comparisons](#compare) · [Index](#papers)
+
+### Actual Examination Answer
+
+A remedy is the relief that the law provides when a person’s right is violated. Remedies may be judicial or extrajudicial.
+
+#### 1. Judicial Remedies
+
+Judicial remedies are granted by a court after a person seeks legal relief. The main examples are:
+
+1. **Damages:** Money awarded to compensate a person for a loss or injury.
+2. **Injunction:** An order directing someone to stop a wrongful act or to perform a required act.
+3. **Specific restitution:** An order restoring the particular property to the person entitled to it.
+
+#### 2. Extrajudicial Remedies
+
+Extrajudicial remedies allow a person to protect a right without first obtaining a court order. Examples include private defence against an immediate unlawful attack and abatement of nuisance (removing an unlawful interference).
+
+#### 3. Illustration
+
+If a neighbour’s branches interfere with the use of A’s garden, A may seek an injunction. Where local law permits, A may instead trim the overhanging branches from A’s side up to the boundary.
+
+#### 4. Limitations
+
+Self-help must stay within legal limits. A cannot enter the neighbour’s land without authority or cause unnecessary damage.
+
+#### 5. Conclusion
+
+Judicial remedies depend on a court order, while extrajudicial remedies depend on lawful self-help.
+
+### Difference at a Glance
+
+| Basis | Judicial Remedies | Extrajudicial Remedies |
+|---|---|---|
+| Meaning | Relief through court | Relief through lawful self-help |
+| Court intervention | Required | No prior court order required |
+| Procedure | Formal legal procedure | Direct lawful action |
+| Time | May take longer | May provide immediate relief |
+| Examples | Damages, injunction, restitution | Private defence, abatement of nuisance |
+
+### 🧠 Memory Trick
+
+**Judicial = Judge**  
+**Extrajudicial = Outside the court**
+
+| Remedy | Roman Hindi | English |
+|---|---|---|
+| Judicial | Judge ke paas jao | Approach the judge |
+| Extrajudicial | Kanoon ki seema mein khud bachao | Protect yourself within legal limits |
+
+Remember the three judicial remedies through **DIR**:
+
+- **D — Damages:** Paisa dilao (Get compensation).
+- **I — Injunction:** Galat kaam rukvao (Stop wrongful conduct).
+- **R — Restitution:** Apni cheez wapas pao (Recover your property).
+
+> **Golden Line:** Extrajudicial remedy means taking lawful action yourself, not taking the law into your own hands.
+
+**Exam tip:** You have already studied this concept in [Law of Torts — Chapter 14.1](../law-of-torts/Torts-Chapter-14-Legal-Remedies.md#topic-14-1). Reuse that knowledge rather than learning a separate concept.
+
+### 30-Second Revision
+
+- Judicial = Court intervention.
+- Extrajudicial = Lawful self-help.
+- Judicial types = Damages, injunction, restitution.
+- Extrajudicial examples = Private defence, abatement of nuisance.
+- Limitation = No excessive force or unnecessary damage.
+
+[Next](#compare) · [Index](#papers) · [Final recall](#recall)
 
 ---
 
@@ -1754,7 +1979,7 @@ None of the selected Unit I questions demands a named judgment. For a custom que
 
 ## Source notes
 
-1. [Syllabus, Unit I](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1) · [original scan, printed p. 32](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.pdf). The only papers used are linked above and with each answer. Only Winter 2025 identifies the CBCS NEP scheme. The two November reprints do not state a scheme. Question spacing and punctuation are lightly standardised.
+1. [Syllabus, Unit I](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.md#unit-1) · [original scan, printed p. 32](https://github.com/sudip358/llb/blob/main/semester-01/legal-language-and-legal-writing/Legal-Language-and-Legal-Writing-Syllabus.pdf). The only papers used are linked above and with each answer. Both Winter and Summer 2025 identify the CBCS NEP scheme. The two November reprints do not state a scheme. Question spacing and punctuation are lightly standardised.
 2. [Modern Law College, Jurisprudence](https://modernlawcollege.ac.in/wp-content/uploads/2022/04/Jurisprudence-Dr.-Ananya-Bibave.pdf) · PDF pp. 13–14 (definitions), 20 (kinds), 51 (legislation), 101 (custom) and 384 (rights). [Rama University, kinds of law, pp. 3–6](https://ramauniversity.ac.in/online-study-material/law/llm/IISemester/LawandJusticeCommonforAll/Lecture-7.pdf#page=3) · [classification of rights, p. 3](https://ramauniversity.ac.in/online-study-material/law/llb/iiisemester/jurisprudence/lecture-27.pdf#page=3) · [INFLIBNET, What are Rights?, sections 4.6–4.8](https://ebooks.inflibnet.ac.in/hrdp02/chapter/what-are-rights).
 3. **Constitution of India:** [Article 13, custom](https://indiankanoon.org/doc/134715/) · [Article 14, equality](https://indiankanoon.org/doc/367586/) · [Article 141, precedent](https://indiankanoon.org/doc/882644/) · [Article 246, legislative subjects](https://indiankanoon.org/doc/77052/) · [Article 253, international agreements](https://indiankanoon.org/doc/741672/). See also [Article 38 of the Statute of the International Court of Justice](https://icj-cij.org/statute) for sources applied by that Court.
 4. **Civil and public remedies:** [Article 32](https://indiankanoon.org/doc/981147/) · [Article 226](https://indiankanoon.org/doc/1712542/) · [Supreme Court discussion of public duties](https://indiankanoon.org/doc/261493/) · [Code of Civil Procedure, Section 26](https://indiankanoon.org/doc/119152574/) · [Indian Contract Act, Sections 10, 73 and 172–177](https://indiankanoon.org/doc/171398/).
