@@ -2148,6 +2148,26 @@ The ratio explains why the court decided the case. Obiter dicta offer guidance b
 
 ## 1.6 · Rights and Remedies · Kinds of rights
 
+<a id="shaadi-ka-loan"></a>
+
+### 💍 Shaadi Ka Loan · RP → PN → PP → PA → VC
+
+> Raj ki **Rem** se **Personam** shaadi hui. Pregnancy test **Positive** aaya, bank balance **Negative** ho gaya. **Property** bechi, **Personal** loan liya. **Principal** chukane ke liye jewellery **Accessories** bech di. Ab saara paisa bachche mein In**vested** hai, future **Contingent** hai! 😂
+
+**Short version:** Rem aur Personam ki shaadi, test Positive, balance Negative, Property bechi, Personal loan liya, Principal chukane ko Accessories bechi, paisa Invested, future Contingent! 😂
+
+**English:** Rem married Personam. Test positive, balance negative! They sold property, took a personal loan and sold accessories to repay the principal. Money invested, future contingent!
+
+```text
+RP → In rem      | In personam
+PN → Positive    | Negative
+PP → Proprietary | Personal
+PA → Principal   | Accessory
+VC → Vested      | Contingent
+```
+
+**Exam tip:** The story is for word association only. Write *proprietary*, *accessory* and *vested* in the answer. A vested right is already acquired, not necessarily an investment.
+
 ### What does this question mean?
 
 What is a legal right? Show how the same right can be classified by the person bound, the kind of duty or the interest protected.
